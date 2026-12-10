@@ -13,7 +13,7 @@ import httpx
 from core.analysis import Analysis, apply_llm_result
 from core.models import DigestEntry, Item
 
-DEFAULT_GEMINI_MODEL = "gemini-2.5-flash"
+DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
 GEMINI_ENDPOINT = (
     "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 )
