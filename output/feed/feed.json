@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-11T01:30:42.194658+08:00",
+  "updated_at": "2026-12-11T02:01:05.505373+08:00",
   "entries": [
+    {
+      "title": "給一般人的密碼學",
+      "summary": "聯邦政府指出 AI 公司發現了保護網際網路的密碼學中存在弱點。相關細節雖然零散，但突顯了 AI 與網路安全交集的重要性。",
+      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-10T12:37:01-05:00",
+      "keywords": [
+        "Cryptography",
+        "AI",
+        "security"
+      ],
+      "related": []
+    },
     {
       "title": "Gemini Notebook 升級承諾減少 93% 的幻覺現象",
       "summary": "Google 對 Gemini Notebook 進行了模型升級，承諾能提供更快且更準確的回答。這項改進大幅降低了 AI 回應中的幻覺機率，提升實用性。",
@@ -14,6 +29,20 @@
         "Notebook",
         "Google",
         "Hallucination"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "summary": "出現名為 Gemini Transcribe 1 的專案或討論。這與 Gemini 模型的語音轉文字能力或相關應用開發有關。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "category": "新模型",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-10T17:17:34+00:00",
+      "keywords": [
+        "Gemini",
+        "Transcribe"
       ],
       "related": []
     },
@@ -46,6 +75,21 @@
         "Transcription",
         "Audio",
         "Speech Recognition"
+      ],
+      "related": []
+    },
+    {
+      "title": "490k 人向 Anthropic 透露他們對 AI 的期望",
+      "summary": "有近 49 万人向 Anthropic 表達了他們對人工智慧產品的需求與期望。這項大規模調查反映了大眾對未來 AI 功能與應用的具體想像。",
+      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-10T17:04:23+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI",
+        "user demand"
       ],
       "related": []
     },
@@ -128,6 +172,21 @@
       "related": []
     },
     {
+      "title": "Google Search Live 在語音對話中新增視覺回應功能",
+      "summary": "Google Search Live 現在可以在語音對話中提供視覺回應來支援互動。這項更新提升了使用者在進行語音搜尋時的多模態體驗。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "keywords": [
+        "Google",
+        "Search Live",
+        "voice"
+      ],
+      "related": []
+    },
+    {
       "title": "使用 MockOptix 更快開發 NVIDIA OptiX 應用程式",
       "summary": "NVIDIA 推出了 MockOptix 工具，旨在協助開發者更快速地開發 OptiX 應用程式。這能加速光線追蹤與模擬相關的開發流程。",
       "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
@@ -186,6 +245,21 @@
         "AI agent",
         "Google Messages",
         "RCS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Y Combinator 是否仍接受非 AI 新創公司？",
+      "summary": "討論在目前市場高度聚焦 AI 的熱潮下，YC 是否還會接受非 AI 領域的新創團隊。這反映了創投圈對多元化投資的關切與市場趨勢的轉變。",
+      "url": "https://news.ycombinator.com/item?id=50840177",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-10T16:14:23+00:00",
+      "keywords": [
+        "Y Combinator",
+        "startup",
+        "AI"
       ],
       "related": []
     },
@@ -6092,7 +6166,7 @@
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "deepmind": {
@@ -6100,7 +6174,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "microsoft_ai": {
@@ -6120,7 +6194,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 16,
+      "count": 14,
       "error": null
     },
     "theverge_ai": {
@@ -6132,7 +6206,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -6152,7 +6226,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "pytorch": {
@@ -6180,7 +6254,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
