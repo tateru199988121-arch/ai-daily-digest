@@ -323,6 +323,67 @@ def _render_robots(site_url: str) -> str:
     )
 
 
+def _render_podcast_rss(output_dir: Path, site_url: str) -> str | None:
+    podcast_dir = output_dir / "podcast"
+    if not podcast_dir.is_dir():
+        return None
+    mp3_files = sorted(podcast_dir.glob("*.mp3"), reverse=True)
+    if not mp3_files:
+        return None
+
+    now_utc = datetime.now(timezone.utc)
+    items_xml: list[str] = []
+    for mp3 in mp3_files[:20]:
+        slug = mp3.stem
+        meta_path = mp3.with_suffix(".json")
+        meta: dict[str, Any] = {}
+        if meta_path.is_file():
+            try:
+                loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+                if isinstance(loaded, dict):
+                    meta = loaded
+            except (ValueError, OSError):
+                meta = {}
+        title = str(meta.get("title") or f"AI 每日日報通勤早報 {slug}")
+        script = str(meta.get("script") or "今日 AI 每日日報通勤早報。")
+        desc = script[:300] + ("..." if len(script) > 300 else "")
+        audio_url = urljoin(site_url, f"audio/{slug}.mp3")
+        link_url = urljoin(site_url, f"daily/{slug}.html")
+        size_bytes = mp3.stat().st_size
+        duration = int(meta.get("duration_sec") or 180)
+        pub_date = _rfc2822(meta.get("generated_at"), now_utc)
+        items_xml.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(title)}</title>\n"
+            f"      <link>{xml_escape(link_url)}</link>\n"
+            f'      <guid isPermaLink="true">{xml_escape(audio_url)}</guid>\n'
+            f"      <pubDate>{xml_escape(pub_date)}</pubDate>\n"
+            f'      <enclosure url="{xml_escape(audio_url)}" length="{size_bytes}" type="audio/mpeg" />\n'
+            f"      <itunes:duration>{duration}</itunes:duration>\n"
+            f"      <description>{xml_escape(desc)}</description>\n"
+            "    </item>"
+        )
+
+    last_build = _rfc2822("", now_utc)
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" '
+        'xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{xml_escape(DEFAULT_SITE_TITLE)} · 通勤 Podcast</title>\n"
+        f"    <link>{xml_escape(site_url)}</link>\n"
+        f'    <atom:link href="{xml_escape(urljoin(site_url, "podcast.xml"))}" rel="self" type="application/rss+xml" />\n'
+        "    <description>每天台灣時間 07:00 出刊，3 分鐘台灣腔口語帶你聽完全球最關鍵的 AI 動態。</description>\n"
+        "    <language>zh-tw</language>\n"
+        "    <itunes:author>AI 每日日報</itunes:author>\n"
+        "    <itunes:explicit>false</itunes:explicit>\n"
+        '    <itunes:category text="Technology" />\n'
+        f"    <lastBuildDate>{xml_escape(last_build)}</lastBuildDate>\n"
+        + "\n".join(items_xml)
+        + "\n  </channel>\n</rss>\n"
+    )
+
+
 def build_public_feeds(
     output_dir: str = "output",
     public_dir: str = "public",
@@ -351,6 +412,9 @@ def build_public_feeds(
         ("sitemap.xml", _render_sitemap(issues, normalized_url)),
         ("robots.txt", _render_robots(normalized_url)),
     ]
+    podcast_rss = _render_podcast_rss(out_path, normalized_url)
+    if podcast_rss is not None:
+        outputs.append(("podcast.xml", podcast_rss))
 
     generated: list[str] = []
     for filename, content in outputs:

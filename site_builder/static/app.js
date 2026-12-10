@@ -1139,12 +1139,106 @@
     return applyFilters;
   }
 
+  function initPodcastPlayers() {
+    var players = document.querySelectorAll("[data-podcast-player]");
+    var speeds = [1.0, 1.25, 1.5, 1.75];
+
+    function fmtClock(sec) {
+      if (!isFinite(sec) || sec < 0) return "0:00";
+      var total = Math.floor(sec);
+      var m = Math.floor(total / 60);
+      var s = total % 60;
+      return m + ":" + pad2(s);
+    }
+
+    for (var i = 0; i < players.length; i++) {
+      (function (card) {
+        var audio = card.querySelector("[data-pod-audio]");
+        var playBtn = card.querySelector("[data-pod-play]");
+        var seek = card.querySelector("[data-pod-seek]");
+        var curEl = card.querySelector("[data-pod-current]");
+        var durEl = card.querySelector("[data-pod-duration]");
+        var speedBtn = card.querySelector("[data-pod-speed]");
+        var skipBtns = card.querySelectorAll("[data-pod-skip]");
+        if (!audio || !playBtn) return;
+
+        var speedIdx = 0;
+
+        function syncPlayUI() {
+          var playing = !audio.paused && !audio.ended;
+          card.classList.toggle("is-playing", playing);
+          playBtn.textContent = playing ? "⏸" : "▶";
+        }
+
+        playBtn.addEventListener("click", function () {
+          if (audio.paused) {
+            var p = audio.play();
+            if (p && p.catch) {
+              p.catch(function () {
+                showToast("瀏覽器阻擋播放或音檔載入中，請再按一次");
+              });
+            }
+          } else {
+            audio.pause();
+          }
+        });
+
+        audio.addEventListener("play", syncPlayUI);
+        audio.addEventListener("pause", syncPlayUI);
+        audio.addEventListener("ended", syncPlayUI);
+
+        audio.addEventListener("loadedmetadata", function () {
+          if (durEl && isFinite(audio.duration)) {
+            durEl.textContent = fmtClock(audio.duration);
+          }
+        });
+
+        audio.addEventListener("timeupdate", function () {
+          if (curEl) curEl.textContent = fmtClock(audio.currentTime);
+          if (seek && isFinite(audio.duration) && audio.duration > 0) {
+            seek.value = ((audio.currentTime / audio.duration) * 100).toFixed(1);
+          }
+        });
+
+        if (seek) {
+          seek.addEventListener("input", function () {
+            if (isFinite(audio.duration) && audio.duration > 0) {
+              audio.currentTime = (parseFloat(seek.value) / 100) * audio.duration;
+            }
+          });
+        }
+
+        if (speedBtn) {
+          speedBtn.addEventListener("click", function () {
+            speedIdx = (speedIdx + 1) % speeds.length;
+            audio.playbackRate = speeds[speedIdx];
+            speedBtn.textContent = speeds[speedIdx].toFixed(2).replace(/\.00$/, ".0") + "x";
+            showToast("播放速度：" + speedBtn.textContent);
+          });
+        }
+
+        for (var j = 0; j < skipBtns.length; j++) {
+          skipBtns[j].addEventListener("click", function () {
+            var delta = parseFloat(this.getAttribute("data-pod-skip") || "0");
+            if (isFinite(audio.duration)) {
+              audio.currentTime = Math.max(
+                0,
+                Math.min(audio.duration, audio.currentTime + delta)
+              );
+            }
+          });
+        }
+      })(players[i]);
+    }
+  }
+
   function init() {
     updateRelativeTimes();
     window.setInterval(updateRelativeTimes, 60000);
     initThemeToggle();
     initFuturisticFx();
     initSubscribeModal();
+    initPodcastPlayers();
     var reapplyFeed = null;
     var getBookmarks = initCardActions(function () {
       if (reapplyFeed) {

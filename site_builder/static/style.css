@@ -2665,3 +2665,197 @@ ul {
   border: 1px solid var(--border);
   color: var(--accent);
 }
+
+/* ==========================================================================
+   每日通勤 AI Podcast 未來感播放器
+   ========================================================================== */
+
+.podcast-card {
+  background: linear-gradient(
+    135deg,
+    rgba(17, 26, 54, 0.88) 0%,
+    rgba(36, 20, 68, 0.82) 100%
+  );
+  backdrop-filter: blur(18px);
+  border: 1px solid rgba(168, 85, 247, 0.36);
+  border-radius: var(--radius-lg);
+  padding: 20px 22px;
+  margin-bottom: 22px;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.34), 0 0 26px rgba(168, 85, 247, 0.14);
+}
+
+:root[data-theme="light"] .podcast-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(243, 236, 255, 0.94) 100%);
+  border-color: rgba(124, 58, 237, 0.25);
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.1);
+}
+
+.podcast-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.podcast-head-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.podcast-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  color: #ffffff;
+  background: linear-gradient(135deg, #38bdf8, #a855f7);
+}
+
+.podcast-meta-chip {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.podcast-eq {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 18px;
+}
+
+.podcast-eq span {
+  width: 3px;
+  height: 5px;
+  border-radius: 999px;
+  background: var(--accent);
+  opacity: 0.55;
+  transition: height 0.2s ease;
+}
+
+.podcast-card.is-playing .podcast-eq span {
+  opacity: 1;
+  background: linear-gradient(180deg, #38bdf8, #c084fc);
+  animation: eq-bounce 0.8s ease-in-out infinite alternate;
+}
+
+.podcast-card.is-playing .podcast-eq span:nth-child(2) { animation-delay: 0.14s; }
+.podcast-card.is-playing .podcast-eq span:nth-child(3) { animation-delay: 0.28s; }
+.podcast-card.is-playing .podcast-eq span:nth-child(4) { animation-delay: 0.42s; }
+.podcast-card.is-playing .podcast-eq span:nth-child(5) { animation-delay: 0.56s; }
+
+@keyframes eq-bounce {
+  0% { height: 4px; }
+  100% { height: 18px; }
+}
+
+.podcast-title {
+  font-size: 19px;
+  font-weight: 800;
+  margin: 0 0 4px;
+  color: var(--text);
+}
+
+.podcast-desc {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  margin: 0 0 14px;
+}
+
+.podcast-controls {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.podcast-play-btn {
+  appearance: none;
+  flex: 0 0 auto;
+  width: 48px;
+  height: 48px;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, var(--accent), var(--accent-2, #a855f7));
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 900;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.34);
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.podcast-play-btn:hover {
+  transform: scale(1.06);
+  filter: brightness(1.1);
+}
+
+.podcast-progress-wrap {
+  flex: 1 1 220px;
+  min-width: 160px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.podcast-seek {
+  width: 100%;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+
+.podcast-time-row {
+  display: flex;
+  justify-content: space-between;
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 11.5px;
+  color: var(--text-muted);
+}
+
+.podcast-extra-btns {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.podcast-transcript {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+}
+
+.podcast-transcript summary {
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  user-select: none;
+}
+
+.podcast-transcript-body {
+  margin-top: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border);
+  font-size: 13.5px;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.podcast-transcript-body p:last-child {
+  margin-bottom: 0;
+}

@@ -44,6 +44,8 @@ jobs:
             python -m site_builder.build --with-feeds --site-url "$SITE_URL"
           else
             python -m cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL"
+            python -m cli.podcast --backend gemini --keep-latest 7 || echo "⚠️ Podcast 生成略過，保留既有網站"
+            python -m site_builder.build --with-feeds --site-url "$SITE_URL"
           fi
           rm -f public/themes.html public/assets/themes.css
 

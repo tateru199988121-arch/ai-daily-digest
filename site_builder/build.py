@@ -7,6 +7,7 @@ from datetime import datetime, timedelta, timezone
 import html
 import json
 from pathlib import Path
+import shutil
 from typing import Any
 from urllib.parse import quote, urlsplit
 
@@ -162,6 +163,101 @@ def _load_issues(output_dir: Path) -> list[dict[str, Any]]:
         issues.append(issue)
     issues.sort(key=lambda item: item["date"], reverse=True)
     return issues
+
+
+def _load_podcasts(output_dir: Path) -> dict[str, dict[str, Any]]:
+    podcast_dir = output_dir / "podcast"
+    if not podcast_dir.is_dir():
+        return {}
+    podcasts: dict[str, dict[str, Any]] = {}
+    for mp3_path in sorted(podcast_dir.glob("*.mp3")):
+        slug = _safe_date_slug(mp3_path.stem)
+        meta_path = mp3_path.with_suffix(".json")
+        meta: dict[str, Any] = {}
+        if meta_path.is_file():
+            try:
+                loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+                if isinstance(loaded, dict):
+                    meta = loaded
+            except (ValueError, OSError):
+                meta = {}
+        podcasts[slug] = {
+            "date": str(meta.get("date") or slug),
+            "slug": slug,
+            "mp3_path": mp3_path,
+            "title": str(meta.get("title") or f"AI 每日日報通勤早報 {slug}"),
+            "voice": str(meta.get("voice") or "zh-TW-YunJheNeural"),
+            "duration_sec": _parse_score(meta.get("duration_sec")) or 180,
+            "script": str(meta.get("script") or "").strip(),
+        }
+    return podcasts
+
+
+def _format_duration_label(seconds: int) -> str:
+    sec = max(0, int(seconds))
+    mins, rem = divmod(sec, 60)
+    return f"{mins}:{rem:02d}"
+
+
+def _render_podcast_player(
+    podcast: dict[str, Any] | None, *, asset_prefix: str
+) -> str:
+    if not podcast:
+        return ""
+    audio_href = f'{asset_prefix}audio/{podcast["slug"]}.mp3'
+    title = _esc(podcast["title"])
+    duration_label = _format_duration_label(podcast["duration_sec"])
+    voice_label = (
+        "台灣男聲" if "YunJhe" in podcast["voice"] else "台灣女聲"
+    )
+    script_text = podcast.get("script") or ""
+    transcript_html = ""
+    if script_text:
+        paras = [
+            f"<p>{_esc(p.strip())}</p>"
+            for p in script_text.split("\n\n")
+            if p.strip()
+        ]
+        transcript_html = (
+            '      <details class="podcast-transcript">\n'
+            '        <summary>📄 展開今日播報逐字稿</summary>\n'
+            f'        <div class="podcast-transcript-body">{"".join(paras)}</div>\n'
+            "      </details>\n"
+        )
+
+    return (
+        '    <section class="podcast-card" data-glow-card data-podcast-player aria-label="每日通勤 AI Podcast 播放器">\n'
+        '      <div class="podcast-top">\n'
+        '        <div class="podcast-head-left">\n'
+        '          <span class="podcast-badge">🎧 通勤 AI PODCAST</span>\n'
+        f'          <span class="podcast-meta-chip">{_esc(voice_label)} · 約 {_esc(duration_label)}</span>\n'
+        "        </div>\n"
+        '        <div class="podcast-eq" aria-hidden="true">'
+        "<span></span><span></span><span></span><span></span><span></span>"
+        "</div>\n"
+        "      </div>\n"
+        f'      <h2 class="podcast-title">{title}</h2>\n'
+        '      <p class="podcast-desc">通勤路上不想盯螢幕？按一下直接用自然台灣腔聽完今天最重要的 AI 重點與學習推薦。</p>\n'
+        '      <div class="podcast-controls">\n'
+        '        <button type="button" class="podcast-play-btn" data-pod-play aria-label="播放或暫停">▶</button>\n'
+        '        <div class="podcast-progress-wrap">\n'
+        '          <input type="range" class="podcast-seek" data-pod-seek min="0" max="100" value="0" step="0.1" aria-label="播放進度">\n'
+        '          <div class="podcast-time-row">\n'
+        '            <span data-pod-current>0:00</span>\n'
+        f'            <span data-pod-duration>{_esc(duration_label)}</span>\n'
+        "          </div>\n"
+        "        </div>\n"
+        '        <div class="podcast-extra-btns">\n'
+        '          <button type="button" class="btn btn-sm" data-pod-skip="-15" title="倒轉 15 秒">-15s</button>\n'
+        '          <button type="button" class="btn btn-sm" data-pod-skip="15" title="快轉 15 秒">+15s</button>\n'
+        '          <button type="button" class="btn btn-sm" data-pod-speed title="切換播放倍速">1.0x</button>\n'
+        f'          <a class="btn btn-sm" href="{_esc(audio_href)}" download>⬇ MP3</a>\n'
+        "        </div>\n"
+        "      </div>\n"
+        f'      <audio preload="metadata" data-pod-audio src="{_esc(audio_href)}"></audio>\n'
+        f"{transcript_html}"
+        "    </section>\n"
+    )
 
 
 def _load_feed(output_dir: Path) -> dict[str, Any] | None:
@@ -541,6 +637,7 @@ def _render_daily_issue(
     active_nav: str,
     newer_issue: dict[str, Any] | None = None,
     older_issue: dict[str, Any] | None = None,
+    podcast: dict[str, Any] | None = None,
 ) -> str:
     issue_date = issue["date"]
     title = f"AI 每日日報 {issue_date}"
@@ -646,6 +743,7 @@ def _render_daily_issue(
         f"{pager_html}"
         "    </section>\n"
         "\n"
+        f"{_render_podcast_player(podcast, asset_prefix=asset_prefix)}"
         '    <section class="section" aria-labelledby="top-heading">\n'
         '      <div class="section-header">\n'
         '        <h2 id="top-heading" class="section-title">今日三大重點</h2>\n'
@@ -691,7 +789,10 @@ def _render_daily_issue(
 
 
 def _render_home_page(
-    issue: dict[str, Any], *, total_issues: int
+    issue: dict[str, Any],
+    *,
+    total_issues: int,
+    podcast: dict[str, Any] | None = None,
 ) -> str:
     """產出獨立的未來感旗艦首頁（Landing Portal + 當日精選日報）。"""
     issue_date = issue["date"]
@@ -859,6 +960,7 @@ def _render_home_page(
         "      </div>\n"
         "    </section>\n"
         "\n"
+        f"{_render_podcast_player(podcast, asset_prefix='')}"
         '    <section class="bento-features" aria-label="網站核心亮點">\n'
         '      <div class="bento-card" data-glow-card>\n'
         '        <div class="bento-icon">⚡</div>\n'
@@ -1272,7 +1374,16 @@ def build_site(output_dir: str = "output", public_dir: str = "public") -> list[s
     assets_dir.mkdir(parents=True, exist_ok=True)
 
     issues = _load_issues(out_path)
+    podcasts = _load_podcasts(out_path)
     generated: list[str] = []
+
+    if podcasts:
+        audio_dir = pub_path / "audio"
+        audio_dir.mkdir(parents=True, exist_ok=True)
+        for slug, pod in podcasts.items():
+            dst_mp3 = audio_dir / f"{slug}.mp3"
+            shutil.copy2(pod["mp3_path"], dst_mp3)
+            generated.append(str(dst_mp3))
 
     for asset_name in ("style.css", "app.js"):
         src_asset = STATIC_DIR / asset_name
@@ -1282,9 +1393,11 @@ def build_site(output_dir: str = "output", public_dir: str = "public") -> list[s
 
     index_file = pub_path / "index.html"
     if issues:
+        latest_pod = podcasts.get(issues[0]["slug"])
         index_html = _render_home_page(
             issues[0],
             total_issues=len(issues),
+            podcast=latest_pod,
         )
     else:
         index_html = _render_empty_index()
@@ -1301,6 +1414,7 @@ def build_site(output_dir: str = "output", public_dir: str = "public") -> list[s
             active_nav="archive",
             newer_issue=newer,
             older_issue=older,
+            podcast=podcasts.get(issue["slug"]),
         )
         daily_file.write_text(daily_html, encoding="utf-8")
         generated.append(str(daily_file))
