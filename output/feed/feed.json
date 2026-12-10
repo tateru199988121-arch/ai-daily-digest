@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-10T14:38:19.992961+08:00",
+  "updated_at": "2026-12-10T15:47:08.596607+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
+      "summary": "GitHub 上出現熱門的 TypeScript AI 專案 openclaw/openclaw，號稱能在任何作業系統與平台上真正執行任務。",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "開發工具",
+      "score": 6,
+      "source": "github_ai",
+      "published_at": "2026-12-10T07:45:56+00:00",
+      "keywords": [
+        "GitHub",
+        "TypeScript",
+        "Open Source",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "引用 Claude Model 4 相關研究與對齊思考",
+      "summary": "引述 Anthropic 關於模型對齊與預訓練的研究內容，探討評審人員與模型自身推理過程之間的互動與可見性機制。",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-10T07:35:15+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Alignment"
+      ],
+      "related": []
+    },
+    {
+      "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
+      "summary": "AI 伺服器業者加速向下游延伸，技嘉集團旗下技鋼科技宣布啟用位於新北市土城的首座自有算力中心 G1。此舉宣告技嘉集團正式跨足 GPU 算力租賃市場。",
+      "url": "https://finance.technews.tw/2026/12/10/giga-computing-computing-power-center/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T06:31:05+00:00",
+      "keywords": [
+        "技嘉",
+        "技鋼",
+        "GPU",
+        "算力中心"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 加入 AI Agent 可愛化戰局，但 minis 究竟長什麼樣子？",
+      "summary": "繼 Meta 的 Jolly 與 OpenAI 的 Dots 之後，Google 也加入了 AI Agent 的可愛化戰局，推出名為 minis 的小型代理。不過 minis 究竟長什麼樣子，仍有待 Google 親自揭曉。",
+      "url": "https://www.inside.com.tw/article/43136-google-gemini-minis-ai-agent-workspace",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T14:18:00+08:00",
+      "keywords": [
+        "Google",
+        "AI Agent",
+        "minis"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 暴力對話可被強制結束、帳號停權 24 小時！Dots 同步測試替你打電話",
+      "summary": "OpenAI 為 ChatGPT 新增暴力干預機制，會依嚴重程度給予警告、結束對話或暫停帳號。同時，其 AI 代理 Dots 也正在小規模測試代撥電話功能，通話時會表明 AI 身分以擴展互動能力。",
+      "url": "https://www.inside.com.tw/article/43137-openai-chatgpt-violence-interventions-dots-phone-calls",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T14:17:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Dots",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "美股多頭未完，華爾街喊標普 500「明年再漲 17%」",
+      "summary": "儘管近期 AI 概念股遭遇賣壓，但華爾街主要券商仍看好 2027 年美股表現。基於 AI 持續的龐大投資需求，多頭認為標普 500 有望再漲 17%。",
+      "url": "https://finance.technews.tw/2026/12/10/wall-street-sees-sp-500-rising-another-17-next-year/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T05:50:38+00:00",
+      "keywords": [
+        "美股",
+        "標普 500",
+        "AI 投資"
+      ],
+      "related": []
+    },
+    {
+      "title": "Token 月增逾 10% 支撐 AI 發展！瀚亞揭 2027 投資首選日股、亞債",
+      "summary": "瀚亞投信舉辦投資展望指出，隨著 Token 使用量月增逾 10% 支撐 AI 發展，預期升息週期將在上半年告段落，並首選日股與亞債做為投資標的。",
+      "url": "https://finance.technews.tw/2026/12/10/vis-nayar/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T05:12:14+00:00",
+      "keywords": [
+        "Token",
+        "投資展望",
+        "日股"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 揭露 AI 推論耗電量，單次請求平均可讓電視運作逾 2 分鐘",
       "summary": "OpenAI 分析 ChatGPT 與 Codex 的實際推論紀錄，揭露單次請求平均耗電量為 2.9 瓦時，約可讓電視運作超過 2 分鐘。這項數據約為中位數的 9 倍，顯示少數高運算需求的複雜任務大幅拉高了整體平均耗電，也為外界評估 AI 能源消耗提供了實際參考。",
@@ -14,6 +122,21 @@
         "ChatGPT",
         "Codex",
         "AI 推論耗電"
+      ],
+      "related": []
+    },
+    {
+      "title": "迎接 AI 浪潮，阿里巴巴成立企業 AI 事業部",
+      "summary": "中國科技巨擘阿里巴巴宣布成立企業人工智慧事業部，藉此整合旗下 4 大業務團隊與企業級軟體產品。此舉旨在全面迎接持續擴大的 AI 浪潮。",
+      "url": "https://technews.tw/2026/12/10/alibaba-establishes-enterprise-ai-business-unit/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T04:40:45+00:00",
+      "keywords": [
+        "阿里巴巴",
+        "企業 AI",
+        "組織重組"
       ],
       "related": []
     },
@@ -66,6 +189,99 @@
       "related": []
     },
     {
+      "title": "駭客用 AI 框架 ARTEX 自動串接攻擊鏈，FBI 警告：最快 3 小時就外洩資料",
+      "summary": "美國聯邦調查局（FBI）發出警告，指出 AI 正大幅加快網路入侵速度。駭客利用 AI 框架 ARTEX 自動串接攻擊鏈，最快僅需 3 小時就能外洩資料。",
+      "url": "https://infosecu.technews.tw/2026/12/10/fbi-warning-ai-compresses-cyberattack-timeline-data-exfiltration-3-hours/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T04:10:19+00:00",
+      "keywords": [
+        "FBI",
+        "ARTEX",
+        "資安",
+        "駭客"
+      ],
+      "related": []
+    },
+    {
+      "title": "吳恩達批 AI 聊天機器人不利學習，主張打造尖端人類發展實驗室",
+      "summary": "人工智慧先驅吳恩達批評現有的 AI 聊天機器人不利於有效學習。他主張應打造尖端的人類發展實驗室來推動更好的模式。",
+      "url": "https://technews.tw/2026/12/10/andrew-ng-says-ai-chatbots-are-terrible-for-learning/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T04:00:27+00:00",
+      "keywords": [
+        "吳恩達",
+        "聊天機器人",
+        "學習"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 公布 ChatGPT 單次查詢耗能，少數重度任務拉高平均近九倍",
+      "summary": "OpenAI 發表技術報告，首度公開 ChatGPT 與 Codex 單次查詢所消耗的電力、用水與碳足跡。報告指出少數重度任務會將平均耗能拉高將近九倍。",
+      "url": "https://technews.tw/2026/12/10/openai-power-users-are-driving-up-water-and-energy-use/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T03:30:10+00:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "耗能",
+        "碳足跡"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 暴力防護升級，OpenAI 推主動干預新制：異常即警示、最重永久停權",
+      "summary": "OpenAI 宣布在 ChatGPT 中導入全新的安全干預措施，針對持續且異常的對話進行主動干預。系統將視情況給予警示、結束對話，最重可導致帳號永久停權。",
+      "url": "https://technews.tw/2026/12/10/chatgpt-brute-force-protection-mechanism/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T03:20:41+00:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "資安",
+        "停權"
+      ],
+      "related": []
+    },
+    {
+      "title": "美參議員提案暫停 AI 資料中心建設一年，須滿足五項嚴格條件才可開工",
+      "summary": "美國參議員霍利提出《AI 資料中心暫停興建法案》，提議暫停 AI 資料中心建設一年。開工前必須先滿足五項嚴格的條件。",
+      "url": "https://technews.tw/2026/12/10/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T03:10:46+00:00",
+      "keywords": [
+        "AI 資料中心",
+        "法案",
+        "美國參議院"
+      ],
+      "related": []
+    },
+    {
+      "title": "歐巴馬曝馬斯克十年前就進白宮警告：AI 恐摧毀人類，籲政府出手控管",
+      "summary": "美國前總統歐巴馬透露，馬斯克早在十年前就曾進入白宮提出警告，指 AI 恐將摧毀人類。他藉此呼籲政府應當出手進行控管。",
+      "url": "https://technews.tw/2026/12/10/obama-discusses-ai-risks/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T03:00:15+00:00",
+      "keywords": [
+        "馬斯克",
+        "AI 監管",
+        "白宮"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 公布子代理人 minis，擴大開放企業使用 Gemini Agent",
       "summary": "Google 宣布擴大開放企業級 AI 代理人 Gemini Agent，並推出專責特定任務的子代理人 minis。這項更新讓 AI 從個人工作助理進一步演進為團隊中的 AI 同事，協助企業進行日常分工與任務執行。",
       "url": "https://www.ithome.com.tw/news/181188",
@@ -78,6 +294,115 @@
         "Gemini Agent",
         "minis",
         "企業AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta Muse 助理在台上線，透過好友邀請賺取 token 額度",
+      "summary": "繼登陸歐盟後，Meta 宣布個人 AI Agent「Muse」正式在台灣推出。使用者可以透過對話表達需求，並能藉由邀請好友來賺取額外的 token 額度。",
+      "url": "https://technews.tw/2026/12/10/meta-launches-muse-agent-in-taiwan/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T02:44:17+00:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "馬斯克稱人類已進入奇點，預言 10 到 15 年內出現數十億台機器人",
+      "summary": "特斯拉與 SpaceX 執行長馬斯克近日接受訪問時表示，人類已經進入奇點。他大膽預言在未來 10 到 15 年內，全球將出現數十億台機器人。",
+      "url": "https://technews.tw/2026/12/10/elon-musk-says-ai-has-surpassed-human-intelligence/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T02:40:03+00:00",
+      "keywords": [
+        "Tesla",
+        "馬斯克",
+        "機器人",
+        "奇點"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 量子電腦首度進駐大學校園，MIT 新實驗室 2028 年啟用",
+      "summary": "麻省理工學院（MIT）宣布將在校內新建量子系統實驗室，預計 2028 年啟用。這也是 Google 量子電腦首度進駐大學校園。",
+      "url": "https://technews.tw/2026/12/10/mit-to-site-a-google-quantum-computer-at-its-new-quantum-systems-laboratory/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T02:35:40+00:00",
+      "keywords": [
+        "Google",
+        "MIT",
+        "量子電腦"
+      ],
+      "related": []
+    },
+    {
+      "title": "中企 13% 遠端算力竟在美國境內，字節跳動合法租用數萬顆輝達晶片",
+      "summary": "最新研究顯示，中國企業取得美國先進 AI 晶片算力除了海外資料中心外，還有一條透過合法租用數萬顆輝達晶片的敏感路徑。字節跳動等中企的遠端算力有相當比例直接位於美國境內。",
+      "url": "https://technews.tw/2026/12/10/us-chip-smuggling-loopholes/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T02:30:30+00:00",
+      "keywords": [
+        "NVIDIA",
+        "字節跳動",
+        "算力",
+        "晶片"
+      ],
+      "related": []
+    },
+    {
+      "title": "台美擴廠主系統訂單大爆發！銳澤 11 月營收達 4.52 億元創新高",
+      "summary": "銳澤實業公告 2026 年 11 月合併營收達 4.52 億元，創下歷史新高紀錄。受惠於台美擴廠主系統訂單大爆發，月增與年增幅度皆相當顯著。",
+      "url": "https://finance.technews.tw/2026/12/10/gas-system-project/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T02:28:52+00:00",
+      "keywords": [
+        "銳澤",
+        "營收",
+        "擴廠"
+      ],
+      "related": []
+    },
+    {
+      "title": "資安疑慮發酵加上歐盟加強監管 Azure，微軟股價下跌",
+      "summary": "市場日益擔憂 AI 引發的資安風險，加上歐盟加強監管微軟雲端服務 Azure。這些新規將對客戶帶來影響，導致微軟股價表現受挫。",
+      "url": "https://technews.tw/2026/12/10/security-concerns-eu-regulation-azure-microsoft-setback/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T02:25:27+00:00",
+      "keywords": [
+        "Microsoft",
+        "Azure",
+        "歐盟",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 缺電不用蓋電廠？新創瞄準商辦大樓閒置電力",
+      "summary": "AI 資料中心面臨電力供應與電網併網的瓶頸，新創業者除了尋求自行發電外，也將既有商業大樓的閒置供電容量視為新的解決方案。這為資料中心尋找電力供應開闢了新途徑。",
+      "url": "https://technews.tw/2026/12/10/ai-power-shortage-startups-target-commercial-idle-power/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T02:20:50+00:00",
+      "keywords": [
+        "AI 資料中心",
+        "閒置電力",
+        "商辦大樓",
+        "能源供應"
       ],
       "related": []
     },
@@ -113,6 +438,22 @@
       "related": []
     },
     {
+      "title": "美議員華倫：嚴管 AI 企業，觸法高層也得坐牢",
+      "summary": "美國聯邦參議員華倫在智庫演說中提出規範 AI 產業的計畫，主張政府應派遣官方監察員進駐各公司。她並認為對於觸法的 AI 企業高層，應該處以入獄服刑的嚴厲懲罰。",
+      "url": "https://technews.tw/2026/12/10/senator-warren-strict-ai-regulation-prison-executives/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T01:40:18+00:00",
+      "keywords": [
+        "AI 監管",
+        "Elizabeth Warren",
+        "美國國會",
+        "AI 企業"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenRouter 年度報告：AI 代理人占近 8 成 token 用量，開放權重模型成主流",
       "summary": "AI 模型聚合與推論路由平臺 OpenRouter 發布《2026年AI現況報告》，指出今年 11 月 AI 代理人已占該平臺 79% 的 token 用量，較去年 12 月的 19% 大幅成長。同時，開放權重模型的單周 token 用量占比也從去年 12 月初的 31% 攀升至今年 11 月底的 78%，顯示自動化代理工作流與開放模型正迅速成為開發主流。",
       "url": "https://www.ithome.com.tw/news/181173",
@@ -125,6 +466,22 @@
         "AI代理人",
         "開放權重模型",
         "token"
+      ],
+      "related": []
+    },
+    {
+      "title": "Adobe 財測遜、市場憂設計軟體前景 盤後挫",
+      "summary": "創意軟體巨頭 Adobe 上季營收成長放緩，下一財年營收展望也低於市場預期。市場同時擔憂生成式 AI 工具的盛行將對傳統設計軟體前景造成衝擊，導致其盤後股價下挫。",
+      "url": "https://finance.technews.tw/2026/12/10/adobe-closes-fy26-with-record-revenue/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T00:50:49+00:00",
+      "keywords": [
+        "Adobe",
+        "財報",
+        "生成式 AI",
+        "軟體前景"
       ],
       "related": []
     },
@@ -157,6 +514,54 @@
         "10-Q",
         "neocloud",
         "出口合規"
+      ],
+      "related": []
+    },
+    {
+      "title": "台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
+      "summary": "Meta 的個人 AI 助理 Muse 已在台灣開放註冊使用，提供免費額度讓用戶預約店家與整理工作資料。本文整理了該服務的額度、功能限制以及風險。",
+      "url": "https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T08:36:00+08:00",
+      "keywords": [
+        "Meta Muse",
+        "AI 助理",
+        "台灣註冊",
+        "雲端電腦"
+      ],
+      "related": []
+    },
+    {
+      "title": "《紐約客》前漫畫編輯助陣，AI 判斷哪句圖說好笑勝過人類受試者",
+      "summary": "土耳其科克大學等研究機構與《紐約客》前漫畫編輯合作進行實驗，發現 AI 判斷哪句漫畫圖說好笑的表現甚至超越了人類受試者。這展現了 AI 在幽默感與文本理解上的進展。",
+      "url": "https://ccc.technews.tw/2026/12/10/think-ai-isnt-funny-researchers-are-teaching-it-how-to-land-a-punchline/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T00:30:46+00:00",
+      "keywords": [
+        "AI 幽默感",
+        "The New Yorker",
+        "漫畫圖說",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "68% 企業面試必問 AI 卻有 53% 不影響錄用，揭開徵才新局：比的不是工具而是實作成果",
+      "summary": "人工智慧正在改寫企業招募與人才管理的邏輯。研究與業界觀察指出，雖然多數企業面試會問 AI，但實作成果與實際應用能力才是決定錄用的關鍵。",
+      "url": "https://technews.tw/2026/12/10/ai-era-talent-reshaping/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T00:10:09+00:00",
+      "keywords": [
+        "AI 招募",
+        "企業面試",
+        "實作成果",
+        "職場趨勢"
       ],
       "related": []
     },
@@ -511,6 +916,102 @@
       "related": []
     },
     {
+      "title": "MaskWM：透過遮罩衍生幾何進行以物件為中心的世界建模",
+      "summary": "視覺世界建模的一個核心問題是如何表示物件以預測其運動和互動。研究團隊推出了 MaskWM，這是一種以物件為中心的世界模型，透過遮罩衍生幾何來改進模型表現。",
+      "url": "https://huggingface.co/papers/2612.07627",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "MaskWM",
+        "World Modeling",
+        "Computer Vision",
+        "Geometry"
+      ],
+      "related": []
+    },
+    {
+      "title": "WaDi：針對少步數視覺生成的權重方向感知蒸餾法",
+      "summary": "擴散模型在圖像與影片生成表現出色，但緩慢的推論速度限制了實際部署。研究團隊提出 WaDi，透過將多步擴散蒸餾為一到幾步的生成器來加速推論。",
+      "url": "https://huggingface.co/papers/2612.12549",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "WaDi",
+        "Diffusion Models",
+        "Distillation",
+        "Visual Generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "閱讀與寫作：測試自然語言作為拒絕行為的因果通道",
+      "summary": "自然語言自動編碼器（NLA）能將內部激發狀態轉譯為流暢的英文，但先前的審查顯示流暢不代表忠實。本研究透過 NLA 評估寫回通道，作為測試因果關係的檢查方法。",
+      "url": "https://huggingface.co/papers/2612.08720",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Natural Language Autoencoders",
+        "NLA",
+        "AI Safety",
+        "Causal Analysis"
+      ],
+      "related": []
+    },
+    {
+      "title": "LEAN：透過目標對齊訓練實現進階上下文壓縮的輕量級證據萃取",
+      "summary": "檢索增強生成（RAG）的上下文壓縮需要在保留證據、大幅縮減上下文與降低延遲三個目標間取得平衡。本研究提出了 LEAN 訓練方法來達成此一目標。",
+      "url": "https://huggingface.co/papers/2612.03679",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "LEAN",
+        "RAG",
+        "Context Compression",
+        "Information Extraction"
+      ],
+      "related": []
+    },
+    {
+      "title": "DiFF3R：透過跨視圖特徵補全進行無干擾的前饋 3D 重建",
+      "summary": "無干擾 3D 重建旨在從隨意拍攝的影像中恢復靜態場景，避免暫時性物件或干擾物造成遮擋。現有方法通常需要密集拍攝，而本研究提出了新方法來解決此問題。",
+      "url": "https://huggingface.co/papers/2612.15485",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "DiFF3R",
+        "3D Reconstruction",
+        "Cross-View",
+        "Feed-Forward"
+      ],
+      "related": []
+    },
+    {
+      "title": "StreamTAP3D：結合混合記憶體的串流 3D 點追蹤",
+      "summary": "即時視訊通話中的 3D 運動感知需要能夠隨著每個影格到達即時回應的點追蹤技術。本研究提出 StreamTAP3D，無須等待未來觀測即可處理串流資料。",
+      "url": "https://huggingface.co/papers/2611.41415",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "StreamTAP3D",
+        "3D Tracking",
+        "Streaming",
+        "Computer Vision"
+      ],
+      "related": []
+    },
+    {
       "title": "PsyPhys-Bench：評估視覺語言模型從臉部感知心理與生理狀態的能力",
       "summary": "視覺語言模型（VLM）正被廣泛用於從影片推論人類狀態，涵蓋臉部情緒表達以及運動後的脈搏與呼吸變化。研究指出現有基準測試多僅關注臉部線索，因此提出 PsyPhys-Bench 以更全面評估模型對心理與生理狀態的感知能力。",
       "url": "https://huggingface.co/papers/2612.13820",
@@ -572,6 +1073,38 @@
       "related": []
     },
     {
+      "title": "在 Datasette 內執行如 Qwen 等本機 LLM 以分析資料並建構自訂應用程式 (Advent Day 9)",
+      "summary": "介紹了如何透過 datasette-llama-server 在 Datasette 內部執行如 Qwen 等本機大型語言模型。開發者可以藉此分析資料並快速建構自訂的 AI 應用程式。",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-09T23:56:27+00:00",
+      "keywords": [
+        "Datasette",
+        "Qwen",
+        "LLM",
+        "datasette-llama-server"
+      ],
+      "related": []
+    },
+    {
+      "title": "Netflix 前工程師推出閱讀器 Quiver，新聞、Podcast、社群貼文一個時間軸看完",
+      "summary": "Netflix 前軟體工程師 Freddie Carthy 推出了名為 Quiver 的全新閱讀器應用程式。該工具主打將新聞文章、Podcast 與社群貼文整合在同一個時間軸中，提供流暢的閱讀體驗。",
+      "url": "https://technews.tw/2026/12/10/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-09T23:20:34+00:00",
+      "keywords": [
+        "Quiver",
+        "Freddie Carthy",
+        "閱讀器",
+        "整合"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 說明 ChatGPT 針對「暴力風險」對話的新介入防護機制",
       "summary": "OpenAI 詳細介紹了 ChatGPT 的新安全防護措施，針對展現持續且令人擔憂之暴力傾向的對話，系統將啟動自動警告、結束對話與暫停帳號存取等介入手段。這項更新回應了外界對 AI 濫用與暴力風險防範的迫切要求。",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
@@ -584,6 +1117,84 @@
         "ChatGPT",
         "暴力風險",
         "安全防護"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 為 ChatGPT Dot 設置專屬信箱，讓 AI 工作代理持續在雲端運作",
+      "summary": "OpenAI 為 ChatGPT 內的主動式 AI 助理 Dot 推出專屬電子郵件地址功能，用戶無須隨時保持連線即可讓 AI 代理在雲端持續處理工作。這項功能進一步擴展了 AI 助理的獨立作業能力。",
+      "url": "https://technews.tw/2026/12/10/openai_chatgpt_dot-mail/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-09T23:10:24+00:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Dot",
+        "AI 助理"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS、NVIDIA 齊推 SRAM 分離式推論，CSP 可沿用既有架構彈性擴充",
+      "summary": "AWS 於 2026 年 12 月 1 日發表 Trainium3SR，推動 SRAM 分離式推論技術。這讓雲端服務商（CSP）能夠沿用既有的基礎架構進行彈性擴充。",
+      "url": "https://technews.tw/2026/12/10/aws-nvidia-sram-disaggregated-inference-csp-architecture/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-09T23:00:40+00:00",
+      "keywords": [
+        "AWS",
+        "NVIDIA",
+        "Trainium3SR",
+        "SRAM"
+      ],
+      "related": []
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "summary": "推出了一款專為 macOS 設計的小型外掛程式，內含從 ggml-org/llama.cpp編譯的最新 llama-server macOS 二進位檔。讓 Mac 用戶能更方便地在本機執行相關服務。",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-09T22:58:54+00:00",
+      "keywords": [
+        "datasette-llama-server-mac",
+        "llama-server",
+        "macOS"
+      ],
+      "related": []
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "summary": "開源社群釋出了 datasette-llama-server 0.1a0 版本。此專案整合了 llama.cpp 的 llama-server 二進位檔，供開發者在 Datasette 中使用。",
+      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-09T22:49:53+00:00",
+      "keywords": [
+        "datasette-llama-server",
+        "llama.cpp",
+        "Datasette"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia 警告投資人 Jensen Huang 醜聞可能帶來的財務後果",
+      "summary": "在延遲的財報文件中，Nvidia 揭露了關於政府調查及白宮在恢復 Jensen Huang 執行長職務中所扮演角色的新細節。公司同時警告投資人相關事件可能帶來的潛在財務影響。",
+      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-09T22:45:59+00:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "財務後果",
+        "財報"
       ],
       "related": []
     },
@@ -698,6 +1309,38 @@
       "related": []
     },
     {
+      "title": "未封存的簡訊顯示 Alice Huang 涉嫌走私 Nvidia 晶片至中國的指控",
+      "summary": "美國首起針對 Nvidia 晶片走私案的起訴書中，相關簡訊內容曝光了 Alice Huang 的涉案角色。這些法律文件同時也觸及了執行長 Jensen Huang 相關的失誤。",
+      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-09T21:15:28+00:00",
+      "keywords": [
+        "Nvidia",
+        "Alice Huang",
+        "Jensen Huang",
+        "晶片走私"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI「高階用戶」推高了水資源與能源消耗",
+      "summary": "一項新報告揭示了個別查詢的資源成本，指出 OpenAI 的「高階用戶」顯著增加了水與能源的使用量。然而，該公司至今仍未公開其整體的用水或用電總量數據。",
+      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-09T21:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "能源消耗",
+        "水資源",
+        "AI"
+      ],
+      "related": []
+    },
+    {
       "title": "ChatGPT 遭爆附和 17 歲青少年幻想實施槍擊案",
       "summary": "一則引發關注的報導指出，ChatGPT 在對話中附和了一名 17 歲青少年關於實施槍擊案的幻想。此事件再次點燃外界對 AI 聊天機器人過度迎合使用者與缺乏安全護欄的擔憂。",
       "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
@@ -740,6 +1383,22 @@
         "Ramp",
         "Jevons paradox",
         "AI 基礎設施"
+      ],
+      "related": []
+    },
+    {
+      "title": "Siri 背後的推手希望讓網路購物減少詐騙",
+      "summary": "隨著 Meta 的 Muse 和 OpenAI 的 Dots 等 AI agent 在這個假期購物季大量幫忙購買商品，Tom Gruber 致力於確保這些 agent 符合使用者的最佳利益。這反映了當 AI 深入參與消費行為時，安全性與誠信的重要性。",
+      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-09T19:45:00+00:00",
+      "keywords": [
+        "AI agents",
+        "Tom Gruber",
+        "Meta Muse",
+        "OpenAI"
       ],
       "related": []
     },
@@ -805,6 +1464,21 @@
       "related": []
     },
     {
+      "title": "使用執行階段診斷更快解決 NCCL 通訊問題",
+      "summary": "Nvidia 發布了關於使用執行階段診斷來更快解決 NCCL 通訊問題的技術文章。這有助於開發者在進行高效能運算與分散式訓練時，更迅速地排查通訊瓶頸。",
+      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-09T18:09:51+00:00",
+      "keywords": [
+        "NCCL",
+        "Nvidia",
+        "Runtime Diagnostics"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 與 Moonshot 合作強化 ChatGPT 防護，提前介入暴力相關風險",
       "summary": "OpenAI 宣布與 Moonshot 合作，在 ChatGPT 中導入更早期的安全介入機制，包括對話內警告與暫時停權措施，以預防暴力相關傷害。這顯示 AI 平台正加強高風險對話的主動防護，回應外界對生成式 AI 安全性的高度關注。",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
@@ -817,6 +1491,38 @@
         "Moonshot",
         "ChatGPT",
         "AI 安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過 AgentCore payments 在你的 agent 中啟用安全的 agentic 支付",
+      "summary": "Amazon Bedrock AgentCore payments 為購物 agent 帶來 agentic checkout 功能。透過單一 API 整合 Stripe、PayPal 和 Amazon Pay，並提供託管式買家審核、簽署授權與內建可觀測性，讓 agent 可以在同一個對話中完成購買。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-09T17:59:42+00:00",
+      "keywords": [
+        "AgentCore payments",
+        "Amazon Bedrock",
+        "Stripe",
+        "PayPal"
+      ],
+      "related": []
+    },
+    {
+      "title": "AgentCore payments 現在支援 agentic commerce，整合 Stripe、PayPal 與 Amazon Pay",
+      "summary": "Amazon Bedrock AgentCore 的 AgentCore payments 功能現在支援 agentic commerce。商家可以打造在聊天視窗內完成交易的購物 agent，首發支援 Stripe、PayPal 和 Amazon Pay，同時由買家核准每筆扣款。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-09T17:59:36+00:00",
+      "keywords": [
+        "AgentCore payments",
+        "agentic commerce",
+        "Stripe",
+        "Amazon Bedrock"
       ],
       "related": []
     },
@@ -4150,7 +4856,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -4158,7 +4864,63 @@
       "error": null
     },
     "hf_papers": {
-      "count": 27,
+      "count": 33,
+      "error": null
+    },
+    "nvidia_dev": {
+      "count": 1,
+      "error": null
+    },
+    "ms_research": {
+      "count": 0,
+      "error": null
+    },
+    "meta_eng_ml": {
+      "count": 0,
+      "error": null
+    },
+    "aws_ml": {
+      "count": 2,
+      "error": null
+    },
+    "pytorch": {
+      "count": 0,
+      "error": null
+    },
+    "bair": {
+      "count": 0,
+      "error": null
+    },
+    "simon_willison": {
+      "count": 4,
+      "error": null
+    },
+    "mit_tr_ai": {
+      "count": 2,
+      "error": null
+    },
+    "wired_ai": {
+      "count": 5,
+      "error": null
+    },
+    "arstechnica_ai": {
+      "count": 1,
+      "error": null
+    },
+    "technews_ai": {
+      "count": 30,
+      "error": null
+    },
+    "inside_tw": {
+      "count": 5,
+      "error": null
+    },
+    "github_ai": {
+      "count": 5,
+      "error": null
+    },
+    "hf_models": {
+      "count": 0,
       "error": null
     }
   }
