@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-10T20:58:56.648772+08:00",
+  "updated_at": "2026-12-10T21:07:00.986941+08:00",
   "entries": [
+    {
+      "title": "Palantir 前員工新創 Conduct 估值達 13.5 億美元，專注填補 AI 程式碼工具的不足",
+      "summary": "前 Palantir 員工創立的新創公司 Conduct 在不到六個月內估值飆升 4.5 倍，達到 13.5 億美元。該公司主要透過 AI 技術協助企業進行軟體現代化改造，獲得投資人高度青睞。這顯示市場正積極看好能解決現有 AI 程式碼工具盲點的企業級解決方案。",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-10T13:00:00+00:00",
+      "keywords": [
+        "Palantir",
+        "Conduct",
+        "AI coding tools"
+      ],
+      "related": []
+    },
     {
       "title": "ChatGPT 網頁版服務異常波及多項功能，OpenAI 已修復但未公布原因",
       "summary": "ChatGPT 網頁版下午發生歷史對話無法載入等服務異常，並波及多項延伸功能。OpenAI 隨後宣佈問題已解決，但尚未對外公布具體的故障原因。",
@@ -5422,7 +5437,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "theverge_ai": {
@@ -5474,7 +5489,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "arstechnica_ai": {
