@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-11T03:01:22.629025+08:00",
+  "updated_at": "2026-12-11T03:31:49.736725+08:00",
   "entries": [
+    {
+      "title": "Nemotron 模型背後的開放資料",
+      "summary": "本文公開了 Nemotron 系列模型背後所使用的開放資料集。這有助於促進開源 AI 社群的透明度與進一步研究。",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-10T19:15:09+00:00",
+      "keywords": [
+        "Nemotron",
+        "open data"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 Amazon Bedrock AgentCore 中透過連續洞察追蹤 Agent 失敗",
+      "summary": "Amazon Bedrock AgentCore 推出了全新的連續洞察功能，能持續追蹤並分組 Agent 的重複失敗情況。這有助於開發者識別重複出現的問題，並判斷是否為提示詞或工具出狀況。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-10T19:11:01+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "agent failures"
+      ],
+      "related": []
+    },
     {
       "title": "Amazon SageMaker AI 宣布整合 AWS Glue Data Catalog 與 AWS Context",
       "summary": "Amazon SageMaker AI 現已整合 AWS Glue Data Catalog 與 AWS Context，讓團隊能結合資料資產來探索、管理與重複使用模型及數據集。這使企業能使用既有的分析目錄、權限與譜系來統一管理機器學習資源。",
@@ -58,6 +87,20 @@
         "Open Models",
         "Customize",
         "AI strategy"
+      ],
+      "related": []
+    },
+    {
+      "title": "就像 Sabine Hossenfelder 一樣，我也曾被金錢收買以告訴你 AI 將會殺死我們",
+      "summary": "作者揭露自身曾面臨金錢利誘，要求向大眾傳播 AI 將毀滅人類的恐慌論述。這反映出當前關於 AI 災難論的輿論背後可能存在的商業或宣傳動機。",
+      "url": "https://www.youtube.com/watch?v=claxN4oxDuY",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-10T18:03:56+00:00",
+      "keywords": [
+        "Sabine Hossenfelder",
+        "AI safety"
       ],
       "related": []
     },
@@ -2009,6 +2052,21 @@
         "world models",
         "Behavioral Hijacking",
         "video-generative"
+      ],
+      "related": []
+    },
+    {
+      "title": "Palimpsest：透過自我進化 Agent 實現空間信念提升",
+      "summary": "影片中的空間推理需要整合跨時間與視角的局部觀測，而初始世界中的遺漏物件與錯誤標籤會影響對同一場景的多個答案。本研究介紹了 Palimpsest，這是一個能夠建立可執行空間世界的 Agent。",
+      "url": "https://huggingface.co/papers/2611.40627",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Palimpsest",
+        "agent",
+        "spatial reasoning"
       ],
       "related": []
     },
@@ -6261,7 +6319,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "mistral": {
@@ -6281,11 +6339,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 64,
+      "count": 65,
       "error": null
     },
     "nvidia_dev": {
@@ -6301,7 +6359,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "pytorch": {
