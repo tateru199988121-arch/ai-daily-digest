@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-10T18:26:46.082414+08:00",
+  "updated_at": "2026-12-10T19:23:28.104250+08:00",
   "entries": [
+    {
+      "title": "ChatGPT 網頁版服務異常波及多項功能，OpenAI 已修復但未公布原因",
+      "summary": "ChatGPT 網頁版下午發生歷史對話無法載入等服務異常，並波及多項延伸功能。OpenAI 隨後宣佈問題已解決，但尚未對外公布具體的故障原因。",
+      "url": "https://www.ithome.com.tw/news/181213",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-10T19:15:00+08:00",
+      "keywords": [
+        "ChatGPT",
+        "OpenAI",
+        "當機"
+      ],
+      "related": []
+    },
+    {
+      "title": "衛福部揭醫療資安韌性轉型 4 大布局，目標醫院遭駭停機 4 週仍能營運",
+      "summary": "衛福部公布醫療資安韌性四大布局，包含設立區域韌性中心與國家級資安日誌資料湖。目標是確保醫院遭遇駭客攻擊導致系統停擺四週時，依然能夠維持基本營運。",
+      "url": "https://www.ithome.com.tw/news/181212",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-10T19:11:00+08:00",
+      "keywords": [
+        "衛福部",
+        "醫療資安",
+        "資安韌性"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國央行攜手金融機構 CEO 推動四大韌性工作，AI 資安威脅成重點",
+      "summary": "英國系統性韌性委員會將金融體系合作提升至 CEO 層級，共同推動四大韌性工作。其中明確將 AI 資安威脅與密碼敏捷性列為核心防範重點。",
+      "url": "https://www.ithome.com.tw/news/181211",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-10T19:02:00+08:00",
+      "keywords": [
+        "資安",
+        "AI 威脅",
+        "英國央行"
+      ],
+      "related": []
+    },
+    {
+      "title": "技鋼啟用旗下首座 AI 算力中心 GAIFA，跨足 GPU 算力租賃市場",
+      "summary": "技鋼首座自有 AI 算力中心 GAIFA 於土城啟用，提供裸機及 GPU 算力租賃，未來並計畫推出 Token 運算服務。該場域同時用於驗證液冷與高密度機櫃等先進基礎建設技術。",
+      "url": "https://www.ithome.com.tw/news/181210",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-10T18:51:00+08:00",
+      "keywords": [
+        "技鋼",
+        "GAIFA",
+        "GPU 租賃"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia 季報稱台灣出貨「有可能」違反出口規定面臨大額罰款",
+      "summary": "Nvidia 補交財報指出，正檢視台灣部分受管制產品出貨是否符合美國規定，可能面臨重大罰款。目前 SEC、司法部與商務部也針對相關事項展開調查。",
+      "url": "https://www.inside.com.tw/article/43135-nvidia-10-q-taiwan-shipments-review-fines-reasonably-possible-material-megaspeed-sec-doj-commerce",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T18:32:00+08:00",
+      "keywords": [
+        "Nvidia",
+        "出口管制",
+        "美國商務部"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
+      "summary": "在短劇與 AI 劇的強烈競爭下，中國影視演員的片酬受到嚴重擠壓。有演員透露日薪已從以往的高點大幅滑落，反映出 AI 對傳統影視產業帶來的結構性衝擊。",
+      "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T10:10:56+00:00",
+      "keywords": [
+        "AI 劇",
+        "影視產業",
+        "短劇"
+      ],
+      "related": []
+    },
     {
       "title": "Nothing 推出內建 AI 錄音功能的生產力耳機盒 Ear (note)",
       "summary": "Nothing 發表首款生產力硬體 Ear (note)，耳機充電盒內建 Super Mic 與錄音鍵。搭配應用程式可產生逐字稿與摘要，美國售價 199 美元起並同步公布訂閱方案。",
@@ -34,6 +124,21 @@
       "related": []
     },
     {
+      "title": "物聯智慧引進印度安防龍頭 Aditya Infotech 為策略股東",
+      "summary": "物聯智慧（TUTK）與印度安防集團 AIL 達成策略結盟，引入其成為策略股東。雙方將整合軟硬體優勢以拓展全球 AIoT 市場，加速雲端服務及 Physical AI 發展。",
+      "url": "https://www.inside.com.tw/article/43143-Aditya%20Infotech",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T18:00:00+08:00",
+      "keywords": [
+        "物聯智慧",
+        "AIoT",
+        "Physical AI"
+      ],
+      "related": []
+    },
+    {
       "title": "當 AI 算力走向邊緣端，機器人為什麼仍需要雲端？AWS 解讀 Physical AI 商機",
       "summary": "隨著 AI 從數位世界走向物理世界，即時運算需求轉移至邊緣端，但機器人的模型開發、模擬測試與持續學習仍依賴雲端。這為雲端服務業者創造了新的成長動能。",
       "url": "https://www.inside.com.tw/article/43141-aws-reinvent-2026-physical-ai-cloud-edge-computing",
@@ -62,6 +167,66 @@
         "multilingual",
         "QVAC",
         "audio"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國送四隻小鼠上太空，完成全球首次軌道無線腦機介面實驗",
+      "summary": "中國將四隻小鼠送入太空軌道以研究微重力對大腦的影響，其中兩隻成功植入無線腦機介面。這是全球首次在太空中完成的無線腦機介面實驗。",
+      "url": "https://technews.tw/2026/12/10/china-sends-mice-space-wireless-brain-monitoring/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T08:30:42+00:00",
+      "keywords": [
+        "腦機介面",
+        "太空實驗",
+        "BCI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gartner：多功能機器人 2029 年將超越單功能機器人成為智慧機器人市場最大宗",
+      "summary": "研究機構 Gartner 預估智慧機器人市場營收將顯著成長，並指出多功能機器人將在 2029 年超越單功能機器人。這顯示市場對於具備彈性與多工能力的機器人需求正快速增加。",
+      "url": "https://finance.technews.tw/2026/12/10/gartner-robot-future-is-polyfunctional/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T08:20:52+00:00",
+      "keywords": [
+        "Gartner",
+        "機器人",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "普達系統 12/11 以底價 20.9 元競拍，搶攻 AI 無人化與智慧零售商機",
+      "summary": "普達系統為配合上櫃前公開承銷作業，預計進行競價拍賣並規劃於 2026 年掛牌上櫃。該公司積極搶攻 AI 無人化與智慧零售市場的龐大商機。",
+      "url": "https://finance.technews.tw/2026/12/10/panel-pc/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T08:02:13+00:00",
+      "keywords": [
+        "普達系統",
+        "智慧零售",
+        "AIoT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 推出 Claude Explore 頁面讓團隊取用同事打造的 AI 小工具",
+      "summary": "AI 新創 Anthropic 宣佈在 Claude 推出全新「Explore」頁面，讓團隊成員能夠互相取用與分享同事所打造的客製化 AI 小工具。這有助於在企業內部推廣實用的 AI 應用與協作。",
+      "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T08:00:55+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Explore"
       ],
       "related": []
     },
@@ -125,6 +290,21 @@
         "vulnerability",
         "NemesIIS",
         "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
+      "summary": "技嘉集團旗下技鋼科技宣佈位於新北市土城的首座自有算力中心正式啟用，正式跨足 GPU 算力租賃市場。此舉顯示 AI 伺服器業者正加速向下游算力服務市場延伸。",
+      "url": "https://technews.tw/2026/12/10/giga-computing-computing-power-center/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-10T06:31:05+00:00",
+      "keywords": [
+        "技鋼",
+        "GPU",
+        "算力中心"
       ],
       "related": []
     },
@@ -937,6 +1117,51 @@
         "long context",
         "memory",
         "refreshable memory"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用條件式吸引與邊際排斥進行文字轉圖片擴散蒸餾",
+      "summary": "本研究探討如何透過分佈匹配蒸餾（DMD）或漂移模型直接訓練生成器，以達成少步驟的文字轉圖片生成。這些方法能有效縮減生成時間，並改善現有模型在訓練時的各種需求限制。",
+      "url": "https://huggingface.co/papers/2612.14481",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Text-to-Image",
+        "Diffusion Model",
+        "DMD"
+      ],
+      "related": []
+    },
+    {
+      "title": "ProofKV：將完整證據鏈編譯為可重複使用的 KV 記憶體以進行結構化證據問答",
+      "summary": "長上下文模型的 KV 快取清理與提示壓縮通常逐一評分 Token，但多跳問題需要完整的證據鏈才能正確回答。研究顯示 ProofKV 能有效保留關鍵證據，解決複雜問答中的資訊遺失問題。",
+      "url": "https://huggingface.co/papers/2612.14415",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "KV-Cache",
+        "Long-Context",
+        "ProofKV"
+      ],
+      "related": []
+    },
+    {
+      "title": "AuthorityKV：防止 KV 快取壓縮中的權威反轉",
+      "summary": "KV 快取壓縮會保留近期或顯著的提示 Token 並驅逐其餘部分，但提示詞並非平面列表，系統指令必須覆蓋衝突的用戶文字。本文指出壓縮機制中的權威反轉問題並提出改進方案。",
+      "url": "https://huggingface.co/papers/2612.14376",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "KV-Cache",
+        "Prompt Compression",
+        "AuthorityKV"
       ],
       "related": []
     },
@@ -5160,7 +5385,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -5168,7 +5393,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 45,
+      "count": 46,
       "error": null
     },
     "nvidia_dev": {
@@ -5212,11 +5437,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "github_ai": {
