@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-10T15:47:08.596607+08:00",
+  "updated_at": "2026-12-10T18:26:46.082414+08:00",
   "entries": [
+    {
+      "title": "Nothing 推出內建 AI 錄音功能的生產力耳機盒 Ear (note)",
+      "summary": "Nothing 發表首款生產力硬體 Ear (note)，耳機充電盒內建 Super Mic 與錄音鍵。搭配應用程式可產生逐字稿與摘要，美國售價 199 美元起並同步公布訂閱方案。",
+      "url": "https://www.inside.com.tw/article/43134-nothing-ear-note-ai-recording-earbuds-case-super-mic-essential-subscription-199-usd",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T18:03:00+08:00",
+      "keywords": [
+        "Nothing",
+        "Ear (note)",
+        "AI recorder",
+        "hardware"
+      ],
+      "related": []
+    },
+    {
+      "title": "Adobe 財年營收達 266.4 億美元，AI 相關營收突破 4.5 億美元",
+      "summary": "Adobe 公布財報並調整業務分類，讓投資人能清楚看出各項業務的成長速度。其中 AI-first 營收超過 4.5 億美元，且未來訂閱業務將分為三類管理。",
+      "url": "https://www.inside.com.tw/article/43133-adobe-fy26-ai-first-revenue-450-million-fy27-three-subscription-categories-creativity-productivity-cxo",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T18:00:00+08:00",
+      "keywords": [
+        "Adobe",
+        "financials",
+        "AI-first",
+        "revenue"
+      ],
+      "related": []
+    },
+    {
+      "title": "當 AI 算力走向邊緣端，機器人為什麼仍需要雲端？AWS 解讀 Physical AI 商機",
+      "summary": "隨著 AI 從數位世界走向物理世界，即時運算需求轉移至邊緣端，但機器人的模型開發、模擬測試與持續學習仍依賴雲端。這為雲端服務業者創造了新的成長動能。",
+      "url": "https://www.inside.com.tw/article/43141-aws-reinvent-2026-physical-ai-cloud-edge-computing",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-10T17:43:00+08:00",
+      "keywords": [
+        "AWS",
+        "Physical AI",
+        "edge computing",
+        "robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "QVAC TranscribePsy2：從手機到 GPU 的更高準確度多語言語音辨識",
+      "summary": "Hugging Face 上架了 QVAC TranscribePsy2 相關項目，提供從手機端到 GPU 端皆能運作的更高準確度多語言語音辨識能力。",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "keywords": [
+        "speech recognition",
+        "multilingual",
+        "QVAC",
+        "audio"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 新創利用機器人打破中國在製造業的壟斷地位",
+      "summary": "以開發影像生成 AI 模型聞名的 Black Forest Labs，正計畫將其技術應用於驅動機器人。此舉旨在協助歐洲重振其過往的工業輝煌與製造業實力。",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "keywords": [
+        "Black Forest Labs",
+        "robotics",
+        "manufacturing",
+        "AI startup"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "GitHub 上出現熱門的 TypeScript AI 專案 openclaw/openclaw，號稱能在任何作業系統與平台上真正執行任務。",
@@ -29,6 +109,22 @@
         "Anthropic",
         "Claude",
         "AI Alignment"
+      ],
+      "related": []
+    },
+    {
+      "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server用戶須注意",
+      "summary": "資安公司揭露重大漏洞NemesIIS，攻擊者傳送單一特製HTTP請求即可在未經身分驗證下於IIS伺服器執行任意程式碼。影響範圍涵蓋多個版本的Windows Server。",
+      "url": "https://www.ithome.com.tw/news/181205",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-10T15:12:00+08:00",
+      "keywords": [
+        "IIS",
+        "vulnerability",
+        "NemesIIS",
+        "cybersecurity"
       ],
       "related": []
     },
@@ -470,6 +566,22 @@
       "related": []
     },
     {
+      "title": "Qwen 3.5 4B 與 Qwen 4 35B-A3B 可作為驅動 Datasette Agent 的本地模型",
+      "summary": "Qwen 3.5 4B 與 Qwen 4 35B-A3B 皆可作為本地模型來驅動 Datasette Agent，兩者都能很好地處理 SQL。較大的 35B 模型甚至可以建立自訂的 HTML 加 JS 儀表板。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4bolfv4jk24",
+      "category": "應用",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-10T01:02:55.638000+00:00",
+      "keywords": [
+        "Qwen",
+        "Datasette Agent",
+        "local models",
+        "SQL"
+      ],
+      "related": []
+    },
+    {
       "title": "Adobe 財測遜、市場憂設計軟體前景 盤後挫",
       "summary": "創意軟體巨頭 Adobe 上季營收成長放緩，下一財年營收展望也低於市場預期。市場同時擔憂生成式 AI 工具的盛行將對傳統設計軟體前景造成衝擊，導致其盤後股價下挫。",
       "url": "https://finance.technews.tw/2026/12/10/adobe-closes-fy26-with-record-revenue/",
@@ -765,6 +877,70 @@
       "related": []
     },
     {
+      "title": "Hy-Embodied-Apexio-1.0：用於互動操作的常駐感知具身 X-agent",
+      "summary": "在開放環境中持續運作的自主機器人必須圍繞內外部目標組織行為，決定何時行動、等待或重新規劃。這需要一個平衡認知能力、響應速度和計算成本的不間斷感知動作循環。",
+      "url": "https://huggingface.co/papers/2612.13810",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Embodied AI",
+        "agent",
+        "robotics",
+        "perception"
+      ],
+      "related": []
+    },
+    {
+      "title": "MiniMax Code：利用工程架構提升 Agent 效率",
+      "summary": "Agent 的架構常被視為模型的簡單包裝，但研究顯示在 230 個任務上運行相同的模型時，不同主流編碼架構的每任務 Token 成本差異近三倍。這突顯出節省計算成本的 Agent 架構之重要性。",
+      "url": "https://huggingface.co/papers/2612.13801",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "MiniMax Code",
+        "agent",
+        "token cost",
+        "engineering"
+      ],
+      "related": []
+    },
+    {
+      "title": "MFlashKV：LLM 模型與儲存基礎設施共設計以支援高效能稀疏注意力",
+      "summary": "稀疏注意力使長上下文 LLM 推理變得可行，但多輪 Agent 工作流程在工具調用和推理過程中會累積大量的 KV 歷史紀錄。該研究提出模型與儲存基礎設施共設計方案，以支援高效能的稀疏注意力服務。",
+      "url": "https://huggingface.co/papers/2612.09588",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "sparse attention",
+        "KV cache",
+        "infrastructure"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過適應性大小可刷新記憶進行長上下文訓練",
+      "summary": "Transformer 中的記憶是被動保留的，鍵值對隨著上下文線性增長，主導了訓練和推理的記憶體與延遲。相較之下，人類和大腦記憶只在主動刷新時存活，該研究據此提出了適應性大小的可刷新記憶方法。",
+      "url": "https://huggingface.co/papers/2612.10052",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Transformer",
+        "long context",
+        "memory",
+        "refreshable memory"
+      ],
+      "related": []
+    },
+    {
       "title": "ClickWise：從目標存在到 GUI 定位中的可操作性",
       "summary": "這篇論文探討 GUI 代理人在執行任務時，因單次錯誤點擊就可能導致整個流程失敗，因此除了要知道點擊哪裡，更必須判斷何時不該點擊。研究指出現有定位基準測試對此考量不足，並針對 GUI 定位的可操作性提出新的研究方向。",
       "url": "https://huggingface.co/papers/2612.11116",
@@ -1008,6 +1184,102 @@
         "3D Tracking",
         "Streaming",
         "Computer Vision"
+      ],
+      "related": []
+    },
+    {
+      "title": "3D Gaussian Splatting 的共形不確定性校準",
+      "summary": "從圖像進行 3D 重建是一項根本上具模糊性的任務，且容易受到多種來源的錯誤和不確定性影響。這篇研究提出了共形不確定性校準方法來解決這個問題。",
+      "url": "https://huggingface.co/papers/2612.15426",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "3D Gaussian Splatting",
+        "uncertainty",
+        "calibration",
+        "3D reconstruction"
+      ],
+      "related": []
+    },
+    {
+      "title": "Code2LiveDeck：動態簡報的 Agent 驅動生成",
+      "summary": "現有的簡報生成系統主要關注靜態投影片的外觀，而忽略了現場簡報的動畫和互動性。該研究提出能生成動態視覺效果的 Agent，但產出的是可執行程式而非傳統投影片。",
+      "url": "https://huggingface.co/papers/2612.11425",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Code2LiveDeck",
+        "agent",
+        "presentations",
+        "animations"
+      ],
+      "related": []
+    },
+    {
+      "title": "消除指數：你的模型仍然記得它未學習的內容",
+      "summary": "目前的遺忘基準測試無法區分模型中是被移除還是被隱藏的知識。研究團隊指出重新學習的成本可以分辨兩者，並提出了消除指數來衡量模型忘記的事實。",
+      "url": "https://huggingface.co/papers/2612.05870",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Unlearning",
+        "Erasure Index",
+        "LLM",
+        "model memory"
+      ],
+      "related": []
+    },
+    {
+      "title": "A^2-R1：透過強化學習規避審美審查",
+      "summary": "針對主流審美調整的文字轉圖像模型常會阻止使用者產生未經修飾或抗審美的圖片，形成一種審美審查。研究人員透過強化學習建立了繞過這種限制的方法。",
+      "url": "https://huggingface.co/papers/2612.14375",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Text-to-Image",
+        "reinforcement learning",
+        "censorship",
+        "A^2-R1"
+      ],
+      "related": []
+    },
+    {
+      "title": "空間隱形、時間顯現：針對 GUI Agent 的動態視覺驗證碼",
+      "summary": "多數現有的視覺驗證碼在空間上可解，但隨著多模態大模型與圖形使用者介面 Agent 的進步，這項假設受到了挑戰。研究提出了針對 GUI Agent 的動態視覺驗證碼防禦機制。",
+      "url": "https://huggingface.co/papers/2609.27461",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "CAPTCHA",
+        "GUI agents",
+        "MLLM",
+        "vision"
+      ],
+      "related": []
+    },
+    {
+      "title": "MixLoop：透過模型與系統共設計實現循環語言模型的混合深度服務",
+      "summary": "潛在空間中的循環計算已成為解決複雜和邏輯密集型任務的高效範例。最新架構透過在生成每個權杖之前重複應用相同的 Transformer 層堆疊來實現此範例。",
+      "url": "https://huggingface.co/papers/2612.15467",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "MixLoop",
+        "Transformer",
+        "recurrent computation",
+        "language models"
       ],
       "related": []
     },
@@ -1289,6 +1561,22 @@
         "Nvidia",
         "Jensen Huang",
         "8-K"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 公布實際查詢的能源與水資源消耗新數據",
+      "summary": "OpenAI 發布了關於實際查詢樣本的能源與水資源消耗的新數據。儘管每次查詢的推理次數大幅增加，中位數查詢消耗 0.33 Wh 的表現仍與兩年前的 LLMs 相同，顯示出顯著的效率提升。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
+      "category": "產業",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-09T21:26:37.988000+00:00",
+      "keywords": [
+        "OpenAI",
+        "LLM",
+        "energy",
+        "efficiency"
       ],
       "related": []
     },
@@ -1742,6 +2030,22 @@
         "AI agent",
         "Y Combinator",
         "通訊整合"
+      ],
+      "related": []
+    },
+    {
+      "title": "求職者使用 AI 造成初階人才評估困難",
+      "summary": "多年來關於 AI 如何瓦解人類評估系統的討論有了新進展，這篇論文指出求職者使用 AI 使得評估初級候選人變得更加困難。這導致了更嚴格的面試流程以及減少對早期職業員工的雇用。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4an2wot422g",
+      "category": "產業",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-09T15:03:09.348000+00:00",
+      "keywords": [
+        "AI",
+        "hiring",
+        "interviews",
+        "candidates"
       ],
       "related": []
     },
@@ -4820,7 +5124,7 @@
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "deepmind": {
@@ -4840,7 +5144,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "mistral": {
@@ -4856,7 +5160,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 10,
       "error": null
     },
     "hn": {
@@ -4864,7 +5168,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 33,
+      "count": 45,
       "error": null
     },
     "nvidia_dev": {
@@ -4900,7 +5204,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "arstechnica_ai": {
@@ -4908,11 +5212,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 30,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "github_ai": {
@@ -4921,6 +5225,10 @@
     },
     "hf_models": {
       "count": 0,
+      "error": null
+    },
+    "bluesky": {
+      "count": 3,
       "error": null
     }
   }
