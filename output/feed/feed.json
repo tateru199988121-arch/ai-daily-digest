@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-10T23:31:30.302709+08:00",
+  "updated_at": "2026-12-11T00:30:43.445478+08:00",
   "entries": [
+    {
+      "title": "Muse 現已整合 Adobe、HubSpot 等多個商業平台",
+      "summary": "Muse 宣佈擴大整合範圍，除了原有的 Shopify 和 Slack 等應用外，現在也將連線至 Adobe、HubSpot、Zendesk 等多個主流商業平台。這有助於用戶在日常工作流程中更流暢地串接各種工具。",
+      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "keywords": [
+        "Muse",
+        "HubSpot",
+        "Adobe",
+        "integration"
+      ],
+      "related": []
+    },
+    {
+      "title": "我們與 Farm Bureau 合作以支援美國農民",
+      "summary": "Google 宣佈與 Farm Bureau 展開合作，共同為美國農民提供支援與協助。這項工作展現了科技巨頭將 AI 與數位工具應用於傳統農業領域的實踐。",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-10T16:00:00+00:00",
+      "keywords": [
+        "Google",
+        "Farm Bureau",
+        "agriculture"
+      ],
+      "related": []
+    },
     {
       "title": "Sunflower 的 AI 電郵 App 旨在讓您的收件匣恢復平靜",
       "summary": "Sunflower 獲得 420 萬美元種子資金，透過 AI 技術來個人化收件匣、減少雜亂，並幫助使用者以自己的語氣回覆郵件。這款工具主打能減輕使用者的郵件處理負擔。",
@@ -92,6 +123,21 @@
         "Anthropic",
         "Nvidia",
         "資料中心"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 翻譯工程師為抗議 AI 遞迴自我改進而辭職",
+      "summary": "一名 Google 翻譯工程師因抗議 AI 進行遞迴自我改進（recursive self improvement）而選擇辭職。這反映出業界對於 AI 自我演進技術的倫理與安全擔憂。",
+      "url": "https://whyileftgoogle.ai/",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-10T14:57:43+00:00",
+      "keywords": [
+        "Google",
+        "AI safety",
+        "recursive self improvement"
       ],
       "related": []
     },
@@ -1521,6 +1567,52 @@
       "related": []
     },
     {
+      "title": "Spanner：跨架構與 Tokenizer 的 LLM 權重血緣距離",
+      "summary": "研究提出 Spanner，用來解決開源 LLM 頻繁混血導致血緣難以追蹤的問題。它能突破模型大小或 Tokenizer 的限制，改善現有以權重為基礎的血緣測量方法。",
+      "url": "https://huggingface.co/papers/2611.41556",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Spanner",
+        "lineage distance",
+        "weights-only"
+      ],
+      "related": []
+    },
+    {
+      "title": "電腦操作的動作決策模型",
+      "summary": "論文指出選擇看似合理的動作並不保證能完成電腦操作任務，因此引入了動作決策模型（ADMs）。ADMs 能學習可在測試時擴展及提升行動者效能的動作偏好。",
+      "url": "https://huggingface.co/papers/2612.11711",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Action Decision Models",
+        "computer use",
+        "ADMs"
+      ],
+      "related": []
+    },
+    {
+      "title": "注意地板：時間影片基準測試有多少比例其實不需要影片？",
+      "summary": "研究發現時間影片基準測試往往只是獎勵標註的統計特性（如持續時間與邊界間距），而不是獎勵真正觀看影片的模型。這顯示現有基準測試可能存在漏洞，模型不看畫面也能猜出結果。",
+      "url": "https://huggingface.co/papers/2612.11940",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "video benchmark",
+        "temporal video",
+        "evaluation"
+      ],
+      "related": []
+    },
+    {
       "title": "ClickWise：從目標存在到 GUI 定位中的可操作性",
       "summary": "這篇論文探討 GUI 代理人在執行任務時，因單次錯誤點擊就可能導致整個流程失敗，因此除了要知道點擊哪裡，更必須判斷何時不該點擊。研究指出現有定位基準測試對此考量不足，並針對 GUI 定位的可操作性提出新的研究方向。",
       "url": "https://huggingface.co/papers/2612.11116",
@@ -1860,6 +1952,36 @@
         "Transformer",
         "recurrent computation",
         "language models"
+      ],
+      "related": []
+    },
+    {
+      "title": "Phonon TTS 現已支援 15 種語言",
+      "summary": "Phonon TTS 語音合成模型現在已經擴充支援 15 種不同的語言。這項更新讓開發者能將更多語系整合進語音應用中，提升全球應用的擴展性。",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Phonon TTS",
+        "TTS",
+        "multilingual"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用開放模型加速 Color 的 beta 版本開發",
+      "summary": "Color 透過採用開放模型，加速了其測試版本的開發進程。這展現了開源 AI 模型在實際商業產品迭代中的實用價值與效率。",
+      "url": "https://huggingface.co/blog/color-speech",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Color",
+        "open models",
+        "beta development"
       ],
       "related": []
     },
@@ -5704,7 +5826,7 @@
   ],
   "sources": {
     "openai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -5712,7 +5834,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "microsoft_ai": {
@@ -5724,7 +5846,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 5,
+      "count": 7,
       "error": null
     },
     "mistral": {
@@ -5744,11 +5866,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 55,
+      "count": 58,
       "error": null
     },
     "nvidia_dev": {
@@ -5792,7 +5914,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
