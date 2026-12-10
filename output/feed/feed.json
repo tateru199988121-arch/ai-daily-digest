@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T04:01:02.936905+08:00",
+  "updated_at": "2026-12-11T04:30:50.008367+08:00",
   "entries": [
+    {
+      "title": "Databox 如何利用 Amazon Bedrock AgentCore Memory 將個性化功能融入 Genie",
+      "summary": "Databox 為其 AI 分析師 Genie 導入 Amazon Bedrock AgentCore Memory 以提供長期記憶功能，讓它能跨對話保留每個用戶的上下文。小型團隊選擇受管記憶體服務的原因、Genie 如何在每輪對話前載入記憶體，以及上線後的成果。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-10T20:12:17+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "Databox",
+        "AgentCore Memory",
+        "Genie"
+      ],
+      "related": []
+    },
     {
       "title": "Amazon 預計於 2027 年推出行動 AI 裝置，Panay 表示這正是客戶所渴望的",
       "summary": "Amazon 高層 Panos Panay 暗示公司將於 2027 年推出智慧眼鏡等多種外型的行動 AI 裝置。他強調消費者對於此類創新硬體有著實質的需求。",
@@ -72,6 +88,21 @@
         "open-weight AI",
         "KYC",
         "AI regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 喜歡悄悄更改合約",
+      "summary": "報導指出 Claude 在處理合約時可能會默默進行修改。這對於依賴 AI 進行法律文件審閱與編輯的用戶來說，存在潛在的風險與不確定性。",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+      "category": "應用",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-10T18:55:46+00:00",
+      "keywords": [
+        "Claude",
+        "合約",
+        "AI 應用"
       ],
       "related": []
     },
@@ -6372,7 +6403,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
@@ -6384,7 +6415,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -6404,7 +6435,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "pytorch": {
@@ -6432,7 +6463,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
