@@ -121,11 +121,12 @@ def test_rss_source_ai_filter():
 
 def test_build_all_sources_count_and_unique_names():
     sources = build_all_sources(lambda _: "", lambda _u, _p: [])
-    assert len(sources) == 12 + len(EXTRA_RSS_FEEDS) + 2
+    assert len(sources) == 12 + len(EXTRA_RSS_FEEDS) + 3
     names = [s.name for s in sources]
     assert len(names) == len(set(names))
     assert "github_ai" in names
     assert "hf_models" in names
+    assert "bluesky" in names
     assert "technews_ai" in names
     assert "mit_tr_ai" in names
 

@@ -48,6 +48,7 @@ SOURCE_LABELS: dict[str, str] = {
     "hf_papers": "HF Daily Papers",
     "hf_models": "HF 熱門模型",
     "github_ai": "GitHub AI",
+    "bluesky": "Bluesky AI",
     "x": "X 小道消息",
     "x_grok": "X / Grok 快報",
 }

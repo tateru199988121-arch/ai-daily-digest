@@ -1,5 +1,6 @@
 from collections.abc import Callable
 
+from sources.bluesky import BlueskyAiSource
 from sources.github_ai import GitHubAiSource
 from sources.grok_imap import build_grok_imap_source_from_env
 from sources.hf_models import HfModelsSource
@@ -64,6 +65,7 @@ def build_all_sources(
         )
     sources.append(GitHubAiSource(http_get_json))
     sources.append(HfModelsSource(http_get_json))
+    sources.append(BlueskyAiSource(http_get_json))
     x_source = build_x_source_from_env()
     if x_source is not None:
         sources.append(x_source)

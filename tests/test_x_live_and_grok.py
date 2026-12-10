@@ -166,3 +166,42 @@ def test_multilang_podcast_renders_four_lang_tabs_and_four_rss_feeds(tmp_path):
     ja_root = ET.fromstring((pub_dir / "podcast-ja.xml").read_text(encoding="utf-8"))
     assert ja_root.findtext("./channel/language") == "ja"
     assert ja_root.find("./channel/item/enclosure").attrib["url"] == "https://ai.example.org/audio/2026-12-10-ja.mp3"
+
+
+def test_bluesky_ai_source_parses_and_filters_ai_posts():
+    from sources.bluesky import BlueskyAiSource
+
+    payload = {
+        "feed": [
+            {
+                "post": {
+                    "uri": "at://did:plc:abc/app.bsky.feed.post/3kxyz",
+                    "author": {"handle": "simonwillison.net"},
+                    "record": {
+                        "text": "Testing the new Gemini agent tooling today, super fast!",
+                        "createdAt": "2026-12-10T05:00:00.000Z",
+                    },
+                    "likeCount": 80,
+                    "repostCount": 15,
+                    "replyCount": 4,
+                }
+            },
+            {
+                "post": {
+                    "uri": "at://did:plc:abc/app.bsky.feed.post/3kcat",
+                    "author": {"handle": "simonwillison.net"},
+                    "record": {
+                        "text": "Lovely sunny afternoon walk with my dog.",
+                        "createdAt": "2026-12-10T05:30:00.000Z",
+                    },
+                    "likeCount": 100,
+                }
+            },
+        ]
+    }
+    src = BlueskyAiSource(lambda u, p: payload, handles=("simonwillison.net",))
+    items = src.fetch(datetime(2026, 12, 10, 0, 0, tzinfo=timezone.utc))
+    assert len(items) == 1
+    assert items[0].source == "bluesky"
+    assert items[0].url == "https://bsky.app/profile/simonwillison.net/post/3kxyz"
+    assert items[0].engagement == 114
