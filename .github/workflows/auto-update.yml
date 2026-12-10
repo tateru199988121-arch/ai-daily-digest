@@ -2,7 +2,10 @@ name: Auto Update AI Daily Digest
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # 避開 GitHub Actions :00 / :30 尖峰負載，改在每小時 :13 與 :43 執行（每 30 分鐘一次）
+    - cron: "13,43 * * * *"
+    # 台灣時間 07:07 專屬早報與 4 國 Podcast 備援排程（UTC 23:07）
+    - cron: "7 23 * * *"
   workflow_dispatch:
     inputs:
       force_podcast:
