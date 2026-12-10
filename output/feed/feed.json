@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:23:28.104250+08:00",
+  "updated_at": "2026-12-10T20:58:56.648772+08:00",
   "entries": [
     {
       "title": "ChatGPT 網頁版服務異常波及多項功能，OpenAI 已修復但未公布原因",
@@ -167,6 +167,21 @@
         "multilingual",
         "QVAC",
         "audio"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過 Claude 協助以 7 美元救磚六個 Google WiFi 路由器",
+      "summary": "作者透過與 Claude 進行對話與問題排除（rubberducking），成功修復了六個變成磚塊的 Google WiFi 路由器，總花費僅 7 美元。這展現了 AI 助 理在實際硬體修復與除錯過程中的強大輔助能力。",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "category": "應用",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-10T08:34:00+00:00",
+      "keywords": [
+        "Claude",
+        "Google WiFi",
+        "Hardware Repair"
       ],
       "related": []
     },
@@ -1162,6 +1177,36 @@
         "KV-Cache",
         "Prompt Compression",
         "AuthorityKV"
+      ],
+      "related": []
+    },
+    {
+      "title": "基於黎曼流形與費雪加權的正交微調模型融合",
+      "summary": "模型融合將多個微調專家結合成單一權重集，但多數方法假設為歐幾里得空間。在正交微調（OFT）中，適配器位於黎曼流形 SO(n) 上，因此需要幾何原理的模型融合方法。這項研究探討了如何在此幾何空間中進行有效的模型合併。",
+      "url": "https://huggingface.co/papers/2612.09279",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Model Merging",
+        "Riemannian manifold",
+        "OFT"
+      ],
+      "related": []
+    },
+    {
+      "title": "重新思考視覺語言模型權重修剪的校準：來源選擇、串流設計與模組特定敏感度",
+      "summary": "權重修剪是部署資源受限的視覺語言模型（VLM）之有效方法。然而，現有方法通常依賴固定校準數據集與共享的多模態前向串流，忽略了模組間的優化需求。本研究旨在重新審視並優化 VLM 權重修剪的校準過程。",
+      "url": "https://huggingface.co/papers/2612.15336",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "VLM",
+        "Weight Pruning",
+        "Calibration"
       ],
       "related": []
     },
@@ -5377,11 +5422,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -5389,11 +5434,11 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 46,
+      "count": 48,
       "error": null
     },
     "nvidia_dev": {
@@ -5429,7 +5474,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "arstechnica_ai": {
