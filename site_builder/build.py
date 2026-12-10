@@ -185,8 +185,9 @@ def _load_podcasts(output_dir: Path) -> dict[str, dict[str, Any]]:
             "date": str(meta.get("date") or slug),
             "slug": slug,
             "mp3_path": mp3_path,
-            "title": str(meta.get("title") or f"AI 每日日報通勤早報 {slug}"),
-            "voice": str(meta.get("voice") or "zh-TW-YunJheNeural"),
+            "title": str(meta.get("title") or f"AI 每日日報雙人早報 {slug}"),
+            "voice": str(meta.get("voice") or "dual"),
+            "topic_count": _parse_score(meta.get("topic_count")),
             "duration_sec": _parse_score(meta.get("duration_sec")) or 180,
             "script": str(meta.get("script") or "").strip(),
         }
@@ -207,20 +208,38 @@ def _render_podcast_player(
     audio_href = f'{asset_prefix}audio/{podcast["slug"]}.mp3'
     title = _esc(podcast["title"])
     duration_label = _format_duration_label(podcast["duration_sec"])
-    voice_label = (
-        "台灣男聲" if "YunJhe" in podcast["voice"] else "台灣女聲"
-    )
+    voice_raw = str(podcast.get("voice") or "")
+    if "gemini-tts" in voice_raw:
+        voice_label = "雙人真人感對談（Gemini Audio）"
+    elif "dual" in voice_raw:
+        voice_label = "男女雙人台灣腔對談"
+    elif "YunJhe" in voice_raw:
+        voice_label = "台灣男聲"
+    else:
+        voice_label = "台灣女聲"
+    topic_count = int(podcast.get("topic_count") or 0)
+    topic_part = f" · 精選 {topic_count} 則重點" if topic_count > 0 else ""
     script_text = podcast.get("script") or ""
     transcript_html = ""
     if script_text:
-        paras = [
-            f"<p>{_esc(p.strip())}</p>"
-            for p in script_text.split("\n\n")
-            if p.strip()
-        ]
+        paras: list[str] = []
+        for raw_line in script_text.splitlines():
+            line = raw_line.strip()
+            if not line:
+                continue
+            if line.startswith("小晴："):
+                paras.append(
+                    f'<p><strong class="spk-a">小晴</strong>：{_esc(line[3:])}</p>'
+                )
+            elif line.startswith("阿凱："):
+                paras.append(
+                    f'<p><strong class="spk-b">阿凱</strong>：{_esc(line[3:])}</p>'
+                )
+            else:
+                paras.append(f"<p>{_esc(line)}</p>")
         transcript_html = (
             '      <details class="podcast-transcript">\n'
-            '        <summary>📄 展開今日播報逐字稿</summary>\n'
+            '        <summary>📄 展開今日對談逐字稿</summary>\n'
             f'        <div class="podcast-transcript-body">{"".join(paras)}</div>\n'
             "      </details>\n"
         )
@@ -230,14 +249,14 @@ def _render_podcast_player(
         '      <div class="podcast-top">\n'
         '        <div class="podcast-head-left">\n'
         '          <span class="podcast-badge">🎧 通勤 AI PODCAST</span>\n'
-        f'          <span class="podcast-meta-chip">{_esc(voice_label)} · 約 {_esc(duration_label)}</span>\n'
+        f'          <span class="podcast-meta-chip">{_esc(voice_label)}{_esc(topic_part)} · 約 {_esc(duration_label)}</span>\n'
         "        </div>\n"
         '        <div class="podcast-eq" aria-hidden="true">'
         "<span></span><span></span><span></span><span></span><span></span>"
         "</div>\n"
         "      </div>\n"
         f'      <h2 class="podcast-title">{title}</h2>\n'
-        '      <p class="podcast-desc">通勤路上不想盯螢幕？按一下直接用自然台灣腔聽完今天最重要的 AI 重點與學習推薦。</p>\n'
+        '      <p class="podcast-desc">依當天重要新聞量動態調整長度，一男一女自然聊完今天最關鍵的 AI 動態與延伸觀點。</p>\n'
         '      <div class="podcast-controls">\n'
         '        <button type="button" class="podcast-play-btn" data-pod-play aria-label="播放或暫停">▶</button>\n'
         '        <div class="podcast-progress-wrap">\n'

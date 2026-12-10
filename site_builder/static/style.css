@@ -2859,3 +2859,11 @@ ul {
 .podcast-transcript-body p:last-child {
   margin-bottom: 0;
 }
+
+.spk-a {
+  color: var(--accent);
+}
+
+.spk-b {
+  color: var(--accent-2, #c084fc);
+}
