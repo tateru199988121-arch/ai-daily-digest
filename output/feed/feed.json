@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T04:30:50.008367+08:00",
+  "updated_at": "2026-12-11T05:01:37.813840+08:00",
   "entries": [
+    {
+      "title": "Nvidia 醜聞正在重塑晶片製造商的商業模式",
+      "summary": "黃仁勳告訴美國議員，Nvidia 將停止直接向特定客戶販售先進的 AI 系統，藉此對這些客戶的營運保有前所未有的監督權。這項轉變正在改變 Nvidia 的整體商業模式。",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-10T20:31:32+00:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "AI Systems",
+        "Business Model"
+      ],
+      "related": []
+    },
     {
       "title": "Databox 如何利用 Amazon Bedrock AgentCore Memory 將個性化功能融入 Genie",
       "summary": "Databox 為其 AI 分析師 Genie 導入 Amazon Bedrock AgentCore Memory 以提供長期記憶功能，讓它能跨對話保留每個用戶的上下文。小型團隊選擇受管記憶體服務的原因、Genie 如何在每輪對話前載入記憶體，以及上線後的成果。",
@@ -678,6 +694,22 @@
       "related": []
     },
     {
+      "title": "針對澳洲用戶的額外隱私資訊",
+      "summary": "說明 OpenAI 的電腦程式可能如何使用個人資訊來管理帳戶並為澳洲用戶提供個人化服務。這項資訊幫助用戶了解其隱私權與資料處理方式。",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:openai",
+      "published_at": "2026-12-10T12:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "Privacy",
+        "Australia",
+        "Compliance"
+      ],
+      "related": []
+    },
+    {
       "title": "ChatGPT 網頁版服務異常波及多項功能，OpenAI 已修復但未公布原因",
       "summary": "ChatGPT 網頁版下午發生歷史對話無法載入等服務異常，並波及多項延伸功能。OpenAI 隨後宣佈問題已解決，但尚未對外公布具體的故障原因。",
       "url": "https://www.ithome.com.tw/news/181213",
@@ -934,6 +966,22 @@
         "robotics",
         "manufacturing",
         "AI startup"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用 AI 重建分子結構",
+      "summary": "OpenAI 與 Ligo Biosciences 打造了 CryoAnalysisBench 來測試 AI 在 100 個冷凍電鏡任務上的表現。GPT-6.2 Astra 在部分較簡單的分子結構上達到了與專家相當的結果。",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-10T08:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Astra",
+        "CryoAnalysisBench",
+        "AI"
       ],
       "related": []
     },
@@ -6375,7 +6423,7 @@
   ],
   "sources": {
     "openai": {
-      "count": 2,
+      "count": 4,
       "error": null
     },
     "deepmind": {
@@ -6403,7 +6451,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
@@ -6415,7 +6463,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
@@ -6463,7 +6511,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
