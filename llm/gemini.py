@@ -14,11 +14,13 @@ from core.analysis import Analysis, apply_llm_result
 from core.models import DigestEntry, Item
 
 DEFAULT_GEMINI_MODEL = "gemini-3.5-flash-lite"
+FALLBACK_GEMINI_MODELS = ("gemini-2.5-flash-lite", "gemini-2.5-flash")
 GEMINI_ENDPOINT = (
     "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 )
 DEFAULT_BATCH_SIZE = 25
 DEFAULT_TIMEOUT = 120.0
+RETRYABLE_STATUSES = {429, 500, 502, 503, 504}
 
 
 def _default_http_post(url: str, headers: dict, body: dict) -> tuple[int, dict]:
@@ -52,7 +54,6 @@ class GeminiSummarizer:
         if not self.api_key:
             raise RuntimeError("缺少 GEMINI_API_KEY 環境變數，無法呼叫 Gemini API")
 
-        url = GEMINI_ENDPOINT.format(model=self.model)
         headers = {
             "Content-Type": "application/json",
             "x-goog-api-key": self.api_key,
@@ -65,36 +66,54 @@ class GeminiSummarizer:
             },
         }
 
+        models_to_try: list[str] = [self.model]
+        for fb in FALLBACK_GEMINI_MODELS:
+            if fb not in models_to_try:
+                models_to_try.append(fb)
+
         last_err = ""
-        for attempt in range(3):
-            try:
-                status, payload = self.http_post(url, headers, body)
-            except Exception as exc:
-                last_err = f"{type(exc).__name__}: {exc}"
-                if attempt < 2:
-                    self.sleep_fn(2.0 * (attempt + 1))
-                    continue
-                raise RuntimeError(f"Gemini API 連線失敗：{last_err}") from exc
+        for model_idx, model_name in enumerate(models_to_try):
+            url = GEMINI_ENDPOINT.format(model=model_name)
+            max_attempts = 3 if model_idx == 0 else 2
+            for attempt in range(max_attempts):
+                try:
+                    status, payload = self.http_post(url, headers, body)
+                except Exception as exc:
+                    last_err = f"{type(exc).__name__}: {exc}"
+                    if attempt < max_attempts - 1:
+                        self.sleep_fn(2.0 * (attempt + 1))
+                        continue
+                    break
 
-            if status in {429, 500, 502, 503, 504} and attempt < 2:
-                last_err = f"HTTP {status}: {payload}"
-                self.sleep_fn(5.0 * (attempt + 1))
-                continue
+                if status in RETRYABLE_STATUSES:
+                    last_err = f"HTTP {status} ({model_name}): {payload}"
+                    if attempt < max_attempts - 1:
+                        self.sleep_fn(5.0 * (attempt + 1))
+                        continue
+                    break
 
-            if status != 200:
-                raise RuntimeError(f"Gemini API 回傳 HTTP {status}：{payload}")
+                if status == 404 and model_idx < len(models_to_try) - 1:
+                    last_err = f"HTTP 404 ({model_name}): {payload}"
+                    break
 
-            candidates = payload.get("candidates") if isinstance(payload, dict) else None
-            if not isinstance(candidates, list) or not candidates:
-                raise RuntimeError(f"Gemini API 回應缺少 candidates：{payload}")
-            parts = candidates[0].get("content", {}).get("parts", [])
-            texts = [p.get("text", "") for p in parts if isinstance(p, dict) and isinstance(p.get("text"), str)]
-            reply = "".join(texts).strip()
-            if not reply:
-                raise RuntimeError(f"Gemini API 回應內容為空：{payload}")
-            return reply
+                if status != 200:
+                    raise RuntimeError(f"Gemini API 回傳 HTTP {status}：{payload}")
 
-        raise RuntimeError(f"Gemini API 重試後仍失敗：{last_err}")
+                candidates = payload.get("candidates") if isinstance(payload, dict) else None
+                if not isinstance(candidates, list) or not candidates:
+                    raise RuntimeError(f"Gemini API 回應缺少 candidates：{payload}")
+                parts = candidates[0].get("content", {}).get("parts", [])
+                texts = [
+                    p.get("text", "")
+                    for p in parts
+                    if isinstance(p, dict) and isinstance(p.get("text"), str)
+                ]
+                reply = "".join(texts).strip()
+                if not reply:
+                    raise RuntimeError(f"Gemini API 回應內容為空：{payload}")
+                return reply
+
+        raise RuntimeError(f"Gemini API 重試與備援模型切換後仍失敗：{last_err}")
 
     def _analyze_batch(
         self, template: str, batch: list[Item]

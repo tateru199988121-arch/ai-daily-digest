@@ -119,3 +119,38 @@ def test_gemini_summarizer_empty_items_skips_http():
     summarizer = GeminiSummarizer(api_key="", http_post=lambda *a: called.append(a))
     assert summarizer.analyze([]) == ([], None)
     assert called == []
+
+
+def test_gemini_summarizer_falls_back_to_backup_model_on_503():
+    urls_called = []
+
+    def fake_post(url, headers, body):
+        urls_called.append(url)
+        if "gemini-3.5-flash-lite" in url:
+            return 503, {"error": {"code": 503, "status": "UNAVAILABLE"}}
+        reply = {
+            "items": [
+                {
+                    "id": 0,
+                    "title_zh": "備援成功標題",
+                    "summary_zh": "備援摘要",
+                    "category": "產業",
+                    "importance": 8,
+                    "keywords": ["AI"],
+                    "same_event_as": None,
+                }
+            ],
+            "learn": None,
+        }
+        return 200, {"candidates": [{"content": {"parts": [{"text": json.dumps(reply)}]}}]}
+
+    summarizer = GeminiSummarizer(
+        api_key="test-key",
+        model="gemini-3.5-flash-lite",
+        http_post=fake_post,
+        sleep_fn=lambda _: None,
+    )
+    analyses, _ = summarizer.analyze(_sample_items(1))
+    assert len(urls_called) == 4
+    assert "gemini-2.5-flash-lite" in urls_called[-1]
+    assert analyses[0].entry.title == "備援成功標題"

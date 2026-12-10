@@ -352,25 +352,49 @@ def _script_via_gemini(prompt: str, lang: str) -> str:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("缺少 GEMINI_API_KEY")
-    model = (os.environ.get("GEMINI_MODEL") or DEFAULT_GEMINI_SCRIPT_MODEL).strip()
-    url = GEMINI_ENDPOINT.format(model=model)
-    resp = httpx.post(
-        url,
-        headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
-        json={
-            "contents": [{"parts": [{"text": prompt}]}],
-            "generationConfig": {"temperature": 0.72},
-        },
-        timeout=120.0,
-    )
-    resp.raise_for_status()
-    payload = resp.json()
-    parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
-    text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
-    cleaned = clean_script_for_tts(text, lang=lang)
-    if len(cleaned) < 200:
-        raise RuntimeError("Gemini 產出的播報腳本過短")
-    return cleaned
+    primary = (os.environ.get("GEMINI_MODEL") or DEFAULT_GEMINI_SCRIPT_MODEL).strip()
+    models = [primary]
+    for fb in ("gemini-2.5-flash-lite", "gemini-2.5-flash"):
+        if fb not in models:
+            models.append(fb)
+
+    last_exc: Exception | None = None
+    for model in models:
+        url = GEMINI_ENDPOINT.format(model=model)
+        for attempt in range(2):
+            try:
+                resp = httpx.post(
+                    url,
+                    headers={"Content-Type": "application/json", "x-goog-api-key": api_key},
+                    json={
+                        "contents": [{"parts": [{"text": prompt}]}],
+                        "generationConfig": {"temperature": 0.72},
+                    },
+                    timeout=120.0,
+                )
+                if resp.status_code in {429, 500, 502, 503, 504}:
+                    last_exc = RuntimeError(f"HTTP {resp.status_code} ({model})")
+                    if attempt == 0:
+                        import time
+
+                        time.sleep(5.0)
+                        continue
+                    break
+                if resp.status_code == 404:
+                    last_exc = RuntimeError(f"HTTP 404 ({model})")
+                    break
+                resp.raise_for_status()
+                payload = resp.json()
+                parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+                text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
+                cleaned = clean_script_for_tts(text, lang=lang)
+                if len(cleaned) < 200:
+                    raise RuntimeError("Gemini 產出的播報腳本過短")
+                return cleaned
+            except Exception as exc:
+                last_exc = exc
+                break
+    raise RuntimeError(f"Gemini 腳本模型全數失敗：{last_exc}")
 
 
 def _script_via_agy(prompt: str, lang: str) -> str:

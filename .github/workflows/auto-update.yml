@@ -65,7 +65,7 @@ jobs:
             echo "⚠️ 尚未設定 GEMINI_API_KEY Secret，僅重建現有靜態網站。"
             python -m site_builder.build --with-feeds --site-url "$SITE_URL"
           else
-            python -m cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL"
+            python -m cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL" || echo "⚠️ cli.update 部分步驟遇暫時錯誤，繼續檢查 Podcast 與重建網站"
             FORCE_FLAG=""
             if [ "${{ inputs.force_podcast }}" = "true" ]; then
               FORCE_FLAG="--force"
