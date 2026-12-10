@@ -155,6 +155,13 @@ def test_multilang_podcast_renders_four_lang_tabs_and_four_rss_feeds(tmp_path):
     index_html = (pub_dir / "index.html").read_text(encoding="utf-8")
     for lang in ("zh-TW", "ja", "ko", "en"):
         assert f'data-pod-lang="{lang}"' in index_html
+    assert "https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9" in index_html
+    assert "https://podcasts.apple.com/podcast/id6845448336" in index_html
+    assert "https://pca.st/65v4aou9" in index_html
+    assert "https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq" in index_html
+    assert "https://podcasts.apple.com/podcast/id6845451182" in index_html
+    assert "https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z" in index_html
+    assert "https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1" in index_html
     assert (pub_dir / "audio" / "2026-12-10-ja.mp3").is_file()
     assert (pub_dir / "audio" / "2026-12-10-ko.mp3").is_file()
     assert (pub_dir / "audio" / "2026-12-10-en.mp3").is_file()

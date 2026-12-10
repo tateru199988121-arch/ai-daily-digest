@@ -1164,6 +1164,10 @@
         var titleEl = card.querySelector("[data-pod-title-el]");
         var metaEl = card.querySelector("[data-pod-meta-label]");
         var dlEl = card.querySelector("[data-pod-download]");
+        var spotifyEl = card.querySelector("[data-pod-link-spotify]");
+        var appleEl = card.querySelector("[data-pod-link-apple]");
+        var pocketEl = card.querySelector("[data-pod-link-pocket]");
+        var rssEl = card.querySelector("[data-pod-link-rss]");
         var transcripts = card.querySelectorAll("[data-pod-transcript]");
         if (!audio || !playBtn) return;
 
@@ -1176,6 +1180,10 @@
             var newTitle = this.getAttribute("data-pod-title") || "";
             var newMeta = this.getAttribute("data-pod-meta") || "";
             var newDur = this.getAttribute("data-pod-dur") || "0:00";
+            var newSpotify = this.getAttribute("data-pod-spotify") || "";
+            var newApple = this.getAttribute("data-pod-apple") || "";
+            var newPocket = this.getAttribute("data-pod-pocket") || "";
+            var newRss = this.getAttribute("data-pod-rss") || "";
             var wasPlaying = !audio.paused && !audio.ended;
 
             for (var x = 0; x < langBtns.length; x++) {
@@ -1191,6 +1199,10 @@
             if (curEl) curEl.textContent = "0:00";
             if (seek) seek.value = "0";
             if (dlEl && src) dlEl.setAttribute("href", src);
+            if (spotifyEl && newSpotify) spotifyEl.setAttribute("href", newSpotify);
+            if (appleEl && newApple) appleEl.setAttribute("href", newApple);
+            if (pocketEl && newPocket) pocketEl.setAttribute("href", newPocket);
+            if (rssEl && newRss) rssEl.setAttribute("href", newRss);
 
             if (src) {
               audio.pause();

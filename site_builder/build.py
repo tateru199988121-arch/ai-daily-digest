@@ -274,6 +274,34 @@ def _render_transcript_paragraphs(pod: dict[str, Any]) -> str:
     return "".join(paras)
 
 
+PODCAST_PLATFORM_LINKS: dict[str, dict[str, str]] = {
+    "zh-TW": {
+        "spotify": "https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9",
+        "apple": "https://podcasts.apple.com/podcast/id6845448336",
+        "pocket_casts": "https://pca.st/65v4aou9",
+        "rss": "podcast.xml",
+    },
+    "ja": {
+        "spotify": "https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq",
+        "apple": "https://podcasts.apple.com/podcast/id6845451182",
+        "pocket_casts": "https://pca.st/4083oasm",
+        "rss": "podcast-ja.xml",
+    },
+    "ko": {
+        "spotify": "https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z",
+        "apple": "https://podcasts.apple.com/podcast/id6845451775",
+        "pocket_casts": "https://pca.st/hu98pf7g",
+        "rss": "podcast-ko.xml",
+    },
+    "en": {
+        "spotify": "https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1",
+        "apple": "https://podcasts.apple.com/podcast/id6845451821",
+        "pocket_casts": "https://pca.st/4prjchlk",
+        "rss": "podcast-en.xml",
+    },
+}
+
+
 def _render_podcast_player(
     podcasts: list[dict[str, Any]] | None, *, asset_prefix: str
 ) -> str:
@@ -284,6 +312,10 @@ def _render_podcast_player(
     title = _esc(primary["title"])
     duration_label = _format_duration_label(primary["duration_sec"])
     meta_label = _format_voice_meta(primary)
+    primary_links = PODCAST_PLATFORM_LINKS.get(
+        primary["lang"], PODCAST_PLATFORM_LINKS["zh-TW"]
+    )
+    primary_rss = f'{asset_prefix}{primary_links["rss"]}'
 
     lang_tabs_html = ""
     if len(podcasts) > 1:
@@ -292,6 +324,10 @@ def _render_podcast_player(
             p_audio = f'{asset_prefix}audio/{pod["file_stem"]}.mp3'
             p_dur = _format_duration_label(pod["duration_sec"])
             p_meta = _format_voice_meta(pod)
+            p_links = PODCAST_PLATFORM_LINKS.get(
+                pod["lang"], PODCAST_PLATFORM_LINKS["zh-TW"]
+            )
+            p_rss = f'{asset_prefix}{p_links["rss"]}'
             active_cls = " is-active" if idx == 0 else ""
             tab_btns.append(
                 f'<button type="button" class="pod-lang-btn{active_cls}" '
@@ -299,7 +335,11 @@ def _render_podcast_player(
                 f'data-pod-src="{_esc(p_audio)}" '
                 f'data-pod-title="{_esc(pod["title"])}" '
                 f'data-pod-meta="{_esc(p_meta)}" '
-                f'data-pod-dur="{_esc(p_dur)}">'
+                f'data-pod-dur="{_esc(p_dur)}" '
+                f'data-pod-spotify="{_esc(p_links["spotify"])}" '
+                f'data-pod-apple="{_esc(p_links["apple"])}" '
+                f'data-pod-pocket="{_esc(p_links["pocket_casts"])}" '
+                f'data-pod-rss="{_esc(p_rss)}">'
                 f'{_esc(pod["lang_label"])}</button>'
             )
         lang_tabs_html = (
@@ -307,6 +347,22 @@ def _render_podcast_player(
             f'        {"".join(tab_btns)}\n'
             "      </div>\n"
         )
+
+    platforms_html = (
+        '      <div class="podcast-platforms" aria-label="在 Podcast 平台收聽">\n'
+        '        <span class="podcast-platforms-label">在外部平台收聽</span>\n'
+        f'        <a class="pod-plat-btn pod-plat-spotify" data-pod-link-spotify href="{_esc(primary_links["spotify"])}" target="_blank" rel="noopener noreferrer">'
+        '<span class="pod-plat-dot" aria-hidden="true"></span>Spotify</a>\n'
+        f'        <a class="pod-plat-btn pod-plat-apple" data-pod-link-apple href="{_esc(primary_links["apple"])}" target="_blank" rel="noopener noreferrer">'
+        '<span class="pod-plat-dot" aria-hidden="true"></span>Apple Podcasts</a>\n'
+        f'        <a class="pod-plat-btn pod-plat-pocket" data-pod-link-pocket href="{_esc(primary_links["pocket_casts"])}" target="_blank" rel="noopener noreferrer">'
+        '<span class="pod-plat-dot" aria-hidden="true"></span>Pocket Casts</a>\n'
+        f'        <a class="pod-plat-btn pod-plat-rss" data-pod-link-rss href="{_esc(primary_rss)}" target="_blank" rel="noopener noreferrer">'
+        '<span class="pod-plat-dot" aria-hidden="true"></span>RSS</a>\n'
+        '        <a class="pod-plat-btn pod-plat-feedback" href="mailto:aipodcast19991231@gmail.com?subject=AI%20Daily%20Digest%20Feedback">'
+        '<span class="pod-plat-dot" aria-hidden="true"></span>✉️ Feedback / 合作信箱</a>\n'
+        "      </div>\n"
+    )
 
     transcript_panels: list[str] = []
     for idx, pod in enumerate(podcasts):
@@ -356,6 +412,7 @@ def _render_podcast_player(
         f'          <a class="btn btn-sm" data-pod-download href="{_esc(audio_href)}" download>⬇ MP3</a>\n'
         "        </div>\n"
         "      </div>\n"
+        f"{platforms_html}"
         f'      <audio preload="metadata" data-pod-audio src="{_esc(audio_href)}"></audio>\n'
         f"{transcript_html}"
         "    </section>\n"
@@ -501,7 +558,7 @@ def _render_layout(
         f"{footer_extra_html}"
         '      <div class="footer-note">\n'
         "        <span>AI 每日日報 · AI 全自動抓取新聞與生成 · 每 30 分鐘自動更新</span>\n"
-        '        <span>廣告置入／商務合作：<a href="mailto:aipodcast19991231@gmail.com">aipodcast19991231@gmail.com</a></span>\n'
+        '        <span>意見回饋（Feedback）／廣告置入合作：<a href="mailto:aipodcast19991231@gmail.com?subject=AI%20Daily%20Digest%20Feedback">aipodcast19991231@gmail.com</a></span>\n'
         "      </div>\n"
         "    </div>\n"
         "  </footer>\n"

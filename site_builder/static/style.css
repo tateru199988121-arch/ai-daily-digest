@@ -2904,3 +2904,98 @@ ul {
 .podcast-transcript-body.is-hidden {
   display: none;
 }
+
+.podcast-platforms {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.podcast-platforms-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-muted);
+  margin-right: 4px;
+  letter-spacing: 0.03em;
+}
+
+.pod-plat-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: var(--surface-subtle);
+  border: 1px solid var(--border-strong);
+  text-decoration: none;
+  transition: transform 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+}
+
+.pod-plat-btn:hover {
+  transform: translateY(-1px);
+  color: var(--text);
+}
+
+.pod-plat-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  flex: 0 0 auto;
+}
+
+.pod-plat-spotify .pod-plat-dot {
+  background: #1db954;
+  box-shadow: 0 0 8px rgba(29, 185, 84, 0.7);
+}
+
+.pod-plat-spotify:hover {
+  border-color: rgba(29, 185, 84, 0.65);
+  box-shadow: 0 4px 14px rgba(29, 185, 84, 0.18);
+}
+
+.pod-plat-apple .pod-plat-dot {
+  background: #a855f7;
+  box-shadow: 0 0 8px rgba(168, 85, 247, 0.7);
+}
+
+.pod-plat-apple:hover {
+  border-color: rgba(168, 85, 247, 0.65);
+  box-shadow: 0 4px 14px rgba(168, 85, 247, 0.2);
+}
+
+.pod-plat-pocket .pod-plat-dot {
+  background: #f43e37;
+  box-shadow: 0 0 8px rgba(244, 62, 55, 0.7);
+}
+
+.pod-plat-pocket:hover {
+  border-color: rgba(244, 62, 55, 0.65);
+  box-shadow: 0 4px 14px rgba(244, 62, 55, 0.18);
+}
+
+.pod-plat-rss .pod-plat-dot {
+  background: #38bdf8;
+  box-shadow: 0 0 8px rgba(56, 189, 248, 0.7);
+}
+
+.pod-plat-rss:hover {
+  border-color: rgba(56, 189, 248, 0.65);
+  box-shadow: 0 4px 14px rgba(56, 189, 248, 0.18);
+}
+
+.pod-plat-feedback .pod-plat-dot {
+  background: #f59e0b;
+  box-shadow: 0 0 8px rgba(245, 158, 11, 0.7);
+}
+
+.pod-plat-feedback:hover {
+  border-color: rgba(245, 158, 11, 0.65);
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.18);
+}
