@@ -1,0 +1,72 @@
+name: Auto Update AI Daily Digest
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "ai-daily-auto-update"
+  cancel-in-progress: false
+
+jobs:
+  update-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run unit tests guard
+        run: pytest -q
+
+      - name: Fetch 26 AI sources, summarize with Gemini, and build site
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          SITE_URL: "https://tateru199988121-arch.github.io/ai-daily-digest/"
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then
+            echo "⚠️ 尚未設定 GEMINI_API_KEY Secret，僅重建現有靜態網站。"
+            python -m site_builder.build --with-feeds --site-url "$SITE_URL"
+          else
+            python -m cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL"
+          fi
+          rm -f public/themes.html public/assets/themes.css
+
+      - name: Commit updated output state to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f output/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: auto update AI digest $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push origin main
+          fi
+
+      - name: Deploy static site to gh-pages branch
+        run: |
+          TMP_DIR="$(mktemp -d)"
+          cp -R public/. "$TMP_DIR/"
+          touch "$TMP_DIR/.nojekyll"
+          cd "$TMP_DIR"
+          git init -b gh-pages
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "deploy: $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
+          git push --force origin gh-pages

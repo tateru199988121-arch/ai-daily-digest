@@ -1,0 +1,9 @@
+{
+  "items": [
+    {"id": 0, "title_zh": "新模型上市", "summary_zh": "模型提供新能力。開發者可試用。", "category": "新模型", "importance": 15, "keywords": ["Gemini", "agent"], "url": "https://untrusted.example/"},
+    {"id": 2, "title_zh": "工具教學", "summary_zh": "可用工具建立流程。", "category": "八卦", "importance": "高", "keywords": ["工具"]},
+    {"id": 7, "title_zh": "範圍外"},
+    {"id": 0, "title_zh": "重複不能覆寫", "importance": 1}
+  ],
+  "learn": {"id": 2, "how": "先安裝工具，再試一次範例，大約 15 分鐘。"}
+}

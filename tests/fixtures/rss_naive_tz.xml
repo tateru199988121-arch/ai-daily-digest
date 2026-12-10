@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0">
+  <channel>
+    <title>iThome AI 測試</title>
+    <link>https://www.ithome.com.tw/ai</link>
+    <description>無時區 pubDate 測試 fixture</description>
+    <item>
+      <title>生成式 AI 最新進展</title>
+      <link>https://www.ithome.com.tw/news/100001</link>
+      <pubDate>2026-12-08 19:57</pubDate>
+      <description>摘要內容</description>
+    </item>
+  </channel>
+</rss>

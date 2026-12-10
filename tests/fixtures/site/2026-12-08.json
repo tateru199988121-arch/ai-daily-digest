@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T07:00:00+08:00",
+  "entries": [
+    {
+      "title": "Mistral 發表開源程式碼模型 Codestral Next",
+      "summary": "Mistral 釋出支援 256K 上下文窗口的新一代程式碼模型，在多檔案重構基準上追平主流閉源模型，並提供商用友善授權。",
+      "url": "https://mistral.ai/news/codestral-next",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:mistral",
+      "published_at": "2026-12-07T20:30:00+00:00",
+      "keywords": ["Mistral", "Codestral", "開源"]
+    },
+    {
+      "title": "Hugging Face 推出輕量級 Agent 評測套件",
+      "summary": "新評測工具支援本地重播工具呼叫紀錄，讓開發者能低成本回歸測試多步驟 Agent 流程的穩定性。",
+      "url": "https://huggingface.co/blog/agent-eval-lite",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-07T16:15:00+00:00",
+      "keywords": ["Agent", "評測", "Hugging Face"]
+    },
+    {
+      "title": "稀疏注意力新架構將長文本推論記憶體減半",
+      "summary": "研究團隊提出區塊動態稀疏注意力機制，在不犧牲檢索準確率的前提下，將 128K 上下文的推論顯存需求降低 52%。",
+      "url": "https://huggingface.co/papers/2612.01024",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-07T12:00:00+00:00",
+      "keywords": ["稀疏注意力", "推論加速"]
+    },
+    {
+      "title": "企業客服導入語音代理實測：平均處理時間縮短三成",
+      "summary": "多家中大型電商分享低延遲語音 Agent 導入經驗，關鍵在於結合即時工單查詢與明確的轉人工規則。",
+      "url": "https://www.ithome.com.tw/news/169801",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-07T09:45:00+00:00",
+      "keywords": ["語音代理", "企業應用"]
+    }
+  ],
+  "top_urls": [
+    "https://mistral.ai/news/codestral-next",
+    "https://huggingface.co/blog/agent-eval-lite",
+    "https://huggingface.co/papers/2612.01024"
+  ],
+  "keywords": ["Codestral", "Agent", "稀疏注意力"],
+  "learn": null,
+  "sources": {
+    "mistral": {"count": 1, "error": null},
+    "huggingface": {"count": 1, "error": null},
+    "hf_papers": {"count": 1, "error": null},
+    "ithome_ai": {"count": 1, "error": null},
+    "openai": {"count": 0, "error": null}
+  }
+}

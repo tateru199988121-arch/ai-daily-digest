@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:00:00+08:00",
+  "entries": [
+    {
+      "title": "OpenAI 公開新一代推理模型預覽，主打長程 Agent 任務",
+      "summary": "OpenAI 展示新模型在跨檔案程式除錯與工具編排的突破，單次任務可穩定執行超過百步並支援即時中斷修正。",
+      "url": "https://openai.com/index/reasoning-agent-preview",
+      "category": "新模型",
+      "score": 10,
+      "source": "rss:openai",
+      "published_at": "2026-12-08T21:10:00+00:00",
+      "keywords": ["OpenAI", "Agent", "推理模型"]
+    },
+    {
+      "title": "NVIDIA 釋出新版推論引擎，單卡吞吐量提升 1.8 倍",
+      "summary": "新版推論框架針對 FP4 量化與投機解碼進行底層最佳化，大幅降低中大型開源模型在自架機房的部署成本。",
+      "url": "https://blogs.nvidia.com/blog/inference-engine-fp4",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:nvidia",
+      "published_at": "2026-12-08T18:40:00+00:00",
+      "keywords": ["NVIDIA", "FP4", "推論"]
+    },
+    {
+      "title": "MCP 生態新增標準化權限沙箱規格，強化本地工具安全",
+      "summary": "最新社群提案為 Model Context Protocol 導入細粒度檔案與網路權限宣告，協助開發者避免提示詞注入造成資料外洩。",
+      "url": "https://news.ycombinator.com/item?id=42990112",
+      "category": "開發工具",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-08T19:25:00+00:00",
+      "keywords": ["MCP", "安全沙箱", "開發工具"]
+    },
+    {
+      "title": "DeepMind 發表多模態世界模型論文，強化機器人零樣本規劃",
+      "summary": "研究顯示結合影片預測與物理約束後，機械手臂在未見過的桌面環境中完成多步驟操作的成功率提升至 84%。",
+      "url": "https://deepmind.google/discover/blog/world-model-robotics",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-08T15:00:00+00:00",
+      "keywords": ["DeepMind", "世界模型", "機器人"]
+    },
+    {
+      "title": "台灣金融業啟動內部知識庫 RAG 合規指引試行",
+      "summary": "多家銀行公布生成式 AI 文件檢索的稽核流程，要求每則回覆必須附原始法規出處並保留版本追蹤紀錄。",
+      "url": "https://www.ithome.com.tw/news/169912",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-08T11:30:00+00:00",
+      "keywords": ["RAG", "金融AI", "合規"]
+    },
+    {
+      "title": "開源終端機編碼助手支援離線本地模型自動切換",
+      "summary": "開發者可在斷網或處理敏感程式碼時無縫切換至本機量化模型，同時保留既有的 diff 審查與測試執行工作流。",
+      "url": "https://techcrunch.com/2026/12/08/offline-coding-cli",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-08T14:05:00+00:00",
+      "keywords": ["本地模型", "CLI", "開發工具"]
+    }
+  ],
+  "top_urls": [
+    "https://openai.com/index/reasoning-agent-preview",
+    "https://blogs.nvidia.com/blog/inference-engine-fp4",
+    "https://news.ycombinator.com/item?id=42990112"
+  ],
+  "keywords": ["Agent", "MCP", "NVIDIA", "世界模型"],
+  "learn": {
+    "title": "MCP 生態新增標準化權限沙箱規格，強化本地工具安全",
+    "summary": "建議先閱讀提案中的權限清單範例，挑選自己常用的一個本地 MCP server 補上唯讀目錄限制，實作大約 20 分鐘。",
+    "url": "https://news.ycombinator.com/item?id=42990112",
+    "category": "開發工具",
+    "score": 8
+  },
+  "sources": {
+    "openai": {"count": 1, "error": null},
+    "nvidia": {"count": 1, "error": null},
+    "hn": {"count": 1, "error": null},
+    "deepmind": {"count": 1, "error": null},
+    "ithome_ai": {"count": 1, "error": null},
+    "techcrunch_ai": {"count": 1, "error": null},
+    "theverge_ai": {"count": 0, "error": "HTTPError: 503 Service Unavailable"}
+  }
+}

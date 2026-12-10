@@ -1,0 +1,383 @@
+"""公開訂閱 Feed 建置器：產出 RSS 2.0、每日日報 RSS、JSON Feed 1.1、sitemap 與 robots.txt。"""
+
+from __future__ import annotations
+
+import argparse
+from datetime import datetime, timedelta, timezone
+from email.utils import format_datetime
+import html
+import json
+from pathlib import Path
+from typing import Any
+from urllib.parse import urljoin
+from xml.sax.saxutils import escape as xml_escape
+
+TAIPEI_TZ = timezone(timedelta(hours=8))
+
+DEFAULT_SITE_URL = "https://ai-daily.example.com/"
+DEFAULT_SITE_TITLE = "AI 每日日報"
+DEFAULT_SITE_DESCRIPTION = "每 30 分鐘自動更新的全球 AI 即時快訊與每日 07:00 精選中文日報，涵蓋官方部落格、開源專案、論文與科技媒體。"
+
+
+def _normalize_site_url(site_url: str) -> str:
+    cleaned = (site_url or DEFAULT_SITE_URL).strip()
+    if not cleaned.startswith(("http://", "https://")):
+        cleaned = DEFAULT_SITE_URL
+    if not cleaned.endswith("/"):
+        cleaned += "/"
+    return cleaned
+
+
+def _parse_iso(value: Any) -> datetime | None:
+    if not value:
+        return None
+    text = str(value).strip()
+    if not text:
+        return None
+    if text.endswith("Z"):
+        text = text[:-1] + "+00:00"
+    try:
+        dt = datetime.fromisoformat(text)
+    except ValueError:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=timezone.utc)
+    return dt
+
+
+def _rfc2822(value: Any, fallback: datetime) -> str:
+    dt = _parse_iso(value) or fallback
+    return format_datetime(dt.astimezone(timezone.utc))
+
+
+def _load_issues(output_dir: Path) -> list[dict[str, Any]]:
+    if not output_dir.exists():
+        return []
+    issues: list[dict[str, Any]] = []
+    for json_path in sorted(output_dir.glob("*.json")):
+        if json_path.name == "feed.json":
+            continue
+        data = json.loads(json_path.read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            continue
+        issue_date = str(data.get("date") or json_path.stem).strip()
+        issues.append(
+            {
+                "date": issue_date,
+                "generated_at": str(data.get("generated_at") or "").strip(),
+                "entries": data.get("entries") if isinstance(data.get("entries"), list) else [],
+                "top_urls": data.get("top_urls") if isinstance(data.get("top_urls"), list) else [],
+                "keywords": data.get("keywords") if isinstance(data.get("keywords"), list) else [],
+                "learn": data.get("learn") if isinstance(data.get("learn"), dict) else None,
+                "sources": data.get("sources") if isinstance(data.get("sources"), dict) else {},
+            }
+        )
+    issues.sort(key=lambda item: item["date"], reverse=True)
+    return issues
+
+
+def _load_feed(output_dir: Path) -> dict[str, Any] | None:
+    feed_path = output_dir / "feed" / "feed.json"
+    if not feed_path.is_file():
+        return None
+    data = json.loads(feed_path.read_text(encoding="utf-8"))
+    if not isinstance(data, dict):
+        return None
+    return {
+        "updated_at": str(data.get("updated_at") or "").strip(),
+        "entries": data.get("entries") if isinstance(data.get("entries"), list) else [],
+        "sources": data.get("sources") if isinstance(data.get("sources"), dict) else {},
+    }
+
+
+def _collect_feed_entries(
+    issues: list[dict[str, Any]], feed_data: dict[str, Any] | None
+) -> tuple[str, list[dict[str, Any]]]:
+    if feed_data is not None:
+        updated_at = feed_data["updated_at"]
+        raw_entries = [e for e in feed_data["entries"] if isinstance(e, dict)]
+    else:
+        updated_at = issues[0]["generated_at"] if issues else ""
+        raw_entries = []
+        for issue in issues[:3]:
+            raw_entries.extend(e for e in issue["entries"] if isinstance(e, dict))
+
+    min_dt = datetime(1970, 1, 1, tzinfo=timezone.utc)
+    ordered = sorted(
+        raw_entries,
+        key=lambda entry: (
+            (_parse_iso(entry.get("published_at")) or min_dt).astimezone(timezone.utc),
+            int(entry.get("score") or 0) if isinstance(entry.get("score"), (int, float)) else 0,
+        ),
+        reverse=True,
+    )
+    return updated_at, ordered
+
+
+def _render_rss_feed(
+    *,
+    title: str,
+    link: str,
+    self_url: str,
+    description: str,
+    updated_at: str,
+    items_xml: list[str],
+) -> str:
+    now_utc = datetime.now(timezone.utc)
+    last_build = _rfc2822(updated_at, now_utc)
+    joined_items = "\n".join(items_xml)
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        f"    <title>{xml_escape(title)}</title>\n"
+        f"    <link>{xml_escape(link)}</link>\n"
+        f'    <atom:link href="{xml_escape(self_url)}" rel="self" type="application/rss+xml" />\n'
+        f"    <description>{xml_escape(description)}</description>\n"
+        "    <language>zh-Hant</language>\n"
+        f"    <lastBuildDate>{xml_escape(last_build)}</lastBuildDate>\n"
+        "    <ttl>30</ttl>\n"
+        f"{joined_items}\n"
+        "  </channel>\n"
+        "</rss>\n"
+    )
+
+
+def _render_stream_rss(
+    entries: list[dict[str, Any]], updated_at: str, site_url: str
+) -> str:
+    now_utc = datetime.now(timezone.utc)
+    items_xml: list[str] = []
+    for entry in entries[:100]:
+        title = str(entry.get("title") or "（無標題）")
+        url = str(entry.get("url") or site_url)
+        summary = str(entry.get("summary") or "")
+        category = str(entry.get("category") or "產業")
+        source = str(entry.get("source") or "")
+        score = entry.get("score")
+        pub_date = _rfc2822(entry.get("published_at"), now_utc)
+
+        meta = f"[{category}]"
+        if source:
+            meta += f" 來源：{source}"
+        if isinstance(score, (int, float)) and score > 0:
+            meta += f" · 重要度 {int(score)}/10"
+        desc = f"{meta}\n\n{summary}" if summary else meta
+
+        items_xml.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(title)}</title>\n"
+            f"      <link>{xml_escape(url)}</link>\n"
+            f'      <guid isPermaLink="true">{xml_escape(url)}</guid>\n'
+            f"      <pubDate>{xml_escape(pub_date)}</pubDate>\n"
+            f"      <category>{xml_escape(category)}</category>\n"
+            f"      <description>{xml_escape(desc)}</description>\n"
+            "    </item>"
+        )
+
+    return _render_rss_feed(
+        title=f"{DEFAULT_SITE_TITLE} · 即時快訊",
+        link=urljoin(site_url, "feed.html"),
+        self_url=urljoin(site_url, "rss.xml"),
+        description=DEFAULT_SITE_DESCRIPTION,
+        updated_at=updated_at,
+        items_xml=items_xml,
+    )
+
+
+def _render_daily_rss(issues: list[dict[str, Any]], site_url: str) -> str:
+    now_utc = datetime.now(timezone.utc)
+    items_xml: list[str] = []
+    for issue in issues[:30]:
+        issue_date = issue["date"]
+        issue_url = urljoin(site_url, f"daily/{issue_date}.html")
+        entries = issue["entries"]
+        top_urls = set(issue["top_urls"][:3])
+        top_entries = [e for e in entries if str(e.get("url") or "") in top_urls]
+        if not top_entries:
+            top_entries = entries[:3]
+
+        parts: list[str] = [f"<p>本期共收錄 {len(entries)} 則精選 AI 消息。</p>"]
+        if top_entries:
+            parts.append("<h3>今日重點</h3><ol>")
+            for entry in top_entries[:3]:
+                t = html.escape(str(entry.get("title") or ""))
+                s = html.escape(str(entry.get("summary") or ""))
+                u = html.escape(str(entry.get("url") or "#"), quote=True)
+                parts.append(f'<li><a href="{u}"><strong>{t}</strong></a><br>{s}</li>')
+            parts.append("</ol>")
+        if issue["keywords"]:
+            kws = "、".join(f"#{html.escape(str(k))}" for k in issue["keywords"])
+            parts.append(f"<p><strong>今日關鍵字：</strong>{kws}</p>")
+        if issue["learn"]:
+            lt = html.escape(str(issue["learn"].get("title") or ""))
+            ls = html.escape(str(issue["learn"].get("summary") or ""))
+            lu = html.escape(str(issue["learn"].get("url") or "#"), quote=True)
+            parts.append(
+                f'<h3>今天可以學什麼</h3><p><a href="{lu}"><strong>{lt}</strong></a>：{ls}</p>'
+            )
+        parts.append(f'<p><a href="{html.escape(issue_url, quote=True)}">前往網站閱讀完整日報 →</a></p>')
+
+        pub_date = _rfc2822(issue["generated_at"], now_utc)
+        items_xml.append(
+            "    <item>\n"
+            f"      <title>{xml_escape(f'AI 每日日報 {issue_date}（共 {len(entries)} 則精選）')}</title>\n"
+            f"      <link>{xml_escape(issue_url)}</link>\n"
+            f'      <guid isPermaLink="true">{xml_escape(issue_url)}</guid>\n'
+            f"      <pubDate>{xml_escape(pub_date)}</pubDate>\n"
+            "      <category>每日日報</category>\n"
+            f"      <description>{xml_escape(''.join(parts))}</description>\n"
+            "    </item>"
+        )
+
+    latest_updated = issues[0]["generated_at"] if issues else ""
+    return _render_rss_feed(
+        title=f"{DEFAULT_SITE_TITLE} · 每日精選（07:00 出刊）",
+        link=site_url,
+        self_url=urljoin(site_url, "daily.xml"),
+        description="每天台灣時間 07:00 出刊的 AI 每日精選日報，適合 RSS 閱讀器與自動 Email 電子報訂閱。",
+        updated_at=latest_updated,
+        items_xml=items_xml,
+    )
+
+
+def _render_json_feed(
+    entries: list[dict[str, Any]],
+    updated_at: str,
+    site_url: str,
+    sources_status: dict[str, Any],
+) -> str:
+    items: list[dict[str, Any]] = []
+    for entry in entries[:120]:
+        url = str(entry.get("url") or "")
+        if not url:
+            continue
+        keywords = entry.get("keywords") if isinstance(entry.get("keywords"), list) else []
+        category = str(entry.get("category") or "產業")
+        tags = [category] + [str(k) for k in keywords if str(k).strip()]
+        items.append(
+            {
+                "id": url,
+                "url": url,
+                "title": str(entry.get("title") or "（無標題）"),
+                "content_text": str(entry.get("summary") or ""),
+                "date_published": str(entry.get("published_at") or ""),
+                "tags": tags,
+                "_ai_daily": {
+                    "category": category,
+                    "score": int(entry.get("score") or 0)
+                    if isinstance(entry.get("score"), (int, float))
+                    else 0,
+                    "source": str(entry.get("source") or ""),
+                    "keywords": [str(k) for k in keywords],
+                    "related": entry.get("related")
+                    if isinstance(entry.get("related"), list)
+                    else [],
+                },
+            }
+        )
+
+    payload = {
+        "version": "https://jsonfeed.org/version/1.1",
+        "title": f"{DEFAULT_SITE_TITLE} · 即時快訊",
+        "home_page_url": site_url,
+        "feed_url": urljoin(site_url, "feed.json"),
+        "description": DEFAULT_SITE_DESCRIPTION,
+        "language": "zh-Hant",
+        "_ai_daily": {
+            "updated_at": updated_at,
+            "total_items": len(items),
+            "sources": sources_status,
+        },
+        "items": items,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+
+def _render_sitemap(issues: list[dict[str, Any]], site_url: str) -> str:
+    urls: list[tuple[str, str]] = [
+        (site_url, "daily"),
+        (urljoin(site_url, "feed.html"), "hourly"),
+        (urljoin(site_url, "archive.html"), "daily"),
+    ]
+    for issue in issues:
+        urls.append((urljoin(site_url, f"daily/{issue['date']}.html"), "weekly"))
+
+    url_nodes = [
+        f"  <url><loc>{xml_escape(u)}</loc><changefreq>{freq}</changefreq></url>"
+        for u, freq in urls
+    ]
+    return (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+        + "\n".join(url_nodes)
+        + "\n</urlset>\n"
+    )
+
+
+def _render_robots(site_url: str) -> str:
+    return (
+        "User-agent: *\n"
+        "Allow: /\n"
+        f"Sitemap: {urljoin(site_url, 'sitemap.xml')}\n"
+    )
+
+
+def build_public_feeds(
+    output_dir: str = "output",
+    public_dir: str = "public",
+    *,
+    site_url: str = DEFAULT_SITE_URL,
+) -> list[str]:
+    """產出公開訂閱與 SEO 必備檔（rss.xml、daily.xml、feed.json、sitemap.xml、robots.txt）。"""
+    out_path = Path(output_dir)
+    pub_path = Path(public_dir)
+    pub_path.mkdir(parents=True, exist_ok=True)
+    normalized_url = _normalize_site_url(site_url)
+
+    issues = _load_issues(out_path)
+    feed_data = _load_feed(out_path)
+    updated_at, entries = _collect_feed_entries(issues, feed_data)
+    sources_status = (
+        feed_data["sources"]
+        if feed_data is not None
+        else (issues[0]["sources"] if issues else {})
+    )
+
+    outputs: list[tuple[str, str]] = [
+        ("rss.xml", _render_stream_rss(entries, updated_at, normalized_url)),
+        ("daily.xml", _render_daily_rss(issues, normalized_url)),
+        ("feed.json", _render_json_feed(entries, updated_at, normalized_url, sources_status)),
+        ("sitemap.xml", _render_sitemap(issues, normalized_url)),
+        ("robots.txt", _render_robots(normalized_url)),
+    ]
+
+    generated: list[str] = []
+    for filename, content in outputs:
+        target = pub_path / filename
+        target.write_text(content, encoding="utf-8")
+        generated.append(str(target))
+    return generated
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="產出公開訂閱 RSS / JSON Feed / sitemap")
+    parser.add_argument("--output-dir", default="output", help="日報 JSON 目錄")
+    parser.add_argument("--public-dir", default="public", help="靜態網站輸出目錄")
+    parser.add_argument(
+        "--site-url",
+        default=DEFAULT_SITE_URL,
+        help="公開網站根網址（例如 https://ai.yourdomain.com/）",
+    )
+    args = parser.parse_args(argv)
+    for path in build_public_feeds(
+        output_dir=args.output_dir,
+        public_dir=args.public_dir,
+        site_url=args.site_url,
+    ):
+        print(path)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

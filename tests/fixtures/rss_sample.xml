@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>OpenAI News</title>
+    <link>https://openai.com/blog</link>
+    <description>Latest AI announcements</description>
+    <item>
+      <title>OpenAI Releases GPT-6</title>
+      <link>https://openai.com/blog/gpt-6</link>
+      <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Missing PubDate Entry</title>
+      <link>https://openai.com/blog/no-date</link>
+    </item>
+    <item>
+      <title>Reasoning API Update</title>
+      <link>https://openai.com/blog/reasoning-api</link>
+      <pubDate>Tue, 08 Dec 2026 10:30:00 -0800</pubDate>
+    </item>
+  </channel>
+</rss>

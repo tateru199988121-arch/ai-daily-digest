@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "id": "1001",
+      "text": "GPT-6 preview is live today for developers.",
+      "author_id": "u1",
+      "created_at": "2026-12-08T18:00:00Z",
+      "public_metrics": {
+        "like_count": 10,
+        "retweet_count": 5,
+        "reply_count": 2,
+        "quote_count": 1
+      }
+    },
+    {
+      "id": "1002",
+      "text": "OpenAI engineering deep dive on long-horizon reasoning models with benchmarks, latency charts, and safety evaluations across coding and scientific research tasks today.",
+      "author_id": "u2",
+      "created_at": "2026-12-08T12:00:00Z",
+      "public_metrics": {
+        "like_count": 100,
+        "retweet_count": 20,
+        "reply_count": 5,
+        "quote_count": 3
+      }
+    },
+    {
+      "id": "1003",
+      "text": "Orphan tweet whose author_id is missing from includes.users.",
+      "author_id": "u_missing",
+      "created_at": "2026-12-08T15:00:00Z",
+      "public_metrics": {
+        "like_count": 1,
+        "retweet_count": 0,
+        "reply_count": 0,
+        "quote_count": 0
+      }
+    }
+  ],
+  "includes": {
+    "users": [
+      {
+        "id": "u1",
+        "username": "openai"
+      },
+      {
+        "id": "u2",
+        "username": "sama"
+      }
+    ]
+  }
+}

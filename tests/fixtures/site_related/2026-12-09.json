@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T07:00:00+08:00",
+  "entries": [
+    {
+      "title": "DeepMind 發表 Nano Banana 3 影像模型",
+      "summary": "DeepMind 正式發表新一代多圖層影像模型，支援精細局部編修。",
+      "url": "https://deepmind.google/discover/blog/nano-banana-3",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-08T14:20:00+00:00",
+      "keywords": ["Nano Banana 3", "Google", "圖層", "DeepMind"],
+      "related": [
+        {
+          "url": "https://techcrunch.com/2026/12/08/nano-banana-3",
+          "source": "rss:techcrunch_ai"
+        },
+        {
+          "url": "https://blog.google/technology/ai/nano-banana-3",
+          "source": "rss:google_ai"
+        },
+        {
+          "url": "https://news.ycombinator.com/item?id=43000001",
+          "source": "hn"
+        }
+      ]
+    },
+    {
+      "title": "獨立消息：開源推理引擎推出新版本",
+      "summary": "單一來源報導的推理引擎效能更新。",
+      "url": "https://openai.com/index/standalone-news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:openai",
+      "published_at": "2026-12-08T12:00:00+00:00",
+      "keywords": ["推理"],
+      "related": []
+    },
+    {
+      "title": "重點三：企業 AI 安全指南更新",
+      "summary": "整理企業導入生成式 AI 的稽核與權限檢核項目。",
+      "url": "https://huggingface.co/blog/enterprise-safety",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-08T10:00:00+00:00",
+      "keywords": ["安全"],
+      "related": []
+    },
+    {
+      "title": "其他消息：視覺模型基準測試合併報導",
+      "summary": "多家媒體同步報導新版多模態基準測試結果。",
+      "url": "https://mistral.ai/news/vision-benchmark",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:mistral",
+      "published_at": "2026-12-08T09:00:00+00:00",
+      "keywords": ["Benchmark"],
+      "related": [
+        {
+          "url": "https://theverge.com/2026/12/08/vision-benchmark",
+          "source": "rss:theverge_ai"
+        }
+      ]
+    }
+  ],
+  "top_urls": [
+    "https://deepmind.google/discover/blog/nano-banana-3",
+    "https://openai.com/index/standalone-news",
+    "https://huggingface.co/blog/enterprise-safety"
+  ],
+  "keywords": ["Nano Banana 3"],
+  "learn": null,
+  "sources": {
+    "deepmind": {"count": 1, "error": null},
+    "openai": {"count": 1, "error": null}
+  }
+}

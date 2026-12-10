@@ -1,0 +1,1052 @@
+/* AI 每日日報：10 種網頁設計風格挑選實驗室 */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ========== 頂部風格挑選控制列（獨立於主題，維持清晰可操作） ========== */
+
+.studio-bar {
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  background: rgba(15, 23, 42, 0.94);
+  backdrop-filter: blur(14px);
+  color: #f8fafc;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.22);
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+}
+
+.studio-bar-inner {
+  max-width: 1220px;
+  margin-inline: auto;
+  padding: 10px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.studio-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.studio-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.studio-title {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.studio-hint {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.studio-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.studio-btn {
+  appearance: none;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  background: rgba(30, 41, 59, 0.85);
+  color: #e2e8f0;
+  border-radius: 999px;
+  padding: 5px 11px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.studio-btn:hover {
+  background: rgba(51, 65, 85, 0.95);
+  color: #ffffff;
+}
+
+.studio-btn.is-active {
+  background: #2563eb;
+  border-color: #3b82f6;
+  color: #ffffff;
+}
+
+.studio-btn.is-liked {
+  background: #be123c;
+  border-color: #fb7185;
+  color: #ffffff;
+}
+
+.studio-pills {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: thin;
+}
+
+.theme-pill {
+  appearance: none;
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  background: rgba(30, 41, 59, 0.72);
+  color: #cbd5e1;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.15s ease;
+}
+
+.theme-pill:hover {
+  border-color: #93c5fd;
+  color: #ffffff;
+}
+
+.theme-pill.is-active {
+  background: #f8fafc;
+  color: #0f172a;
+  border-color: #ffffff;
+  font-weight: 800;
+}
+
+.theme-swatch {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  flex-shrink: 0;
+}
+
+.pill-heart {
+  color: #fb7185;
+  font-size: 11px;
+  display: none;
+}
+
+.theme-pill.is-keeper .pill-heart {
+  display: inline;
+}
+
+.studio-meta-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: #cbd5e1;
+  background: rgba(30, 41, 59, 0.65);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 10px;
+  padding: 7px 12px;
+}
+
+.studio-meta-text {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.studio-recommend-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+  background: rgba(250, 204, 21, 0.18);
+  color: #fde047;
+  border: 1px solid rgba(250, 204, 21, 0.35);
+}
+
+.studio-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translate(-50%, 14px);
+  z-index: 300;
+  background: #0f172a;
+  color: #f8fafc;
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  padding: 9px 16px;
+  border-radius: 999px;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+}
+
+.studio-toast.is-visible {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* ========== 共用預覽骨架（完全由 CSS 變數與 data-style 控制變形） ========== */
+
+.preview-canvas {
+  min-height: calc(100vh - 120px);
+  background: var(--p-bg);
+  background-image: var(--p-bg-pattern, none);
+  color: var(--p-text);
+  font-family: var(--p-font-body);
+  font-size: var(--p-font-size, 15px);
+  line-height: 1.65;
+  transition: background-color 0.22s ease, color 0.22s ease;
+  padding-bottom: 56px;
+}
+
+.preview-canvas a {
+  color: var(--p-accent);
+  text-decoration: none;
+}
+
+.preview-canvas a:hover {
+  text-decoration: underline;
+}
+
+.p-container {
+  max-width: var(--p-max-width, 1080px);
+  margin-inline: auto;
+  padding: 0 18px;
+}
+
+/* 預覽頁內導覽列 */
+.p-header {
+  background: var(--p-header-bg);
+  border-bottom: var(--p-header-border, 1px solid var(--p-border));
+  margin-bottom: 24px;
+}
+
+.p-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-block: 14px;
+}
+
+.p-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--p-font-display);
+  font-size: var(--p-brand-size, 18px);
+  font-weight: 800;
+  letter-spacing: var(--p-heading-tracking, -0.02em);
+  color: var(--p-text);
+}
+
+.p-brand-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: var(--p-dot-radius, 999px);
+  background: var(--p-accent);
+  box-shadow: var(--p-dot-glow, none);
+}
+
+.p-nav {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.p-nav-item {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--p-text-muted);
+  padding: 5px 12px;
+  border-radius: var(--p-pill-radius, 999px);
+  font-family: var(--p-font-body);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.p-nav-item.is-active {
+  background: var(--p-accent-soft);
+  color: var(--p-accent);
+  border-color: var(--p-accent-border);
+}
+
+.p-sub-btn {
+  appearance: none;
+  border: var(--p-btn-border, 1px solid var(--p-accent));
+  background: var(--p-accent);
+  color: var(--p-accent-fg, #ffffff);
+  padding: 6px 14px;
+  border-radius: var(--p-pill-radius, 999px);
+  font-family: var(--p-font-body);
+  font-size: 12.5px;
+  font-weight: 700;
+  box-shadow: var(--p-btn-shadow, none);
+  cursor: pointer;
+}
+
+/* 報頭 Hero */
+.p-hero {
+  background: var(--p-hero-bg, var(--p-surface));
+  border: var(--p-card-border, 1px solid var(--p-border));
+  border-radius: var(--p-radius-lg, 16px);
+  padding: var(--p-hero-pad, 26px 28px);
+  box-shadow: var(--p-shadow, none);
+  margin-bottom: 24px;
+}
+
+.p-kicker {
+  font-family: var(--p-font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--p-accent);
+  margin-bottom: 8px;
+}
+
+.p-hero-title {
+  font-family: var(--p-font-display);
+  font-size: clamp(24px, 4.2vw, 38px);
+  font-weight: var(--p-display-weight, 800);
+  line-height: 1.2;
+  letter-spacing: var(--p-heading-tracking, -0.025em);
+  margin: 0 0 10px;
+  color: var(--p-text);
+}
+
+.p-hero-sub {
+  font-size: 14px;
+  color: var(--p-text-secondary);
+  margin: 0 0 18px;
+}
+
+.p-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding-top: 14px;
+  border-top: var(--p-divider, 1px solid var(--p-border));
+}
+
+@media (min-width: 640px) {
+  .p-stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.p-stat {
+  background: var(--p-surface-alt);
+  border: var(--p-stat-border, 1px solid var(--p-border));
+  border-radius: var(--p-radius-sm, 8px);
+  padding: 10px 12px;
+}
+
+.p-stat-num {
+  display: block;
+  font-family: var(--p-font-mono);
+  font-size: 20px;
+  font-weight: 800;
+  color: var(--p-text);
+  line-height: 1.2;
+}
+
+.p-stat-label {
+  font-size: 12px;
+  color: var(--p-text-muted);
+}
+
+/* 區塊標題 */
+.p-section {
+  margin-bottom: 28px;
+}
+
+.p-sec-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+  padding-bottom: var(--p-sec-underline-pad, 0);
+  border-bottom: var(--p-sec-underline, none);
+}
+
+.p-sec-title {
+  font-family: var(--p-font-display);
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: var(--p-heading-tracking, -0.015em);
+  margin: 0;
+}
+
+.p-sec-note {
+  font-size: 12.5px;
+  color: var(--p-text-muted);
+}
+
+/* 三大重點卡片 */
+.p-top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--p-grid-gap, 16px);
+}
+
+@media (min-width: 860px) {
+  .p-top-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+.p-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--p-surface);
+  border: var(--p-card-border, 1px solid var(--p-border));
+  border-top: var(--p-card-top-accent, var(--p-card-border, 1px solid var(--p-border)));
+  border-radius: var(--p-radius-md, 12px);
+  padding: var(--p-card-pad, 18px);
+  box-shadow: var(--p-shadow, none);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.p-card:hover {
+  transform: var(--p-card-hover-transform, translateY(-2px));
+}
+
+.p-card-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.p-rank {
+  font-family: var(--p-font-mono);
+  font-size: var(--p-rank-size, 13px);
+  font-weight: 800;
+  color: var(--p-accent);
+  background: var(--p-accent-soft);
+  padding: 2px 8px;
+  border-radius: var(--p-badge-radius, 6px);
+}
+
+.p-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 9px;
+  border-radius: var(--p-pill-radius, 999px);
+  font-size: 11.5px;
+  font-weight: 700;
+  background: var(--p-badge-bg);
+  color: var(--p-badge-fg);
+  border: 1px solid var(--p-badge-border, transparent);
+}
+
+.p-score {
+  font-family: var(--p-font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--p-breaking);
+}
+
+.p-card-title {
+  font-family: var(--p-font-display);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.p-card-title a {
+  color: var(--p-text);
+}
+
+.p-card-summary {
+  font-size: 14px;
+  color: var(--p-text-secondary);
+  margin: 0 0 14px;
+  flex: 1 1 auto;
+}
+
+.p-card-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: var(--p-divider, 1px solid var(--p-border));
+  font-size: 12px;
+  color: var(--p-text-muted);
+}
+
+/* 關鍵字＋訂閱橫幅 */
+.p-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+@media (min-width: 780px) {
+  .p-split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr);
+  }
+}
+
+.p-panel {
+  background: var(--p-surface);
+  border: var(--p-card-border, 1px solid var(--p-border));
+  border-radius: var(--p-radius-md, 12px);
+  padding: 18px 20px;
+  box-shadow: var(--p-shadow, none);
+}
+
+.p-kw-wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.p-kw {
+  padding: 4px 10px;
+  border-radius: var(--p-pill-radius, 999px);
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--p-surface-alt);
+  color: var(--p-text-secondary);
+  border: 1px solid var(--p-border);
+}
+
+.p-subscribe-box {
+  background: var(--p-sub-bg, var(--p-accent-soft));
+  border: var(--p-sub-border, 1px solid var(--p-accent-border));
+  border-radius: var(--p-radius-md, 12px);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.p-subscribe-row {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.p-input {
+  flex: 1 1 180px;
+  padding: 8px 12px;
+  border-radius: var(--p-radius-sm, 8px);
+  border: 1px solid var(--p-border);
+  background: var(--p-surface);
+  color: var(--p-text);
+  font-family: inherit;
+  font-size: 13.5px;
+}
+
+/* 快訊列表 */
+.p-stream {
+  display: flex;
+  flex-direction: column;
+  gap: var(--p-stream-gap, 10px);
+}
+
+.p-stream-item {
+  background: var(--p-surface);
+  border: var(--p-card-border, 1px solid var(--p-border));
+  border-left: var(--p-stream-left, var(--p-card-border, 1px solid var(--p-border)));
+  border-radius: var(--p-radius-md, 12px);
+  padding: var(--p-stream-pad, 14px 16px);
+  box-shadow: var(--p-shadow, none);
+}
+
+.p-stream-item.is-hot {
+  border-left: 4px solid var(--p-breaking);
+}
+
+.p-stream-meta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 6px;
+  font-size: 12px;
+  color: var(--p-text-muted);
+}
+
+.p-stream-time {
+  font-family: var(--p-font-mono);
+  font-weight: 700;
+  color: var(--p-accent);
+}
+
+.p-stream-title {
+  font-family: var(--p-font-display);
+  font-size: 15.5px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 5px;
+}
+
+.p-stream-title a {
+  color: var(--p-text);
+}
+
+.p-stream-desc {
+  font-size: 13.5px;
+  color: var(--p-text-secondary);
+  margin: 0;
+}
+
+.is-hidden {
+  display: none !important;
+}
+
+/* 底部 10 風格比較與推薦總覽卡片區 */
+.compare-section {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 2px dashed var(--p-border);
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 12px;
+}
+
+.compare-card {
+  background: var(--p-surface);
+  border: var(--p-card-border, 1px solid var(--p-border));
+  border-radius: var(--p-radius-md, 12px);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.compare-card.is-current {
+  outline: 2px solid var(--p-accent);
+  outline-offset: 2px;
+}
+
+.compare-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+}
+
+.compare-name {
+  font-weight: 800;
+  font-size: 14px;
+  color: var(--p-text);
+}
+
+.compare-vibe {
+  font-size: 12px;
+  color: var(--p-text-secondary);
+  margin: 0;
+  flex: 1 1 auto;
+}
+
+.compare-tags {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  font-size: 11.5px;
+  color: var(--p-text-muted);
+}
+
+/* ==========================================================================
+   10 種截然不同的網頁風格定義
+   ========================================================================== */
+
+/* 01 · 編輯部報紙風（Editorial Paper — NYT / The Economist 質感） */
+.preview-canvas[data-style="editorial"] {
+  --p-bg: #f9f6f0;
+  --p-surface: #fffdf9;
+  --p-surface-alt: #f3ede2;
+  --p-header-bg: #f9f6f0;
+  --p-header-border: 3px double #1c1917;
+  --p-border: #d6cec0;
+  --p-divider: 1px solid #d6cec0;
+  --p-text: #1c1917;
+  --p-text-secondary: #44403c;
+  --p-text-muted: #78716c;
+  --p-accent: #9f1239;
+  --p-accent-fg: #fffdf9;
+  --p-accent-soft: #fff1f2;
+  --p-accent-border: #fecdd3;
+  --p-breaking: #9f1239;
+  --p-badge-bg: #f3ede2;
+  --p-badge-fg: #44403c;
+  --p-badge-border: #d6cec0;
+  --p-font-display: Georgia, "Songti TC", "Noto Serif TC", "Times New Roman", serif;
+  --p-font-body: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", serif;
+  --p-font-mono: ui-monospace, SFMono-Regular, Menlo, monospace;
+  --p-radius-sm: 2px;
+  --p-radius-md: 2px;
+  --p-radius-lg: 2px;
+  --p-pill-radius: 2px;
+  --p-badge-radius: 0px;
+  --p-card-top-accent: 3px solid #1c1917;
+  --p-sec-underline: 2px solid #1c1917;
+  --p-sec-underline-pad: 6px;
+  --p-hero-bg: #fffdf9;
+  --p-shadow: none;
+  --p-brand-size: 22px;
+}
+
+/* 02 · 金融終端快訊風（Terminal — Bloomberg / 金十數據極致密度） */
+.preview-canvas[data-style="terminal"] {
+  --p-bg: #07090e;
+  --p-surface: #0e121b;
+  --p-surface-alt: #141a26;
+  --p-header-bg: #0b0e16;
+  --p-header-border: 1px solid #263145;
+  --p-border: #1e293b;
+  --p-divider: 1px solid #1e293b;
+  --p-text: #e2e8f0;
+  --p-text-secondary: #94a3b8;
+  --p-text-muted: #64748b;
+  --p-accent: #f59e0b;
+  --p-accent-fg: #07090e;
+  --p-accent-soft: rgba(245, 158, 11, 0.14);
+  --p-accent-border: rgba(245, 158, 11, 0.42);
+  --p-breaking: #ef4444;
+  --p-badge-bg: rgba(34, 197, 94, 0.12);
+  --p-badge-fg: #4ade80;
+  --p-badge-border: rgba(74, 222, 128, 0.3);
+  --p-font-display: ui-monospace, SFMono-Regular, "SF Mono", "PingFang TC", monospace;
+  --p-font-body: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  --p-font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, monospace;
+  --p-font-size: 14px;
+  --p-radius-sm: 4px;
+  --p-radius-md: 6px;
+  --p-radius-lg: 6px;
+  --p-pill-radius: 4px;
+  --p-card-pad: 14px;
+  --p-stream-pad: 11px 14px;
+  --p-stream-gap: 6px;
+  --p-card-top-accent: 2px solid #f59e0b;
+  --p-dot-glow: 0 0 10px #f59e0b;
+  --p-sub-bg: #131926;
+  --p-sub-border: 1px solid rgba(245, 158, 11, 0.45);
+}
+
+/* 03 · 蘋果極簡白（Minimal Light — Apple / Linear 潔淨高質感） */
+.preview-canvas[data-style="minimal"] {
+  --p-bg: #fbfbfd;
+  --p-surface: #ffffff;
+  --p-surface-alt: #f5f5f7;
+  --p-header-bg: rgba(255, 255, 255, 0.88);
+  --p-header-border: 1px solid rgba(0, 0, 0, 0.06);
+  --p-border: rgba(0, 0, 0, 0.08);
+  --p-divider: 1px solid rgba(0, 0, 0, 0.06);
+  --p-text: #1d1d1f;
+  --p-text-secondary: #515154;
+  --p-text-muted: #86868b;
+  --p-accent: #0071e3;
+  --p-accent-fg: #ffffff;
+  --p-accent-soft: #eef6ff;
+  --p-accent-border: #cce4ff;
+  --p-breaking: #d93025;
+  --p-badge-bg: #f5f5f7;
+  --p-badge-fg: #1d1d1f;
+  --p-font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang TC", sans-serif;
+  --p-font-body: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang TC", sans-serif;
+  --p-font-mono: ui-monospace, "SF Mono", monospace;
+  --p-radius-sm: 12px;
+  --p-radius-md: 18px;
+  --p-radius-lg: 24px;
+  --p-pill-radius: 999px;
+  --p-shadow: 0 4px 24px rgba(0, 0, 0, 0.04);
+  --p-hero-pad: 32px 34px;
+  --p-card-pad: 22px;
+}
+
+/* 04 · 賽博霓虹夜（Cyber Aurora — Vercel / AI 開發者極光黑） */
+.preview-canvas[data-style="aurora"] {
+  --p-bg: #05070d;
+  --p-bg-pattern: radial-gradient(ellipse 80% 45% at 50% -10%, rgba(124, 58, 237, 0.28), transparent 70%),
+    radial-gradient(ellipse 60% 35% at 85% 20%, rgba(6, 182, 212, 0.16), transparent 65%);
+  --p-surface: rgba(15, 23, 42, 0.78);
+  --p-surface-alt: rgba(30, 41, 59, 0.55);
+  --p-header-bg: rgba(5, 7, 13, 0.85);
+  --p-header-border: 1px solid rgba(139, 92, 246, 0.28);
+  --p-border: rgba(148, 163, 184, 0.18);
+  --p-divider: 1px solid rgba(148, 163, 184, 0.14);
+  --p-text: #f8fafc;
+  --p-text-secondary: #cbd5e1;
+  --p-text-muted: #94a3b8;
+  --p-accent: #22d3ee;
+  --p-accent-fg: #04131c;
+  --p-accent-soft: rgba(34, 211, 238, 0.14);
+  --p-accent-border: rgba(34, 211, 238, 0.38);
+  --p-breaking: #f472b6;
+  --p-badge-bg: rgba(139, 92, 246, 0.22);
+  --p-badge-fg: #ddd6fe;
+  --p-badge-border: rgba(167, 139, 250, 0.35);
+  --p-font-display: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  --p-font-body: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  --p-font-mono: ui-monospace, "SF Mono", monospace;
+  --p-radius-sm: 10px;
+  --p-radius-md: 16px;
+  --p-radius-lg: 20px;
+  --p-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+  --p-card-top-accent: 2px solid #8b5cf6;
+  --p-dot-glow: 0 0 12px #22d3ee;
+  --p-hero-bg: linear-gradient(135deg, rgba(30, 27, 75, 0.72), rgba(15, 23, 42, 0.85));
+}
+
+/* 05 · 瑞士國際網格（Swiss Grid — Bauhaus 銳利紅黑白） */
+.preview-canvas[data-style="swiss"] {
+  --p-bg: #f4f4f4;
+  --p-surface: #ffffff;
+  --p-surface-alt: #ececec;
+  --p-header-bg: #111111;
+  --p-header-border: 4px solid #e11d48;
+  --p-border: #111111;
+  --p-divider: 2px solid #111111;
+  --p-text: #111111;
+  --p-text-secondary: #333333;
+  --p-text-muted: #555555;
+  --p-accent: #e11d48;
+  --p-accent-fg: #ffffff;
+  --p-accent-soft: #ffe4e6;
+  --p-accent-border: #e11d48;
+  --p-breaking: #e11d48;
+  --p-badge-bg: #111111;
+  --p-badge-fg: #ffffff;
+  --p-font-display: "Helvetica Neue", Helvetica, "PingFang TC", Arial, sans-serif;
+  --p-font-body: "Helvetica Neue", Helvetica, "PingFang TC", Arial, sans-serif;
+  --p-font-mono: ui-monospace, Menlo, monospace;
+  --p-radius-sm: 0px;
+  --p-radius-md: 0px;
+  --p-radius-lg: 0px;
+  --p-pill-radius: 0px;
+  --p-badge-radius: 0px;
+  --p-card-border: 2px solid #111111;
+  --p-rank-size: 20px;
+  --p-sec-underline: 3px solid #111111;
+  --p-sec-underline-pad: 6px;
+}
+
+.preview-canvas[data-style="swiss"] .p-header,
+.preview-canvas[data-style="swiss"] .p-brand,
+.preview-canvas[data-style="swiss"] .p-nav-item {
+  color: #ffffff;
+}
+
+.preview-canvas[data-style="swiss"] .p-nav-item.is-active {
+  background: #e11d48;
+  color: #ffffff;
+  border-color: #e11d48;
+}
+
+/* 06 · 森林護眼筆記（Zen Sage — 低藍光晨間讀報） */
+.preview-canvas[data-style="sage"] {
+  --p-bg: #eef2ec;
+  --p-surface: #f9fbf8;
+  --p-surface-alt: #e4ebe1;
+  --p-header-bg: #f4f7f2;
+  --p-header-border: 1px solid #cfdacc;
+  --p-border: #cfdacc;
+  --p-divider: 1px solid #d9e2d6;
+  --p-text: #1f2e24;
+  --p-text-secondary: #435749;
+  --p-text-muted: #657b6c;
+  --p-accent: #2d6a4f;
+  --p-accent-fg: #ffffff;
+  --p-accent-soft: #dff0e6;
+  --p-accent-border: #a3cfb6;
+  --p-breaking: #b45309;
+  --p-badge-bg: #dff0e6;
+  --p-badge-fg: #1b4332;
+  --p-font-display: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+  --p-font-body: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", sans-serif;
+  --p-font-mono: ui-monospace, Menlo, monospace;
+  --p-radius-sm: 10px;
+  --p-radius-md: 16px;
+  --p-radius-lg: 22px;
+  --p-shadow: 0 3px 14px rgba(31, 46, 36, 0.05);
+  --p-card-top-accent: 3px solid #40916c;
+}
+
+/* 07 · 日系雜誌清透風（Tokyo Magazine — Casa / Popeye 精緻情報誌） */
+.preview-canvas[data-style="tokyo"] {
+  --p-bg: #f6f8fb;
+  --p-surface: #ffffff;
+  --p-surface-alt: #f0f4fa;
+  --p-header-bg: #ffffff;
+  --p-header-border: 1px solid #e2e8f0;
+  --p-border: #e5eaf2;
+  --p-divider: 1px solid #edf1f7;
+  --p-text: #1e293b;
+  --p-text-secondary: #475569;
+  --p-text-muted: #7c8ba1;
+  --p-accent: #3b5bdb;
+  --p-accent-fg: #ffffff;
+  --p-accent-soft: #edf2ff;
+  --p-accent-border: #bac8ff;
+  --p-breaking: #e8590c;
+  --p-badge-bg: #edf2ff;
+  --p-badge-fg: #364fc7;
+  --p-font-display: "Hiragino Kaku Gothic ProN", "PingFang TC", "Noto Sans TC", sans-serif;
+  --p-font-body: "Hiragino Kaku Gothic ProN", "PingFang TC", "Noto Sans TC", sans-serif;
+  --p-font-mono: ui-monospace, Menlo, monospace;
+  --p-display-weight: 700;
+  --p-heading-tracking: 0.03em;
+  --p-radius-sm: 6px;
+  --p-radius-md: 10px;
+  --p-radius-lg: 14px;
+  --p-stream-left: 3px solid #3b5bdb;
+  --p-hero-bg: linear-gradient(120deg, #ffffff 0%, #eef4ff 100%);
+  --p-shadow: 0 4px 18px rgba(59, 91, 219, 0.05);
+}
+
+/* 08 · 復古電子紙（E-Ink — Kindle / 墨水屏純粹閱讀） */
+.preview-canvas[data-style="eink"] {
+  --p-bg: #e7e5df;
+  --p-surface: #f2f0ea;
+  --p-surface-alt: #e4e1d9;
+  --p-header-bg: #f2f0ea;
+  --p-header-border: 1px solid #3f3f3c;
+  --p-border: #9a978e;
+  --p-divider: 1px dotted #78756d;
+  --p-text: #141413;
+  --p-text-secondary: #2e2e2b;
+  --p-text-muted: #57554f;
+  --p-accent: #141413;
+  --p-accent-fg: #f2f0ea;
+  --p-accent-soft: #dcd9d0;
+  --p-accent-border: #141413;
+  --p-breaking: #141413;
+  --p-badge-bg: #e4e1d9;
+  --p-badge-fg: #141413;
+  --p-badge-border: #141413;
+  --p-font-display: "Songti TC", Georgia, "Noto Serif TC", serif;
+  --p-font-body: "Songti TC", Georgia, "PingFang TC", serif;
+  --p-font-mono: ui-monospace, Menlo, monospace;
+  --p-max-width: 860px;
+  --p-radius-sm: 3px;
+  --p-radius-md: 3px;
+  --p-radius-lg: 3px;
+  --p-pill-radius: 3px;
+  --p-shadow: none;
+  --p-card-hover-transform: none;
+}
+
+/* 09 · 新粗獷主義（Neo-Brutalism — Gumroad / 創意社群爆款風） */
+.preview-canvas[data-style="brutal"] {
+  --p-bg: #fef9c3;
+  --p-surface: #ffffff;
+  --p-surface-alt: #dbeafe;
+  --p-header-bg: #a7f3d0;
+  --p-header-border: 3px solid #111111;
+  --p-border: #111111;
+  --p-divider: 2px solid #111111;
+  --p-text: #111111;
+  --p-text-secondary: #262626;
+  --p-text-muted: #404040;
+  --p-accent: #2563eb;
+  --p-accent-fg: #ffffff;
+  --p-accent-soft: #bfdbfe;
+  --p-accent-border: #111111;
+  --p-breaking: #dc2626;
+  --p-badge-bg: #fde047;
+  --p-badge-fg: #111111;
+  --p-badge-border: #111111;
+  --p-font-display: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  --p-font-body: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  --p-font-mono: ui-monospace, Menlo, monospace;
+  --p-radius-sm: 6px;
+  --p-radius-md: 10px;
+  --p-radius-lg: 12px;
+  --p-pill-radius: 8px;
+  --p-card-border: 2.5px solid #111111;
+  --p-stat-border: 2px solid #111111;
+  --p-btn-border: 2px solid #111111;
+  --p-btn-shadow: 3px 3px 0 #111111;
+  --p-shadow: 5px 5px 0 #111111;
+  --p-hero-bg: #ffffff;
+  --p-sub-bg: #fbcfe8;
+  --p-sub-border: 2.5px solid #111111;
+}
+
+/* 10 · 暮光午夜藍（Midnight Executive — Stripe / 頂級付費訂閱質感） */
+.preview-canvas[data-style="midnight"] {
+  --p-bg: #0c1222;
+  --p-bg-pattern: radial-gradient(circle at 12% 10%, rgba(56, 189, 248, 0.12), transparent 40%),
+    radial-gradient(circle at 88% 0%, rgba(251, 146, 60, 0.11), transparent 42%);
+  --p-surface: #131c31;
+  --p-surface-alt: #1a2640;
+  --p-header-bg: rgba(12, 18, 34, 0.9);
+  --p-header-border: 1px solid #243352;
+  --p-border: #243352;
+  --p-divider: 1px solid #22304d;
+  --p-text: #f1f5f9;
+  --p-text-secondary: #cbd5e1;
+  --p-text-muted: #94a3b8;
+  --p-accent: #fb923c;
+  --p-accent-fg: #0c1222;
+  --p-accent-soft: rgba(251, 146, 60, 0.14);
+  --p-accent-border: rgba(251, 146, 60, 0.36);
+  --p-breaking: #fb7185;
+  --p-badge-bg: rgba(56, 189, 248, 0.16);
+  --p-badge-fg: #7dd3fc;
+  --p-badge-border: rgba(125, 211, 252, 0.3);
+  --p-font-display: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  --p-font-body: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  --p-font-mono: ui-monospace, "SF Mono", monospace;
+  --p-radius-sm: 10px;
+  --p-radius-md: 14px;
+  --p-radius-lg: 18px;
+  --p-shadow: 0 10px 28px rgba(0, 0, 0, 0.32);
+  --p-card-top-accent: 3px solid #38bdf8;
+  --p-hero-bg: linear-gradient(145deg, #16213a 0%, #10182b 100%);
+  --p-sub-bg: linear-gradient(135deg, rgba(251, 146, 60, 0.14), rgba(56, 189, 248, 0.12));
+}
