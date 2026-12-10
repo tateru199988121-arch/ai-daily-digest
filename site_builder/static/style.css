@@ -2867,3 +2867,40 @@ ul {
 .spk-b {
   color: var(--accent-2, #c084fc);
 }
+
+.podcast-lang-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.pod-lang-btn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-subtle);
+  color: var(--text-secondary);
+  border-radius: 999px;
+  padding: 4px 12px;
+  font-family: inherit;
+  font-size: 12.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pod-lang-btn:hover {
+  border-color: var(--accent-border);
+  color: var(--text);
+}
+
+.pod-lang-btn.is-active {
+  background: linear-gradient(135deg, var(--accent), var(--accent-2, #a855f7));
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(56, 189, 248, 0.25);
+}
+
+.podcast-transcript-body.is-hidden {
+  display: none;
+}

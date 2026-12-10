@@ -323,65 +323,112 @@ def _render_robots(site_url: str) -> str:
     )
 
 
-def _render_podcast_rss(output_dir: Path, site_url: str) -> str | None:
+PODCAST_FEED_SPECS: dict[str, dict[str, str]] = {
+    "zh-TW": {
+        "filename": "podcast.xml",
+        "suffix": "",
+        "language": "zh-tw",
+        "title": f"{DEFAULT_SITE_TITLE} · 通勤雙人 Podcast",
+        "description": "每天台灣時間 07:00 更新，依當日重要新聞動態調整片長，由 AI 雙人自然台灣口語帶你掌握全球 AI 關鍵突破。（本節目使用 AI 語音合成）",
+    },
+    "ja": {
+        "filename": "podcast-ja.xml",
+        "suffix": "-ja",
+        "language": "ja",
+        "title": "AI デイリー速報 · 通勤AIポッドキャスト",
+        "description": "世界の最新AIニュースを毎朝わかりやすく日本語の掛け合いで解説する通勤ポッドキャスト。（本番組はAI音声で配信しています）",
+    },
+    "ko": {
+        "filename": "podcast-ko.xml",
+        "suffix": "-ko",
+        "language": "ko",
+        "title": "AI 데일리 브리핑 · 출근길 AI 팟캐스트",
+        "description": "글로벌 최신 AI 뉴스와 오픈소스 트렌드를 매일 아침 자연스러운 한국어 대담으로 전해드립니다. (본 방송은 AI 음성으로 제작되었습니다)",
+    },
+    "en": {
+        "filename": "podcast-en.xml",
+        "suffix": "-en",
+        "language": "en-us",
+        "title": "AI Daily Briefing · Global & Asia Tech Podcast",
+        "description": "Daily commuter AI podcast covering frontier models, open-source breakthroughs, and Asia supply-chain signals. Hosted by AI voices.",
+    },
+}
+
+
+def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, str]]:
     podcast_dir = output_dir / "podcast"
     if not podcast_dir.is_dir():
-        return None
-    mp3_files = sorted(podcast_dir.glob("*.mp3"), reverse=True)
-    if not mp3_files:
-        return None
+        return []
+
+    buckets: dict[str, list[Path]] = {}
+    for mp3 in sorted(podcast_dir.glob("*.mp3"), reverse=True):
+        if mp3.name.startswith("."):
+            continue
+        lang = "zh-TW"
+        for code, spec in PODCAST_FEED_SPECS.items():
+            suf = spec["suffix"]
+            if suf and mp3.stem.endswith(suf):
+                lang = code
+                break
+        buckets.setdefault(lang, []).append(mp3)
 
     now_utc = datetime.now(timezone.utc)
-    items_xml: list[str] = []
-    for mp3 in mp3_files[:20]:
-        slug = mp3.stem
-        meta_path = mp3.with_suffix(".json")
-        meta: dict[str, Any] = {}
-        if meta_path.is_file():
-            try:
-                loaded = json.loads(meta_path.read_text(encoding="utf-8"))
-                if isinstance(loaded, dict):
-                    meta = loaded
-            except (ValueError, OSError):
-                meta = {}
-        title = str(meta.get("title") or f"AI 每日日報通勤早報 {slug}")
-        script = str(meta.get("script") or "今日 AI 每日日報通勤早報。")
-        desc = script[:300] + ("..." if len(script) > 300 else "")
-        audio_url = urljoin(site_url, f"audio/{slug}.mp3")
-        link_url = urljoin(site_url, f"daily/{slug}.html")
-        size_bytes = mp3.stat().st_size
-        duration = int(meta.get("duration_sec") or 180)
-        pub_date = _rfc2822(meta.get("generated_at"), now_utc)
-        items_xml.append(
-            "    <item>\n"
-            f"      <title>{xml_escape(title)}</title>\n"
-            f"      <link>{xml_escape(link_url)}</link>\n"
-            f'      <guid isPermaLink="true">{xml_escape(audio_url)}</guid>\n'
-            f"      <pubDate>{xml_escape(pub_date)}</pubDate>\n"
-            f'      <enclosure url="{xml_escape(audio_url)}" length="{size_bytes}" type="audio/mpeg" />\n'
-            f"      <itunes:duration>{duration}</itunes:duration>\n"
-            f"      <description>{xml_escape(desc)}</description>\n"
-            "    </item>"
-        )
+    rendered: list[tuple[str, str]] = []
+    for lang, mp3_files in buckets.items():
+        spec = PODCAST_FEED_SPECS[lang]
+        items_xml: list[str] = []
+        for mp3 in mp3_files[:20]:
+            file_stem = mp3.stem
+            date_slug = file_stem[: -len(spec["suffix"])] if spec["suffix"] else file_stem
+            meta_path = mp3.with_suffix(".json")
+            meta: dict[str, Any] = {}
+            if meta_path.is_file():
+                try:
+                    loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+                    if isinstance(loaded, dict):
+                        meta = loaded
+                except (ValueError, OSError):
+                    meta = {}
+            title = str(meta.get("title") or f"{spec['title']} {date_slug}")
+            script = str(meta.get("script") or spec["description"])
+            desc = script[:300] + ("..." if len(script) > 300 else "")
+            audio_url = urljoin(site_url, f"audio/{file_stem}.mp3")
+            link_url = urljoin(site_url, f"daily/{date_slug}.html")
+            size_bytes = mp3.stat().st_size
+            duration = int(meta.get("duration_sec") or 180)
+            pub_date = _rfc2822(meta.get("generated_at"), now_utc)
+            items_xml.append(
+                "    <item>\n"
+                f"      <title>{xml_escape(title)}</title>\n"
+                f"      <link>{xml_escape(link_url)}</link>\n"
+                f'      <guid isPermaLink="true">{xml_escape(audio_url)}</guid>\n'
+                f"      <pubDate>{xml_escape(pub_date)}</pubDate>\n"
+                f'      <enclosure url="{xml_escape(audio_url)}" length="{size_bytes}" type="audio/mpeg" />\n'
+                f"      <itunes:duration>{duration}</itunes:duration>\n"
+                f"      <description>{xml_escape(desc)}</description>\n"
+                "    </item>"
+            )
 
-    last_build = _rfc2822("", now_utc)
-    return (
-        '<?xml version="1.0" encoding="UTF-8"?>\n'
-        '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" '
-        'xmlns:atom="http://www.w3.org/2005/Atom">\n'
-        "  <channel>\n"
-        f"    <title>{xml_escape(DEFAULT_SITE_TITLE)} · 通勤 Podcast</title>\n"
-        f"    <link>{xml_escape(site_url)}</link>\n"
-        f'    <atom:link href="{xml_escape(urljoin(site_url, "podcast.xml"))}" rel="self" type="application/rss+xml" />\n'
-        "    <description>每天台灣時間 07:00 出刊，3 分鐘台灣腔口語帶你聽完全球最關鍵的 AI 動態。</description>\n"
-        "    <language>zh-tw</language>\n"
-        "    <itunes:author>AI 每日日報</itunes:author>\n"
-        "    <itunes:explicit>false</itunes:explicit>\n"
-        '    <itunes:category text="Technology" />\n'
-        f"    <lastBuildDate>{xml_escape(last_build)}</lastBuildDate>\n"
-        + "\n".join(items_xml)
-        + "\n  </channel>\n</rss>\n"
-    )
+        last_build = _rfc2822("", now_utc)
+        feed_xml = (
+            '<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" '
+            'xmlns:atom="http://www.w3.org/2005/Atom">\n'
+            "  <channel>\n"
+            f"    <title>{xml_escape(spec['title'])}</title>\n"
+            f"    <link>{xml_escape(site_url)}</link>\n"
+            f'    <atom:link href="{xml_escape(urljoin(site_url, spec["filename"]))}" rel="self" type="application/rss+xml" />\n'
+            f"    <description>{xml_escape(spec['description'])}</description>\n"
+            f"    <language>{xml_escape(spec['language'])}</language>\n"
+            "    <itunes:author>AI Daily Digest</itunes:author>\n"
+            "    <itunes:explicit>false</itunes:explicit>\n"
+            '    <itunes:category text="Technology" />\n'
+            f"    <lastBuildDate>{xml_escape(last_build)}</lastBuildDate>\n"
+            + "\n".join(items_xml)
+            + "\n  </channel>\n</rss>\n"
+        )
+        rendered.append((spec["filename"], feed_xml))
+    return rendered
 
 
 def build_public_feeds(
@@ -412,9 +459,7 @@ def build_public_feeds(
         ("sitemap.xml", _render_sitemap(issues, normalized_url)),
         ("robots.txt", _render_robots(normalized_url)),
     ]
-    podcast_rss = _render_podcast_rss(out_path, normalized_url)
-    if podcast_rss is not None:
-        outputs.append(("podcast.xml", podcast_rss))
+    outputs.extend(_render_podcast_feeds(out_path, normalized_url))
 
     generated: list[str] = []
     for filename, content in outputs:

@@ -16,12 +16,23 @@ def get_text(url: str) -> str:
 
 
 def get_json(url: str, params: dict | None = None) -> dict | list:
+    return get_json_with_headers(url, params=params)
+
+
+def get_json_with_headers(
+    url: str,
+    params: dict | None = None,
+    headers: dict[str, str] | None = None,
+) -> dict | list:
+    merged_headers = dict(DEFAULT_HEADERS)
+    if headers:
+        merged_headers.update(headers)
     response = httpx.get(
         url,
         params=params,
         timeout=DEFAULT_TIMEOUT,
         follow_redirects=True,
-        headers=DEFAULT_HEADERS,
+        headers=merged_headers,
     )
     response.raise_for_status()
     return response.json()

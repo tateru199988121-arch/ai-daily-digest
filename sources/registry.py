@@ -1,10 +1,12 @@
 from collections.abc import Callable
 
 from sources.github_ai import GitHubAiSource
+from sources.grok_imap import build_grok_imap_source_from_env
 from sources.hf_models import HfModelsSource
 from sources.hf_papers import HfPapersSource
 from sources.hn import HnSource
 from sources.rss import RssSource
+from sources.x_live import build_x_source_from_env
 
 RSS_FEEDS: list[tuple[str, str] | tuple[str, str, str]] = [
     ("openai", "https://openai.com/news/rss.xml"),
@@ -54,7 +56,7 @@ def build_all_sources(
     http_get_text: Callable[[str], str],
     http_get_json: Callable[[str, dict], dict | list],
 ) -> list:
-    """回傳完整 26 個 AI 資訊來源（原 12 核心來源＋12 擴充 RSS＋GitHub AI＋HF 熱門模型）。"""
+    """回傳完整 AI 資訊來源（26 個免費來源；若環境變數有設 X API 或 Grok IMAP 則自動加入）。"""
     sources = build_sources(http_get_text, http_get_json)
     for name, url, naive_tz, ai_filter in EXTRA_RSS_FEEDS:
         sources.append(
@@ -62,4 +64,10 @@ def build_all_sources(
         )
     sources.append(GitHubAiSource(http_get_json))
     sources.append(HfModelsSource(http_get_json))
+    x_source = build_x_source_from_env()
+    if x_source is not None:
+        sources.append(x_source)
+    grok_source = build_grok_imap_source_from_env()
+    if grok_source is not None:
+        sources.append(grok_source)
     return sources

@@ -1160,9 +1160,51 @@
         var durEl = card.querySelector("[data-pod-duration]");
         var speedBtn = card.querySelector("[data-pod-speed]");
         var skipBtns = card.querySelectorAll("[data-pod-skip]");
+        var langBtns = card.querySelectorAll("[data-pod-lang]");
+        var titleEl = card.querySelector("[data-pod-title-el]");
+        var metaEl = card.querySelector("[data-pod-meta-label]");
+        var dlEl = card.querySelector("[data-pod-download]");
+        var transcripts = card.querySelectorAll("[data-pod-transcript]");
         if (!audio || !playBtn) return;
 
         var speedIdx = 0;
+
+        for (var l = 0; l < langBtns.length; l++) {
+          langBtns[l].addEventListener("click", function () {
+            var lang = this.getAttribute("data-pod-lang") || "";
+            var src = this.getAttribute("data-pod-src") || "";
+            var newTitle = this.getAttribute("data-pod-title") || "";
+            var newMeta = this.getAttribute("data-pod-meta") || "";
+            var newDur = this.getAttribute("data-pod-dur") || "0:00";
+            var wasPlaying = !audio.paused && !audio.ended;
+
+            for (var x = 0; x < langBtns.length; x++) {
+              langBtns[x].classList.toggle("is-active", langBtns[x] === this);
+            }
+            for (var y = 0; y < transcripts.length; y++) {
+              var match = transcripts[y].getAttribute("data-pod-transcript") === lang;
+              transcripts[y].classList.toggle("is-hidden", !match);
+            }
+            if (titleEl && newTitle) titleEl.textContent = newTitle;
+            if (metaEl && newMeta) metaEl.textContent = newMeta;
+            if (durEl) durEl.textContent = newDur;
+            if (curEl) curEl.textContent = "0:00";
+            if (seek) seek.value = "0";
+            if (dlEl && src) dlEl.setAttribute("href", src);
+
+            if (src) {
+              audio.pause();
+              audio.setAttribute("src", src);
+              audio.load();
+              audio.playbackRate = speeds[speedIdx];
+              if (wasPlaying) {
+                var p = audio.play();
+                if (p && p.catch) p.catch(function () {});
+              }
+            }
+            showToast("已切換 Podcast 語言：" + this.textContent);
+          });
+        }
 
         function syncPlayUI() {
           var playing = !audio.paused && !audio.ended;

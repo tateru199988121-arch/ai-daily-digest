@@ -48,7 +48,8 @@ SOURCE_LABELS: dict[str, str] = {
     "hf_papers": "HF Daily Papers",
     "hf_models": "HF 熱門模型",
     "github_ai": "GitHub AI",
-    "x": "X",
+    "x": "X 小道消息",
+    "x_grok": "X / Grok 快報",
 }
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
@@ -165,13 +166,31 @@ def _load_issues(output_dir: Path) -> list[dict[str, Any]]:
     return issues
 
 
-def _load_podcasts(output_dir: Path) -> dict[str, dict[str, Any]]:
+PODCAST_LANG_ORDER: tuple[str, ...] = ("zh-TW", "ja", "ko", "en")
+PODCAST_LANG_LABELS: dict[str, str] = {
+    "zh-TW": "🇹🇼 中文",
+    "ja": "🇯🇵 日本語",
+    "ko": "🇰🇷 한국어",
+    "en": "🇺🇸 English",
+}
+
+
+def _detect_podcast_date_and_lang(stem: str) -> tuple[str, str]:
+    for suffix, code in (("-ja", "ja"), ("-ko", "ko"), ("-en", "en")):
+        if stem.endswith(suffix):
+            return _safe_date_slug(stem[: -len(suffix)]), code
+    return _safe_date_slug(stem), "zh-TW"
+
+
+def _load_podcasts(output_dir: Path) -> dict[str, list[dict[str, Any]]]:
     podcast_dir = output_dir / "podcast"
     if not podcast_dir.is_dir():
         return {}
-    podcasts: dict[str, dict[str, Any]] = {}
+    by_date: dict[str, list[dict[str, Any]]] = {}
     for mp3_path in sorted(podcast_dir.glob("*.mp3")):
-        slug = _safe_date_slug(mp3_path.stem)
+        if mp3_path.name.startswith("."):
+            continue
+        date_slug, detected_lang = _detect_podcast_date_and_lang(mp3_path.stem)
         meta_path = mp3_path.with_suffix(".json")
         meta: dict[str, Any] = {}
         if meta_path.is_file():
@@ -181,17 +200,32 @@ def _load_podcasts(output_dir: Path) -> dict[str, dict[str, Any]]:
                     meta = loaded
             except (ValueError, OSError):
                 meta = {}
-        podcasts[slug] = {
-            "date": str(meta.get("date") or slug),
-            "slug": slug,
-            "mp3_path": mp3_path,
-            "title": str(meta.get("title") or f"AI 每日日報雙人早報 {slug}"),
-            "voice": str(meta.get("voice") or "dual"),
-            "topic_count": _parse_score(meta.get("topic_count")),
-            "duration_sec": _parse_score(meta.get("duration_sec")) or 180,
-            "script": str(meta.get("script") or "").strip(),
-        }
-    return podcasts
+        lang = str(meta.get("lang") or detected_lang)
+        file_stem = _safe_date_slug(mp3_path.stem)
+        by_date.setdefault(date_slug, []).append(
+            {
+                "date": str(meta.get("date") or date_slug),
+                "slug": date_slug,
+                "file_stem": file_stem,
+                "lang": lang,
+                "lang_label": str(
+                    meta.get("lang_label") or PODCAST_LANG_LABELS.get(lang, lang)
+                ),
+                "mp3_path": mp3_path,
+                "title": str(meta.get("title") or f"AI 每日日報雙人早報 {date_slug}"),
+                "voice": str(meta.get("voice") or "dual"),
+                "speakers": meta.get("speakers")
+                if isinstance(meta.get("speakers"), list)
+                else ["小晴", "阿凱"],
+                "topic_count": _parse_score(meta.get("topic_count")),
+                "duration_sec": _parse_score(meta.get("duration_sec")) or 180,
+                "script": str(meta.get("script") or "").strip(),
+            }
+        )
+    order_map = {code: idx for idx, code in enumerate(PODCAST_LANG_ORDER)}
+    for items in by_date.values():
+        items.sort(key=lambda p: order_map.get(p["lang"], 99))
+    return by_date
 
 
 def _format_duration_label(seconds: int) -> str:
@@ -200,47 +234,94 @@ def _format_duration_label(seconds: int) -> str:
     return f"{mins}:{rem:02d}"
 
 
-def _render_podcast_player(
-    podcast: dict[str, Any] | None, *, asset_prefix: str
-) -> str:
-    if not podcast:
-        return ""
-    audio_href = f'{asset_prefix}audio/{podcast["slug"]}.mp3'
-    title = _esc(podcast["title"])
-    duration_label = _format_duration_label(podcast["duration_sec"])
-    voice_raw = str(podcast.get("voice") or "")
+def _format_voice_meta(pod: dict[str, Any]) -> str:
+    duration_label = _format_duration_label(pod["duration_sec"])
+    voice_raw = str(pod.get("voice") or "")
     if "gemini-tts" in voice_raw:
         voice_label = "雙人真人感對談（Gemini Audio）"
     elif "dual" in voice_raw:
-        voice_label = "男女雙人台灣腔對談"
+        voice_label = "男女雙人對談"
     elif "YunJhe" in voice_raw:
         voice_label = "台灣男聲"
     else:
         voice_label = "台灣女聲"
-    topic_count = int(podcast.get("topic_count") or 0)
+    topic_count = int(pod.get("topic_count") or 0)
     topic_part = f" · 精選 {topic_count} 則重點" if topic_count > 0 else ""
-    script_text = podcast.get("script") or ""
+    return f"{voice_label}{topic_part} · 約 {duration_label}"
+
+
+def _render_transcript_paragraphs(pod: dict[str, Any]) -> str:
+    script_text = pod.get("script") or ""
+    if not script_text:
+        return ""
+    speakers = pod.get("speakers") or ["小晴", "阿凱"]
+    spk_a = str(speakers[0]) if len(speakers) > 0 else "小晴"
+    spk_b = str(speakers[1]) if len(speakers) > 1 else "阿凱"
+    paras: list[str] = []
+    for raw_line in script_text.splitlines():
+        line = raw_line.strip()
+        if not line:
+            continue
+        if line.startswith(f"{spk_a}：") or line.startswith(f"{spk_a}:"):
+            body = line[len(spk_a) + 1 :].strip()
+            paras.append(f'<p><strong class="spk-a">{_esc(spk_a)}</strong>：{_esc(body)}</p>')
+        elif line.startswith(f"{spk_b}：") or line.startswith(f"{spk_b}:"):
+            body = line[len(spk_b) + 1 :].strip()
+            paras.append(f'<p><strong class="spk-b">{_esc(spk_b)}</strong>：{_esc(body)}</p>')
+        else:
+            paras.append(f"<p>{_esc(line)}</p>")
+    return "".join(paras)
+
+
+def _render_podcast_player(
+    podcasts: list[dict[str, Any]] | None, *, asset_prefix: str
+) -> str:
+    if not podcasts:
+        return ""
+    primary = podcasts[0]
+    audio_href = f'{asset_prefix}audio/{primary["file_stem"]}.mp3'
+    title = _esc(primary["title"])
+    duration_label = _format_duration_label(primary["duration_sec"])
+    meta_label = _format_voice_meta(primary)
+
+    lang_tabs_html = ""
+    if len(podcasts) > 1:
+        tab_btns: list[str] = []
+        for idx, pod in enumerate(podcasts):
+            p_audio = f'{asset_prefix}audio/{pod["file_stem"]}.mp3'
+            p_dur = _format_duration_label(pod["duration_sec"])
+            p_meta = _format_voice_meta(pod)
+            active_cls = " is-active" if idx == 0 else ""
+            tab_btns.append(
+                f'<button type="button" class="pod-lang-btn{active_cls}" '
+                f'data-pod-lang="{_esc(pod["lang"])}" '
+                f'data-pod-src="{_esc(p_audio)}" '
+                f'data-pod-title="{_esc(pod["title"])}" '
+                f'data-pod-meta="{_esc(p_meta)}" '
+                f'data-pod-dur="{_esc(p_dur)}">'
+                f'{_esc(pod["lang_label"])}</button>'
+            )
+        lang_tabs_html = (
+            '      <div class="podcast-lang-bar" role="tablist" aria-label="切換 Podcast 語言">\n'
+            f'        {"".join(tab_btns)}\n'
+            "      </div>\n"
+        )
+
+    transcript_panels: list[str] = []
+    for idx, pod in enumerate(podcasts):
+        body_html = _render_transcript_paragraphs(pod)
+        if not body_html:
+            continue
+        hidden_cls = "" if idx == 0 else " is-hidden"
+        transcript_panels.append(
+            f'<div class="podcast-transcript-body{hidden_cls}" data-pod-transcript="{_esc(pod["lang"])}">{body_html}</div>'
+        )
     transcript_html = ""
-    if script_text:
-        paras: list[str] = []
-        for raw_line in script_text.splitlines():
-            line = raw_line.strip()
-            if not line:
-                continue
-            if line.startswith("小晴："):
-                paras.append(
-                    f'<p><strong class="spk-a">小晴</strong>：{_esc(line[3:])}</p>'
-                )
-            elif line.startswith("阿凱："):
-                paras.append(
-                    f'<p><strong class="spk-b">阿凱</strong>：{_esc(line[3:])}</p>'
-                )
-            else:
-                paras.append(f"<p>{_esc(line)}</p>")
+    if transcript_panels:
         transcript_html = (
             '      <details class="podcast-transcript">\n'
             '        <summary>📄 展開今日對談逐字稿</summary>\n'
-            f'        <div class="podcast-transcript-body">{"".join(paras)}</div>\n'
+            f'        {"".join(transcript_panels)}\n'
             "      </details>\n"
         )
 
@@ -249,14 +330,15 @@ def _render_podcast_player(
         '      <div class="podcast-top">\n'
         '        <div class="podcast-head-left">\n'
         '          <span class="podcast-badge">🎧 通勤 AI PODCAST</span>\n'
-        f'          <span class="podcast-meta-chip">{_esc(voice_label)}{_esc(topic_part)} · 約 {_esc(duration_label)}</span>\n'
+        f'          <span class="podcast-meta-chip" data-pod-meta-label>{_esc(meta_label)}</span>\n'
         "        </div>\n"
         '        <div class="podcast-eq" aria-hidden="true">'
         "<span></span><span></span><span></span><span></span><span></span>"
         "</div>\n"
         "      </div>\n"
-        f'      <h2 class="podcast-title">{title}</h2>\n'
-        '      <p class="podcast-desc">依當天重要新聞量動態調整長度，一男一女自然聊完今天最關鍵的 AI 動態與延伸觀點。</p>\n'
+        f"{lang_tabs_html}"
+        f'      <h2 class="podcast-title" data-pod-title-el>{title}</h2>\n'
+        '      <p class="podcast-desc">依當天重要新聞量動態調整長度，一男一女自然聊完今天最關鍵的 AI 動態與延伸觀點（支援多語切換）。</p>\n'
         '      <div class="podcast-controls">\n'
         '        <button type="button" class="podcast-play-btn" data-pod-play aria-label="播放或暫停">▶</button>\n'
         '        <div class="podcast-progress-wrap">\n'
@@ -270,7 +352,7 @@ def _render_podcast_player(
         '          <button type="button" class="btn btn-sm" data-pod-skip="-15" title="倒轉 15 秒">-15s</button>\n'
         '          <button type="button" class="btn btn-sm" data-pod-skip="15" title="快轉 15 秒">+15s</button>\n'
         '          <button type="button" class="btn btn-sm" data-pod-speed title="切換播放倍速">1.0x</button>\n'
-        f'          <a class="btn btn-sm" href="{_esc(audio_href)}" download>⬇ MP3</a>\n'
+        f'          <a class="btn btn-sm" data-pod-download href="{_esc(audio_href)}" download>⬇ MP3</a>\n'
         "        </div>\n"
         "      </div>\n"
         f'      <audio preload="metadata" data-pod-audio src="{_esc(audio_href)}"></audio>\n'
@@ -1399,10 +1481,11 @@ def build_site(output_dir: str = "output", public_dir: str = "public") -> list[s
     if podcasts:
         audio_dir = pub_path / "audio"
         audio_dir.mkdir(parents=True, exist_ok=True)
-        for slug, pod in podcasts.items():
-            dst_mp3 = audio_dir / f"{slug}.mp3"
-            shutil.copy2(pod["mp3_path"], dst_mp3)
-            generated.append(str(dst_mp3))
+        for pod_list in podcasts.values():
+            for pod in pod_list:
+                dst_mp3 = audio_dir / f'{pod["file_stem"]}.mp3'
+                shutil.copy2(pod["mp3_path"], dst_mp3)
+                generated.append(str(dst_mp3))
 
     for asset_name in ("style.css", "app.js"):
         src_asset = STATIC_DIR / asset_name

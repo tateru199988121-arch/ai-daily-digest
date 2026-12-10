@@ -1,4 +1,4 @@
-"""每日通勤 AI Podcast 自動生成器：動態選題 → 雙人台灣口語腳本 → Gemini 原生真人感雙人 TTS（自動備援雙聲線 edge-tts）。"""
+"""每日通勤 AI Podcast 多語系工廠：動態選題 → 雙人自然對談腳本（中/日/韓/英）→ Gemini 原生真人感雙人 TTS（自動備援該國雙聲線 edge-tts）。"""
 
 from __future__ import annotations
 
@@ -22,26 +22,122 @@ import httpx
 
 TAIPEI_TZ = ZoneInfo("Asia/Taipei")
 
-# 雙人主持人設定
 SPEAKER_A = "小晴"
 SPEAKER_B = "阿凱"
 
-# Gemini 原生多講者 TTS（NotebookLM 同級真人感）
 DEFAULT_GEMINI_SCRIPT_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_GEMINI_TTS_MODELS = (
     "gemini-3.1-flash-tts-preview",
     "gemini-2.5-flash-preview-tts",
 )
-GEMINI_VOICE_A = "Aoede"   # 親切自然女聲
-GEMINI_VOICE_B = "Puck"    # 輕鬆俐落男聲
 
-# edge-tts 台灣雙聲線自動備援
-EDGE_VOICE_A = "zh-TW-HsiaoChenNeural"
-EDGE_VOICE_B = "zh-TW-YunJheNeural"
+LANG_CONFIGS: dict[str, dict[str, Any]] = {
+    "zh-TW": {
+        "code": "zh-TW",
+        "suffix": "",
+        "label": "🇹🇼 中文",
+        "rss_lang": "zh-tw",
+        "speaker_a": "小晴",
+        "speaker_b": "阿凱",
+        "gemini_voice_a": "Aoede",
+        "gemini_voice_b": "Puck",
+        "edge_voice_a": "zh-TW-HsiaoChenNeural",
+        "edge_voice_b": "zh-TW-YunJheNeural",
+        "title_tpl": "AI 每日日報雙人早報 {date}",
+        "show_title": "AI 每日日報 · 通勤雙人 Podcast",
+        "show_desc": "每天台灣時間 07:00 更新，依當日重要新聞動態調整片長，由 AI 雙人自然台灣口語帶你掌握全球 AI 關鍵突破。（本節目使用 AI 語音合成）",
+        "tts_style_prompt": "請以自然親切、有情緒起伏與呼吸停頓的台灣國語 Podcast 雙人聊天語氣唸出以下對話，像兩位台灣科技朋友在錄節目，完全不要有機器朗讀感：",
+        "script_instruction": (
+            "請用自然道地的**繁體中文（台灣口語）**撰寫「小晴（女，主講）」與「阿凱（男，資深工程師）」的雙人 Podcast 對談。"
+            "每行必須以 `小晴：` 或 `阿凱：` 開頭。開場第一句請自然帶過「本節目由 AI 語音為您播報」。"
+            "把相關新聞串成主題自然聊天，穿插口語互動與技術／產業觀點，不要條列唸稿、不要 Markdown、不要舞台括號、不要網址。"
+        ),
+        "char_ranges": ((750, 1050), (1350, 1800), (1900, 2500)),
+        "chars_per_sec": 4.4,
+    },
+    "ja": {
+        "code": "ja",
+        "suffix": "-ja",
+        "label": "🇯🇵 日本語",
+        "rss_lang": "ja",
+        "speaker_a": "ミカ",
+        "speaker_b": "ケンジ",
+        "gemini_voice_a": "Aoede",
+        "gemini_voice_b": "Puck",
+        "edge_voice_a": "ja-JP-NanamiNeural",
+        "edge_voice_b": "ja-JP-KeitaNeural",
+        "title_tpl": "AIデイリー速報ポッドキャスト {date}",
+        "show_title": "AI デイリー速報 · 通勤AIポッドキャスト",
+        "show_desc": "世界の最新AIニュースを毎朝わかりやすく日本語の掛け合いで解説する通勤ポッドキャスト。（本番組はAI音声で配信しています）",
+        "tts_style_prompt": "以下の日本語ポッドキャストの掛け合いを、自然で親しみやすい会話調・適度な間と抑揚で読み上げてください（機械的な棒読みは禁止）：",
+        "script_instruction": (
+            "自然な**日本語**で、テック系ポッドキャストのホスト「ミカ（女性・進行役）」と「ケンジ（男性・シニアエンジニア）」の掛け合い台本を作成してください。"
+            "各発言行は必ず `ミカ：` または `ケンジ：` で始めてください。冒頭で「AI音声でお届けします」と自然に一言入れてください。"
+            "関連ニュースをまとめて会話のように深掘りし、日本のエンジニアやビジネスパーソンへの影響も語ってください。Markdown記号・ト書き括弧・URLは一切書かないでください。"
+        ),
+        "char_ranges": ((850, 1150), (1500, 2000), (2100, 2700)),
+        "chars_per_sec": 5.2,
+    },
+    "ko": {
+        "code": "ko",
+        "suffix": "-ko",
+        "label": "🇰🇷 한국어",
+        "rss_lang": "ko",
+        "speaker_a": "지은",
+        "speaker_b": "민수",
+        "gemini_voice_a": "Aoede",
+        "gemini_voice_b": "Puck",
+        "edge_voice_a": "ko-KR-SunHiNeural",
+        "edge_voice_b": "ko-KR-InJoonNeural",
+        "title_tpl": "AI 데일리 브리핑 팟캐스트 {date}",
+        "show_title": "AI 데일리 브리핑 · 출근길 AI 팟캐스트",
+        "show_desc": "글로벌 최신 AI 뉴스와 오픈소스 트렌드를 매일 아침 자연스러운 한국어 대담으로 전해드립니다. (본 방송은 AI 음성으로 제작되었습니다)",
+        "tts_style_prompt": "다음 한국어 테크 팟캐스트 대화를 자연스러운 호흡과 억양, 친근한 대화체로 읽어주세요 (기계적인 낭독 금지):",
+        "script_instruction": (
+            "자연스러운 **한국어**로 테크 팟캐스트 진행자 '지은(여성, 메인 진행)'과 '민수(남성, 시니어 개발자)'의 대담 대본을 작성하세요. "
+            "모든 대사는 반드시 `지은：` 또는 `민수：`으로 시작해야 합니다. 오프닝에 'AI 음성으로 전해드리는 방송입니다'를 자연스럽게 포함하세요. "
+            "관련 뉴스들을 주제별로 엮어 개발자와 업계 관점에서 깊이 있게 대화하세요. 마크다운 기호, 괄호 지문, URL은 절대 넣지 마세요."
+        ),
+        "char_ranges": ((800, 1100), (1400, 1900), (1950, 2550)),
+        "chars_per_sec": 4.8,
+    },
+    "en": {
+        "code": "en",
+        "suffix": "-en",
+        "label": "🇺🇸 English",
+        "rss_lang": "en-us",
+        "speaker_a": "Maya",
+        "speaker_b": "Liam",
+        "gemini_voice_a": "Aoede",
+        "gemini_voice_b": "Puck",
+        "edge_voice_a": "en-US-AriaNeural",
+        "edge_voice_b": "en-US-GuyNeural",
+        "title_tpl": "AI Daily Briefing Podcast {date}",
+        "show_title": "AI Daily Briefing · Global & Asia Tech Podcast",
+        "show_desc": "Daily commuter AI podcast covering frontier model releases, open-source breakthroughs, and Asia hardware supply-chain signals. Hosted by AI voices.",
+        "tts_style_prompt": "Perform this two-host tech podcast dialogue in natural, warm, conversational American English with lively pacing and realistic pauses:",
+        "script_instruction": (
+            "Write a natural, engaging two-host **English** tech podcast script between 'Maya' (female host) and 'Liam' (male senior AI engineer), "
+            "highlighting frontier releases, open-source tools, and Asia/global supply-chain implications. "
+            "Every turn MUST start with `Maya：` or `Liam：` (with a full-width or standard colon). "
+            "Briefly disclose at the intro that the show is hosted by AI voices. "
+            "Group related stories naturally into a real conversation; no markdown symbols, no stage directions in brackets, and no URLs."
+        ),
+        "char_ranges": ((1800, 2500), (3000, 4200), (4200, 5600)),
+        "chars_per_sec": 13.5,
+    },
+}
 
 GEMINI_ENDPOINT = (
     "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
 )
+
+
+def get_lang_config(lang: str) -> dict[str, Any]:
+    cleaned = (lang or "zh-TW").strip()
+    if cleaned not in LANG_CONFIGS:
+        raise ValueError(f"不支援的語言：{lang}（支援：{', '.join(LANG_CONFIGS)}）")
+    return LANG_CONFIGS[cleaned]
 
 
 def select_podcast_entries(issue: dict[str, Any]) -> list[dict[str, Any]]:
@@ -62,7 +158,11 @@ def select_podcast_entries(issue: dict[str, Any]) -> list[dict[str, Any]]:
         except ValueError:
             return 0
 
-    ranked = sorted(entries, key=lambda e: (_score(e), str(e.get("published_at") or "")), reverse=True)
+    ranked = sorted(
+        entries,
+        key=lambda e: (_score(e), str(e.get("published_at") or "")),
+        reverse=True,
+    )
 
     high = [e for e in ranked if _score(e) >= 8]
     if len(high) >= 4:
@@ -75,103 +175,156 @@ def select_podcast_entries(issue: dict[str, Any]) -> list[dict[str, Any]]:
     return ranked[: min(3, len(ranked))]
 
 
-def target_char_range(item_count: int) -> tuple[int, int]:
-    """依當日重要新聞則數動態決定播報字數，有大事多聊、沒大事精簡。"""
+def target_char_range(item_count: int, lang: str = "zh-TW") -> tuple[int, int]:
+    """依當日重要新聞則數與語言動態決定播報字數。"""
+    cfg = get_lang_config(lang)
+    r_small, r_med, r_large = cfg["char_ranges"]
     if item_count <= 3:
-        return 750, 1050
+        return r_small
     if item_count <= 6:
-        return 1350, 1800
-    return 1900, 2500
+        return r_med
+    return r_large
 
 
-def clean_script_for_tts(raw_text: str) -> str:
+def clean_script_for_tts(raw_text: str, lang: str = "zh-TW") -> str:
     """清掉 Markdown、網址與舞台指示，並標準化雙人講者前綴。"""
+    cfg = get_lang_config(lang)
+    spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
     text = re.sub(r"https?://\S+", "", raw_text or "")
     text = re.sub(r"[#*`_~]+", "", text)
-    text = re.sub(r"[\(（\[][^\)）\]]{0,24}[\)）\]]", "", text)
+    text = re.sub(r"[\(（\[][^\)）\]]{0,28}[\)）\]]", "", text)
     lines: list[str] = []
     for raw_line in text.splitlines():
         line = raw_line.strip()
         if not line:
             continue
-        line = re.sub(rf"^{SPEAKER_A}\s*[:：]\s*", f"{SPEAKER_A}：", line)
-        line = re.sub(rf"^{SPEAKER_B}\s*[:：]\s*", f"{SPEAKER_B}：", line)
+        line = re.sub(rf"^{re.escape(spk_a)}\s*[:：]\s*", f"{spk_a}：", line)
+        line = re.sub(rf"^{re.escape(spk_b)}\s*[:：]\s*", f"{spk_b}：", line)
         lines.append(line)
     return "\n".join(lines).strip()
 
 
-def parse_dialogue_turns(script: str) -> list[tuple[str, str]]:
+def parse_dialogue_turns(script: str, lang: str = "zh-TW") -> list[tuple[str, str]]:
     """將腳本解析為 [(speaker, text), ...] 對話輪次。"""
+    cfg = get_lang_config(lang)
+    spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
     turns: list[tuple[str, str]] = []
-    current_speaker = SPEAKER_A
+    current_speaker = spk_a
     for raw_line in script.splitlines():
         line = raw_line.strip()
         if not line:
             continue
-        if line.startswith(f"{SPEAKER_A}："):
-            current_speaker = SPEAKER_A
-            body = line[len(f"{SPEAKER_A}：") :].strip()
-        elif line.startswith(f"{SPEAKER_B}："):
-            current_speaker = SPEAKER_B
-            body = line[len(f"{SPEAKER_B}：") :].strip()
+        if line.startswith(f"{spk_a}："):
+            current_speaker = spk_a
+            body = line[len(f"{spk_a}：") :].strip()
+        elif line.startswith(f"{spk_b}："):
+            current_speaker = spk_b
+            body = line[len(f"{spk_b}：") :].strip()
+        elif line.startswith(f"{spk_a}:"):
+            current_speaker = spk_a
+            body = line[len(f"{spk_a}:") :].strip()
+        elif line.startswith(f"{spk_b}:"):
+            current_speaker = spk_b
+            body = line[len(f"{spk_b}:") :].strip()
         else:
             body = line
         if not body:
             continue
-        if turns and turns[-1][0] == current_speaker and len(turns[-1][1]) + len(body) < 220:
+        max_merge = 420 if lang == "en" else 220
+        if turns and turns[-1][0] == current_speaker and len(turns[-1][1]) + len(body) < max_merge:
             turns[-1] = (current_speaker, turns[-1][1] + " " + body)
         else:
             turns.append((current_speaker, body))
     return turns
 
 
-def build_template_script(issue: dict[str, Any]) -> str:
+def build_template_script(issue: dict[str, Any], lang: str = "zh-TW") -> str:
     """確定性保底雙人對話腳本：無需 LLM 也能產生自然流暢的動態長度早報。"""
-    issue_date = str(issue.get("date") or "今天")
+    cfg = get_lang_config(lang)
+    spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
+    issue_date = str(issue.get("date") or "today")
     picked = select_podcast_entries(issue)
     keywords = issue.get("keywords") if isinstance(issue.get("keywords"), list) else []
     learn = issue.get("learn") if isinstance(issue.get("learn"), dict) else None
 
-    lines: list[str] = [
-        f"{SPEAKER_A}：哈囉大家早安，歡迎收聽 {issue_date} 的 AI 每日日報通勤早報，我是小晴。",
-        f"{SPEAKER_B}：早安，我是阿凱。今天總共幫大家挑出 {len(picked)} 則最關鍵的 AI 動態，份量滿紮實的，我們直接切重點來聊吧！",
-    ]
+    if lang == "en":
+        lines = [
+            f"{spk_a}：Good morning! Welcome to the AI Daily Briefing for {issue_date}, hosted by AI voices. I'm Maya.",
+            f"{spk_b}：And I'm Liam. We picked {len(picked)} high-impact AI stories today, so let's jump right in.",
+        ]
+        for idx, entry in enumerate(picked):
+            t = str(entry.get("title") or "").strip()
+            s = str(entry.get("summary") or "").strip()
+            if idx % 2 == 0:
+                lines.append(f"{spk_a}：First up, {t}. {s}")
+                lines.append(f"{spk_b}：That's a big signal for developers and teams building AI agents right now.")
+            else:
+                lines.append(f"{spk_b}：Another major headline today: {t}. {s}")
+                lines.append(f"{spk_a}：Definitely one to watch closely as the ecosystem moves fast.")
+        lines.append(f"{spk_a}：All original links are on our website. Have a great commute, and see you tomorrow!")
+        return "\n".join(lines)
 
+    if lang == "ja":
+        lines = [
+            f"{spk_a}：おはようございます！AI音声でお届けする {issue_date} のAIデイリー速報、ミカです。",
+            f"{spk_b}：ケンジです。今日は特に重要なAIニュースを {len(picked)} 件ピックアップしました。さっそく見ていきましょう。",
+        ]
+        for idx, entry in enumerate(picked):
+            t = str(entry.get("title") or "").strip()
+            s = str(entry.get("summary") or "").strip()
+            spk = spk_a if idx % 2 == 0 else spk_b
+            lines.append(f"{spk}：続いての注目ニュースです。{t}。{s}")
+        lines.append(f"{spk_a}：詳しい原文リンクはサイトにまとめてあります。今日も良い一日を！")
+        return "\n".join(lines)
+
+    if lang == "ko":
+        lines = [
+            f"{spk_a}：안녕하세요! AI 음성으로 전해드리는 {issue_date} AI 데일리 브리핑, 지은입니다.",
+            f"{spk_b}：민수입니다. 오늘은 꼭 알아야 할 핵심 AI 소식 {len(picked)} 가지를 골라왔습니다.",
+        ]
+        for idx, entry in enumerate(picked):
+            t = str(entry.get("title") or "").strip()
+            s = str(entry.get("summary") or "").strip()
+            spk = spk_a if idx % 2 == 0 else spk_b
+            lines.append(f"{spk}：다음 주요 소식입니다. {t}. {s}")
+        lines.append(f"{spk_a}：모든 원문 링크는 웹사이트에서 확인하실 수 있습니다. 좋은 하루 보내세요!")
+        return "\n".join(lines)
+
+    lines = [
+        f"{spk_a}：哈囉大家早安，歡迎收聽由 AI 語音為您播報的 {issue_date} AI 每日日報通勤早報，我是小晴。",
+        f"{spk_b}：早安，我是阿凱。今天總共幫大家挑出 {len(picked)} 則最關鍵的 AI 動態，份量滿紮實的，我們直接切重點來聊吧！",
+    ]
     for idx, entry in enumerate(picked):
         title = str(entry.get("title") or "").strip()
         summary = str(entry.get("summary") or "").strip()
         category = str(entry.get("category") or "AI").strip()
         if idx % 2 == 0:
-            lines.append(f"{SPEAKER_A}：先來看這則跟{category}有關的焦點，{title}。{summary}")
-            lines.append(f"{SPEAKER_B}：沒錯，這件事其實滿值得持續追蹤，對接下來整個生態系的發展影響不小。")
+            lines.append(f"{spk_a}：先來看這則跟{category}有關的焦點，{title}。{summary}")
+            lines.append(f"{spk_b}：沒錯，這件事其實滿值得持續追蹤，對接下來整個生態系的發展影響不小。")
         else:
-            lines.append(f"{SPEAKER_B}：接著換我分享這則也很受矚目的消息，{title}。{summary}")
-            lines.append(f"{SPEAKER_A}：對啊，現在 AI 演進的速度真的越來越快，每天通勤聽一下才不會脫節。")
-
+            lines.append(f"{spk_b}：接著換我分享這則也很受矚目的消息，{title}。{summary}")
+            lines.append(f"{spk_a}：對啊，現在 AI 演進的速度真的越來越快，每天通勤聽一下才不會脫節。")
     if keywords:
         kw_text = "、".join(str(k) for k in keywords[:5])
-        lines.append(f"{SPEAKER_A}：另外今天討論度衝高最明顯的關鍵字包含 {kw_text}，大家可以在網站的即時快訊裡直接點標籤看細節。")
-
+        lines.append(f"{spk_a}：另外今天討論度衝高最明顯的關鍵字包含 {kw_text}，大家可以在網站的即時快訊裡直接點標籤看細節。")
     if learn:
         l_title = str(learn.get("title") or "").strip()
         l_summary = str(learn.get("summary") or "").strip()
-        lines.append(f"{SPEAKER_B}：最後聊一下今天可以學什麼，推薦大家可以去看看「{l_title}」。{l_summary}")
-
-    lines.append(f"{SPEAKER_A}：以上就是今天的 AI 每日日報通勤對談，所有新聞的完整原文連結都在網站上。祝你通勤順利，我們明天早上見！")
-    lines.append(f"{SPEAKER_B}：明天見，掰掰！")
+        lines.append(f"{spk_b}：最後聊一下今天可以學什麼，推薦大家可以去看看「{l_title}」。{l_summary}")
+    lines.append(f"{spk_a}：以上就是今天的 AI 每日日報通勤對談，所有新聞的完整原文連結都在網站上。祝你通勤順利，我們明天早上見！")
+    lines.append(f"{spk_b}：明天見，掰掰！")
     return "\n".join(lines)
 
 
-def _prompt_payload(issue: dict[str, Any]) -> str:
-    template = (
-        Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
-    ).read_text(encoding="utf-8")
+def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
+    cfg = get_lang_config(lang)
     picked = select_podcast_entries(issue)
-    min_chars, max_chars = target_char_range(len(picked))
+    min_chars, max_chars = target_char_range(len(picked), lang=lang)
     slim = {
         "date": issue.get("date"),
+        "language": lang,
         "selected_count": len(picked),
-        "target_chars": f"{min_chars}～{max_chars} 字",
+        "target_length": f"{min_chars}-{max_chars} chars",
         "highlights": [
             {
                 "title": e.get("title"),
@@ -185,10 +338,17 @@ def _prompt_payload(issue: dict[str, Any]) -> str:
         "rising_keywords": (issue.get("keywords") or [])[:6],
         "learn": issue.get("learn"),
     }
-    return template + "\n\n今日日報資料：\n" + json.dumps(slim, ensure_ascii=False, indent=2)
+    if lang == "zh-TW":
+        template = (
+            Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
+        ).read_text(encoding="utf-8")
+        intro = template + "\n\n補充規定：開場第一句請自然帶過「本節目由 AI 語音為您播報」。"
+    else:
+        intro = cfg["script_instruction"]
+    return intro + "\n\nInput JSON:\n" + json.dumps(slim, ensure_ascii=False, indent=2)
 
 
-def _script_via_gemini(prompt: str) -> str:
+def _script_via_gemini(prompt: str, lang: str) -> str:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("缺少 GEMINI_API_KEY")
@@ -207,13 +367,13 @@ def _script_via_gemini(prompt: str) -> str:
     payload = resp.json()
     parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
     text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
-    cleaned = clean_script_for_tts(text)
+    cleaned = clean_script_for_tts(text, lang=lang)
     if len(cleaned) < 200:
         raise RuntimeError("Gemini 產出的播報腳本過短")
     return cleaned
 
 
-def _script_via_agy(prompt: str) -> str:
+def _script_via_agy(prompt: str, lang: str) -> str:
     result = subprocess.run(
         [
             "agy",
@@ -237,25 +397,27 @@ def _script_via_agy(prompt: str) -> str:
     payload = json.loads(result.stdout)
     if not isinstance(payload, dict) or payload.get("status") != "SUCCESS":
         raise RuntimeError("agy 狀態非 SUCCESS")
-    cleaned = clean_script_for_tts(str(payload.get("response") or ""))
+    cleaned = clean_script_for_tts(str(payload.get("response") or ""), lang=lang)
     if len(cleaned) < 200:
         raise RuntimeError("agy 產出的播報腳本過短")
     return cleaned
 
 
-def generate_script(issue: dict[str, Any], backend: str = "gemini") -> tuple[str, str]:
-    """依指定後端產出雙人對談播報腳本；失敗時自動降級至保底口語模板。"""
+def generate_script(
+    issue: dict[str, Any], backend: str = "gemini", lang: str = "zh-TW"
+) -> tuple[str, str]:
+    """依指定語言與後端產出雙人對談播報腳本；失敗時自動降級至保底口語模板。"""
     if backend == "template":
-        return build_template_script(issue), "template"
-    prompt = _prompt_payload(issue)
+        return build_template_script(issue, lang=lang), "template"
+    prompt = _prompt_payload(issue, lang=lang)
     try:
         if backend == "gemini":
-            return _script_via_gemini(prompt), "gemini"
+            return _script_via_gemini(prompt, lang=lang), "gemini"
         if backend == "agy":
-            return _script_via_agy(prompt), "agy"
+            return _script_via_agy(prompt, lang=lang), "agy"
     except Exception as exc:
-        print(f"警告：{backend} Podcast 腳本生成失敗，改用保底口語模板（{type(exc).__name__}: {exc}）")
-    return build_template_script(issue), "template"
+        print(f"警告：{backend} ({lang}) Podcast 腳本生成失敗，改用保底口語模板（{type(exc).__name__}: {exc}）")
+    return build_template_script(issue, lang=lang), "template"
 
 
 def _group_turns_for_tts(
@@ -290,7 +452,7 @@ def _pcm_to_mp3(pcm_bytes: bytes, out_mp3: Path, sample_rate: int = 24000) -> fl
             wf.setsampwidth(2)
             wf.setframerate(sample_rate)
             wf.writeframes(pcm_bytes)
-        tmp_mp3 = out_mp3.with_suffix(".mp3.tmp")
+        tmp_mp3 = out_mp3.with_name(f".{out_mp3.stem}.tmp.mp3")
         proc = subprocess.run(
             [
                 ffmpeg_bin,
@@ -303,6 +465,8 @@ def _pcm_to_mp3(pcm_bytes: bytes, out_mp3: Path, sample_rate: int = 24000) -> fl
                 "libmp3lame",
                 "-b:a",
                 "96k",
+                "-f",
+                "mp3",
                 str(tmp_mp3),
             ],
             capture_output=True,
@@ -316,16 +480,20 @@ def _pcm_to_mp3(pcm_bytes: bytes, out_mp3: Path, sample_rate: int = 24000) -> fl
     return duration
 
 
-def _synthesize_gemini_tts(script: str, out_mp3: Path) -> tuple[str, float]:
-    """透過 Gemini 原生多講者 TTS 合成高自然度雙人台灣口語 Podcast，回傳 (engine_label, duration_sec)。"""
+def _synthesize_gemini_tts(
+    script: str, out_mp3: Path, lang: str = "zh-TW"
+) -> tuple[str, float]:
+    """透過 Gemini 原生多講者 TTS 合成高自然度雙人 Podcast。"""
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("缺少 GEMINI_API_KEY，無法使用 Gemini 原生 TTS")
 
-    turns = parse_dialogue_turns(script)
+    cfg = get_lang_config(lang)
+    turns = parse_dialogue_turns(script, lang=lang)
     if not turns:
         raise RuntimeError("腳本無有效對話輪次")
-    groups = _group_turns_for_tts(turns, max_chars=850)
+    group_limit = 1600 if lang == "en" else 850
+    groups = _group_turns_for_tts(turns, max_chars=group_limit)
 
     preferred_model = os.environ.get("GEMINI_TTS_MODEL", "").strip()
     model_candidates = (
@@ -342,11 +510,7 @@ def _synthesize_gemini_tts(script: str, out_mp3: Path) -> tuple[str, float]:
         ok = True
         for idx, grp in enumerate(groups):
             dialogue_text = "\n".join(f"{spk}: {txt}" for spk, txt in grp)
-            prompt = (
-                "請以自然親切、有情緒起伏與呼吸停頓的台灣國語 Podcast 雙人聊天語氣唸出以下對話，"
-                "像兩位台灣科技朋友在錄節目，完全不要有機器朗讀感：\n\n"
-                + dialogue_text
-            )
+            prompt = cfg["tts_style_prompt"] + "\n\n" + dialogue_text
             body = {
                 "contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {
@@ -355,15 +519,19 @@ def _synthesize_gemini_tts(script: str, out_mp3: Path) -> tuple[str, float]:
                         "multiSpeakerVoiceConfig": {
                             "speakerVoiceConfigs": [
                                 {
-                                    "speaker": SPEAKER_A,
+                                    "speaker": cfg["speaker_a"],
                                     "voiceConfig": {
-                                        "prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE_A}
+                                        "prebuiltVoiceConfig": {
+                                            "voiceName": cfg["gemini_voice_a"]
+                                        }
                                     },
                                 },
                                 {
-                                    "speaker": SPEAKER_B,
+                                    "speaker": cfg["speaker_b"],
                                     "voiceConfig": {
-                                        "prebuiltVoiceConfig": {"voiceName": GEMINI_VOICE_B}
+                                        "prebuiltVoiceConfig": {
+                                            "voiceName": cfg["gemini_voice_b"]
+                                        }
                                     },
                                 },
                             ]
@@ -409,7 +577,6 @@ def _synthesize_gemini_tts(script: str, out_mp3: Path) -> tuple[str, float]:
                 sample_rate = int(m_rate.group(1))
             pcm_chunk = base64.b64decode(inline["data"])
             pcm_all.extend(pcm_chunk)
-            # 段落間加入 320ms 自然呼吸空白
             if idx + 1 < len(groups):
                 pcm_all.extend(b"\x00" * int(sample_rate * 2 * 0.32))
 
@@ -420,11 +587,14 @@ def _synthesize_gemini_tts(script: str, out_mp3: Path) -> tuple[str, float]:
     raise RuntimeError(f"Gemini 原生 TTS 全部模型失敗：{last_err}")
 
 
-async def _synthesize_edge_dual_tts(script: str, out_mp3: Path) -> tuple[str, float]:
-    """雙台灣聲線交錯 edge-tts（自動備援，含自然換氣停頓與 ffmpeg 統一響度）。"""
+async def _synthesize_edge_dual_tts(
+    script: str, out_mp3: Path, lang: str = "zh-TW"
+) -> tuple[str, float]:
+    """雙聲線交錯 edge-tts（自動備援，含自然換氣停頓與 ffmpeg 統一響度）。"""
     import edge_tts
 
-    turns = parse_dialogue_turns(script)
+    cfg = get_lang_config(lang)
+    turns = parse_dialogue_turns(script, lang=lang)
     if not turns:
         raise RuntimeError("腳本無有效對話輪次")
 
@@ -435,7 +605,7 @@ async def _synthesize_edge_dual_tts(script: str, out_mp3: Path) -> tuple[str, fl
         raw_concat = bytearray()
 
         for idx, (speaker, text) in enumerate(turns):
-            voice = EDGE_VOICE_A if speaker == SPEAKER_A else EDGE_VOICE_B
+            voice = cfg["edge_voice_a"] if speaker == cfg["speaker_a"] else cfg["edge_voice_b"]
             last_exc: Exception | None = None
             seg_bytes = bytearray()
             for attempt in range(3):
@@ -463,9 +633,8 @@ async def _synthesize_edge_dual_tts(script: str, out_mp3: Path) -> tuple[str, fl
             else:
                 raw_concat.extend(seg_bytes)
 
-        tmp_mp3 = out_mp3.with_suffix(".mp3.tmp")
+        tmp_mp3 = out_mp3.with_name(f".{out_mp3.stem}.tmp.mp3")
         if ffmpeg_bin and seg_files:
-            # 產生 220ms 靜音段插在每次換人講話之間，大幅降低機器連讀感
             silence_mp3 = td_path / "pause.mp3"
             subprocess.run(
                 [
@@ -479,6 +648,8 @@ async def _synthesize_edge_dual_tts(script: str, out_mp3: Path) -> tuple[str, fl
                     "0.22",
                     "-q:a",
                     "9",
+                    "-f",
+                    "mp3",
                     str(silence_mp3),
                 ],
                 capture_output=True,
@@ -508,6 +679,8 @@ async def _synthesize_edge_dual_tts(script: str, out_mp3: Path) -> tuple[str, fl
                     "libmp3lame",
                     "-b:a",
                     "96k",
+                    "-f",
+                    "mp3",
                     str(tmp_mp3),
                 ],
                 capture_output=True,
@@ -523,37 +696,56 @@ async def _synthesize_edge_dual_tts(script: str, out_mp3: Path) -> tuple[str, fl
             os.replace(tmp_mp3, out_mp3)
 
     char_count = len(re.sub(r"\s+", "", script))
-    return "edge-tts-dual", max(30.0, char_count / 4.4)
+    return f"edge-tts-dual ({lang})", max(30.0, char_count / float(cfg["chars_per_sec"]))
 
 
 def default_tts_synth(
-    text: str, out_mp3: Path, tts_engine: str = "auto"
+    text: str, out_mp3: Path, tts_engine: str = "auto", lang: str = "zh-TW"
 ) -> tuple[str, float]:
-    """合成雙人 Podcast MP3：auto 模式優先用 Gemini 原生真人感 TTS，失敗自動切換雙聲線 edge-tts。"""
+    """合成雙人 Podcast MP3：auto 模式優先用 Gemini 原生真人感 TTS，失敗自動切換該語言雙聲線 edge-tts。"""
     out_mp3.parent.mkdir(parents=True, exist_ok=True)
     if tts_engine in {"auto", "gemini"}:
         try:
-            return _synthesize_gemini_tts(text, out_mp3)
+            return _synthesize_gemini_tts(text, out_mp3, lang=lang)
         except Exception as exc:
             if tts_engine == "gemini":
                 raise
-            print(f"提示：Gemini 原生 TTS 暫時無法使用，自動切換雙台灣聲線 edge-tts（{exc}）")
-    return asyncio.run(_synthesize_edge_dual_tts(text, out_mp3))
+            print(f"提示：Gemini 原生 TTS ({lang}) 暫時無法使用，自動切換雙聲線 edge-tts（{exc}）")
+    return asyncio.run(_synthesize_edge_dual_tts(text, out_mp3, lang=lang))
 
 
-def prune_old_podcasts(podcast_dir: Path, keep_latest: int = 7) -> list[str]:
-    """只保留最新 keep_latest 期 MP3 與對應 metadata，避免 Git Repo 空間膨脹。"""
+def _podcast_stem(issue_date: str, lang: str) -> str:
+    cfg = get_lang_config(lang)
+    return f"{issue_date}{cfg['suffix']}"
+
+
+def prune_old_podcasts(podcast_dir: Path, keep_latest: int = 5) -> list[str]:
+    """按語言分組，只保留每種語言最新 keep_latest 期 MP3 與 metadata。"""
     if not podcast_dir.exists() or keep_latest <= 0:
         return []
-    mp3s = sorted(podcast_dir.glob("*.mp3"), reverse=True)
+    buckets: dict[str, list[Path]] = {}
+    for mp3 in podcast_dir.glob("*.mp3"):
+        if mp3.name.startswith("."):
+            continue
+        stem = mp3.stem
+        lang_key = "zh-TW"
+        for code, cfg in LANG_CONFIGS.items():
+            suf = cfg["suffix"]
+            if suf and stem.endswith(suf):
+                lang_key = code
+                break
+        buckets.setdefault(lang_key, []).append(mp3)
+
     removed: list[str] = []
-    for stale in mp3s[keep_latest:]:
-        stale.unlink(missing_ok=True)
-        removed.append(stale.name)
-        meta = stale.with_suffix(".json")
-        if meta.exists():
-            meta.unlink(missing_ok=True)
-            removed.append(meta.name)
+    for lang_files in buckets.values():
+        lang_files.sort(reverse=True)
+        for stale in lang_files[keep_latest:]:
+            stale.unlink(missing_ok=True)
+            removed.append(stale.name)
+            meta = stale.with_suffix(".json")
+            if meta.exists():
+                meta.unlink(missing_ok=True)
+                removed.append(meta.name)
     return removed
 
 
@@ -561,34 +753,47 @@ def generate_podcast_for_issue(
     issue_json_path: Path,
     podcast_dir: Path,
     *,
+    lang: str = "zh-TW",
     backend: str = "gemini",
     tts_engine: str = "auto",
     force: bool = False,
-    keep_latest: int = 7,
-    script_fn: Callable[[dict[str, Any], str], tuple[str, str]] = generate_script,
-    tts_fn: Callable[[str, Path, str], tuple[str, float]] = default_tts_synth,
+    keep_latest: int = 5,
+    script_fn: Callable[..., tuple[str, str]] = generate_script,
+    tts_fn: Callable[..., tuple[str, float]] = default_tts_synth,
 ) -> Path:
-    """為單期日報 JSON 產出雙人對談 MP3 與 metadata JSON，回傳 MP3 路徑。"""
+    """為單期日報 JSON 產出指定語言的雙人對談 MP3 與 metadata JSON。"""
+    cfg = get_lang_config(lang)
     issue = json.loads(issue_json_path.read_text(encoding="utf-8"))
     issue_date = str(issue.get("date") or issue_json_path.stem).strip()
     picked = select_podcast_entries(issue)
     podcast_dir.mkdir(parents=True, exist_ok=True)
 
-    mp3_path = podcast_dir / f"{issue_date}.mp3"
-    meta_path = podcast_dir / f"{issue_date}.json"
+    stem = _podcast_stem(issue_date, lang)
+    mp3_path = podcast_dir / f"{stem}.mp3"
+    meta_path = podcast_dir / f"{stem}.json"
     if mp3_path.is_file() and meta_path.is_file() and not force:
         return mp3_path
 
-    script, used_backend = script_fn(issue, backend)
-    used_tts, duration_sec = tts_fn(script, mp3_path, tts_engine)
+    try:
+        script, used_backend = script_fn(issue, backend, lang)
+    except TypeError:
+        script, used_backend = script_fn(issue, backend)
+
+    try:
+        used_tts, duration_sec = tts_fn(script, mp3_path, tts_engine, lang)
+    except TypeError:
+        used_tts, duration_sec = tts_fn(script, mp3_path, tts_engine)
 
     char_count = len(re.sub(r"\s+", "", script))
     size_bytes = mp3_path.stat().st_size if mp3_path.is_file() else 0
     meta = {
         "date": issue_date,
-        "title": f"AI 每日日報雙人早報 {issue_date}",
+        "lang": lang,
+        "lang_label": cfg["label"],
+        "stem": stem,
+        "title": cfg["title_tpl"].format(date=issue_date),
         "voice": used_tts,
-        "speakers": [SPEAKER_A, SPEAKER_B],
+        "speakers": [cfg["speaker_a"], cfg["speaker_b"]],
         "topic_count": len(picked),
         "backend": used_backend,
         "char_count": char_count,
@@ -613,9 +818,14 @@ def _find_latest_issue_json(output_dir: Path) -> Path | None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="產出每日動態長度台灣雙人 AI 通勤 Podcast MP3")
+    parser = argparse.ArgumentParser(description="產出每日動態長度多語系（中/日/韓/英）AI 通勤 Podcast MP3")
     parser.add_argument("--date", default=None, help="指定日報日期 YYYY-MM-DD（預設最新一期）")
     parser.add_argument("--output-dir", default="output", help="日報 JSON 目錄")
+    parser.add_argument(
+        "--langs",
+        default="zh-TW",
+        help="逗號分隔語言清單，例如 zh-TW,ja,ko,en（預設 zh-TW）",
+    )
     parser.add_argument(
         "--backend",
         choices=("gemini", "agy", "template"),
@@ -626,32 +836,40 @@ def main(argv: list[str] | None = None) -> int:
         "--tts",
         choices=("auto", "gemini", "edge"),
         default="auto",
-        help="語音引擎（auto 優先使用 Gemini 原生真人感雙人 TTS，失敗自動降級為雙台灣聲線 edge-tts）",
+        help="語音引擎（auto 優先使用 Gemini 原生真人感雙人 TTS，失敗自動降級為雙聲線 edge-tts）",
     )
     parser.add_argument("--force", action="store_true", help="即使當天 MP3 已存在也重新生成")
-    parser.add_argument("--keep-latest", type=int, default=7, help="保留最新幾期 MP3")
+    parser.add_argument("--keep-latest", type=int, default=5, help="每種語言保留最新幾期 MP3")
     args = parser.parse_args(argv)
 
     out_dir = Path(args.output_dir)
-    if args.date:
-        issue_path = out_dir / f"{args.date}.json"
-    else:
-        issue_path = _find_latest_issue_json(out_dir)
-
+    issue_path = (
+        out_dir / f"{args.date}.json"
+        if args.date
+        else _find_latest_issue_json(out_dir)
+    )
     if issue_path is None or not issue_path.is_file():
         print("找不到可生成 Podcast 的日報 JSON。")
         return 1
 
-    mp3 = generate_podcast_for_issue(
-        issue_path,
-        out_dir / "podcast",
-        backend=args.backend,
-        tts_engine=args.tts,
-        force=args.force,
-        keep_latest=args.keep_latest,
-    )
-    print(mp3)
-    return 0
+    langs = [token.strip() for token in args.langs.split(",") if token.strip()]
+    any_ok = False
+    for lang in langs:
+        try:
+            mp3 = generate_podcast_for_issue(
+                issue_path,
+                out_dir / "podcast",
+                lang=lang,
+                backend=args.backend,
+                tts_engine=args.tts,
+                force=args.force,
+                keep_latest=args.keep_latest,
+            )
+            print(mp3)
+            any_ok = True
+        except Exception as exc:
+            print(f"警告：{lang} Podcast 產出失敗（{type(exc).__name__}: {exc}）")
+    return 0 if any_ok else 1
 
 
 if __name__ == "__main__":

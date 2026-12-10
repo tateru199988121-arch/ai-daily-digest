@@ -1,0 +1,168 @@
+"""X 預算持久化來源（BudgetedXListSource）、Grok IMAP 收信與 4 語系 Podcast 的離線測試。"""
+
+from datetime import datetime, timezone
+from decimal import Decimal
+from email.message import EmailMessage
+import json
+import xml.etree.ElementTree as ET
+
+import pytest
+
+from cli.podcast import generate_podcast_for_issue
+from site_builder.build import build_site
+from site_builder.feeds import build_public_feeds
+from sources.grok_imap import GrokImapSource, parse_grok_email
+from sources.registry import build_all_sources
+from sources.x_live import BudgetedXListSource, load_budget_ledger
+
+
+@pytest.fixture(autouse=True)
+def deny_network(monkeypatch):
+    def blocked(*args, **kwargs):
+        raise AssertionError("離線測試不准連網")
+
+    monkeypatch.setattr("socket.socket.connect", blocked)
+    monkeypatch.setattr("socket.socket.connect_ex", blocked)
+
+
+def test_budgeted_x_list_source_records_spend_and_blocks_over_budget(tmp_path):
+    ledger = tmp_path / "x_ledger.json"
+    now = datetime(2026, 12, 10, 10, 0, tzinfo=timezone.utc)
+    calls = []
+
+    def fake_get(url, params):
+        calls.append((url, params))
+        return {
+            "data": [
+                {
+                    "id": "1001",
+                    "author_id": "u1",
+                    "created_at": "2026-12-10T09:30:00Z",
+                    "text": "Rumors say GPT-6 preview drops this week!",
+                    "public_metrics": {"like_count": 500, "retweet_count": 120},
+                }
+            ],
+            "includes": {"users": [{"id": "u1", "username": "ai_insider"}]},
+        }
+
+    src = BudgetedXListSource(
+        bearer_token="fake-token",
+        list_id="999",
+        monthly_budget=Decimal("3.10"),  # 12 月 31 天 -> 每日 $0.10 -> 最多 20 則
+        price_per_post=Decimal("0.005"),
+        ledger_path=ledger,
+        http_get=fake_get,
+        now_fn=lambda: now,
+    )
+    since = datetime(2026, 12, 10, 8, 0, tzinfo=timezone.utc)
+    items = src.fetch(since)
+    assert len(items) == 1
+    assert items[0].url == "https://x.com/ai_insider/status/1001"
+    assert calls[0][1]["max_results"] == 20
+
+    m_spent, d_spent = load_budget_ledger(ledger, now)
+    assert m_spent == Decimal("0.005")
+    assert d_spent == Decimal("0.005")
+
+    # 跨日自動歸零當日花費，保留當月累計
+    next_day = datetime(2026, 12, 11, 10, 0, tzinfo=timezone.utc)
+    m2, d2 = load_budget_ledger(ledger, next_day)
+    assert m2 == Decimal("0.005")
+    assert d2 == Decimal("0")
+
+
+def test_parse_grok_email_extracts_items_and_filters_since():
+    msg = EmailMessage()
+    msg["Subject"] = "Grok Daily AI Rumors"
+    msg["From"] = "Grok <noreply@x.ai>"
+    msg["Date"] = "Thu, 10 Dec 2026 06:00:00 +0000"
+    msg.set_content(
+        "OpenAI 傳本週釋出新推論模型\nhttps://x.com/sama/status/123456\n\n"
+        "DeepMind 新開源權重外流測試\nhttps://x.com/demishassabis/status/789012\n"
+    )
+    parsed = parse_grok_email(msg.as_bytes())
+    assert len(parsed.items) == 2
+    assert parsed.items[0].source == "x_grok"
+    assert parsed.items[0].url == "https://x.com/sama/status/123456"
+
+    src = GrokImapSource(
+        host="imap.gmail.com",
+        user="u@example.com",
+        password="app-password",
+        sender_filter="grok",
+        imap_fetch=lambda *a: [msg.as_bytes()],
+    )
+    fetched = src.fetch(datetime(2026, 12, 10, 5, 0, tzinfo=timezone.utc))
+    assert len(fetched) == 2
+    empty = src.fetch(datetime(2026, 12, 10, 7, 0, tzinfo=timezone.utc))
+    assert empty == []
+
+
+def test_build_all_sources_dynamically_enables_x_and_grok_when_env_set(monkeypatch):
+    monkeypatch.setenv("X_BEARER_TOKEN", "tok")
+    monkeypatch.setenv("X_LIST_ID", "12345")
+    monkeypatch.setenv("IMAP_HOST", "imap.gmail.com")
+    monkeypatch.setenv("IMAP_USER", "me@example.com")
+    monkeypatch.setenv("IMAP_PASSWORD", "pw")
+    sources = build_all_sources(lambda _: "", lambda _u, _p: [])
+    names = [s.name for s in sources]
+    assert "x" in names
+    assert "x_grok" in names
+
+
+def test_multilang_podcast_renders_four_lang_tabs_and_four_rss_feeds(tmp_path):
+    out_dir = tmp_path / "output"
+    pub_dir = tmp_path / "public"
+    out_dir.mkdir()
+    issue = {
+        "date": "2026-12-10",
+        "generated_at": "2026-12-10T07:00:00+08:00",
+        "entries": [
+            {
+                "title": "Frontier AI Release",
+                "summary": "Major breakthrough.",
+                "url": "https://example.com/1",
+                "category": "新模型",
+                "score": 9,
+                "source": "x",
+                "published_at": "2026-12-10T01:00:00+00:00",
+                "keywords": ["AI"],
+                "related": [],
+            }
+        ],
+        "top_urls": ["https://example.com/1"],
+        "keywords": ["AI"],
+        "learn": None,
+        "sources": {"x": {"count": 1, "error": None}},
+    }
+    issue_path = out_dir / "2026-12-10.json"
+    issue_path.write_text(json.dumps(issue, ensure_ascii=False), encoding="utf-8")
+
+    def fake_tts(script, out_mp3, tts_engine, lang):
+        out_mp3.write_bytes(b"ID3MP3" * 20)
+        return "gemini-tts (gemini-3.1-flash-tts-preview)", 360.0
+
+    for lang in ("zh-TW", "ja", "ko", "en"):
+        generate_podcast_for_issue(
+            issue_path,
+            out_dir / "podcast",
+            lang=lang,
+            backend="template",
+            tts_fn=fake_tts,
+        )
+
+    build_site(str(out_dir), str(pub_dir))
+    index_html = (pub_dir / "index.html").read_text(encoding="utf-8")
+    for lang in ("zh-TW", "ja", "ko", "en"):
+        assert f'data-pod-lang="{lang}"' in index_html
+    assert (pub_dir / "audio" / "2026-12-10-ja.mp3").is_file()
+    assert (pub_dir / "audio" / "2026-12-10-ko.mp3").is_file()
+    assert (pub_dir / "audio" / "2026-12-10-en.mp3").is_file()
+
+    feeds = build_public_feeds(str(out_dir), str(pub_dir), site_url="https://ai.example.org/")
+    feed_names = {p.split("/")[-1] for p in feeds}
+    assert {"podcast.xml", "podcast-ja.xml", "podcast-ko.xml", "podcast-en.xml"}.issubset(feed_names)
+
+    ja_root = ET.fromstring((pub_dir / "podcast-ja.xml").read_text(encoding="utf-8"))
+    assert ja_root.findtext("./channel/language") == "ja"
+    assert ja_root.find("./channel/item/enclosure").attrib["url"] == "https://ai.example.org/audio/2026-12-10-ja.mp3"

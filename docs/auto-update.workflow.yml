@@ -6,9 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       force_podcast:
-        description: "是否強制重新生成今日雙人 Podcast MP3"
+        description: "是否強制重新生成今日 Podcast MP3"
         required: false
         default: "false"
+      podcast_langs:
+        description: "要產出的語言（預設 zh-TW,ja,ko,en）"
+        required: false
+        default: "zh-TW,ja,ko,en"
 
 permissions:
   contents: write
@@ -40,11 +44,19 @@ jobs:
       - name: Run unit tests guard
         run: pytest -q
 
-      - name: Fetch 26 AI sources, summarize with Gemini, and build site
+      - name: Fetch AI sources (incl. optional X/Grok), summarize, build multi-lang Podcasts & site
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           SITE_URL: "https://tateru199988121-arch.github.io/ai-daily-digest/"
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          X_LIST_ID: ${{ secrets.X_LIST_ID }}
+          X_MONTHLY_BUDGET_USD: ${{ vars.X_MONTHLY_BUDGET_USD || '15' }}
+          X_PRICE_PER_POST_USD: ${{ vars.X_PRICE_PER_POST_USD || '0.005' }}
+          IMAP_HOST: ${{ secrets.IMAP_HOST }}
+          IMAP_USER: ${{ secrets.IMAP_USER }}
+          IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
+          GROK_SENDER_FILTER: ${{ vars.GROK_SENDER_FILTER || 'grok' }}
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then
             echo "⚠️ 尚未設定 GEMINI_API_KEY Secret，僅重建現有靜態網站。"
@@ -55,7 +67,8 @@ jobs:
             if [ "${{ inputs.force_podcast }}" = "true" ]; then
               FORCE_FLAG="--force"
             fi
-            python -m cli.podcast --backend gemini --tts auto --keep-latest 7 $FORCE_FLAG || echo "⚠️ Podcast 生成略過，保留既有網站"
+            LANGS="${{ inputs.podcast_langs || 'zh-TW,ja,ko,en' }}"
+            python -m cli.podcast --langs "$LANGS" --backend gemini --tts auto --keep-latest 5 $FORCE_FLAG || echo "⚠️ Podcast 生成略過，保留既有網站"
             python -m site_builder.build --with-feeds --site-url "$SITE_URL"
           fi
           rm -f public/themes.html public/assets/themes.css
