@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T06:00:44.508874+08:00",
+  "updated_at": "2026-12-11T07:01:22.615397+08:00",
   "entries": [
+    {
+      "title": "Jamf 如何使用 Amazon Bedrock AgentCore 建立代理式 AI 助理",
+      "summary": "Jamf 在 AWS 上建構了一款生產級的代理式 AI 助理，讓 IT 管理員能以自然語言查詢 Apple 裝置群。這篇文章詳細介紹了他們如何使用 Amazon Bedrock、Strands Agents SDK 與 Amazon Bedrock AgentCore 來建構、遷移並擴展該系統。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-10T22:29:27+00:00",
+      "keywords": [
+        "Jamf",
+        "Amazon Bedrock",
+        "AgentCore",
+        "AI assistant"
+      ],
+      "related": []
+    },
     {
       "title": "HomeView 首個重大更新支援與 ChatGPT 和 Claude 等 AI 助理對話",
       "summary": "隨著 HomeView 軟體版本 27.3 的推出，Apple 現在允許使用者與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人對話。這是這款剛發布的智慧顯示器的首個重大軟體更新。這項功能將大幅提升裝置的互動性與便利性。",
@@ -6509,7 +6525,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "microsoft_ai": {
@@ -6529,7 +6545,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 10,
       "error": null
     },
     "theverge_ai": {
@@ -6541,7 +6557,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -6561,7 +6577,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "pytorch": {
@@ -6573,7 +6589,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 4,
+      "count": 2,
       "error": null
     },
     "mit_tr_ai": {
@@ -6581,7 +6597,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "arstechnica_ai": {
@@ -6589,7 +6605,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
