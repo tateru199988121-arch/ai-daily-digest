@@ -1061,9 +1061,9 @@ def _render_home_page(
         learn_body = '<p class="learn-summary">今天沒有推薦。</p>'
 
     updated_chip = (
-        f'<span class="hero-meta-item">更新於 {_esc(generated_label)}（台灣時間）</span>'
+        f'<span class="hero-meta-item" data-home-updated-label>更新於 {_esc(generated_label)}（台灣時間）</span>'
         if generated_label
-        else ""
+        else '<span class="hero-meta-item" data-home-updated-label>即時自動更新中</span>'
     )
 
     main_html = (
@@ -1081,16 +1081,16 @@ def _render_home_page(
         f'            <span>{_esc(title)} · 全自動 AI 情報引擎運作中</span>\n'
         "          </div>\n"
         '          <h1 class="portal-headline">掌握全球 AI 浪潮<br><span>每天 3 分鐘，直擊最關鍵突破</span></h1>\n'
-        '          <p class="portal-lead">完全免費、免登入、零廣告的 AI 資訊聚合平台。自動追蹤全球 AI 官方實驗室、開源模型、GitHub 趨勢、論文與科技媒體；每 30 分鐘增量更新快訊，每天台灣時間 07:00 準時出刊精選中文日報。</p>\n'
+        '          <p class="portal-lead">完全免費、免登入的 AI 全自動情報平台。自動追蹤全球 AI 官方實驗室、開源模型、GitHub 趨勢、論文與科技媒體；持續增量更新最新快訊，並於每天台灣時間 07:00 準時出刊精選日報與 4 國語言 Podcast。</p>\n'
         '          <div class="portal-cta-row">\n'
         f'            <a class="btn-portal-primary" href="{_esc(feed_href)}">⚡ 瀏覽即時快訊時間軸 →</a>\n'
         f'            <a class="btn-portal-secondary" href="{_esc(archive_href)}">📚 瀏覽歷期日報存檔</a>\n'
         "          </div>\n"
         '          <div class="portal-quick-feeds">\n'
         '            <span class="quick-spec-chip">100% 完全免費</span>\n'
-        '            <span class="quick-spec-chip">26 個全球 AI 來源</span>\n'
-        '            <span class="quick-spec-chip">每 30 分鐘自動更新</span>\n'
-        '            <span class="quick-spec-chip">免登入 · 零廣告</span>\n'
+        '            <span class="quick-spec-chip">27 個全球 AI 來源</span>\n'
+        '            <span class="quick-spec-chip">即時滾動更新</span>\n'
+        '            <span class="quick-spec-chip">免登入 · AI 全自動生成</span>\n'
         "          </div>\n"
         '          <div class="hero-meta portal-meta">\n'
         f'            <span class="hero-meta-item">本期共 {len(entries)} 則精選</span>\n'
@@ -1120,6 +1120,29 @@ def _render_home_page(
         "    </section>\n"
         "\n"
         f"{_render_podcast_player(podcast, asset_prefix='')}"
+        '    <section id="home-live-wire" class="section live-wire-section is-hidden" data-home-live-wire aria-labelledby="live-wire-heading">\n'
+        '      <div class="section-header live-wire-header">\n'
+        '        <div class="live-wire-title-wrap">\n'
+        '          <span class="live-wire-pill"><span class="live-dot" aria-hidden="true"></span>LIVE</span>\n'
+        '          <h2 id="live-wire-heading" class="section-title">全球 AI 即時最新快訊</h2>\n'
+        '          <span class="live-wire-updated" data-live-wire-updated>同步中…</span>\n'
+        "        </div>\n"
+        '        <div class="live-wire-actions">\n'
+        '          <button type="button" class="btn btn-sm" data-live-wire-refresh>🔄 立即刷新</button>\n'
+        f'          <a class="section-link" href="{_esc(feed_href)}">查看全部即時快訊 →</a>\n'
+        "        </div>\n"
+        "      </div>\n"
+        '      <div class="live-wire-cats" data-live-wire-cats role="tablist" aria-label="即時快訊分類">\n'
+        '        <button type="button" class="live-cat-btn is-active" data-live-cat="all">全部最新</button>\n'
+        '        <button type="button" class="live-cat-btn" data-live-cat="模型">模型</button>\n'
+        '        <button type="button" class="live-cat-btn" data-live-cat="產業">產業</button>\n'
+        '        <button type="button" class="live-cat-btn" data-live-cat="工具">工具</button>\n'
+        '        <button type="button" class="live-cat-btn" data-live-cat="開源">開源</button>\n'
+        '        <button type="button" class="live-cat-btn" data-live-cat="研究">研究</button>\n'
+        "      </div>\n"
+        '      <div class="live-wire-grid" data-live-wire-grid></div>\n'
+        "    </section>\n"
+        "\n"
         '    <section class="bento-features" aria-label="網站核心亮點">\n'
         '      <div class="bento-card" data-glow-card>\n'
         '        <div class="bento-icon">⚡</div>\n'

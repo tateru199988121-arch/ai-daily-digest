@@ -1286,6 +1286,225 @@
     }
   }
 
+  function initHomeLiveWire() {
+    var section = document.querySelector("[data-home-live-wire]");
+    if (!section || !window.fetch) {
+      return;
+    }
+    var grid = section.querySelector("[data-live-wire-grid]");
+    var updatedEl = section.querySelector("[data-live-wire-updated]");
+    var refreshBtn = section.querySelector("[data-live-wire-refresh]");
+    var catBtns = section.querySelectorAll("[data-live-cat]");
+    var heroUpdatedEl = document.querySelector("[data-home-updated-label]");
+    var tickerTrack = document.querySelector(".ticker-track");
+    if (!grid) {
+      return;
+    }
+
+    var currentCat = "all";
+    var cachedItems = [];
+
+    function fmtTaipei(isoStr) {
+      if (!isoStr) return "";
+      var d = new Date(isoStr);
+      if (isNaN(d.getTime())) return "";
+      var utcMs = d.getTime() + d.getTimezoneOffset() * 60000;
+      var tp = new Date(utcMs + 8 * 3600000);
+      return (
+        tp.getFullYear() +
+        "-" +
+        pad2(tp.getMonth() + 1) +
+        "-" +
+        pad2(tp.getDate()) +
+        " " +
+        pad2(tp.getHours()) +
+        ":" +
+        pad2(tp.getMinutes())
+      );
+    }
+
+    function fmtRel(isoStr) {
+      if (!isoStr) return "";
+      var d = new Date(isoStr);
+      if (isNaN(d.getTime())) return "";
+      var diffSec = Math.floor((Date.now() - d.getTime()) / 1000);
+      if (diffSec < 60) return "剛剛";
+      var diffMin = Math.floor(diffSec / 60);
+      if (diffMin < 60) return diffMin + " 分鐘前";
+      var diffHr = Math.floor(diffMin / 60);
+      if (diffHr < 24) return diffHr + " 小時前";
+      return Math.floor(diffHr / 24) + " 天前";
+    }
+
+    function updateTicker(items) {
+      if (!tickerTrack || !items.length) return;
+      var top = items.slice(0, 6);
+      var frag = document.createDocumentFragment();
+      for (var pass = 0; pass < 2; pass++) {
+        for (var i = 0; i < top.length; i++) {
+          var it = top[i];
+          var meta = it._ai_daily || {};
+          var a = document.createElement("a");
+          a.className = "ticker-item";
+          a.href = it.url || "#";
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+
+          var srcSpan = document.createElement("span");
+          srcSpan.className = "ticker-src";
+          srcSpan.textContent = fmtRel(it.date_published) || meta.source || "AI";
+          a.appendChild(srcSpan);
+
+          if (meta.score > 0) {
+            var scSpan = document.createElement("span");
+            scSpan.className = "ticker-score";
+            scSpan.textContent = meta.score + "/10";
+            a.appendChild(scSpan);
+          }
+
+          var tSpan = document.createElement("span");
+          tSpan.className = "ticker-title";
+          tSpan.textContent = it.title || "";
+          a.appendChild(tSpan);
+          frag.appendChild(a);
+        }
+      }
+      tickerTrack.innerHTML = "";
+      tickerTrack.appendChild(frag);
+    }
+
+    function renderGrid() {
+      var list = cachedItems.filter(function (it) {
+        if (currentCat === "all") return true;
+        var cat = (it._ai_daily && it._ai_daily.category) || "";
+        return cat === currentCat;
+      });
+      var top = list.slice(0, 12);
+      grid.innerHTML = "";
+      if (!top.length) {
+        var empty = document.createElement("div");
+        empty.className = "empty-state";
+        empty.textContent = "目前這個分類暫無最新快訊，可切換「全部最新」查看。";
+        grid.appendChild(empty);
+        return;
+      }
+      var frag = document.createDocumentFragment();
+      for (var i = 0; i < top.length; i++) {
+        var it = top[i];
+        var meta = it._ai_daily || {};
+        var card = document.createElement("article");
+        card.className = "live-wire-card";
+
+        var head = document.createElement("div");
+        head.className = "live-wire-card-head";
+
+        var badge = document.createElement("span");
+        badge.className = "badge";
+        badge.textContent = meta.category || "AI";
+        head.appendChild(badge);
+
+        if (meta.score > 0) {
+          var score = document.createElement("span");
+          score.className = "live-wire-score";
+          score.textContent = meta.score + "/10";
+          head.appendChild(score);
+        }
+
+        var rel = document.createElement("span");
+        rel.className = "live-wire-time";
+        rel.textContent = fmtRel(it.date_published);
+        rel.title = fmtTaipei(it.date_published);
+        head.appendChild(rel);
+        card.appendChild(head);
+
+        var h3 = document.createElement("h3");
+        h3.className = "live-wire-card-title";
+        var link = document.createElement("a");
+        link.href = it.url || "#";
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+        link.textContent = it.title || "（無標題）";
+        h3.appendChild(link);
+        card.appendChild(h3);
+
+        if (it.content_text) {
+          var p = document.createElement("p");
+          p.className = "live-wire-card-summary";
+          p.textContent = it.content_text;
+          card.appendChild(p);
+        }
+
+        var foot = document.createElement("div");
+        foot.className = "live-wire-card-foot";
+        var src = document.createElement("span");
+        src.className = "source-tag";
+        src.textContent = meta.source || "AI 來源";
+        foot.appendChild(src);
+
+        var orig = document.createElement("a");
+        orig.className = "origin-link";
+        orig.href = it.url || "#";
+        orig.target = "_blank";
+        orig.rel = "noopener noreferrer";
+        orig.textContent = "閱讀原文 ↗";
+        foot.appendChild(orig);
+        card.appendChild(foot);
+
+        frag.appendChild(card);
+      }
+      grid.appendChild(frag);
+    }
+
+    function loadFeed(showFeedback) {
+      var url = "feed.json?t=" + Date.now();
+      fetch(url, { cache: "no-store" })
+        .then(function (resp) {
+          if (!resp.ok) throw new Error("HTTP " + resp.status);
+          return resp.json();
+        })
+        .then(function (data) {
+          if (!data || !Array.isArray(data.items) || !data.items.length) return;
+          cachedItems = data.items;
+          section.classList.remove("is-hidden");
+          var upd = data._ai_daily && data._ai_daily.updated_at;
+          var tpStr = fmtTaipei(upd);
+          if (updatedEl && tpStr) {
+            updatedEl.textContent = "最新同步：" + tpStr + "（共 " + cachedItems.length + " 則）";
+          }
+          if (heroUpdatedEl && tpStr) {
+            heroUpdatedEl.textContent = "即時更新於 " + tpStr + "（台灣時間）";
+          }
+          updateTicker(cachedItems);
+          renderGrid();
+          if (showFeedback) {
+            showToast("已同步最新即時快訊（" + (tpStr || "最新") + "）");
+          }
+        })
+        .catch(function () {});
+    }
+
+    for (var c = 0; c < catBtns.length; c++) {
+      catBtns[c].addEventListener("click", function () {
+        currentCat = this.getAttribute("data-live-cat") || "all";
+        for (var j = 0; j < catBtns.length; j++) {
+          catBtns[j].classList.toggle("is-active", catBtns[j] === this);
+        }
+        renderGrid();
+      });
+    }
+
+    if (refreshBtn) {
+      refreshBtn.addEventListener("click", function () {
+        loadFeed(true);
+      });
+    }
+
+    loadFeed(false);
+    window.setInterval(function () {
+      loadFeed(false);
+    }, 300000);
+  }
+
   function init() {
     updateRelativeTimes();
     window.setInterval(updateRelativeTimes, 60000);
@@ -1293,6 +1512,7 @@
     initFuturisticFx();
     initSubscribeModal();
     initPodcastPlayers();
+    initHomeLiveWire();
     var reapplyFeed = null;
     var getBookmarks = initCardActions(function () {
       if (reapplyFeed) {
