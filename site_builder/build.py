@@ -500,8 +500,8 @@ def _render_layout(
         '    <div class="container">\n'
         f"{footer_extra_html}"
         '      <div class="footer-note">\n'
-        "        <span>AI 每日日報 · 完全免費 · 每 30 分鐘自動更新</span>\n"
-        "        <span>每則消息皆附原文連結 · 零廣告</span>\n"
+        "        <span>AI 每日日報 · AI 全自動抓取新聞與生成 · 每 30 分鐘自動更新</span>\n"
+        '        <span>廣告置入／商務合作：<a href="mailto:aipodcast19991231@gmail.com">aipodcast19991231@gmail.com</a></span>\n'
         "      </div>\n"
         "    </div>\n"
         "  </footer>\n"

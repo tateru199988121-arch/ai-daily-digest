@@ -164,7 +164,10 @@ def test_multilang_podcast_renders_four_lang_tabs_and_four_rss_feeds(tmp_path):
     assert {"podcast.xml", "podcast-ja.xml", "podcast-ko.xml", "podcast-en.xml"}.issubset(feed_names)
 
     ja_root = ET.fromstring((pub_dir / "podcast-ja.xml").read_text(encoding="utf-8"))
+    ns = {"itunes": "http://www.itunes.com/dtds/podcast-1.0.dtd"}
     assert ja_root.findtext("./channel/language") == "ja"
+    assert ja_root.findtext("./channel/itunes:owner/itunes:email", namespaces=ns) == "aipodcast19991231@gmail.com"
+    assert ja_root.find("./channel/itunes:image", namespaces=ns).attrib["href"] == "https://ai.example.org/assets/cover-ja.jpg"
     assert ja_root.find("./channel/item/enclosure").attrib["url"] == "https://ai.example.org/audio/2026-12-10-ja.mp3"
 
 
