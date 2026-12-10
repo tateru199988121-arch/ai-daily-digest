@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-11T01:01:05.427799+08:00",
+  "updated_at": "2026-12-11T01:30:42.194658+08:00",
   "entries": [
+    {
+      "title": "Gemini Notebook 升級承諾減少 93% 的幻覺現象",
+      "summary": "Google 對 Gemini Notebook 進行了模型升級，承諾能提供更快且更準確的回答。這項改進大幅降低了 AI 回應中的幻覺機率，提升實用性。",
+      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-10T17:25:57+00:00",
+      "keywords": [
+        "Gemini",
+        "Notebook",
+        "Google",
+        "Hallucination"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 Amazon SageMaker AI 最佳化工具加速資料準備",
+      "summary": "Amazon SageMaker AI 最佳化工具提供 Agent 引導式的體驗，協助使用者將任務描述轉換為可訓練的資料。其涵蓋了生成合成標記資料、品質評分、去重複化與格式化等步驟。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-10T17:09:29+00:00",
+      "keywords": [
+        "AWS",
+        "SageMaker",
+        "AI Optimizer",
+        "Data Preparation"
+      ],
+      "related": []
+    },
+    {
+      "title": "針對真實世界語音的準確、強韌轉錄",
+      "summary": "Deepmind 推出了針對真實世界複雜音訊環境設計的高準確度語音轉錄技術。這能提升語音辨識在嘈雜或不完美真實情境下的表現。",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-10T17:06:40+00:00",
+      "keywords": [
+        "Deepmind",
+        "Transcription",
+        "Audio",
+        "Speech Recognition"
+      ],
+      "related": []
+    },
+    {
+      "title": "從批准到執行：Hyland 與 AWS 如何透過 AgentCore 建立 AI Agent 治理機制",
+      "summary": "Hyland 與 AWS 在 Amazon Bedrock AgentCore 上建立並測試了一個原型，賦予每個 AI Agent 版本安全護照。這有助於加強 AI agent 執行的安全控管、審查與權限撤銷機制。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-10T17:02:23+00:00",
+      "keywords": [
+        "AWS",
+        "AgentCore",
+        "Amazon Bedrock",
+        "AI Governance"
+      ],
+      "related": []
+    },
+    {
+      "title": "進入 Omniverse：開發者如何透過前沿 AI Agent 將想法轉化為模擬",
+      "summary": "開發者正將前沿 AI 模型與 NVIDIA Omniverse 結合，將資產、物理和渲染連接起來。這項技術能協助實現從構思到互動模擬應用的自動化建構。",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:nvidia",
+      "published_at": "2026-12-10T17:00:35+00:00",
+      "keywords": [
+        "NVIDIA",
+        "Omniverse",
+        "AI Agents",
+        "Simulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "SynthID Detector 的新更新",
+      "summary": "Google 更新了 SynthID Detector 以檢查 C2PA 內容憑證，並推出了 Verify AI API。這項更新有助於加強內容來源的驗證與 AI 生成內容的追蹤。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "keywords": [
+        "SynthID",
+        "C2PA",
+        "Verify AI API",
+        "Google"
+      ],
+      "related": []
+    },
     {
       "title": "如何使用 NVIDIA Halos SAFE 評估自動駕駛車輛行為與安全效能",
       "summary": "本文介紹如何使用 NVIDIA Halos SAFE 進行自動駕駛車輛的安全驗證與行為評估。這有助於開發者確保自駕系統在各種情境下的穩定與安全性。",
@@ -13,6 +109,37 @@
         "NVIDIA",
         "Autonomous Vehicle",
         "Safety Validation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Playground 正在向全球更多國家與語言擴展",
+      "summary": "Google Playground 現已擴展至全球 30 多個新國家及 40 多種語言。這讓更多使用者能在不用寫程式的情況下，建立並分享瀏覽器遊戲。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "keywords": [
+        "Google Playground",
+        "No-code",
+        "Browser Games"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 MockOptix 更快開發 NVIDIA OptiX 應用程式",
+      "summary": "NVIDIA 推出了 MockOptix 工具，旨在協助開發者更快速地開發 OptiX 應用程式。這能加速光線追蹤與模擬相關的開發流程。",
+      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-10T17:00:00+00:00",
+      "keywords": [
+        "NVIDIA",
+        "OptiX",
+        "MockOptix",
+        "Rendering"
       ],
       "related": []
     },
@@ -1685,6 +1812,54 @@
         "MedSAM",
         "Image Segmentation",
         "Foundation Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "PostgreSQL 中的動態與受控 Agent 記憶：連續時間衰減信號、概念覆蓋與自我審計本體論",
+      "summary": "探討了解決長壽命 Agent 記憶在檢索後失效的問題，提出了結合連續時間衰減信號與自我審計本體論的機制。這對於維持 AI Agent 長期記憶的準確性與一致性至關重要。",
+      "url": "https://huggingface.co/papers/2612.14093",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "PostgreSQL",
+        "Agent",
+        "Memory",
+        "Graph RAG"
+      ],
+      "related": []
+    },
+    {
+      "title": "規模化論證強度：大型語言模型中的貝氏相關性與條件機率",
+      "summary": "研究分析了大型語言模型（LLM）輸出高機率時，是否真代表對答案正確性的信心。這有助於開發者更準確地評估與解讀 LLM 產生的文字與信心水準。",
+      "url": "https://huggingface.co/papers/2612.12407",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Bayesian",
+        "Probability",
+        "Argument Strength"
+      ],
+      "related": []
+    },
+    {
+      "title": "GeoFix：使用多視角幾何擴散修復稀疏視角 3DGS 渲染",
+      "summary": "稀疏視角 3D 自由高斯濺射（3DGS）渲染常伴隨漂浮物、模糊與缺少幾何圖形的問題。GeoFix 透過適應性擴散模型結合多視角幾何監督來改善這些視覺瑕疵。",
+      "url": "https://huggingface.co/papers/2612.08438",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "3DGS",
+        "Diffusion",
+        "GeoFix",
+        "3D Rendering"
       ],
       "related": []
     },
@@ -5921,11 +6096,11 @@
       "error": null
     },
     "deepmind": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "google_ai": {
-      "count": 2,
+      "count": 4,
       "error": null
     },
     "microsoft_ai": {
@@ -5933,11 +6108,11 @@
       "error": null
     },
     "nvidia": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "huggingface": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "mistral": {
@@ -5957,15 +6132,15 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 60,
+      "count": 63,
       "error": null
     },
     "nvidia_dev": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "ms_research": {
@@ -5977,7 +6152,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "pytorch": {
@@ -6001,11 +6176,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
