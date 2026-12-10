@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T05:30:35.371514+08:00",
+  "updated_at": "2026-12-11T06:00:44.508874+08:00",
   "entries": [
+    {
+      "title": "HomeView 首個重大更新支援與 ChatGPT 和 Claude 等 AI 助理對話",
+      "summary": "隨著 HomeView 軟體版本 27.3 的推出，Apple 現在允許使用者與 ChatGPT、Gemini 和 Claude 等第三方 AI 聊天機器人對話。這是這款剛發布的智慧顯示器的首個重大軟體更新。這項功能將大幅提升裝置的互動性與便利性。",
+      "url": "https://www.theverge.com/tech/1054113/apple-homeview-software-version-27-3-update-ai-assistants",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-10T16:59:56-05:00",
+      "keywords": [
+        "HomeView",
+        "ChatGPT",
+        "Claude",
+        "Apple"
+      ],
+      "related": []
+    },
     {
       "title": "在 Amazon IVS 上使用 WebRTC 建立對話式語音 Agent",
       "summary": "本文介紹如何結合 Amazon IVS Real-Time Streaming 與 Amazon Nova 2.5 Sonic，在 WebRTC 上建立對話式語音 agent。透過無頭 Linux Go 服務接收瀏覽器音訊並連接 Amazon Bedrock，以提供低延遲的語音互動。",
@@ -6513,11 +6529,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "ithome_ai": {
@@ -6525,7 +6541,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
