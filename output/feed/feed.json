@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T03:31:49.736725+08:00",
+  "updated_at": "2026-12-11T04:01:02.936905+08:00",
   "entries": [
+    {
+      "title": "Amazon 預計於 2027 年推出行動 AI 裝置，Panay 表示這正是客戶所渴望的",
+      "summary": "Amazon 高層 Panos Panay 暗示公司將於 2027 年推出智慧眼鏡等多種外型的行動 AI 裝置。他強調消費者對於此類創新硬體有著實質的需求。",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-10T19:48:22+00:00",
+      "keywords": [
+        "Amazon",
+        "AI gadgets",
+        "smart glasses"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 全新 Gemini 語音轉錄模型直接內建於應用程式中",
+      "summary": "Google 推出兩款全新的 AI 語音轉錄模型，並直接整合至 Gemini 應用程式中。新模型提供更高的準確度，並允許使用者新增最多 1,000 個自訂詞彙。",
+      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-10T14:29:32-05:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "AI transcription"
+      ],
+      "related": []
+    },
     {
       "title": "Nemotron 模型背後的開放資料",
       "summary": "本文公開了 Nemotron 系列模型背後所使用的開放資料集。這有助於促進開源 AI 社群的透明度與進一步研究。",
@@ -27,6 +57,21 @@
         "Amazon Bedrock",
         "AgentCore",
         "agent failures"
+      ],
+      "related": []
+    },
+    {
+      "title": "兩項美國眾議院法案針對開源 AI 實施 KYC 檢查與模型權重發布禁令",
+      "summary": "美國眾議院提出兩項法案，企圖對開源 AI 施加嚴格的認識客戶（KYC）檢查與權重發布禁令。這項立法將對開源人工智慧社群和技術發展帶來重大影響與合規挑戰。",
+      "url": "https://twitter.com/superalesha/status/2130956967006908910",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-10T18:59:11+00:00",
+      "keywords": [
+        "open-weight AI",
+        "KYC",
+        "AI regulation"
       ],
       "related": []
     },
@@ -6331,7 +6376,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -6339,7 +6384,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
@@ -6379,11 +6424,11 @@
       "error": null
     },
     "wired_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "technews_ai": {
