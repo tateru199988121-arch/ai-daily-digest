@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T21:07:00.986941+08:00",
+  "updated_at": "2026-12-10T21:33:41.505605+08:00",
   "entries": [
     {
       "title": "Palantir 前員工新創 Conduct 估值達 13.5 億美元，專注填補 AI 程式碼工具的不足",
@@ -935,6 +935,21 @@
       "related": []
     },
     {
+      "title": "影片擴散模型的場景圖導引技術",
+      "summary": "文字轉影片擴散模型雖然能生成精彩影片，但在處理多個物件之間的複雜關係時仍常出錯。現有方法透過基於邊界框的導引來強化並落實所需的物件關係。這項研究改善了影片生成模型對空間與物件關係的掌控能力。",
+      "url": "https://huggingface.co/papers/2611.37241",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Video Diffusion Models",
+        "Scene-Graph",
+        "Text-to-Video"
+      ],
+      "related": []
+    },
+    {
       "title": "Robot Daily Exam：評測日常工作中的自我改進機器人代理",
       "summary": "研究團隊提出 Robot Daily Exam 基準測試，用來評估直接控制實體機器人的 LLM 代理。過去的具身評測多半只看孤立任務，忽略了持續人機互動、持久的物理狀態與跨日自我改進能力，這項研究補足了該評估缺口。",
       "url": "https://huggingface.co/papers/2612.15352",
@@ -1222,6 +1237,21 @@
         "VLM",
         "Weight Pruning",
         "Calibration"
+      ],
+      "related": []
+    },
+    {
+      "title": "針對歐盟 AI 辦公室有害操縱評估的開放與標準化報告",
+      "summary": "本篇報導介紹了針對歐盟 AI 辦公室有害操縱評估的開放且標準化報告機制。這項工作有助於提升 AI 模型在法規遵循與安全性評估上的透明度與標準。專有名詞如 EU AI Office。",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "EU AI Office",
+        "Harmful Manipulation",
+        "AI regulation"
       ],
       "related": []
     },
@@ -5429,7 +5459,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "mistral": {
@@ -5453,7 +5483,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 48,
+      "count": 49,
       "error": null
     },
     "nvidia_dev": {
@@ -5497,7 +5527,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
