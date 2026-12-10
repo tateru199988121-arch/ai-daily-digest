@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T07:01:22.615397+08:00",
+  "updated_at": "2026-12-11T07:36:07.465947+08:00",
   "entries": [
+    {
+      "title": "Nvidia 執行長黃仁勳的機密證詞引發眾議院情報委員會成員憤怒",
+      "summary": "在 Nvidia 執行長黃仁勳進行閉門作證後，眾議院情報委員會成員對其內容感到憤怒。共和黨議員 Pat Fallon 形容這場聽證會讓人感到極度不適。",
+      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-10T23:21:20+00:00",
+      "keywords": [
+        "Jensen Huang",
+        "Nvidia",
+        "House Intel Committee",
+        "Testimony"
+      ],
+      "related": []
+    },
     {
       "title": "Jamf 如何使用 Amazon Bedrock AgentCore 建立代理式 AI 助理",
       "summary": "Jamf 在 AWS 上建構了一款生產級的代理式 AI 助理，讓 IT 管理員能以自然語言查詢 Apple 裝置群。這篇文章詳細介紹了他們如何使用 Amazon Bedrock、Strands Agents SDK 與 Amazon Bedrock AgentCore 來建構、遷移並擴展該系統。",
@@ -139,6 +155,22 @@
         "Amazon",
         "AI gadgets",
         "smart glasses"
+      ],
+      "related": []
+    },
+    {
+      "title": "ZAYA1.5-8B-Diffusion 達到 61.1% SWE-bench 準確率且解碼速度提升 2.1 倍",
+      "summary": "ZAYA1.5-8B-Diffusion 模型在 SWE-bench Verified 測試中獲得 61.1% 的成績，同時解碼速度比以往快了 2.1 倍。這項技術展現了擴散模型在程式碼生成與解決任務上的強大潛力與效率提升。",
+      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-10T19:39:30+00:00",
+      "keywords": [
+        "ZAYA1.5-8B-Diffusion",
+        "SWE-bench",
+        "Diffusion",
+        "AI Model"
       ],
       "related": []
     },
@@ -6549,7 +6581,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -6557,7 +6589,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -6597,7 +6629,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "arstechnica_ai": {
@@ -6605,7 +6637,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
