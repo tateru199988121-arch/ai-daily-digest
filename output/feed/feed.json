@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-11T05:01:37.813840+08:00",
+  "updated_at": "2026-12-11T05:30:35.371514+08:00",
   "entries": [
+    {
+      "title": "在 Amazon IVS 上使用 WebRTC 建立對話式語音 Agent",
+      "summary": "本文介紹如何結合 Amazon IVS Real-Time Streaming 與 Amazon Nova 2.5 Sonic，在 WebRTC 上建立對話式語音 agent。透過無頭 Linux Go 服務接收瀏覽器音訊並連接 Amazon Bedrock，以提供低延遲的語音互動。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-10T21:29:28+00:00",
+      "keywords": [
+        "Amazon IVS",
+        "WebRTC",
+        "Amazon Nova 2.5 Sonic",
+        "Amazon Bedrock"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳表示 Nvidia 將「保留 AI 雲端系統所有權」以打擊晶片走私",
+      "summary": "Nvidia 執行長黃仁勳在美國眾議院情報委員會的閉門聽證會書面證詞中宣佈，將採取新的合規政策。透過保留電腦系統的所有權，Nvidia 旨在防範晶片走私與轉讓問題。",
+      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-10T16:28:16-05:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "晶片走私",
+        "AI cloud"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳提出阻止 Nvidia 晶片外流的計畫",
+      "summary": "Nvidia 執行長黃仁勳本月第三度赴國會作證，說明並應對晶片走私與轉移的問題。此舉顯示美國對高效能 AI 晶片出口管制的持續重視與監管壓力。",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-10T21:20:03+00:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "晶片管制的策略"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 工程師因「AI 開發步調過於魯莽」而辭職",
+      "summary": "在 Google 工作 14 年的工程師 Jeff Klinger 公開宣佈辭職，抗議公司放棄不開發 AI 武器的立場，以及過於魯莽的 AI 開發步調。這反映出科技巨頭內部對於 AI 發展速度與倫理界線的爭議日益加劇。",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-10T21:14:59+00:00",
+      "keywords": [
+        "Google",
+        "Jeff Klinger",
+        "AI 倫理"
+      ],
+      "related": []
+    },
     {
       "title": "Nvidia 醜聞正在重塑晶片製造商的商業模式",
       "summary": "黃仁勳告訴美國議員，Nvidia 將停止直接向特定客戶販售先進的 AI 系統，藉此對這些客戶的營運保有前所未有的監督權。這項轉變正在改變 Nvidia 的整體商業模式。",
@@ -6451,11 +6513,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -6463,7 +6525,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -6483,7 +6545,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "pytorch": {
@@ -6507,11 +6569,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
@@ -6527,7 +6589,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
