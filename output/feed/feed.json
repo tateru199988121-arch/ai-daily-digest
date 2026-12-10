@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-11T02:01:05.505373+08:00",
+  "updated_at": "2026-12-11T03:01:22.629025+08:00",
   "entries": [
+    {
+      "title": "Amazon SageMaker AI 宣布整合 AWS Glue Data Catalog 與 AWS Context",
+      "summary": "Amazon SageMaker AI 現已整合 AWS Glue Data Catalog 與 AWS Context，讓團隊能結合資料資產來探索、管理與重複使用模型及數據集。這使企業能使用既有的分析目錄、權限與譜系來統一管理機器學習資源。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-10T18:52:09+00:00",
+      "keywords": [
+        "Amazon SageMaker AI",
+        "AWS Glue",
+        "Data Catalog"
+      ],
+      "related": []
+    },
+    {
+      "title": "Chrome 中的 Gemini 現在可以自動套用已儲存的 AI 技能",
+      "summary": "使用者現在可以讓 Chrome 自動套用 AI 技能，透過與 Gemini 聊天來建立新技能，並在指令旁加入參考檔案。這項功能提升了瀏覽器中 AI 輔助應用的便利性與自動化程度。",
+      "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-10T18:49:39+00:00",
+      "keywords": [
+        "Gemini",
+        "Chrome",
+        "AI skills"
+      ],
+      "related": []
+    },
+    {
+      "title": "只有 AI 能理解「Neuralese」：這對人類來說是個問題",
+      "summary": "隨著 AI 模型變得更聰明，機器專用的祕密語言（Neuralese）所帶來的風險也日益增加。這凸顯了人類在監督與理解先進 AI 內部溝通時面臨的挑戰。",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-10T18:38:50+00:00",
+      "keywords": [
+        "Neuralese",
+        "AI safety",
+        "machine language"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼開源模型重要，以及團隊何時該進行客製化",
+      "summary": "探討了開源 AI 模型的重要性，並分析開發團隊在什麼時機點應該著手客製化這些模型。這為企業在選擇採用或調整 AI 模型時提供了策略思考方向。",
+      "url": "https://huggingface.co/blog/nvidia/how-to-fine-tune-open-models",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-10T18:37:56+00:00",
+      "keywords": [
+        "Open Models",
+        "Customize",
+        "AI strategy"
+      ],
+      "related": []
+    },
     {
       "title": "給一般人的密碼學",
       "summary": "聯邦政府指出 AI 公司發現了保護網際網路的密碼學中存在弱點。相關細節雖然零散，但突顯了 AI 與網路安全交集的重要性。",
@@ -1934,6 +1994,21 @@
         "Diffusion",
         "GeoFix",
         "3D Rendering"
+      ],
+      "related": []
+    },
+    {
+      "title": "世界模型的行為劫持現象",
+      "summary": "研究探討影片生成世界模型雖然能合成逼真的影片，但生成的未來畫面可能會偏離條件指令或控制動作。這項研究有助於理解生成模型在控制上的潛在偏差與風險。",
+      "url": "https://huggingface.co/papers/2612.04135",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "world models",
+        "Behavioral Hijacking",
+        "video-generative"
       ],
       "related": []
     },
@@ -6186,7 +6261,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "mistral": {
@@ -6198,7 +6273,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -6206,15 +6281,15 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 63,
+      "count": 64,
       "error": null
     },
     "nvidia_dev": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "ms_research": {
@@ -6226,7 +6301,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "pytorch": {
@@ -6246,7 +6321,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "arstechnica_ai": {
