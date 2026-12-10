@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-10T22:30:54.571389+08:00",
+  "updated_at": "2026-12-10T23:31:30.302709+08:00",
   "entries": [
+    {
+      "title": "Sunflower 的 AI 電郵 App 旨在讓您的收件匣恢復平靜",
+      "summary": "Sunflower 獲得 420 萬美元種子資金，透過 AI 技術來個人化收件匣、減少雜亂，並幫助使用者以自己的語氣回覆郵件。這款工具主打能減輕使用者的郵件處理負擔。",
+      "url": "https://techcrunch.com/2026/12/10/sunflowers-ai-email-app-is-designed-to-make-your-inbox-a-calmer-place/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-10T15:20:13+00:00",
+      "keywords": [
+        "Sunflower",
+        "AI",
+        "電子郵件",
+        "App"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 Google Cloud TPU 訓練下一代 Olmo",
+      "summary": "Hugging Face 透露將利用 Google Cloud TPU 來訓練下一代 Olmo 模型。這對於開源大型語言模型的基礎設施選擇具有指標性意義。",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-10T15:05:52+00:00",
+      "keywords": [
+        "Olmo",
+        "Google Cloud",
+        "TPU",
+        "Hugging Face"
+      ],
+      "related": []
+    },
+    {
+      "title": "展現臺灣資安廠商的威脅偵測與應變能力，中芯數據與奧義賽博迅速揭露 NemesIIS 漏洞攻擊現況",
+      "summary": "中芯數據與奧義賽博在 NemesIIS 漏洞攻擊活動出現後不到一天內，便觀察到數十個組織遭遇攻擊，並發現自主滲透測試框架 ARTEX 的使用跡象。這展現了臺灣資安廠商對新興威脅的快速反應與應變能力。",
+      "url": "https://www.ithome.com.tw/news/181214",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-10T23:02:00+08:00",
+      "keywords": [
+        "資安",
+        "中芯數據",
+        "奧義賽博",
+        "NemesIIS"
+      ],
+      "related": []
+    },
+    {
+      "title": "投資舊金山",
+      "summary": "OpenAI 承諾向房屋加速器基金 (Housing Accelerator Fund) 提供高達 1 億美元的貸款，目標是幫助舊金山停滯不前的住房項目破土動工。這顯示出 AI 企業開始積極參與當地社區與基礎建設的投資。",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:openai",
+      "published_at": "2026-12-10T15:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "舊金山",
+        "投資"
+      ],
+      "related": []
+    },
+    {
+      "title": "專訪設計 Anthropic 瘋狂公司結構的人",
+      "summary": "本文專訪了幫助 Anthropic 設計特殊公司結構的哈佛法學教授 Noah Feldman，該結構包含一個可以罷免多數董事會成員的長期利益信託 (LTBT)。這種獨特的治理模式引發了外界對 AI 安全與公司治理的高度關注。",
+      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-10T10:00:00-05:00",
+      "keywords": [
+        "Anthropic",
+        "Noah Feldman",
+        "公司治理"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nscale 的 Anthropic 資料中心因 Nvidia 的撙節政策而暫停",
+      "summary": "隨著 Nvidia 的撙節時代來臨，Nscale 宣佈暫停為 Anthropic 建設資料中心的工程。這反映出當前基礎設施建設與晶片供應成本對 AI 產業擴張帶來的實際影響。",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-10T14:58:02+00:00",
+      "keywords": [
+        "Nscale",
+        "Anthropic",
+        "Nvidia",
+        "資料中心"
+      ],
+      "related": []
+    },
     {
       "title": "AI 新創競相為創意應用打造專屬控制介面",
       "summary": "新創公司 Flora 推出了名為 Ivy 的 AI agent，捨棄傳統的聊天機器人對話框，改用數位白板來連接 Photoshop 與 Figma 等創意工具。這反映出 AI 應用正朝向更直覺的視覺化工作流程發展。",
@@ -14,6 +108,22 @@
         "Flora",
         "Ivy",
         "Photoshop"
+      ],
+      "related": []
+    },
+    {
+      "title": "我戴著 Google 時髦的新款 AI 眼鏡體驗了一週",
+      "summary": "作者在紐約街頭戴著搭載 Android XR 眼鏡的 Gemini 進行了一週的測試，Gemini 可以透過眼鏡聆聽並推薦附近的咖啡廳。這展示了穿戴式裝置與多模態 AI 助理結合的實際應用潛力。",
+      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-10T09:00:00-05:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Android XR",
+        "AI 眼鏡"
       ],
       "related": []
     },
@@ -1014,6 +1124,51 @@
       "related": []
     },
     {
+      "title": "擴展迴圈語言模型：深度的正規化與效率",
+      "summary": "迴圈語言模型透過共享權重多次執行一層區塊，在不增加參數的情況下增加了計算深度。本研究將這種迴圈機制擴展到 7000 億參數的 Mixture-of-Experts (MoE) 模型。這有助於在大型語言模型的運算效率與深度之間取得更好的平衡。",
+      "url": "https://huggingface.co/papers/2612.13385",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Looped Language Models",
+        "MoE",
+        "大型語言模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "SpatialRT：實現超過 200 倍加速的光學真實感具身模擬",
+      "summary": "訓練通用具身代理需要在一個物理世界中進行大量的閉環互動。SpatialRT 透過突破現有模擬器將物理與笨重圖形管線鎖定的視覺併發牆，帶來超過 200 倍的加速。這對機器人與具身 AI 的模擬訓練有重大助益。",
+      "url": "https://huggingface.co/papers/2612.14607",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "SpatialRT",
+        "具身智慧",
+        "模擬"
+      ],
+      "related": []
+    },
+    {
+      "title": "Metric-VLA：拉近 3D 物體位姿與動作之間的閉環",
+      "summary": "視覺-語言-動作 (VLA) 政策雖然能從大規模資料集中學習多樣化的操作技能，但往往難以執行如「將瓶子向右移動 10 公分」這類具體度量指令。Metric-VLA 透過追蹤物體運動並判定度量來解決這個問題，提升機器人執行的精確度。",
+      "url": "https://huggingface.co/papers/2611.37830",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "Metric-VLA",
+        "VLA",
+        "機械手臂"
+      ],
+      "related": []
+    },
+    {
       "title": "Robot Daily Exam：評測日常工作中的自我改進機器人代理",
       "summary": "研究團隊提出 Robot Daily Exam 基準測試，用來評估直接控制實體機器人的 LLM 代理。過去的具身評測多半只看孤立任務，忽略了持續人機互動、持久的物理狀態與跨日自我改進能力，這項研究補足了該評估缺口。",
       "url": "https://huggingface.co/papers/2612.15352",
@@ -1332,6 +1487,36 @@
         "Named Entity Recognition",
         "NLP",
         "模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "AnomCraft：無遮罩參考導引異常生成的資料管線與基準",
+      "summary": "工業異常生成旨在緩解視覺檢測中缺乏缺陷訓練樣本的問題。這項研究提出了 AnomCraft 資料管線與基準，以克服現有方法依賴特定缺陷學習或預定義遮罩的限制。這對於提升電腦視覺在工業檢測上的泛化能力具備重要價值。",
+      "url": "https://huggingface.co/papers/2612.14961",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "AnomCraft",
+        "視覺檢測",
+        "資料管線"
+      ],
+      "related": []
+    },
+    {
+      "title": "編輯拍攝，而非單張照片：使用影片動作模擬器進行美學人像重新拍攝",
+      "summary": "美學人像重新拍攝旨在透過相機控制、姿勢、表情和燈光等拍攝調整來改善人像美感。現有的影像編輯器雖能產生吸引人的輸出，但往往無法實現真實的照片變更需求。此研究透過影片動作模擬器來解決這個問題，提升人像編輯的真實感。",
+      "url": "https://huggingface.co/papers/2611.37825",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-10T00:00:00+00:00",
+      "keywords": [
+        "影像編輯",
+        "影片動作模擬器",
+        "人像攝影"
       ],
       "related": []
     },
@@ -5519,7 +5704,7 @@
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "deepmind": {
@@ -5539,7 +5724,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "mistral": {
@@ -5547,23 +5732,23 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
-      "error": null
-    },
-    "hn": {
       "count": 13,
       "error": null
     },
+    "hn": {
+      "count": 11,
+      "error": null
+    },
     "hf_papers": {
-      "count": 50,
+      "count": 55,
       "error": null
     },
     "nvidia_dev": {
@@ -5595,7 +5780,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "wired_ai": {
@@ -5607,7 +5792,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
@@ -5623,7 +5808,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 2,
       "error": null
     }
   }
