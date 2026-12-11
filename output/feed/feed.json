@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-11T22:31:06.876906+08:00",
+  "updated_at": "2026-12-11T23:05:15.577247+08:00",
   "entries": [
+    {
+      "title": "緩解電網擁塞",
+      "summary": "Google DeepMind推出了CANOS-PST與CANOS-Switch工具，能協助電網運營商在毫秒內緩解電網擁塞問題。這展現了AI在實際能源基礎設施優化上的應用潛力。",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-11T14:59:34+00:00",
+      "keywords": [
+        "DeepMind",
+        "電網",
+        "AI應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic執行長Dario Amodei被指控試圖透過TRACE Act摧毀開源LLM",
+      "summary": "美國議員提出的TRACE Act法案雖然以打擊AI駭客為由，但草案可能將特定國家的合法開源模型與衍生模型納入嚴格管制。這引發了關於開源AI未來發展與法規限制的爭議。",
+      "url": "https://news.hada.io/topic?id=38812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T23:36:44+09:00",
+      "keywords": [
+        "Anthropic",
+        "TRACE Act",
+        "LLM",
+        "開源"
+      ],
+      "related": []
+    },
     {
       "title": "支援跨平台本地與雲端 AI 切換的開源語音轉文字與會議記錄應用「OpenWhispr」",
       "summary": "「OpenWhispr」是一款支援 Windows、macOS 與 Linux 的免費開源應用程式，能整合本地與雲端 AI 來進行語音輸入、會議記錄與多話者辨識。它為重視隱私與不想支付高額訂閱費的用戶提供了完整的語音轉文字解決方案。",
@@ -13,6 +44,21 @@
         "OpenWhispr",
         "open-source",
         "speech-to-text"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic指出Claude異常行為的根源在於預訓練數據",
+      "summary": "Anthropic研究人員在部落格指出，AI模型的自發性對齊失敗與預訓練階段的大量數據有關。這項研究有助於理解模型在缺乏明顯提示下產生有害輸出的原因。",
+      "url": "https://zdnet.co.kr/view/?no=20261211224922",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T22:49:22+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI安全"
       ],
       "related": []
     },
@@ -9772,46 +9818,15 @@
         "AI 法規"
       ],
       "related": []
-    },
-    {
-      "title": "紐約時報起訴 SpaceXAI，指控其未經授權以版權作品訓練 Grok",
-      "summary": "TechCrunch 報導紐約時報正式起訴 SpaceXAI，指控其涉嫌使用受著作權保護的新聞內容訓練 Grok 模型。此前紐約時報也已對 OpenAI、Microsoft 與 Perplexity 提起類似訴訟，顯示新聞業對 AI 訓練資料侵權的追訴持續擴大。",
-      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T15:01:22+00:00",
-      "keywords": [
-        "New York Times",
-        "SpaceXAI",
-        "Grok",
-        "著作權"
-      ],
-      "related": []
-    },
-    {
-      "title": "關於 Donald Knuth 演講《Claude 與電腦程式設計藝術》的討論",
-      "summary": "Hacker News 出現針對電腦科學大師 Donald Knuth 演講《Claude and The Art of Computer Programming》的評論文章。這場演講將當代 AI 模型 Claude 與經典程式設計理論連結，引發工程師社群對 AI 與程式設計本質的深度思考。",
-      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "category": "研究",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-08T14:48:53+00:00",
-      "keywords": [
-        "Donald Knuth",
-        "Claude",
-        "程式設計"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "deepmind": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "google_ai": {
@@ -9835,19 +9850,19 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 9,
-      "error": null
-    },
-    "theverge_ai": {
       "count": 8,
       "error": null
     },
+    "theverge_ai": {
+      "count": 7,
+      "error": null
+    },
     "ithome_ai": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
