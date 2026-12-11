@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-11T16:31:19.242776+08:00",
+  "updated_at": "2026-12-11T17:01:58.476726+08:00",
   "entries": [
+    {
+      "title": "GitHub Desktop 4.0 讓 Copilot 自動拆分及建立 Git 提交",
+      "summary": "GitHub Desktop 4.0 讓開發者可以交由 Copilot，將程式碼變更依修改目的自動拆分為多筆提交。此外，它還支援個人與工作帳號分別設定提交身分，避免混用電子郵件地址。",
+      "url": "https://www.ithome.com.tw/news/181242",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T16:36:00+08:00",
+      "keywords": [
+        "GitHub Desktop",
+        "Copilot",
+        "Git"
+      ],
+      "related": []
+    },
     {
       "title": "FANZA 推出「成人向 AI 圖片生成服務」，支援自訂畫風與色調",
       "summary": "日本成人向電子商務網站 FANZA 推出了名為「工作室β」的全新服務。該服務允許用戶在平台上直接生成並發布 AI 圖片，且支援自訂畫風與色調。",
@@ -106,6 +121,21 @@
         "GitHub",
         "Hugging Face",
         "中國 AI 模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "您的兒子是開源 AI 黑客嗎？",
+      "summary": "這是一篇透過諷刺父親因兒子自行下載執行 AI 而沒收電腦的虛構文章，探討企業偏好授權 AI 的心態。文章列舉了十項所謂的「危險信號」，凸顯大眾對自主使用開源 AI 與本地推論的迷思。",
+      "url": "https://news.hada.io/topic?id=38800&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T16:36:14+09:00",
+      "keywords": [
+        "Open Source",
+        "Local Inference",
+        "AI"
       ],
       "related": []
     },
@@ -2100,6 +2130,36 @@
       "related": []
     },
     {
+      "title": "GoodCodeBench：評估來自真實程式碼審查的儲存庫級維護性 Agent",
+      "summary": "大型語言模型撰寫的生產程式碼越來越多，但多數基準測試僅檢查測試輸出而忽略程式碼維護性。本研究針對真實 Pull Request 中的審查需求進行評估，補足模型在模組解耦與程式碼清理上的測量缺口。這對於推動 LLM 產出具備長遠維護性的高品質軟體工程至關重要。",
+      "url": "https://huggingface.co/papers/2612.07307",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "GoodCodeBench",
+        "LLM",
+        "Code Review"
+      ],
+      "related": []
+    },
+    {
+      "title": "具備世界模型預見能力的即時 VLA",
+      "summary": "視覺語言動作策略的高推論延遲一直是即時機器人控制的主要障礙。非同步動作分塊雖能重疊推論與執行，但常因視覺觀察過時導致觀察落後。本研究透過世界模型預見能力來改善此一問題。",
+      "url": "https://huggingface.co/papers/2612.17132",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "VLA",
+        "World Model",
+        "Robot Control"
+      ],
+      "related": []
+    },
+    {
       "title": "進入連續體：高效半連續擴散 LLM",
       "summary": "本研究提出了半連續擴散語言模型（SC-dLLM），能在低資料量的情況下實現高效的生成機制。這項技術解決了以往擴散語言模型需要大量訓練資料的痛點。",
       "url": "https://huggingface.co/papers/2612.16310",
@@ -2400,6 +2460,21 @@
         "JARVIS-Bench",
         "Personal Intelligence Agents",
         "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "Lean 4 中的機器檢查計算群論：運算 Schreier-Sims 穩定器鏈、BSGS 篩選與回溯有序分割",
+      "summary": "本文發表了 gap-lean4-port 專案的程式碼庫釋出，這是對 Lean 4 與 Mathlib 中運算離散代數和置換群演算法的機器檢查形式化。它擴展了現代證明助理在抽象代數層次結構與實際演算法運算上的應用範圍。",
+      "url": "https://huggingface.co/papers/2609.38492",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Lean 4",
+        "Mathlib",
+        "Group Theory"
       ],
       "related": []
     },
@@ -9334,22 +9409,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "韓國 NHN Cloud 遭駭波及同集團支付服務 PAYCO，逾 600 萬會員資料外洩",
-      "summary": "韓國 NHN Cloud 遭駭事件已波及同集團旗下支付服務 PAYCO，導致超過 600 萬名會員資料外洩。NHN Cloud 確認攻擊者利用了 Nvidia GPU 驅動程式漏洞，但目前仍無法判定是未修補的已知漏洞或零時差漏洞，引發雲端 GPU 基礎設施安全疑慮。",
-      "url": "https://www.ithome.com.tw/news/181119",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T16:41:00+08:00",
-      "keywords": [
-        "NHN Cloud",
-        "PAYCO",
-        "Nvidia",
-        "資安事件"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9390,15 +9449,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 37,
+      "count": 40,
       "error": null
     },
     "nvidia_dev": {
@@ -9442,7 +9501,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
