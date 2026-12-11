@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-11T17:01:58.476726+08:00",
+  "updated_at": "2026-12-11T17:31:13.314813+08:00",
   "entries": [
+    {
+      "title": "在引發強烈反彈後，Chamberlain 決定不擁有您的資料",
+      "summary": "After outcry, Chamberlain decides it doesn’t own your data",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-11T04:07:13-05:00",
+      "keywords": [
+        "Chamberlain",
+        "MyQ",
+        "AI training",
+        "data privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini AI 代理全球推出，包含日本，企業工作方式將如何改變？",
+      "summary": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T18:00:00+09:00",
+      "keywords": [
+        "Gemini",
+        "AI agent",
+        "Google Cloud"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub Desktop 4.0 讓 Copilot 自動拆分及建立 Git 提交",
       "summary": "GitHub Desktop 4.0 讓開發者可以交由 Copilot，將程式碼變更依修改目的自動拆分為多筆提交。此外，它還支援個人與工作帳號分別設定提交身分，避免混用電子郵件地址。",
@@ -2475,6 +2506,21 @@
         "Lean 4",
         "Mathlib",
         "Group Theory"
+      ],
+      "related": []
+    },
+    {
+      "title": "B-MEM：LLM Agents 的基於信念的程序性知識使用",
+      "summary": "研究提出 B-MEM 方法，讓 LLM agents 能夠透過重複使用過去經驗或專家示範中的程序性知識，以更可靠且高效的方式行動。這些知識被提煉成技能並在推論時檢索，以引導任務執行。",
+      "url": "https://huggingface.co/papers/2612.16400",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "LLM agents",
+        "B-MEM",
+        "knowledge retrieval"
       ],
       "related": []
     },
@@ -9433,7 +9479,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "mistral": {
@@ -9445,7 +9491,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "ithome_ai": {
@@ -9457,7 +9503,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 40,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -9501,7 +9547,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
