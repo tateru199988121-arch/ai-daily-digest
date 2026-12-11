@@ -384,10 +384,92 @@ PODCAST_FEED_SPECS: dict[str, dict[str, str]] = {
 }
 
 
+SHOW_NOTES_LABELS: dict[str, dict[str, str]] = {
+    "zh-TW": {
+        "learn": "📘 今日可以學什麼",
+        "topics": "📰 本集重點新聞與原文連結",
+        "web": "🌐 完整日報與雙人逐字稿",
+    },
+    "ja": {
+        "learn": "📘 今日のピックアップ学習・ツール",
+        "topics": "📰 本日の注目ニュース（原文リンク）",
+        "web": "🌐 記事全文・スクリプト（Web）",
+    },
+    "ko": {
+        "learn": "📘 오늘 배워볼 도구·리소스",
+        "topics": "📰 오늘의 주요 뉴스 원문 링크",
+        "web": "🌐 전체 리포트 및 대본 보기",
+    },
+    "en": {
+        "learn": "📘 Today's Hands-On Pick",
+        "topics": "📰 Stories & Original Links",
+        "web": "🌐 Full Digest & Transcript",
+    },
+}
+
+
+def _build_podcast_episode_notes(
+    issue_data: dict[str, Any] | None,
+    meta: dict[str, Any],
+    spec: dict[str, str],
+    link_url: str,
+    lang: str,
+) -> str:
+    labels = SHOW_NOTES_LABELS.get(lang, SHOW_NOTES_LABELS["zh-TW"])
+    script = str(meta.get("script") or spec["description"]).strip()
+    intro = script[:200] + ("..." if len(script) > 200 else "")
+    sections: list[str] = [intro]
+
+    if isinstance(issue_data, dict):
+        learn = issue_data.get("learn")
+        if isinstance(learn, dict) and (learn.get("title") or learn.get("url")):
+            l_title = str(learn.get("title") or "").strip()
+            l_summary = str(learn.get("summary") or "").strip()
+            l_url = str(learn.get("url") or "").strip()
+            learn_lines = [labels["learn"]]
+            if l_title:
+                learn_lines.append(f"• {l_title}")
+            if l_summary:
+                learn_lines.append(l_summary)
+            if l_url:
+                learn_lines.append(l_url)
+            sections.append("\n".join(learn_lines))
+
+        raw_entries = issue_data.get("entries")
+        if isinstance(raw_entries, list) and raw_entries:
+            valid = [e for e in raw_entries if isinstance(e, dict) and e.get("title")]
+            ranked = sorted(
+                valid,
+                key=lambda e: (
+                    int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
+                    len(e.get("related")) if isinstance(e.get("related"), list) else 0,
+                ),
+                reverse=True,
+            )
+            limit = int(meta.get("topic_count") or 9)
+            limit = max(3, min(10, limit))
+            topic_lines = [labels["topics"]]
+            for entry in ranked[:limit]:
+                e_title = str(entry.get("title") or "").strip()
+                e_url = str(entry.get("url") or "").strip()
+                if e_url:
+                    topic_lines.append(f"• {e_title}\n  {e_url}")
+                else:
+                    topic_lines.append(f"• {e_title}")
+            sections.append("\n".join(topic_lines))
+
+    sections.append(f"{labels['web']}：\n{link_url}")
+    return "\n\n".join(sections) + spec.get("episode_footer", "")
+
+
 def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, str]]:
     podcast_dir = output_dir / "podcast"
     if not podcast_dir.is_dir():
         return []
+
+    issues_by_date: dict[str, dict[str, Any]] = {}
+    for issue in _load_issues(output_dir):
+        issues_by_date[issue["date"]] = issue
 
     buckets: dict[str, list[Path]] = {}
     for mp3 in sorted(podcast_dir.glob("*.mp3"), reverse=True):
@@ -419,10 +501,11 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
                 except (ValueError, OSError):
                     meta = {}
             title = str(meta.get("title") or f"{spec['title']} {date_slug}")
-            script = str(meta.get("script") or spec["description"])
-            desc = script[:300] + ("..." if len(script) > 300 else "") + spec.get("episode_footer", "")
             audio_url = urljoin(site_url, f"audio/{file_stem}.mp3")
             link_url = urljoin(site_url, f"daily/{date_slug}.html")
+            desc = _build_podcast_episode_notes(
+                issues_by_date.get(date_slug), meta, spec, link_url, lang
+            )
             size_bytes = mp3.stat().st_size
             duration = int(meta.get("duration_sec") or 180)
             pub_date = _rfc2822(meta.get("generated_at"), now_utc)

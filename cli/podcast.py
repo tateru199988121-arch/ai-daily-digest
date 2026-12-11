@@ -140,7 +140,12 @@ def get_lang_config(lang: str) -> dict[str, Any]:
     return LANG_CONFIGS[cleaned]
 
 
-def select_podcast_entries(issue: dict[str, Any]) -> list[dict[str, Any]]:
+TW_SOURCES = {"rss:inside_tw", "rss:technews_ai", "rss:ithome_ai"}
+
+
+def select_podcast_entries(
+    issue: dict[str, Any], *, lang: str = "zh-TW"
+) -> list[dict[str, Any]]:
     """動態挑選今日值得播報的重要新聞：大新聞日最多 9 則，清淡日精簡不灌水。"""
     raw_entries = issue.get("entries") if isinstance(issue.get("entries"), list) else []
     entries = [e for e in raw_entries if isinstance(e, dict)]
@@ -158,17 +163,33 @@ def select_podcast_entries(issue: dict[str, Any]) -> list[dict[str, Any]]:
         except ValueError:
             return 0
 
+    def _effective_score(entry: dict[str, Any]) -> int:
+        base = _score(entry)
+        rel = entry.get("related")
+        rel_count = len(rel) if isinstance(rel, list) else 0
+        bonus = 0
+        # 多家媒體同時報導同一事件代表熱度高；中文版對台媒合報的在地重大上線消息加權
+        if rel_count >= 1 and base >= 6:
+            bonus += 1
+        if lang == "zh-TW" and str(entry.get("source") or "") in TW_SOURCES and rel_count >= 1 and base >= 7:
+            bonus = max(bonus, 1)
+        return min(10, base + bonus)
+
     ranked = sorted(
         entries,
-        key=lambda e: (_score(e), str(e.get("published_at") or "")),
+        key=lambda e: (
+            _effective_score(e),
+            len(e.get("related")) if isinstance(e.get("related"), list) else 0,
+            str(e.get("published_at") or ""),
+        ),
         reverse=True,
     )
 
-    high = [e for e in ranked if _score(e) >= 8]
+    high = [e for e in ranked if _effective_score(e) >= 8]
     if len(high) >= 4:
         return high[:9]
 
-    mid = [e for e in ranked if _score(e) >= 7]
+    mid = [e for e in ranked if _effective_score(e) >= 7]
     if len(mid) >= 3:
         return mid[:6]
 
@@ -243,7 +264,7 @@ def build_template_script(issue: dict[str, Any], lang: str = "zh-TW") -> str:
     cfg = get_lang_config(lang)
     spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
     issue_date = str(issue.get("date") or "today")
-    picked = select_podcast_entries(issue)
+    picked = select_podcast_entries(issue, lang=lang)
     keywords = issue.get("keywords") if isinstance(issue.get("keywords"), list) else []
     learn = issue.get("learn") if isinstance(issue.get("learn"), dict) else None
 
@@ -318,7 +339,7 @@ def build_template_script(issue: dict[str, Any], lang: str = "zh-TW") -> str:
 
 def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
     cfg = get_lang_config(lang)
-    picked = select_podcast_entries(issue)
+    picked = select_podcast_entries(issue, lang=lang)
     min_chars, max_chars = target_char_range(len(picked), lang=lang)
     slim = {
         "date": issue.get("date"),
@@ -789,7 +810,7 @@ def generate_podcast_for_issue(
     cfg = get_lang_config(lang)
     issue = json.loads(issue_json_path.read_text(encoding="utf-8"))
     issue_date = str(issue.get("date") or issue_json_path.stem).strip()
-    picked = select_podcast_entries(issue)
+    picked = select_podcast_entries(issue, lang=lang)
     podcast_dir.mkdir(parents=True, exist_ok=True)
 
     stem = _podcast_stem(issue_date, lang)

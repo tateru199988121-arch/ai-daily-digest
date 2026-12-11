@@ -132,7 +132,12 @@ def test_multilang_podcast_renders_four_lang_tabs_and_four_rss_feeds(tmp_path):
         ],
         "top_urls": ["https://example.com/1"],
         "keywords": ["AI"],
-        "learn": None,
+        "learn": {
+            "title": "動手試跑 AI Agent",
+            "summary": "跟著官方文件 5 分鐘跑完第一個範例。",
+            "url": "https://example.com/learn-guide",
+            "category": "工具",
+        },
         "sources": {"x": {"count": 1, "error": None}},
     }
     issue_path = out_dir / "2026-12-10.json"
@@ -176,6 +181,12 @@ def test_multilang_podcast_renders_four_lang_tabs_and_four_rss_feeds(tmp_path):
     assert ja_root.findtext("./channel/itunes:owner/itunes:email", namespaces=ns) == "aipodcast19991231@gmail.com"
     assert ja_root.find("./channel/itunes:image", namespaces=ns).attrib["href"] == "https://ai.example.org/assets/cover-ja.jpg"
     assert ja_root.find("./channel/item/enclosure").attrib["url"] == "https://ai.example.org/audio/2026-12-10-ja.mp3"
+
+    zh_root = ET.fromstring((pub_dir / "podcast.xml").read_text(encoding="utf-8"))
+    zh_desc = zh_root.findtext("./channel/item/description") or ""
+    assert "今日可以學什麼" in zh_desc
+    assert "https://example.com/learn-guide" in zh_desc
+    assert "https://example.com/1" in zh_desc
 
 
 def test_bluesky_ai_source_parses_and_filters_ai_posts():
