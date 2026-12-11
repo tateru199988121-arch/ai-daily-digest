@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T03:01:04.665468+08:00",
+  "updated_at": "2026-12-12T03:31:23.585348+08:00",
   "entries": [
+    {
+      "title": "記下 2027 年 PyTorch 會議的日期",
+      "summary": "PyTorch Conference 將於 2027 年擴大在歐洲、中國、印度和北美舉辦全球社群聚會。此活動旨在加速開放智慧並探索最新技術。",
+      "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-11T19:27:20+00:00",
+      "keywords": [
+        "PyTorch",
+        "Conference",
+        "AI community"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 表示 GPT-6.3 Astra 現在能原生理解視訊與音訊",
       "summary": "OpenAI 推出全新的旗艦 AI 模型 GPT-6.3 Astra，這是該公司首次實現原生理解音訊與視訊的能力。此模型不再需要將動態影像與聲音拆解成靜態圖片或文字轉錄，能帶來更流暢的感知體驗。",
@@ -13,6 +28,21 @@
         "OpenAI",
         "GPT-6.3 Astra",
         "多模態"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "summary": "社群關注關於 GPT-6.3 Astra 的相關討論與動態。這代表了 OpenAI 模型持續迭代的最新傳聞或進展。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "category": "新模型",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-11T18:57:48+00:00",
+      "keywords": [
+        "GPT-6.3",
+        "Astra",
+        "OpenAI"
       ],
       "related": []
     },
@@ -44,6 +74,21 @@
         "CDE",
         "Linux",
         "Desktop Environment"
+      ],
+      "related": []
+    },
+    {
+      "title": "我們可能不再需要倒傳遞來微調 LLM 了",
+      "summary": "這則討論探討了機器學習領域中繞過傳統倒傳遞（Backpropagation）來微調大型語言模型的新方法。這可能改變現有模型訓練與優化的運作方式與運算成本。",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "category": "研究",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-11T17:12:56+00:00",
+      "keywords": [
+        "LLM",
+        "Backpropagation",
+        "Fine-Tune"
       ],
       "related": []
     },
@@ -3297,6 +3342,21 @@
         "self-play",
         "language models",
         "recursive"
+      ],
+      "related": []
+    },
+    {
+      "title": "EffiMem：透過聯合保真度與快取最佳化實現高效的多模態 Agent 記憶",
+      "summary": "多模態 Agent 依賴歷史視覺觀察來支援長期決策，但保留這些證據會導致上下文、KV cache 與執行成本不斷增加。有效率的記憶管理必須在適當的保真度下保留與決策相關的資訊。",
+      "url": "https://huggingface.co/papers/2612.08451",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "EffiMem",
+        "Multimodal Agent",
+        "KV cache"
       ],
       "related": []
     },
@@ -9584,69 +9644,6 @@
         "晶片走私"
       ],
       "related": []
-    },
-    {
-      "title": "紐約時報控告 SpaceX，要求阻止 Grok 即時竊取新聞並銷毀相關模型",
-      "summary": "紐約時報對 SpaceX 提起訴訟，指控 Grok 即時竊取其新聞內容，並要求銷毀所有以紐時文章訓練而成的 Grok 模型。這起訴訟再次凸顯新聞媒體與 AI 業者之間在版權與即時資料抓取上的激烈法律衝突。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-08T19:22:29+00:00",
-      "keywords": [
-        "New York Times",
-        "SpaceX",
-        "Grok",
-        "版權訴訟"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 更新使用政策，禁止利用 Claude 破解廣泛使用的加密技術",
-      "summary": "Anthropic 宣布更新使用政策，即日起禁止使用 Claude 開發新型或改良方法來破解廣泛使用的密碼學技術。這顯示前沿 AI 模型在資安與密碼分析上的潛在風險已受到高度重視，業者正主動設立防護紅線。",
-      "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-08T19:17:25+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "密碼學",
-        "使用政策"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 Amazon Bedrock AgentCore 上透過 Strands Box 部署分層隔離的 AI Agent",
-      "summary": "Strands Box 現已支援在 Amazon Bedrock AgentCore 執行環境上運作，讓開發者在本地端與正式環境中都能以相同的政策治理沙盒執行 AI Agent。文章也示範如何透過 AgentCore CLI 建置、本地測試、串接 GitHub 工具並部署，有助於提升企業部署 Agent 的安全性與一致性。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-08T19:17:05+00:00",
-      "keywords": [
-        "AWS",
-        "Amazon Bedrock",
-        "Strands Box",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "為何我擔憂超越人類的 AI 說服能力",
-      "summary": "這篇文章探討作者對超越人類水準的 AI 說服能力所感到的擔憂。隨著 AI 系統在溝通與影響力上不斷增強，其潛在的說服風險成為社群關注焦點。這類討論有助於提醒外界在發展強大 AI 時，同步正視安全與社會影響議題。",
-      "url": "https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-08T19:15:16+00:00",
-      "keywords": [
-        "AI",
-        "AI安全",
-        "說服力"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9671,7 +9668,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "mistral": {
@@ -9683,7 +9680,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "ithome_ai": {
@@ -9691,11 +9688,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 48,
+      "count": 49,
       "error": null
     },
     "nvidia_dev": {
@@ -9711,11 +9708,11 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "pytorch": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "bair": {
