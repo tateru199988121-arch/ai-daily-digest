@@ -43,7 +43,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "gemini_voice_b": "Puck",
         "edge_voice_a": "zh-TW-HsiaoChenNeural",
         "edge_voice_b": "zh-TW-YunJheNeural",
-        "title_tpl": "AI 每日日報雙人早報 {date}",
+        "title_tpl": "AI 每日日報 {date}",
+        "short_brand": "AI 每日日報",
         "show_title": "AI 每日日報 · 通勤雙人 Podcast",
         "show_desc": "每天台灣時間 07:00 更新，依當日重要新聞動態調整片長，由 AI 雙人自然台灣口語帶你掌握全球 AI 關鍵突破。（本節目使用 AI 語音合成）",
         "tts_style_prompt": "請以自然親切、有情緒起伏與呼吸停頓的台灣國語 Podcast 雙人聊天語氣唸出以下對話，像兩位台灣科技朋友在錄節目，完全不要有機器朗讀感：",
@@ -66,7 +67,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "gemini_voice_b": "Puck",
         "edge_voice_a": "ja-JP-NanamiNeural",
         "edge_voice_b": "ja-JP-KeitaNeural",
-        "title_tpl": "AIデイリー速報ポッドキャスト {date}",
+        "title_tpl": "AIデイリー速報 {date}",
+        "short_brand": "AIデイリー速報",
         "show_title": "AI デイリー速報 · 通勤AIポッドキャスト",
         "show_desc": "世界の最新AIニュースを毎朝わかりやすく日本語の掛け合いで解説する通勤ポッドキャスト。（本番組はAI音声で配信しています）",
         "tts_style_prompt": "以下の日本語ポッドキャストの掛け合いを、自然で親しみやすい会話調・適度な間と抑揚で読み上げてください（機械的な棒読みは禁止）：",
@@ -89,7 +91,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "gemini_voice_b": "Puck",
         "edge_voice_a": "ko-KR-SunHiNeural",
         "edge_voice_b": "ko-KR-InJoonNeural",
-        "title_tpl": "AI 데일리 브리핑 팟캐스트 {date}",
+        "title_tpl": "AI 데일리 브리핑 {date}",
+        "short_brand": "AI 데일리 브리핑",
         "show_title": "AI 데일리 브리핑 · 출근길 AI 팟캐스트",
         "show_desc": "글로벌 최신 AI 뉴스와 오픈소스 트렌드를 매일 아침 자연스러운 한국어 대담으로 전해드립니다. (본 방송은 AI 음성으로 제작되었습니다)",
         "tts_style_prompt": "다음 한국어 테크 팟캐스트 대화를 자연스러운 호흡과 억양, 친근한 대화체로 읽어주세요 (기계적인 낭독 금지):",
@@ -112,7 +115,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "gemini_voice_b": "Puck",
         "edge_voice_a": "en-US-AriaNeural",
         "edge_voice_b": "en-US-GuyNeural",
-        "title_tpl": "AI Daily Briefing Podcast {date}",
+        "title_tpl": "AI Daily Briefing {date}",
+        "short_brand": "AI Daily Briefing",
         "show_title": "AI Daily Briefing · Global & Asia Tech Podcast",
         "show_desc": "Daily commuter AI podcast covering frontier model releases, open-source breakthroughs, and Asia hardware supply-chain signals. Hosted by AI voices.",
         "tts_style_prompt": "Perform this two-host tech podcast dialogue in natural, warm, conversational American English with lively pacing and realistic pauses:",
@@ -264,11 +268,74 @@ def target_char_range(item_count: int, lang: str = "zh-TW") -> tuple[int, int]:
     return r_large
 
 
+def _extract_short_topic_phrase(title: str, max_len: int = 18) -> str:
+    cleaned = re.sub(r"[「」『』【】\[\]\(\)（）\"'`]+", "", (title or "").strip())
+    cleaned = re.split(r"[：:|｜—–\-，,。！？!?]", cleaned)[0].strip()
+    if len(cleaned) <= max_len:
+        return cleaned
+    return cleaned[:max_len].rstrip()
+
+
+def build_seo_episode_title(
+    issue_date: str,
+    picked: list[dict[str, Any]],
+    *,
+    lang: str = "zh-TW",
+    keywords: list[str] | None = None,
+    ai_title: str = "",
+) -> str:
+    """產出含當天最火 AI 關鍵字的 Podcast SEO 單集標題（供 Spotify / Apple / YouTube 搜尋曝光）。"""
+    cfg = get_lang_config(lang)
+    short_date = issue_date[5:].replace("-", "/") if len(issue_date) >= 10 else issue_date
+    brand = cfg.get("short_brand") or cfg["title_tpl"].format(date=issue_date)
+    cleaned_ai = re.sub(r"\s+", " ", (ai_title or "")).strip(" \t\r\n#*「」\"'")
+    if cleaned_ai and len(cleaned_ai) >= 8:
+        if short_date not in cleaned_ai and issue_date not in cleaned_ai:
+            return f"{cleaned_ai[:60]}｜{brand} {short_date}"
+        return cleaned_ai[:78]
+
+    sep = "、" if lang == "zh-TW" else ("・" if lang in ("ja", "ko") else ", ")
+    phrases: list[str] = []
+    seen_lower: set[str] = set()
+    for entry in picked[:3]:
+        p = _extract_short_topic_phrase(str(entry.get("title") or ""), max_len=20 if lang != "en" else 28)
+        if p and p.lower() not in seen_lower:
+            phrases.append(p)
+            seen_lower.add(p.lower())
+    if len(phrases) < 2 and keywords:
+        for kw in keywords[:3]:
+            k = str(kw).strip()
+            if k and k.lower() not in seen_lower:
+                phrases.append(k)
+                seen_lower.add(k.lower())
+            if len(phrases) >= 3:
+                break
+    if not phrases:
+        return cfg["title_tpl"].format(date=issue_date)
+    hook = sep.join(phrases[:3])
+    return f"{hook}｜{brand} {short_date}"
+
+
+def extract_title_and_script(raw_text: str) -> tuple[str, str]:
+    """從 LLM 輸出中抽離可選首行 `TITLE: ...`，避免被 TTS 唸出來。"""
+    lines = (raw_text or "").splitlines()
+    title = ""
+    body_lines: list[str] = []
+    for idx, line in enumerate(lines):
+        stripped = line.strip()
+        if idx <= 2 and not title and re.match(r"^TITLE\s*[:：]\s*", stripped, re.IGNORECASE):
+            title = re.sub(r"^TITLE\s*[:：]\s*", "", stripped, flags=re.IGNORECASE).strip()
+            continue
+        body_lines.append(line)
+    return title, "\n".join(body_lines).strip()
+
+
 def clean_script_for_tts(raw_text: str, lang: str = "zh-TW") -> str:
     """清掉 Markdown、網址與舞台指示，並標準化雙人講者前綴。"""
     cfg = get_lang_config(lang)
     spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
-    text = re.sub(r"https?://\S+", "", raw_text or "")
+    _, body_only = extract_title_and_script(raw_text)
+    text = re.sub(r"https?://\S+", "", body_only or "")
     text = re.sub(r"[#*`_~]+", "", text)
     text = re.sub(r"[\(（\[][^\)）\]]{0,28}[\)）\]]", "", text)
     lines: list[str] = []
@@ -416,13 +483,18 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
         "rising_keywords": (issue.get("keywords") or [])[:6],
         "learn": issue.get("learn"),
     }
+    seo_rule = (
+        f"\n\nSEO 標題規定：第一行請先輸出 `TITLE: <40字內、含今天前2~3個最熱門AI關鍵字的{lang}單集標題>`"
+        "（不要加日期與節目品牌名，系統會自動補上）；第二行起才是雙人對話。"
+        "結尾帶過 learn 時可提醒聽眾「原文與實作連結已放在單集資訊欄與網站」。"
+    )
     if lang == "zh-TW":
         template = (
             Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
         ).read_text(encoding="utf-8")
-        intro = template + "\n\n補充規定：開場第一句請自然帶過「本節目由 AI 語音為您播報」。"
+        intro = template + "\n\n補充規定：開場第一句請自然帶過「本節目由 AI 語音為您播報」。" + seo_rule
     else:
-        intro = cfg["script_instruction"]
+        intro = cfg["script_instruction"] + seo_rule
     return intro + "\n\nInput JSON:\n" + json.dumps(slim, ensure_ascii=False, indent=2)
 
 
@@ -465,9 +537,12 @@ def _script_via_gemini(prompt: str, lang: str) -> str:
                 payload = resp.json()
                 parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
                 text = "".join(p.get("text", "") for p in parts if isinstance(p, dict))
+                ai_title, _ = extract_title_and_script(text)
                 cleaned = clean_script_for_tts(text, lang=lang)
                 if len(cleaned) < 200:
                     raise RuntimeError("Gemini 產出的播報腳本過短")
+                if ai_title:
+                    return f"TITLE: {ai_title}\n{cleaned}"
                 return cleaned
             except Exception as exc:
                 last_exc = exc
@@ -877,9 +952,19 @@ def generate_podcast_for_issue(
         return mp3_path
 
     try:
-        script, used_backend = script_fn(issue, backend, lang)
+        raw_script, used_backend = script_fn(issue, backend, lang)
     except TypeError:
-        script, used_backend = script_fn(issue, backend)
+        raw_script, used_backend = script_fn(issue, backend)
+
+    ai_title, script_body = extract_title_and_script(raw_script)
+    script = script_body or raw_script
+    seo_title = build_seo_episode_title(
+        issue_date,
+        picked,
+        lang=lang,
+        keywords=issue.get("keywords") if isinstance(issue.get("keywords"), list) else None,
+        ai_title=ai_title,
+    )
 
     try:
         used_tts, duration_sec = tts_fn(script, mp3_path, tts_engine, lang)
@@ -893,7 +978,7 @@ def generate_podcast_for_issue(
         "lang": lang,
         "lang_label": cfg["label"],
         "stem": stem,
-        "title": cfg["title_tpl"].format(date=issue_date),
+        "title": seo_title,
         "voice": used_tts,
         "speakers": [cfg["speaker_a"], cfg["speaker_b"]],
         "topic_count": len(picked),

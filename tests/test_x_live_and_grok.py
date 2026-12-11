@@ -296,3 +296,35 @@ def test_regional_podcast_selection_separates_tw_jp_kr_local_news():
     assert "https://tw.example.com/muse" not in en_urls
     assert "https://jp.example.com/agent" not in en_urls
     assert "https://kr.example.com/muse" not in en_urls
+
+
+def test_seo_episode_title_and_social_json_and_bluesky_facets(tmp_path):
+    from cli.podcast import build_seo_episode_title, extract_title_and_script
+    from cli.social import build_url_facets
+
+    ai_title, body = extract_title_and_script(
+        "TITLE: Meta Muse 台灣開放、Nvidia 新動向\n小晴：早安大家好！\n阿凱：早安！"
+    )
+    assert ai_title == "Meta Muse 台灣開放、Nvidia 新動向"
+    assert body.startswith("小晴：")
+    assert "TITLE:" not in body
+
+    seo = build_seo_episode_title("2026-12-12", [], lang="zh-TW", ai_title=ai_title)
+    assert "Meta Muse" in seo
+    assert "12/12" in seo
+
+    # Fallback deterministic SEO title without ai_title
+    seo_fb = build_seo_episode_title(
+        "2026-12-12",
+        [{"title": "日立與Sakana AI結盟：推動國產AI"}],
+        lang="ja",
+    )
+    assert "日立與Sakana AI結盟" in seo_fb
+    assert "12/12" in seo_fb
+
+    post_text = "🎧 最新快報\nSpotify: https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9"
+    facets = build_url_facets(post_text)
+    assert len(facets) == 1
+    bs = facets[0]["index"]["byteStart"]
+    be = facets[0]["index"]["byteEnd"]
+    assert post_text.encode("utf-8")[bs:be].decode("utf-8") == "https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9"

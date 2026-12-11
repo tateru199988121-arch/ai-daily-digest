@@ -573,6 +573,117 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
     return rendered
 
 
+PODCAST_PUBLIC_LINKS: dict[str, dict[str, str]] = {
+    "zh-TW": {
+        "spotify": "https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9",
+        "apple": "https://podcasts.apple.com/podcast/id6845448336",
+        "pocket_casts": "https://pca.st/65v4aou9",
+    },
+    "ja": {
+        "spotify": "https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq",
+        "apple": "https://podcasts.apple.com/podcast/id6845451182",
+        "pocket_casts": "https://pca.st/4083oasm",
+    },
+    "ko": {
+        "spotify": "https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z",
+        "apple": "https://podcasts.apple.com/podcast/id6845451775",
+        "pocket_casts": "https://pca.st/hu98pf7g",
+    },
+    "en": {
+        "spotify": "https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1",
+        "apple": "https://podcasts.apple.com/podcast/id6845451821",
+        "pocket_casts": "https://pca.st/4prjchlk",
+    },
+}
+
+
+def _render_social_json(
+    output_dir: Path,
+    issues: list[dict[str, Any]],
+    site_url: str,
+) -> str:
+    """產出每日 4 國社群推播素材包 social.json（供 Claude Duet 撰寫高互動貼文與 Bluesky 自動發文使用）。"""
+    latest = issues[0] if issues else None
+    issue_date = latest["date"] if latest else ""
+    issue_url = urljoin(site_url, f"daily/{issue_date}.html") if issue_date else site_url
+    entries = latest["entries"] if latest else []
+    learn = latest["learn"] if latest else None
+    podcast_dir = output_dir / "podcast"
+
+    langs_payload: dict[str, Any] = {}
+    for lang, spec in PODCAST_FEED_SPECS.items():
+        meta: dict[str, Any] = {}
+        if issue_date and podcast_dir.is_dir():
+            stem = f"{issue_date}{spec['suffix']}"
+            meta_path = podcast_dir / f"{stem}.json"
+            if meta_path.is_file():
+                try:
+                    loaded = json.loads(meta_path.read_text(encoding="utf-8"))
+                    if isinstance(loaded, dict):
+                        meta = loaded
+                except (ValueError, OSError):
+                    meta = {}
+
+        ep_title = str(meta.get("title") or f"{spec['title']} {issue_date}").strip()
+        picked_urls = meta.get("picked_urls")
+        selected: list[dict[str, Any]] = []
+        if isinstance(picked_urls, list) and picked_urls:
+            by_url = {str(e.get("url") or ""): e for e in entries if isinstance(e, dict) and e.get("url")}
+            for u in picked_urls:
+                m = by_url.get(str(u))
+                if m is not None:
+                    selected.append(m)
+        if not selected:
+            selected = sorted(
+                [e for e in entries if isinstance(e, dict) and e.get("title")],
+                key=lambda e: int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
+                reverse=True,
+            )[:3]
+
+        top3 = [
+            {
+                "title": str(e.get("title") or ""),
+                "summary": str(e.get("summary") or ""),
+                "url": str(e.get("url") or ""),
+                "source": str(e.get("source") or ""),
+                "score": int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
+            }
+            for e in selected[:3]
+        ]
+        links = {
+            **PODCAST_PUBLIC_LINKS.get(lang, {}),
+            "rss": urljoin(site_url, spec["filename"]),
+            "web": issue_url,
+        }
+        sp_url = links.get("spotify", issue_url)
+        bullet_titles = [item["title"] for item in top3[:2] if item["title"]]
+        if lang == "zh-TW":
+            short_post = f"🎧 {ep_title}\n" + "\n".join(f"• {t[:34]}" for t in bullet_titles) + f"\nSpotify: {sp_url}\n#AI #AI新聞 #Podcast"
+        elif lang == "ja":
+            short_post = f"🎧 {ep_title}\n最新のAIニュースを通勤5分で解説。\nSpotify: {sp_url}\n#AI #生成AI #ポッドキャスト"
+        elif lang == "ko":
+            short_post = f"🎧 {ep_title}\n출근길 5분 글로벌·한국 AI 핵심 브리핑.\nSpotify: {sp_url}\n#AI #인공지능 #팟캐스트"
+        else:
+            short_post = f"🎧 {ep_title}\nDaily 5-min AI & Asia tech briefing.\nSpotify: {sp_url}\n#AI #TechNews #Podcast"
+
+        langs_payload[lang] = {
+            "episode_title": ep_title,
+            "duration_sec": int(meta.get("duration_sec") or 0),
+            "highlights": top3,
+            "learn": learn,
+            "links": links,
+            "short_post": short_post[:295],
+        }
+
+    payload = {
+        "date": issue_date,
+        "generated_at": (latest["generated_at"] if latest else ""),
+        "site_url": site_url,
+        "languages": langs_payload,
+    }
+    return json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+
+
 def build_public_feeds(
     output_dir: str = "output",
     public_dir: str = "public",
@@ -603,6 +714,8 @@ def build_public_feeds(
     ]
     podcast_feeds = _render_podcast_feeds(out_path, normalized_url)
     outputs.extend(podcast_feeds)
+    if podcast_feeds:
+        outputs.append(("social.json", _render_social_json(out_path, issues, normalized_url)))
 
     generated: list[str] = []
     for filename, content in outputs:

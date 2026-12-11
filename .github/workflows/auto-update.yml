@@ -60,6 +60,8 @@ jobs:
           IMAP_USER: ${{ secrets.IMAP_USER }}
           IMAP_PASSWORD: ${{ secrets.IMAP_PASSWORD }}
           GROK_SENDER_FILTER: ${{ vars.GROK_SENDER_FILTER || 'grok' }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then
             echo "⚠️ 尚未設定 GEMINI_API_KEY Secret，僅重建現有靜態網站。"
@@ -73,6 +75,7 @@ jobs:
             LANGS="${{ inputs.podcast_langs || 'zh-TW,ja,ko,en' }}"
             python -m cli.podcast --langs "$LANGS" --backend gemini --tts auto --keep-latest 5 $FORCE_FLAG || echo "⚠️ Podcast 生成略過，保留既有網站"
             python -m site_builder.build --with-feeds --site-url "$SITE_URL"
+            python -m cli.social --langs "$LANGS" || echo "⚠️ Bluesky 自動推播略過"
           fi
           rm -f public/themes.html public/assets/themes.css
 
