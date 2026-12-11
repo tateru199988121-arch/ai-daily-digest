@@ -1,6 +1,85 @@
 {
-  "updated_at": "2026-12-11T12:00:28.980158+08:00",
+  "updated_at": "2026-12-11T12:30:43.418486+08:00",
   "entries": [
+    {
+      "title": "延世大與哈佛大開發支援癌症治療策略的 AI，肝癌治療預測準確度達 79.5%",
+      "summary": "研究團隊開發了名為「CoMMa」的多重 AI 代理模型，能讓多個 AI 代理分工分析患者醫療資訊以支援癌症治療方針決策。在肝癌治療策略預測實驗中，其準確度從傳統單一模型的 69.0% 提升至 79.5%。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218325",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T13:28:18+09:00",
+      "keywords": [
+        "CoMMa",
+        "AI agents",
+        "cancer treatment",
+        "medical AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 智慧眼鏡「Google Intelligent Eyewear」開始販售，實機表現如何？",
+      "summary": "Google 與 Samsung、Gentle Monster 及 Warby Parker 合作開發的智慧眼鏡於 2026 年 12 月 10 日上市。該眼鏡內建 Gemini AI 助理，讓用戶不需拿出手機就能進行多項操作，海外媒體也陸續公開實機評測。",
+      "url": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T13:25:00+09:00",
+      "keywords": [
+        "Google Intelligent Eyewear",
+        "Gemini",
+        "smart glasses"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 公布學習 11 萬 3 千小時人類大腦活動數據的 AI 模型",
+      "summary": "Meta 公布了一款名為「Universal Brain Model」的泛用大腦活動分析基礎模型。它整合了 5 種方式測量的 11 萬 3 千小時大腦活動數據，在句子重建與睡眠分析等任務上超越了現有專門模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218341",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T13:21:28+09:00",
+      "keywords": [
+        "Meta",
+        "Universal Brain Model",
+        "neuroscience",
+        "foundation model"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 消耗多少電力與水資源？",
+      "summary": "OpenAI 針對 AI 回答問題時究竟需要消耗多少水與電力進行調查並公布結果。這項數據有助於外界評估大型語言模型在實際運行時對環境造成的真實資源負擔。",
+      "url": "https://gigazine.net/news/20261211-how-much-water-electricity-ai-use/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T13:19:00+09:00",
+      "keywords": [
+        "ChatGPT",
+        "OpenAI",
+        "electricity",
+        "water"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Duet 即日開放台灣等 153 國！Pro 以上付費方案可用",
+      "summary": "Anthropic 的主動型 AI 代理 Claude Duet 現已開放 Pro、Max 與 Ultra 訂閱用戶使用，台灣為首波可用地區之一。它能主動串接電郵與行事曆等工具自主執行工作，提供更便捷的代理體驗。",
+      "url": "https://www.inside.com.tw/article/43144-anthropic-claude-duet-general-availability-153-countries",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-11T12:12:00+08:00",
+      "keywords": [
+        "Claude Duet",
+        "Anthropic",
+        "agent",
+        "Taiwan"
+      ],
+      "related": []
+    },
     {
       "title": "Google DeepMind 公開預測細胞信號傳遞的「AlphaFold Kinome」",
       "summary": "Google DeepMind 公開了能預測細胞內部蛋白質間信號傳遞關係的 AI 模型「AlphaFold Kinome」。該技術基於 AlphaFold 3 開發，能進一步分析細胞運作原理，預期將應用於癌症等疾病病因釐清及新治療標靶的發掘。",
@@ -13,6 +92,22 @@
         "Google DeepMind",
         "AlphaFold Kinome",
         "AlphaFold 3"
+      ],
+      "related": []
+    },
+    {
+      "title": "讓 AI 算力跟著電力走，日本 NTT DOCOMO BUSINESS 攜手 Emerald AI 探索供需平衡",
+      "summary": "日本 NTT DOCOMO BUSINESS 與 Emerald AI 合作，依據電力供需與再生能源狀況動態調整 AI 運算功率。這項合作旨在讓 AI 資料中心具備彈性用電能力，平衡算力急遽成長與有限電力供應的衝突。",
+      "url": "https://www.ithome.com.tw/news/181228",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T11:55:00+08:00",
+      "keywords": [
+        "NTT DOCOMO BUSINESS",
+        "Emerald AI",
+        "AI data center",
+        "energy"
       ],
       "related": []
     },
@@ -58,6 +153,22 @@
         "Google",
         "Gemini Transcribe 1",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "Grafana 針對可觀測性公開開源權重模型",
+      "summary": "Grafana Labs 推出了用於儀表板編寫與故障調查的 O11y-1 Flash，以及評估 AI 代理任務執行狀況的 Gavel-1 模型。其中的 O11y-1 Flash 是透過 Qwen3.8-27B 微調而成，並採用 Apache 2.0 授權開源。",
+      "url": "https://news.hada.io/topic?id=38788&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T12:32:00+09:00",
+      "keywords": [
+        "Grafana Labs",
+        "O11y-1 Flash",
+        "open weights",
+        "Gavel-1"
       ],
       "related": []
     },
@@ -775,6 +886,36 @@
       "related": []
     },
     {
+      "title": "編碼代理能建構搜尋引擎嗎？",
+      "summary": "本研究探討編碼代理在真實世界中是否能自主建構高效的搜尋引擎。為此，團隊推出了首個用於評估搜尋引擎開發與最佳化能力的基準測試 Search-Engine Bench。這項工作有助於衡量 AI 在複雜軟體工程與系統開發上的實際能力。",
+      "url": "https://huggingface.co/papers/2612.16984",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "coding agents",
+        "Search-Engine Bench",
+        "search engines"
+      ],
+      "related": []
+    },
+    {
+      "title": "JoyAI-Retail-VL：電商原生多模態基礎模型",
+      "summary": "多模態大型語言模型是線上零售的核心基礎設施，可用於視覺搜尋、購物協助與品質檢驗。該模型專為真實世界的電商場景設計，兼具處理雜訊開放環境的通用能力與深厚的領域專業知識。",
+      "url": "https://huggingface.co/papers/2612.16321",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "JoyAI-Retail-VL",
+        "multimodal models",
+        "e-commerce"
+      ],
+      "related": []
+    },
+    {
       "title": "超越動作複製：透過指令對比進行指令引導的角色動畫",
       "summary": "這篇論文探討了角色圖像動畫技術，旨在透過指令對比來引導動畫生成，讓創作者能修改真實影片中的特定動作屬性。這突破了傳統方法僅能忠實複製動作的限制，提供更多創作彈性。",
       "url": "https://huggingface.co/papers/2612.15464",
@@ -846,6 +987,36 @@
         "Image Editing",
         "C^{3}-Edit",
         "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "當閘門阻擋上下文：多模態模型中的微弱視覺輸入",
+      "summary": "加入視覺監督會改變加權語言模型的梯度分布，研究探討了具體影響的位置。當微弱的視覺輸入縮減至零時，會大幅提高回答損失梯度，顯示不同多模態檢查點的反應差異顯著。",
+      "url": "https://huggingface.co/papers/2612.15170",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "multimodal models",
+        "visual inputs",
+        "gradients"
+      ],
+      "related": []
+    },
+    {
+      "title": "程式碼即像素：用於更好圖像擴散的語言模型程式",
+      "summary": "傳統電腦圖學將場景布局與幾對渲染分離，而擴散模型雖然主導圖像生成，卻在文字與結構上表現掙扎。本研究探討利用語言模型程式來改善圖像擴散的效果與結構控制。",
+      "url": "https://huggingface.co/papers/2612.17346",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "image diffusion",
+        "language model programs",
+        "computer graphics"
       ],
       "related": []
     },
@@ -7664,22 +7835,6 @@
         "Codex"
       ],
       "related": []
-    },
-    {
-      "title": "駭客借助 AI 入侵 Apereo CAS 單一登入伺服器，竊取約 9 千組多因素驗證資料",
-      "summary": "資安公司 CrowdStrike 揭露疑似由大型語言模型（LLM）輔助的網路攻擊活動，駭客利用 Apereo CAS 單一登入系統的弱點，入侵美國一家物流公司與兩家保險公司。攻擊者竊取約 9,000 組 TOTP 種子資料及 Kerberos、SAML 與 OAuth 簽章金鑰，凸顯 AI 輔助攻擊對企業身分驗證基礎設施的威脅。",
-      "url": "https://www.ithome.com.tw/news/181104",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T12:28:00+08:00",
-      "keywords": [
-        "CrowdStrike",
-        "Apereo CAS",
-        "LLM",
-        "資安攻擊"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7724,11 +7879,11 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 13,
+      "count": 17,
       "error": null
     },
     "nvidia_dev": {
@@ -7772,7 +7927,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
