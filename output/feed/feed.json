@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:28:28.958331+08:00",
+  "updated_at": "2026-12-11T10:30:48.337659+08:00",
   "entries": [
     {
       "title": "Google 工程師以「AI 開發步伐魯莽」為由宣佈離職",
@@ -13,6 +13,22 @@
         "Google",
         "AI safety",
         "resignation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta AI Agent「Muse」與 Adobe 合作，整合 Photoshop 與 Acrobat 功能",
+      "summary": "Meta 針對中小企業推出 AI 功能「Muse for Small Business」，宣佈與 Adobe 等七家服務商建立合作關係。美國地區將率先推出「Adobe for Muse」，讓用戶直接從 Muse 呼叫 Photoshop 與 Acrobat 的功能。同時，Meta 也擴充了針對 Claude 與 Copilot 的圖像編輯與整合功能。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T11:14:25+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "Adobe",
+        "Photoshop"
       ],
       "related": []
     },
@@ -7240,7 +7256,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
