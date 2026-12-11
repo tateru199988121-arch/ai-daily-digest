@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T02:31:24.948294+08:00",
+  "updated_at": "2026-12-12T03:01:04.665468+08:00",
   "entries": [
+    {
+      "title": "OpenAI 表示 GPT-6.3 Astra 現在能原生理解視訊與音訊",
+      "summary": "OpenAI 推出全新的旗艦 AI 模型 GPT-6.3 Astra，這是該公司首次實現原生理解音訊與視訊的能力。此模型不再需要將動態影像與聲音拆解成靜態圖片或文字轉錄，能帶來更流暢的感知體驗。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-11T14:00:00-05:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "多模態"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼昏暗的軟體工廠是未來的前進方向",
+      "summary": "本文探討了軟體開發可以借鏡製造業的轉型經驗，從過去的後端修補思維轉向更高品質的生產方式。這對於未來提升 AI 與軟體工程的生產效率具有重要啟示。",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-11T18:23:07+00:00",
+      "keywords": [
+        "軟體工程",
+        "製造業",
+        "AI 產業"
+      ],
+      "related": []
+    },
     {
       "title": "VAGUE Desktop 專案：明言排除 AI 的 CDE Fork 桌面環境",
       "summary": "VAGUE 是 Common Desktop Environment (CDE) 的 Fork 版本，其名稱代表 Visually Antiquated Graphical User Environment，並明確標榜不使用 AI。該專案將復古的桌面環境帶入現代的 Linux 與 UNIX 系統中。",
@@ -9649,11 +9679,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
@@ -9661,7 +9691,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -9681,7 +9711,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "pytorch": {
@@ -9697,11 +9727,11 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "wired_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
