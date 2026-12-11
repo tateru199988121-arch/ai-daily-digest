@@ -62,12 +62,14 @@ class RssSource:
         http_get_text: Callable[[str], str],
         naive_tz: str | None = None,
         ai_filter: bool = False,
+        max_items: int | None = None,
     ):
         self.name = name
         self.url = url
         self.http_get_text = http_get_text
         self.naive_tz = naive_tz
         self.ai_filter = ai_filter
+        self.max_items = max_items
 
     def fetch(self, since: datetime) -> list[Item]:
         if since.utcoffset() is None:
@@ -80,5 +82,9 @@ class RssSource:
                 item
                 for item in items
                 if is_ai_related(f"{item.title} {item.text_excerpt}")
+            ]
+        if self.max_items is not None and len(items) > self.max_items:
+            items = sorted(items, key=lambda it: it.published_at, reverse=True)[
+                : self.max_items
             ]
         return items

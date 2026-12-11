@@ -22,20 +22,29 @@ RSS_FEEDS: list[tuple[str, str] | tuple[str, str, str]] = [
     ("ithome_ai", "https://www.ithome.com.tw/rss/ai", "Asia/Taipei"),
 ]
 
-# 擴充 AI 資訊來源（實測 HTTP 200 且穩定更新；格式：(name, url, naive_tz, ai_filter)）
-EXTRA_RSS_FEEDS: list[tuple[str, str, str | None, bool]] = [
-    ("nvidia_dev", "https://developer.nvidia.com/blog/feed/", None, False),
-    ("ms_research", "https://www.microsoft.com/en-us/research/feed/", None, False),
-    ("meta_eng_ml", "https://engineering.fb.com/category/ml-applications/feed/", None, False),
-    ("aws_ml", "https://aws.amazon.com/blogs/machine-learning/feed/", None, False),
-    ("pytorch", "https://pytorch.org/blog/feed/", None, False),
-    ("bair", "https://bair.berkeley.edu/blog/feed.xml", None, False),
-    ("simon_willison", "https://simonwillison.net/atom/everything/", None, True),
-    ("mit_tr_ai", "https://www.technologyreview.com/topic/artificial-intelligence/feed", None, False),
-    ("wired_ai", "https://www.wired.com/feed/tag/ai/latest/rss", None, False),
-    ("arstechnica_ai", "https://arstechnica.com/ai/feed/", None, False),
-    ("technews_ai", "https://technews.tw/category/ai/feed/", None, False),
-    ("inside_tw", "https://www.inside.com.tw/feed/rss", None, True),
+# 擴充 AI 資訊來源（實測 HTTP 200 且穩定更新；格式：(name, url, naive_tz, ai_filter, max_items)）
+EXTRA_RSS_FEEDS: list[tuple[str, str, str | None, bool, int | None]] = [
+    ("nvidia_dev", "https://developer.nvidia.com/blog/feed/", None, False, None),
+    ("ms_research", "https://www.microsoft.com/en-us/research/feed/", None, False, None),
+    ("meta_eng_ml", "https://engineering.fb.com/category/ml-applications/feed/", None, False, None),
+    ("aws_ml", "https://aws.amazon.com/blogs/machine-learning/feed/", None, False, None),
+    ("pytorch", "https://pytorch.org/blog/feed/", None, False, None),
+    ("bair", "https://bair.berkeley.edu/blog/feed.xml", None, False, None),
+    ("simon_willison", "https://simonwillison.net/atom/everything/", None, True, None),
+    ("mit_tr_ai", "https://www.technologyreview.com/topic/artificial-intelligence/feed", None, False, None),
+    ("wired_ai", "https://www.wired.com/feed/tag/ai/latest/rss", None, False, None),
+    ("arstechnica_ai", "https://arstechnica.com/ai/feed/", None, False, None),
+    # 台灣在地 AI 來源
+    ("technews_ai", "https://technews.tw/category/ai/feed/", None, False, None),
+    ("inside_tw", "https://www.inside.com.tw/feed/rss", None, True, None),
+    # 日本在地 AI 來源（給日文版 Podcast 與跨國情報）
+    ("jp_itmedia_ai", "https://rss.itmedia.co.jp/rss/2.0/aiplus.xml", "Asia/Tokyo", False, 8),
+    ("jp_publickey", "https://www.publickey1.jp/atom.xml", "Asia/Tokyo", True, 5),
+    ("jp_gigazine", "https://gigazine.net/news/rss_2.0/", "Asia/Tokyo", True, 6),
+    # 韓國在地 AI 來源（給韓文版 Podcast 與跨國情報）
+    ("kr_aitimes", "https://www.aitimes.com/rss/allArticle.xml", "Asia/Seoul", False, 8),
+    ("kr_zdnet", "https://feeds.feedburner.com/zdkorea", "Asia/Seoul", True, 6),
+    ("kr_geeknews", "https://feeds.feedburner.com/geeknews-feed", "Asia/Seoul", True, 5),
 ]
 
 
@@ -57,11 +66,18 @@ def build_all_sources(
     http_get_text: Callable[[str], str],
     http_get_json: Callable[[str, dict], dict | list],
 ) -> list:
-    """回傳完整 AI 資訊來源（26 個免費來源；若環境變數有設 X API 或 Grok IMAP 則自動加入）。"""
+    """回傳完整 AI 資訊來源（33 個免費來源含台日韓在地媒體；若環境變數有設 X API 或 Grok IMAP 則自動加入）。"""
     sources = build_sources(http_get_text, http_get_json)
-    for name, url, naive_tz, ai_filter in EXTRA_RSS_FEEDS:
+    for name, url, naive_tz, ai_filter, max_items in EXTRA_RSS_FEEDS:
         sources.append(
-            RssSource(name, url, http_get_text, naive_tz=naive_tz, ai_filter=ai_filter)
+            RssSource(
+                name,
+                url,
+                http_get_text,
+                naive_tz=naive_tz,
+                ai_filter=ai_filter,
+                max_items=max_items,
+            )
         )
     sources.append(GitHubAiSource(http_get_json))
     sources.append(HfModelsSource(http_get_json))

@@ -44,6 +44,12 @@ SOURCE_LABELS: dict[str, str] = {
     "ithome_ai": "iThome AI",
     "technews_ai": "科技新報 AI",
     "inside_tw": "INSIDE",
+    "jp_itmedia_ai": "ITmedia AI+ (JP)",
+    "jp_publickey": "Publickey (JP)",
+    "jp_gigazine": "GIGAZINE AI (JP)",
+    "kr_aitimes": "AI Times (KR)",
+    "kr_zdnet": "ZDNet Korea (KR)",
+    "kr_geeknews": "GeekNews (KR)",
     "hn": "Hacker News",
     "hf_papers": "HF Daily Papers",
     "hf_models": "HF 熱門模型",
@@ -1088,7 +1094,7 @@ def _render_home_page(
         "          </div>\n"
         '          <div class="portal-quick-feeds">\n'
         '            <span class="quick-spec-chip">100% 完全免費</span>\n'
-        '            <span class="quick-spec-chip">27 個全球 AI 來源</span>\n'
+        '            <span class="quick-spec-chip">33 個全球與台日韓 AI 來源</span>\n'
         '            <span class="quick-spec-chip">即時滾動更新</span>\n'
         '            <span class="quick-spec-chip">免登入 · AI 全自動生成</span>\n'
         "          </div>\n"

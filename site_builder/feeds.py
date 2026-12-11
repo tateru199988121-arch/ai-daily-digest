@@ -438,18 +438,28 @@ def _build_podcast_episode_notes(
         raw_entries = issue_data.get("entries")
         if isinstance(raw_entries, list) and raw_entries:
             valid = [e for e in raw_entries if isinstance(e, dict) and e.get("title")]
-            ranked = sorted(
-                valid,
-                key=lambda e: (
-                    int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
-                    len(e.get("related")) if isinstance(e.get("related"), list) else 0,
-                ),
-                reverse=True,
-            )
-            limit = int(meta.get("topic_count") or 9)
-            limit = max(3, min(10, limit))
+            picked_urls = meta.get("picked_urls")
+            selected_entries: list[dict[str, Any]] = []
+            if isinstance(picked_urls, list) and picked_urls:
+                by_url = {str(e.get("url") or ""): e for e in valid if e.get("url")}
+                for u in picked_urls:
+                    matched = by_url.get(str(u))
+                    if matched is not None:
+                        selected_entries.append(matched)
+            if not selected_entries:
+                ranked = sorted(
+                    valid,
+                    key=lambda e: (
+                        int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
+                        len(e.get("related")) if isinstance(e.get("related"), list) else 0,
+                    ),
+                    reverse=True,
+                )
+                limit = int(meta.get("topic_count") or 9)
+                limit = max(3, min(10, limit))
+                selected_entries = ranked[:limit]
             topic_lines = [labels["topics"]]
-            for entry in ranked[:limit]:
+            for entry in selected_entries:
                 e_title = str(entry.get("title") or "").strip()
                 e_url = str(entry.get("url") or "").strip()
                 if e_url:

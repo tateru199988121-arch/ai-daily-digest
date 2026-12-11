@@ -226,3 +226,73 @@ def test_bluesky_ai_source_parses_and_filters_ai_posts():
     assert items[0].source == "bluesky"
     assert items[0].url == "https://bsky.app/profile/simonwillison.net/post/3kxyz"
     assert items[0].engagement == 114
+
+
+def test_regional_podcast_selection_separates_tw_jp_kr_local_news():
+    from cli.podcast import select_podcast_entries
+
+    global_entries = [
+        {
+            "title": f"Global AI Breakthrough {i}",
+            "summary": "Major model release.",
+            "url": f"https://global.example.com/{i}",
+            "category": "模型",
+            "score": 8,
+            "source": "rss:openai",
+            "published_at": f"2026-12-11T0{i}:00:00+08:00",
+            "related": [],
+        }
+        for i in range(1, 8)
+    ]
+    regional_entries = [
+        {
+            "title": "台灣 Meta Muse 開放註冊",
+            "summary": "台灣用戶正式啟用。",
+            "url": "https://tw.example.com/muse",
+            "category": "工具",
+            "score": 7,
+            "source": "rss:inside_tw",
+            "published_at": "2026-12-11T06:00:00+08:00",
+            "related": [{"url": "https://tw2.example.com/muse", "source": "rss:technews_ai"}],
+        },
+        {
+            "title": "日本企業向けAIエージェント提供開始",
+            "summary": "日本市場向けリリース。",
+            "url": "https://jp.example.com/agent",
+            "category": "產業",
+            "score": 7,
+            "source": "rss:jp_itmedia_ai",
+            "published_at": "2026-12-11T06:10:00+08:00",
+            "related": [],
+        },
+        {
+            "title": "한국 메타 뮤즈 AI 비서 출시",
+            "summary": "한국 사용자 대상 출시.",
+            "url": "https://kr.example.com/muse",
+            "category": "工具",
+            "score": 7,
+            "source": "rss:kr_aitimes",
+            "published_at": "2026-12-11T06:20:00+08:00",
+            "related": [],
+        },
+    ]
+    issue = {"date": "2026-12-11", "entries": global_entries + regional_entries}
+
+    zh_urls = {e["url"] for e in select_podcast_entries(issue, lang="zh-TW")}
+    ja_urls = {e["url"] for e in select_podcast_entries(issue, lang="ja")}
+    ko_urls = {e["url"] for e in select_podcast_entries(issue, lang="ko")}
+    en_urls = {e["url"] for e in select_podcast_entries(issue, lang="en")}
+
+    assert "https://tw.example.com/muse" in zh_urls
+    assert "https://jp.example.com/agent" not in zh_urls
+    assert "https://kr.example.com/muse" not in zh_urls
+
+    assert "https://jp.example.com/agent" in ja_urls
+    assert "https://tw.example.com/muse" not in ja_urls
+
+    assert "https://kr.example.com/muse" in ko_urls
+    assert "https://tw.example.com/muse" not in ko_urls
+
+    assert "https://tw.example.com/muse" not in en_urls
+    assert "https://jp.example.com/agent" not in en_urls
+    assert "https://kr.example.com/muse" not in en_urls

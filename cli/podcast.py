@@ -50,7 +50,7 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "script_instruction": (
             "請用自然道地的**繁體中文（台灣口語）**撰寫「小晴（女，主講）」與「阿凱（男，資深工程師）」的雙人 Podcast 對談。"
             "每行必須以 `小晴：` 或 `阿凱：` 開頭。開場第一句請自然帶過「本節目由 AI 語音為您播報」。"
-            "把相關新聞串成主題自然聊天，穿插口語互動與技術／產業觀點，不要條列唸稿、不要 Markdown、不要舞台括號、不要網址。"
+            "把相關新聞串成主題自然聊天，穿插口語互動與技術／產業觀點；若有台灣上架、台灣企業或半導體供應鏈相關在地消息，請自然重點提及。不要條列唸稿、不要 Markdown、不要舞台括號、不要網址。"
         ),
         "char_ranges": ((750, 1050), (1350, 1800), (1900, 2500)),
         "chars_per_sec": 4.4,
@@ -73,7 +73,7 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "script_instruction": (
             "自然な**日本語**で、テック系ポッドキャストのホスト「ミカ（女性・進行役）」と「ケンジ（男性・シニアエンジニア）」の掛け合い台本を作成してください。"
             "各発言行は必ず `ミカ：` または `ケンジ：` で始めてください。冒頭で「AI音声でお届けします」と自然に一言入れてください。"
-            "関連ニュースをまとめて会話のように深掘りし、日本のエンジニアやビジネスパーソンへの影響も語ってください。Markdown記号・ト書き括弧・URLは一切書かないでください。"
+            "関連ニュースをまとめて会話のように深掘りし、日本国内でのサービス提供開始・日本企業導入・日本のエンジニアやビジネスパーソンへの影響も積極的に語ってください。Markdown記号・ト書き括弧・URLは一切書かないでください。"
         ),
         "char_ranges": ((850, 1150), (1500, 2000), (2100, 2700)),
         "chars_per_sec": 5.2,
@@ -96,7 +96,7 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "script_instruction": (
             "자연스러운 **한국어**로 테크 팟캐스트 진행자 '지은(여성, 메인 진행)'과 '민수(남성, 시니어 개발자)'의 대담 대본을 작성하세요. "
             "모든 대사는 반드시 `지은：` 또는 `민수：`으로 시작해야 합니다. 오프닝에 'AI 음성으로 전해드리는 방송입니다'를 자연스럽게 포함하세요. "
-            "관련 뉴스들을 주제별로 엮어 개발자와 업계 관점에서 깊이 있게 대화하세요. 마크다운 기호, 괄호 지문, URL은 절대 넣지 마세요."
+            "관련 뉴스들을 주제별로 엮어 개발자와 업계 관점에서 깊이 있게 대화하고, 한국 출시 소식·국내 기업 및 한국 사용자에게 미치는 영향도 자연스럽게 강조하세요. 마크다운 기호, 괄호 지문, URL은 절대 넣지 마세요."
         ),
         "char_ranges": ((800, 1100), (1400, 1900), (1950, 2550)),
         "chars_per_sec": 4.8,
@@ -140,17 +140,28 @@ def get_lang_config(lang: str) -> dict[str, Any]:
     return LANG_CONFIGS[cleaned]
 
 
-TW_SOURCES = {"rss:inside_tw", "rss:technews_ai", "rss:ithome_ai"}
+REGIONAL_SOURCES: dict[str, set[str]] = {
+    "zh-TW": {"rss:inside_tw", "rss:technews_ai", "rss:ithome_ai"},
+    "ja": {"rss:jp_itmedia_ai", "rss:jp_publickey", "rss:jp_gigazine"},
+    "ko": {"rss:kr_aitimes", "rss:kr_zdnet", "rss:kr_geeknews"},
+    "en": set(),
+}
+ALL_REGIONAL_LOCAL_SOURCES: set[str] = (
+    REGIONAL_SOURCES["zh-TW"] | REGIONAL_SOURCES["ja"] | REGIONAL_SOURCES["ko"]
+)
 
 
 def select_podcast_entries(
     issue: dict[str, Any], *, lang: str = "zh-TW"
 ) -> list[dict[str, Any]]:
-    """動態挑選今日值得播報的重要新聞：大新聞日最多 9 則，清淡日精簡不灌水。"""
+    """依語言動態挑選今日值得播報的新聞：兼顧全球焦點與各語系在地 AI 新聞（台/日/韓各保底 2~3 則在地焦點）。"""
     raw_entries = issue.get("entries") if isinstance(issue.get("entries"), list) else []
     entries = [e for e in raw_entries if isinstance(e, dict)]
     if not entries:
         return []
+
+    local_sources = REGIONAL_SOURCES.get(lang, set())
+    other_local_sources = ALL_REGIONAL_LOCAL_SOURCES - local_sources
 
     def _score(entry: dict[str, Any]) -> int:
         val = entry.get("score")
@@ -163,23 +174,35 @@ def select_podcast_entries(
         except ValueError:
             return 0
 
+    def _rel_count(entry: dict[str, Any]) -> int:
+        rel = entry.get("related")
+        return len(rel) if isinstance(rel, list) else 0
+
     def _effective_score(entry: dict[str, Any]) -> int:
         base = _score(entry)
-        rel = entry.get("related")
-        rel_count = len(rel) if isinstance(rel, list) else 0
+        rel_count = _rel_count(entry)
+        src = str(entry.get("source") or "")
         bonus = 0
-        # 多家媒體同時報導同一事件代表熱度高；中文版對台媒合報的在地重大上線消息加權
         if rel_count >= 1 and base >= 6:
             bonus += 1
-        if lang == "zh-TW" and str(entry.get("source") or "") in TW_SOURCES and rel_count >= 1 and base >= 7:
+        if src in local_sources and base >= 6:
             bonus = max(bonus, 1)
         return min(10, base + bonus)
 
+    # 排除其他地區的純在地中低分新聞（除非是 >= 9 分的跨國特大新聞）
+    eligible = [
+        e
+        for e in entries
+        if str(e.get("source") or "") not in other_local_sources or _score(e) >= 9
+    ]
+    if not eligible:
+        eligible = entries
+
     ranked = sorted(
-        entries,
+        eligible,
         key=lambda e: (
             _effective_score(e),
-            len(e.get("related")) if isinstance(e.get("related"), list) else 0,
+            _rel_count(e),
             str(e.get("published_at") or ""),
         ),
         reverse=True,
@@ -187,13 +210,47 @@ def select_podcast_entries(
 
     high = [e for e in ranked if _effective_score(e) >= 8]
     if len(high) >= 4:
-        return high[:9]
+        target_cap = 9
+        pool = high
+    else:
+        mid = [e for e in ranked if _effective_score(e) >= 7]
+        if len(mid) >= 3:
+            target_cap = 6
+            pool = mid
+        else:
+            target_cap = min(3, len(ranked))
+            pool = ranked
 
-    mid = [e for e in ranked if _effective_score(e) >= 7]
-    if len(mid) >= 3:
-        return mid[:6]
+    # 讓台/日/韓各自語言保底納入最多 3 則高品質在地新聞（分數 >= 7 或合報 >= 6），其餘配額給全球高分焦點
+    if local_sources and target_cap >= 6:
+        local_candidates = [
+            e
+            for e in ranked
+            if str(e.get("source") or "") in local_sources
+            and (_score(e) >= 7 or (_score(e) >= 6 and _rel_count(e) >= 1))
+        ][:3]
+        picked: list[dict[str, Any]] = []
+        seen_urls: set[str] = set()
+        for entry in local_candidates:
+            u = str(entry.get("url") or id(entry))
+            if u not in seen_urls:
+                picked.append(entry)
+                seen_urls.add(u)
+        for entry in pool:
+            if len(picked) >= target_cap:
+                break
+            u = str(entry.get("url") or id(entry))
+            if u not in seen_urls:
+                picked.append(entry)
+                seen_urls.add(u)
+        # 依重要度排序呈現，但保留已選入的在地焦點
+        return sorted(
+            picked[:target_cap],
+            key=lambda e: (_effective_score(e), str(e.get("published_at") or "")),
+            reverse=True,
+        )
 
-    return ranked[: min(3, len(ranked))]
+    return pool[:target_cap]
 
 
 def target_char_range(item_count: int, lang: str = "zh-TW") -> tuple[int, int]:
@@ -840,6 +897,7 @@ def generate_podcast_for_issue(
         "voice": used_tts,
         "speakers": [cfg["speaker_a"], cfg["speaker_b"]],
         "topic_count": len(picked),
+        "picked_urls": [str(e.get("url") or "") for e in picked if e.get("url")],
         "backend": used_backend,
         "char_count": char_count,
         "duration_sec": max(30, int(round(duration_sec))),
