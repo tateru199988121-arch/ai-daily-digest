@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T11:53:59.105705+08:00",
+  "updated_at": "2026-12-11T12:00:28.980158+08:00",
   "entries": [
+    {
+      "title": "Google DeepMind 公開預測細胞信號傳遞的「AlphaFold Kinome」",
+      "summary": "Google DeepMind 公開了能預測細胞內部蛋白質間信號傳遞關係的 AI 模型「AlphaFold Kinome」。該技術基於 AlphaFold 3 開發，能進一步分析細胞運作原理，預期將應用於癌症等疾病病因釐清及新治療標靶的發掘。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218337",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T12:57:21+09:00",
+      "keywords": [
+        "Google DeepMind",
+        "AlphaFold Kinome",
+        "AlphaFold 3"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 發布語音轉文字 AI「Gemini Transcribe 1」與「Gemini Transcribe Live 1」，支援日文且抗噪能力強",
+      "summary": "Google 於 2026 年 12 月 10 日推出了語音轉文字 AI「Gemini Transcribe 1」與「Gemini Transcribe Live 1」。這是 Gemini Audio 系列中首個採用新命名規則的模型，被視為開啟語音模型新時代的關鍵。",
+      "url": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T12:54:00+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Transcribe 1",
+        "Gemini Audio"
+      ],
+      "related": []
+    },
     {
       "title": "亞馬遜預計從明年起陸續推出搭載「Alexa」的行動裝置",
       "summary": "亞馬遜計畫自 2027 年起推出一系列搭載 AI 助理「Alexa」的行動裝置，將其應用範圍從智慧家庭擴展至日常生活。此舉旨在全力進軍個人化 AI 代理市場。",
@@ -13,6 +43,21 @@
         "Amazon",
         "Alexa",
         "AI 助理"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 發表專注於語音轉文字的「Gemini Transcribe 1」，YouTube 字幕精準度大幅提升",
+      "summary": "Google 推出了專門用於語音轉文字的 AI 模型「Gemini Transcribe 1」及即時通訊用的「Gemini Transcribe Live 1」。此模型實現了精準度提升與 API 費用調降，並自即日起導入 Gemini 應用程式、YouTube 自動字幕與 Chrome 等服務。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T12:32:56+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Transcribe 1",
+        "API"
       ],
       "related": []
     },
@@ -786,6 +831,21 @@
         "DETR",
         "Transformer",
         "Computer Vision"
+      ],
+      "related": []
+    },
+    {
+      "title": "C^{3}-Edit：重新思考跨場景、約束與組成的複雜指令引導圖像編輯",
+      "summary": "儘管指令引導圖像編輯進展迅速，但可靠地執行複雜編輯仍具挑戰性。現有基準僅提供編輯複雜度的片段視角，未能系統性地刻畫決定現實世界難度的因素。這項研究旨在彌補該不足，重新探討相關編輯方法。",
+      "url": "https://huggingface.co/papers/2612.16893",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Image Editing",
+        "C^{3}-Edit",
+        "Benchmark"
       ],
       "related": []
     },
@@ -7620,22 +7680,6 @@
         "資安攻擊"
       ],
       "related": []
-    },
-    {
-      "title": "Apache 警告已終止支援的機器學習平臺 Submarine 存在重大漏洞",
-      "summary": "Apache 軟體基金會（ASF）揭露端對端機器學習平臺 Submarine 存在重大漏洞 CVE-2026-129817。由於 Submarine 已停止支援，ASF 表明不會提供修補程式，仍在使用該平臺的團隊必須儘速尋找並遷移至替代方案，以避免資安風險。",
-      "url": "https://www.ithome.com.tw/news/181103",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T11:59:00+08:00",
-      "keywords": [
-        "Apache",
-        "Submarine",
-        "CVE-2026-129817",
-        "資安漏洞"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7684,7 +7728,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "nvidia_dev": {
@@ -7728,7 +7772,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
