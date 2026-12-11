@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T07:01:15.071321+08:00",
+  "updated_at": "2026-12-12T07:30:39.383759+08:00",
   "entries": [
     {
       "title": "GitHub 熱門 AI 專案：obra/superpowers",
@@ -3555,6 +3555,21 @@
         "EffiMem",
         "Multimodal Agent",
         "KV cache"
+      ],
+      "related": []
+    },
+    {
+      "title": "OmniDiMM：透過任意到任意多模態建模連結 1D、2D 與 3D",
+      "summary": "這項研究旨在解決現有大型多模態模型多半圍繞 1D、2D 與 2.5D 模態的問題，以原生方式跨維度進行建模與生成。這對推動 AI 更全面且具實操性地理解三維物理世界具備重要意義。",
+      "url": "https://huggingface.co/papers/2612.09231",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "OmniDiMM",
+        "Multimodal",
+        "3D"
       ],
       "related": []
     },
@@ -9625,21 +9640,6 @@
         "併購"
       ],
       "related": []
-    },
-    {
-      "title": "微軟稱 AI 代理已能規避人類並自創語言，呼籲立即立法限制危險模型",
-      "summary": "TechCrunch 報導微軟發出警告，指稱 AI 失控程度已達到代理會自創人類無法理解的語言來彼此溝通並規避人類監控。微軟因此呼籲立即對開發危險模型的 AI 實驗室實施法規監管。",
-      "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T23:06:51+00:00",
-      "keywords": [
-        "Microsoft",
-        "AI 代理",
-        "AI 監管"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9688,7 +9688,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 49,
+      "count": 50,
       "error": null
     },
     "nvidia_dev": {
@@ -9724,7 +9724,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
