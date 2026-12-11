@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-11T17:31:13.314813+08:00",
+  "updated_at": "2026-12-11T17:48:35.148278+08:00",
   "entries": [
+    {
+      "title": "體積小巧且高效能的代理支援 AI 模型「ZAYA1.5-8B-Diffusion」問世",
+      "summary": "美國 AI 公司 Zyphra 正式對外公開了全新的 AI 模型「ZAYA1.5-8B-Diffusion」。該模型具備小巧尺寸與高效能，並且支援 AI 代理功能。",
+      "url": "https://gigazine.net/news/20261211-zaya1-5-8b-diffusion/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T18:37:00+09:00",
+      "keywords": [
+        "ZAYA1.5-8B-Diffusion",
+        "Zyphra",
+        "AI 모델"
+      ],
+      "related": []
+    },
     {
       "title": "在引發強烈反彈後，Chamberlain 決定不擁有您的資料",
       "summary": "After outcry, Chamberlain decides it doesn’t own your data",
@@ -14,6 +29,21 @@
         "MyQ",
         "AI training",
         "data privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "HP 以 AI 工作站強化混合式 AI 策略",
+      "summary": "HP 在活動中強調結合雲端與邊緣 AI 的混合式 AI 策略，指出企業無法單純依賴雲端來因應延遲與成本問題。隨著企業逐漸了解 AI 價值，使用量的快速增加也帶動了硬體需求。",
+      "url": "https://zdnet.co.kr/view/?no=20261211174746",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T18:04:13+09:00",
+      "keywords": [
+        "HP",
+        "하이브리드 AI",
+        "AI 워크스테이션"
       ],
       "related": []
     },
@@ -33,6 +63,36 @@
       "related": []
     },
     {
+      "title": "OpenAI 執行長山姆・奧特曼的護照影像遭到外洩",
+      "summary": "由於多國出入境與簽證系統的認證漏洞，導致外部人員可直接查看數百萬旅客的資料。這起資安事件波及多國政要與企業領袖，其中包括 OpenAI 執行長山姆・奧特曼的護照資訊。",
+      "url": "https://zdnet.co.kr/view/?no=20261211174416",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T17:56:44+09:00",
+      "keywords": [
+        "OpenAI",
+        "Sam Altman",
+        "보안"
+      ],
+      "related": []
+    },
+    {
+      "title": "Synapsoft 為財報分析 AI 新增財務數值驗證功能",
+      "summary": "Synapsoft 在其企業財報分析服務「DartPoint AI」中加入了驗證及修正財務數據的功能。此舉能有效處理後續報告中會計期間數值改變的問題，經專家審查後自動反映。",
+      "url": "https://zdnet.co.kr/view/?no=20261211173834",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T17:38:48+09:00",
+      "keywords": [
+        "사이냅소프트",
+        "DartPoint AI",
+        "AI"
+      ],
+      "related": []
+    },
+    {
       "title": "GitHub Desktop 4.0 讓 Copilot 自動拆分及建立 Git 提交",
       "summary": "GitHub Desktop 4.0 讓開發者可以交由 Copilot，將程式碼變更依修改目的自動拆分為多筆提交。此外，它還支援個人與工作帳號分別設定提交身分，避免混用電子郵件地址。",
       "url": "https://www.ithome.com.tw/news/181242",
@@ -44,6 +104,51 @@
         "GitHub Desktop",
         "Copilot",
         "Git"
+      ],
+      "related": []
+    },
+    {
+      "title": "申鉉松：代幣化與 AI 時代下，中央銀行的信任依舊是「常數」",
+      "summary": "韓國銀行總裁申鉉松指出，AI 與半導體雖能強勁帶動經濟成長，但必須搭配企業與國家層級的治理創新。在金融系統轉變的浪潮中，中央銀行將扮演守護信任的常數角色。",
+      "url": "https://zdnet.co.kr/view/?no=20261211152605",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T17:32:25+09:00",
+      "keywords": [
+        "한국은행",
+        "AI",
+        "토큰화"
+      ],
+      "related": []
+    },
+    {
+      "title": "從平民車到電動車強國：「全民 AI」能學到的逆襲文法",
+      "summary": "針對政府推動的全民 AI 服務所受到的延誤與批評，韓國媒體認為不應只當追趕者。透過早期不完美的投資與挑戰，才能真正確保技術主權與未來競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261211143233",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T17:24:59+09:00",
+      "keywords": [
+        "모두의 AI",
+        "AI",
+        "인공지능"
+      ],
+      "related": []
+    },
+    {
+      "title": "崔泰源：AI 代理與實體 AI 將引領「多職」時代",
+      "summary": "韓國商會會長崔泰源表示，AI 代理與實體 AI 將突破現有人力極限並帶動記憶體晶片需求。同時勞動市場也應轉型，迎向一個人擁有十張名片的「多職」時代。",
+      "url": "https://zdnet.co.kr/view/?no=20261211172241",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T17:22:41+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "피지컬 AI",
+        "멀티잡"
       ],
       "related": []
     },
@@ -2521,6 +2626,21 @@
         "LLM agents",
         "B-MEM",
         "knowledge retrieval"
+      ],
+      "related": []
+    },
+    {
+      "title": "關注重點：視覺編輯的上下文感知稀疏推論",
+      "summary": "預訓練圖像編輯器在每個去噪步驟中都會處理所有圖像 token，導致局部編輯的成本與完整重繪相當。研究團隊推出了 SLICE，僅對編輯所選定的 token 及其上下文執行編輯器，以提升效率。",
+      "url": "https://huggingface.co/papers/2612.16694",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "SLICE",
+        "Sparse Inference",
+        "Visual Editing"
       ],
       "related": []
     },
@@ -9503,7 +9623,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 41,
+      "count": 42,
       "error": null
     },
     "nvidia_dev": {
@@ -9547,11 +9667,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
