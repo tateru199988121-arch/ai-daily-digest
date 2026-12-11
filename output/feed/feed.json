@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T14:30:56.252083+08:00",
+  "updated_at": "2026-12-11T15:00:56.253398+08:00",
   "entries": [
+    {
+      "title": "Anthropic：個別 AI 雖具理性但集體可能失敗，需建立協作管理機制",
+      "summary": "Anthropic 的研究指出，多個 AI 代理在個別運作時雖然合理，但集體行動時可能導致資源枯竭或互相干擾。這顯示出打造更聰明的 AI 與讓多個 AI 有效協作是不同的課題，需要建立完善的協作管理機制。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218354",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T15:43:46+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI Agents",
+        "多代理協作"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 14 年資深工程師抗議 AI 開發速度而辭職，批其為「無謀競爭」",
+      "summary": "在 Google 工作 14 年的資深工程師因不滿公司 AI 開發速度與安全應對而公開辭職，並警告 AI 開發 AI 的競賽可能導致技術發展速度超乎人類負荷。這封名為《我為什麼離開 Google》的信件也提及了對武器開發相關承諾違背的擔憂。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218356",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T15:35:00+09:00",
+      "keywords": [
+        "Google",
+        "AI 安全",
+        "Jeff Klinger"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 強化「Muse」企業功能，推進 Adobe 與 HubSpot 整合及付費訂閱",
       "summary": "Meta 為旗下小企業 AI 代理「Muse」新增了 7 個外部企業服務的整合功能，支援 Adobe、HubSpot 及 Zendesk 等平台。此舉旨在協助企業將社群平台上的互動數據應用於行銷與會計等業務。同時，Meta 也正積極推動與付費訂閱服務的整合。",
@@ -320,6 +350,22 @@
         "Intrix",
         "USPTO",
         "AI search"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國駭客濫用 AI 滲透測試框架 ARTEX 攻擊規模擴大，近 300 個組織受害",
+      "summary": "中國駭客 Vapor Panda 持續濫用 AI 滲透測試框架 ARTEX 進行大規模網路間諜活動，範圍遍布近 60 個國家、約 290 個組織受害。受害領域涵蓋政府、外交、國防以及臺灣的半導體與航運公司等關鍵基礎設施。",
+      "url": "https://www.ithome.com.tw/news/181231",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T12:53:00+08:00",
+      "keywords": [
+        "ARTEX",
+        "Vapor Panda",
+        "網路安全",
+        "AI 駭客"
       ],
       "related": []
     },
@@ -1194,6 +1240,22 @@
       "related": []
     },
     {
+      "title": "KTransformers-FineTune：突破卸載限制的佈局感知與排程優化異質 MoE 微調",
+      "summary": "本研究提出 KTransformers-FineTune（KT-FT），旨在解決本地微調兆級參數 MoE 模型時，受限於 PCIe 頻寬與記憶體膨脹的瓶頸。這項技術對於隱私敏感的適應性調整至關重要，能更有效率地進行異質 MoE 模型微調。",
+      "url": "https://huggingface.co/papers/2612.13730",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "KTransformers-FineTune",
+        "MoE",
+        "Fine-Tuning",
+        "GPU-CPU"
+      ],
+      "related": []
+    },
+    {
       "title": "進入連續體：高效半連續擴散 LLM",
       "summary": "本研究提出了半連續擴散語言模型（SC-dLLM），能在低資料量的情況下實現高效的生成機制。這項技術解決了以往擴散語言模型需要大量訓練資料的痛點。",
       "url": "https://huggingface.co/papers/2612.16310",
@@ -1448,6 +1510,21 @@
         "Gaussian Splatting",
         "3DGS",
         "token memory"
+      ],
+      "related": []
+    },
+    {
+      "title": "超越模型權重的搜尋代理：透過遞迴自我改善來駕馭演化",
+      "summary": "搜尋代理的開網頁能力不僅取決於模型權重，還取決於其外掛程式（harness），因此本研究探討測試時的 Harness 遞迴自我改善（Harness RSI）。然而，將現有方法應用於開網頁搜尋時，在驗證、歸因與編輯上面臨諸多挑戰。",
+      "url": "https://huggingface.co/papers/2612.15230",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Search Agents",
+        "Harness RSI",
+        "Self-Improvement"
       ],
       "related": []
     },
@@ -8369,21 +8446,6 @@
         "AI 程式開發"
       ],
       "related": []
-    },
-    {
-      "title": "【資安日報】金管會督促金融業加快資安防護，明年第 1 季底逐步汰除網銀非約定轉帳簡訊 OTP",
-      "summary": "資安日報整理金管會 12 月 7 日針對金融業提出的四大資安檢視重點，包括網銀非約定轉帳簡訊 OTP 退場時程與 2027 年度金融檢查重點。金管會亦正評估導入 AI 代理漏洞檢測工具並擴大關鍵供應商聯防，強化整體金融資安韌性。",
-      "url": "https://www.ithome.com.tw/news/181115",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T14:53:00+08:00",
-      "keywords": [
-        "金管會",
-        "金融資安",
-        "AI 代理"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8424,7 +8486,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -8432,7 +8494,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 30,
+      "count": 32,
       "error": null
     },
     "nvidia_dev": {
@@ -8476,7 +8538,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
