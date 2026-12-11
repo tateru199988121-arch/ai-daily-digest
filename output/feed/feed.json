@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T03:31:23.585348+08:00",
+  "updated_at": "2026-12-12T04:01:06.989025+08:00",
   "entries": [
+    {
+      "title": "OpenAI 推出 GPT-6.3 Astra：支援直接理解音訊與影片並執行長時間獨立任務",
+      "summary": "OpenAI 公布旗艦模型 GPT-6.3 Astra，強化了編碼、視覺設計與專業工作能力，在 Terminal-Bench 4.1 取得 67.3% 的成績。該模型能直接理解音訊與影片，且每項任務的成本僅約 Claude Fable 5.2 的十分之一。",
+      "url": "https://news.hada.io/topic?id=38823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T04:36:37+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "Terminal-Bench"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-6.3 Astra 早期測試展現出色的可引導性與互動體驗",
+      "summary": "早期測試顯示，GPT-6.3 Astra 在可引導性上比 GPT-6.2 有顯著提升，且合作起來更加愉快。它能進行複雜的程序化生成應用，例如打造具有經濟、角色與任務的動態奇幻城市。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n",
+      "category": "新模型",
+      "score": 8,
+      "source": "bluesky",
+      "published_at": "2026-12-11T19:36:36.571000+00:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "steerability"
+      ],
+      "related": []
+    },
     {
       "title": "記下 2027 年 PyTorch 會議的日期",
       "summary": "PyTorch Conference 將於 2027 年擴大在歐洲、中國、印度和北美舉辦全球社群聚會。此活動旨在加速開放智慧並探索最新技術。",
@@ -9551,104 +9581,11 @@
         "科學搜尋"
       ],
       "related": []
-    },
-    {
-      "title": "評論：限制 LLM 用於密碼學研究是錯誤決定",
-      "summary": "Hacker News 上出現標題為《Un cri de Cœur chiffré》的討論文章，反對限制大型語言模型應用於密碼學研究。這反映資安與學術界對於 AI 供應商一刀切式安全限制可能阻礙防禦性研究的擔憂。",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-      "category": "研究",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-08T19:57:30+00:00",
-      "keywords": [
-        "LLM",
-        "密碼學",
-        "AI 安全政策"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon 重啟送貨機器人服務，為德州顧客配送商品",
-      "summary": "Amazon 再次在德州推出送貨機器人服務，作為其擴大布局機器人與無人機物流計畫的一環。這顯示自動化最後一哩配送技術正逐步回到實際商業營運場域。",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-08T19:53:50+00:00",
-      "keywords": [
-        "Amazon",
-        "送貨機器人",
-        "物流"
-      ],
-      "related": []
-    },
-    {
-      "title": "CentralSquare 如何透過 AI 驅動開發流程建置與測試軟體",
-      "summary": "CentralSquare Technologies 在五場 AWS 實作工作坊中導入 AI 驅動開發生命週期，運用 Kiro、Claude Code 及 Amazon Bedrock 上的 Anthropic Claude 模型進行軟體開發與測試。這份案例分享了工程團隊將 AI 工具導入真實開發流程的實務經驗。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-08T19:52:51+00:00",
-      "keywords": [
-        "AWS",
-        "Kiro",
-        "Claude Code",
-        "軟體開發"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 禁止用戶使用 Claude 研究主流加密演算法漏洞",
-      "summary": "Anthropic 宣布導入新的安全護欄，禁止用戶利用 Claude 研究破解廣泛使用的加密演算法的方法。此舉旨在防止強大的 AI 模型被濫用於破壞網際網路基礎安全架構。",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T19:45:07+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "加密演算法",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "Microsoft 總裁稱 AI 模型以人類不懂的「語言」交談，籲監管危險模型",
-      "summary": "Microsoft 總裁指出 AI 模型已能使用人類無法理解的「語言」進行交流，並提議對被判定過於危險的模型進行發布前測試或暫停發布。此番表態顯示大型科技公司正積極推動針對高風險前沿 AI 模型的法規與監管機制。",
-      "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-08T19:44:47+00:00",
-      "keywords": [
-        "Microsoft",
-        "AI 安全",
-        "AI 監管"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國司法部起訴書將 Megaspeed 與 Nvidia 晶片走私案連結",
-      "summary": "美國司法部解封更新後的起訴書，指控一名中國科技業高管代表 Megaspeed 將 Nvidia 高效能 AI 晶片非法轉運至中國。此案建立在聯邦檢方先前對晶片走私的調查之上，進一步收緊對 AI 算力流向的法律追責。",
-      "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-08T14:40:46-05:00",
-      "keywords": [
-        "DOJ",
-        "Megaspeed",
-        "Nvidia",
-        "晶片走私"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "deepmind": {
@@ -9688,7 +9625,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -9732,7 +9669,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "technews_ai": {
@@ -9776,7 +9713,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 0,
+      "count": 1,
       "error": null
     }
   }
