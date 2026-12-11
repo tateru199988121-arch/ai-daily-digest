@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-11T08:01:26.787268+08:00",
+  "updated_at": "2026-12-11T08:31:10.641105+08:00",
   "entries": [
+    {
+      "title": "關於美國對中國晶片戰爭的真正問題，在Nvidia的喧囂中被忽略了",
+      "summary": "華盛頓對於先進AI晶片被走私到中國感到憤怒，但對於阻止這些晶片流入的重要性卻缺乏足夠的辯論。這項議題的核心在於晶片管制的真正目的與影響是否被市場所忽視。",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-11T00:00:13+00:00",
+      "keywords": [
+        "Nvidia",
+        "Chip War",
+        "China",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "Nvidia 執行長黃仁勳的機密證詞引發眾議院情報委員會成員憤怒",
       "summary": "在 Nvidia 執行長黃仁勳進行閉門作證後，眾議院情報委員會成員對其內容感到憤怒。共和黨議員 Pat Fallon 形容這場聽證會讓人感到極度不適。",
@@ -6629,7 +6645,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "arstechnica_ai": {
@@ -6637,7 +6653,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
