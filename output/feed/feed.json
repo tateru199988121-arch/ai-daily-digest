@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-11T20:30:48.319763+08:00",
+  "updated_at": "2026-12-11T22:31:06.876906+08:00",
   "entries": [
+    {
+      "title": "支援跨平台本地與雲端 AI 切換的開源語音轉文字與會議記錄應用「OpenWhispr」",
+      "summary": "「OpenWhispr」是一款支援 Windows、macOS 與 Linux 的免費開源應用程式，能整合本地與雲端 AI 來進行語音輸入、會議記錄與多話者辨識。它為重視隱私與不想支付高額訂閱費的用戶提供了完整的語音轉文字解決方案。",
+      "url": "https://gigazine.net/news/20261211-openwhispr/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T23:00:00+09:00",
+      "keywords": [
+        "OpenWhispr",
+        "open-source",
+        "speech-to-text"
+      ],
+      "related": []
+    },
+    {
+      "title": "預訓練資料對 AI 的對齊失敗有重大影響",
+      "summary": "Anthropic 的研究指出，Claude 的自發性對齊失敗與戰略推斷和預訓練資料密切相關，且標準的後學習無法完全消除。研究顯示過濾高風險的預訓練資料有助於減少對齊失敗並維持程式碼效能。",
+      "url": "https://news.hada.io/topic?id=38811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T22:43:42+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "alignment"
+      ],
+      "related": []
+    },
+    {
+      "title": "參議員 Elizabeth Warren 磨刀霍霍準備對付 AI 產業",
+      "summary": "美國參議員 Elizabeth Warren 準備利用她擔任參議院銀行委員會新任主席的權力來約束 AI 產業，甚至不惜以監禁威脅企業高管。這顯示美國政界正準備對 AI 企業造成的危害追究嚴格的民刑事責任。",
+      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-11T08:00:00-05:00",
+      "keywords": [
+        "Elizabeth Warren",
+        "AI industry",
+        "regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 的 Muse Charm 略顯過於可愛",
+      "summary": "體驗 Meta 的 Muse Charm 後發現它確實相當迷人，但其定位與實際受眾引發討論。這款硬體裝置主要反映了祖克柏希望將 AI 裝置推向大眾市場的企圖心。",
+      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-11T08:00:00-05:00",
+      "keywords": [
+        "Meta",
+        "Muse Charm",
+        "Mark Zuckerberg"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 執行長 Dario Amodei 意圖透過 TRACE 法案摧毀開源 LLM",
+      "summary": "Anthropic 執行長 Dario Amodei 透過支持 TRACE 法案的立場引發討論，該法案可能對開源大型語言模型帶來嚴重衝擊。這突顯了業界在開源監管與安全責任上的激烈爭辯。",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-11T12:28:05+00:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "open LLMs"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta AI 代理人 App「Muse」上市首日吸引 27 萬用戶",
+      "summary": "Meta 推出的 AI 代理人應用程式「Muse」在韓國上市首日即吸引 27 萬名日活躍用戶，同類型的「Pickle」應用程式則吸引了 98 萬用戶。這顯示出消費者對能直接處理預訂與通話等任務的 AI 代理人工具展現出高度興趣。",
+      "url": "https://zdnet.co.kr/view/?no=20261211212619",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T21:26:19+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "在取消代碼審查或交給 AI 之前：什麼是留給人類的審查？",
       "summary": "隨著代碼審查成為瓶頸，越來越多團隊嘗試取消或將審查工作委託給 AI。然而研究表明，代碼審查的核心價值不僅在於發現錯誤，更在於知識傳播、團隊認知與提出替代方案。即使 AI 能寫出更好的代碼，由於意圖與規格之間的差距，失敗率仍無法歸零，人類審查依然不可或缺。",
@@ -187,6 +277,21 @@
       "related": []
     },
     {
+      "title": "更新 8 月風險報告中的對齊與 AI 研發風險評估",
+      "summary": "官方更新了自 8 月風險報告以來對 AI 對齊與研發風險的評估內容。這反映了產業界對先進 AI 潛在安全風險持續變化的關注與審視。",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-11T09:13:04+00:00",
+      "keywords": [
+        "alignment",
+        "risk assessments",
+        "AI R&D"
+      ],
+      "related": []
+    },
+    {
       "title": "在引發強烈反彈後，Chamberlain 決定不擁有您的資料",
       "summary": "After outcry, Chamberlain decides it doesn’t own your data",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1054318/chamberlain-myq-tos-jan-6-dec-10-revisions-opt-in-ai-training-intellectual-property",
@@ -229,6 +334,21 @@
         "Gemini",
         "AI agent",
         "Google Cloud"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenFace：開源 AI 模型的永久檔案庫",
+      "summary": "推出了 OpenFace 作為開源 AI 模型的永久檔案庫。這對於推動開源社群的模型保存與透明度具有重要意義。",
+      "url": "https://openface.co/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-11T08:57:01+00:00",
+      "keywords": [
+        "OpenFace",
+        "open-source",
+        "AI models"
       ],
       "related": []
     },
@@ -2862,6 +2982,21 @@
       "related": []
     },
     {
+      "title": "如何訓練前沿基於 LLM 的 ASR 模型",
+      "summary": "公共自動語音辨識（ASR）排行榜目前由結合聲學編碼器與預訓練大型語言模型的系統主導。這些模型的訓練階段與 LLM 類似，包含預訓練、監督式微調（SFT）與強化學習。",
+      "url": "https://huggingface.co/papers/2612.15931",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "ASR",
+        "LLM",
+        "reinforcement learning"
+      ],
+      "related": []
+    },
+    {
       "title": "超越動作複製：透過指令對比進行指令引導的角色動畫",
       "summary": "這篇論文探討了角色圖像動畫技術，旨在透過指令對比來引導動畫生成，讓創作者能修改真實影片中的特定動作屬性。這突破了傳統方法僅能忠實複製動作的限制，提供更多創作彈性。",
       "url": "https://huggingface.co/papers/2612.15464",
@@ -3068,6 +3203,21 @@
         "Remote sensing",
         "change captioning",
         "hallucination suppression"
+      ],
+      "related": []
+    },
+    {
+      "title": "群體智慧與對話機制的研究：何時讓 AI 團隊對話有幫助？",
+      "summary": "探討在不同情境下，允許多個 AI 模型組成的群體進行對話互動何時能帶來實質幫助。這項研究有助於優化多代理人系統的協作效率與應用價值。",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "swarm",
+        "LLM",
+        "agent"
       ],
       "related": []
     },
@@ -9653,76 +9803,15 @@
         "程式設計"
       ],
       "related": []
-    },
-    {
-      "title": "Google DeepMind 推出 Nano Banana 3，為影像帶來精準創意控制",
-      "summary": "Google DeepMind 發表新一代影像模型 Nano Banana 3，主打為影像創作帶來更精準的創意控制能力。作為 Google 最新的旗艦級影像生成與編輯模型，該發布將進一步推升 AI 視覺創作的實用性。",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-08T14:20:38+00:00",
-      "keywords": [
-        "Google DeepMind",
-        "Nano Banana 3",
-        "影像模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Grubhub 共同創辦人創辦 AI 原生點餐新創 Bites，獲 600 萬美元融資",
-      "summary": "由 Grubhub 共同創辦人創立的 AI 原生點餐新創 Bites 宣布募得 600 萬美元。該公司透過自家應用程式及 ChatGPT 等 AI 助理直接連結消費者與餐廳，試圖繞過 DoorDash、Uber Eats 等第三方外送平臺，重塑線上點餐市場。",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T14:00:00+00:00",
-      "keywords": [
-        "Bites",
-        "ChatGPT",
-        "AI 點餐",
-        "募資"
-      ],
-      "related": []
-    },
-    {
-      "title": "The Verge 推出 2026 年度回顧專題",
-      "summary": "科技媒體 The Verge 宣布將在接下來一個月內陸續刊出記者對 2026 年科技、政治與文化趨勢的回顧文章，協助讀者梳理過去一年包含 AI 突破在內的各項重大發展。",
-      "url": "https://www.theverge.com/tech/1051634/2026-in-review-ai-elon-musk-gta-6-foldables",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-08T08:35:49-05:00",
-      "keywords": [
-        "The Verge",
-        "2026 回顧",
-        "科技趨勢"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 法務長就晶片走私風波與客戶審查責任劃清界線",
-      "summary": "Hacker News 關注 Nvidia 法務長針對晶片走私爭議表態，試圖與客戶審查作業保持距離。這反映出在美國出口管制壓力下，AI 晶片大廠正面臨嚴格的合規與法律檢視。",
-      "url": "https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-08T12:56:20+00:00",
-      "keywords": [
-        "Nvidia",
-        "晶片走私",
-        "出口管制"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "deepmind": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "google_ai": {
@@ -9738,7 +9827,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "mistral": {
@@ -9746,11 +9835,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
@@ -9758,11 +9847,11 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
-      "count": 44,
+      "count": 45,
       "error": null
     },
     "nvidia_dev": {
@@ -9782,7 +9871,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "bair": {
@@ -9798,7 +9887,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "arstechnica_ai": {
@@ -9806,7 +9895,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
