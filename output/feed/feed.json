@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-11T20:00:53.597058+08:00",
+  "updated_at": "2026-12-11T20:30:48.319763+08:00",
   "entries": [
+    {
+      "title": "在取消代碼審查或交給 AI 之前：什麼是留給人類的審查？",
+      "summary": "隨著代碼審查成為瓶頸，越來越多團隊嘗試取消或將審查工作委託給 AI。然而研究表明，代碼審查的核心價值不僅在於發現錯誤，更在於知識傳播、團隊認知與提出替代方案。即使 AI 能寫出更好的代碼，由於意圖與規格之間的差距，失敗率仍無法歸零，人類審查依然不可或缺。",
+      "url": "https://news.hada.io/topic?id=38804&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T20:48:05+09:00",
+      "keywords": [
+        "代碼審查",
+        "AI",
+        "微軟研究"
+      ],
+      "related": []
+    },
     {
       "title": "微軟MAI Code 2.1模型終端機評測成績翻倍，程式代理綜合指標追平GPT-6.2 Astra",
       "summary": "微軟推出MAI Code 2.1程式開發代理人模型，其代理評測分數從39分提升至53分並追平GPT-6.2 Astra。其中終端機操作評測成績翻倍，程式碼庫問答表現更以68%超越對手。",
@@ -9791,7 +9806,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
