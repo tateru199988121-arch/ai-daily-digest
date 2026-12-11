@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-11T23:31:33.087127+08:00",
+  "updated_at": "2026-12-12T00:06:11.009091+08:00",
   "entries": [
+    {
+      "title": "性、毒品與安全許可：國有化 AI 的困境",
+      "summary": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-11T16:05:06+00:00",
+      "keywords": [
+        "AI nationalization",
+        "security clearances",
+        "Silicon Valley",
+        "researchers"
+      ],
+      "related": []
+    },
+    {
+      "title": "Jensen Huang 在國會遭遇艱難的一天",
+      "summary": "美國眾議員 Pat Fallon 對相關情況表達強烈質疑，形容其可能涉及疏忽或不當行為。這顯示出科技領袖在國會聽證會上正面臨更嚴格的審查與壓力。",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-11T15:59:27+00:00",
+      "keywords": [
+        "Jensen Huang",
+        "Congress",
+        "AI regulation"
+      ],
+      "related": []
+    },
     {
       "title": "極簡手機正在逐漸摸索出正確方向",
       "summary": "Light Phone 團隊在過去十年間持續收集使用者回饋，並逐步為手機新增一些受歡迎的功能。這顯示極簡手機在維持核心減壓理念的同時，也正透過市場回饋調整產品功能。反映了消費性電子產品在極簡與實用性之間的平衡發展。",
@@ -9758,96 +9789,6 @@
         "AI 代理"
       ],
       "related": []
-    },
-    {
-      "title": "Nothing 推出 199 美元筆記耳機，首度押注 AI 生產力硬體",
-      "summary": "硬體品牌 Nothing 推出售價 199 美元的筆記功能耳機，作為其進軍 AI 生產力領域的首項產品。該公司表示選擇耳機作為會議筆記載體，是因為消費者原本就習慣隨身攜帶耳機，有助於提升日常使用率。",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T16:00:00+00:00",
-      "keywords": [
-        "Nothing",
-        "AI 硬體",
-        "會議筆記"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nori 推出家庭日常管理 AI 代理 SuperNori",
-      "summary": "Nori 發表名為 SuperNori 的 AI 代理，專為協助家庭打理日常生活而設計。它能執行規劃餐點、訂購雜貨、撥打電話與整理家庭文件等多項任務，展現 AI 代理逐步滲透至個人與家庭消費場景的趨勢。",
-      "url": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T16:00:00+00:00",
-      "keywords": [
-        "Nori",
-        "SuperNori",
-        "AI 代理"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nothing Ear Note 結合高品質耳機與會議錄音筆記功能",
-      "summary": "The Verge 評析 Nothing 推出的 Ear Note，指出雖然 AI 裝置時代尚未完全成熟，但如 Plaud、Notta 等會議錄音筆記產品已大受歡迎。Nothing 將此類功能整合進耳機中，為 AI 穿戴式生產力工具提供新的產品形態。",
-      "url": "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-08T11:00:00-05:00",
-      "keywords": [
-        "Nothing",
-        "Ear Note",
-        "AI 裝置"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 高層屢屢從記者報導才得知晶片遭轉運走私",
-      "summary": "TechCrunch 指出，Nvidia 多名高階主管似乎是在 2025 年 10 月看到紐約時報的報導後，才得知 Megaspeed 的晶片轉運問題。這凸顯該公司在追蹤高階 AI 晶片流向與供應鏈監管上存在明顯盲點。",
-      "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T15:47:40+00:00",
-      "keywords": [
-        "Nvidia",
-        "Megaspeed",
-        "晶片轉運"
-      ],
-      "related": []
-    },
-    {
-      "title": "Roblox 將 AI 遊戲創作工具 Build 帶入美國市場",
-      "summary": "Roblox 宣布將旗下 AI 遊戲創作工具 Build 推廣至美國市場。根據官方數據，目前已有超過 130 萬名玩家使用 Build 創作出逾 30 萬款遊戲，展現生成式 AI 在大幅降低遊戲開發門檻上的強大潛力。",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T15:41:08+00:00",
-      "keywords": [
-        "Roblox",
-        "Build",
-        "AI 遊戲創作"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 在創紀錄的 11 億英鎊和解案中支付首筆款項",
-      "summary": "Hacker News 關注 Anthropic 已針對一項創紀錄的 11 億英鎊和解協議支付首筆款項。這筆龐大的和解金額顯示 AI 實驗室在法律與合規層面所承受的財務成本正達到新高。",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-08T15:34:23+00:00",
-      "keywords": [
-        "Anthropic",
-        "和解案",
-        "AI 法規"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9860,7 +9801,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "microsoft_ai": {
@@ -9880,7 +9821,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
