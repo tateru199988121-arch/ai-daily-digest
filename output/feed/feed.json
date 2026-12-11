@@ -1,6 +1,99 @@
 {
-  "updated_at": "2026-12-11T13:01:26.728806+08:00",
+  "updated_at": "2026-12-11T13:31:08.071296+08:00",
   "entries": [
+    {
+      "title": "谷歌在Chrome浏览器的Gemini中引入技能自动套用功能",
+      "summary": "Google在Chrome浏览器的Gemini中引入了根据情境自动套用已储存AI技能的功能。使用者在进行重复作业时，无须重复输入指令或手动选择技能，AI便会自动反映个人工作偏好。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218346",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T14:17:27+09:00",
+      "keywords": [
+        "Gemini",
+        "Chrome",
+        "Google",
+        "Skills"
+      ],
+      "related": []
+    },
+    {
+      "title": "Chrome内建Gemini新功能：透过对话建立技能、上传参考档案并自动套用",
+      "summary": "Google宣布更新Chrome内建Gemini的技能（Skills）功能，带来了技能建立、参考资料運用及自动套用机制。這让使用者能更方便地透过AI处理重复性任务。",
+      "url": "https://www.ithome.com.tw/news/181233",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T13:15:00+08:00",
+      "keywords": [
+        "Gemini in Chrome",
+        "Google",
+        "Skills"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic正式推出工作用AI代理人「Claude Duet」，支援全球153个国家",
+      "summary": "Anthropic正式推出不需等待指令、能主动寻找并处理工作的AI代理人「Claude Duet」。该服务结束研究预览并向包含韩国在内的153个国家开放，展开市场竞争。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218345",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T14:06:22+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Duet",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS开源NeptuneMemory，让AI代理人跨工具共享长期记忆",
+      "summary": "AWS推出了开源长期记忆系统NeptuneMemory，能让Claude Code和Codex等AI开发工具共享专案决策与经验。这让代理人能够在跨工作阶段中检索并使用这些累积的长期记忆。",
+      "url": "https://www.ithome.com.tw/news/181226",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T13:05:00+08:00",
+      "keywords": [
+        "AWS",
+        "NeptuneMemory",
+        "AI agent",
+        "Claude Code"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic揭露AI已能自主完成部分研发工作，实测能力达自动化AI研发安全门槛",
+      "summary": "Anthropic发布AI研发风险更新报告，指出其内部模型Model 7的实际能力已达到自动化AI研发安全门槛。整体AI能力的进步速度估计已增至过往的2.17倍。",
+      "url": "https://www.ithome.com.tw/news/181232",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T13:03:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Model 7",
+        "AI safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "Intrix在美申请专利：诊断AI回答中品牌未被引用原因的技术",
+      "summary": "生成式AI搜寻优化（GEO）专业企业Intrix在美国专利商标局申请了一项技术专利，能分析AI回答中特定品牌未被引用的原因。该技术分阶段分析AI回答生成过程，以找出阻碍品牌引用的因素。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218351",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T13:55:00+09:00",
+      "keywords": [
+        "GEO",
+        "Intrix",
+        "USPTO",
+        "AI search"
+      ],
+      "related": []
+    },
     {
       "title": "挑戰 Meta，Google 與三星合作的新智慧眼鏡正式開賣",
       "summary": "Google 與三星合作開發、內建 Gemini 的全新智慧眼鏡已正式上市發售。該產品並與 Gentle Monster 和 Warby Parker 兩大眼鏡品牌合作推出多種款式。",
@@ -980,6 +1073,21 @@
       "related": []
     },
     {
+      "title": "证明还是黑客攻击？黑客攻击具有传染性，智能则不然",
+      "summary": "AI系统开始解决超越人类极限的科学问题，但这也促成了更复杂的骇客攻击手段。文中探討了近期相关研究所引发的安全与能力反思。",
+      "url": "https://huggingface.co/papers/2612.15466",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "AI safety",
+        "hacks",
+        "Riemann Hypothesis"
+      ],
+      "related": []
+    },
+    {
       "title": "超越動作複製：透過指令對比進行指令引導的角色動畫",
       "summary": "這篇論文探討了角色圖像動畫技術，旨在透過指令對比來引導動畫生成，讓創作者能修改真實影片中的特定動作屬性。這突破了傳統方法僅能忠實複製動作的限制，提供更多創作彈性。",
       "url": "https://huggingface.co/papers/2612.15464",
@@ -1081,6 +1189,51 @@
         "image diffusion",
         "language model programs",
         "computer graphics"
+      ],
+      "related": []
+    },
+    {
+      "title": "VITRO：利用高斯光线追踪萃取密封在折射容器中的物体",
+      "summary": "针对保存在折射容器中的博物馆标本，传统方法会将折射效果直接烘焙进物体影像中。该研究提出VITRO方法，透过高斯光线追踪技术來解决密封容器的复杂折射成像问题。",
+      "url": "https://huggingface.co/papers/2612.17345",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "VITRO",
+        "Gaussian Ray Tracing",
+        "refraction"
+      ],
+      "related": []
+    },
+    {
+      "title": "StruC：透过轮廓潜流生成结构化SVG",
+      "summary": "从光栅图像中恢复可编辑的矢量图形需要推断底层形状、颜色分配和绘制顺序。StruC是一个图像条件的SVG生成方法，能在空间中将这些属性的学习紧密结合。",
+      "url": "https://huggingface.co/papers/2612.15910",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "StruC",
+        "SVG Generation",
+        "vector graphics"
+      ],
+      "related": []
+    },
+    {
+      "title": "Casual Exo2Ego：从第三人称录像转换到第一人称影片",
+      "summary": "从随意的第三人称录像生成第一人称影片，需要从完全不同的视角展示相同的活动。当录像相机移动时这项任务尤其具有挑战性，研究为此推出了Casual Exo2Ego框架。",
+      "url": "https://huggingface.co/papers/2612.16424",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Casual Exo2Ego",
+        "first-person video",
+        "computer vision"
       ],
       "related": []
     },
@@ -7923,7 +8076,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 13,
       "error": null
     },
     "hn": {
@@ -7931,7 +8084,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 18,
+      "count": 22,
       "error": null
     },
     "nvidia_dev": {
@@ -7975,7 +8128,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
