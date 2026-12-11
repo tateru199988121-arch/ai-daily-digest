@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:31:22.432477+08:00",
+  "updated_at": "2026-12-11T19:00:58.908284+08:00",
   "entries": [
     {
       "title": "國科會臺南新資料中心鎖定PUE 1.25以下，2029年啟用，打造南臺灣雙算力核心",
@@ -2737,6 +2737,21 @@
         "Gaussian Avatar",
         "3D",
         "Style Transfer"
+      ],
+      "related": []
+    },
+    {
+      "title": "Flow模型後訓練作為表示分佈匹配",
+      "summary": "本研究針對Flow模型常以不可微分獎勵進行後訓練的問題，提出名為FlowRDM的統一框架。該方法將Flow模型的後訓練重新表述為表示分佈匹配，改善傳統方法忽略樣本間關係的缺點。此研究有助於提升Flow模型在強化學習與生成任務上的優化效率。",
+      "url": "https://huggingface.co/papers/2612.16508",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Flow models",
+        "FlowRDM",
+        "post-training"
       ],
       "related": []
     },
@@ -9640,37 +9655,6 @@
         "著作權"
       ],
       "related": []
-    },
-    {
-      "title": "Inco AI 募資 4,500 萬美元，欲以 AI 代理加速 AI 推論",
-      "summary": "成立僅六個月的新創公司 Inco 完成 4,500 萬美元募資，主打利用 AI 代理讓其他 AI 模型運作得更快、更便宜。由於所需晶片成本高昂且其研究成果對外公開，該公司正押注自身累積的工程實務經驗來維持競爭優勢。",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T11:00:00+00:00",
-      "keywords": [
-        "Inco AI",
-        "AI 代理",
-        "AI 推論",
-        "募資"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國就業及退休金部遭疑似 AI 驅動網攻，造成部分線上服務中斷",
-      "summary": "英國政府於 11 月 26 日偵測到異常活動，後續研判這起針對就業及退休金部的網路攻擊是由 AI 工具協助完成，並導致部分線上服務中斷。目前雖無個資外洩證據且調查仍在進行中，但再次凸顯政府機關面臨 AI 輔助網攻的嚴峻挑戰。",
-      "url": "https://www.ithome.com.tw/news/181135",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T18:45:00+08:00",
-      "keywords": [
-        "英國政府",
-        "AI 網攻",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9711,7 +9695,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 19,
+      "count": 18,
       "error": null
     },
     "hn": {
@@ -9719,7 +9703,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 43,
+      "count": 44,
       "error": null
     },
     "nvidia_dev": {
@@ -9767,7 +9751,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "jp_itmedia_ai": {
