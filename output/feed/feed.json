@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-11T09:39:57.217923+08:00",
+  "updated_at": "2026-12-11T10:00:57.800922+08:00",
   "entries": [
+    {
+      "title": "塑造 AI 未來的研究：微軟在 NeurIPS 2026",
+      "summary": "微軟的 AI 技術正應用於全球的企業、政府與社群中，並持續在公司內部展開前沿研究。每年 12 月舉行的 NeurIPS 匯聚了機器學習社群，共同分享推動該領域前進的新點子。",
+      "url": "https://www.microsoft.com/en-us/research/blog/research-shaping-the-future-of-ai-microsoft-at-neurips-2026/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:ms_research",
+      "published_at": "2026-12-11T02:00:19+00:00",
+      "keywords": [
+        "Microsoft",
+        "NeurIPS",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "ServiceNow推出開源CSP協定，讓AI代理人共享解決問題的經驗",
       "summary": "ServiceNow推出開源CSP協定，能將員工與AI代理人共同解決問題的方法與判斷依據整理成知識紀錄。這些紀錄經人工核准後，可供不同團隊的代理人搜尋及採用，有助於累積與共享AI協作經驗。",
@@ -6640,7 +6655,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "theverge_ai": {
@@ -6648,7 +6663,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -6664,7 +6679,7 @@
       "error": null
     },
     "ms_research": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "meta_eng_ml": {
@@ -6700,7 +6715,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 22,
       "error": null
     },
     "inside_tw": {
