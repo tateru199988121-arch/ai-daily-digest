@@ -1,6 +1,133 @@
 {
-  "updated_at": "2026-12-11T15:00:56.253398+08:00",
+  "updated_at": "2026-12-11T15:31:03.079762+08:00",
   "entries": [
+    {
+      "title": "Meta AI代理應用「Muse」在韓推出首日即吸引27萬日活躍用戶",
+      "summary": "Meta旗下AI代理App「Muse」在韓國正式推出一天後，便創下40萬下載量與27萬日活躍用戶（DAU）的佳績。這股勢頭正急起直追當地市場領先者「Pickle」。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218360",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T16:28:03+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent",
+        "mobile app"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic將AI研究自動化的災難性風險評級從「低」改為「不確定」",
+      "summary": "向來重視AI安全的Anthropic更新了其風險評估，將自家模型用於研發下一代AI的災難性風險從「低」上調至「不確定」。公司坦言，隨著模型能力持續提升，原先的低風險評級已無法自信維持。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T16:24:07+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI safety",
+        "risk evaluation",
+        "automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "針對「AI破解密碼」傳聞的深度解析與現狀評估",
+      "summary": "近期一系列關於Anthropic的格子論文、PQC過渡建議與模型弱點聲明引發「AI破譯密碼」的恐慌。實際上，這涉及對結構化格子理論的理論性增進，但目前的標準參數在現有計算成本下對現行密碼學標準並無實質影響。",
+      "url": "https://news.hada.io/topic?id=38798&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T16:09:44+09:00",
+      "keywords": [
+        "Anthropic",
+        "PQC",
+        "cryptography",
+        "lattice"
+      ],
+      "related": []
+    },
+    {
+      "title": "Grafana推出開放權重AI模型，用於協助系統事故調查與評估代理人任務",
+      "summary": "Grafana發表了兩類專用AI模型，旨在協助IT人員追查系統故障原因，並分析AI代理人的對話與工具調用紀錄來評估任務完成度。其中有3款模型支援企業自行部署。",
+      "url": "https://www.ithome.com.tw/news/181238",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T15:06:00+08:00",
+      "keywords": [
+        "Grafana",
+        "open-weight models",
+        "AI agent",
+        "IT operations"
+      ],
+      "related": []
+    },
+    {
+      "title": "日立與Sakana AI結盟，推動「國產AI」產業化並合作發展資安與主權AI",
+      "summary": "日立與Sakana AI正式攜手合作，將針對日本國內市場推動本土AI的產業應用。雙方未來將在資安防護與主權AI領域展開深度合作。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T16:00:03+09:00",
+      "keywords": [
+        "Hitachi",
+        "Sakana AI",
+        "Sovereign AI",
+        "security"
+      ],
+      "related": []
+    },
+    {
+      "title": "TOPPAN推出AI資安支援服務，目標在2030年度實現10億日圓營收",
+      "summary": "TOPPAN開始提供涵蓋系統生命週期的AI應用資安防護解決方案。該方案包含漏洞診斷、維運監控與事件應對等五大服務項目。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T16:00:00+09:00",
+      "keywords": [
+        "TOPPAN",
+        "security",
+        "AI solution"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國推動下載中國產AI模型時強制進行身分驗證",
+      "summary": "美國參眾議員正式發表由兩黨推動的「崔斯法案（TRACE Act）」，要求在Hugging Face或GitHub等平台下載或發布高效能中國產AI模型與代理程式時必須進行身分確認。此舉旨在防範潛在安全風險，但也可能對全球開源AI生態造成深遠影響。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218348",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T15:58:46+09:00",
+      "keywords": [
+        "TRACE Act",
+        "Hugging Face",
+        "GitHub",
+        "open-source AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: STAFF AI MES - 支援語音對話與指令的製造工廠專用MES展示",
+      "summary": "韓國 우정소프트웨어 推出了專為製造工廠打造的MES網頁展示系統。使用者無需註冊即可透過內建的語音對話窗直接查詢出庫計畫與各項生產數據，並在確認卡片後執行操作。",
+      "url": "https://news.hada.io/topic?id=38796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T15:45:42+09:00",
+      "keywords": [
+        "MES",
+        "STAFF AI",
+        "manufacturing",
+        "demo"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic：個別 AI 雖具理性但集體可能失敗，需建立協作管理機制",
       "summary": "Anthropic 的研究指出，多個 AI 代理在個別運作時雖然合理，但集體行動時可能導致資源枯竭或互相干擾。這顯示出打造更聰明的 AI 與讓多個 AI 有效協作是不同的課題，需要建立完善的協作管理機制。",
@@ -28,6 +155,22 @@
         "Google",
         "AI 安全",
         "Jeff Klinger"
+      ],
+      "related": []
+    },
+    {
+      "title": "美參眾議員提出兩項法案，透過KYC驗證與公開限制瞄準開放權重AI",
+      "summary": "美國國會正在推動名為TRACE Act與SAFE AI Act的兩項法案，旨在對下載或上傳中國發源的高性能AI模型與工具進行身分驗證限制。這項草案引發外界對其可能衝擊開源AI生態系統的擔憂。",
+      "url": "https://news.hada.io/topic?id=38795&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T15:31:53+09:00",
+      "keywords": [
+        "TRACE Act",
+        "SAFE AI Act",
+        "KYC",
+        "open-source AI"
       ],
       "related": []
     },
@@ -156,6 +299,22 @@
       "related": []
     },
     {
+      "title": "透過視覺化程式碼與架構來協助理解軟體專案",
+      "summary": "文章指出使用atlas工具將系統元件與關係視覺化，能有效取代LLM長篇大論的程式碼解釋。透過容器與連線清楚呈現系統架構，有助於開發者快速掌握複雜儲存庫與開源工具的運作方式。",
+      "url": "https://news.hada.io/topic?id=38794&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T14:38:07+09:00",
+      "keywords": [
+        "atlas",
+        "visualization",
+        "LLM",
+        "architecture"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 籌備「GPT-6.3 Astra」跡象曝光，捕捉到「持續推論」功能",
       "summary": "在推出頂級 AI 模型「GPT-6.2 Astra」後不到一個月，OpenAI 籌備後續模型的跡象便被捕捉到。新模型預計將加入名為「持續推論（Persistent Reasoning）」的新功能。這項消息是由知名字情報導帳號從企業端網頁原始碼中發現的。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218355",
@@ -167,6 +326,22 @@
         "OpenAI",
         "GPT-6.3",
         "Persistent Reasoning"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳美國政府與前沿AI實驗室正加速推動淘汰開放權重AI模型",
+      "summary": "有消息指出美國政府與前沿AI實驗室正研擬推動淘汰開放權重模型的政策。預期的規管方式可能包含客戶身分確認（KYC）義務與巨額罰款，並可能對Hugging Face與GitHub等平台造成連鎖影響。",
+      "url": "https://news.hada.io/topic?id=38793&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T14:35:06+09:00",
+      "keywords": [
+        "open-weight",
+        "KYC",
+        "Hugging Face",
+        "regulation"
       ],
       "related": []
     },
@@ -8429,21 +8604,6 @@
         "OpenAI",
         "Codex",
         "GPT-6"
-      ],
-      "related": []
-    },
-    {
-      "title": "綠色軟體基金會推動 Green Coding Skill，讓 AI 程式開發代理人具備節能減碳知識",
-      "summary": "綠色軟體基金會推動 Green Coding Skill，將既有的綠色軟體設計模式導入 AI 程式開發工具，使 AI 在生成與審查程式碼時能參考節能減碳指引。目前已獲得 7 家會員組織參與探索，有助於將永續開發實務融入自動化寫程式流程。",
-      "url": "https://www.ithome.com.tw/news/181116",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T15:18:00+08:00",
-      "keywords": [
-        "Green Coding Skill",
-        "綠色軟體基金會",
-        "AI 程式開發"
       ],
       "related": []
     }
