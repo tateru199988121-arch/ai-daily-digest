@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:31:20.036802+08:00",
+  "updated_at": "2026-12-12T01:01:09.601777+08:00",
   "entries": [
     {
       "title": "在 Amazon Bedrock 上推出 Claude Managed Agents（預覽版）",
@@ -3175,6 +3175,22 @@
         "Video Model",
         "Distillation",
         "Causal Self Forcing"
+      ],
+      "related": []
+    },
+    {
+      "title": "影片與世界模型應理解時間之箭，但常藉由壓縮偽影偷偷作弊",
+      "summary": "判斷影片是正播還是倒播（時間之箭，AoT）是測試影片與世界模型時間理解能力自然的方法。研究重新審視 AoT 評估，並揭示不對稱的影片編解碼器偽影會殘留在影片及其嵌入中，提供捷徑。這顯示模型可能透過辨識壓縮偽影而非真正理解時間來達成任務。",
+      "url": "https://huggingface.co/papers/2612.17284",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Video Models",
+        "World Models",
+        "Arrow of Time",
+        "Compression Artifacts"
       ],
       "related": []
     },
@@ -9711,143 +9727,6 @@
         "圖像生成"
       ],
       "related": []
-    },
-    {
-      "title": "美國起訴三名男子，指控其非法轉運 Nvidia GPU 售予 Megaspeed",
-      "summary": "美國檢方起訴三名男子，指控他們違反出口管制改革法、共謀走私貨物及共謀詐欺美國政府，將受管制的 Nvidia GPU 轉運售予 Megaspeed。此案顯示美國當局正加強執法力度，嚴打高階 AI 晶片走私網路。",
-      "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T17:00:38+00:00",
-      "keywords": [
-        "Nvidia",
-        "Megaspeed",
-        "出口管制",
-        "GPU"
-      ],
-      "related": []
-    },
-    {
-      "title": "2026 年 AI 現況報告（State of AI, 2026）",
-      "summary": "Hacker News 上分享了《State of AI, 2026》年度報告，全面盤點 2026 年人工智慧領域的技術進展、產業生態與應用現況，為從業者提供重要的年度趨勢參考。",
-      "url": "https://openrouter.ai/state-of-ai/2026",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-08T17:00:16+00:00",
-      "keywords": [
-        "State of AI",
-        "2026",
-        "AI 趨勢"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 搜尋整合 Nano Banana 3，提供精準逐步編輯與透明背景影像生成",
-      "summary": "Google 宣布將旗下最強影像模型 Nano Banana 3 整合進 Google Search，讓用戶能直接在搜尋介面中建立與編輯圖片。新功能支援精準的逐步編輯與透明背景生成，大幅降低一般用戶使用高階 AI 修圖的門檻。",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "keywords": [
-        "Google Search",
-        "Nano Banana 3",
-        "影像編輯"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Nano Banana 3 新增圖層功能，劍指專業影像編輯市場",
-      "summary": "TechCrunch 報導 Google 新發表的 Nano Banana 3 在區分畫面物體上優於前代模型，並能將圖片拆解為圖層以支援多輪次編輯。這項突破讓生成式 AI 影像模型更貼近專業設計師的修圖工作流程。",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "圖層編輯"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Nano Banana 3 支援自訂風格，並同步更新 Gemini 應用程式影像體驗",
-      "summary": "The Verge 報導 Google 發表 Nano Banana 3 並同步更新 Gemini 應用程式的影像生成體驗。用戶現在可以建立「自訂風格」套用於影像生成，並直接進行過去需要專業修圖軟體才能完成的微調。",
-      "url": "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-08T12:00:00-05:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "Gemini",
-        "自訂風格"
-      ],
-      "related": []
-    },
-    {
-      "title": "Pokémon Go 開發團隊打造可映射真實世界的 AI 模型 Vega",
-      "summary": "從 Niantic 分拆出來的 Niantic Spatial 發表名為 Vega 的 AI 模型，能將照片與感測器資料比過去更快轉換為精準的真實世界 3D 地圖。這項技術有助於加速空間運算與機器人等領域對真實環境的數位重建。",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "keywords": [
-        "Niantic Spatial",
-        "Vega",
-        "3D 地圖"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Analytics 推出 Ask Advisor，以對話式 Gemini 洞察回顧 2026 成效",
-      "summary": "Google 在 Google Analytics 中推出 Ask Advisor 功能，讓行銷與營運團隊能透過對話式的 Gemini 洞察來診斷 2026 年的表現並規劃 2027 年策略。這將生成式 AI 直接融入數據分析工作流，簡化報表解讀過程。",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "keywords": [
-        "Google Analytics",
-        "Ask Advisor",
-        "Gemini"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 延攬前 Apple 設計師主導 AI 圖像工具革新",
-      "summary": "曾任 iPhone 相機設計師、現任職於 DeepMind 的 Johnnie Manzari 向 WIRED 表示，AI 圖像工具需要超越單純的文字提示詞。Google 也在當天推出全新的高畫質圖像生成介面，顯示其正將設計體驗作為 AI 創作工具的競爭重點。",
-      "url": "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "keywords": [
-        "Google",
-        "DeepMind",
-        "AI 圖像"
-      ],
-      "related": []
-    },
-    {
-      "title": "以 50 倍能源效率執行全球公里級氣象模擬",
-      "summary": "NVIDIA 開發者部落格介紹如何以高出 50 倍的能源效率，執行全球公里級解析度的氣象模擬。這顯示 AI 與加速運算能大幅降低高解析度氣候與天氣預測的能耗門檻，對氣象預報與氣候研究具重要意義。",
-      "url": "https://developer.nvidia.com/blog/run-global-kilometer-scale-weather-simulations-with-50x-more-energy-efficiency/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-08T17:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "氣象模擬",
-        "能源效率"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9860,7 +9739,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 3,
+      "count": 0,
       "error": null
     },
     "microsoft_ai": {
@@ -9868,7 +9747,7 @@
       "error": null
     },
     "nvidia": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "huggingface": {
@@ -9880,7 +9759,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
@@ -9892,15 +9771,15 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 46,
+      "count": 47,
       "error": null
     },
     "nvidia_dev": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "ms_research": {
@@ -9912,11 +9791,11 @@
       "error": null
     },
     "aws_ml": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "bair": {
