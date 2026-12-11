@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-11T11:30:33.165194+08:00",
+  "updated_at": "2026-12-11T11:53:59.105705+08:00",
   "entries": [
+    {
+      "title": "亞馬遜預計從明年起陸續推出搭載「Alexa」的行動裝置",
+      "summary": "亞馬遜計畫自 2027 年起推出一系列搭載 AI 助理「Alexa」的行動裝置，將其應用範圍從智慧家庭擴展至日常生活。此舉旨在全力進軍個人化 AI 代理市場。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218335",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T12:46:01+09:00",
+      "keywords": [
+        "Amazon",
+        "Alexa",
+        "AI 助理"
+      ],
+      "related": []
+    },
+    {
+      "title": "SGA Solutions：AI 加速攻擊，鎖定「修補空窗期」",
+      "summary": "隨著金融與企業資安事件頻傳，人工智慧更加速了攻擊的速度與規模。英國國家網路安全中心指出，AI 能夠協助攻擊者尋找漏洞並開發攻擊程式碼，大幅提升攻擊效率。",
+      "url": "https://zdnet.co.kr/view/?no=20261211122715",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T12:27:15+09:00",
+      "keywords": [
+        "Cybersecurity",
+        "AI",
+        "漏洞"
+      ],
+      "related": []
+    },
     {
       "title": "阿里巴巴推出能將圖像、影片、文字和音訊皆透過程式碼生成並整合至單一 SVG 檔的 AI「Qwen-SVG」",
       "summary": "阿里巴巴的 Qwen 團隊發表了「Qwen-SVG」，這是一種能將圖像、影片、文字與音訊全部以程式碼生成的 AI 模型。它能將多種不同的媒體類型統整在一個 SVG 檔案中，且在生成後還能透過修改程式碼來編輯個別構成要素。這為多媒體內容的生成與後續編輯提供了全新的技術路徑。",
@@ -79,6 +109,21 @@
       "related": []
     },
     {
+      "title": "南韓副總理背景勳：國民皆能活用 AI 才是真正的 AI 強國",
+      "summary": "南韓副總理兼科學技術情報通信部長背景勳在「全國民 AI 節」開幕式上強調，AI 強國的夢想不能只靠技術，國民必須具備自由運用 AI 並創造新價值的能力。這呼應了即將推出的國民 AI 服務推廣計畫。",
+      "url": "https://zdnet.co.kr/view/?no=20261211114038",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T11:55:01+09:00",
+      "keywords": [
+        "AI 강국",
+        "배경훈",
+        "모두의 AI"
+      ],
+      "related": []
+    },
+    {
       "title": "「下一站是『弘大入口（Liner AI）』站」...AI 企業首次獲得地鐵站名冠名",
       "summary": "AI 新創公司 Liner 宣布首爾地鐵 2 號線弘大入口站將並列站名為「弘大入口（Liner AI）站」。這是韓國 AI 企業首次取得地鐵站名標示權，相關名稱將應用於站名牌與車廂廣播中。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218331",
@@ -95,6 +140,21 @@
       "related": []
     },
     {
+      "title": "Anthropic 攻佔韓國 AI 代理市場，推出「Claude Duet」",
+      "summary": "Anthropic 在全球 150多個國家正式推出主動式業務代理「Claude Duet」，進軍個人業務 AI 服務市場。該服務允許用戶在無需手動指引的情況下，自動識別並執行相關工作任務。",
+      "url": "https://zdnet.co.kr/view/?no=20261211115141",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T11:51:41+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Duet",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
       "title": "「文字、圖像、語音合一」...Kakao 公布 1.3B 超輕量級全模態模型",
       "summary": "韓國 Kakao 在 Hugging Face 上開源釋出 1.3B 參數的端側全模態 AI 模型「Kanana-2-o-1.3b」。該模型支援文字、圖像與語音同時處理，並透過 4 位元量化大幅減少記憶體使用，可在智慧型手機等邊緣裝置上離線運行。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218324",
@@ -107,6 +167,21 @@
         "Kanana",
         "Omni-modal",
         "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "[時論] 為什麼「大家的AI」必須成功",
+      "summary": "即將正式發布的大國民 AI 服務「大家的AI」引發了熱烈爭論，主因是官方與特定 컨소시엄 合作開通 API，卻封鎖了新創個人 AI 服務的存取。這也反映出大型平台與新創公司在 AI 生態系中的競爭與公平性問題。",
+      "url": "https://zdnet.co.kr/view/?no=20261211114510",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T11:45:10+09:00",
+      "keywords": [
+        "大家的AI",
+        "API",
+        "AI 服務"
       ],
       "related": []
     },
@@ -138,6 +213,51 @@
         "Canon",
         "生成AI",
         "攝影比賽"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國政府與前沿 AI 實驗室正計畫迅速淘汰開權重 AI 模型",
+      "summary": "美國政府與領先的 AI 實驗室正在醞釀策略，試圖快速消滅開放權重（open-weight）的 AI 模型。這項動向引發了開源社群對於 AI 技術發展方向與安全監管的激烈討論。",
+      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+      "category": "產業",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-11T02:39:54+00:00",
+      "keywords": [
+        "Open-weight",
+        "AI Safety",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "斯馬일게이트希望工作室舉辦「AI促進者培訓專案成果分享會」",
+      "summary": "斯馬일게이트希望工作室在京畿道經濟科學振興院舉辦了「AI促進者培訓專案成果分享會」。該專案旨在為京畿道內的地區兒童中心青少年提供數位技術教育，並在中心內建立自主的教育環境。",
+      "url": "https://zdnet.co.kr/view/?no=20261211112512",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T11:39:01+09:00",
+      "keywords": [
+        "AI教育",
+        "希望工作室",
+        "青少年"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓防衛事業廳長：快速部署 AI 與無人機，全方位擴大韓美合作",
+      "summary": "南韓新任防衛事業廳長將人工智慧與無人機等先進技術的快速前力化以及擴大美國市場合作，列為防衛產業的新躍升任務。他提出了防衛力改善事業管理、先進技術導入、海外市場擴大、供應鏈強化及清廉等五大政策方向。",
+      "url": "https://zdnet.co.kr/view/?no=20261211112816",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T11:28:16+09:00",
+      "keywords": [
+        "AI",
+        "國防",
+        "無人機"
       ],
       "related": []
     },
@@ -488,6 +608,21 @@
       "related": []
     },
     {
+      "title": "Qwen-SVG：透過純程式碼表示實現統一的視覺-語言-音訊生成",
+      "summary": "語言透過字元傳達意義，影像和影片透過像素捕捉外觀與動作，音訊則將聲音記錄為波形。在這些表示中，只有語言在單詞和短語層級具有明確的語義。",
+      "url": "https://huggingface.co/papers/2612.15631",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Qwen",
+        "Multimodal",
+        "Code Generation"
+      ],
+      "related": []
+    },
+    {
       "title": "進入連續體：高效半連續擴散 LLM",
       "summary": "本研究提出了半連續擴散語言模型（SC-dLLM），能在低資料量的情況下實現高效的生成機制。這項技術解決了以往擴散語言模型需要大量訓練資料的痛點。",
       "url": "https://huggingface.co/papers/2612.16310",
@@ -580,6 +715,21 @@
       "related": []
     },
     {
+      "title": "PyRUA-Coder 1.0：邁向即時開放世界機器人使用代理",
+      "summary": "機器人使用代理必須同時兼顧即時執行與開放世界泛化這兩項看似衝突的目標。研究觀察到，對明確推理的需求本質上與基於文字的動作表示有關，而基於程式碼的動作則帶來不同的轉變。",
+      "url": "https://huggingface.co/papers/2612.17172",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Robot",
+        "Agent",
+        "PyRUA-Coder"
+      ],
+      "related": []
+    },
+    {
       "title": "超越動作複製：透過指令對比進行指令引導的角色動畫",
       "summary": "這篇論文探討了角色圖像動畫技術，旨在透過指令對比來引導動畫生成，讓創作者能修改真實影片中的特定動作屬性。這突破了傳統方法僅能忠實複製動作的限制，提供更多創作彈性。",
       "url": "https://huggingface.co/papers/2612.15464",
@@ -605,6 +755,36 @@
       "keywords": [
         "HOI",
         "4D Dataset",
+        "Computer Vision"
+      ],
+      "related": []
+    },
+    {
+      "title": "Perdura：模型決定，運行環境保持狀態",
+      "summary": "語言模型代理在處理框架內運作，該框架負責建構模型上下文並執行動作。隨著模型變得更強大，框架本身究竟還需要承擔多少工作成為討論焦點。",
+      "url": "https://huggingface.co/papers/2612.05288",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Agent",
+        "Perdura"
+      ],
+      "related": []
+    },
+    {
+      "title": "H2-DETR：用於即時物件偵測的階層式混合視覺 Transformer",
+      "summary": "透過大型預訓練視覺 Transformer (ViT) 的蒸餾，使得精簡的 ViT 骨幹網路在即時物件偵測方面具有競爭力。然而在比較的即時 DETR 中，基於 ViT 的模型在相似總體效能下的小物件偵測表現，往往落後於基於 CNN 的模型。",
+      "url": "https://huggingface.co/papers/2612.14489",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "DETR",
+        "Transformer",
         "Computer Vision"
       ],
       "related": []
@@ -7500,11 +7680,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 12,
       "error": null
     },
     "nvidia_dev": {
@@ -7548,7 +7728,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
