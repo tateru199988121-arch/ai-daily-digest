@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T00:06:11.009091+08:00",
+  "updated_at": "2026-12-12T00:31:20.036802+08:00",
   "entries": [
+    {
+      "title": "在 Amazon Bedrock 上推出 Claude Managed Agents（預覽版）",
+      "summary": "Amazon Bedrock 現在推出 Claude Managed Agents 的預覽版，讓 Anthropic 的代理循環直接在 AWS 服務中運行。使用者能在自己的帳戶與控制環境中安全地執行模型調用與工具。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-11T16:12:47+00:00",
+      "keywords": [
+        "Claude",
+        "Amazon Bedrock",
+        "AWS"
+      ],
+      "related": []
+    },
+    {
+      "title": "受 SpaceX 啟發的熱泵新創公司募資 3.2 億美元以冷卻資料中心",
+      "summary": "熱泵新創公司 Karman Industries 在轉型專注於資料中心冷卻技術後，成功獲得高達 3.2 億美元的 B 輪融資。這顯示出隨著 AI 發展，資料中心散熱需求正吸引龐大資本投入。",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-11T16:10:27+00:00",
+      "keywords": [
+        "Karman Industries",
+        "Data Center",
+        "Funding"
+      ],
+      "related": []
+    },
     {
       "title": "性、毒品與安全許可：國有化 AI 的困境",
       "summary": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
@@ -29,6 +59,51 @@
         "Jensen Huang",
         "Congress",
         "AI regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "如何使用 AI 製作真正的像素藝術遊戲",
+      "summary": "文章探討利用 AI 製作像素遊戲時，關鍵在於維持格子、色彩、動態的一致性規則而非僅靠風格提示詞。避免圖片模型與編碼代理破壞像素大小與調色盤的一致性是成功的核心。",
+      "url": "https://news.hada.io/topic?id=38818&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T00:56:31+09:00",
+      "keywords": [
+        "Pixel Art",
+        "AI",
+        "Game Development"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenFace - 開源 AI 模型的永久歸檔計畫",
+      "summary": "OpenFace 是一個基於 MIT 授權的開源專案，利用 P2P 與分散式架構來長期保存公開的 AI 模型與資料集。它透過志願者節點自動同步與備份，解決了模型容易因中心化儲存失效的問題。",
+      "url": "https://news.hada.io/topic?id=38817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T00:53:31+09:00",
+      "keywords": [
+        "OpenFace",
+        "BitTorrent",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "我們都太依賴 Microsoft，結果又再次受傷",
+      "summary": "文章指出軟體開發過度集中於 GitHub 導致單点故障風險，引發業界對 Microsoft 產品依賴與品質循環的批評。隨著 LLM 大量產生程式碼與 PR，這種依賴結構帶來了更大的隱憂。",
+      "url": "https://news.hada.io/topic?id=38815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T00:47:30+09:00",
+      "keywords": [
+        "Microsoft",
+        "GitHub",
+        "LLM"
       ],
       "related": []
     },
@@ -9773,22 +9848,6 @@
         "能源效率"
       ],
       "related": []
-    },
-    {
-      "title": "Perplexity Computer 採用 NVIDIA 加速運算，於 NVIDIA 內部加速生產力",
-      "summary": "Perplexity 推出 Perplexity Computer，將 AI 代理從雲端延伸至用戶本地裝置，並運行於 NVIDIA 加速運算平臺與 NVIDIA Nemotron 開放模型之上。在 NVIDIA 內部，該代理平臺透過串接內部知識協助團隊更快速且準確地完成工作。",
-      "url": "https://blogs.nvidia.com/blog/perplexity-computer-accelerated-computing-productivity/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:nvidia",
-      "published_at": "2026-12-08T16:12:03+00:00",
-      "keywords": [
-        "Perplexity Computer",
-        "NVIDIA",
-        "Nemotron",
-        "AI 代理"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9821,7 +9880,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "theverge_ai": {
@@ -9833,7 +9892,7 @@
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -9853,7 +9912,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "pytorch": {
