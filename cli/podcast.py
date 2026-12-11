@@ -37,8 +37,9 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "suffix": "",
         "label": "🇹🇼 中文",
         "rss_lang": "zh-tw",
-        "speaker_a": "小晴",
-        "speaker_b": "阿凱",
+        "speaker_a": "Maya",
+        "speaker_b": "Liam",
+        "legacy_speakers": ("小晴", "阿凱"),
         "gemini_voice_a": "Aoede",
         "gemini_voice_b": "Puck",
         "edge_voice_a": "zh-TW-HsiaoChenNeural",
@@ -49,8 +50,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "show_desc": "每天台灣時間 07:00 更新，依當日重要新聞動態調整片長，由 AI 雙人自然台灣口語帶你掌握全球 AI 關鍵突破。（本節目使用 AI 語音合成）",
         "tts_style_prompt": "請以發音標準、咬字清晰且自然親切的現代台灣華語（台北都會質感科技 Podcast 風格）朗讀以下雙人對談；語調生動有節奏感、像兩位專業科技主持人輕鬆對談，切勿帶有厚重地方腔調或刻意兒化音，也不要有機器朗讀感：",
         "script_instruction": (
-            "請用自然道地的**繁體中文（台灣口語）**撰寫「小晴（女，主講）」與「阿凱（男，資深工程師）」的雙人 Podcast 對談。"
-            "每行必須以 `小晴：` 或 `阿凱：` 開頭。開場第一句請自然帶過「本節目由 AI 語音為您播報」。"
+            "請用自然現代的**繁體中文（台灣華語）**撰寫「Maya（女，主講）」與「Liam（男，資深工程師）」的雙人 Podcast 對談。"
+            "每行必須以 `Maya：` 或 `Liam：` 開頭。開場第一句請自然帶過「本節目由 AI 語音為您播報」，並以英文名字 Maya 與 Liam 自我介紹與互稱。"
             "把相關新聞串成主題自然聊天，穿插口語互動與技術／產業觀點；若有台灣上架、台灣企業或半導體供應鏈相關在地消息，請自然重點提及。不要條列唸稿、不要 Markdown、不要舞台括號、不要網址。"
         ),
         "char_ranges": ((750, 1050), (1350, 1800), (1900, 2500)),
@@ -61,8 +62,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "suffix": "-ja",
         "label": "🇯🇵 日本語",
         "rss_lang": "ja",
-        "speaker_a": "ミカ",
-        "speaker_b": "ケンジ",
+        "speaker_a": "Maya",
+        "speaker_b": "Liam",
         "gemini_voice_a": "Aoede",
         "gemini_voice_b": "Puck",
         "edge_voice_a": "ja-JP-NanamiNeural",
@@ -73,8 +74,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "show_desc": "世界の最新AIニュースを毎朝わかりやすく日本語の掛け合いで解説する通勤ポッドキャスト。（本番組はAI音声で配信しています）",
         "tts_style_prompt": "以下の日本語ポッドキャストの掛け合いを、自然で親しみやすい会話調・適度な間と抑揚で読み上げてください（機械的な棒読みは禁止）：",
         "script_instruction": (
-            "自然な**日本語**で、テック系ポッドキャストのホスト「ミカ（女性・進行役）」と「ケンジ（男性・シニアエンジニア）」の掛け合い台本を作成してください。"
-            "各発言行は必ず `ミカ：` または `ケンジ：` で始めてください。冒頭で「AI音声でお届けします」と自然に一言入れてください。"
+            "自然な**日本語**で、テック系ポッドキャストのホスト「Maya（女性・進行役）」と「Liam（男性・シニアエンジニア）」の掛け合い台本を作成してください。"
+            "各発言行は必ず `Maya：` または `Liam：` で始めてください。冒頭で「AI音声でお届けします」と自然に一言入れ、ホスト名は Maya（マヤ）と Liam（リアム）と名乗ってください。"
             "関連ニュースをまとめて会話のように深掘りし、日本国内でのサービス提供開始・日本企業導入・日本のエンジニアやビジネスパーソンへの影響も積極的に語ってください。Markdown記号・ト書き括弧・URLは一切書かないでください。"
         ),
         "char_ranges": ((850, 1150), (1500, 2000), (2100, 2700)),
@@ -85,8 +86,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "suffix": "-ko",
         "label": "🇰🇷 한국어",
         "rss_lang": "ko",
-        "speaker_a": "지은",
-        "speaker_b": "민수",
+        "speaker_a": "Maya",
+        "speaker_b": "Liam",
         "gemini_voice_a": "Aoede",
         "gemini_voice_b": "Puck",
         "edge_voice_a": "ko-KR-SunHiNeural",
@@ -97,8 +98,8 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "show_desc": "글로벌 최신 AI 뉴스와 오픈소스 트렌드를 매일 아침 자연스러운 한국어 대담으로 전해드립니다. (본 방송은 AI 음성으로 제작되었습니다)",
         "tts_style_prompt": "다음 한국어 테크 팟캐스트 대화를 자연스러운 호흡과 억양, 친근한 대화체로 읽어주세요 (기계적인 낭독 금지):",
         "script_instruction": (
-            "자연스러운 **한국어**로 테크 팟캐스트 진행자 '지은(여성, 메인 진행)'과 '민수(남성, 시니어 개발자)'의 대담 대본을 작성하세요. "
-            "모든 대사는 반드시 `지은：` 또는 `민수：`으로 시작해야 합니다. 오프닝에 'AI 음성으로 전해드리는 방송입니다'를 자연스럽게 포함하세요. "
+            "자연스러운 **한국어**로 테크 팟캐스트 진행자 'Maya(여성, 메인 진행)'와 'Liam(남성, 시니어 개발자)'의 대담 대본을 작성하세요. "
+            "모든 대사는 반드시 `Maya：` 또는 `Liam：`으로 시작해야 합니다. 오프닝에 'AI 음성으로 전해드리는 방송입니다'를 자연스럽게 포함하고, 진행자 이름은 영어 이름 Maya(마야)와 Liam(리암)으로 소개하세요. "
             "관련 뉴스들을 주제별로 엮어 개발자와 업계 관점에서 깊이 있게 대화하고, 한국 출시 소식·국내 기업 및 한국 사용자에게 미치는 영향도 자연스럽게 강조하세요. 마크다운 기호, 괄호 지문, URL은 절대 넣지 마세요."
         ),
         "char_ranges": ((800, 1100), (1400, 1900), (1950, 2550)),
@@ -330,10 +331,18 @@ def extract_title_and_script(raw_text: str) -> tuple[str, str]:
     return title, "\n".join(body_lines).strip()
 
 
+def _speaker_candidates(cfg: dict[str, Any]) -> list[str]:
+    names = [str(cfg["speaker_a"]), str(cfg["speaker_b"])]
+    for legacy in cfg.get("legacy_speakers") or ():
+        if legacy not in names:
+            names.append(str(legacy))
+    return names
+
+
 def clean_script_for_tts(raw_text: str, lang: str = "zh-TW") -> str:
     """清掉 Markdown、網址與舞台指示，並標準化雙人講者前綴。"""
     cfg = get_lang_config(lang)
-    spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
+    speakers = _speaker_candidates(cfg)
     _, body_only = extract_title_and_script(raw_text)
     text = re.sub(r"https?://\S+", "", body_only or "")
     text = re.sub(r"[#*`_~]+", "", text)
@@ -343,8 +352,8 @@ def clean_script_for_tts(raw_text: str, lang: str = "zh-TW") -> str:
         line = raw_line.strip()
         if not line:
             continue
-        line = re.sub(rf"^{re.escape(spk_a)}\s*[:：]\s*", f"{spk_a}：", line)
-        line = re.sub(rf"^{re.escape(spk_b)}\s*[:：]\s*", f"{spk_b}：", line)
+        for spk in speakers:
+            line = re.sub(rf"^{re.escape(spk)}\s*[:：]\s*", f"{spk}：", line)
         lines.append(line)
     return "\n".join(lines).strip()
 
@@ -352,26 +361,26 @@ def clean_script_for_tts(raw_text: str, lang: str = "zh-TW") -> str:
 def parse_dialogue_turns(script: str, lang: str = "zh-TW") -> list[tuple[str, str]]:
     """將腳本解析為 [(speaker, text), ...] 對話輪次。"""
     cfg = get_lang_config(lang)
-    spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
+    speakers = _speaker_candidates(cfg)
     turns: list[tuple[str, str]] = []
-    current_speaker = spk_a
+    current_speaker = speakers[0]
     for raw_line in script.splitlines():
         line = raw_line.strip()
         if not line:
             continue
-        if line.startswith(f"{spk_a}："):
-            current_speaker = spk_a
-            body = line[len(f"{spk_a}：") :].strip()
-        elif line.startswith(f"{spk_b}："):
-            current_speaker = spk_b
-            body = line[len(f"{spk_b}：") :].strip()
-        elif line.startswith(f"{spk_a}:"):
-            current_speaker = spk_a
-            body = line[len(f"{spk_a}:") :].strip()
-        elif line.startswith(f"{spk_b}:"):
-            current_speaker = spk_b
-            body = line[len(f"{spk_b}:") :].strip()
-        else:
+        matched = False
+        for spk in speakers:
+            if line.startswith(f"{spk}："):
+                current_speaker = spk
+                body = line[len(f"{spk}：") :].strip()
+                matched = True
+                break
+            if line.startswith(f"{spk}:"):
+                current_speaker = spk
+                body = line[len(f"{spk}:") :].strip()
+                matched = True
+                break
+        if not matched:
             body = line
         if not body:
             continue
@@ -386,7 +395,7 @@ def parse_dialogue_turns(script: str, lang: str = "zh-TW") -> list[tuple[str, st
 def build_template_script(issue: dict[str, Any], lang: str = "zh-TW") -> str:
     """確定性保底雙人對話腳本：無需 LLM 也能產生自然流暢的動態長度早報。"""
     cfg = get_lang_config(lang)
-    spk_a, spk_b = cfg["speaker_a"], cfg["speaker_b"]
+    spk_a, spk_b = (SPEAKER_A, SPEAKER_B) if lang == "zh-TW" else (cfg["speaker_a"], cfg["speaker_b"])
     issue_date = str(issue.get("date") or "today")
     picked = select_podcast_entries(issue, lang=lang)
     keywords = issue.get("keywords") if isinstance(issue.get("keywords"), list) else []
@@ -669,6 +678,12 @@ def _synthesize_gemini_tts(
     turns = parse_dialogue_turns(script, lang=lang)
     if not turns:
         raise RuntimeError("腳本無有效對話輪次")
+    seen_speakers: list[str] = []
+    for spk, _ in turns:
+        if spk not in seen_speakers:
+            seen_speakers.append(spk)
+    active_a = seen_speakers[0] if len(seen_speakers) >= 1 else cfg["speaker_a"]
+    active_b = seen_speakers[1] if len(seen_speakers) >= 2 else cfg["speaker_b"]
     group_limit = 1600 if lang == "en" else 850
     groups = _group_turns_for_tts(turns, max_chars=group_limit)
 
@@ -696,7 +711,7 @@ def _synthesize_gemini_tts(
                         "multiSpeakerVoiceConfig": {
                             "speakerVoiceConfigs": [
                                 {
-                                    "speaker": cfg["speaker_a"],
+                                    "speaker": active_a,
                                     "voiceConfig": {
                                         "prebuiltVoiceConfig": {
                                             "voiceName": cfg["gemini_voice_a"]
@@ -704,7 +719,7 @@ def _synthesize_gemini_tts(
                                     },
                                 },
                                 {
-                                    "speaker": cfg["speaker_b"],
+                                    "speaker": active_b,
                                     "voiceConfig": {
                                         "prebuiltVoiceConfig": {
                                             "voiceName": cfg["gemini_voice_b"]
@@ -781,8 +796,9 @@ async def _synthesize_edge_dual_tts(
         seg_files: list[Path] = []
         raw_concat = bytearray()
 
+        female_speakers = {cfg["speaker_a"], *(cfg.get("legacy_speakers") or ())[:1]}
         for idx, (speaker, text) in enumerate(turns):
-            voice = cfg["edge_voice_a"] if speaker == cfg["speaker_a"] else cfg["edge_voice_b"]
+            voice = cfg["edge_voice_a"] if speaker in female_speakers else cfg["edge_voice_b"]
             last_exc: Exception | None = None
             seg_bytes = bytearray()
             for attempt in range(3):
@@ -973,6 +989,15 @@ def generate_podcast_for_issue(
 
     char_count = len(re.sub(r"\s+", "", script))
     size_bytes = mp3_path.stat().st_size if mp3_path.is_file() else 0
+    detected_speakers: list[str] = []
+    for spk, _ in parse_dialogue_turns(script, lang=lang):
+        if spk not in detected_speakers:
+            detected_speakers.append(spk)
+    meta_speakers = (
+        detected_speakers[:2]
+        if len(detected_speakers) >= 2
+        else [cfg["speaker_a"], cfg["speaker_b"]]
+    )
     meta = {
         "date": issue_date,
         "lang": lang,
@@ -980,7 +1005,7 @@ def generate_podcast_for_issue(
         "stem": stem,
         "title": seo_title,
         "voice": used_tts,
-        "speakers": [cfg["speaker_a"], cfg["speaker_b"]],
+        "speakers": meta_speakers,
         "topic_count": len(picked),
         "picked_urls": [str(e.get("url") or "") for e in picked if e.get("url")],
         "backend": used_backend,
