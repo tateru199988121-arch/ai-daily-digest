@@ -1,7 +1,7 @@
 # AI 每日日報（AI Daily Digest）
 
 > 完全免費、零資料庫、每 30 分鐘全自動更新的繁體中文 AI 即時情報網站。  
-> 🌐 **線上網站**：https://tateru199988121-arch.github.io/ai-daily-digest/
+> 🌐 **線上網站**：https://aidailycast.com/
 
 ## 系統特色
 

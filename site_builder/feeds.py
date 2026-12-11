@@ -11,13 +11,15 @@ import os
 from pathlib import Path
 import shutil
 from typing import Any
-from urllib.parse import urljoin
+from urllib.parse import urljoin, urlparse
 from xml.sax.saxutils import escape as xml_escape
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 
 DEFAULT_SITE_URL = "https://ai-daily.example.com/"
+LEGACY_SITE_URL = "https://tateru199988121-arch.github.io/ai-daily-digest/"
+CUSTOM_DOMAIN_SITE_URL = "https://aidailycast.com/"
 DEFAULT_SITE_TITLE = "AI 每日日報"
 DEFAULT_PODCAST_OWNER_NAME = "AI Daily Digest"
 DEFAULT_PODCAST_OWNER_EMAIL = "aipodcast19991231@gmail.com"
@@ -31,6 +33,31 @@ def _normalize_site_url(site_url: str) -> str:
     if not cleaned.endswith("/"):
         cleaned += "/"
     return cleaned
+
+
+def _resolve_guid_base_url(site_url: str) -> str:
+    normalized = _normalize_site_url(site_url)
+    if normalized == CUSTOM_DOMAIN_SITE_URL:
+        return LEGACY_SITE_URL
+    return normalized
+
+
+def _should_emit_new_feed_url(site_url: str) -> bool:
+    return _normalize_site_url(site_url) == CUSTOM_DOMAIN_SITE_URL
+
+
+def _custom_domain_host(site_url: str) -> str | None:
+    host = (urlparse(site_url).hostname or "").strip().lower()
+    if not host:
+        return None
+    if host == "github.io" or host.endswith(".github.io"):
+        return None
+    for reserved in ("example.com", "example.org", "example.net"):
+        if host == reserved or host.endswith(f".{reserved}"):
+            return None
+    if host in {"localhost", "127.0.0.1", "::1"}:
+        return None
+    return host
 
 
 def _parse_iso(value: Any) -> datetime | None:
@@ -192,10 +219,12 @@ def _render_stream_rss(
 
 def _render_daily_rss(issues: list[dict[str, Any]], site_url: str) -> str:
     now_utc = datetime.now(timezone.utc)
+    guid_base_url = _resolve_guid_base_url(site_url)
     items_xml: list[str] = []
     for issue in issues[:30]:
         issue_date = issue["date"]
         issue_url = urljoin(site_url, f"daily/{issue_date}.html")
+        guid_url = urljoin(guid_base_url, f"daily/{issue_date}.html")
         entries = issue["entries"]
         top_urls = set(issue["top_urls"][:3])
         top_entries = [e for e in entries if str(e.get("url") or "") in top_urls]
@@ -228,7 +257,7 @@ def _render_daily_rss(issues: list[dict[str, Any]], site_url: str) -> str:
             "    <item>\n"
             f"      <title>{xml_escape(f'AI 每日日報 {issue_date}（共 {len(entries)} 則精選）')}</title>\n"
             f"      <link>{xml_escape(issue_url)}</link>\n"
-            f'      <guid isPermaLink="true">{xml_escape(issue_url)}</guid>\n'
+            f'      <guid isPermaLink="true">{xml_escape(guid_url)}</guid>\n'
             f"      <pubDate>{xml_escape(pub_date)}</pubDate>\n"
             "      <category>每日日報</category>\n"
             f"      <description>{xml_escape(''.join(parts))}</description>\n"
@@ -494,6 +523,8 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
         buckets.setdefault(lang, []).append(mp3)
 
     now_utc = datetime.now(timezone.utc)
+    guid_base_url = _resolve_guid_base_url(site_url)
+    emit_new_feed_url = _should_emit_new_feed_url(site_url)
     rendered: list[tuple[str, str]] = []
     for lang, mp3_files in buckets.items():
         spec = PODCAST_FEED_SPECS[lang]
@@ -512,6 +543,7 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
                     meta = {}
             title = str(meta.get("title") or f"{spec['title']} {date_slug}")
             audio_url = urljoin(site_url, f"audio/{file_stem}.mp3")
+            guid_url = urljoin(guid_base_url, f"audio/{file_stem}.mp3")
             link_url = urljoin(site_url, f"daily/{date_slug}.html")
             desc = _build_podcast_episode_notes(
                 issues_by_date.get(date_slug), meta, spec, link_url, lang
@@ -523,7 +555,7 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
                 "    <item>\n"
                 f"      <title>{xml_escape(title)}</title>\n"
                 f"      <link>{xml_escape(link_url)}</link>\n"
-                f'      <guid isPermaLink="true">{xml_escape(audio_url)}</guid>\n'
+                f'      <guid isPermaLink="true">{xml_escape(guid_url)}</guid>\n'
                 f"      <pubDate>{xml_escape(pub_date)}</pubDate>\n"
                 f'      <enclosure url="{xml_escape(audio_url)}" length="{size_bytes}" type="audio/mpeg" />\n'
                 f"      <itunes:duration>{duration}</itunes:duration>\n"
@@ -538,6 +570,12 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
             os.environ.get("PODCAST_OWNER_EMAIL") or DEFAULT_PODCAST_OWNER_EMAIL
         ).strip()
         cover_url = urljoin(site_url, f"assets/{spec['cover']}")
+        self_feed_url = urljoin(site_url, spec["filename"])
+        new_feed_url_node = (
+            f"    <itunes:new-feed-url>{xml_escape(self_feed_url)}</itunes:new-feed-url>\n"
+            if emit_new_feed_url
+            else ""
+        )
 
         last_build = _rfc2822("", now_utc)
         feed_xml = (
@@ -547,7 +585,8 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
             "  <channel>\n"
             f"    <title>{xml_escape(spec['title'])}</title>\n"
             f"    <link>{xml_escape(site_url)}</link>\n"
-            f'    <atom:link href="{xml_escape(urljoin(site_url, spec["filename"]))}" rel="self" type="application/rss+xml" />\n'
+            f'    <atom:link href="{xml_escape(self_feed_url)}" rel="self" type="application/rss+xml" />\n'
+            f"{new_feed_url_node}"
             f"    <description>{xml_escape(spec['description'])}</description>\n"
             f"    <itunes:summary>{xml_escape(spec['description'])}</itunes:summary>\n"
             f"    <language>{xml_escape(spec['language'])}</language>\n"
@@ -716,6 +755,9 @@ def build_public_feeds(
     outputs.extend(podcast_feeds)
     if podcast_feeds:
         outputs.append(("social.json", _render_social_json(out_path, issues, normalized_url)))
+    custom_host = _custom_domain_host(normalized_url)
+    if custom_host:
+        outputs.append(("CNAME", f"{custom_host}\n"))
 
     generated: list[str] = []
     for filename, content in outputs:

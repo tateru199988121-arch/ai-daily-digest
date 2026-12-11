@@ -48,7 +48,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
-          SITE_URL: "https://tateru199988121-arch.github.io/ai-daily-digest/"
+          SITE_URL: "https://aidailycast.com/"
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_LIST_ID: ${{ secrets.X_LIST_ID }}
           X_MONTHLY_BUDGET_USD: ${{ vars.X_MONTHLY_BUDGET_USD || '15' }}
