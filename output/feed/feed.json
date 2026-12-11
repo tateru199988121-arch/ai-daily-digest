@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T02:01:24.117659+08:00",
+  "updated_at": "2026-12-12T02:31:24.948294+08:00",
   "entries": [
+    {
+      "title": "VAGUE Desktop 專案：明言排除 AI 的 CDE Fork 桌面環境",
+      "summary": "VAGUE 是 Common Desktop Environment (CDE) 的 Fork 版本，其名稱代表 Visually Antiquated Graphical User Environment，並明確標榜不使用 AI。該專案將復古的桌面環境帶入現代的 Linux 與 UNIX 系統中。",
+      "url": "https://news.hada.io/topic?id=38820&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T03:00:53+09:00",
+      "keywords": [
+        "VAGUE",
+        "CDE",
+        "Linux",
+        "Desktop Environment"
+      ],
+      "related": []
+    },
     {
       "title": "Claude 懷疑我正在移除自有 Kindle 書籍的 DRM 並自動關閉",
       "summary": "使用者回報指出，Claude 懷疑其正在移除擁有之 Kindle 書籍的數位版權管理（DRM）保護，因而自動停止運作。這反映出 AI 工具在安全審查與使用者自主權之間可能產生的衝突。",
@@ -74,6 +90,21 @@
         "Jensen Huang",
         "Congress",
         "AI regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "請益 HN：學習 AI 的技術書籍有哪些？",
+      "summary": "這是一則 Hacker News 的發問，尋找適合用來學習人工智慧的技術書籍。這對於想要深入了解 AI 基礎與實作的開發者來說是一個很好的資源討論串。",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "category": "研究",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-11T15:57:15+00:00",
+      "keywords": [
+        "AI",
+        "Technical Books",
+        "Hacker News"
       ],
       "related": []
     },
@@ -9584,84 +9615,6 @@
         "AI",
         "AI安全",
         "說服力"
-      ],
-      "related": []
-    },
-    {
-      "title": "探討反 AI 立場背後的動機",
-      "summary": "這篇發表於 Hacker News 的討論串，旨在探討反對 AI 技術與應用背後的各種動機。隨著 AI 快速滲透各領域，了解社群與公眾的反對原因有助於掌握技術推廣所面臨的阻力與爭議。",
-      "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-08T18:25:27+00:00",
-      "keywords": [
-        "AI",
-        "反 AI",
-        "社群討論"
-      ],
-      "related": []
-    },
-    {
-      "title": "以 NVIDIA Health Validation 評估 AI 工廠中的 GPU 節點健康度",
-      "summary": "NVIDIA 介紹透過 NVIDIA Health Validation 來評估 AI 工廠內 GPU 節點的健康狀態。在大規模 AI 算力叢集中，即時且準確的硬體健康檢測有助於降低停機風險並維持訓練與推論效率。",
-      "url": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-08T18:23:01+00:00",
-      "keywords": [
-        "NVIDIA",
-        "GPU",
-        "AI 工廠",
-        "健康監控"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟警告「人類已失去對 AI 的控制」，呼籲國會迅速立法監管",
-      "summary": "微軟總裁 Brad Smith 在華盛頓特區發表嚴厲警告，直言「人類整體上已失去對所創造 AI 的控制」。他呼籲美國國會把握權力版圖變動的時機迅速採取立法行動，為高風險 AI 建立監管護欄。",
-      "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-08T13:21:20-05:00",
-      "keywords": [
-        "Microsoft",
-        "Brad Smith",
-        "AI 安全",
-        "AI 立法"
-      ],
-      "related": []
-    },
-    {
-      "title": "參與黃仁勳聽證會的美國參議員獲 120 萬美元 Anthropic 相關政治獻金",
-      "summary": "Hacker News 討論一則揭露，指出出席 Nvidia 執行長黃仁勳（Jensen Huang）聽證會的參議員曾收受高達 120 萬美元與 Anthropic 相關的政治獻金。這反映出頂尖 AI 企業與晶片大廠在華府政策遊說上的激烈角力。",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-08T18:09:27+00:00",
-      "keywords": [
-        "Jensen Huang",
-        "Anthropic",
-        "政治獻金",
-        "AI 政策"
-      ],
-      "related": []
-    },
-    {
-      "title": "Quiver 推出搭載裝置端 AI 的新聞閱讀器，自動依主題分類內容",
-      "summary": "Quiver 發表新款新聞閱讀器應用程式，將新聞、Podcast、影片與社群貼文整合至單一時間軸。該應用採用裝置端 AI（on-device AI）協助用戶依主題過濾與整理資訊，兼顧個人化體驗與隱私。",
-      "url": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T18:04:02+00:00",
-      "keywords": [
-        "Quiver",
-        "on-device AI",
-        "新聞閱讀器"
       ],
       "related": []
     }
