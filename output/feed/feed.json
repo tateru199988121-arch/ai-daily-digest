@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T01:40:45.121585+08:00",
+  "updated_at": "2026-12-12T02:01:24.117659+08:00",
   "entries": [
     {
       "title": "Claude 懷疑我正在移除自有 Kindle 書籍的 DRM 並自動關閉",
@@ -9662,82 +9662,6 @@
         "Quiver",
         "on-device AI",
         "新聞閱讀器"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 分享如何運用 Codex 規模化協調重大資安漏洞應變",
-      "summary": "OpenAI 說明其如何利用 Codex 來協調重大資安漏洞的應變流程，包括評估跨軟體產品的風險，以及在修補程式發布前先行測試防禦措施。這展示了 AI 程式代理在提升企業級資安防禦速度與規模上的關鍵作用。",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:openai",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "資安漏洞",
-        "漏洞應變"
-      ],
-      "related": []
-    },
-    {
-      "title": "Canva 在裁員與成長放緩後推出全新 AI 助理 Cora",
-      "summary": "設計平臺 Canva 在經歷裁員與成長趨緩後，宣布推出全新 AI 助理 Cora。該公司寄望透過強化 AI 設計體驗來重新吸引更多用戶並帶動業務成長。",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T18:00:00+00:00",
-      "keywords": [
-        "Canva",
-        "Cora",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "Canva 推出跨全平臺設計的全新 AI 代理 Cora",
-      "summary": "The Verge 報導 Canva 升級旗下平臺並推出名為 Cora 的 AI 代理，它對 Canva 的各式格式與工具具備更深入的理解。Cora 能運用 Canva 創意套件自動生成簡報、文件、試算表與網站等內容，大幅提升設計效率。",
-      "url": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-08T13:00:00-05:00",
-      "keywords": [
-        "Canva",
-        "Cora",
-        "AI 代理",
-        "設計工具"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 資料中心搶占記憶體晶片，汽車價格恐面臨上漲",
-      "summary": "由於 AI 資料中心大量消耗記憶體晶片，導致車廠所需的晶片出現短缺，汽車售價預計將因此上漲。這反映出 AI 基礎設施擴張正對傳統製造業供應鏈產生外溢衝擊，最終可能轉嫁給消費者。",
-      "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-08T17:53:05+00:00",
-      "keywords": [
-        "AI 資料中心",
-        "記憶體晶片",
-        "汽車產業"
-      ],
-      "related": []
-    },
-    {
-      "title": "Copilot Fusion 引發開發者社群關注",
-      "summary": "Hacker News 上出現名為「Copilot Fusion」的討論項目，引起開發者社群對 AI 輔助工具整合與演進方向的關注。",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-08T17:50:55+00:00",
-      "keywords": [
-        "Copilot Fusion",
-        "AI 開發工具"
       ],
       "related": []
     }
