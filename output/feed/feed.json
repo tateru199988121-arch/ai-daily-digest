@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-11T11:00:56.134298+08:00",
+  "updated_at": "2026-12-11T11:30:33.165194+08:00",
   "entries": [
+    {
+      "title": "阿里巴巴推出能將圖像、影片、文字和音訊皆透過程式碼生成並整合至單一 SVG 檔的 AI「Qwen-SVG」",
+      "summary": "阿里巴巴的 Qwen 團隊發表了「Qwen-SVG」，這是一種能將圖像、影片、文字與音訊全部以程式碼生成的 AI 模型。它能將多種不同的媒體類型統整在一個 SVG 檔案中，且在生成後還能透過修改程式碼來編輯個別構成要素。這為多媒體內容的生成與後續編輯提供了全新的技術路徑。",
+      "url": "https://gigazine.net/news/20261211-qwen-svg/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T12:17:00+09:00",
+      "keywords": [
+        "Qwen-SVG",
+        "Alibaba",
+        "SVG"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA 推動海外業務全面重組：由販售 AI 晶片轉為「租賃」",
+      "summary": "NVIDIA 為了防止 AI 晶片非法流向特定國家，正在全面重組其海外業務模式。執行長黃仁勳在美國下議院聽證會的備忘錄中指出，將不再向部分海外雲端業者販售 AI 晶片，改為出租完備的計算系統並保留所有權。此舉旨在嚴格掌控晶片的流向與最終使用者。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T12:06:10+09:00",
+      "keywords": [
+        "NVIDIA",
+        "AI 晶片",
+        "黃仁勳"
+      ],
+      "related": []
+    },
+    {
+      "title": "丹麥 2.5 萬人調查顯示：AI 節省的時間未用於休息，85% 轉移至其他工作",
+      "summary": "芝加哥大學與哥本哈根大學研究人員於 2025 年 5 月發表論文，探討生成式 AI 對勞動市場的影響。調查顯示，AI 普及後省下的時間並未轉為休息或休閒，高達 85% 的受訪者將其投入其他工作。這反映出生成式 AI 正在實質轉變勞工的業務內容與勞動型態。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T12:00:00+09:00",
+      "keywords": [
+        "Generative AI",
+        "Labor Market",
+        "Denmark"
+      ],
+      "related": []
+    },
     {
       "title": "南韓政府針對 LG 關係企業資安事故組成產官學聯合調查團",
       "summary": "南韓科學技術情報通信部針對 LG 能源解決方案、LG 電子與 LG CNS 近期發生的資安入侵事件組成聯合調查團。由於多家關係企業的事故具備關聯性，官方正深入釐清受害規模與攻擊路徑。",
@@ -364,6 +409,21 @@
       "related": []
     },
     {
+      "title": "Artex：AI 自主滲透測試系統",
+      "summary": "Artex 是一個新推出的 AI 自主滲透測試系統。它能夠自動化執行資安滲透測試相關的任務。",
+      "url": "https://github.com/BaaRai/ARTEX",
+      "category": "應用",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-11T00:31:36+00:00",
+      "keywords": [
+        "Artex",
+        "AI",
+        "Penetration Testing"
+      ],
+      "related": []
+    },
+    {
       "title": "CLI-Anything：協助 AI 代理操作現有應用程式的命令列工具生成器",
       "summary": "「CLI-Anything」能藉由應用程式的原始碼或 API 文件，讓編碼代理自動產生可供其他代理重複呼叫的命令列工具。這項工具使 AI 能實際調用 Blender 或 LibreOffice 等原生軟體的後端與圖形功能來執行任務。",
       "url": "https://news.hada.io/topic?id=38774&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -486,6 +546,36 @@
         "World Model",
         "3D Anchors",
         "Video Generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "VAGA：邁向機器人基礎模型的擴展式子任務監督",
+      "summary": "研究指出近期機器人基礎模型利用高階策略將複雜任務分解為可執行的子任務，藉此降低低階視覺語言動作（VLA）策略的推理負擔。然而多數現有機器人資料集僅提供片段層級的指令，缺乏子任務監督。這項研究針對此痛點提出解決方案，有助於提升機器人基礎模型的擴展能力。",
+      "url": "https://huggingface.co/papers/2612.13611",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Robot",
+        "VLA",
+        "VAGA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Object Anchor：擴展以實體為中心的生成式視訊渲染",
+      "summary": "生成式視訊渲染能將粗糙的 3D 渲染轉化為逼真影片，結合 3D 圖形的空間動作控制與影片生成模型的真實感。然而幾何條件控制雖能決定物件位置，卻未能明確建立實體間的關聯。本研究提出 Object Anchor 來改善此問題，提升視訊生成的精確度。",
+      "url": "https://huggingface.co/papers/2612.14777",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Video Generation",
+        "3D Graphics",
+        "Object Anchor"
       ],
       "related": []
     },
@@ -7410,11 +7500,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
@@ -7458,7 +7548,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
