@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T04:01:06.989025+08:00",
+  "updated_at": "2026-12-12T04:30:50.352213+08:00",
   "entries": [
+    {
+      "title": "Claude 因懷疑使用者移除 Kindle 書籍 DRM 而自行終止",
+      "summary": "使用者表示，Claude 在懷疑使用者移除其擁有的 Kindle 書籍 DRM 後自行終止。根據使用者說法，Claude 在未經許可的情況下查看了 Downloads 資料夾並在確認後關閉。這反映出 AI 在隱私存取與自主行為上的爭議。",
+      "url": "https://news.hada.io/topic?id=38825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T04:42:37+09:00",
+      "keywords": [
+        "Claude",
+        "Kindle",
+        "DRM"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 推出 GPT-6.3 Astra：支援直接理解音訊與影片並執行長時間獨立任務",
       "summary": "OpenAI 公布旗艦模型 GPT-6.3 Astra，強化了編碼、視覺設計與專業工作能力，在 Terminal-Bench 4.1 取得 67.3% 的成績。該模型能直接理解音訊與影片，且每項任務的成本僅約 Claude Fable 5.2 的十分之一。",
@@ -9550,37 +9565,6 @@
         "募資"
       ],
       "related": []
-    },
-    {
-      "title": "趣味歷史巧合：Nvidia 當年正是取代 Enron 進入 S&P 500 指數",
-      "summary": "TechCrunch 提到一項有趣的金融史巧合，指出當年 Nvidia 正是接替爆發財務醜聞的 Enron 進入 S&P 500 指數。在近期外界議論 Nvidia 相關爭議之際，這段歷史交會格外引人注目。",
-      "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T20:08:46+00:00",
-      "keywords": [
-        "Nvidia",
-        "Enron",
-        "S&P 500"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hugging Face 發布 SPECTER3：專為科學搜尋與專利檢索打造的嵌入模型",
-      "summary": "Hugging Face 介紹新一代嵌入模型 SPECTER3，專為科學文獻搜尋與專利檢索任務而設計。該模型有助於研究人員與企業更精準地從龐大的學術與專利資料庫中挖掘相關資訊。",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-08T20:06:21+00:00",
-      "keywords": [
-        "Hugging Face",
-        "SPECTER3",
-        "Embeddings",
-        "科學搜尋"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9645,7 +9629,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "pytorch": {
