@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-11T18:01:21.879659+08:00",
+  "updated_at": "2026-12-11T18:31:22.432477+08:00",
   "entries": [
+    {
+      "title": "國科會臺南新資料中心鎖定PUE 1.25以下，2029年啟用，打造南臺灣雙算力核心",
+      "summary": "國科會在臺南沙崙興建的新資料中心預計2029年啟用，PUE目標不高於1.25以兼顧算力與能源效率。未來將與南科國網雲端算力中心串聯，形成南臺灣雙算力核心支援科研及產業發展。",
+      "url": "https://www.ithome.com.tw/news/181248",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T18:26:00+08:00",
+      "keywords": [
+        "國科會",
+        "資料中心",
+        "PUE",
+        "算力中心"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳向眾議院道歉，提改善「租賃式」出口方案，Nvidia 保有所有權",
+      "summary": "Nvidia 執行長黃仁勳出席聽證會道歉並提出「端到端合規」出貨模式，未來 Vera Rubin 將僅提供給區域雲端業者且 Nvidia 保有所有權。不過議員會後仍對此抱持疑問，認為涉及國安與情報風險。",
+      "url": "https://www.inside.com.tw/article/43146-jensen-huang-house-intelligence-committee-apology-vera-rubin-end-to-end-compliance-model",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-11T18:20:00+08:00",
+      "keywords": [
+        "Nvidia",
+        "黃仁勳",
+        "晶片出口",
+        "Vera Rubin"
+      ],
+      "related": []
+    },
+    {
+      "title": "企業面臨ARTEX自主AI攻擊肆虐，奧義智慧祭出兩大因應方案",
+      "summary": "面對自主AI攻擊大幅降低駭客成本的威脅，奧義智慧推出地端AI在48小時內產出鑑識報告，並利用ARTEX反向協助企業主動檢測漏洞。這能有效緩解企業事件應變服務量能不足的困境。",
+      "url": "https://www.ithome.com.tw/news/181243",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T18:17:00+08:00",
+      "keywords": [
+        "ARTEX",
+        "奧義智慧",
+        "自主AI攻擊",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "【資安週報】Chrome與Edge將停信任P-256 CA憑證，NemesIIS漏洞席捲全球",
+      "summary": "Google與微軟因密碼學安全疑慮將調整瀏覽器憑證信任政策，同時NemesIIS漏洞攻擊正迅速席捲全球。國內資安治理也持續推動上市櫃公司AI安全管控及醫療資安韌性等議題。",
+      "url": "https://www.ithome.com.tw/news/181237",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T18:14:00+08:00",
+      "keywords": [
+        "資安",
+        "Chrome",
+        "NemesIIS",
+        "憑證"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 競賽跑最快的選手能否兼任裁判？《時代》2026 年度風雲人物 Dario Amodei 的 11 年",
+      "summary": "本文探討 Anthropic 執行長 Dario Amodei 兼顧引領 AI 技術競賽與因安全疑慮倡議放緩步調的矛盾立場。這反映出產業在追求技術能力與風險控管之間，核心權衡與治理框架的建立。",
+      "url": "https://www.inside.com.tw/article/43145-dario-amodei-time-person-of-the-year-2026-review",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-11T18:01:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "AI 治理",
+        "時代雜誌"
+      ],
+      "related": []
+    },
     {
       "title": "體積小巧且高效能的代理支援 AI 模型「ZAYA1.5-8B-Diffusion」問世",
       "summary": "美國 AI 公司 Zyphra 正式對外公開了全新的 AI 模型「ZAYA1.5-8B-Diffusion」。該模型具備小巧尺寸與高效能，並且支援 AI 代理功能。",
@@ -2641,6 +2721,22 @@
         "SLICE",
         "Sparse Inference",
         "Visual Editing"
+      ],
+      "related": []
+    },
+    {
+      "title": "TokenBrush：透過Token調變的前饋式Gaussian Avatar風格化",
+      "summary": "隨著高畫質3D Gaussian avatars普及，遊戲、電影與遠距呈現等領域對多樣化藝術風格的需求日益增加。此研究提出TokenBrush方法，透過Token調變實現高效率的3D Gaussian頭像風格化。",
+      "url": "https://huggingface.co/papers/2612.13194",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "TokenBrush",
+        "Gaussian Avatar",
+        "3D",
+        "Style Transfer"
       ],
       "related": []
     },
@@ -9615,7 +9711,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 19,
       "error": null
     },
     "hn": {
@@ -9623,7 +9719,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 42,
+      "count": 43,
       "error": null
     },
     "nvidia_dev": {
@@ -9667,11 +9763,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
