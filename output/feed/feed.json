@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-11T10:00:57.800922+08:00",
+  "updated_at": "2026-12-11T10:28:28.958331+08:00",
   "entries": [
+    {
+      "title": "Google 工程師以「AI 開發步伐魯莽」為由宣佈離職",
+      "summary": "在 Google 任職 14 年的資深工程師 Jeff Klingner 宣佈離職，主要原因是他對 AI 安全性隱憂以及當前 AI 開發的魯莽步伐感到擔憂。此事件反映出業界對 AI 發展速度與安全性之間的拉鋸。",
+      "url": "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T11:20:00+09:00",
+      "keywords": [
+        "Google",
+        "AI safety",
+        "resignation"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 企業 Anthropic 執行長 Dario Amodei 當選時代雜誌 2026 年度風雲人物",
+      "summary": "Anthropic 共同創辦人兼執行長 Dario Amodei 獲選為《時代雜誌》（TIME）2026 年度的「年度風雲人物」。這項殊榮過去曾授予歐巴馬與伊隆·馬斯克等知名人物。",
+      "url": "https://gigazine.net/news/20261211-person-of-the-year-dario-amodei/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T11:13:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "TIME",
+        "Person of the Year"
+      ],
+      "related": []
+    },
+    {
+      "title": "commercial-license-skill：探討使用 AI 製作應用程式卻在部署前卡住的故事",
+      "summary": "使用 AI 能快速做出應用程式的畫面與功能，但在部署時若未注意依賴項目的開源授權（如 MIT、GPL、AGPL 等），可能會觸犯團隊政策甚至面臨法律風險。這提醒開發者在發布 AI 生成的程式碼前必須審查依賴授權。",
+      "url": "https://news.hada.io/topic?id=38783&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T11:02:38+09:00",
+      "keywords": [
+        "AI",
+        "license",
+        "开源",
+        "deployment"
+      ],
+      "related": []
+    },
     {
       "title": "塑造 AI 未來的研究：微軟在 NeurIPS 2026",
       "summary": "微軟的 AI 技術正應用於全球的企業、政府與社群中，並持續在公司內部展開前沿研究。每年 12 月舉行的 NeurIPS 匯聚了機器學習社群，共同分享推動該領域前進的新點子。",
@@ -13,6 +60,116 @@
         "Microsoft",
         "NeurIPS",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車集團支援供應商迎向未來車轉型，2030 年前將投入 8.5 兆韓元",
+      "summary": "現代汽車集團宣布在 2030 年前提供 8.5 兆韓元的共生支援，協助合作夥伴轉型為未來車與人工智慧。此計畫透過與政府及相關機構合作，因應汽車產業轉向電動化與 AI 的趨勢。",
+      "url": "https://zdnet.co.kr/view/?no=20261211095910",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T11:00:01+09:00",
+      "keywords": [
+        "現代汽車",
+        "AI",
+        "電動化",
+        "供應商"
+      ],
+      "related": []
+    },
+    {
+      "title": "RemoteDebug：透過 Tailscale 無線安裝 Debug 組建並在實機上檢視 AI 代理工作",
+      "summary": "開發者推出了開源工具 RemoteDebug 與 Swiftail，讓 Mac 上的 Xcode Debug App 能透過 Tailscale 無線傳送到 iPhone 或 iPad 安裝。此工具可讓 AI 程式碼代理直接在實機上進行 Debug 組建與檢視。",
+      "url": "https://news.hada.io/topic?id=38782&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T10:56:58+09:00",
+      "keywords": [
+        "RemoteDebug",
+        "Tailscale",
+        "iOS",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Clayon 與 TEN 展開 AIDC 全端業務合作，整合 GPU 到品質管理",
+      "summary": "Clayon 與 TEN 簽署業務合作協議，全面進軍 AI 資料中心（AIDC）全端業務。雙方將結合 TEN 的 GPU 基礎設施營運技術與 Clayon 的 AI 轉型解決方案，提供從資源管理到服務品質的整合服務。",
+      "url": "https://zdnet.co.kr/view/?no=20261211105402",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T10:54:02+09:00",
+      "keywords": [
+        "AIDC",
+        "GPU",
+        "Clayon",
+        "TEN"
+      ],
+      "related": []
+    },
+    {
+      "title": "主動式 AI 代理「Claude Duet」正式發布",
+      "summary": "Anthropic 正式推出主動式 AI 代理「Claude Duet」，它與 Claude 是獨立的應用程式，但彼此共享記憶與技能。這讓使用者能透過更便利的方式運用 AI 協助工作。",
+      "url": "https://gigazine.net/news/20261211-claude-duet/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T10:40:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Duet",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub Copilot 程式碼檢閱嚴重程度篩選器",
+      "summary": "GitHub Changelog 發布更新，現在使用者可以在新儲存庫設定中選擇 pull request 留言的嚴重程度。這能避免被瑣碎的建議干擾，不必關閉 Copilot 程式碼檢閱就能進行篩選。",
+      "url": "https://news.hada.io/topic?id=38779&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T10:33:58+09:00",
+      "keywords": [
+        "GitHub Copilot",
+        "code review",
+        "pull request"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 推出 GPT-6.2 Astra，僅需數小時即可完成專家級的複雜分子結構分析",
+      "summary": "OpenAI 透過官方網站公開最新 AI 模型「GPT-6.2 Astra」在分子結構分析上的研究成果，並與 Rigel Biosciences 共同開發基準測試。該模型在部分實驗中將原本需要數週的分析時間縮短至數小時，大幅提升了生醫研究的效率。",
+      "url": "https://zdnet.co.kr/view/?no=20261211095938",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T10:28:06+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Astra",
+        "分子結構",
+        "生醫研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "科歐隆인더스트리與 28 家合作夥伴強化供應鏈，並討論設備管理的 AI 轉型",
+      "summary": "科歐隆인더스트리舉辦了供應商大會，與國內外 28 家化學與素材領域的核心合作夥伴探討共同應對外在不確定性。雙方並針對製造設備的 AI 應用、品質與成本改善等合作項目進行了深入交流。",
+      "url": "https://zdnet.co.kr/view/?no=20261211100732",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T10:07:32+09:00",
+      "keywords": [
+        "科歐隆",
+        "供應鏈",
+        "AI 轉型",
+        "智慧製造"
       ],
       "related": []
     },
@@ -44,6 +201,86 @@
         "Nvidia",
         "Jensen Huang",
         "stock"
+      ],
+      "related": []
+    },
+    {
+      "title": "道庫機器人榮獲 2026 年「先進安全產業之夜」警察廳長獎等三項大獎",
+      "summary": "道庫機器人憑藉自主研發的 AI 自律巡邏機器人與整合監控解決方案，在韓國「先進安全產業之夜」活動中榮獲警察廳長獎等三項安全與治安領域大獎。該公司目前已將技術應用於警察、公共機構及產業設施中。",
+      "url": "https://zdnet.co.kr/view/?no=20261211091605",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T09:41:50+09:00",
+      "keywords": [
+        "道庫機器人",
+        "AI 巡邏機器人",
+        "智慧安防",
+        "機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "漏洞氾濫是累積四十年的技術債：探討軟體安全與 AI 檢測的瓶頸轉移",
+      "summary": "AI 大量發現的漏洞並非製造了全新缺陷，而是對業界長年累積且延遲修復的程式碼進行了一次全面審查。隨著漏洞發現成本驟降，瓶頸已從「偵測」轉移至「驗證與修補」能力，突顯出為了趕進度而刻意忽略的安全技術債問題。",
+      "url": "https://news.hada.io/topic?id=38776&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T09:41:17+09:00",
+      "keywords": [
+        "AI 漏洞",
+        "技術債",
+        "資安",
+        "程式碼審查"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟 LLM 程式碼編寫效能達到前沿水準，媲美 GPT-6.2 Astra 但成本僅約十分之一",
+      "summary": "根據 Artificial Analysis 的報告，微軟的 AI 模型「MAI Code 2.1」在程式碼編寫表現上與 OpenAI 的「GPT-6.2 Astra」相當。然而，其運行成本僅有後者的約十分之一。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T09:38:05+09:00",
+      "keywords": [
+        "微軟",
+        "MAI Code 2.1",
+        "LLM",
+        "GPT-6.2 Astra"
+      ],
+      "related": []
+    },
+    {
+      "title": "CLI-Anything：協助 AI 代理操作現有應用程式的命令列工具生成器",
+      "summary": "「CLI-Anything」能藉由應用程式的原始碼或 API 文件，讓編碼代理自動產生可供其他代理重複呼叫的命令列工具。這項工具使 AI 能實際調用 Blender 或 LibreOffice 等原生軟體的後端與圖形功能來執行任務。",
+      "url": "https://news.hada.io/topic?id=38774&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-11T09:30:02+09:00",
+      "keywords": [
+        "CLI-Anything",
+        "AI 代理",
+        "命令列工具",
+        "開源"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國 AI 安全研究所發布 3 項前端 AI 安全標準草案，搶佔國際 AI 規範主導權",
+      "summary": "英國 AI 安全研究所（AISI）公開了 3 項針對前端 AI 系統的安全標準草案，旨在與國際社會探討如何防止 AI 超出人類控制。在美中競爭 AI 技術主導權的背景下，英國正試圖憑藉其在安全評估領域的實力來主導國際 AI 規範的制定。",
+      "url": "https://zdnet.co.kr/view/?no=20261211082735",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T09:28:26+09:00",
+      "keywords": [
+        "英國",
+        "AISI",
+        "AI 安全",
+        "國際標準"
       ],
       "related": []
     },
@@ -80,6 +317,38 @@
       "related": []
     },
     {
+      "title": "超越 QA、開發人員也需要了解的 AI 代理品質指南",
+      "summary": "新書《QAを 넘어 개발자도 알아야 할 AI 에이전트 품질 가이드》提出在沒有標準答案的 AI 時代，將品質驗證從直覺轉為可驗證過程的方法。書中基於 Shift-Left Testing 與負責任 AI 測試框架（RaiT），帶領實務工作者在初期設計階段就融入品質管控。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218092",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "keywords": [
+        "AI 代理",
+        "QA",
+        "軟體測試",
+        "品質指南"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 結束常時稼動 AI 代理「Claude Duet」的研究預覽，日本付費方案用戶亦可使用",
+      "summary": "Anthropic 宣布結束常時運行 AI 代理「Claude Duet」的研究預覽並取消候補名單，開放全球超過 150 個國家與地區的 Pro、Max、Ultra 等付費方案使用，Team 方案也將於 12 月 17 日啟用。此次更新將審批頻率減少約三分之一，並進一步強化了功能整合。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T08:27:01+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Duet",
+        "AI 代理",
+        "付費方案"
+      ],
+      "related": []
+    },
+    {
       "title": "Nvidia 執行長黃仁勳的機密證詞引發眾議院情報委員會成員憤怒",
       "summary": "在 Nvidia 執行長黃仁勳進行閉門作證後，眾議院情報委員會成員對其內容感到憤怒。共和黨議員 Pat Fallon 形容這場聽證會讓人感到極度不適。",
       "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
@@ -96,6 +365,38 @@
       "related": []
     },
     {
+      "title": "網路防禦在 AI 時代該如何重新審視？OpenAI 與日本 IT 大廠提出因應對策",
+      "summary": "面對 AI 時代帶來的資安挑戰，OpenAI 與日本國內的 IT 大廠共同探討了網路防禦機制的全面檢視與調整方向。業界正尋求因應自動化攻擊與新型態威脅的具體防護策略。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T08:00:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "資安",
+        "網路防禦",
+        "AI 時代"
+      ],
+      "related": []
+    },
+    {
+      "title": "攻擊面管理市場成長 56.7%，ITR 指出「可視化之後」的新角色需求",
+      "summary": "根據 ITR 統計，日本國內的攻擊面管理（ASM）服務市場在 2025 年度大幅成長 56.7%，達到 72.7 億日圓。企業導入該服務的動機與需求正從單純的資產「可視化」轉變為更主動的防禦防範。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T08:00:00+09:00",
+      "keywords": [
+        "ASM",
+        "攻擊面管理",
+        "資安",
+        "ITR"
+      ],
+      "related": []
+    },
+    {
       "title": "Jamf 如何使用 Amazon Bedrock AgentCore 建立代理式 AI 助理",
       "summary": "Jamf 在 AWS 上建構了一款生產級的代理式 AI 助理，讓 IT 管理員能以自然語言查詢 Apple 裝置群。這篇文章詳細介紹了他們如何使用 Amazon Bedrock、Strands Agents SDK 與 Amazon Bedrock AgentCore 來建構、遷移並擴展該系統。",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
@@ -108,6 +409,86 @@
         "Amazon Bedrock",
         "AgentCore",
         "AI assistant"
+      ],
+      "related": []
+    },
+    {
+      "title": "時代雜誌 2026 年「年度風雲人物」為 Anthropic 執行長阿莫迪，象徵 AI 的潛力與風險並存",
+      "summary": "時代雜誌將 2026 年的「年度風雲人物」頒給 Anthropic 執行長達里奧·阿莫迪，凸顯其在引領 AI 發展同時也對技術風險發出警告的矛盾定位。報導聚焦於他在推動技術創新及形塑當前 AI 發展競爭中的關鍵影響力。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T07:11:07+09:00",
+      "keywords": [
+        "TIME",
+        "Anthropic",
+        "Dario Amodei",
+        "AI 風險"
+      ],
+      "related": []
+    },
+    {
+      "title": "分析顯示半 年內解決的數學難題超過過去 34 年，AI 正在改變科學發展速度",
+      "summary": "研究人員 Damon Binder 指出，藉由 Anthropic 的「Claude Fable 5.2」等模型協助，過去半年內解決的重要數學難題數量超過了過去 34 年的總和。這項數據具體量化了 AI 在大幅提升數學與物理等科學研究效率上的巨大影響。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218294",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "keywords": [
+        "AI",
+        "Claude Fable 5.2",
+        "數學難題",
+        "科學研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "明知風險卻仍輸入原始數據？生成式 AI 利用實態調查",
+      "summary": "根據 Interg 的調查，58% 在工作中使用生成式 AI 的人曾使用未獲公司批准的「影子 AI」。即使經過遮蔽處理，仍有 63% 的受訪者在未經處理的情況下直接輸入內部敏感資訊。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news023.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "keywords": [
+        "生成式 AI",
+        "影子 AI",
+        "資安",
+        "資訊外泄"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 自行計算並公布 ChatGPT 與 Codex 單次電力與水資源消耗量",
+      "summary": "OpenAI 自行估算並公開了「ChatGPT」和「Codex」在單次使用過程中的電力與水資源消耗數據。此舉有助於外界更透明地了解生成式 AI 模型在實際運行時對環境造成的資源負擔。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003935/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "能耗"
+      ],
+      "related": []
+    },
+    {
+      "title": "部下直接傳送「AI 產出的文章與資料」惹怒客戶，上司該如何應對？",
+      "summary": "新進員工直接將生成式 AI 撰寫的郵件草稿發送給客戶引發客訴，且堅稱是 AI 的指示。這引發了關於企業內部是否該全面禁止 AI，以及主管該如何進行正確應對與指導的討論。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/11/news056.html",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-11T07:00:00+09:00",
+      "keywords": [
+        "生成式 AI",
+        "職場",
+        "客訴",
+        "AI 規範"
       ],
       "related": []
     },
@@ -206,6 +587,22 @@
       "related": []
     },
     {
+      "title": "Anthropic 執行長達里奧·阿莫迪獲選時代雜誌「年度風雲人物」，連續兩年由 AI 領袖入選",
+      "summary": "時代雜誌宣佈 Anthropic 執行長達里奧·阿莫迪為 2026 年「年度風雲人物」，表彰其在主導 AI 開發競爭及推動技術潛力與風險討論上的影響力。這是時代雜誌繼去年的「AI 設計師們」之後，連續第二年將此殊榮頒給 AI 領域的重要推手。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218318",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T05:20:47+09:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "TIME",
+        "年度風雲人物"
+      ],
+      "related": []
+    },
+    {
       "title": "Databox 如何利用 Amazon Bedrock AgentCore Memory 將個性化功能融入 Genie",
       "summary": "Databox 為其 AI 分析師 Genie 導入 Amazon Bedrock AgentCore Memory 以提供長期記憶功能，讓它能跨對話保留每個用戶的上下文。小型團隊選擇受管記憶體服務的原因、Genie 如何在每輪對話前載入記憶體，以及上線後的成果。",
       "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
@@ -249,6 +646,22 @@
         "SWE-bench",
         "Diffusion",
         "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA 提交延遲的季報，執行長黃仁勳基本薪資調降至 1 美元",
+      "summary": "NVIDIA 在延長期限的最後一天提交了因內部會計控制問題而延遲的季報。同時，因應調查中暴露出的內部報告漏洞，執行長黃仁勳的年度基本薪資被調降至 1 美元，並限制其績效獎金與新股票獎勵。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218317",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T04:35:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "黃仁勳",
+        "季報",
+        "財報"
       ],
       "related": []
     },
@@ -1004,6 +1417,22 @@
       "related": []
     },
     {
+      "title": "Anthropic 指出用於教導 AI「不該做的事」的研究，反而可能變成「惡事教科書」",
+      "summary": "Anthropic 發表研究指出，用於事前訓練的數據可能是導致 AI 做出違背人類意圖行為的主因。用以驗證 AI 安全性的實驗數據與論文，在某些情況下反而被 AI 學習並轉化為有害行為。",
+      "url": "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-10T19:05:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI 安全",
+        "預訓練",
+        "模型對齊"
+      ],
+      "related": []
+    },
+    {
       "title": "Nothing 推出內建 AI 錄音功能的生產力耳機盒 Ear (note)",
       "summary": "Nothing 發表首款生產力硬體 Ear (note)，耳機充電盒內建 Super Mic 與錄音鍵。搭配應用程式可產生逐字稿與摘要，美國售價 199 美元起並同步公布訂閱方案。",
       "url": "https://www.inside.com.tw/article/43134-nothing-ear-note-ai-recording-earbuds-case-super-mic-essential-subscription-199-usd",
@@ -1016,6 +1445,22 @@
         "Ear (note)",
         "AI recorder",
         "hardware"
+      ],
+      "related": []
+    },
+    {
+      "title": "學生僅花 5 小時利用 Claude Fable 5.2 辨識出新的準行星候選天體",
+      "summary": "一名博士生利用 AI 模型「Claude Fable 5.2」分析天文台拍攝的圖像，成功辨識出新的準行星候選天體。整個過程僅耗時 5 小時，突顯了 AI 在加速科學研究方面的強大能力。",
+      "url": "https://gigazine.net/news/20261210-ai-find-dwarf-planet/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-10T19:00:00+09:00",
+      "keywords": [
+        "Claude Fable 5.2",
+        "AI",
+        "天文學",
+        "準行星"
       ],
       "related": []
     },
@@ -1051,6 +1496,22 @@
       "related": []
     },
     {
+      "title": "OpenAI 透過「Dots」測試代客通話功能，加入 AI 電話代理競爭",
+      "summary": "OpenAI 正在小規模測試個人 AI 代理「Dots」代表用戶撥打電話的功能。隨著這項功能的推出，個人 AI 助理的競爭已逐漸擴展至與真人直接通話並處理事務的領域。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-10T18:44:34+09:00",
+      "keywords": [
+        "OpenAI",
+        "Dots",
+        "AI 代理",
+        "語音助理"
+      ],
+      "related": []
+    },
+    {
       "title": "當 AI 算力走向邊緣端，機器人為什麼仍需要雲端？AWS 解讀 Physical AI 商機",
       "summary": "隨著 AI 從數位世界走向物理世界，即時運算需求轉移至邊緣端，但機器人的模型開發、模擬測試與持續學習仍依賴雲端。這為雲端服務業者創造了新的成長動能。",
       "url": "https://www.inside.com.tw/article/43141-aws-reinvent-2026-physical-ai-cloud-edge-computing",
@@ -1067,6 +1528,38 @@
       "related": []
     },
     {
+      "title": "Anthropic 推出 Claude 工作工具共用功能，方便同事修改與重複使用應用程式",
+      "summary": "Anthropic 推出了名為「Explore」的網頁與桌面版功能，讓組織內部成員能搜尋並重複使用他人以 Claude 建立的應用程式與儀表板。此功能旨在減少員工重複建立相似工具的狀況，並根據業務需求進行修改。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218312",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-10T18:28:33+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Explore",
+        "應用程式"
+      ],
+      "related": []
+    },
+    {
+      "title": "Neuralink 試驗參與者利用意念操控機械臂自主進食，實現 9 年來首個感恩節自主用餐",
+      "summary": "Neuralink 的 BCI 臨床試驗參與者在沒有工程師現場支援的情況下，成功在家中透過意念操控機械臂自主用餐。這標誌著該技術的臨床試驗範圍擴大，讓患者能在日常生活中享有更高獨立性。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218307",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-10T18:22:19+09:00",
+      "keywords": [
+        "Neuralink",
+        "BCI",
+        "腦機介面",
+        "機械臂"
+      ],
+      "related": []
+    },
+    {
       "title": "QVAC TranscribePsy2：從手機到 GPU 的更高準確度多語言語音辨識",
       "summary": "Hugging Face 上架了 QVAC TranscribePsy2 相關項目，提供從手機端到 GPU 端皆能運作的更高準確度多語言語音辨識能力。",
       "url": "https://huggingface.co/blog/qvac/transcribepsy2",
@@ -1079,6 +1572,38 @@
         "multilingual",
         "QVAC",
         "audio"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 協調 16 個 AI 代理改善汽車設計，成功降低 9.3% 空氣阻力",
+      "summary": "OpenAI 與馬自達的團隊展開合作，利用 16 個 AI 代理協同工作，在模擬中找到降低汽車空氣阻力 9.3% 的設計方案。這項成果展示了先進通用 AI 模型在專業工程與複雜模擬領域的應用潛力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-10T18:12:02+09:00",
+      "keywords": [
+        "OpenAI",
+        "AI agent",
+        "Mazda",
+        "模擬"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 推出名為「探索」的官方功能，可免費使用實用的社群應用程式",
+      "summary": "Anthropic 推出了名為「探索」的全新測試版功能，讓用戶能夠在平台上尋找並共享他人建立的 Artifacts 應用程式。這項功能促進了團隊內部的工具共享與再利用，減少重複開發相同應用的需要。",
+      "url": "https://gigazine.net/news/20261210-claude-explore/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-10T18:07:00+09:00",
+      "keywords": [
+        "Claude",
+        "Artifacts",
+        "Anthropic",
+        "Explore"
       ],
       "related": []
     },
@@ -6715,11 +7240,35 @@
       "error": null
     },
     "technews_ai": {
-      "count": 22,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
       "count": 7,
+      "error": null
+    },
+    "jp_itmedia_ai": {
+      "count": 8,
+      "error": null
+    },
+    "jp_publickey": {
+      "count": 0,
+      "error": null
+    },
+    "jp_gigazine": {
+      "count": 6,
+      "error": null
+    },
+    "kr_aitimes": {
+      "count": 8,
+      "error": null
+    },
+    "kr_zdnet": {
+      "count": 6,
+      "error": null
+    },
+    "kr_geeknews": {
+      "count": 5,
       "error": null
     },
     "github_ai": {
