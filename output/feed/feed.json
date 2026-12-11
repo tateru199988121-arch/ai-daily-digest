@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:30:40.566479+08:00",
+  "updated_at": "2026-12-12T06:01:28.057492+08:00",
   "entries": [
     {
       "title": "SpaceX 正在其資料中心周圍建造 64 英尺高的牆，這能停止投訴嗎？",
@@ -13,6 +13,22 @@
         "SpaceX",
         "Colossus",
         "data center"
+      ],
+      "related": []
+    },
+    {
+      "title": "密碼學研究人員發表聯合聲明",
+      "summary": "密碼學研究人員要求 Anthropic 與 OpenAI 更改政策，將防範濫用的限制縮小範圍，並允許研究社群存取最先進的模型。兩家公司先前因擔憂 AI 可能用於評估數位基礎設施的密碼技術弱點，而對相關安全調查施加了新限制。這項呼吁旨在平衡 AI 安全與密碼學研究的發展需求。",
+      "url": "https://news.hada.io/topic?id=38826&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T05:31:42+09:00",
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "密碼學",
+        "AI 安全"
       ],
       "related": []
     },
@@ -9560,53 +9576,6 @@
         "GitHub",
         "obra/superpowers",
         "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Odyssey 分享在 Amazon EC2 P6-B200 上實現即時世界模型推論的經驗",
-      "summary": "由於世界模型對即時推論延遲要求極高，Odyssey 與 AWS 團隊合作，將即時世界模型推論從 NVIDIA H100 遷移至 Amazon EC2 P6-B200 執行個體上的 NVIDIA B200。這份實踐展示了新一代 GPU 硬體在突破即時世界模型延遲瓶頸上的關鍵作用。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-08T21:36:23+00:00",
-      "keywords": [
-        "Odyssey",
-        "世界模型",
-        "NVIDIA B200",
-        "AWS"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon Transcribe 推出同步 API，數秒內取得完整語音轉錄結果",
-      "summary": "Amazon Transcribe 推出全新的同步轉錄 API「TranscribeAudio」，讓開發者能以單一請求上傳完整音檔，並在數秒內直接取得具備批次等級準確度的完整逐字稿。由於無須啟動非同步作業、輪詢狀態或建立串流連線，大幅簡化了語音轉文字的開發整合流程。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-08T21:31:51+00:00",
-      "keywords": [
-        "Amazon Transcribe",
-        "語音轉錄",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 封鎖 Claude 參與可能破解加密技術的資安研究",
-      "summary": "The Verge 報導 Anthropic 更新使用政策，禁止 Claude 開發新的或改進的密碼學破解方法。Anthropic 表示近期 AI 模型的進展已使其能夠發現加密技術中的弱點，因此必須提前設限以維護網際網路安全基石。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-08T16:31:00-05:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "密碼學",
-        "使用政策"
       ],
       "related": []
     }
