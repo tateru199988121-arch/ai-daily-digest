@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T01:01:09.601777+08:00",
+  "updated_at": "2026-12-12T01:40:45.121585+08:00",
   "entries": [
+    {
+      "title": "Claude 懷疑我正在移除自有 Kindle 書籍的 DRM 並自動關閉",
+      "summary": "使用者回報指出，Claude 懷疑其正在移除擁有之 Kindle 書籍的數位版權管理（DRM）保護，因而自動停止運作。這反映出 AI 工具在安全審查與使用者自主權之間可能產生的衝突。",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-11T16:36:22+00:00",
+      "keywords": [
+        "Claude",
+        "DRM",
+        "Kindle"
+      ],
+      "related": []
+    },
     {
       "title": "在 Amazon Bedrock 上推出 Claude Managed Agents（預覽版）",
       "summary": "Amazon Bedrock 現在推出 Claude Managed Agents 的預覽版，讓 Anthropic 的代理循環直接在 AWS 服務中運行。使用者能在自己的帳戶與控制環境中安全地執行模型調用與工具。",
@@ -2753,6 +2768,21 @@
       "related": []
     },
     {
+      "title": "Mozilla 如何使用 GPT-6 Cyber 找到 146 個 Firefox 錯誤",
+      "summary": "Mozilla 報導指出，在約三週的測試中，利用 GPT-6 Cyber 找到了 146 個 Firefox 錯誤。其瀏覽器工程師會在更新推送給用戶之前，評估這些發現並審查修復內容。",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:openai",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Mozilla",
+        "Firefox",
+        "GPT-6 Cyber"
+      ],
+      "related": []
+    },
+    {
       "title": "進入連續體：高效半連續擴散 LLM",
       "summary": "本研究提出了半連續擴散語言模型（SC-dLLM），能在低資料量的情況下實現高效的生成機制。這項技術解決了以往擴散語言模型需要大量訓練資料的痛點。",
       "url": "https://huggingface.co/papers/2612.16310",
@@ -3191,6 +3221,21 @@
         "World Models",
         "Arrow of Time",
         "Compression Artifacts"
+      ],
+      "related": []
+    },
+    {
+      "title": "在遞歸自我對弈中保留任務原則",
+      "summary": "任務生成式遞歸自我對弈能讓語言模型透過迭代的任務生成與學習來提升能力。然而，其學習目標主要聚焦於演進課程中的效能，而未明確考量對持續遵循原則的維護。",
+      "url": "https://huggingface.co/papers/2612.14114",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "self-play",
+        "language models",
+        "recursive"
       ],
       "related": []
     },
@@ -9695,47 +9740,15 @@
         "AI 開發工具"
       ],
       "related": []
-    },
-    {
-      "title": "透過 NVIDIA Parabricks 與 DeepSAP 降低參考偏差並改善剪接位點偵測",
-      "summary": "NVIDIA 分享如何結合 NVIDIA Parabricks 與 DeepSAP，在精準醫療基因體分析中降低參考偏差並提升剪接位點偵測準確度。這有助於醫療與生技研究人員更精準地解讀基因資料，加速精準醫療應用。",
-      "url": "https://developer.nvidia.com/blog/reduce-reference-bias-and-improve-splice-junction-detection-with-nvidia-parabricks-and-deepsap/",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-08T17:24:54+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Parabricks",
-        "DeepSAP",
-        "精準醫療"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發表支援透明背景與圖層的圖像模型 Nano Banana 3",
-      "summary": "Google 正式推出新款圖像生成模型 Nano Banana 3，支援透明背景與圖層功能，並於當天開始在 Gemini 生態系全面上線。支援圖層與透明背景能讓 AI 生成圖片更貼近專業設計工作流程，大幅提升後製可用性。",
-      "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-08T17:14:00+00:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "Gemini",
-        "圖像生成"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "deepmind": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "google_ai": {
@@ -9763,7 +9776,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "ithome_ai": {
@@ -9771,11 +9784,11 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 47,
+      "count": 48,
       "error": null
     },
     "nvidia_dev": {
@@ -9791,7 +9804,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "pytorch": {
@@ -9815,7 +9828,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
