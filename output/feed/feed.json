@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-11T23:05:15.577247+08:00",
+  "updated_at": "2026-12-11T23:31:33.087127+08:00",
   "entries": [
+    {
+      "title": "極簡手機正在逐漸摸索出正確方向",
+      "summary": "Light Phone 團隊在過去十年間持續收集使用者回饋，並逐步為手機新增一些受歡迎的功能。這顯示極簡手機在維持核心減壓理念的同時，也正透過市場回饋調整產品功能。反映了消費性電子產品在極簡與實用性之間的平衡發展。",
+      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-11T10:00:00-05:00",
+      "keywords": [
+        "Light Phone",
+        "Minimalist",
+        "Hardware"
+      ],
+      "related": []
+    },
     {
       "title": "緩解電網擁塞",
       "summary": "Google DeepMind推出了CANOS-PST與CANOS-Switch工具，能協助電網運營商在毫秒內緩解電網擁塞問題。這展現了AI在實際能源基礎設施優化上的應用潛力。",
@@ -3039,6 +3054,21 @@
         "ASR",
         "LLM",
         "reinforcement learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "Causal Self Forcing：互動式影片模型蒸餾中，因果教師優於雙向教師",
+      "summary": "目前的幾步自回歸影片世界模型主要透過雙向教師進行分佈匹配蒸餾，但這與因果學生產架構不匹配。研究顯示因果教師能避免此不匹配問題，提升蒸餾效果。這對於改善影片生成模型的效率與品質有重要影響。",
+      "url": "https://huggingface.co/papers/2611.38678",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Video Model",
+        "Distillation",
+        "Causal Self Forcing"
       ],
       "related": []
     },
@@ -9842,7 +9872,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "mistral": {
@@ -9850,11 +9880,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
@@ -9866,7 +9896,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 45,
+      "count": 46,
       "error": null
     },
     "nvidia_dev": {
