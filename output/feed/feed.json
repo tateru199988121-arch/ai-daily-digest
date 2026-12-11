@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-12T06:31:22.335301+08:00",
+  "updated_at": "2026-12-12T07:01:15.071321+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：obra/superpowers",
+      "summary": "GitHub 上熱門的 obra/superpowers 是一個結合 agentic 技能框架與軟體開發方法的專案。它旨在協助開發者改善工作流程並提升自動化開發效率。",
+      "url": "https://github.com/obra/superpowers",
+      "category": "開發工具",
+      "score": 9,
+      "source": "github_ai",
+      "published_at": "2026-12-11T22:54:07+00:00",
+      "keywords": [
+        "GitHub",
+        "obra/superpowers",
+        "agent",
+        "Shell"
+      ],
+      "related": []
+    },
+    {
+      "title": "同時服務更多消費者：使用 NVIDIA Nemotron 擴展您的零售 AI 助理",
+      "summary": "NVIDIA 推出了利用 Nemotron 擴展零售 AI 助理的方案，幫助商家同時應對更多顧客。這有助於提升零售業的客戶互動體驗並優化資源配置。",
+      "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-11T22:35:56+00:00",
+      "keywords": [
+        "NVIDIA Nemotron",
+        "Retail AI",
+        "AI Assistant"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic研究預測：2028年底AI可能在多數認知任務超越人類專家",
       "summary": "Anthropic研究人員指出，若無額外調節措施，AI在2028年底前有超過五成機率在多數認知任務中超越人類最高專家。這項基於經濟學研究的報告警告，AI的自我改善與發展速度可能比預期更快。庫存與發展時程正受到高度關注。",
@@ -13,6 +44,37 @@
         "Anthropic",
         "超智能",
         "Recursive Self-Improvement"
+      ],
+      "related": []
+    },
+    {
+      "title": "Radius 正式推出 Pi 推論服務並導入付費會員機制",
+      "summary": "Earendil 將 Pi 的選擇型付費服務 Radius 從阿爾法階段正式推出，提供整合多種前源與開源模型的推論服務。使用者可透過 Pi 原生推論層直接設定虛擬模型、路由規則與預算，並享有月費 15 至 195 美元的會員方案。",
+      "url": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T06:42:46+09:00",
+      "keywords": [
+        "Radius",
+        "Pi",
+        "Earendil",
+        "Inference"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 的 GPT-6.3 Astra 表現僅落後 Claude Fable 5.2 一分，但成本降低約四倍",
+      "summary": "OpenAI 推出的新模型 GPT-6.3 Astra 在評測中僅以一分之差落後 Claude Fable 5.2。這項進展顯示其在維持高效能的同時，大幅降低了每個任務的執行成本。",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-11T21:12:51+00:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2",
+        "OpenAI"
       ],
       "related": []
     },
@@ -9622,7 +9684,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -9630,7 +9692,7 @@
       "error": null
     },
     "nvidia_dev": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "ms_research": {
