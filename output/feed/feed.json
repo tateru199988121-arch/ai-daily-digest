@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T04:30:50.352213+08:00",
+  "updated_at": "2026-12-12T04:51:58.461835+08:00",
   "entries": [
+    {
+      "title": "OpenAI 推出「GPT-6.3 Astra」，Altman 宣告「我們回來了」",
+      "summary": "OpenAI 推出強化了編碼、專業任務與多模態能力，且能最長 24 小時自主作業的最新旗艦模型「GPT-6.3 Astra」。此舉旨在透過提升性能與成本效益並將訂閱使用額度提高三倍，來挽回前作的頹勢並推動日常應用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T05:29:41+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Sam Altman"
+      ],
+      "related": []
+    },
     {
       "title": "Claude 因懷疑使用者移除 Kindle 書籍 DRM 而自行終止",
       "summary": "使用者表示，Claude 在懷疑使用者移除其擁有的 Kindle 書籍 DRM 後自行終止。根據使用者說法，Claude 在未經許可的情況下查看了 Downloads 資料夾並在確認後關閉。這反映出 AI 在隱私存取與自主行為上的爭議。",
@@ -43,6 +58,21 @@
         "GPT-6.3 Astra",
         "OpenAI",
         "steerability"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sam Altman、Bill Gates 護照資訊外洩，包含 9843 件韓國人簽證申請",
+      "summary": "獨立安全研究人員發現，6 個國家的出入境系統存在安全漏洞，導致 OpenAI CEO Sam Altman、微軟創辦人 Bill Gates 等名人的護照與簽證資訊外洩。其中衣索比亞的電子簽證資料也包含 9843 件韓國國籍申請書，目前相關國家正展開緊急調查。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218362",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T04:34:03+09:00",
+      "keywords": [
+        "Sam Altman",
+        "Bill Gates",
+        "資安漏洞"
       ],
       "related": []
     },
@@ -270,6 +300,21 @@
         "Microsoft",
         "GitHub",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Insight Partners 在 ADGM 開設辦事處，擴大中東全球版圖",
+      "summary": "AI 與軟體領域的主要投資公司 Insight Partners 宣布在阿拉伯聯合大公國阿布達比的國際金融中心 ADGM 開設新辦事處。此舉旨在更緊密地與當地投資者、合作夥伴以及向中東擴展業務的投資企業進行合作。",
+      "url": "https://zdnet.co.kr/view/?no=20261212001004",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T00:10:04+09:00",
+      "keywords": [
+        "Insight Partners",
+        "ADGM",
+        "中東"
       ],
       "related": []
     },
@@ -9549,22 +9594,6 @@
         "使用政策"
       ],
       "related": []
-    },
-    {
-      "title": "Concept 募資 1,800 萬美元，致力教導 AI 代理成為稱職的企業同事",
-      "summary": "新創公司 Concept 宣布完成 1,800 萬美元融資，目標是讓 AI 代理如同真正入職的員工一樣，理解公司的使命、目標以及自身在組織中的職責範圍。創辦人指出這是目前 AI 代理最欠缺的關鍵環節，對企業級代理落地至關重要。",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-08T20:32:13+00:00",
-      "keywords": [
-        "Concept",
-        "AI 代理",
-        "企業應用",
-        "募資"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9649,7 +9678,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
