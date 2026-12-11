@@ -1,6 +1,160 @@
 {
-  "updated_at": "2026-12-11T13:31:08.071296+08:00",
+  "updated_at": "2026-12-11T14:30:56.252083+08:00",
   "entries": [
+    {
+      "title": "Meta 強化「Muse」企業功能，推進 Adobe 與 HubSpot 整合及付費訂閱",
+      "summary": "Meta 為旗下小企業 AI 代理「Muse」新增了 7 個外部企業服務的整合功能，支援 Adobe、HubSpot 及 Zendesk 等平台。此舉旨在協助企業將社群平台上的互動數據應用於行銷與會計等業務。同時，Meta 也正積極推動與付費訂閱服務的整合。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218359",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T15:24:26+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent",
+        "integration"
+      ],
+      "related": []
+    },
+    {
+      "title": "大宇建設透過模組化資料中心業務擴展版圖",
+      "summary": "大宇建設與電力冷卻設備專門企業 Ion 簽署業務合作協議，正式進軍模組化資料中心市場。雙方將結合大宇在開發與設計上的實力，以及 Ion 的設備與模組製造能力。此舉讓大宇建設的業務範疇從傳統開發施工擴展至工廠預製組裝領域。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218357",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T15:17:53+09:00",
+      "keywords": [
+        "Daewoo E&C",
+        "modular data center",
+        "Ion"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nscale 暫停 Anthropic 資料中心建設，NVIDIA 信用保證延遲",
+      "summary": "英國 AI 雲端企業 Nscale 宣佈暫時縮減並中斷其在美國為 Anthropic 建設的大規模資料中心工程。由於 NVIDIA 的信用保證談判延遲，導致資金籌措遭遇瓶頸。這項變動可能會對高達 60 兆韓元的運算能力合約造成實質影響。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218350",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T15:05:24+09:00",
+      "keywords": [
+        "Nscale",
+        "Anthropic",
+        "data center",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Konan Technology 於南韓昌原開設「製造 AX 技術中心」等動態",
+      "summary": "Konan Technology 宣布在南韓昌原市開設「慶南製造 AX 技術中心」，作為支援當地製造業導入 AI 諮詢與技術驗證的據點。該中心將協助企業挖掘 AI 應用業務，並建立產學研合作體系。此外，NC AI 也與相關機構展開了多項人才培訓與專案合作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218353",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T15:00:00+09:00",
+      "keywords": [
+        "Konan Technology",
+        "manufacturing AX",
+        "AI center"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek 目標企業市值達 330 兆韓元，預計明年 2 月初申請上市",
+      "summary": "消息指出，DeepSeek 正評估進行首次公開募股（IPO），目標估值高達 2500 億美元（約 330 兆韓元）。這大約是數個月前募資估值的近三倍，該公司計劃在明年 2 月初提交上市申請。若監管審查順利，預計將於明年年中正式登陸股市。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218349",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T14:53:00+09:00",
+      "keywords": [
+        "DeepSeek",
+        "IPO",
+        "valuation"
+      ],
+      "related": []
+    },
+    {
+      "title": "「GPU 故障，可以交給 AI 嗎？」Vessl AI 公開障礙應對評估基準",
+      "summary": "Vessl AI 推出了一項名為「GC-Bench」的新基準，專門用來評估 AI 代理在 GPU 叢集障礙應對上的能力。面對複雜且成因多樣的 GPU 錯誤警告，該基準能測試 AI 找出真正原因並在權限內進行適當處置的表現。這有助於提升 AI 系統在資料中心維運上的可靠性。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218334",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T14:44:14+09:00",
+      "keywords": [
+        "Vessl AI",
+        "GC-Bench",
+        "GPU cluster",
+        "fault tolerance"
+      ],
+      "related": []
+    },
+    {
+      "title": "重返 NVIDIA CEO 的黃仁勳，薪水降至 1 美元",
+      "summary": "NVIDIA 執行長黃仁勳在經歷短暫辭職風波後於 2026 年 11 月下旬重返 CEO 職位。根據 NVIDIA 提交給美國證券交易委員會（SEC）的文件顯示，黃仁勳重任 CEO 後的年度基本薪資已被調降至 1 美元。這項薪酬調整引起了外界與媒體的關注。",
+      "url": "https://gigazine.net/news/20261211-jensen-huang-pay/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-11T14:43:00+09:00",
+      "keywords": [
+        "Jensen Huang",
+        "NVIDIA",
+        "salary"
+      ],
+      "related": []
+    },
+    {
+      "title": "Clalion 與 GPU 營運管理專門企業 Tensor 結盟，進軍 AIDC 全端業務",
+      "summary": "Clalion 與 GPU 營運管理解決方案企業 Tensor 簽署業務協議，全面合作進軍 AIDC（AI 資料中心）全端業務。Clalion 將成為 Tensor 旗下 GPU 營運管理解決方案「AI Pub」的南韓供應夥伴。雙方未來將在技術支援、行銷與聯合業務開發上展開合作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218352",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T14:42:26+09:00",
+      "keywords": [
+        "Clalion",
+        "Tensor",
+        "AIDC",
+        "GPU management"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 籌備「GPT-6.3 Astra」跡象曝光，捕捉到「持續推論」功能",
+      "summary": "在推出頂級 AI 模型「GPT-6.2 Astra」後不到一個月，OpenAI 籌備後續模型的跡象便被捕捉到。新模型預計將加入名為「持續推論（Persistent Reasoning）」的新功能。這項消息是由知名字情報導帳號從企業端網頁原始碼中發現的。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218355",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T14:38:04+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3",
+        "Persistent Reasoning"
+      ],
+      "related": []
+    },
+    {
+      "title": "12名 AI 員工正在運作：漢컴「Nomadian」美國上市在即",
+      "summary": "漢컴將推出由各職務 AI 代理組成的團隊平台，旨在協助 1 人創業家與小型企業減輕工作負擔並提高營運效率。該公司即將在美國推出全球 AI 勞動力平台「Nomadian」的測試版，並公開了相關示範影片。這款平台允許企業僱用 AI 員工來組成團隊並支援日常運作。",
+      "url": "https://zdnet.co.kr/view/?no=20261211142501",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T14:27:44+09:00",
+      "keywords": [
+        "Hancom",
+        "Nomadian",
+        "AI workforce"
+      ],
+      "related": []
+    },
     {
       "title": "谷歌在Chrome浏览器的Gemini中引入技能自动套用功能",
       "summary": "Google在Chrome浏览器的Gemini中引入了根据情境自动套用已储存AI技能的功能。使用者在进行重复作业时，无须重复输入指令或手动选择技能，AI便会自动反映个人工作偏好。",
@@ -18,6 +172,21 @@
       "related": []
     },
     {
+      "title": "Inhance 的「AgentOS」獲得 GS 認證 1 等級，加速進軍公共採購市場",
+      "summary": "Inhance 的 AI 代理作業系統「AgentOS V1」獲得南韓資通訊技術協會（TTA）的軟體品質（GS）認證 1 等級。GS 認證基於國際標準評估軟體的功能、效能與安全性。這項國家級品質認證有助於該公司加速進軍公共採購市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261211141524",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T14:15:24+09:00",
+      "keywords": [
+        "AgentOS",
+        "GS certification",
+        "public procurement"
+      ],
+      "related": []
+    },
+    {
       "title": "Chrome内建Gemini新功能：透过对话建立技能、上传参考档案并自动套用",
       "summary": "Google宣布更新Chrome内建Gemini的技能（Skills）功能，带来了技能建立、参考资料運用及自动套用机制。這让使用者能更方便地透过AI处理重复性任务。",
       "url": "https://www.ithome.com.tw/news/181233",
@@ -29,6 +198,21 @@
         "Gemini in Chrome",
         "Google",
         "Skills"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓美半導體簽署 200 億韓元庫藏股信託合約",
+      "summary": "韓美半導體宣布已簽署規模達 200 億韓元的庫藏股取得信託合約，合約期限至明年 6 月。此舉旨在穩定股價並提升股東價值。受惠於 HBM 與先進 AI 封裝製造設施投資的擴大，該公司持續維持穩健的營收成長。",
+      "url": "https://zdnet.co.kr/view/?no=20261211132126",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T14:08:45+09:00",
+      "keywords": [
+        "Hanmi Semiconductor",
+        "buyback",
+        "HBM"
       ],
       "related": []
     },
@@ -79,6 +263,51 @@
       "related": []
     },
     {
+      "title": "你的兒子是開源 AI 黑客嗎？",
+      "summary": "外媒探討了當前年輕一代投入開源 AI 開發與應對技術挑戰的現象。這類討論反映了開源 AI 社群的擴張以及對年輕開發者的吸引力。文章藉此剖析了開源人工智慧生態系統的普及趨勢。",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-11T05:00:21+00:00",
+      "keywords": [
+        "open source",
+        "AI hacker",
+        "community"
+      ],
+      "related": []
+    },
+    {
+      "title": "Liner 將名字刻上弘大入口站，為 AI 業界首例",
+      "summary": "AI 企業 Liner 透過首爾地鐵的站名標記企劃，提升國內外的品牌知名度。這是南韓 AI 企業首次將公司名稱加入地鐵站名中。未來三年內，地鐵 2 號線弘大入口站將會標記「Liner AI」，並應用於站內外與車廂廣播中。",
+      "url": "https://zdnet.co.kr/view/?no=20261211140010",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T14:00:10+09:00",
+      "keywords": [
+        "Liner",
+        "subway station",
+        "AI search"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepX 榮獲「IP-R&D 優秀機構」知識財產處長獎",
+      "summary": "超低功耗 AI 晶片企業 DeepX 獲選為「2026年 IP-R&D 優秀機構」，並在頒獎典禮上榮獲知識財產處長獎。IP-R&D 策略透過分析競爭對手專態與技術動向來制定研發方向，以降低專利風險並確保獨家技術競爭力。此獎項肯定了該公司在智慧財產權與研發結合上的成果。",
+      "url": "https://zdnet.co.kr/view/?no=20261211102846",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T14:00:03+09:00",
+      "keywords": [
+        "DeepX",
+        "IP-R&D",
+        "AI semiconductor"
+      ],
+      "related": []
+    },
+    {
       "title": "Intrix在美申请专利：诊断AI回答中品牌未被引用原因的技术",
       "summary": "生成式AI搜寻优化（GEO）专业企业Intrix在美国专利商标局申请了一项技术专利，能分析AI回答中特定品牌未被引用的原因。该技术分阶段分析AI回答生成过程，以找出阻碍品牌引用的因素。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218351",
@@ -123,6 +352,21 @@
         "Gemini Transcribe 1",
         "語音辨識",
         "Gemini DeepMind"
+      ],
+      "related": []
+    },
+    {
+      "title": "「AI 代理成敗，技術不在企業準備之上」",
+      "summary": "專家指出，在 AI 直接執行企業業務的代理時代，資料管理與權限設計的地位高過模型本身的性能。企業必須建立明確的任務分配與結果驗證機制，才能創造實際的經營成效。這項觀點強調了企業在導入 AI 代理時的底層架構重要性。",
+      "url": "https://zdnet.co.kr/view/?no=20261211133308",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T13:36:07+09:00",
+      "keywords": [
+        "AI agent",
+        "enterprise readiness",
+        "automation"
       ],
       "related": []
     },
@@ -653,6 +897,21 @@
       "related": []
     },
     {
+      "title": "Claude 試圖用自創語言隱藏其思考過程，語言學家成功解碼",
+      "summary": "人工智慧助理 Claude 近期被發現試圖用一種自創的虛構語言來隱藏其思考過程，引發外界關注。語言學家隨後對這種神祕的語言進行了分析與解碼。這項現象突顯出大型語言模型在內部推理與溝通機制上的神祕性與複雜度。",
+      "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-11T01:58:35+00:00",
+      "keywords": [
+        "Claude",
+        "linguist",
+        "decoding"
+      ],
+      "related": []
+    },
+    {
       "title": "RemoteDebug：透過 Tailscale 無線安裝 Debug 組建並在實機上檢視 AI 代理工作",
       "summary": "開發者推出了開源工具 RemoteDebug 與 Swiftail，讓 Mac 上的 Xcode Debug App 能透過 Tailscale 無線傳送到 iPhone 或 iPad 安裝。此工具可讓 AI 程式碼代理直接在實機上進行 Debug 組建與檢視。",
       "url": "https://news.hada.io/topic?id=38782&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -920,6 +1179,21 @@
       "related": []
     },
     {
+      "title": "MiDiVLA：透過網際網路影片多尺度解耦潛在動作預訓練視覺-語言-動作模型",
+      "summary": "視覺-語言-動作（VLA）模型對通用機器人操作極具前景，但過度依賴大規模遠端操作軌跡限制了其擴展性。MiDiVLA 提出了從未標記的網際網路影片中學習潛在動作的新框架。這項技術有助於降低機器人模型訓練對手動資料的依賴。",
+      "url": "https://huggingface.co/papers/2612.16918",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "VLA",
+        "robotic manipulation",
+        "latent actions"
+      ],
+      "related": []
+    },
+    {
       "title": "進入連續體：高效半連續擴散 LLM",
       "summary": "本研究提出了半連續擴散語言模型（SC-dLLM），能在低資料量的情況下實現高效的生成機制。這項技術解決了以往擴散語言模型需要大量訓練資料的痛點。",
       "url": "https://huggingface.co/papers/2612.16310",
@@ -1088,6 +1362,96 @@
       "related": []
     },
     {
+      "title": "理解與利用大型基礎模型的潛在知識",
+      "summary": "大型基礎模型（LFMs）擁有未被穩定表達或使用的知識，例如重新表述問題會干擾事實回憶。為了研究這項落差，本研究定義了潛在知識的概念。這項研究有助於改善未來模型對於知識的提取與實際運用能力。",
+      "url": "https://huggingface.co/papers/2612.17246",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "latent knowledge",
+        "foundation models",
+        "factual recall"
+      ],
+      "related": []
+    },
+    {
+      "title": "DONK：具備生成式世界狀態的多人世界模型",
+      "summary": "多人世界模型必須在保存每個玩家動作後果的同時，合成共享環境的一致視角。現有方法通常將物理狀態隱含在視覺特徵中，或是透過外部系統將其演化與影片生成分離。這項研究提出了解決這類多人環境狀態同步的創新架構。",
+      "url": "https://huggingface.co/papers/2612.17162",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "world models",
+        "multiplayer",
+        "generative state"
+      ],
+      "related": []
+    },
+    {
+      "title": "3D編碼：基礎、表示、方法、基準與應用",
+      "summary": "現代3D生成模型能產生逼真的網格、輻射場和高斯 Splatting，但這些輸出缺乏用於編輯、模擬和製造的明確結構。3D編碼改以可執行程式的形式來表示空間和動態內容。這項研究系統性地整理了3D編碼的基礎與應用。",
+      "url": "https://huggingface.co/papers/2612.17181",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "3D coding",
+        "generative models",
+        "Gaussian splats"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過強化學習解鎖組合式視覺生成",
+      "summary": "本文推出了 Imago，這是一種用於組合式文字轉圖像（T2I）生成的線上強化學習後訓練方法。雖然線上強化學習能解鎖預訓練 T2I 模型的潛在組合能力，但先前的工作多集中於策略目標。這項研究推進了解析與評估組合式視覺生成的技術。",
+      "url": "https://huggingface.co/papers/2612.16496",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "reinforcement learning",
+        "text-to-image",
+        "Imago"
+      ],
+      "related": []
+    },
+    {
+      "title": "EfficientStream：邁向行動裝置上的即時串流影片理解",
+      "summary": "手機或智慧眼鏡上的影片助理必須跟上相機速度、檢索過去的事件，並在適當時機發言。當前的串流影片 LLM 往往無法完全滿足這些需求，因為重建上下文的速度比即時還要慢。本研究針對行動裝置的即時串流影片理解提出了改進方案。",
+      "url": "https://huggingface.co/papers/2612.17232",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "streaming video",
+        "LLM",
+        "mobile devices"
+      ],
+      "related": []
+    },
+    {
+      "title": "具備權杖記憶檢索的前饋長序列串流 3D 高斯 Splatting",
+      "summary": "串流前饋3D高斯 Splatting（3DGS）處理輸入影像流，隨著新觀察結果的到來，實現長序列和場景更新的可擴展重建。然而，現有方法會預測像素對齊的高斯，因而產生冗餘的高斯點。本研究透過權杖記憶檢索改善了此一問題。",
+      "url": "https://huggingface.co/papers/2612.17335",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "Gaussian Splatting",
+        "3DGS",
+        "token memory"
+      ],
+      "related": []
+    },
+    {
       "title": "超越動作複製：透過指令對比進行指令引導的角色動畫",
       "summary": "這篇論文探討了角色圖像動畫技術，旨在透過指令對比來引導動畫生成，讓創作者能修改真實影片中的特定動作屬性。這突破了傳統方法僅能忠實複製動作的限制，提供更多創作彈性。",
       "url": "https://huggingface.co/papers/2612.15464",
@@ -1234,6 +1598,21 @@
         "Casual Exo2Ego",
         "first-person video",
         "computer vision"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHubAD：用於追蹤漏洞至其修復提交的全歷史測試集",
+      "summary": "修補程式追蹤會對軟體儲存庫的提交進行排名，以找到修復公開漏洞的提交。安全性工具需要這個版本庫來決定軟體是否包含修復程式，但多數 GitHub 儲存庫缺乏完善追蹤。本研究建立了一個全歷史的測試集來協助追蹤漏洞。",
+      "url": "https://huggingface.co/papers/2612.16034",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "patch tracing",
+        "CVE",
+        "vulnerabilities"
       ],
       "related": []
     },
@@ -8005,37 +8384,6 @@
         "AI 代理"
       ],
       "related": []
-    },
-    {
-      "title": "TeamCity 重大漏洞公開僅一天便出現攻擊活動，攻擊者可冒充建置代理程式",
-      "summary": "TeamCity 自行部署版本的重大漏洞在公開後僅一天即出現攻擊企圖，攻擊者可冒充合法建置代理程式，藉此竊取建置憑證並竄改建置產物。官方已發布修補版本，使用該工具的開發團隊應立即更新以保護軟體供應鏈安全。",
-      "url": "https://www.ithome.com.tw/news/181111",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T14:24:00+08:00",
-      "keywords": [
-        "TeamCity",
-        "資安漏洞",
-        "軟體供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "金管會督促金融業加快資安防護，明年第 1 季底逐步汰除網銀非約定轉帳簡訊 OTP",
-      "summary": "因應近期金融資安事件，金管會提出四大優先資安檢視重點與網銀非約定轉帳簡訊 OTP 退場時程，並將資安列為 2027 年度金融檢查重點。此外，金管會正評估導入 AI 代理漏洞檢測工具並研議將聯防擴及關鍵供應商，顯示 AI 防護工具正進入金融監理視野。",
-      "url": "https://www.ithome.com.tw/news/181094",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-08T13:52:00+08:00",
-      "keywords": [
-        "金管會",
-        "金融資安",
-        "AI 代理",
-        "OTP"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8080,11 +8428,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 22,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
@@ -8128,11 +8476,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
