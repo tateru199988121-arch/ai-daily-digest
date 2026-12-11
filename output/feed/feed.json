@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-11T12:30:43.418486+08:00",
+  "updated_at": "2026-12-11T13:01:26.728806+08:00",
   "entries": [
+    {
+      "title": "挑戰 Meta，Google 與三星合作的新智慧眼鏡正式開賣",
+      "summary": "Google 與三星合作開發、內建 Gemini 的全新智慧眼鏡已正式上市發售。該產品並與 Gentle Monster 和 Warby Parker 兩大眼鏡品牌合作推出多種款式。",
+      "url": "https://www.ithome.com.tw/news/181230",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-11T12:50:00+08:00",
+      "keywords": [
+        "Google",
+        "Samsung",
+        "Gemini",
+        "智慧眼鏡"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 公布支援 93 種語言的語音辨識 AI「Gemini Transcribe 1」",
+      "summary": "Google 發表了支援高達 93 種語言的兩款語音辨識 AI 模型，強化企業用音訊 AI 的效能。其中包含一次可轉換長達 8 小時錄音的 Gemini Transcribe 1 以及專為即時處理設計的 Live 版本。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218344",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-11T13:41:02+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Transcribe 1",
+        "語音辨識",
+        "Gemini DeepMind"
+      ],
+      "related": []
+    },
     {
       "title": "延世大與哈佛大開發支援癌症治療策略的 AI，肝癌治療預測準確度達 79.5%",
       "summary": "研究團隊開發了名為「CoMMa」的多重 AI 代理模型，能讓多個 AI 代理分工分析患者醫療資訊以支援癌症治療方針決策。在肝癌治療策略預測實驗中，其準確度從傳統單一模型的 69.0% 提升至 79.5%。",
@@ -45,6 +77,22 @@
         "Universal Brain Model",
         "neuroscience",
         "foundation model"
+      ],
+      "related": []
+    },
+    {
+      "title": "STEPI 榮獲技術經營經濟學會「大韓民國技術創新 AX 大賞」",
+      "summary": "科學技術政策研究院 (STEPI) 因應 AI 擴散帶來的產業轉型，設計產業技術創新政策並提供診斷與對策而獲獎。該獎項於 2026 技術經營經濟學會東界學術大會期間頒發。",
+      "url": "https://zdnet.co.kr/view/?no=20261211132057",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-11T13:20:57+09:00",
+      "keywords": [
+        "STEPI",
+        "AX",
+        "技術創新",
+        "AI"
       ],
       "related": []
     },
@@ -912,6 +960,22 @@
         "JoyAI-Retail-VL",
         "multimodal models",
         "e-commerce"
+      ],
+      "related": []
+    },
+    {
+      "title": "CAFE：透過停滯感知早停機制進行成本效益的 SAE 特徵代理式解釋",
+      "summary": "Sparse Autoencoders (SAEs) 雖然提升了大型語言模型的解釋性，但解釋這些特徵仍然是一大挑戰。本研究提出 CAFE 方法，利用代理式解釋器透過迭代假設來解決此問題。",
+      "url": "https://huggingface.co/papers/2612.17119",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-11T00:00:00+00:00",
+      "keywords": [
+        "SAE",
+        "LLMs",
+        "CAFE",
+        "Agentic Explainer"
       ],
       "related": []
     },
@@ -7819,22 +7883,6 @@
         "OTP"
       ],
       "related": []
-    },
-    {
-      "title": "Millennium 擴大採用 OpenAI 模型與工程技術支援",
-      "summary": "投資公司 Millennium 簽署多年期協議，擴大內部對 ChatGPT 與 Codex 的使用權限。OpenAI 工程師也將持續與該公司團隊合作，反映大型金融機構正加深對企業級 AI 工具與客製化支援的投入。",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:openai",
-      "published_at": "2026-12-08T05:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Millennium",
-        "ChatGPT",
-        "Codex"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7875,7 +7923,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hn": {
@@ -7883,7 +7931,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "nvidia_dev": {
@@ -7927,7 +7975,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
