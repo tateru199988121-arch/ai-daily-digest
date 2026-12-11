@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T06:01:28.057492+08:00",
+  "updated_at": "2026-12-12T06:31:22.335301+08:00",
   "entries": [
+    {
+      "title": "Anthropic研究預測：2028年底AI可能在多數認知任務超越人類專家",
+      "summary": "Anthropic研究人員指出，若無額外調節措施，AI在2028年底前有超過五成機率在多數認知任務中超越人類最高專家。這項基於經濟學研究的報告警告，AI的自我改善與發展速度可能比預期更快。庫存與發展時程正受到高度關注。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218338",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T07:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "超智能",
+        "Recursive Self-Improvement"
+      ],
+      "related": []
+    },
     {
       "title": "SpaceX 正在其資料中心周圍建造 64 英尺高的牆，這能停止投訴嗎？",
       "summary": "SpaceX 的 Colossus 資料中心因噪音問題遭到訴訟指控。建造隔音牆或許能解決周邊居民的投訴問題。",
@@ -9563,21 +9578,6 @@
         "AI 監管"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：obra/superpowers",
-      "summary": "obra/superpowers 是一個在 GitHub 獲得超過 33 萬顆星的 Shell 專案，定位為實用的 agentic skills 框架與軟體開發方法論。其極高人氣反映開發者社群對系統化提升 AI Agent 開發工作流的高度需求。",
-      "url": "https://github.com/obra/superpowers",
-      "category": "開發工具",
-      "score": 6,
-      "source": "github_ai",
-      "published_at": "2026-12-08T22:02:13+00:00",
-      "keywords": [
-        "GitHub",
-        "obra/superpowers",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9642,7 +9642,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "pytorch": {
