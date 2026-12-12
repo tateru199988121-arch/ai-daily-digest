@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T04:01:22.503590+08:00",
+  "updated_at": "2026-12-13T04:31:00.309529+08:00",
   "entries": [
     {
       "title": "展示 GPT-6 與 GPT-6.3 在 3D 重建任務上的差距",
@@ -14,6 +14,21 @@
         "GPT-6.3",
         "Blender",
         "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 的 abc 猜想證明",
+      "summary": "OpenAI 發表了關於數學中著名難題「abc 猜想」的證明相關 PDF 文件。這展現了 AI 在高階數學理論研究與證明上的潛力與進展。",
+      "url": "https://news.hada.io/topic?id=38865&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T04:34:37+09:00",
+      "keywords": [
+        "OpenAI",
+        "abc 猜想",
+        "數學證明"
       ],
       "related": []
     },
@@ -45,6 +60,21 @@
         "AI agents",
         "AWS",
         "cyberattacks"
+      ],
+      "related": []
+    },
+    {
+      "title": "美超微整合 SuperCloud Software Suite 與 AI 營運，保證 GPU 及 AI 基礎設施稼動率達 99.9%",
+      "summary": "美超微結合專門專家與 AI 預測分析，將支援服務從事後應對轉為預先管理。這項整合服務旨在為企業與資料中心提供單一控制環境，確保大規模 AI 基礎設施的高稼動率。",
+      "url": "https://zdnet.co.kr/view/?no=20261213041014",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T04:10:14+09:00",
+      "keywords": [
+        "Supermicro",
+        "SuperCloud",
+        "AI 基礎設施"
       ],
       "related": []
     },
@@ -152,6 +182,21 @@
         "rsLoRA",
         "GGUF",
         "PEFT"
+      ],
+      "related": []
+    },
+    {
+      "title": "亞馬遜預計進軍行動AI裝置市場，未來將推出多款新形態裝置",
+      "summary": "亞馬遜高層透露將在未來幾年進軍行動AI裝置市場，並計畫推出多款全新形態的硬體裝置。此舉顯示亞馬遜正積極拓展其AI硬體版圖，未來動向備受市場關注。",
+      "url": "https://zdnet.co.kr/view/?no=20261212073632",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T00:10:01+09:00",
+      "keywords": [
+        "亞馬遜",
+        "AI 裝置",
+        "行動裝置"
       ],
       "related": []
     },
@@ -8489,22 +8534,6 @@
         "Hawley",
         "資料中心",
         "法案"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 領域的傑文斯悖論可能正在失去動能",
-      "summary": "Citadel Securities 與企業支出平台 Ramp 的最新研究指出，過去用來支撐 AI 基礎設施投資熱潮的「傑文斯悖論」（Jevons paradox）開始出現裂痕。若算力成本下降不再同比例帶動需求暴增，可能會影響市場對 AI 基建支出的長期預期。",
-      "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T20:04:30+00:00",
-      "keywords": [
-        "Citadel Securities",
-        "Ramp",
-        "Jevons paradox",
-        "AI 基礎設施"
       ],
       "related": []
     }
