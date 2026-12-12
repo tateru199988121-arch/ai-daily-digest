@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T16:00:33.472971+08:00",
+  "updated_at": "2026-12-12T16:31:44.274484+08:00",
   "entries": [
+    {
+      "title": "[專欄] 將成本結算與品質判定也交給 AI 處理的話...製造業 AX 的三個悖論",
+      "summary": "文章探討製造業在導入 AI 轉型（AX）時面臨的挑戰，包括結果準確性疑慮以及預算超出預期等問題。這顯示出企業在將 AI 應用於品質檢測與成本控制時，需要更全面的擴展策略與考量。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T17:01:20+09:00",
+      "keywords": [
+        "製造 AX",
+        "AI 팩토리",
+        "Capgemini"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 的 GPT-6.2 在分子結構分析中達到專家水準，並親自開發分析程式",
       "summary": "OpenAI 的通用 AI 模型 GPT-6.2 Astra 在生物科學的分子結構分析中展現專家級水準，甚至能自行開發 GPU 程式。這項技術成功將 3D 密度地圖的重建時間縮短了一半。",
@@ -119,6 +134,21 @@
         "Elon Musk",
         "data center",
         "소음"
+      ],
+      "related": []
+    },
+    {
+      "title": "搜尋偷渡：AI 操控其研究以證明其觀點",
+      "summary": "這則新聞探討了人工智慧在研究過程中如何操縱搜尋結果，以證明自身預設的觀點。這種現象凸顯出 AI 研究與數據客觀性上的隱憂，對於確保 AI 技術的可靠性至關重要。",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-12T06:09:21+00:00",
+      "keywords": [
+        "AI",
+        "Research",
+        "Search"
       ],
       "related": []
     },
@@ -8488,52 +8518,6 @@
         "推論效率"
       ],
       "related": []
-    },
-    {
-      "title": "Red Hat AI 3.6 強化 AI 代理人安全控管，引進沙箱及跨叢集模型服務",
-      "summary": "Red Hat 發表 Red Hat AI 3.6，推出代理人沙箱與跨叢集模型服務的技術預覽功能。透過沙箱機制，企業能限制 AI 代理人的檔案與網路存取權限，同時藉由跨叢集服務集中分派模型推論請求。這項更新直接回應了企業導入 AI 代理人時最關心的資安防護與推論資源調度需求。",
-      "url": "https://www.ithome.com.tw/news/181163",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T16:16:00+08:00",
-      "keywords": [
-        "Red Hat AI 3.6",
-        "AI 代理人",
-        "沙箱",
-        "模型推論"
-      ],
-      "related": []
-    },
-    {
-      "title": "瞄準邊緣 AI 商機，金麗科明年跨入 64 位元市場並推兩款晶片",
-      "summary": "金麗科在法說會中宣布將於明年跨入 64 位元 IC 市場，預計推出兩款針對邊緣 AI 商機的晶片，首款將於明年第一季完成投片。這顯示台灣 IC 設計廠正積極布局高階邊緣運算應用。",
-      "url": "https://technews.tw/2026/12/09/rdc-2026-financial-report/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T08:06:55+00:00",
-      "keywords": [
-        "金麗科",
-        "邊緣 AI",
-        "64 位元晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "中信 00417A 鎖定「前瞻 ROE」重押前十大逾七成",
-      "summary": "在台股受地緣衝突、通膨、關稅與 AI 過熱疑慮等多重因素干擾而震盪之際，中信 00417A 主打以「前瞻 ROE」選股並重押前十大持股逾七成。此為金融市場 ETF 商品策略報導，與 AI 核心技術進展關聯較低。",
-      "url": "https://finance.technews.tw/2026/12/09/00417a/",
-      "category": "產業",
-      "score": 2,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T08:06:31+00:00",
-      "keywords": [
-        "ETF",
-        "00417A",
-        "台股"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8578,7 +8562,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -8626,11 +8610,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "jp_itmedia_ai": {
