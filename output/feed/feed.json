@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-12T09:01:31.144185+08:00",
+  "updated_at": "2026-12-12T09:31:30.523577+08:00",
   "entries": [
+    {
+      "title": "OpenAI 在中國本土設立首家子公司，支援 AI 設備供應鏈",
+      "summary": "為了支援消費者用 AI 裝置的供應鏈運作，OpenAI 在中國上海自由貿易區註冊成立了首家子公司「아오롄 상하이 공급망 관리 유한회사」。儘管在中國無法直接使用 ChatGPT 服務，但此舉旨在強化當地的硬體生產後勤支援。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218364",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T10:05:55+09:00",
+      "keywords": [
+        "OpenAI",
+        "供應鏈",
+        "中國子公司"
+      ],
+      "related": []
+    },
+    {
+      "title": "內面地圖繪製 46 Inner Mapping：尋找自我的地圖",
+      "summary": "在年末之際，文章探討了與其盲目設定更多待辦目標，不如思考自己真正喜歡什麼、想過怎樣的生活。這是一篇引導讀者進行自我內省與心靈探索的散文。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218343",
+      "category": "應用",
+      "score": 3,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T10:00:00+09:00",
+      "keywords": [
+        "Inner Mapping",
+        "心靈",
+        "自我探索"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 卡通：資深 IT 男 Bob - 畫畫實在太難了",
+      "summary": "這是一篇由 Dr. Alf 創作的 AI 主題趣味卡通，描繪資深 IT 人員 Bob 在繪畫創作上面臨的困難。透過輕鬆的漫畫形式呈現科技工作者的日常。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218340",
+      "category": "應用",
+      "score": 2,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T10:00:00+09:00",
+      "keywords": [
+        "AI카툰",
+        "Bob",
+        "IT"
+      ],
+      "related": []
+    },
+    {
+      "title": "openai 推出「GPT-6.3 아스트라」，在編碼與專業工作評測中奪冠",
+      "summary": "OpenAI 發表了能夠在單次指令下自主解決問題一整天的全新 AI 模型「GPT-6.3 아스트라」。該模型強化了軟硬體設計能力，並新增能同時分析影片中聲音與動作的功能。",
+      "url": "https://zdnet.co.kr/view/?no=20261212095645",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T09:56:53+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 아스트라",
+        "Codex"
+      ],
+      "related": []
+    },
     {
       "title": "美國討論對先進 AI 實施「軟國有化」與政府審查",
       "summary": "美國國家安全管理官員與主要 AI 企業正私下討論，由政府直接控制最先進 AI 的研究與部署，而不僅依賴企業自主安全檢查。這項宛如現代曼哈頓計畫的構想，顯示出政府對尖端 AI 管控機制的深入評估。",
@@ -14,6 +74,21 @@
         "AI 國有化",
         "國家安全",
         "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 產出的設計若只是挑選，算是我發明的嗎？",
+      "summary": "本文探討了當使用者僅挑選 AI 產出的設計時，是否能被認定為發明人的法律議題。目前美國、南韓及歐洲等地的專利局皆維持「發明人僅限人類」的立場，AI 本身無法成為專利發明人。",
+      "url": "https://zdnet.co.kr/view/?no=20261211100438",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T09:33:49+09:00",
+      "keywords": [
+        "AI",
+        "發明人",
+        "專利"
       ],
       "related": []
     },
@@ -91,6 +166,21 @@
         "國家職務能力標準",
         "NCS",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "HP 勾勒 AI 工作環境：PC 會寫會議記錄、讀白板",
+      "summary": "HP 在美國舉辦的「앰플리파이 2026」年會上展示了搭載 Intel 次世代處理器的 AI PC 及多款新硬體與軟體。其中包含能自動記錄會議內容的 AI 功能，旨在提升企業工作環境的生產力與便利性。",
+      "url": "https://zdnet.co.kr/view/?no=20261211210149",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T09:05:52+09:00",
+      "keywords": [
+        "HP",
+        "AI PC",
+        "앰플리파이 2026"
       ],
       "related": []
     },
@@ -441,6 +531,21 @@
         "LLM",
         "Backpropagation",
         "Fine-Tune"
+      ],
+      "related": []
+    },
+    {
+      "title": "我向我的 agent 要一個 Kubernetes 叢集，它幫我建了 Buubernetes",
+      "summary": "開發者透過 AI agent 請求建立 Kubernetes 叢集，結果 agent 自行打造了一個名為 Buubernetes 的系統。這展示了 AI agent 在軟體工程領域中展現出高度的自主性與創造力。",
+      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
+      "category": "應用",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-11T17:03:34+00:00",
+      "keywords": [
+        "agent",
+        "Kubernetes",
+        "Buubernetes"
       ],
       "related": []
     },
@@ -8824,36 +8929,6 @@
         "AI 監管"
       ],
       "related": []
-    },
-    {
-      "title": "美國國安局稱與 AI 業者合作，防範外國間諜",
-      "summary": "美國國家安全局（NSA）表示正與多家 AI 公司合作，協助防範積極鎖定這些企業技術與人員的外國間諜活動。這凸顯前沿 AI 技術已被視為國家安全層級的戰略資產。",
-      "url": "https://infosecu.technews.tw/2026/12/09/nsa-partnering-ai-companies-prevent-foreign-spies/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T01:20:27+00:00",
-      "keywords": [
-        "NSA",
-        "AI 安全",
-        "國家安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星豪擲 145 億美元收購 Modexus，拚資料中心冷卻市場",
-      "summary": "Samsung Electronics 宣布將以約 145 億美元現金收購美國冷卻系統製造商 Modexus，全力搶攻資料中心冷卻市場。隨著 AI 算力密度飆升，散熱與冷卻已成為資料中心基礎設施的關鍵戰場。",
-      "url": "https://finance.technews.tw/2026/12/09/samsung-electronics-to-acquire-modexus-solutions/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T01:10:08+00:00",
-      "keywords": [
-        "Samsung",
-        "Modexus",
-        "資料中心冷卻"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8898,7 +8973,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -8946,7 +9021,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 31,
       "error": null
     },
     "inside_tw": {
