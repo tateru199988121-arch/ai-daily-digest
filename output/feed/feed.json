@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T01:31:18.819153+08:00",
+  "updated_at": "2026-12-13T02:00:44.403284+08:00",
   "entries": [
+    {
+      "title": "前 OpenAI 與 Anthropic 安全專家轉向國會遊說，呼籲約束前雇主",
+      "summary": "前 OpenAI 和 Anthropic 的安全員工正推動立法以放慢前沿 AI 開發步伐。他們擔憂實驗室內部的競爭壓力已破壞了確保 AI 安全的努力。此舉凸顯產業界對安全監管的急迫訴求。",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-12T18:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI safety",
+        "legislation"
+      ],
+      "related": []
+    },
     {
       "title": "據報 OpenAI 營收成長明顯放緩",
       "summary": "根據報導，OpenAI 在 11 月份未能達成大部分的營收目標。這顯示出該公司在快速成長的過程中，可能面臨營收動能放緩的挑戰。",
@@ -8506,101 +8522,6 @@
         "Runtime Diagnostics"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 與 Moonshot 合作強化 ChatGPT 防護，提前介入暴力相關風險",
-      "summary": "OpenAI 宣布與 Moonshot 合作，在 ChatGPT 中導入更早期的安全介入機制，包括對話內警告與暫時停權措施，以預防暴力相關傷害。這顯示 AI 平台正加強高風險對話的主動防護，回應外界對生成式 AI 安全性的高度關注。",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:openai",
-      "published_at": "2026-12-09T18:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Moonshot",
-        "ChatGPT",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 AgentCore payments 在你的 agent 中啟用安全的 agentic 支付",
-      "summary": "Amazon Bedrock AgentCore payments 為購物 agent 帶來 agentic checkout 功能。透過單一 API 整合 Stripe、PayPal 和 Amazon Pay，並提供託管式買家審核、簽署授權與內建可觀測性，讓 agent 可以在同一個對話中完成購買。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-09T17:59:42+00:00",
-      "keywords": [
-        "AgentCore payments",
-        "Amazon Bedrock",
-        "Stripe",
-        "PayPal"
-      ],
-      "related": []
-    },
-    {
-      "title": "AgentCore payments 現在支援 agentic commerce，整合 Stripe、PayPal 與 Amazon Pay",
-      "summary": "Amazon Bedrock AgentCore 的 AgentCore payments 功能現在支援 agentic commerce。商家可以打造在聊天視窗內完成交易的購物 agent，首發支援 Stripe、PayPal 和 Amazon Pay，同時由買家核准每筆扣款。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-09T17:59:36+00:00",
-      "keywords": [
-        "AgentCore payments",
-        "agentic commerce",
-        "Stripe",
-        "Amazon Bedrock"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 Google 推出 AI agent「minis」之際，Meta 的 Muse 登陸 Messenger",
-      "summary": "正值 Google 推出其 AI agent「minis」，Meta 旗下的 Muse 也已正式在 Messenger 應用程式與 Facebook 上的 Messenger 推出。這代表科技巨頭正加速將 AI agent 與相關服務直接導入日常通訊平台，爭奪消費者的日常互動場景。",
-      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T17:50:19+00:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "Messenger",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 再度成為美國 Apple 免費 iPhone 應用程式下載冠軍",
-      "summary": "ChatGPT 再次登上美國 Apple 免費 iPhone 應用程式下載量第一名，其後依序為 Google Gemini、TikTok、WhatsApp 與 Google 等應用。這顯示生成式 AI 應用在美國行動裝置市場已成為主流，其中 ChatGPT 與 Google Gemini 的競爭尤為突出。",
-      "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T17:47:47+00:00",
-      "keywords": [
-        "ChatGPT",
-        "Google Gemini",
-        "Apple",
-        "iPhone"
-      ],
-      "related": []
-    },
-    {
-      "title": "後量子密碼學的轉型迫在眉睫，卻令人困惑",
-      "summary": "網際網路的安全性大多建立在特定數學問題難以求解的假設上，但隨著 NSA 發布指引呼籲立即加速轉向後量子密碼學，加上全球科技巨頭的相關表態，這場轉型顯得既急迫又令人無所適從。這反映出基礎資安架構升級在實務推動上仍面臨高度複雜性與不確定性。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-09T12:34:17-05:00",
-      "keywords": [
-        "post-quantum cryptography",
-        "NSA",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8633,7 +8554,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
