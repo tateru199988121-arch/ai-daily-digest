@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:31:26.510419+08:00",
+  "updated_at": "2026-12-12T12:00:55.230218+08:00",
   "entries": [
     {
       "title": "免費工具「tsuzuri」讓AI編碼代理以一句一句方式撰寫與審查日文文章",
@@ -8633,100 +8633,6 @@
         "推理模型"
       ],
       "related": []
-    },
-    {
-      "title": "AI 五小時揪出遠方天體，多倫多大學博士生靠 Claude 發現矮行星候選者",
-      "summary": "多倫多大學博士生 Nolan Koblischke 利用 Anthropic 的 Claude 搜尋公開望遠鏡影像，僅花五小時便找出新的矮行星候選者。這項案例展示了大型語言與多模態模型在協助天文學等基礎科學研究上的驚人效率。",
-      "url": "https://technews.tw/2026/12/09/anthropics-latest-discovery-is-out-of-this-world/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T04:00:19+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "天文學",
-        "矮行星"
-      ],
-      "related": []
-    },
-    {
-      "title": "新思科技財報優於預期，受惠 AI ASIC 需求帶動訂單創高",
-      "summary": "美國 EDA 軟體大廠 Synopsys 公布亮眼財報，受惠於客製化 AI 晶片（ASIC）設計需求強勁，訂單創下新高。這顯示除了通用 GPU 外，各科技巨頭自研 AI ASIC 的趨勢正持續帶動上游晶片設計工具成長。",
-      "url": "https://finance.technews.tw/2026/12/09/synopsys-posts-financial-results-for-fourth-quarter-and-fiscal-year-2026/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T03:55:04+00:00",
-      "keywords": [
-        "Synopsys",
-        "EDA",
-        "AI ASIC"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 更新使用政策，明文禁止利用 Claude 破解主流密碼技術",
-      "summary": "Anthropic 宣布更新 Claude 使用政策並擴大資安防護機制，明文禁止用戶利用 Claude 研發或改進破解主流密碼技術的方法。此次限制範圍同時涵蓋現行密碼演算法以及後量子密碼演算法。這顯示 AI 模型供應商正進一步強化針對高風險資安濫用的合規與安全邊界。",
-      "url": "https://www.ithome.com.tw/news/181148",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T11:53:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "使用政策",
-        "後量子密碼"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini 4 Carbon 與 Gemini 3.8 Flash 分別於 12 月及 2027 年 1 月恢復 API 原價",
-      "summary": "Google 旗下 Gemini 4 Carbon 與 Gemini 3.8 Flash 的 API 半價優惠將陸續到期，兩款模型分別於今年 12 月及 2027 年 1 月恢復原價。對於正在生產環境或開發流程中採用這兩款模型的團隊而言，這將直接影響 API 呼叫成本。開發者需提前評估用量與預算配置，以因應費率調整。",
-      "url": "https://www.ithome.com.tw/news/181147",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T11:43:00+08:00",
-      "keywords": [
-        "Google",
-        "Gemini 4 Carbon",
-        "Gemini 3.8 Flash",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "抵禦 AI 網路攻擊，柯達 2027 年重啟微縮膠片稱可安全保存資料 500 年",
-      "summary": "面對日益先進的 AI 驅動網路攻擊，Kodak 宣布將於 2027 年重啟微縮膠片業務，強調其實體離線儲存特性可安全保存資料長達 500 年。這顯示在 AI 資安威脅加劇下，極端冷儲存與實體備份方案重新獲得關注。",
-      "url": "https://infosecu.technews.tw/2026/12/09/kodak-relaunch-microfilm/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T03:40:34+00:00",
-      "keywords": [
-        "Kodak",
-        "微縮膠片",
-        "AI 網攻",
-        "資料保存"
-      ],
-      "related": []
-    },
-    {
-      "title": "累積矽光子、異質整合量能，立碁轉型三箭齊發拚 2027 年營收百億",
-      "summary": "立碁電子在法說會中指出今年是公司轉型與產品升級的重要階段，正積極累積矽光子與異質整合技術量能，力拚 2027 年營收達百億元。這反映台灣光電與半導體供應鏈廠商正積極切入高速光通訊與先進封裝商機。",
-      "url": "https://technews.tw/2026/12/09/ligitek-2026-q3-financial-report/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T03:35:11+00:00",
-      "keywords": [
-        "立碁",
-        "矽光子",
-        "異質整合"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8767,7 +8673,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hn": {
@@ -8819,7 +8725,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "inside_tw": {
@@ -8827,7 +8733,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_publickey": {
