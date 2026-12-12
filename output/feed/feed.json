@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:30:49.102600+08:00",
+  "updated_at": "2026-12-13T07:01:05.213179+08:00",
   "entries": [
     {
       "title": "TensorFlow 2.22 的新功能與變更事項",
@@ -8376,68 +8376,6 @@
         "AI 助理"
       ],
       "related": []
-    },
-    {
-      "title": "AWS、NVIDIA 齊推 SRAM 分離式推論，CSP 可沿用既有架構彈性擴充",
-      "summary": "AWS 於 2026 年 12 月 1 日發表 Trainium3SR，推動 SRAM 分離式推論技術。這讓雲端服務商（CSP）能夠沿用既有的基礎架構進行彈性擴充。",
-      "url": "https://technews.tw/2026/12/10/aws-nvidia-sram-disaggregated-inference-csp-architecture/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T23:00:40+00:00",
-      "keywords": [
-        "AWS",
-        "NVIDIA",
-        "Trainium3SR",
-        "SRAM"
-      ],
-      "related": []
-    },
-    {
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "summary": "推出了一款專為 macOS 設計的小型外掛程式，內含從 ggml-org/llama.cpp編譯的最新 llama-server macOS 二進位檔。讓 Mac 用戶能更方便地在本機執行相關服務。",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-09T22:58:54+00:00",
-      "keywords": [
-        "datasette-llama-server-mac",
-        "llama-server",
-        "macOS"
-      ],
-      "related": []
-    },
-    {
-      "title": "datasette-llama-server 0.1a0",
-      "summary": "開源社群釋出了 datasette-llama-server 0.1a0 版本。此專案整合了 llama.cpp 的 llama-server 二進位檔，供開發者在 Datasette 中使用。",
-      "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-09T22:49:53+00:00",
-      "keywords": [
-        "datasette-llama-server",
-        "llama.cpp",
-        "Datasette"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 警告投資人 Jensen Huang 醜聞可能帶來的財務後果",
-      "summary": "在延遲的財報文件中，Nvidia 揭露了關於政府調查及白宮在恢復 Jensen Huang 執行長職務中所扮演角色的新細節。公司同時警告投資人相關事件可能帶來的潛在財務影響。",
-      "url": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-09T22:45:59+00:00",
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "財務後果",
-        "財報"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8482,7 +8420,7 @@
       "error": null
     },
     "hn": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "hf_papers": {
@@ -8490,7 +8428,7 @@
       "error": null
     },
     "nvidia_dev": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "ms_research": {
