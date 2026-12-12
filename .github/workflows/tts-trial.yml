@@ -2,6 +2,7 @@ name: TTS trial (artifact only, no publish)
 
 # 只在 fix/tts-model 分支推送此檔案時跑一次：產生一集中文試聽 MP3 並上傳為 artifact。
 # 不部署 gh-pages、不更新 RSS、不 commit、不推播。
+# （第二次試跑：驗證 10 分鐘字數與補寫機制）
 on:
   push:
     branches: ["fix/tts-model"]
