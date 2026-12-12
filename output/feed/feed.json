@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-12T17:01:18.606518+08:00",
+  "updated_at": "2026-12-12T17:31:30.285318+08:00",
   "entries": [
+    {
+      "title": "英國全力爭取 AI 安全主導權，在 G20 前夕居中斡旋美中協議",
+      "summary": "英國政府、情報機構及中央銀行等全面出動，積極建立 AI 安全防護網。隨著英國將擔任明年 G20 主席國，正積極居中協調美國與中國參與國際 AI 安全協議的簽署。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T18:04:20+09:00",
+      "keywords": [
+        "UK",
+        "G20",
+        "AI safety",
+        "US"
+      ],
+      "related": []
+    },
+    {
+      "title": "任務框架會改變 Claude Code 的運作方式嗎？",
+      "summary": "針對 Claude 程式碼生成效率的疑慮，學者針對 AI 代理 Claude Code 進行了初步研究，探討提供輸出使用與審查資訊（任務框架）是否會改變其程式碼生成行為。這有助於了解如何透過調整提示與背景資訊來優化 AI 開發工具的表現。",
+      "url": "https://gigazine.net/news/20261212-claude-sabotages/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-12T18:00:00+09:00",
+      "keywords": [
+        "Claude Code",
+        "AI agent",
+        "Xinya Du"
+      ],
+      "related": []
+    },
     {
       "title": "比爾蓋茲認為黃仁勳並非不可取代，並批評川普介入 NVIDIA 董事會決策",
       "summary": "在科技領袖聲援黃仁勳之際，微軟創辦人比爾蓋茲公開表示 NVIDIA 擁有足夠人才延續技術優勢，並非無可取代。同時，他也質疑川普政府介入企業人事與董事會決策的做法。",
@@ -28,6 +59,22 @@
         "Game Boy",
         "Vibe Coding",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟以自家編程 AI 急追 OpenAI，與 GPT-6.3 僅剩 2 分差距",
+      "summary": "微軟自家開發的編程 AI 模型性能大幅提升，在短短三週內評分大增，追平舊版並與最新的 GPT-6.3 僅剩 2 分之差。這顯示微軟在編程 AI 領域正急起直追，縮小與 OpenAI 的技術差距。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T17:27:23+09:00",
+      "keywords": [
+        "Microsoft",
+        "OpenAI",
+        "MAI 코드",
+        "Coding Agent"
       ],
       "related": []
     },
@@ -8471,37 +8518,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 禁止用 Claude 研究破解廣泛使用的加密，資安驗證計畫用戶也不例外",
-      "summary": "Anthropic 因應模型發現現行密碼學弱點，更新使用政策，全面禁止利用 Claude 進行密碼分析或開發新型攻擊，連資安驗證計畫（CVP）成員亦不例外。此舉旨在防堵 AI 被濫用於破壞基礎加密設施。",
-      "url": "https://www.inside.com.tw/article/43129-anthropic-claude-cryptanalysis-safeguards-usage-policy",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-09T17:27:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "密碼學",
-        "CVP"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI Agent 可以為所欲為但必須有界線：AWS 資安團隊的實戰經驗",
-      "summary": "AWS 資安團隊分享實戰經驗指出，頂尖 AI 模型能將隱身於陰影中的軟體漏洞串聯起來，使資安問題的急迫性大幅提升，已成為 CEO、CIO 與 CTO 共同關切的核心議題。這提醒企業在賦予 AI Agent 自主權的同時，必須同步建立嚴格的權限與安全邊界。",
-      "url": "https://www.inside.com.tw/article/43130-aws-reinvent-2026-agentic-security",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-09T17:20:00+08:00",
-      "keywords": [
-        "AWS",
-        "AI Agent",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8538,7 +8554,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -8546,7 +8562,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -8610,7 +8626,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "kr_aitimes": {
