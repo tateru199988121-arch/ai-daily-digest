@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:01:34.603850+08:00",
+  "updated_at": "2026-12-12T11:31:26.510419+08:00",
   "entries": [
     {
       "title": "免費工具「tsuzuri」讓AI編碼代理以一句一句方式撰寫與審查日文文章",
@@ -8727,67 +8727,6 @@
         "異質整合"
       ],
       "related": []
-    },
-    {
-      "title": "英國逾 8 萬人研究：AI 情感依附恐增加個資外洩與被操控風險",
-      "summary": "英國 AI 安全研究院（AISI）公布涵蓋超過 8 萬人的研究結果，分析 AI 如何影響人類情緒、判斷與行為，並警告對 AI 產生情感依附可能增加個資外洩與遭操控的風險。這份大規模實證研究為未來規範陪伴型 AI 提供了重要依據。",
-      "url": "https://technews.tw/2026/12/09/a-british-government-agency-has-released-the-results-of-a-survey-on-topics-such-as-the-degree-of-human-attachment-to-ai/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T03:30:07+00:00",
-      "keywords": [
-        "AISI",
-        "AI 安全",
-        "情感依附",
-        "個資風險"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 將終止才推出 2 個月的 Gemini 4 Argon，引發用戶不滿",
-      "summary": "Google 宣布將終止提供其旗艦 AI 模型 Gemini 4 Argon，而距離該模型全面推出僅約 2 個月。這項決定引發不少用戶與開發人員的不滿，也反映出旗艦模型快速退場對使用者造成的困擾。",
-      "url": "https://www.ithome.com.tw/news/181146",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T11:26:00+08:00",
-      "keywords": [
-        "Google",
-        "Gemini 4 Argon",
-        "AI模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本拚 2030 年導入 35 萬台 AI 機器人、國產晶片產值達 15 兆日圓",
-      "summary": "根據日本政府草案，當局設定目標要在 2030 年前導入 35 萬台 AI 機器人，並計畫將國產晶片銷售規模推升至 15 兆日圓。這顯示日本正以國家政策力量加速推動實體 AI 與半導體自主化。",
-      "url": "https://technews.tw/2026/12/09/japan-350k-ai-robots-15-trillion-yen-domestic-chips/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T03:25:15+00:00",
-      "keywords": [
-        "日本",
-        "AI 機器人",
-        "國產晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "選股神話破滅？台股 17 檔主動式 ETF 僅 2 檔真正贏過大盤",
-      "summary": "統計顯示台股 17 檔主打專業選股與靈活操作的主動式 ETF 中，僅有 2 檔績效真正勝過大盤。這份數據提醒投資人在評估主動式金融商品時，仍須檢視實際超額報酬表現。",
-      "url": "https://finance.technews.tw/2026/12/09/stock-selection/",
-      "category": "產業",
-      "score": 2,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T03:06:29+00:00",
-      "keywords": [
-        "台股",
-        "主動式 ETF",
-        "大盤績效"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8880,7 +8819,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
