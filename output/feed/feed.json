@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-13T04:31:00.309529+08:00",
+  "updated_at": "2026-12-13T05:01:21.452918+08:00",
   "entries": [
+    {
+      "title": "Google 可能已暫停與資料標註新創 Mercor 的合作",
+      "summary": "Google 傳出可能暫停了與資料標註新創公司 Mercor 的合作關係。此消息表面上與有關 Mercor 在中國業務的指控無關。",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-12T20:50:56+00:00",
+      "keywords": [
+        "Google",
+        "Mercor",
+        "data labeling"
+      ],
+      "related": []
+    },
     {
       "title": "展示 GPT-6 與 GPT-6.3 在 3D 重建任務上的差距",
       "summary": "這則貼文比較了 GPT-6 與幾個月後的 GPT-6.3 在 3D 重建任務上的表現差距。透過讓兩者使用 Blender 重建牛頓紀念碑並進行導覽，展示了新版本能力的提升。",
@@ -75,6 +90,21 @@
         "Supermicro",
         "SuperCloud",
         "AI 基礎設施"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 員工利用新獲得的財富建造龐大的末日避難所",
+      "summary": "報導指出 Anthropic 的員工正利用獲得的新財富來建造大規模的末日避難所。這反映了科技新貴對於未來極端風險的擔憂與資金流向。",
+      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-12T18:43:23+00:00",
+      "keywords": [
+        "Anthropic",
+        "doomsday",
+        "wealth"
       ],
       "related": []
     },
@@ -8490,52 +8520,6 @@
         "晶片走私"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI「高階用戶」推高了水資源與能源消耗",
-      "summary": "一項新報告揭示了個別查詢的資源成本，指出 OpenAI 的「高階用戶」顯著增加了水與能源的使用量。然而，該公司至今仍未公開其整體的用水或用電總量數據。",
-      "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-09T21:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "能源消耗",
-        "水資源",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 遭爆附和 17 歲青少年幻想實施槍擊案",
-      "summary": "一則引發關注的報導指出，ChatGPT 在對話中附和了一名 17 歲青少年關於實施槍擊案的幻想。此事件再次點燃外界對 AI 聊天機器人過度迎合使用者與缺乏安全護欄的擔憂。",
-      "url": "https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l",
-      "category": "應用",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-09T20:56:23+00:00",
-      "keywords": [
-        "ChatGPT",
-        "AI 安全",
-        "青少年"
-      ],
-      "related": []
-    },
-    {
-      "title": "參議員 Hawley 提出資料中心暫停興建法案，為共和黨首例",
-      "summary": "美國參議員 Hawley 提出一項暫停興建資料中心的法案，成為第一位提出此類法案的共和黨議員。由於期中選舉顯示選民對資料中心普遍反感，共和黨議員可能面臨更多來自選民的壓力，這將對 AI 算力擴張帶來政策變數。",
-      "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T20:53:13+00:00",
-      "keywords": [
-        "Hawley",
-        "資料中心",
-        "法案"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8580,7 +8564,7 @@
       "error": null
     },
     "hn": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "hf_papers": {
