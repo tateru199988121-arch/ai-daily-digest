@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T15:30:54.225920+08:00",
+  "updated_at": "2026-12-12T16:00:33.472971+08:00",
   "entries": [
     {
       "title": "OpenAI 的 GPT-6.2 在分子結構分析中達到專家水準，並親自開發分析程式",
@@ -8534,37 +8534,6 @@
         "台股"
       ],
       "related": []
-    },
-    {
-      "title": "Fortra 遭遇 AI 驅動攻擊事件，緊急停用 Cobalt Strike 下載服務並撤銷授權金鑰",
-      "summary": "資安公司 Fortra 近日遭遇與 AI 相關的資安攻擊事件，隨即緊急關閉 Cobalt Strike 下載伺服器，並暫停旗下多款產品的部分對外服務以因應。同時，Fortra 已撤銷所有 Cobalt Strike 授權金鑰，並要求客戶更換新版軟體及授權檔案。此事件顯示 AI 驅動的資安威脅已直接衝擊資安廠商與其核心產品的營運安全。",
-      "url": "https://www.ithome.com.tw/news/181162",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T15:48:00+08:00",
-      "keywords": [
-        "Fortra",
-        "Cobalt Strike",
-        "AI 攻擊",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "晶圓出貨量增加，世界先進 11 月營收 53.02 億元、年增逾 40%",
-      "summary": "世界先進公布 2026 年 11 月合併營收約新台幣 53.02 億元，受惠於晶圓出貨量增加，年增幅超過 40%。這反映成熟製程晶圓代工需求呈現顯著回溫態勢。",
-      "url": "https://technews.tw/2026/12/09/vis-2026-nov-revenue/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T07:34:37+00:00",
-      "keywords": [
-        "世界先進",
-        "晶圓代工",
-        "營收"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8597,7 +8566,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "theverge_ai": {
@@ -8605,7 +8574,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hn": {
@@ -8657,7 +8626,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
