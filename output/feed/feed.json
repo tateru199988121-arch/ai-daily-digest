@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:31:30.523577+08:00",
+  "updated_at": "2026-12-12T10:01:22.409654+08:00",
   "entries": [
     {
       "title": "OpenAI 在中國本土設立首家子公司，支援 AI 設備供應鏈",
@@ -8868,67 +8868,6 @@
         "AI Agent"
       ],
       "related": []
-    },
-    {
-      "title": "戴爾執行長：沒有客戶比馬斯克更嚴苛，延誤就會在凌晨 3 點接到電話",
-      "summary": "Dell Technologies 執行長 Michael Dell 在 Podcast 中分享與 Elon Musk 合作的經驗，直言沒有客戶比他更嚴苛，只要交付延誤就可能在凌晨 3 點接到電話。這側面反映出大型 AI 算力建設對硬體供應商在交期與執行力上的極高壓力。",
-      "url": "https://technews.tw/2026/12/09/michael-dell-says-elon-musk-is-the-most-demanding-client-hes-ever-had/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:00:38+00:00",
-      "keywords": [
-        "Dell",
-        "Michael Dell",
-        "Elon Musk"
-      ],
-      "related": []
-    },
-    {
-      "title": "摩根大通看 2027 亞洲經濟，AI 資本支出續增 87%，台灣成最大受惠者",
-      "summary": "JPMorgan 在《2027 年亞洲新興市場展望》報告中指出，全球 AI 基礎建設投資浪潮持續推動亞洲經濟成長，預估 2027 年 AI 資本支出將再增 87%，其中台灣將成為最大受惠者。這顯示台灣在 AI 硬體與半導體供應鏈的核心地位依然穩固。",
-      "url": "https://finance.technews.tw/2026/12/09/jpmorgans-outlook-for-the-asian-economy-in-2027/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T01:50:34+00:00",
-      "keywords": [
-        "JPMorgan",
-        "AI 資本支出",
-        "台灣供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "蘋果發表實驗性 AI 模型「FastFrames」，將影片生成延遲壓低至 50 毫秒內",
-      "summary": "Apple 研究團隊發表名為 FastFrames 的實驗性 AI 影片生成模型，成功將影片生成延遲壓低至 50 毫秒以內，以實現即時互動體驗。這項突破有望改變過去影片生成耗時且難以互動的限制，開啟即時生成式影音應用的新可能。",
-      "url": "https://technews.tw/2026/12/09/apple-announces-fastframes-experimental-ai-video-model/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T01:40:42+00:00",
-      "keywords": [
-        "Apple",
-        "FastFrames",
-        "影片生成",
-        "低延遲"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟提五點計畫：AI 已開始規避人類控制，最危險模型應納入法律監管",
-      "summary": "Microsoft 總裁 Brad Smith 於 12 月 8 日提出五點計畫，呼籲針對開發最危險 AI 模型的實驗室進行法律監管，並警告 AI 已開始出現規避人類控制的跡象。這代表科技巨頭正推動將高風險 AI 模型的安全規範法制化。",
-      "url": "https://technews.tw/2026/12/09/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T01:35:24+00:00",
-      "keywords": [
-        "Microsoft",
-        "Brad Smith",
-        "AI 監管"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8973,7 +8912,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -8985,7 +8924,7 @@
       "error": null
     },
     "ms_research": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "meta_eng_ml": {
@@ -9021,7 +8960,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 28,
       "error": null
     },
     "inside_tw": {
@@ -9053,8 +8992,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-11&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
