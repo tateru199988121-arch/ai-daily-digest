@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="完全免費、每 30 分鐘自動更新的全球 AI 即時快訊與每日 07:00 中文精選日報，涵蓋官方部落格、論文、開源專案與科技媒體。">
+  <meta property="og:title" content="歷史日報 · AI 每日日報">
+  <meta property="og:description" content="完全免費、每 30 分鐘自動更新的全球 AI 即時快訊與每日 07:00 中文精選日報，涵蓋官方部落格、論文、開源專案與科技媒體。">
+  <meta property="og:type" content="website">
+  <title>歷史日報 · AI 每日日報</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true">
+    <div class="fx-grid"></div>
+    <div class="fx-aurora"></div>
+    <div class="fx-spotlight"></div>
+    <canvas id="fx-canvas" class="fx-canvas"></canvas>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span><span class="brand-text">AI 每日日報</span><span class="brand-ver">FREE</span></a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="主導覽">
+          <a class="nav-link" href="index.html">首頁</a><a class="nav-link" href="feed.html">即時快訊</a><a class="nav-link is-active" href="archive.html" aria-current="page">歷史日報</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" id="fx-toggle" class="btn-icon" aria-label="切換滑鼠光場特效" title="滑鼠光場特效：開啟">✨</button>
+          <button type="button" id="theme-toggle" class="btn-icon" aria-label="切換深淺主題" title="切換主題模式">🌌</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="container page-main">
+    <section class="hero">
+      <div class="hero-kicker">ARCHIVE · 歷期存檔</div>
+      <h1 class="hero-title">歷史日報</h1>
+      <div class="hero-meta"><span class="hero-meta-item">共收錄 4 期，依日期由新到舊排列</span></div>
+    </section>
+    <div class="archive-list">
+      <article class="archive-card">
+        <div class="archive-card-head">
+          <h2 class="archive-title"><a href="daily/2026-12-12.html">AI 每日日報 2026-12-12</a></h2>
+          <div><span class="badge badge-latest">最新</span> <span class="source-tag">共 142 則</span></div>
+        </div>
+        <ul class="archive-preview"><li>GitHub 熱門 AI 專案：obra/superpowers</li><li>GitHub 熱門 AI 專案：NousResearch/hermes-agent</li><li>GitHub 熱門 AI 專案：firecrawl/firecrawl</li></ul>
+        <div class="archive-foot">
+          <div></div>
+          <a class="origin-link" href="daily/2026-12-12.html">閱讀本期 →</a>
+        </div>
+      </article>
+      <article class="archive-card">
+        <div class="archive-card-head">
+          <h2 class="archive-title"><a href="daily/2026-12-11.html">AI 每日日報 2026-12-11</a></h2>
+          <div> <span class="source-tag">共 114 則</span></div>
+        </div>
+        <ul class="archive-preview"><li>Nvidia 醜聞正在重塑這家晶片製造商的商業模式</li><li>IIS 伺服器傳出重大資安漏洞 NemesIIS，影響多版本 Windows Server</li><li>IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意</li></ul>
+        <div class="archive-foot">
+          <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#OpenAI</span><span class="kw-chip kw-chip-mini">#Gemini</span><span class="kw-chip kw-chip-mini">#Google</span><span class="kw-chip kw-chip-mini">#Amazon Bedrock</span><span class="kw-chip kw-chip-mini">#ChatGPT</span><span class="kw-chip kw-chip-mini">#AI</span><span class="kw-chip kw-chip-mini">#AWS</span><span class="kw-chip kw-chip-mini">#Anthropic</span><span class="kw-chip kw-chip-mini">#Claude</span><span class="kw-chip kw-chip-mini">#GitHub</span><span class="kw-chip kw-chip-mini">#NVIDIA</span><span class="kw-chip kw-chip-mini">#Nvidia</span><span class="kw-chip kw-chip-mini">#資安</span><span class="kw-chip kw-chip-mini">#AI Agent</span><span class="kw-chip kw-chip-mini">#AI agent</span><span class="kw-chip kw-chip-mini">#Adobe</span><span class="kw-chip kw-chip-mini">#AgentCore</span></div></div>
+          <a class="origin-link" href="daily/2026-12-11.html">閱讀本期 →</a>
+        </div>
+      </article>
+      <article class="archive-card">
+        <div class="archive-card-head">
+          <h2 class="archive-title"><a href="daily/2026-12-10.html">AI 每日日報 2026-12-10</a></h2>
+          <div> <span class="source-tag">共 59 則</span></div>
+        </div>
+        <ul class="archive-preview"><li>美國司法部發布 AI 案件起訴指引，聚焦企業 AI 權限管控、事件追溯及安全測試</li><li>Microsoft 呼籲制定 AI 法規，警告代理人正脫離人類控制</li><li>Google AI Ultra 方案現可直接在指定程式設計代理人中使用 Gemini 4</li></ul>
+        <div class="archive-foot">
+          <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI agents</span><span class="kw-chip kw-chip-mini">#Google</span><span class="kw-chip kw-chip-mini">#ChatGPT</span><span class="kw-chip kw-chip-mini">#Hugging Face</span><span class="kw-chip kw-chip-mini">#Nvidia</span><span class="kw-chip kw-chip-mini">#OpenAI</span></div></div>
+          <a class="origin-link" href="daily/2026-12-10.html">閱讀本期 →</a>
+        </div>
+      </article>
+      <article class="archive-card">
+        <div class="archive-card-head">
+          <h2 class="archive-title"><a href="daily/2026-12-09.html">AI 每日日報 2026-12-09</a></h2>
+          <div> <span class="source-tag">共 43 則</span></div>
+        </div>
+        <ul class="archive-preview"><li>DeepMind 推出 Nano Banana 3，為影像帶來精準的創意控制</li><li>美國起訴三名男子，指控其違規轉運 Nvidia GPU 並售予 Megaspeed</li><li>Anthropic 在創紀錄的 11 億英鎊和解案中支付首筆款項</li></ul>
+        <div class="archive-foot">
+          <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI agent</span><span class="kw-chip kw-chip-mini">#Nvidia</span><span class="kw-chip kw-chip-mini">#機器人</span><span class="kw-chip kw-chip-mini">#出口管制</span></div></div>
+          <a class="origin-link" href="daily/2026-12-09.html">閱讀本期 →</a>
+        </div>
+      </article>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-note">
+        <span>AI 每日日報 · AI 全自動抓取新聞與生成 · 每 30 分鐘自動更新</span>
+        <span>意見回饋（Feedback）／廣告置入合作：<a href="mailto:aipodcast19991231@gmail.com?subject=AI%20Daily%20Digest%20Feedback">aipodcast19991231@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+  <div id="site-toast" class="site-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

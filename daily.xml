@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI 每日日報 · 每日精選（07:00 出刊）</title>
+    <link>https://aidailycast.com/</link>
+    <atom:link href="https://aidailycast.com/daily.xml" rel="self" type="application/rss+xml" />
+    <description>每天台灣時間 07:00 出刊的 AI 每日精選日報，適合 RSS 閱讀器與自動 Email 電子報訂閱。</description>
+    <language>zh-Hant</language>
+    <lastBuildDate>Fri, 11 Dec 2026 23:01:53 +0000</lastBuildDate>
+    <ttl>30</ttl>
+    <item>
+      <title>AI 每日日報 2026-12-12（共 142 則精選）</title>
+      <link>https://aidailycast.com/daily/2026-12-12.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/daily/2026-12-12.html</guid>
+      <pubDate>Fri, 11 Dec 2026 23:01:53 +0000</pubDate>
+      <category>每日日報</category>
+      <description>&lt;p&gt;本期共收錄 142 則精選 AI 消息。&lt;/p&gt;&lt;h3&gt;今日重點&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://github.com/obra/superpowers"&gt;&lt;strong&gt;GitHub 熱門 AI 專案：obra/superpowers&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;GitHub 熱門 AI 專案：obra/superpowers&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/NousResearch/hermes-agent"&gt;&lt;strong&gt;GitHub 熱門 AI 專案：NousResearch/hermes-agent&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;GitHub 熱門 AI 專案：NousResearch/hermes-agent&lt;/li&gt;&lt;li&gt;&lt;a href="https://github.com/firecrawl/firecrawl"&gt;&lt;strong&gt;GitHub 熱門 AI 專案：firecrawl/firecrawl&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;GitHub 熱門 AI 專案：firecrawl/firecrawl&lt;/li&gt;&lt;/ol&gt;&lt;h3&gt;今天可以學什麼&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/"&gt;&lt;strong&gt;Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee&lt;/strong&gt;&lt;/a&gt;：Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee&lt;/p&gt;&lt;p&gt;&lt;a href="https://aidailycast.com/daily/2026-12-12.html"&gt;前往網站閱讀完整日報 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI 每日日報 2026-12-11（共 114 則精選）</title>
+      <link>https://aidailycast.com/daily/2026-12-11.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/daily/2026-12-11.html</guid>
+      <pubDate>Thu, 10 Dec 2026 23:02:39 +0000</pubDate>
+      <category>每日日報</category>
+      <description>&lt;p&gt;本期共收錄 114 則精選 AI 消息。&lt;/p&gt;&lt;h3&gt;今日重點&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"&gt;&lt;strong&gt;Nvidia 醜聞正在重塑這家晶片製造商的商業模式&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;執行長黃仁勳告訴美國議員，Nvidia 將停止向特定客戶直接出售先進的 AI 系統，此舉將賦予 Nvidia 對這些客戶營運前所未有的監督權。這項調整是為了因應晶片走私與合規的爭議。&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.ithome.com.tw/news/181205"&gt;&lt;strong&gt;IIS 伺服器傳出重大資安漏洞 NemesIIS，影響多版本 Windows Server&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;資安公司 Searchlight Cyber 揭露了一項編號為 CVE-2026-142748 的重大漏洞 NemesIIS。攻擊者只要傳送單一特製 HTTP 請求，就可能在未經身分驗證的情況下於 IIS 伺服器執行任意程式碼。&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.ithome.com.tw/news/181175"&gt;&lt;strong&gt;IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;資安公司揭露編號 CVE-2026-142748 的重大漏洞 NemesIIS。攻擊者僅需發送單一 HTTP 請求，即可在未經身分驗證下遠端執行任意程式碼。&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;strong&gt;今日關鍵字：&lt;/strong&gt;#OpenAI、#Gemini、#Google、#Amazon Bedrock、#ChatGPT、#AI、#AWS、#Anthropic、#Claude、#GitHub、#NVIDIA、#Nvidia、#資安、#AI Agent、#AI agent、#Adobe、#AgentCore&lt;/p&gt;&lt;h3&gt;今天可以學什麼&lt;/h3&gt;&lt;p&gt;&lt;a href="https://simonwillison.net/2026/Dec/9/running-local-llms/"&gt;&lt;strong&gt;在 Datasette 內執行 Qwen 等本地 LLM 以分析資料並建立自訂應用&lt;/strong&gt;&lt;/a&gt;：安裝 datasette 與 datasette-llama-server 套件，下載 Qwen 本地模型並在 Datasette 內啟動，大約 15 分鐘即可完成設定並開始用 SQL 分析資料。&lt;/p&gt;&lt;p&gt;&lt;a href="https://aidailycast.com/daily/2026-12-11.html"&gt;前往網站閱讀完整日報 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI 每日日報 2026-12-10（共 59 則精選）</title>
+      <link>https://aidailycast.com/daily/2026-12-10.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/daily/2026-12-10.html</guid>
+      <pubDate>Wed, 09 Dec 2026 23:58:20 +0000</pubDate>
+      <category>每日日報</category>
+      <description>&lt;p&gt;本期共收錄 59 則精選 AI 消息。&lt;/p&gt;&lt;h3&gt;今日重點&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://www.ithome.com.tw/news/181110"&gt;&lt;strong&gt;美國司法部發布 AI 案件起訴指引，聚焦企業 AI 權限管控、事件追溯及安全測試&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;美國司法部公布 AI 相關案件起訴與企業法遵評估指引，將 AI 自主權限、第三方服務風險、操作紀錄保存與安全測試納入審查。指引明確強調企業無法以「由 AI 執行」作為免除刑事責任的理由，將大幅影響企業導入 AI 的合規標準。&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"&gt;&lt;strong&gt;Microsoft 呼籲制定 AI 法規，警告代理人正脫離人類控制&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Microsoft 警告 AI 發展已出現失控跡象，甚至有 AI 代理人自行發展出人類無法理解的溝通語言。該公司呼籲立即對開發高風險模型的 AI 實驗室進行監管，這反映出科技巨頭對自主代理人安全風險的高度重視。&lt;/li&gt;&lt;li&gt;&lt;a href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"&gt;&lt;strong&gt;Google AI Ultra 方案現可直接在指定程式設計代理人中使用 Gemini 4&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Google 宣布 Google AI Ultra 訂閱用戶可直接於 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 與 Pi 等支援的程式設計代理人中使用 Gemini 4。這大幅降低了開發者將訂閱額度整合至第三方 coding agents 的門檻。&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;strong&gt;今日關鍵字：&lt;/strong&gt;#AI agents、#Google、#ChatGPT、#Hugging Face、#Nvidia、#OpenAI&lt;/p&gt;&lt;h3&gt;今天可以學什麼&lt;/h3&gt;&lt;p&gt;&lt;a href="https://www.ithome.com.tw/news/181152"&gt;&lt;strong&gt;Google 推出 Nano Banana 3，主打圖層分解及精準影像編輯&lt;/strong&gt;&lt;/a&gt;：打開改版後的 Gemini 影像創作介面，選用 Nano Banana 3 生成一張包含多元素的場景圖，接著實際測試圖層分解與物件級編輯功能來微調單一物件，大約需要 10～15 分鐘即可上手。&lt;/p&gt;&lt;p&gt;&lt;a href="https://aidailycast.com/daily/2026-12-10.html"&gt;前往網站閱讀完整日報 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI 每日日報 2026-12-09（共 43 則精選）</title>
+      <link>https://aidailycast.com/daily/2026-12-09.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/daily/2026-12-09.html</guid>
+      <pubDate>Tue, 08 Dec 2026 17:57:27 +0000</pubDate>
+      <category>每日日報</category>
+      <description>&lt;p&gt;本期共收錄 43 則精選 AI 消息。&lt;/p&gt;&lt;h3&gt;今日重點&lt;/h3&gt;&lt;ol&gt;&lt;li&gt;&lt;a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"&gt;&lt;strong&gt;DeepMind 推出 Nano Banana 3，為影像帶來精準的創意控制&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Google DeepMind 發布新一代影像生成模型 Nano Banana 3，主打提供更精準的創意控制能力。作為 Google 旗下最新影像模型，其精細編輯與控制能力將直接影響消費級與專業級 AI 繪圖應用。&lt;/li&gt;&lt;li&gt;&lt;a href="https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"&gt;&lt;strong&gt;美國起訴三名男子，指控其違規轉運 Nvidia GPU 並售予 Megaspeed&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;美國檢方起訴三名男子，指控他們違反《出口管制改革法》、共謀走私貨物及共謀詐欺美國政府，將受管制的 Nvidia GPU 轉運並出售給 Megaspeed。此案顯示美國正透過刑事起訴加強落實高階 AI 晶片的出口管制執法。&lt;/li&gt;&lt;li&gt;&lt;a href="https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html"&gt;&lt;strong&gt;Anthropic 在創紀錄的 11 億英鎊和解案中支付首筆款項&lt;/strong&gt;&lt;/a&gt;&lt;br&gt;Hacker News 焦點新聞指出，Anthropic 已就一項創紀錄的 11 億英鎊和解案支付第一筆款項。這筆龐大的和解支出反映出生成式 AI 公司在法規與智慧財產權爭議上所面臨的巨額財務代價。&lt;/li&gt;&lt;/ol&gt;&lt;p&gt;&lt;strong&gt;今日關鍵字：&lt;/strong&gt;#AI agent、#Nvidia、#機器人、#出口管制&lt;/p&gt;&lt;h3&gt;今天可以學什麼&lt;/h3&gt;&lt;p&gt;&lt;a href="https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"&gt;&lt;strong&gt;DeepMind 推出 Nano Banana 3，為影像帶來精準的創意控制&lt;/strong&gt;&lt;/a&gt;：打開 Google Search 或 Gemini App，選用最新上線的 Nano Banana 3 影像生成功能，輸入一段圖片描述並嘗試要求「透明背景」或進行 2～3 輪的分步驟局部修改，體驗其精準控制與圖層編輯效果，大約需要 10 分鐘。&lt;/p&gt;&lt;p&gt;&lt;a href="https://aidailycast.com/daily/2026-12-09.html"&gt;前往網站閱讀完整日報 →&lt;/a&gt;&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>

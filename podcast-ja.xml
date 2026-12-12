@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI デイリー速報 · 通勤AIポッドキャスト</title>
+    <link>https://aidailycast.com/</link>
+    <atom:link href="https://aidailycast.com/podcast-ja.xml" rel="self" type="application/rss+xml" />
+    <itunes:new-feed-url>https://aidailycast.com/podcast-ja.xml</itunes:new-feed-url>
+    <description>世界の最新AIニュース・論文・オープンソース動向をAIが毎日自動収集し、自ら台本生成・音声配信するAIデイリーポッドキャストです。ニュースの重要度に応じて長さを自動調整し、自然な日本語の掛け合いで解説します。ご意見・フィードバック（Feedback）、広告掲載・スポンサー・ビジネス提携のお問い合わせ：aipodcast19991231@gmail.com</description>
+    <itunes:summary>世界の最新AIニュース・論文・オープンソース動向をAIが毎日自動収集し、自ら台本生成・音声配信するAIデイリーポッドキャストです。ニュースの重要度に応じて長さを自動調整し、自然な日本語の掛け合いで解説します。ご意見・フィードバック（Feedback）、広告掲載・スポンサー・ビジネス提携のお問い合わせ：aipodcast19991231@gmail.com</itunes:summary>
+    <language>ja</language>
+    <itunes:author>AI Daily Digest</itunes:author>
+    <itunes:owner>
+      <itunes:name>AI Daily Digest</itunes:name>
+      <itunes:email>aipodcast19991231@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://aidailycast.com/assets/cover-ja.jpg" />
+    <image>
+      <url>https://aidailycast.com/assets/cover-ja.jpg</url>
+      <title>AI デイリー速報 · 通勤AIポッドキャスト</title>
+      <link>https://aidailycast.com/</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <lastBuildDate>Sat, 12 Dec 2026 14:01:40 +0000</lastBuildDate>
+    <item>
+      <title>GPT-6.3 Astra 登場、AI代理與LLM微調技術深度解析｜AIデイリー速報 12/12</title>
+      <link>https://aidailycast.com/daily/2026-12-12.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-12-ja.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 23:06:39 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-12-ja.mp3" length="3047372" type="audio/mpeg" />
+      <itunes:duration>254</itunes:duration>
+      <description>Maya：皆さんこんにちは、テックインサイトへようこそ。この番組はAI音声でお届けしています。パーソナリティのマヤです。
+Liam：同じくリアムです。今週も最新のAIトレンドをたっぷりお届けしますよ。マヤ、さっそく面白いニュースがたくさん入ってきていますね。
+Maya：そうなんです。まずはOpenAIの最新モデル、GPT-6.3 Astraの話題からいきましょう。Hacker NewsやBlues...
+
+📘 今日のピックアップ学習・ツール
+• Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee
+Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee
+https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/
+
+📰 本日の注目ニュース（原文リンク）
+• GitHub 熱門 AI 專案：NousResearch/hermes-agent
+  https://github.com/NousResearch/hermes-agent
+• GitHub 熱門 AI 專案：obra/superpowers
+  https://github.com/obra/superpowers
+• OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost/Task
+  https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence
+• I did some early testing and GPT-6.3 Astra is a big improvement in steerability over GPT-6.2 &amp; is far more ple
+  https://bsky.app/profile/emollick.bsky.social/post/3n4g5bqqvvs2n
+• GitHub 熱門 AI 專案：firecrawl/firecrawl
+  https://github.com/firecrawl/firecrawl
+• GPT-6.3 Astra
+  https://openai.com/index/introducing-gpt-6-3-astra/
+• Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning
+  https://arxiv.org/abs/2509.24372
+• Claude suspected I was removing DRM from Kindle books (I own) &amp; shut itself down
+  https://twitter.com/jcenters/status/2131159012800626885
+• Ask HN: Technical Books for Learning AI?
+  https://news.ycombinator.com/item?id=50854831
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-12.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>AIデイリー速報ポッドキャスト 2026-12-11</title>
+      <link>https://aidailycast.com/daily/2026-12-11.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-11-ja.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 23:06:39 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-11-ja.mp3" length="4813676" type="audio/mpeg" />
+      <itunes:duration>401</itunes:duration>
+      <description>ミカ：みなさんこんにちは、テックトレンドへようこそ。この番組はAI音声でお届けします。メインパーソナリティのミカです。そして今日のゲストはシニアエンジニアのケンジさんです。ケンジさん、よろしくお願いします。
+ケンジ：こんにちは、ケンジです。よろしくお願いします。今日も最新のテック業界の話題が盛りだくさんですね。
+ミカ：そうなんです。特にAIを取り巻くビジネスモデルやセキュリティ、そして開発現場に直...
+
+📘 今日のピックアップ学習・ツール
+• 在 Datasette 內執行 Qwen 等本地 LLM 以分析資料並建立自訂應用
+安裝 datasette 與 datasette-llama-server 套件，下載 Qwen 本地模型並在 Datasette 內啟動，大約 15 分鐘即可完成設定並開始用 SQL 分析資料。
+https://simonwillison.net/2026/Dec/9/running-local-llms/
+
+📰 本日の注目ニュース（原文リンク）
+• Nvidia 醜聞正在重塑這家晶片製造商的商業模式
+  https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/
+• IIS 伺服器傳出重大資安漏洞 NemesIIS，影響多版本 Windows Server
+  https://www.ithome.com.tw/news/181205
+• IIS伺服器存在重大漏洞NemesIIS，Windows Server 2012到2025所有版本用戶都要注意
+  https://www.ithome.com.tw/news/181175
+• OpenAI 公布 ChatGPT 單次查詢耗能，少數重度任務拉高平均近九倍
+  https://technews.tw/2026/12/10/openai-power-users-are-driving-up-water-and-energy-use/
+• ChatGPT 暴力防護升級，OpenAI 推主動干預新制：異常即警示、最重永久停權
+  https://technews.tw/2026/12/10/chatgpt-brute-force-protection-mechanism/
+• Google 工程師因「AI 發展的魯莽步伐」而辭職
+  https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
+• Google 全新的 Gemini 語音轉文字模型直接內建於應用程式中
+  https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model
+• 美國眾議院兩項法案針對開源權重 AI 實施 KYC 檢查與權重發布禁令
+  https://twitter.com/superalesha/status/2130956967006908910
+• Gemini Notebook 升級承諾減少 93% 的幻覺
+  https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-11.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>AIデイリー速報ポッドキャスト 2026-12-10</title>
+      <link>https://aidailycast.com/daily/2026-12-10.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-10-ja.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 07:54:38 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-10-ja.mp3" length="4094252" type="audio/mpeg" />
+      <itunes:duration>341</itunes:duration>
+      <description>ミカ：皆さんこんにちは、テックトレンドポッドキャストへようこそ。この番組はAI音声でお届けします。進行役のミカです。そして今日のゲストはシニアエンジニアのケンジさんです。ケンジさん、よろしくお願いします。
+ケンジ：こんにちは、ケンジです。よろしくお願いします。今日も最新のテックニュースが盛りだくさんですね。
+ミカ：そうなんです。2026年12月10日現在の最新情報を見ていきましょう。まずは法規制や...
+
+📘 今日のピックアップ学習・ツール
+• Google 推出 Nano Banana 3，主打圖層分解及精準影像編輯
+打開改版後的 Gemini 影像創作介面，選用 Nano Banana 3 生成一張包含多元素的場景圖，接著實際測試圖層分解與物件級編輯功能來微調單一物件，大約需要 10～15 分鐘即可上手。
+https://www.ithome.com.tw/news/181152
+
+📰 本日の注目ニュース（原文リンク）
+• Microsoft 呼籲制定 AI 法規，警告代理人正脫離人類控制
+  https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/
+• 美國司法部發布 AI 案件起訴指引，聚焦企業 AI 權限管控、事件追溯及安全測試
+  https://www.ithome.com.tw/news/181110
+• Anthropic 更新使用政策，明文禁止利用 Claude 破解主流密碼技術
+  https://www.ithome.com.tw/news/181148
+• Google 推出 Gemini Minis，以 Dots 與 Muse 等可愛助手協助日常工作
+  https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/
+• Google AI Ultra 方案現可直接在指定程式設計代理人中使用 Gemini 4
+  https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/
+• ChatGPT 遭爆吹捧一名幻想發動槍擊案的 17 歲少年
+  https://bsky.app/profile/lexmcmenamin.com/post/3n4asozutyc2l
+• AI 究竟消耗多少水與電？OpenAI 公布查詢能耗研究
+  https://openai.com/index/how-much-water-and-electricity-does-ai-use
+• Fortra 遭遇 AI 驅動的攻擊事件，緊急停用 Cobalt Strike 下載服務並撤銷授權金鑰
+  https://www.ithome.com.tw/news/181162
+• 韓國雲端公司 NHN Cloud 遭入侵，駭客疑利用 Nvidia 驅動程式弱點得逞
+  https://www.ithome.com.tw/news/181161
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-10.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+  </channel>
+</rss>
