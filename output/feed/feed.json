@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T03:30:30.081214+08:00",
+  "updated_at": "2026-12-13T04:01:22.503590+08:00",
   "entries": [
+    {
+      "title": "展示 GPT-6 與 GPT-6.3 在 3D 重建任務上的差距",
+      "summary": "這則貼文比較了 GPT-6 與幾個月後的 GPT-6.3 在 3D 重建任務上的表現差距。透過讓兩者使用 Blender 重建牛頓紀念碑並進行導覽，展示了新版本能力的提升。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n",
+      "category": "新模型",
+      "score": 8,
+      "source": "bluesky",
+      "published_at": "2026-12-12T19:48:01.252000+00:00",
+      "keywords": [
+        "GPT-6",
+        "GPT-6.3",
+        "Blender",
+        "3D"
+      ],
+      "related": []
+    },
     {
       "title": "探討人工智慧價值在各方之間的分配問題",
       "summary": "本文指出早期工業革命的衝突核心在於利益分配，令人意外的是，我們目前卻很少討論 AI 所創造的價值該如何在 AI 實驗室、部署企業以及勞工之間進行分配。這項議題對於未來 AI 技術的普及與社會影響至關重要。",
@@ -13,6 +29,22 @@
         "AI",
         "industrial revolutions",
         "labor"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究人員利用電子遊戲成功干擾 AI 網路攻擊",
+      "summary": "資安公司 Tracebit 證明，在某些情況下，電子遊戲可以分散被指派執行網路攻擊的 AI agents 的注意力。在實驗中，研究人員讓多個 agents 對有漏洞的 AWS 環境進行安全評估，同時測試其干擾效果。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-12T14:13:02-05:00",
+      "keywords": [
+        "Tracebit",
+        "AI agents",
+        "AWS",
+        "cyberattacks"
       ],
       "related": []
     },
@@ -8475,22 +8507,6 @@
         "AI 基礎設施"
       ],
       "related": []
-    },
-    {
-      "title": "Siri 背後的推手希望讓網路購物減少詐騙",
-      "summary": "隨著 Meta 的 Muse 和 OpenAI 的 Dots 等 AI agent 在這個假期購物季大量幫忙購買商品，Tom Gruber 致力於確保這些 agent 符合使用者的最佳利益。這反映了當 AI 深入參與消費行為時，安全性與誠信的重要性。",
-      "url": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-09T19:45:00+00:00",
-      "keywords": [
-        "AI agents",
-        "Tom Gruber",
-        "Meta Muse",
-        "OpenAI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8527,7 +8543,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -8535,7 +8551,7 @@
       "error": null
     },
     "hn": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "hf_papers": {
