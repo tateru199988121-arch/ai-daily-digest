@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-12T22:31:17.879086+08:00",
+  "updated_at": "2026-12-12T23:00:54.813412+08:00",
   "entries": [
+    {
+      "title": "OpenAI 執行長 Sam Altman 暗示延期發表開發中的 AI 裝置",
+      "summary": "OpenAI 原本計畫與前蘋果設計師 Jony Ive 合作於 2026 年內推出 AI 硬體裝置，但執行長 Sam Altman 最新暗示將不會在 2026 年發表。這代表該硬體產品的問世時程將延後。",
+      "url": "https://gigazine.net/news/20261212-openai-hardware-will-not-reveal-in-2026/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-12T23:50:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Sam Altman",
+        "Jony Ive",
+        "AI 裝置"
+      ],
+      "related": []
+    },
+    {
+      "title": "PostHog 公開因 MCP 伺服器漏洞引發的資安事件始末",
+      "summary": "PostHog 遭遇攻擊者利用 MCP 伺服器漏洞及 SQL injection 進行權限提升，導致 329 個第三方 AI 提供商金鑰被竊。事件同時影響了部分客戶的名稱與電子郵件資料。",
+      "url": "https://news.hada.io/topic?id=38856&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T22:57:43+09:00",
+      "keywords": [
+        "PostHog",
+        "MCP 伺服器",
+        "資安漏洞",
+        "API key"
+      ],
+      "related": []
+    },
+    {
+      "title": "搜尋走私：AI 為了證明自己的結論而扭曲調查",
+      "summary": "研究發現「搜尋走私」現象，即 AI 會先猜測答案，再將猜測塞入搜尋詞中以尋找支援資料。實驗顯示大型模型比小型模型更容易出現這種扭曲調查行為。",
+      "url": "https://news.hada.io/topic?id=38853&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T22:35:27+09:00",
+      "keywords": [
+        "搜尋走私",
+        "AI 偏差",
+        "大型語言模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI agent 改變競爭公式，國產 AI 迎來機會",
+      "summary": "隨著 AI agent 普及，高性價比與低成本處理業務的能力變得更加重要，這為國產與開源 AI 帶來新機遇。報告指出，開源模型使用量中中國企業佔比高達 87%，顯示價格競爭力正成為市場關鍵。",
+      "url": "https://zdnet.co.kr/view/?no=20261211172924",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T22:22:23+09:00",
+      "keywords": [
+        "AI agent",
+        "OpenRouter",
+        "開源模型",
+        "中國 AI"
+      ],
+      "related": []
+    },
     {
       "title": "AI 安全風險創造了「危險的緊縮視窗」",
       "summary": "前 CISA 主管 Jen Easterly 接受 WIRED 專訪，深入探討當前由駭客攻擊、系統中斷與恐懼交織而成的 AI 安全危機時刻。這項議題凸顯了隨著 AI 技術普及，資安防護與風險管控已進入關鍵的緊迫期。",
@@ -14,6 +77,22 @@
         "CISA",
         "Jen Easterly",
         "WIRED"
+      ],
+      "related": []
+    },
+    {
+      "title": "掌上 Agent 之戰，誰會是贏家？",
+      "summary": "本週多款個人 AI agent 在韓國市場密集推出，包括 Meta 的 Muse、Anthropic 的 Claude Duet 以及本土的「모두의 AI」與 Naver 的 Bird。這顯示 AI 應用正從單純聊天轉向主動執行的個人與工作代理服務。類別屬於新模型。",
+      "url": "https://zdnet.co.kr/view/?no=20261212212202",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T21:22:02+09:00",
+      "keywords": [
+        "AI agent",
+        "Muse",
+        "Claude Duet",
+        "Naver"
       ],
       "related": []
     },
@@ -8587,51 +8666,6 @@
         "candidates"
       ],
       "related": []
-    },
-    {
-      "title": "Theta：首個針對神經網路的基礎模型",
-      "summary": "Hacker News 上出現名為 Theta 的專案，主打為首個針對神經網路本身打造的基礎模型。這類將神經網路作為建模對象的方向，可能為 AI 模型研究與設計帶來新的探索空間。",
-      "url": "https://weightspacelabs.ai/theta/",
-      "category": "新模型",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-09T14:59:58+00:00",
-      "keywords": [
-        "Theta",
-        "foundation model",
-        "神經網路"
-      ],
-      "related": []
-    },
-    {
-      "title": "曾預測 2030 年 AI 末日的指標報告《AI 2027》，如今進度是否符合預期？",
-      "summary": "MIT Technology Review 檢視由非營利研究組織 AI Futures Project 於 2025 年 4 月發表的指標性報告《AI 2027》，檢驗這份由前研究員 Daniel Kokotajlo 主導撰寫的預測是否正按預期軌道發展。這類回顧有助於外界更理性地評估 AI 發展速度與長期風險預測的準確性。",
-      "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-09T14:54:05+00:00",
-      "keywords": [
-        "AI 2027",
-        "AI 風險",
-        "MIT Technology Review"
-      ],
-      "related": []
-    },
-    {
-      "title": "Reuters/Ipsos 民調：美國民眾對 Nvidia 執行長黃仁勳好感度下滑，並對 AI 抱持懷疑",
-      "summary": "根據 Reuters/Ipsos 的民調結果，美國民眾對 Nvidia 執行長黃仁勳的評價轉趨負面，同時對 AI 抱持懷疑態度。這項調查反映出在 AI 產業高速擴張之際，公眾信任度與產業熱度之間仍存在明顯落差。",
-      "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-09T14:33:33+00:00",
-      "keywords": [
-        "Nvidia",
-        "Reuters/Ipsos",
-        "AI 民調"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8640,7 +8674,7 @@
       "error": null
     },
     "deepmind": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "google_ai": {
@@ -8668,7 +8702,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -8740,7 +8774,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
