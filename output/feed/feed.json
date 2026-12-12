@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-13T06:01:01.893041+08:00",
+  "updated_at": "2026-12-13T06:30:49.102600+08:00",
   "entries": [
+    {
+      "title": "TensorFlow 2.22 的新功能與變更事項",
+      "summary": "TensorFlow 2.22 正式發布，帶來對 Python 3.14 的支援以及 NVIDIA tensorflow-cuda13 套件更新。未來開發資源將集中於修復嚴重錯誤與相依性更新，以確保安全性與穩定性。",
+      "url": "https://news.hada.io/topic?id=38874&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T06:50:11+09:00",
+      "keywords": [
+        "TensorFlow",
+        "Python 3.14",
+        "CUDA"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 宣稱證明了 Schanuel 猜想",
+      "summary": "OpenAI 發表了一份關於證明數學中 Schanuel 猜想的論文或證明文件。這項數學進展展示了 AI 在解決複雜數學難題上的潛力。",
+      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+      "category": "研究",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-12T21:35:37+00:00",
+      "keywords": [
+        "OpenAI",
+        "Schanuel's conjecture",
+        "數學"
+      ],
+      "related": []
+    },
     {
       "title": "Google 可能已暫停與資料標註新創 Mercor 的合作",
       "summary": "Google 傳出可能暫停了與資料標註新創公司 Mercor 的合作關係。此消息表面上與有關 Mercor 在中國業務的指控無關。",
@@ -8408,69 +8438,6 @@
         "財報"
       ],
       "related": []
-    },
-    {
-      "title": "Google AI Ultra 方案現可直接在支援的 coding agents 中使用 Gemini 4",
-      "summary": "Google 宣布 Google AI Ultra 訂閱用戶現在可以直接在多款支援的 coding agents 中使用 Gemini 4，涵蓋 Amp Code、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 與 Pi。這讓開發者能將現有訂閱無縫整合至慣用的程式開發代理工具中，降低導入門檻。",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "category": "開發工具",
-      "score": 9,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-09T22:30:00+00:00",
-      "keywords": [
-        "Google AI Ultra",
-        "Gemini 4",
-        "coding agents",
-        "OpenCode"
-      ],
-      "related": []
-    },
-    {
-      "title": "前 X 產品長創立信任基礎設施新創 Foil，協助辨識善意與惡意機器人",
-      "summary": "前 X 產品負責人推出名為 Foil 的信任基礎設施新創，旨在幫助企業區分善意機器人與惡意機器人。隨著 AI agents 日益融入數位生活流程，建立可靠的自動化代理驗證與信任機制正變得愈發關鍵。",
-      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T22:26:39+00:00",
-      "keywords": [
-        "Foil",
-        "X",
-        "AI agents",
-        "信任基礎設施"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 製藥新創 Valkai 估值達 15 億美元，獲 Sequoia、Index 與 a16z 投資",
-      "summary": "由 29 歲的 Vignesh Rajendran 領導的 AI 藥物研發新創 Valkai 宣布完成 B 輪融資，成立近兩年估值即達 15 億美元，投資方包括 Sequoia、Index 與 a16z。這顯示頂級創投仍高度看好 AI 加速新藥開發的商業潛力。",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T22:19:32+00:00",
-      "keywords": [
-        "Valkai",
-        "AI 製藥",
-        "Sequoia",
-        "a16z"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 公布 10-Q 季度財報文件",
-      "summary": "Hacker News 出現關於 Nvidia 10-Q 季度財報文件的討論。這份官方申報文件揭露了公司近期的財務與營運資訊，受到科技與投資界關注。",
-      "url": "https://www.sec.gov/edgar/browse/?CIK=1045810",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-09T22:07:02+00:00",
-      "keywords": [
-        "Nvidia",
-        "10-Q",
-        "財報"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8547,7 +8514,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
