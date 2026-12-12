@@ -7,6 +7,7 @@ import asyncio
 import base64
 from collections.abc import Callable
 from datetime import datetime
+import io
 import json
 import os
 from pathlib import Path
@@ -27,8 +28,9 @@ SPEAKER_B = "阿凱"
 
 DEFAULT_GEMINI_SCRIPT_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_GEMINI_TTS_MODELS = (
+    "gemini-3.8-flash-lite-tts",
+    "gemini-3.8-flash-tts",
     "gemini-3.1-flash-tts-preview",
-    "gemini-2.5-flash-preview-tts",
 )
 
 LANG_CONFIGS: dict[str, dict[str, Any]] = {
@@ -53,8 +55,9 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
             "請用自然現代的**繁體中文（台灣華語）**撰寫「Maya（女，主講）」與「Liam（男，資深工程師）」的雙人 Podcast 對談。"
             "每行必須以 `Maya：` 或 `Liam：` 開頭。開場第一句請自然帶過「本節目由 AI 語音為您播報」，並以英文名字 Maya 與 Liam 自我介紹與互稱。"
             "把相關新聞串成主題自然聊天，穿插口語互動與技術／產業觀點；若有台灣上架、台灣企業或半導體供應鏈相關在地消息，請自然重點提及。不要條列唸稿、不要 Markdown、不要舞台括號、不要網址。"
+            "總字數必須落在輸入 JSON 的 target_length 範圍內，寧可多不要少；若字數不足請加深討論（背景、影響、不同看法、台灣讀者例子），不要灌水或重複。"
         ),
-        "char_ranges": ((3000, 3300), (3000, 3300), (3000, 3300)),
+        "char_ranges": ((3500, 3800), (3500, 3800), (3500, 3800)),
         "chars_per_sec": 4.4,
     },
     "ja": {
@@ -77,8 +80,9 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
             "自然な**日本語**で、テック系ポッドキャストのホスト「Maya（女性・進行役）」と「Liam（男性・シニアエンジニア）」の掛け合い台本を作成してください。"
             "各発言行は必ず `Maya：` または `Liam：` で始めてください。冒頭で「AI音声でお届けします」と自然に一言入れ、ホスト名は Maya（マヤ）と Liam（リアム）と名乗ってください。"
             "関連ニュースをまとめて会話のように深掘りし、日本国内でのサービス提供開始・日本企業導入・日本のエンジニアやビジネスパーソンへの影響も積極的に語ってください。Markdown記号・ト書き括弧・URLは一切書かないでください。"
+            "総文字数は必ず入力JSONの target_length の範囲内に収め、短すぎるよりは多めにしてください。不足する場合は水増しや繰り返しをせず、背景・影響・異なる視点の議論を深掘りして補ってください。"
         ),
-        "char_ranges": ((3300, 3700), (3300, 3700), (3300, 3700)),
+        "char_ranges": ((3950, 4250), (3950, 4250), (3950, 4250)),
         "chars_per_sec": 5.2,
     },
     "ko": {
@@ -100,9 +104,10 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
         "script_instruction": (
             "자연스러운 **한국어**로 테크 팟캐스트 진행자 'Maya(여성, 메인 진행)'와 'Liam(남성, 시니어 개발자)'의 대담 대본을 작성하세요. "
             "모든 대사는 반드시 `Maya：` 또는 `Liam：`으로 시작해야 합니다. 오프닝에 'AI 음성으로 전해드리는 방송입니다'를 자연스럽게 포함하고, 진행자 이름은 영어 이름 Maya(마야)와 Liam(리암)으로 소개하세요. "
-            "관련 뉴스들을 주제별로 엮어 개발자와 업계 관점에서 깊이 있게 대화하고, 한국 출시 소식·국내 기업 및 한국 사용자에게 미치는 영향도 자연스럽게 강조하세요. 마크다운 기호, 괄호 지문, URL은 절대 넣지 마세요."
+            "관련 뉴스들을 주제별로 엮어 개발자와 업계 관점에서 깊이 있게 대화하고, 한국 출시 소식·국내 기업 및 한국 사용자에게 미치는 영향도 자연스럽게 강조하세요. 마크다운 기호, 괄호 지문, URL은 절대 넣지 마세요. "
+            "전체 글자 수는 반드시 입력 JSON의 target_length 범위 안에 들어가야 하며, 부족한 것보다 넉넉한 편이 낫습니다. 분량이 부족하면 반복이나 군더더기 없이 배경·영향·다양한 관점을 더 깊이 논의해 채우세요."
         ),
-        "char_ranges": ((3250, 3650), (3250, 3650), (3250, 3650)),
+        "char_ranges": ((3750, 4050), (3750, 4050), (3750, 4050)),
         "chars_per_sec": 4.8,
     },
     "en": {
@@ -126,9 +131,10 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
             "highlighting frontier releases, open-source tools, and Asia/global supply-chain implications. "
             "Every turn MUST start with `Maya：` or `Liam：` (with a full-width or standard colon). "
             "Briefly disclose at the intro that the show is hosted by AI voices. "
-            "Group related stories naturally into a real conversation; no markdown symbols, no stage directions in brackets, and no URLs."
+            "Group related stories naturally into a real conversation; no markdown symbols, no stage directions in brackets, and no URLs. "
+            "Total length MUST fall within the input JSON's target_length range—err on the longer side rather than coming up short; if more length is needed, deepen the discussion (background, impact, contrasting viewpoints, concrete examples) instead of padding or repeating."
         ),
-        "char_ranges": ((7900, 8700), (7900, 8700), (7900, 8700)),
+        "char_ranges": ((7900, 8600), (7900, 8600), (7900, 8600)),
         "chars_per_sec": 13.5,
     },
 }
@@ -583,10 +589,187 @@ def _script_via_agy(prompt: str, lang: str) -> str:
     payload = json.loads(result.stdout)
     if not isinstance(payload, dict) or payload.get("status") != "SUCCESS":
         raise RuntimeError("agy 狀態非 SUCCESS")
-    cleaned = clean_script_for_tts(str(payload.get("response") or ""), lang=lang)
+    raw_resp = str(payload.get("response") or "")
+    ai_title, _ = extract_title_and_script(raw_resp)
+    cleaned = clean_script_for_tts(raw_resp, lang=lang)
     if len(cleaned) < 200:
         raise RuntimeError("agy 產出的播報腳本過短")
+    if ai_title:
+        return f"TITLE: {ai_title}\n{cleaned}"
     return cleaned
+
+
+def _script_char_count(script: str) -> int:
+    """計算腳本正文（不含 TITLE 行與空白）的有效字數。"""
+    _, body = extract_title_and_script(script)
+    return len(re.sub(r"\s+", "", body or ""))
+
+
+def _has_valid_dialogue_format(script: str, lang: str = "zh-TW") -> bool:
+    """檢查腳本是否維持合法雙人對談格式（含兩位講者且絕大多數非空行帶講者前綴）。"""
+    cfg = get_lang_config(lang)
+    speakers = _speaker_candidates(cfg)
+    _, body = extract_title_and_script(script)
+    lines = [line.strip() for line in (body or "").splitlines() if line.strip()]
+    if len(lines) < 2:
+        return False
+    tagged_lines = 0
+    seen_speakers: set[str] = set()
+    for line in lines:
+        for spk in speakers:
+            if line.startswith(f"{spk}：") or line.startswith(f"{spk}:"):
+                if line[len(spk) + 1 :].strip():
+                    tagged_lines += 1
+                    seen_speakers.add(spk)
+                break
+    if len(seen_speakers) < 2:
+        return False
+    if tagged_lines * 10 < len(lines) * 8:
+        return False
+    return len(parse_dialogue_turns(body, lang=lang)) >= 2
+
+
+def _build_expand_prompt(
+    script_body: str,
+    issue: dict[str, Any],
+    *,
+    lang: str,
+    min_chars: int,
+    max_chars: int,
+    current_chars: int,
+) -> str:
+    """組裝單次擴寫提示詞：要求保留事實與講者格式、加深現有討論，不可重複、灌水或捏造。"""
+    cfg = get_lang_config(lang)
+    spk_a = cfg["speaker_a"]
+    spk_b = cfg["speaker_b"]
+    target_length = f"{min_chars}-{max_chars} chars"
+    picked = select_podcast_entries(issue, lang=lang)
+    reference = {
+        "date": issue.get("date"),
+        "language": lang,
+        "target_length": target_length,
+        "highlights": [
+            {
+                "title": e.get("title"),
+                "summary": e.get("summary"),
+                "category": e.get("category"),
+                "source": e.get("source"),
+                "score": e.get("score"),
+            }
+            for e in picked
+        ],
+        "rising_keywords": (issue.get("keywords") or [])[:6],
+        "learn": issue.get("learn"),
+    }
+
+    if lang == "ja":
+        instruction = (
+            f"以下のポッドキャスト台本は現在約 {current_chars} 文字で、目標文字数 target_length（{target_length}、{min_chars}〜{max_chars}文字）を大きく下回っています。\n"
+            f"元の台本の事実関係と形式（各行を必ず `{spk_a}：` または `{spk_b}：` で始め、Markdown記号・ト書き括弧・URLを含めない）を厳守したまま、合計 {min_chars}〜{max_chars} 文字になるよう加筆・深掘りしてください。\n"
+            "【厳守ルール】\n"
+            "1. 既存の話題の議論を深めること（背景・文脈、一般ユーザーとエンジニア双方への影響、2人の異なる視点や議論、日本の読者・企業にとっての具体例）。\n"
+            "2. 同じ内容の繰り返し・水増し・空疎な相槌は禁止。\n"
+            "3. 元の台本および入力データにない事実・数値・人物を絶対に捏造・追加しないこと。\n"
+            "4. 改稿後の完全な台本全文のみを出力すること（解説や前置き不要）。"
+        )
+    elif lang == "ko":
+        instruction = (
+            f"아래 팟캐스트 대본은 현재 약 {current_chars}자로, 목표 분량 target_length({target_length}, {min_chars}~{max_chars}자)에 크게 못 미칩니다.\n"
+            f"원본 대본의 사실과 형식(모든 행을 반드시 `{spk_a}：` 또는 `{spk_b}：`로 시작하고 마크다운·괄호 지문·URL 금지)을 유지하면서 전체 분량을 {min_chars}~{max_chars}자 범위로 확장하세요.\n"
+            "[필수 규칙]\n"
+            "1. 기존 주제의 논의를 더 깊게 확장하세요(배경 맥락, 일반 사용자와 개발자에게 미치는 영향, 두 진행자의 서로 다른 관점·토론, 한국 독자·기업 사례).\n"
+            "2. 반복, 분량 늘리기(군더더기), 의미 없는 추임새를 넣지 마세요.\n"
+            "3. 원본 대본과 입력 자료에 없는 사실·수치·인물을 절대 추가하거나 지어내지 마세요.\n"
+            "4. 확장된 전체 대본 본문만 출력하세요(설명이나 서문 금지)."
+        )
+    elif lang == "en":
+        instruction = (
+            f"The podcast script below is currently about {current_chars} characters, well below the target_length ({target_length}, {min_chars}-{max_chars} characters).\n"
+            f"Expand the script so its total length falls within {min_chars}-{max_chars} characters while strictly preserving all facts and format (every line MUST start with `{spk_a}：` or `{spk_b}：`; no markdown, no stage brackets, no URLs).\n"
+            "Rules:\n"
+            "1. Deepen the existing discussions: background context, concrete impact on both everyday users and engineers, differing viewpoints or friendly debate between hosts, and practical real-world examples.\n"
+            "2. Do NOT repeat points or add filler/fluff.\n"
+            "3. Do NOT invent or add any facts, figures, or people not present in the original script or input data.\n"
+            "4. Output ONLY the complete expanded dialogue script (no commentary)."
+        )
+    else:
+        instruction = (
+            f"以下 Podcast 腳本目前約 {current_chars} 字，明顯低於目標字數範圍 target_length（{target_length}，須達 {min_chars}～{max_chars} 字）。\n"
+            f"請在完全保留原腳本事實與格式（每行必須以 `{spk_a}：` 或 `{spk_b}：` 開頭，不要 Markdown、不要舞台括號、不要網址）的前提下，將原腳本擴寫至 {min_chars}～{max_chars} 字。\n"
+            "硬性要求：\n"
+            "1. 在現有新聞討論上加深內容：補充背景脈絡、對一般人與工程師各自的影響、兩位主持人的不同看法或小爭論、以及台灣讀者的實際例子。\n"
+            "2. 絕不要重複講過的重點、不要灌水或塞客套空話。\n"
+            "3. 絕不要新增原腳本與輸入資料沒有的事實、數據、金額或人物。\n"
+            "4. 請直接輸出擴寫後的完整雙人對話腳本全文，不要加任何說明或前言。"
+        )
+
+    return (
+        instruction
+        + "\n\nInput JSON:\n"
+        + json.dumps(reference, ensure_ascii=False, indent=2)
+        + "\n\nOriginal Script:\n"
+        + script_body
+    )
+
+
+def _expand_script_if_short(
+    script: str,
+    issue: dict[str, Any],
+    *,
+    backend: str,
+    lang: str = "zh-TW",
+) -> str:
+    """若清理後字數低於該語言 min_chars 的 90%，以同一後端最多補寫一次；失敗、變短或格式不合皆保留原稿。"""
+    if backend not in {"gemini", "agy"}:
+        return script
+
+    picked = select_podcast_entries(issue, lang=lang)
+    min_chars, max_chars = target_char_range(len(picked), lang=lang)
+    orig_title, orig_body = extract_title_and_script(script)
+    cleaned_orig_body = clean_script_for_tts(orig_body or script, lang=lang)
+    orig_chars = _script_char_count(cleaned_orig_body)
+
+    if orig_chars * 10 >= min_chars * 9:
+        return script
+
+    expand_prompt = _build_expand_prompt(
+        cleaned_orig_body,
+        issue,
+        lang=lang,
+        min_chars=min_chars,
+        max_chars=max_chars,
+        current_chars=orig_chars,
+    )
+    try:
+        if backend == "gemini":
+            expanded_raw = _script_via_gemini(expand_prompt, lang=lang)
+        else:
+            expanded_raw = _script_via_agy(expand_prompt, lang=lang)
+    except Exception as exc:
+        print(
+            f"提示：{backend} ({lang}) 腳本補寫失敗（{orig_chars}/{min_chars} 字），保留原腳本"
+            f"（{type(exc).__name__}: {exc}）"
+        )
+        return script
+
+    exp_title, exp_body_raw = extract_title_and_script(expanded_raw)
+    exp_body = clean_script_for_tts(exp_body_raw or expanded_raw, lang=lang)
+    exp_chars = _script_char_count(exp_body)
+
+    if exp_chars <= orig_chars:
+        print(
+            f"提示：{backend} ({lang}) 腳本補寫結果未變長（{exp_chars} <= {orig_chars} 字），保留原腳本"
+        )
+        return script
+
+    if not _has_valid_dialogue_format(exp_body, lang=lang):
+        print(f"提示：{backend} ({lang}) 腳本補寫結果格式不合，保留原腳本")
+        return script
+
+    final_title = orig_title or exp_title
+    if final_title:
+        return f"TITLE: {final_title}\n{exp_body}"
+    return exp_body
 
 
 def generate_script(
@@ -598,9 +781,13 @@ def generate_script(
     prompt = _prompt_payload(issue, lang=lang)
     try:
         if backend == "gemini":
-            return _script_via_gemini(prompt, lang=lang), "gemini"
+            script = _script_via_gemini(prompt, lang=lang)
+            script = _expand_script_if_short(script, issue, backend="gemini", lang=lang)
+            return script, "gemini"
         if backend == "agy":
-            return _script_via_agy(prompt, lang=lang), "agy"
+            script = _script_via_agy(prompt, lang=lang)
+            script = _expand_script_if_short(script, issue, backend="agy", lang=lang)
+            return script, "agy"
     except Exception as exc:
         print(f"警告：{backend} ({lang}) Podcast 腳本生成失敗，改用保底口語模板（{type(exc).__name__}: {exc}）")
     return build_template_script(issue, lang=lang), "template"
@@ -666,6 +853,117 @@ def _pcm_to_mp3(pcm_bytes: bytes, out_mp3: Path, sample_rate: int = 24000) -> fl
     return duration
 
 
+def _resolve_gemini_tts_models() -> tuple[str, ...]:
+    """回傳 Gemini TTS 模型備援順序；若設定 GEMINI_TTS_MODEL 則置於最前且不重複。"""
+    preferred_model = os.environ.get("GEMINI_TTS_MODEL", "").strip()
+    if not preferred_model:
+        return DEFAULT_GEMINI_TTS_MODELS
+    return (preferred_model,) + tuple(
+        m for m in DEFAULT_GEMINI_TTS_MODELS if m != preferred_model
+    )
+
+
+def _uses_structured_speech_metadata(model: str) -> bool:
+    """Gemini 3.8+ TTS 將 text 視為逐字稿，須透過 speechMetadata 傳遞講者與風格。"""
+    m = re.match(r"^gemini-(\d+)\.(\d+)", (model or "").strip())
+    if not m:
+        return False
+    return (int(m.group(1)), int(m.group(2))) >= (3, 8)
+
+
+def _build_gemini_tts_body(
+    model: str,
+    grp: list[tuple[str, str]],
+    cfg: dict[str, Any],
+    active_a: str,
+    active_b: str,
+) -> dict[str, Any]:
+    """組裝 Gemini TTS generateContent 請求本體（相容 3.8 speechMetadata 與舊版純文字格式）。"""
+    if _uses_structured_speech_metadata(model):
+        style = str(cfg.get("tts_style_prompt") or "").strip().rstrip("：:").strip()
+        parts: list[dict[str, Any]] = []
+        for spk, txt in grp:
+            metadata: dict[str, str] = {"speaker": spk}
+            if style:
+                metadata["style"] = style
+            parts.append({"text": txt, "speechMetadata": metadata})
+    else:
+        dialogue_text = "\n".join(f"{spk}: {txt}" for spk, txt in grp)
+        prompt = cfg["tts_style_prompt"] + "\n\n" + dialogue_text
+        parts = [{"text": prompt}]
+
+    return {
+        "contents": [{"parts": parts}],
+        "generationConfig": {
+            "responseModalities": ["AUDIO"],
+            "speechConfig": {
+                "multiSpeakerVoiceConfig": {
+                    "speakerVoiceConfigs": [
+                        {
+                            "speaker": active_a,
+                            "voiceConfig": {
+                                "prebuiltVoiceConfig": {
+                                    "voiceName": cfg["gemini_voice_a"]
+                                }
+                            },
+                        },
+                        {
+                            "speaker": active_b,
+                            "voiceConfig": {
+                                "prebuiltVoiceConfig": {
+                                    "voiceName": cfg["gemini_voice_b"]
+                                }
+                            },
+                        },
+                    ]
+                }
+            },
+        },
+    }
+
+
+def _decode_gemini_audio_chunk(
+    raw_bytes: bytes, mime_type: str, default_sample_rate: int = 24000
+) -> tuple[bytes, int]:
+    """解析 Gemini TTS 回傳的音訊區塊，同時相容 3.8 預設 WAV (RIFF) 與舊版無檔頭 PCM。"""
+    if len(raw_bytes) >= 12 and raw_bytes[:4] == b"RIFF" and raw_bytes[8:12] == b"WAVE":
+        with wave.open(io.BytesIO(raw_bytes), "rb") as wf:
+            rate = wf.getframerate() or default_sample_rate
+            return wf.readframes(wf.getnframes()), rate
+    sample_rate = default_sample_rate
+    m_rate = re.search(r"rate=(\d+)", mime_type or "")
+    if m_rate:
+        sample_rate = int(m_rate.group(1))
+    return raw_bytes, sample_rate
+
+
+def _sanitize_error_detail(detail: str, api_key: str = "", limit: int = 200) -> str:
+    """清理並截斷錯誤訊息至指定字數，絕不外洩 API 金鑰、URL key 參數或認證標頭。"""
+    text = re.sub(r"\s+", " ", str(detail or "")).strip()
+    if api_key:
+        text = text.replace(api_key, "[REDACTED]")
+    text = re.sub(
+        r"([?&](?:api_)?key=)[^&\s\"'<>]+",
+        r"\1[REDACTED]",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(
+        r"(x-goog-api-key\s*[:=]\s*)[^\s,;\"'<>}]+",
+        r"\1[REDACTED]",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(
+        r"(authorization\s*[:=]\s*(?:bearer\s+)?)[^\s,;\"'<>}]+",
+        r"\1[REDACTED]",
+        text,
+        flags=re.IGNORECASE,
+    )
+    text = re.sub(r"AIza[0-9A-Za-z_\-]{10,}", "[REDACTED]", text)
+    return text[:limit]
+
+
 def _synthesize_gemini_tts(
     script: str, out_mp3: Path, lang: str = "zh-TW"
 ) -> tuple[str, float]:
@@ -687,12 +985,7 @@ def _synthesize_gemini_tts(
     group_limit = 1600 if lang == "en" else 850
     groups = _group_turns_for_tts(turns, max_chars=group_limit)
 
-    preferred_model = os.environ.get("GEMINI_TTS_MODEL", "").strip()
-    model_candidates = (
-        (preferred_model,) + DEFAULT_GEMINI_TTS_MODELS
-        if preferred_model
-        else DEFAULT_GEMINI_TTS_MODELS
-    )
+    model_candidates = _resolve_gemini_tts_models()
 
     last_err = ""
     for model in model_candidates:
@@ -701,36 +994,7 @@ def _synthesize_gemini_tts(
         sample_rate = 24000
         ok = True
         for idx, grp in enumerate(groups):
-            dialogue_text = "\n".join(f"{spk}: {txt}" for spk, txt in grp)
-            prompt = cfg["tts_style_prompt"] + "\n\n" + dialogue_text
-            body = {
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {
-                    "responseModalities": ["AUDIO"],
-                    "speechConfig": {
-                        "multiSpeakerVoiceConfig": {
-                            "speakerVoiceConfigs": [
-                                {
-                                    "speaker": active_a,
-                                    "voiceConfig": {
-                                        "prebuiltVoiceConfig": {
-                                            "voiceName": cfg["gemini_voice_a"]
-                                        }
-                                    },
-                                },
-                                {
-                                    "speaker": active_b,
-                                    "voiceConfig": {
-                                        "prebuiltVoiceConfig": {
-                                            "voiceName": cfg["gemini_voice_b"]
-                                        }
-                                    },
-                                },
-                            ]
-                        }
-                    },
-                },
-            }
+            body = _build_gemini_tts_body(model, grp, cfg, active_a, active_b)
             try:
                 resp = httpx.post(
                     url,
@@ -742,17 +1006,30 @@ def _synthesize_gemini_tts(
                     timeout=180.0,
                 )
             except Exception as exc:
-                last_err = f"{model} 連線錯誤：{exc}"
+                err_snippet = _sanitize_error_detail(str(exc), api_key=api_key, limit=200)
+                last_err = f"{model} 連線錯誤：{type(exc).__name__}: {err_snippet}"
                 ok = False
                 break
 
             if resp.status_code != 200:
-                last_err = f"{model} HTTP {resp.status_code}: {resp.text[:300]}"
+                err_snippet = _sanitize_error_detail(resp.text, api_key=api_key, limit=200)
+                last_err = (
+                    f"{model} HTTP {resp.status_code}: {err_snippet}"
+                    if err_snippet
+                    else f"{model} HTTP {resp.status_code}"
+                )
                 ok = False
                 break
 
-            data = resp.json()
-            parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            try:
+                data = resp.json()
+                parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            except Exception as exc:
+                err_snippet = _sanitize_error_detail(str(exc), api_key=api_key, limit=200)
+                last_err = f"{model} 回應 JSON 解析失敗：{err_snippet}"
+                ok = False
+                break
+
             inline = None
             for p in parts:
                 if isinstance(p, dict) and isinstance(p.get("inlineData"), dict):
@@ -764,10 +1041,17 @@ def _synthesize_gemini_tts(
                 break
 
             mime = str(inline.get("mimeType") or "")
-            m_rate = re.search(r"rate=(\d+)", mime)
-            if m_rate:
-                sample_rate = int(m_rate.group(1))
-            pcm_chunk = base64.b64decode(inline["data"])
+            try:
+                raw_chunk = base64.b64decode(inline["data"])
+                pcm_chunk, sample_rate = _decode_gemini_audio_chunk(
+                    raw_chunk, mime, default_sample_rate=sample_rate
+                )
+            except Exception as exc:
+                err_snippet = _sanitize_error_detail(str(exc), api_key=api_key, limit=200)
+                last_err = f"{model} 音訊解碼失敗：{err_snippet}"
+                ok = False
+                break
+
             pcm_all.extend(pcm_chunk)
             if idx + 1 < len(groups):
                 pcm_all.extend(b"\x00" * int(sample_rate * 2 * 0.32))
@@ -775,6 +1059,8 @@ def _synthesize_gemini_tts(
         if ok and pcm_all:
             duration = _pcm_to_mp3(bytes(pcm_all), out_mp3, sample_rate=sample_rate)
             return f"gemini-tts ({model})", duration
+
+        print(f"提示：Gemini TTS ({lang}) 模型失敗，嘗試下一個備援：{last_err}")
 
     raise RuntimeError(f"Gemini 原生 TTS 全部模型失敗：{last_err}")
 

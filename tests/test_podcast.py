@@ -37,7 +37,7 @@ def test_dynamic_selection_scales_with_important_news_count():
     }
     picked_busy = select_podcast_entries(busy_issue)
     assert len(picked_busy) == 9
-    assert target_char_range(len(picked_busy)) == (3000, 3300)
+    assert target_char_range(len(picked_busy)) == (3500, 3800)
 
     # 清淡日：僅 2 則新聞 → 精簡不灌水
     quiet_issue = {
@@ -48,7 +48,7 @@ def test_dynamic_selection_scales_with_important_news_count():
     }
     picked_quiet = select_podcast_entries(quiet_issue)
     assert len(picked_quiet) == 2
-    assert target_char_range(len(picked_quiet)) == (3000, 3300)
+    assert target_char_range(len(picked_quiet)) == (3500, 3800)
 
 
 def test_clean_and_parse_dual_speaker_dialogue():
