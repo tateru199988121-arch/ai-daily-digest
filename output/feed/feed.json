@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-13T07:01:05.213179+08:00",
+  "updated_at": "2026-12-13T07:30:35.094584+08:00",
   "entries": [
+    {
+      "title": "OpenAI 公布 12 篇數學難題證明論文 展現獨家解法",
+      "summary": "OpenAI 透過內部模型針對多項世界級數學難題發表了 12 篇證明論文。此舉與 Anthropic 的研究相互呼應，顯示各大 AI 企業在數學與邏輯推理領域的競爭日益白熱化。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218380",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T08:00:59+09:00",
+      "keywords": [
+        "OpenAI",
+        "mathematics",
+        "research",
+        "Riemann hypothesis"
+      ],
+      "related": []
+    },
+    {
+      "title": "資安專家也差點受騙 AI 徹底改變網路釣魚生態",
+      "summary": "資安高層分享自身差點落入高擬真 AI 釣魚郵件陷阱的經驗。這顯示惡意攻擊者正利用生成式 AI 創造出極難辨識的精準詐騙手法。",
+      "url": "https://zdnet.co.kr/view/?no=20261211192950",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T08:00:03+09:00",
+      "keywords": [
+        "phishing",
+        "security",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 提高 AI 研究自動化風險評估並發布 RSI 預測論文",
+      "summary": "Anthropic 將 AI 研究自動化的風險評估從「低」調升至「不確實」，並延後次期模型的預訓練。同時發布研究預測，在「遞迴自我改善」（RSI）機轉下，AI 能力可能在 2028 年底前急遽加速。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-13T07:57:07+09:00",
+      "keywords": [
+        "Anthropic",
+        "RSI",
+        "AI safety",
+        "research"
+      ],
+      "related": []
+    },
+    {
+      "title": "預估三年內半數企業應用將採用「Vibe Coding」非開發者時代來臨",
+      "summary": "根據 Gartner 報告指出，未來幾年內將有大量企業應用透過 AI 進行「Vibe Coding」製作。這將使非技術背景的員工也能直接建構業務所需軟體，改變企業 IT 組織的角色。",
+      "url": "https://zdnet.co.kr/view/?no=20261213075121",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T07:57:00+09:00",
+      "keywords": [
+        "Vibe Coding",
+        "Gartner",
+        "AI",
+        "enterprise"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 上市一個月後納入那斯達克 100 指數",
+      "summary": "Claude 開發商 Anthropic 在掛牌上市僅一個月後，便宣佈將被納入那斯達克 100 指數。同時，AI 雲端公司 CoreWeave 則在此次調整中被移除。",
+      "url": "https://zdnet.co.kr/view/?no=20261213075026",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T07:50:26+09:00",
+      "keywords": [
+        "Anthropic",
+        "Nasdaq 100",
+        "CoreWeave"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 停止 TensorFlow 新功能開發並轉向維護",
+      "summary": "隨著 PyTorch 成為主流，Google 宣佈停止 TensorFlow 的新功能開發，未來將重心轉為安全性修復與日常維護。此舉確立了 PyTorch 在開源機器學習生態系統中的主導地位。",
+      "url": "https://zdnet.co.kr/view/?no=20261212204516",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T07:20:01+09:00",
+      "keywords": [
+        "TensorFlow",
+        "PyTorch",
+        "Google",
+        "open source"
+      ],
+      "related": []
+    },
     {
       "title": "TensorFlow 2.22 的新功能與變更事項",
       "summary": "TensorFlow 2.22 正式發布，帶來對 Python 3.14 的支援以及 NVIDIA tensorflow-cuda13 套件更新。未來開發資源將集中於修復嚴重錯誤與相依性更新，以確保安全性與穩定性。",
@@ -17,6 +111,37 @@
       "related": []
     },
     {
+      "title": "Google AI 偵測器支援讀取照片與影片編輯歷史",
+      "summary": "Google 升級了其 AI 內容偵測工具 SynthID Detector，除了原本的浮水印檢測外，現在還能讀取 C2PA 內容憑證以確認製作與編輯歷程。這有助於更全面地辨識與追蹤數位多媒體內容的來源。",
+      "url": "https://zdnet.co.kr/view/?no=20261213064808",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T06:48:08+09:00",
+      "keywords": [
+        "SynthID",
+        "Google",
+        "watermark",
+        "C2PA"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳 OpenAI 與 Jony Ive 合作的 AI 裝置發表延期",
+      "summary": "OpenAI 原定與前蘋果設計師 Jony Ive 合作開發的首款消費者 AI 裝置，據傳已將公開發表時間延至 2027 年。這反映出硬體研發與上市時程可能遇到了調整。",
+      "url": "https://zdnet.co.kr/view/?no=20261213064011",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T06:40:11+09:00",
+      "keywords": [
+        "OpenAI",
+        "Jony Ive",
+        "hardware"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 宣稱證明了 Schanuel 猜想",
       "summary": "OpenAI 發表了一份關於證明數學中 Schanuel 猜想的論文或證明文件。這項數學進展展示了 AI 在解決複雜數學難題上的潛力。",
       "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
@@ -28,6 +153,36 @@
         "OpenAI",
         "Schanuel's conjecture",
         "數學"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Ultra 方案價格調整為 Pro 的 10 倍",
+      "summary": "Anthropic 調整了旗下 Claude 訂閱方案的定價結構。這項變動影響了高階 AI 模型的市場定位與用戶成本。",
+      "url": "https://claude.com/pricing",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-12T21:12:15+00:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "pricing"
+      ],
+      "related": []
+    },
+    {
+      "title": "據報導 OpenAI 營收成長顯著放緩",
+      "summary": "有報導指出 OpenAI 目前面臨營收成長放緩的情況。這顯示出當前 AI 商業化與市場需求可能正在經歷轉變期。",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-12T21:00:02+00:00",
+      "keywords": [
+        "OpenAI",
+        "revenue",
+        "business"
       ],
       "related": []
     },
@@ -8328,54 +8483,6 @@
         "datasette-llama-server"
       ],
       "related": []
-    },
-    {
-      "title": "Netflix 前工程師推出閱讀器 Quiver，新聞、Podcast、社群貼文一個時間軸看完",
-      "summary": "Netflix 前軟體工程師 Freddie Carthy 推出了名為 Quiver 的全新閱讀器應用程式。該工具主打將新聞文章、Podcast 與社群貼文整合在同一個時間軸中，提供流暢的閱讀體驗。",
-      "url": "https://technews.tw/2026/12/10/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T23:20:34+00:00",
-      "keywords": [
-        "Quiver",
-        "Freddie Carthy",
-        "閱讀器",
-        "整合"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 說明 ChatGPT 針對「暴力風險」對話的新介入防護機制",
-      "summary": "OpenAI 詳細介紹了 ChatGPT 的新安全防護措施，針對展現持續且令人擔憂之暴力傾向的對話，系統將啟動自動警告、結束對話與暫停帳號存取等介入手段。這項更新回應了外界對 AI 濫用與暴力風險防範的迫切要求。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-09T18:19:04-05:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "暴力風險",
-        "安全防護"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 為 ChatGPT Dot 設置專屬信箱，讓 AI 工作代理持續在雲端運作",
-      "summary": "OpenAI 為 ChatGPT 內的主動式 AI 助理 Dot 推出專屬電子郵件地址功能，用戶無須隨時保持連線即可讓 AI 代理在雲端持續處理工作。這項功能進一步擴展了 AI 助理的獨立作業能力。",
-      "url": "https://technews.tw/2026/12/10/openai_chatgpt_dot-mail/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T23:10:24+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Dot",
-        "AI 助理"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8412,7 +8519,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -8420,7 +8527,7 @@
       "error": null
     },
     "hn": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -8476,7 +8583,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
