@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T23:31:45.421175+08:00",
+  "updated_at": "2026-12-13T00:01:15.530842+08:00",
   "entries": [
     {
       "title": "OpenAI 執行長 Sam Altman 暗示延期發表開發中的 AI 裝置",
@@ -14,6 +14,38 @@
         "Sam Altman",
         "Jony Ive",
         "AI 裝置"
+      ],
+      "related": []
+    },
+    {
+      "title": "ARTEX：AI 自律滲透測試系統",
+      "summary": "ARTEX 是一個基於自託管 LLM 的自動化滲透測試平台，透過計畫代理與工作代理的閉環協作來執行實際工具與記錄結果。系統結合了資產圖譜與探索圖譜來追蹤測試進度與驗證目標。這項技術有助於自動化並追蹤資產的安全漏洞檢測過程。",
+      "url": "https://news.hada.io/topic?id=38859&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T23:39:37+09:00",
+      "keywords": [
+        "ARTEX",
+        "LLM",
+        "滲透測試",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "大規模進化策略：超越強化学習的 LLM 微調",
+      "summary": "本研究利用進化策略（ES）成功實現了擁有數十億參數之 LLM 的全參數微調。透過回應單位獎勵進行優化，在稀疏且延遲結果的任務中取得了比傳統強化学習更好的微調成果。這展現了在大規模參數空間中，僅需較小的個體群規模即可找到優良解的潛力。",
+      "url": "https://news.hada.io/topic?id=38858&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T23:36:36+09:00",
+      "keywords": [
+        "LLM",
+        "強化学習",
+        "微調",
+        "進化策略"
       ],
       "related": []
     },
@@ -8602,38 +8634,6 @@
         "基礎設施"
       ],
       "related": []
-    },
-    {
-      "title": "Mazda 與 OpenAI 攜手以 Astra 重新思考汽車設計流程",
-      "summary": "Mazda 與 OpenAI 合作探索將名為 Astra 的 AI Agent 應用於汽車設計，透過模擬來測試碰撞元件、改善空氣力學並指導未來研發。這展示了 AI Agent 正從軟體領域深入傳統製造與複雜工業工程設計。",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:openai",
-      "published_at": "2026-12-09T16:00:00+00:00",
-      "keywords": [
-        "Mazda",
-        "OpenAI",
-        "Astra",
-        "汽車設計"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
-      "summary": "firecrawl/firecrawl 是一個超過 21 萬顆星的 TypeScript 開源專案，定位為讓 AI Agent 更聰明的知識基礎設施，能將 Agent 連接至網頁與 Alexandria 資料庫。這類網頁抓取與結構化資料工具是建置實用 AI Agent 不可或缺的底層元件。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "category": "開發工具",
-      "score": 6,
-      "source": "github_ai",
-      "published_at": "2026-12-09T15:54:00+00:00",
-      "keywords": [
-        "GitHub",
-        "Firecrawl",
-        "AI Agent",
-        "知識基礎設施"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8666,7 +8666,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -8678,7 +8678,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
