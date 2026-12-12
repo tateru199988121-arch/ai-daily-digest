@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-13T02:00:44.403284+08:00",
+  "updated_at": "2026-12-13T03:00:42.225504+08:00",
   "entries": [
+    {
+      "title": "使用 Astra 6.3 Ultra 生成極致 AI 風格影片",
+      "summary": "有開發者在 ChatGPT iOS 的 Work 模式下，對 Astra 6.3 Ultra 輸入生成極致 AI 垃圾影片的提示詞。這展示了當前多模態模型在特定指令下的極端創作表現。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4ijrrlntc2q",
+      "category": "應用",
+      "score": 5,
+      "source": "bluesky",
+      "published_at": "2026-12-12T18:25:38.694000+00:00",
+      "keywords": [
+        "Astra 6.3 Ultra",
+        "ChatGPT",
+        "iOS"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 證明 abc 猜想",
+      "summary": "OpenAI 透過研究論文證明了數學界著名的 abc 猜想。這項成果展示了 AI 在解決複雜數學問題上的潛力。",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "category": "研究",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-12T18:11:14+00:00",
+      "keywords": [
+        "OpenAI",
+        "abc conjecture",
+        "數學"
+      ],
+      "related": []
+    },
     {
       "title": "前 OpenAI 與 Anthropic 安全專家轉向國會遊說，呼籲約束前雇主",
       "summary": "前 OpenAI 和 Anthropic 的安全員工正推動立法以放慢前沿 AI 開發步伐。他們擔憂實驗室內部的競爭壓力已破壞了確保 AI 安全的努力。此舉凸顯產業界對安全監管的急迫訴求。",
@@ -8461,72 +8491,11 @@
         "Small Language Models"
       ],
       "related": []
-    },
-    {
-      "title": "Claude 推出全新探索頁面，可瀏覽同事與公開精選的 Artifacts",
-      "summary": "Anthropic 為 Claude 推出新的探索頁面，讓使用者能輕鬆找到同事建立的 Artifacts，同時也上線了精選的公開 Artifacts 頁面。這項更新有助於團隊共享 AI 生成的互動內容與工具，進一步提升協作效率。",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T19:00:00+00:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Artifacts"
-      ],
-      "related": []
-    },
-    {
-      "title": "Kimi K3.1 Pro 在新網路攻防靶場表現媲美 Claude Mythos 5",
-      "summary": "最新測試顯示，Kimi K3.1 Pro 在新的網路攻防靶場（cyber ranges）中，展現出與 Claude Mythos 5 相當的效能。這代表頂尖模型在資安攻防領域的競爭持續加劇，也突顯評估模型網路安全能力的重要性。",
-      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-      "category": "新模型",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-09T18:24:12+00:00",
-      "keywords": [
-        "Kimi K3.1 Pro",
-        "Claude Mythos 5",
-        "網路安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "Matthew Prince 的資安警告在 X 引發加密貨幣社群與 Cloudflare 的對立",
-      "summary": "Cloudflare 執行長 Matthew Prince 在 X 上引用轉發用戶 Sami Ferahi 批評 Bitcoin 持有者的貼文，並模糊提及 Bitcoin 存在安全漏洞。此舉迅速引發加密貨幣社群的強烈反彈，讓 X 演變成加密貨幣社群與 Cloudflare 之間的論戰。由於 Cloudflare 在網路基礎設施中具關鍵地位，執行長對 Bitcoin 安全性的公開表態格外受到關注。",
-      "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-09T13:20:18-05:00",
-      "keywords": [
-        "Cloudflare",
-        "Matthew Prince",
-        "Bitcoin",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用執行階段診斷更快解決 NCCL 通訊問題",
-      "summary": "Nvidia 發布了關於使用執行階段診斷來更快解決 NCCL 通訊問題的技術文章。這有助於開發者在進行高效能運算與分散式訓練時，更迅速地排查通訊瓶頸。",
-      "url": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-09T18:09:51+00:00",
-      "keywords": [
-        "NCCL",
-        "Nvidia",
-        "Runtime Diagnostics"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "deepmind": {
@@ -8558,7 +8527,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -8602,7 +8571,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "wired_ai": {
@@ -8654,7 +8623,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 4,
       "error": null
     }
   }
