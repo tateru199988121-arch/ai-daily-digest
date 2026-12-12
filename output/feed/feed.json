@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-12T18:00:30.617198+08:00",
+  "updated_at": "2026-12-12T19:00:59.579710+08:00",
   "entries": [
+    {
+      "title": "德州資料中心投資計畫達 4 兆美元，但三分之二的專案尚無客戶",
+      "summary": "美國德州計畫中的資料中心投資高達 4 兆美元，但其中三分之二的業務尚未獲得客戶，且佔了整體電力申請容量的 61%。這顯示出 AI 熱潮帶動的資料中心投資計畫可能已經超越了實際市場需求。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218378",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T19:42:01+09:00",
+      "keywords": [
+        "資料中心",
+        "ERCOT",
+        "AI 投資"
+      ],
+      "related": []
+    },
+    {
+      "title": "WhatsApp 推出詐騙警示工具，運作方式公開",
+      "summary": "WhatsApp 推出了全新功能，利用裝置端本機執行的 AI 來偵測潛在詐騙、暫時封鎖聊天室，並提供替代方案以保護使用者隱私與安全。這項工具能在不將對話上傳雲端的情況下提供即時防護。",
+      "url": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-12T10:30:00+00:00",
+      "keywords": [
+        "WhatsApp",
+        "AI",
+        "Scam Alert"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國 AI 下載實名制引發中國反彈，MiniMax 負責人甚至分享 Torrent",
+      "summary": "美國國會發起法案，要求下載特定標準的中國 AI 模型時必須進行身分驗證，引發中國 AI 業界強烈反彈。MiniMax 的開源負責人公開分享了 11 個 AI 模型的 Torrent 資訊以質疑法案的實效性，業內也認為此舉可能反而助長中國 AI 平台的成長。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218377",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T19:13:16+09:00",
+      "keywords": [
+        "MiniMax",
+        "開源模型",
+        "美國立法"
+      ],
+      "related": []
+    },
     {
       "title": "日立聯手 Sakana AI 合作守護鐵路與工廠安全",
       "summary": "日立與日本新創 Sakana AI 合作，在鐵路、能源和製造系統環境中驗證 AI 資安技術。AI 將負責找出漏洞、評估影響並擬定修補方案，但最終上線決定權仍交由人類專家掌控。雙方亦將共同研究採用日本自研模型的主權 AI 基礎設施。",
@@ -29,6 +74,21 @@
         "OpenAI",
         "misalignment",
         "AI 安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "應該允許 AI 達到什麼程度的自主性？",
+      "summary": "本文透過歷史上的間諜案引出資訊安全與組織內權限管理的難題，探討在人工智慧時代中，應該賦予 AI 多少程度的自主權限。這有助於組織在提升效率與防範機密外洩之間取得平衡。",
+      "url": "https://zdnet.co.kr/view/?no=20261212181028",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T18:10:28+09:00",
+      "keywords": [
+        "AI",
+        "自主性",
+        "資訊安全"
       ],
       "related": []
     },
@@ -228,6 +288,21 @@
         "M4",
         "AI安全",
         "開源策略"
+      ],
+      "related": []
+    },
+    {
+      "title": "終端機用編碼代理 Crush 1.0 發布",
+      "summary": "Crush 是一款可連接所需 AI 模型並在終端機中執行程式碼修改與指令的編碼代理。1.0 版本新增了使用者與代理可互相交出鍵盤控制權的互動式終端機，並針對長對話進行智慧壓縮以節省上下文空間。",
+      "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T15:38:17+09:00",
+      "keywords": [
+        "Crush",
+        "Turtle",
+        "AI coding agent"
       ],
       "related": []
     },
@@ -8519,21 +8594,6 @@
         "基礎架構"
       ],
       "related": []
-    },
-    {
-      "title": "台灣主權 AI 聚焦小型專業模型，政府帶頭採購助拓市場",
-      "summary": "數位發展部長林宜敬於新加坡論壇分享台灣主權 AI 策略，指出台灣將聚焦發展小型專業模型，並由政府帶頭採購以協助本土業者拓展市場。這為資源有限的國家提供了一條務實且具差異化的主權 AI 發展路徑。",
-      "url": "https://technews.tw/2026/12/09/taiwan-sovereign-ai-small-models-government-procurement/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T10:00:47+00:00",
-      "keywords": [
-        "台灣",
-        "主權 AI",
-        "小型專業模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8574,7 +8634,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 4,
+      "count": 1,
       "error": null
     },
     "hn": {
@@ -8618,7 +8678,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -8630,11 +8690,11 @@
       "error": null
     },
     "inside_tw": {
-      "count": 7,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "jp_publickey": {
