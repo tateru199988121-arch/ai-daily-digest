@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-12T14:01:25.468054+08:00",
+  "updated_at": "2026-12-12T14:31:10.938588+08:00",
   "entries": [
+    {
+      "title": "美國 17 個州失業保險系統遭受網路攻擊，馬里蘭州宣布進入緊急狀態",
+      "summary": "美國至少 17 個州的失業保險系統遭到網路攻擊，迫使多州暫停線上服務，其中馬里蘭州更判定攻擊涉及 AI 並首次宣布進入緊急狀態。此事件凸顯了關鍵公共基礎設施面臨基於 AI 的新型網路安全威脅。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218370",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T15:25:05+09:00",
+      "keywords": [
+        "AI",
+        "cyber attack",
+        "실업보험"
+      ],
+      "related": []
+    },
+    {
+      "title": "馬斯克為防止資料中心噪音建造 20 公尺高隔音牆",
+      "summary": "針對美國密西西比州資料中心發電設施產生的噪音引發居民抗議與訴訟，馬斯克下令建造高達約 20 公尺的大型隔音牆。這項罕見的巨大工程反映出大型資料中心擴建所帶來的社區環境挑戰。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T15:10:05+09:00",
+      "keywords": [
+        "Elon Musk",
+        "data center",
+        "소음"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 在電腦諮詢中捕捉到中風疑似症狀並建議急診",
+      "summary": "一名 60 歲男子在與 ChatGPT 進行日常電腦技術支援對話時，AI 發現其輸入文字與表達異常並建議就醫，最終確診為暫時性腦缺血發作。這顯示 AI 在非醫療專屬對話中也能敏銳察覺健康異常，具備潛在的醫療輔助價值。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218366",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T14:59:48+09:00",
+      "keywords": [
+        "ChatGPT",
+        "medical",
+        "뇌졸중"
+      ],
+      "related": []
+    },
     {
       "title": "人工智慧領域已出現某種程度的「軟性國有化」",
       "summary": "目前控制AI唯一的實質監管力量來自國家安全機構，導致該領域已經出現一定程度的「軟性國有化」現象。這項發展凸顯出國家安全在當前AI發展與治理中所扮演的核心角色。",
@@ -362,6 +407,21 @@
         "obra/superpowers",
         "agent",
         "Shell"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 即將帶來前所未見的貧富差距",
+      "summary": "這則報導探討了人工智慧可能對全球經濟與社會結構造成的影響，預期將帶來前所未見的收入不平等現象。這對未來政策制定與勞動市場結構具有深遠的警示意義。",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-11T22:36:40+00:00",
+      "keywords": [
+        "AI",
+        "income inequality",
+        "경제"
       ],
       "related": []
     },
@@ -8506,83 +8566,6 @@
         "半導體進口"
       ],
       "related": []
-    },
-    {
-      "title": "恩智浦打造從資料中心到實體 AI 可信任架構，搶攻兆美元市場商機",
-      "summary": "NXP Semiconductors 在台北創新技術峰會上展示從資料中心延伸至實體 AI 的可信任架構，瞄準兆美元規模的市場商機。這顯示邊緣運算與車用半導體大廠正積極強化實體 AI 裝置的安全性與整合能力。",
-      "url": "https://technews.tw/2026/12/09/nxp-builds-a-trusted-architecture-for-ai-data-centers/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T06:20:53+00:00",
-      "keywords": [
-        "NXP",
-        "實體 AI",
-        "資料中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "川普 AI 專案小組將開資安圓桌會，邀企業巨頭研議深化聯防",
-      "summary": "美國政府官員透露，總統川普的 AI 專案小組將舉辦資安圓桌會議，邀集銀行與公私部門企業巨頭共同研議深化資安聯防。這顯示美國政府正積極強化關鍵基礎設施對 AI 時代資安威脅的應對能力。",
-      "url": "https://technews.tw/2026/12/09/trump-ai-task-force-to-host-cybersecurity-roundtable-with-critical-infrastructure-executives/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T06:20:03+00:00",
-      "keywords": [
-        "美國政府",
-        "AI 專案小組",
-        "資安聯防"
-      ],
-      "related": []
-    },
-    {
-      "title": "政策更新：禁止使用 Claude 研究破解密碼學的方法",
-      "summary": "相關政策現已明文禁止使用者利用 Claude 來研究破解密碼學的方法。這顯示 AI 模型供應商正進一步收緊資安與高風險領域的使用限制，以防範大型語言模型被濫用於破壞加密安全。",
-      "url": "https://www.anthropic.com/legal/aup",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-09T06:18:25+00:00",
-      "keywords": [
-        "Claude",
-        "密碼學",
-        "AI政策",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "加拿大槍手犯案前短暫繞過 ChatGPT 防護，OpenAI 遭控助長犯罪計畫",
-      "summary": "一起針對 OpenAI 的訴訟揭露，今年 2 月在加拿大犯下校園槍擊案的槍手曾在數秒內突破 ChatGPT 的安全防護，原告指控此舉助長了犯罪計畫。這起案件再次將 AI 聊天機器人的越獄防禦能力與法律責任推上風口浪尖。",
-      "url": "https://technews.tw/2026/12/09/canadian-school-shooter-explored-violent-fantasies-with-chatgpt-and-got-little-pushback/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T06:10:58+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "AI 安全",
-        "訴訟"
-      ],
-      "related": []
-    },
-    {
-      "title": "2025 年全球通路 SSD 出貨量年減 19%，前十大模組廠囊括 95% 市場",
-      "summary": "根據 TrendForce 最新研究，2025 年全球通路 client SSD 市場呈現量縮價揚格局，出貨量年減 19%，且前十大模組廠市占率高達 95%。這反映出儲存市場高度集中化與消費端需求調整的現況。",
-      "url": "https://technews.tw/2026/12/09/2025-global-channel-ssd-shipments-drop-top-modules-capture-market/",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T06:05:56+00:00",
-      "keywords": [
-        "TrendForce",
-        "SSD",
-        "記憶體市場"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8675,7 +8658,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
