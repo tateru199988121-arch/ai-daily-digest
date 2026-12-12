@@ -54,7 +54,7 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
             "每行必須以 `Maya：` 或 `Liam：` 開頭。開場第一句請自然帶過「本節目由 AI 語音為您播報」，並以英文名字 Maya 與 Liam 自我介紹與互稱。"
             "把相關新聞串成主題自然聊天，穿插口語互動與技術／產業觀點；若有台灣上架、台灣企業或半導體供應鏈相關在地消息，請自然重點提及。不要條列唸稿、不要 Markdown、不要舞台括號、不要網址。"
         ),
-        "char_ranges": ((750, 1050), (1350, 1800), (1900, 2500)),
+        "char_ranges": ((3000, 3300), (3000, 3300), (3000, 3300)),
         "chars_per_sec": 4.4,
     },
     "ja": {
@@ -78,7 +78,7 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
             "各発言行は必ず `Maya：` または `Liam：` で始めてください。冒頭で「AI音声でお届けします」と自然に一言入れ、ホスト名は Maya（マヤ）と Liam（リアム）と名乗ってください。"
             "関連ニュースをまとめて会話のように深掘りし、日本国内でのサービス提供開始・日本企業導入・日本のエンジニアやビジネスパーソンへの影響も積極的に語ってください。Markdown記号・ト書き括弧・URLは一切書かないでください。"
         ),
-        "char_ranges": ((850, 1150), (1500, 2000), (2100, 2700)),
+        "char_ranges": ((3300, 3700), (3300, 3700), (3300, 3700)),
         "chars_per_sec": 5.2,
     },
     "ko": {
@@ -102,7 +102,7 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
             "모든 대사는 반드시 `Maya：` 또는 `Liam：`으로 시작해야 합니다. 오프닝에 'AI 음성으로 전해드리는 방송입니다'를 자연스럽게 포함하고, 진행자 이름은 영어 이름 Maya(마야)와 Liam(리암)으로 소개하세요. "
             "관련 뉴스들을 주제별로 엮어 개발자와 업계 관점에서 깊이 있게 대화하고, 한국 출시 소식·국내 기업 및 한국 사용자에게 미치는 영향도 자연스럽게 강조하세요. 마크다운 기호, 괄호 지문, URL은 절대 넣지 마세요."
         ),
-        "char_ranges": ((800, 1100), (1400, 1900), (1950, 2550)),
+        "char_ranges": ((3250, 3650), (3250, 3650), (3250, 3650)),
         "chars_per_sec": 4.8,
     },
     "en": {
@@ -128,7 +128,7 @@ LANG_CONFIGS: dict[str, dict[str, Any]] = {
             "Briefly disclose at the intro that the show is hosted by AI voices. "
             "Group related stories naturally into a real conversation; no markdown symbols, no stage directions in brackets, and no URLs."
         ),
-        "char_ranges": ((1800, 2500), (3000, 4200), (4200, 5600)),
+        "char_ranges": ((7900, 8700), (7900, 8700), (7900, 8700)),
         "chars_per_sec": 13.5,
     },
 }
