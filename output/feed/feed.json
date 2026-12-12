@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:01:15.530842+08:00",
+  "updated_at": "2026-12-13T01:00:37.837984+08:00",
   "entries": [
     {
       "title": "OpenAI 執行長 Sam Altman 暗示延期發表開發中的 AI 裝置",
@@ -8540,100 +8540,6 @@
         "AI Agent"
       ],
       "related": []
-    },
-    {
-      "title": "Google 共同設計專為政策制定者打造的 AI 研究助理 Policy Compass",
-      "summary": "Google 宣布正在共同設計名為 Policy Compass 的 AI 助理，協助南非的政策制定者測試政策草案。這項合作將 AI 研究輔助能力導入公共政策評估流程，展現生成式 AI 在政府治理與公共部門的實際落地方向。透過在草案階段進行測試與分析，有助於提升政策規劃的品質與效率。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "keywords": [
-        "Google",
-        "Policy Compass",
-        "公共政策",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "曾將 Fig 賣給 Amazon 的創辦人募資 4,100 萬美元，將 vibe coding 帶入企業",
-      "summary": "曾將 Fig 出售給 Amazon 的創辦人為新創公司 Hercules 完成 4,100 萬美元募資，投資方包含 General Catalyst 與 a16z。Hercules 旨在協助企業以 AI 生成的客製化應用程式取代現成軟體，顯示創投界正高度看好 vibe coding 在企業軟體市場的潛力。",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T17:00:00+00:00",
-      "keywords": [
-        "Hercules",
-        "vibe coding",
-        "a16z",
-        "General Catalyst"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 耗水量極為龐大：科學家正揭露其真實規模",
-      "summary": "科學界正進一步揭示人工智慧運作背後的龐大水資源消耗規模。這類研究凸顯了 AI 基礎設施擴張對環境資源的衝擊，也成為各界討論算力發展與永續平衡的焦點。",
-      "url": "https://www.nature.com/articles/d41586-026-04017-8",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-09T16:43:20+00:00",
-      "keywords": [
-        "AI",
-        "水資源",
-        "環境影響"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
-      "summary": "NousResearch/hermes-agent 是由 NousResearch 推出、獲得超過 26 萬顆星的 Python 專案，主打成為「能與使用者一同成長的 Agent」。這反映出具備長期適應與個人化能力的開源 AI Agent 框架正成為社群焦點。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "category": "開發工具",
-      "score": 6,
-      "source": "github_ai",
-      "published_at": "2026-12-09T16:33:13+00:00",
-      "keywords": [
-        "GitHub",
-        "NousResearch",
-        "hermes-agent",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：morluto/rea",
-      "summary": "morluto/rea 是一個逼近 50 萬顆星的 TypeScript 熱門專案，主打能對從應用程式行為到原生二進位檔的任何目標進行逆向工程與重新構想。其在社群的超高熱度顯示 AI 輔助逆向工程工具正受到開發者與安全研究人員高度關注。",
-      "url": "https://github.com/morluto/rea",
-      "category": "開發工具",
-      "score": 6,
-      "source": "github_ai",
-      "published_at": "2026-12-09T16:32:49+00:00",
-      "keywords": [
-        "GitHub",
-        "morluto/rea",
-        "逆向工程"
-      ],
-      "related": []
-    },
-    {
-      "title": "億萬富豪投資人 Chamath Palihapitiya 押注亞利桑那州成為下一個 AI 資料中心熱點",
-      "summary": "投資人 Chamath Palihapitiya 與 Anita Verma-Lallian 投入數億美元，看好美國亞利桑那州成為下一個 AI 基礎設施樞紐。隨著美國各地資料中心開發面臨電力限制與當地社區反對，尋找合適的新據點成為產業關鍵。這筆投資反映出 AI 算力擴張下，基礎設施選址與能源供應正成為資本布局的核心戰場。",
-      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T16:30:00+00:00",
-      "keywords": [
-        "Chamath Palihapitiya",
-        "Arizona",
-        "AI 資料中心",
-        "基礎設施"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8666,7 +8572,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 2,
       "error": null
     },
     "theverge_ai": {
@@ -8678,7 +8584,7 @@
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
@@ -8698,7 +8604,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "pytorch": {
@@ -8758,8 +8664,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-11&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
