@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:01:21.452918+08:00",
+  "updated_at": "2026-12-13T05:31:10.769547+08:00",
   "entries": [
     {
       "title": "Google 可能已暫停與資料標註新創 Mercor 的合作",
@@ -13,6 +13,21 @@
         "Google",
         "Mercor",
         "data labeling"
+      ],
+      "related": []
+    },
+    {
+      "title": "人類擁有權利，機器則無",
+      "summary": "評論指出 AI 企業不應一方面以言論自由為由逃避監管，另一方面又將 AI 的行為推託為機紀運作以規避責任。隨著 AI 從言論走向實際行動，開發與部署系統的企業必須為其結果承擔責任。",
+      "url": "https://news.hada.io/topic?id=38867&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T05:39:34+09:00",
+      "keywords": [
+        "AI 責任",
+        "言論自由",
+        "AI 規範"
       ],
       "related": []
     },
@@ -1368,6 +1383,21 @@
         "OpenAI",
         "GPT-6.3 Astra",
         "Terminal-Bench"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：為什麼 Anthropic 不推出軟體工廠？",
+      "summary": "有開發者在 Hacker News 上提問，探討為何 Anthropic 未推出類似軟體工廠的整合服務。這引發了社群對於 AI 程式碼生成與自動化開發工具未來走向的討論。",
+      "url": "https://news.ycombinator.com/item?id=50859956",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-11T22:04:24+00:00",
+      "keywords": [
+        "Anthropic",
+        "software factory",
+        "Hacker News"
       ],
       "related": []
     },
@@ -8472,54 +8502,6 @@
         "8-K"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 公布實際查詢的能源與水資源消耗新數據",
-      "summary": "OpenAI 發布了關於實際查詢樣本的能源與水資源消耗的新數據。儘管每次查詢的推理次數大幅增加，中位數查詢消耗 0.33 Wh 的表現仍與兩年前的 LLMs 相同，顯示出顯著的效率提升。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4bcingo722v",
-      "category": "產業",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-09T21:26:37.988000+00:00",
-      "keywords": [
-        "OpenAI",
-        "LLM",
-        "energy",
-        "efficiency"
-      ],
-      "related": []
-    },
-    {
-      "title": "World Mechanics 募資 3,000 萬美元，深入解析驅動機器人的 AI",
-      "summary": "新創研究機構 World Mechanics 宣布以 3,000 萬美元資金啟動，目標是深入神經網路內部，研究生成式 AI 如何理解物理世界。這項工作對提升機器人 AI 的可解釋性與真實世界可靠性具有重要意義。",
-      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T21:17:22+00:00",
-      "keywords": [
-        "World Mechanics",
-        "機器人",
-        "神經網路",
-        "物理世界"
-      ],
-      "related": []
-    },
-    {
-      "title": "未封存的簡訊顯示 Alice Huang 涉嫌走私 Nvidia 晶片至中國的指控",
-      "summary": "美國首起針對 Nvidia 晶片走私案的起訴書中，相關簡訊內容曝光了 Alice Huang 的涉案角色。這些法律文件同時也觸及了執行長 Jensen Huang 相關的失誤。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-09T21:15:28+00:00",
-      "keywords": [
-        "Nvidia",
-        "Alice Huang",
-        "Jensen Huang",
-        "晶片走私"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8596,7 +8578,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "mit_tr_ai": {
