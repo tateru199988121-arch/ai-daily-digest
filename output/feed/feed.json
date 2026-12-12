@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-13T01:00:37.837984+08:00",
+  "updated_at": "2026-12-13T01:31:18.819153+08:00",
   "entries": [
+    {
+      "title": "據報 OpenAI 營收成長明顯放緩",
+      "summary": "根據報導，OpenAI 在 11 月份未能達成大部分的營收目標。這顯示出該公司在快速成長的過程中，可能面臨營收動能放緩的挑戰。",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-12T17:27:55+00:00",
+      "keywords": [
+        "OpenAI",
+        "營收",
+        "財務狀況"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 的新水電消耗數據忽略了大局",
+      "summary": "OpenAI 在技術報告與部落格中指出，單次 ChatGPT 查詢的中位數耗電量為 0.33 瓦特小時。然而評論指出，這種計算方式忽略了資料中心對當地社區實際造成的環境衝擊。",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-12T12:24:57-05:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "環境影響"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "summary": "NousResearch 推出了名為 hermes-agent 的 Python 開源專案，主打是一個會隨著使用者一同成長的 AI agent。該專案在 GitHub 上獲得高度關注。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "新模型",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-12T17:24:56+00:00",
+      "keywords": [
+        "NousResearch",
+        "hermes-agent",
+        "Python"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: Qwen4-35B-A3B-KoCocoa-rsLoRA 韓英特化 33MB 獨立型 GGUF/PEFT LoRA 配接器",
+      "summary": "開發者推出了針對 Qwen4-35B-A3B 的 33MB 韓英特化 rsLoRA 配接器，支援 GGUF 與 PyTorch PEFT 格式。使用者無需重新合併或量化，就能直接搭配現有的基礎模型使用。",
+      "url": "https://news.hada.io/topic?id=38863&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T01:12:14+09:00",
+      "keywords": [
+        "Qwen4",
+        "rsLoRA",
+        "GGUF",
+        "PEFT"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 執行長 Sam Altman 暗示延期發表開發中的 AI 裝置",
       "summary": "OpenAI 原本計畫與前蘋果設計師 Jony Ive 合作於 2026 年內推出 AI 硬體裝置，但執行長 Sam Altman 最新暗示將不會在 2026 年發表。這代表該硬體產品的問世時程將延後。",
@@ -46,6 +107,21 @@
         "強化学習",
         "微調",
         "進化策略"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：morluto/rea",
+      "summary": "rea 是一個 TypeScript 開發的熱門開源專案，主打能對任何應用程式行為到原生二進位檔進行逆向工程。這為開發者提供了一種重新想像與分析軟體運作方式的新途徑。",
+      "url": "https://github.com/morluto/rea",
+      "category": "開發工具",
+      "score": 6,
+      "source": "github_ai",
+      "published_at": "2026-12-12T14:15:19+00:00",
+      "keywords": [
+        "rea",
+        "TypeScript",
+        "Reverse engineer"
       ],
       "related": []
     },
@@ -580,6 +656,21 @@
         "ChatGPT",
         "medical",
         "뇌졸중"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
+      "summary": "Firecrawl 是一個 TypeScript 開發的知識基礎設施專案，旨在讓 AI agent 連接網路並變得更聰明。透過此工具，開發者能更有效率地將網頁內容轉化為 agent 可用的資料。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "開發工具",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-12T05:20:36+00:00",
+      "keywords": [
+        "Firecrawl",
+        "TypeScript",
+        "agent"
       ],
       "related": []
     },
@@ -8510,36 +8601,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 嘗試阻止 Claude 被用於破解安全系統",
-      "summary": "Anthropic 正在採取措施，嘗試阻止旗下的 Claude 被用於破解安全系統。這反映出 AI 模型在防範資安濫用方面面臨持續挑戰，也顯示模型開發商正積極強化安全防護。",
-      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-09T17:06:21+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "資訊安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "會自動喚醒的代理：CUGA 如何聆聽、行動並回報",
-      "summary": "Hugging Face 發布文章介紹名為 CUGA 的 AI Agent，說明其如何具備主動喚醒、聆聽、執行行動與回報結果的運作方式。這代表 AI 代理正從被動回應指令，進一步朝向能持續感知事件並自主執行與回報的架構演進。對開發自主代理系統的工程師而言，這類設計模式值得關注。",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-09T17:04:49+00:00",
-      "keywords": [
-        "Hugging Face",
-        "CUGA",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8572,11 +8633,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -8584,7 +8645,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 5,
       "error": null
     },
     "hf_papers": {
@@ -8664,8 +8725,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-11&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
