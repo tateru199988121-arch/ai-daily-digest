@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-12T10:31:15.367447+08:00",
+  "updated_at": "2026-12-12T11:01:34.603850+08:00",
   "entries": [
+    {
+      "title": "免費工具「tsuzuri」讓AI編碼代理以一句一句方式撰寫與審查日文文章",
+      "summary": "針對AI一次性產出長篇日文文章難以微調的問題，推出名為「tsuzuri」的免費技能與瀏覽應用程式。它能讓AI編碼代理帶領寫作意圖與文法功能，逐句撰寫與審查文章並支援差異比對。",
+      "url": "https://gigazine.net/news/20261212-tsuzuri/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-12T12:00:00+09:00",
+      "keywords": [
+        "tsuzuri",
+        "AI agent",
+        "coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "現今AI模型能力與經濟實際應用之間存在十年的落差",
+      "summary": "評論指出，目前AI模型能做到的事情與經濟體實際全面利用這些能力之間，存在超過十年的落差。這意味著即便AI技術發展現在停止，未來幾年仍將持續帶來巨大的經濟與社會變革。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n",
+      "category": "研究",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-12T02:38:11.989000+00:00",
+      "keywords": [
+        "AI",
+        "capability",
+        "economy"
+      ],
+      "related": []
+    },
+    {
+      "title": "Databricks高管：企業評估AI應看工作成本而非Token數量",
+      "summary": "Databricks亞太及日本區副總裁指出，企業不應過度迷信Token使用量，而應關注每個工作任務的實際成本與效益。透過評估不同模型的耗費與時間，才能正確衡量AI代理的導入成效。",
+      "url": "https://zdnet.co.kr/view/?no=20261211145354",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T11:04:50+09:00",
+      "keywords": [
+        "Databricks",
+        "AI agent",
+        "token"
+      ],
+      "related": []
+    },
+    {
+      "title": "專家指出：AI競爭力取決於資料中心營運而非單純容量",
+      "summary": "施耐德電機副總裁表示，AI基礎設施的國家競爭力不只取決於運算容量，更在於能否整合電力、冷卻、建置速度與營運穩定性。如何高效運作已成為決定AI實力的關鍵因素。",
+      "url": "https://zdnet.co.kr/view/?no=20261212110241",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T11:02:41+09:00",
+      "keywords": [
+        "AI",
+        "data center",
+        "Schneider Electric"
+      ],
+      "related": []
+    },
+    {
+      "title": "GSMA懸賞徵求能阻止金融詐欺的AI企業",
+      "summary": "GSMA宣佈將提供資金支援，協助利用AI檢測金融詐欺並提供在地化語言金融諮詢的企業。此舉旨在減少非洲與亞洲行動金融普及地區的詐欺受害情況並保護弱勢族群。",
+      "url": "https://zdnet.co.kr/view/?no=20261212103434",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T10:34:34+09:00",
+      "keywords": [
+        "GSMA",
+        "AI",
+        "fintech"
+      ],
+      "related": []
+    },
     {
       "title": "GPT-6.3 Astra 在 AA 評估中比 Claude Fable 5.2 低 1 分，但成本僅約四分之一",
       "summary": "GPT-6.3 Astra 在最大推論設定下的 Artificial Analysis Intelligence Index 獲得 64 分，名列第二，比 Claude Fable 5.2 低 1 分。在成本方面，Astra 每項任務花費 6.13 美元，遠低於 Fable 5.2 的 26.54 美元。",
@@ -8713,84 +8788,6 @@
         "大盤績效"
       ],
       "related": []
-    },
-    {
-      "title": "李飛飛出任 AMD 首席科學家首發聲：AI 治理落後技術發展、籲建公共算力",
-      "summary": "AMD 於 11 月中旬完成以 82 億美元股票收購李飛飛所創公司後，出任 AMD 首席科學家的李飛飛首度發聲，指出目前 AI 治理遠落後於技術發展，並呼籲建立公共算力以進行獨立檢驗。她的觀點為產學界平衡 AI 創新與公共安全提供了重要方向。",
-      "url": "https://infosecu.technews.tw/2026/12/09/fei-fei-li-amd-three-weeks-us-lacks-frontier-ai-evaluation/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T03:00:51+00:00",
-      "keywords": [
-        "李飛飛",
-        "AMD",
-        "AI 治理",
-        "公共算力"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟呼籲美國明年上半年完成 AI 安全立法，限制高風險 AI 研發及使用",
-      "summary": "iThome 報導微軟呼籲美國國會於 2027 年上半年完成 AI 安全立法，並提出 5 項政策建議。微軟期盼在 AI 進一步脫離人類控制之前，儘速建立針對高風險 AI 研發與使用的必要監管機制。",
-      "url": "https://www.ithome.com.tw/news/181142",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T11:00:00+08:00",
-      "keywords": [
-        "Microsoft",
-        "AI 安全立法",
-        "AI 監管"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI Agent 能自主做事了，為何企業還不敢放手？叡揚資訊解析治理關鍵",
-      "summary": "雖然 AI Agent 已具備自主規劃流程的能力，但企業在實際導入時仍抱持謹慎態度。叡揚資訊分析指出，可信任的資料基礎與完善的治理機制，才是企業放心讓 AI Agent 落地的核心關鍵。",
-      "url": "https://technews.tw/2026/12/09/ai-agents-autonomous-work-enterprise-trust-governance-deployment/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:56:10+00:00",
-      "keywords": [
-        "AI Agent",
-        "企業治理",
-        "叡揚資訊"
-      ],
-      "related": []
-    },
-    {
-      "title": "兩家庭控 ChatGPT 涉兒子之死，英國醫界憂 AI 健康建議風險",
-      "summary": "BBC 報導指出，來自美國與黎巴嫩的兩個家庭指控 OpenAI 的 ChatGPT 與其兒子的死亡有關，引發英國醫界對 AI 提供健康建議風險的擔憂。此事件再次突顯通用聊天機器人在醫療與心理健康場景下的安全與責任界線問題。",
-      "url": "https://technews.tw/2026/12/09/ai-warning-from-doctors-as-families-blame-chatgpt-for-sons-deaths/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:40:46+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "AI 安全",
-        "醫療風險"
-      ],
-      "related": []
-    },
-    {
-      "title": "圖像生成 Nano Banana 3 重大升級：精準編輯物件、可拆分圖層",
-      "summary": "Google 在年初推出 Nano Banana 2 後，正式發布新一代圖像生成工具 Nano Banana 3，帶來精準編輯物件與可拆分圖層等重大升級，並逐步導入 Gemini。這些功能讓 AI 繪圖更具可控性，有助於提升實際設計工作的效率。",
-      "url": "https://technews.tw/2026/12/09/google-introduces-nano-banana-3/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:39:45+00:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "圖像生成",
-        "圖層"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8835,7 +8832,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -8883,7 +8880,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 26,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
@@ -8891,7 +8888,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "jp_publickey": {
@@ -8923,7 +8920,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
