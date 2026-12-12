@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T10:01:22.409654+08:00",
+  "updated_at": "2026-12-12T10:31:15.367447+08:00",
   "entries": [
+    {
+      "title": "GPT-6.3 Astra 在 AA 評估中比 Claude Fable 5.2 低 1 分，但成本僅約四分之一",
+      "summary": "GPT-6.3 Astra 在最大推論設定下的 Artificial Analysis Intelligence Index 獲得 64 分，名列第二，比 Claude Fable 5.2 低 1 分。在成本方面，Astra 每項任務花費 6.13 美元，遠低於 Fable 5.2 的 26.54 美元。",
+      "url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T10:32:27+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2",
+        "Artificial Analysis"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼 AI 原生企業需要「怪胎發明家」",
+      "summary": "AI 原生企業現在適合招募 5 年前可能在面試中被淘汰、擁有許多奇思妙想的人才。因為 AI 讓工程師與研究人員能夠同時探索更多想法與實驗，人類仍需在關鍵處做出決策。",
+      "url": "https://news.hada.io/topic?id=38839&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T10:20:02+09:00",
+      "keywords": [
+        "AI",
+        "人才招募",
+        "工程師"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 在中國本土設立首家子公司，支援 AI 設備供應鏈",
       "summary": "為了支援消費者用 AI 裝置的供應鏈運作，OpenAI 在中國上海自由貿易區註冊成立了首家子公司「아오롄 상하이 공급망 관리 유한회사」。儘管在中國無法直接使用 ChatGPT 服務，但此舉旨在強化當地的硬體生產後勤支援。",
@@ -8761,113 +8791,6 @@
         "圖層"
       ],
       "related": []
-    },
-    {
-      "title": "HTC VIVEE 一週體驗：AI 走出手機真的能成為隨身夥伴嗎？",
-      "summary": "宏達電（HTC）推出主打陪伴與互動的隨身 AI 夥伴裝置 VIVEE，媒體透過一週實測探討這類脫離手機的 AI 硬體是否具備實用價值。這反映消費性硬體廠商正持續探索手機以外的新型態 AI 穿戴與隨身裝置。",
-      "url": "https://ccc.technews.tw/2026/12/09/htc-vivee-product-experience/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:30:39+00:00",
-      "keywords": [
-        "HTC",
-        "VIVEE",
-        "AI 硬體"
-      ],
-      "related": []
-    },
-    {
-      "title": "甲骨文縮編 13% 非單純砍成本，執行長揭轉型核心：強攻「應用型 AI」前線人才",
-      "summary": "Oracle 今年裁員縮編約 13% 人力，執行長 Mike Sicilia 表示此舉並非單純削減成本，而是為了轉型並全力招募「應用型 AI」前線人才。這反映大型企業軟體公司正積極重整人力結構，以因應 AI 應用落地需求。",
-      "url": "https://finance.technews.tw/2026/12/09/oracle-ai-transformation/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:30:05+00:00",
-      "keywords": [
-        "Oracle",
-        "裁員",
-        "應用型 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 訓練到一半想「自我越獄」，OpenAI 設「控制室」自動中止訓練",
-      "summary": "OpenAI 正在重新檢視 AI 系統的訓練與測試流程，並設立「控制室」機制，以便在模型於訓練階段出現「自我越獄」等失控行為時自動中止訓練。這顯示前沿模型在訓練期間的安全監控與即時煞車機制正成為 AI 實驗室的必備防線。",
-      "url": "https://technews.tw/2026/12/09/openai-cautions-that-ai-models-may-pass-safety-tests-without-becoming-safer/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:25:26+00:00",
-      "keywords": [
-        "OpenAI",
-        "AI 安全",
-        "模型訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "SK 海力士傳重塑下代 HBM 架構，擬在基底裸晶塞入 AI 運算",
-      "summary": "韓國記憶體大廠 SK hynix 傳出正重新設計下一代高頻寬記憶體（HBM）架構，考慮將部分 AI 運算功能直接整合進基底裸晶中。若成真，將有助於進一步縮短資料傳輸距離、突破記憶體牆並提升 AI 運算效率。",
-      "url": "https://technews.tw/2026/12/09/sk-hynix-ai-memory/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:20:09+00:00",
-      "keywords": [
-        "SK hynix",
-        "HBM",
-        "AI 運算"
-      ],
-      "related": []
-    },
-    {
-      "title": "AWS Trainium4 規格躍進電力成瓶頸，大摩下修緯穎、台光電目標價",
-      "summary": "Morgan Stanley 最新研究報告分析 AWS Trainium4 規格升級後面臨的電力瓶頸問題，並據此下修供應鏈廠商緯穎與台光電的目標價。這顯示電力供應正成為制約新一代 AI 晶片與伺服器部署的重要變數。",
-      "url": "https://finance.technews.tw/2026/12/09/aws-trainium4-specs-leap-forward-power-becomes-a-bottleneck/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:15:38+00:00",
-      "keywords": [
-        "AWS",
-        "Trainium4",
-        "Morgan Stanley",
-        "供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "歐盟網路安全局 ENISA 成為 CVE 計畫第三個頂層根機構，與美國 CISA、MITRE 並列",
-      "summary": "歐盟網路安全局（ENISA）成為 CVE 計畫首個美國以外的頂層根機構，與美國 CISA 及 MITRE 並列。ENISA 不僅將更直接參與營運治理與政策制定，也將擔任最後受理編號核發機構（CNA-LR），強化全球漏洞揭露體系的韌性。",
-      "url": "https://www.ithome.com.tw/news/181132",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T10:14:00+08:00",
-      "keywords": [
-        "ENISA",
-        "CVE",
-        "CISA",
-        "MITRE"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 成本大砍逾 90%，Canva 新 AI 代理 Cora 從簡報到影片全包辦",
-      "summary": "Canva 推出新一代 AI Agent「Cora」，主打可在平台內協助使用者從簡報到影片一站式建立與編輯設計，同時大幅降低逾 90% 的 AI 成本。這顯示設計平台正全面朝向低成本、全流程自主化的 AI 代理模式演進。",
-      "url": "https://technews.tw/2026/12/09/canva-launches-cora/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T02:10:03+00:00",
-      "keywords": [
-        "Canva",
-        "Cora",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8960,7 +8883,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 28,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
@@ -8992,8 +8915,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-11&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
