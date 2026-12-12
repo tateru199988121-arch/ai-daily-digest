@@ -1,0 +1,51 @@
+name: TTS trial (artifact only, no publish)
+
+# 只在 fix/tts-model 分支推送此檔案時跑一次：產生一集中文試聽 MP3 並上傳為 artifact。
+# 不部署 gh-pages、不更新 RSS、不 commit、不推播。
+on:
+  push:
+    branches: ["fix/tts-model"]
+    paths: [".github/workflows/tts-trial.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "tts-trial"
+  cancel-in-progress: true
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install dependencies
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements.txt
+      - name: Unit tests
+        run: pytest -q
+      - name: Generate zh-TW trial episode (Gemini TTS only, no edge fallback)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+        run: |
+          python -m cli.podcast --langs zh-TW --backend gemini --tts gemini --force --keep-latest 50
+          python - <<'PY'
+          import glob, json
+          for p in sorted(glob.glob("output/podcast/*.json")):
+              d = json.load(open(p, encoding="utf-8"))
+              print(p, "voice=", d.get("voice"), "char_count=", d.get("char_count"), "duration_sec=", d.get("duration_sec"))
+          PY
+          ls -l output/podcast
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tts-trial-zh-TW
+          path: |
+            output/podcast/*.mp3
+            output/podcast/*.json
+          retention-days: 3

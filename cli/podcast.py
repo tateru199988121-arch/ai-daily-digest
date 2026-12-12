@@ -7,6 +7,7 @@ import asyncio
 import base64
 from collections.abc import Callable
 from datetime import datetime
+import io
 import json
 import os
 from pathlib import Path
@@ -27,8 +28,9 @@ SPEAKER_B = "阿凱"
 
 DEFAULT_GEMINI_SCRIPT_MODEL = "gemini-3.5-flash-lite"
 DEFAULT_GEMINI_TTS_MODELS = (
+    "gemini-3.8-flash-lite-tts",
+    "gemini-3.8-flash-tts",
     "gemini-3.1-flash-tts-preview",
-    "gemini-2.5-flash-preview-tts",
 )
 
 LANG_CONFIGS: dict[str, dict[str, Any]] = {
@@ -666,6 +668,90 @@ def _pcm_to_mp3(pcm_bytes: bytes, out_mp3: Path, sample_rate: int = 24000) -> fl
     return duration
 
 
+def _resolve_gemini_tts_models() -> tuple[str, ...]:
+    """回傳 Gemini TTS 模型備援順序；若設定 GEMINI_TTS_MODEL 則置於最前且不重複。"""
+    preferred_model = os.environ.get("GEMINI_TTS_MODEL", "").strip()
+    if not preferred_model:
+        return DEFAULT_GEMINI_TTS_MODELS
+    return (preferred_model,) + tuple(
+        m for m in DEFAULT_GEMINI_TTS_MODELS if m != preferred_model
+    )
+
+
+def _uses_structured_speech_metadata(model: str) -> bool:
+    """Gemini 3.8+ TTS 將 text 視為逐字稿，須透過 speechMetadata 傳遞講者與風格。"""
+    m = re.match(r"^gemini-(\d+)\.(\d+)", (model or "").strip())
+    if not m:
+        return False
+    return (int(m.group(1)), int(m.group(2))) >= (3, 8)
+
+
+def _build_gemini_tts_body(
+    model: str,
+    grp: list[tuple[str, str]],
+    cfg: dict[str, Any],
+    active_a: str,
+    active_b: str,
+) -> dict[str, Any]:
+    """組裝 Gemini TTS generateContent 請求本體（相容 3.8 speechMetadata 與舊版純文字格式）。"""
+    if _uses_structured_speech_metadata(model):
+        style = str(cfg.get("tts_style_prompt") or "").strip().rstrip("：:").strip()
+        parts: list[dict[str, Any]] = []
+        for spk, txt in grp:
+            metadata: dict[str, str] = {"speaker": spk}
+            if style:
+                metadata["style"] = style
+            parts.append({"text": txt, "speechMetadata": metadata})
+    else:
+        dialogue_text = "\n".join(f"{spk}: {txt}" for spk, txt in grp)
+        prompt = cfg["tts_style_prompt"] + "\n\n" + dialogue_text
+        parts = [{"text": prompt}]
+
+    return {
+        "contents": [{"parts": parts}],
+        "generationConfig": {
+            "responseModalities": ["AUDIO"],
+            "speechConfig": {
+                "multiSpeakerVoiceConfig": {
+                    "speakerVoiceConfigs": [
+                        {
+                            "speaker": active_a,
+                            "voiceConfig": {
+                                "prebuiltVoiceConfig": {
+                                    "voiceName": cfg["gemini_voice_a"]
+                                }
+                            },
+                        },
+                        {
+                            "speaker": active_b,
+                            "voiceConfig": {
+                                "prebuiltVoiceConfig": {
+                                    "voiceName": cfg["gemini_voice_b"]
+                                }
+                            },
+                        },
+                    ]
+                }
+            },
+        },
+    }
+
+
+def _decode_gemini_audio_chunk(
+    raw_bytes: bytes, mime_type: str, default_sample_rate: int = 24000
+) -> tuple[bytes, int]:
+    """解析 Gemini TTS 回傳的音訊區塊，同時相容 3.8 預設 WAV (RIFF) 與舊版無檔頭 PCM。"""
+    if len(raw_bytes) >= 12 and raw_bytes[:4] == b"RIFF" and raw_bytes[8:12] == b"WAVE":
+        with wave.open(io.BytesIO(raw_bytes), "rb") as wf:
+            rate = wf.getframerate() or default_sample_rate
+            return wf.readframes(wf.getnframes()), rate
+    sample_rate = default_sample_rate
+    m_rate = re.search(r"rate=(\d+)", mime_type or "")
+    if m_rate:
+        sample_rate = int(m_rate.group(1))
+    return raw_bytes, sample_rate
+
+
 def _synthesize_gemini_tts(
     script: str, out_mp3: Path, lang: str = "zh-TW"
 ) -> tuple[str, float]:
@@ -687,12 +773,7 @@ def _synthesize_gemini_tts(
     group_limit = 1600 if lang == "en" else 850
     groups = _group_turns_for_tts(turns, max_chars=group_limit)
 
-    preferred_model = os.environ.get("GEMINI_TTS_MODEL", "").strip()
-    model_candidates = (
-        (preferred_model,) + DEFAULT_GEMINI_TTS_MODELS
-        if preferred_model
-        else DEFAULT_GEMINI_TTS_MODELS
-    )
+    model_candidates = _resolve_gemini_tts_models()
 
     last_err = ""
     for model in model_candidates:
@@ -701,36 +782,7 @@ def _synthesize_gemini_tts(
         sample_rate = 24000
         ok = True
         for idx, grp in enumerate(groups):
-            dialogue_text = "\n".join(f"{spk}: {txt}" for spk, txt in grp)
-            prompt = cfg["tts_style_prompt"] + "\n\n" + dialogue_text
-            body = {
-                "contents": [{"parts": [{"text": prompt}]}],
-                "generationConfig": {
-                    "responseModalities": ["AUDIO"],
-                    "speechConfig": {
-                        "multiSpeakerVoiceConfig": {
-                            "speakerVoiceConfigs": [
-                                {
-                                    "speaker": active_a,
-                                    "voiceConfig": {
-                                        "prebuiltVoiceConfig": {
-                                            "voiceName": cfg["gemini_voice_a"]
-                                        }
-                                    },
-                                },
-                                {
-                                    "speaker": active_b,
-                                    "voiceConfig": {
-                                        "prebuiltVoiceConfig": {
-                                            "voiceName": cfg["gemini_voice_b"]
-                                        }
-                                    },
-                                },
-                            ]
-                        }
-                    },
-                },
-            }
+            body = _build_gemini_tts_body(model, grp, cfg, active_a, active_b)
             try:
                 resp = httpx.post(
                     url,
@@ -751,8 +803,14 @@ def _synthesize_gemini_tts(
                 ok = False
                 break
 
-            data = resp.json()
-            parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            try:
+                data = resp.json()
+                parts = data.get("candidates", [{}])[0].get("content", {}).get("parts", [])
+            except Exception as exc:
+                last_err = f"{model} 回應 JSON 解析失敗：{exc}"
+                ok = False
+                break
+
             inline = None
             for p in parts:
                 if isinstance(p, dict) and isinstance(p.get("inlineData"), dict):
@@ -764,10 +822,16 @@ def _synthesize_gemini_tts(
                 break
 
             mime = str(inline.get("mimeType") or "")
-            m_rate = re.search(r"rate=(\d+)", mime)
-            if m_rate:
-                sample_rate = int(m_rate.group(1))
-            pcm_chunk = base64.b64decode(inline["data"])
+            try:
+                raw_chunk = base64.b64decode(inline["data"])
+                pcm_chunk, sample_rate = _decode_gemini_audio_chunk(
+                    raw_chunk, mime, default_sample_rate=sample_rate
+                )
+            except Exception as exc:
+                last_err = f"{model} 音訊解碼失敗：{exc}"
+                ok = False
+                break
+
             pcm_all.extend(pcm_chunk)
             if idx + 1 < len(groups):
                 pcm_all.extend(b"\x00" * int(sample_rate * 2 * 0.32))
