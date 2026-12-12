@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T12:00:55.230218+08:00",
+  "updated_at": "2026-12-12T12:30:38.081057+08:00",
   "entries": [
     {
       "title": "免費工具「tsuzuri」讓AI編碼代理以一句一句方式撰寫與審查日文文章",
@@ -8601,38 +8601,6 @@
         "圖片編輯"
       ],
       "related": []
-    },
-    {
-      "title": "Google 推出 Nano Banana 3，主打圖層分解及精準影像編輯",
-      "summary": "Google 推出新一代影像生成模型 Nano Banana 3，新增圖層分解與物件級編輯功能，並同步改版 Gemini 影像創作介面。這讓使用者在生成影像後，能更精準地針對單一物件或圖層進行調整。結合新版介面與精細編輯能力，可望大幅提升日常影像創作的實用性。",
-      "url": "https://www.ithome.com.tw/news/181152",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T12:17:00+08:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "Gemini",
-        "影像生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 公布 Muse Ember 1.1 降價 30%，提供一週免費使用",
-      "summary": "Meta 宣布輕量級多模態推理模型 Muse Ember 1.1 降價 30%，並開放一週免費使用。根據 Meta 公布的資料，新版模型不僅改善了任務執行能力，也降低了處理長上下文時的推論成本。降價與免費試用有助於降低開發者導入多模態推理模型的門檻。",
-      "url": "https://www.ithome.com.tw/news/181151",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T12:03:00+08:00",
-      "keywords": [
-        "Meta",
-        "Muse Ember 1.1",
-        "多模態",
-        "推理模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8725,11 +8693,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 17,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -8741,7 +8709,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
