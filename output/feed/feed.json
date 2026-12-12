@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T19:30:42.242691+08:00",
+  "updated_at": "2026-12-12T20:00:54.785358+08:00",
   "entries": [
+    {
+      "title": "AI 粉絲電影缺乏早期低成本前作的人文魅力",
+      "summary": "今年多數大型 AI 電影（例如 Odysseus: The Fall）多半只是對好萊塢大片的拙劣模仿，缺乏專業製作的高級感。評論指出這些作品雖然試圖模仿商業大片的視覺與質感，但卻失去了低成本前作所具備的人文魅力。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-12T07:00:00-05:00",
+      "keywords": [
+        "AI",
+        "film",
+        "Odysseus: The Fall"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：有哪些適合學習 AI 的技術書籍推薦？",
+      "summary": "有開發者在 Hacker News 上發起討論，希望能推薦用於學習 AI 的技術書籍與論文。發文者特別希望尋找能深入探討數學細節的深度學習與 AI 學習資源。",
+      "url": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T20:37:21+09:00",
+      "keywords": [
+        "AI",
+        "Hacker News",
+        "機器學習"
+      ],
+      "related": []
+    },
     {
       "title": "英國法院裁定：僅因照片遭學習，AI 模型不構成非法複製品",
       "summary": "英國抗訴法院一致裁定，僅將有版權的照片用於 AI 模型訓練，不能視為模型本身就是非法複製品。此判決駁回了圖片供應商 Getty Images 對 Stability AI 的版權侵權上訴。",
@@ -8680,53 +8710,6 @@
         "水務設施"
       ],
       "related": []
-    },
-    {
-      "title": "Reflection Robotics 推出新模型，目標實現電子製造的單次學習",
-      "summary": "實體 AI 新創 Reflection Robotics 在 7 月完成由 Cota Capital 與 Fusion Fund 共同領投的 1,200 萬美元種子輪融資，並計畫訓練能快速學習精密操作的新深度學習模型，目標實現電子製造的 one-shot 應用。這顯示實體 AI 正逐步從概念炒作走向高精密度的工業製造落地。",
-      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-09T12:00:00+00:00",
-      "keywords": [
-        "Reflection Robotics",
-        "實體AI",
-        "電子製造",
-        "種子輪"
-      ],
-      "related": []
-    },
-    {
-      "title": "紐約州長表示在 AI 協助下完成了超過 500 項改革",
-      "summary": "紐約州長 Kathy Hochul 宣布，在人工智慧的協助下，已跨數十個州政府機構推動數百項法規改革與變動，以減少官僚繁文縟節，且後續還會有更多調整。這是 AI 實際大規模導入政府行政與法規精簡流程的重要案例。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-09T07:00:00-05:00",
-      "keywords": [
-        "Kathy Hochul",
-        "紐約州",
-        "AI治理",
-        "法規改革"
-      ],
-      "related": []
-    },
-    {
-      "title": "故意毒舌的聊天機器人 Ex-Bot，如何幫我忍住不聯絡前任",
-      "summary": "WIRED 評測一款名為 Ex-Bot 的聊天機器人，它透過故意無禮與毒舌的對話風格，阻止使用者一時衝動去聯絡前任。這展現了生成式 AI 在心理陪伴與行為干預等趣味消費級應用上的多元創意。",
-      "url": "https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/",
-      "category": "應用",
-      "score": 3,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-09T11:45:00+00:00",
-      "keywords": [
-        "Ex-Bot",
-        "聊天機器人",
-        "消費應用"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8763,7 +8746,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -8771,8 +8754,8 @@
       "error": null
     },
     "hn": {
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "ReadTimeout: The read operation timed out"
     },
     "hf_papers": {
       "count": 0,
