@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-12T21:00:38.881540+08:00",
+  "updated_at": "2026-12-12T21:31:10.397395+08:00",
   "entries": [
+    {
+      "title": "AI 安全風險創造了「危險的緊縮視窗」",
+      "summary": "前 CISA 主管 Jen Easterly 接受 WIRED 專訪，深入探討當前由駭客攻擊、系統中斷與恐懼交織而成的 AI 安全危機時刻。這項議題凸顯了隨著 AI 技術普及，資安防護與風險管控已進入關鍵的緊迫期。",
+      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-12T13:00:00+00:00",
+      "keywords": [
+        "AI Security",
+        "CISA",
+        "Jen Easterly",
+        "WIRED"
+      ],
+      "related": []
+    },
     {
       "title": "AI 粉絲電影缺乏早期低成本前作的人文魅力",
       "summary": "今年多數大型 AI 電影（例如 Odysseus: The Fall）多半只是對好萊塢大片的拙劣模仿，缺乏專業製作的高級感。評論指出這些作品雖然試圖模仿商業大片的視覺與質感，但卻失去了低成本前作所具備的人文魅力。",
@@ -8778,7 +8794,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
@@ -8786,7 +8802,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
