@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T16:31:44.274484+08:00",
+  "updated_at": "2026-12-12T17:01:18.606518+08:00",
   "entries": [
+    {
+      "title": "比爾蓋茲認為黃仁勳並非不可取代，並批評川普介入 NVIDIA 董事會決策",
+      "summary": "在科技領袖聲援黃仁勳之際，微軟創辦人比爾蓋茲公開表示 NVIDIA 擁有足夠人才延續技術優勢，並非無可取代。同時，他也質疑川普政府介入企業人事與董事會決策的做法。",
+      "url": "https://www.inside.com.tw/article/43157-bill-gates-jensen-huang-nvidia-trump-intervention",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-12T16:58:00+08:00",
+      "keywords": [
+        "NVIDIA",
+        "黃仁勳",
+        "比爾蓋茲"
+      ],
+      "related": []
+    },
+    {
+      "title": "翻出你的 Game Boy 老卡帶！Vibe Coding 為復古遊戲硬體解鎖新玩法",
+      "summary": "任天堂早期的遊戲卡帶隱藏了許多有趣的硬體，如復古相機與震動馬達等。現在透過 AI 寫程式工具，玩家可以輕鬆為這些老舊的遊戲硬體開發出全新用途。",
+      "url": "https://www.inside.com.tw/article/43156-epilogue-operator-sdk-nintendo-cartridges-vibe-coding",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-12T16:42:00+08:00",
+      "keywords": [
+        "Game Boy",
+        "Vibe Coding",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "[專欄] 將成本結算與品質判定也交給 AI 處理的話...製造業 AX 的三個悖論",
       "summary": "文章探討製造業在導入 AI 轉型（AX）時面臨的挑戰，包括結果準確性疑慮以及預算超出預期等問題。這顯示出企業在將 AI 應用於品質檢測與成本控制時，需要更全面的擴展策略與考量。",
@@ -88,6 +118,22 @@
         "OpenAI",
         "GPT-6.3 Astra",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "SDT 代表尹지원建議分階段建立大規模軍用 AI 與量子混合資料中心",
+      "summary": "SDT 代表尹지원在國防創新論壇上建議，應透過驗證分阶段建立專為軍用AI與量子混合的資料中心，以在國內直接接收與分析偵察衛星影像。這項提案旨在讓軍方能在自身控制下，更快速且安全地擴展國防 AI 與應用宇宙資訊。",
+      "url": "https://zdnet.co.kr/view/?no=20261212160444",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-12T16:04:44+09:00",
+      "keywords": [
+        "SDT",
+        "AI",
+        "量子",
+        "資料中心"
       ],
       "related": []
     },
@@ -8456,68 +8502,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "AI 究竟消耗多少水與電力？OpenAI 公布最新研究",
-      "summary": "OpenAI 發表最新研究，估算回答 ChatGPT 與 Codex 查詢時所消耗的電力、水資源與碳排放量，並公開其研究方法與限制。隨著 AI 普及，這份數據有助於外界更具體評估大型模型推論的環境成本與永續挑戰。",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:openai",
-      "published_at": "2026-12-09T09:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "能耗"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 商機持續拓展，台灣 11 月出口 927.3 億美元寫單月次高",
-      "summary": "財政部公布台灣 11 月出口額達 927.3 億美元，創下單月歷史次高，主要受惠於 AI 與高效能運算應用商機帶動相關產品出貨強勁。這再次印證 AI 硬體需求對台灣出口經濟的強大支撐力。",
-      "url": "https://finance.technews.tw/2026/12/09/taiwan-november-exports-reach-92-73-billion/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T08:50:52+00:00",
-      "keywords": [
-        "台灣出口",
-        "AI 商機",
-        "高效能運算"
-      ],
-      "related": []
-    },
-    {
-      "title": "南亞科斥資 7.88 億元與台塑工程簽約，承作屏科 3D 新廠工程",
-      "summary": "南亞科公告與台塑工程簽訂廠房興建工程契約，投入約 7.88 億元興建屏科 3D 新廠以因應生產營運需求。這代表記憶體大廠正持續擴充先進產能基礎設施。",
-      "url": "https://technews.tw/2026/12/09/nanya-2026-news-dram/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T08:49:19+00:00",
-      "keywords": [
-        "南亞科",
-        "台塑工程",
-        "記憶體"
-      ],
-      "related": []
-    },
-    {
-      "title": "MIT 從模型架構著手降低 AI 耗電，有望減少訓練及推論電力需求",
-      "summary": "MIT 研究團隊提出一種模型架構轉換方法，讓 AI 在訓練與部署時可採用不同的神經網路架構，以降低運算電力需求。初步實驗顯示，部分影像模型轉換後可減少約 11% 至 16% 的推論時間，但實際節電效益仍待進一步驗證。這項研究為緩解 AI 訓練與推論的高耗能挑戰提供了架構層面的新思路。",
-      "url": "https://www.ithome.com.tw/news/181165",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T16:38:00+08:00",
-      "keywords": [
-        "MIT",
-        "模型架構",
-        "AI 耗電",
-        "推論效率"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8558,11 +8542,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -8614,11 +8598,11 @@
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
