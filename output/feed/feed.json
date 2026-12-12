@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-12T12:30:38.081057+08:00",
+  "updated_at": "2026-12-12T13:00:55.418674+08:00",
   "entries": [
+    {
+      "title": "人工智慧領域已出現某種程度的「軟性國有化」",
+      "summary": "目前控制AI唯一的實質監管力量來自國家安全機構，導致該領域已經出現一定程度的「軟性國有化」現象。這項發展凸顯出國家安全在當前AI發展與治理中所扮演的核心角色。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n",
+      "category": "產業",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-12T04:57:40.789000+00:00",
+      "keywords": [
+        "AI regulation",
+        "national security"
+      ],
+      "related": []
+    },
     {
       "title": "免費工具「tsuzuri」讓AI編碼代理以一句一句方式撰寫與審查日文文章",
       "summary": "針對AI一次性產出長篇日文文章難以微調的問題，推出名為「tsuzuri」的免費技能與瀏覽應用程式。它能讓AI編碼代理帶領寫作意圖與文法功能，逐句撰寫與審查文章並支援差異比對。",
@@ -8569,38 +8583,6 @@
         "記憶體市場"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 收緊 Claude 使用限制，嚴禁破解加密技術",
-      "summary": "Anthropic 公告表示，由於近期技術進展讓 Claude 模型有能力在密碼學中找出弱點，因此正式收緊使用限制，嚴禁利用模型破解加密技術。此舉旨在防範前沿 AI 被濫用於破壞基礎網路安全。",
-      "url": "https://infosecu.technews.tw/2026/12/09/anthropic-updates-claude-s-usage-policy-and-cyber-safeguards-for-cryptanalysis/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T04:54:38+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "密碼學",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出 Nano Banana 3，Gemini 支援圈選修圖、去背與自訂品牌風格",
-      "summary": "Google 發表新一代 AI 圖片生成模型 Nano Banana 3，並同步改版 Gemini 圖片編輯介面，支援局部圈選修圖、去背、指定色碼字型與自訂品牌風格；Pro 與 Ultra 訂閱者一次最多可生成 10 個版本。這大幅提升了 Gemini 在商業視覺與品牌設計上的實用性。",
-      "url": "https://www.inside.com.tw/article/43124-google-gemini-nano-banana-3-image-editor",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-09T12:49:00+08:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "Gemini",
-        "圖片編輯"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8641,11 +8623,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 11,
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -8693,7 +8675,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
@@ -8733,7 +8715,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
