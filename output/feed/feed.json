@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-12T08:30:49.412001+08:00",
+  "updated_at": "2026-12-12T09:01:31.144185+08:00",
   "entries": [
+    {
+      "title": "美國討論對先進 AI 實施「軟國有化」與政府審查",
+      "summary": "美國國家安全管理官員與主要 AI 企業正私下討論，由政府直接控制最先進 AI 的研究與部署，而不僅依賴企業自主安全檢查。這項宛如現代曼哈頓計畫的構想，顯示出政府對尖端 AI 管控機制的深入評估。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218368",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T09:47:59+09:00",
+      "keywords": [
+        "美國",
+        "AI 國有化",
+        "國家安全",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "unslop-anything - 尋找並修復 AI 感 UI 的 Agent 技能",
+      "summary": "unslop-anything 是一個能找出並修復行動應用程式與網站中「AI 感」設計及妨礙使用問題的 Agent 技能。它支援多種主流開發工具與 CLI，能直接檢查執行中的畫面並指出程式碼檔案與行號。",
+      "url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T09:30:02+09:00",
+      "keywords": [
+        "unslop-anything",
+        "UI",
+        "Agent",
+        "Claude Code"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 發表 GPT-6.3 Astra，支援影音直接理解",
+      "summary": "OpenAI 正式發表最上位 AI 模型 GPT-6.3 Astra，新增直接理解影片與語音的能力，並導入可自律運作超過一天的 Persistent mode。其標準速度下的使用額度與 API 價格皆維持前代水準，同時大幅提升程式編寫與專業業務效能。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-12T09:26:31+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Persistent mode"
+      ],
+      "related": []
+    },
+    {
+      "title": "越南推動 2027 年底前普及 5.63GW 屋頂型太陽光電",
+      "summary": "越南產業貿易部擬定計畫，將在 2027 年底前於全國 34 個省市普及 5.63GW 的自用屋頂型太陽光電。此舉旨在應對不斷增長的電力需求，預估整體投資額約 3 兆 4500 億韓元。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218323",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T09:20:00+09:00",
+      "keywords": [
+        "越南",
+        "太陽光電",
+        "再生能源"
+      ],
+      "related": []
+    },
     {
       "title": "Zoox 共同創辦人的最新專案是變形外送機器人",
       "summary": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
@@ -13,6 +75,37 @@
         "Hyprlabs",
         "Tim Kentley-Klay",
         "外送機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府推動利用 AI 開發國家職務能力標準",
+      "summary": "南韓政府計畫利用 AI 來開發與改善國家職務能力標準（NCS），透過 AI 依據徵才公告、論文與法規草擬初稿，再交由專家審查與批准。此舉旨在將產業現場的變動更迅速地融入標準之中。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218326",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T09:10:00+09:00",
+      "keywords": [
+        "南韓政府",
+        "國家職務能力標準",
+        "NCS",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "形式化驗證流於形式的問題",
+      "summary": "隨著 AI 接管困難且枯燥的程式碼形式化工作，業界出現了無法提升軟體安全性的「形式化驗證流於形式」現象。因為形式驗證只能確認特定屬性，若無法解讀 AI 產出的規格或程式碼差異，盲目相信 AI 的證明成功將帶來隱患。",
+      "url": "https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-12T09:02:48+09:00",
+      "keywords": [
+        "AI",
+        "形式化驗證",
+        "軟體安全"
       ],
       "related": []
     },
@@ -79,6 +172,21 @@
       "related": []
     },
     {
+      "title": "OpenAI 推出 GPT-6.3 Astra",
+      "summary": "OpenAI 發布了可能是 2026 年最後一個旗艦模型 GPT-6.3 Astra。根據自述報告，該模型在 Terminal-Bench 等基準測試中表現強勁。",
+      "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-11T22:30:41+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Terminal-Bench"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic研究預測：2028年底AI可能在多數認知任務超越人類專家",
       "summary": "Anthropic研究人員指出，若無額外調節措施，AI在2028年底前有超過五成機率在多數認知任務中超越人類最高專家。這項基於經濟學研究的報告警告，AI的自我改善與發展速度可能比預期更快。庫存與發展時程正受到高度關注。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218338",
@@ -106,6 +214,21 @@
         "Pi",
         "Earendil",
         "Inference"
+      ],
+      "related": []
+    },
+    {
+      "title": "datasette-graphql 3.2a0 發布",
+      "summary": "datasette-graphql 3.2a0 版本釋出，提供與 Datasette Agent 的選擇性整合功能。這項更新讓使用者能夠在 Datasette 平台上更靈活地運用 GraphQL 與 AI agent。",
+      "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-11T21:16:05+00:00",
+      "keywords": [
+        "datasette-graphql",
+        "Datasette Agent",
+        "GraphQL"
       ],
       "related": []
     },
@@ -8731,36 +8854,6 @@
         "資料中心冷卻"
       ],
       "related": []
-    },
-    {
-      "title": "迎接 47 天憑證時代，寰宇數位攜 DigiCert 推動自動化與後量子安全布局",
-      "summary": "隨著 SSL/TLS 憑證有效期逐步縮短至 100 天甚至 47 天，加上量子運算威脅升溫，寰宇數位與 DigiCert 合作推動憑證自動化與後量子安全布局。這有助於企業因應更頻繁的憑證更新需求並提前防範未來加密風險。",
-      "url": "https://infosecu.technews.tw/2026/12/09/digicert-sst-tls-ai-agent-tlm/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T01:00:41+00:00",
-      "keywords": [
-        "DigiCert",
-        "後量子安全",
-        "SSL/TLS"
-      ],
-      "related": []
-    },
-    {
-      "title": "開發者分享：AI 讓我決定放棄軟體工程師職涯",
-      "summary": "Hacker News 上一篇題為「AI 讓我放棄開發者職涯」的貼文引發熱議，反映出 AI 程式開發工具普及後，部分軟體工程師對職涯前景、工作成就感與產業轉型的深刻衝擊。",
-      "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-09T00:33:18+00:00",
-      "keywords": [
-        "AI 開發",
-        "軟體工程師",
-        "職涯衝擊"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8793,7 +8886,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "theverge_ai": {
@@ -8801,11 +8894,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -8837,7 +8930,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "mit_tr_ai": {
@@ -8853,7 +8946,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 35,
+      "count": 32,
       "error": null
     },
     "inside_tw": {
