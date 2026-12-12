@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-12T19:05:13.073453+08:00",
+  "updated_at": "2026-12-12T19:30:42.242691+08:00",
   "entries": [
+    {
+      "title": "英國法院裁定：僅因照片遭學習，AI 模型不構成非法複製品",
+      "summary": "英國抗訴法院一致裁定，僅將有版權的照片用於 AI 模型訓練，不能視為模型本身就是非法複製品。此判決駁回了圖片供應商 Getty Images 對 Stability AI 的版權侵權上訴。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T20:18:32+09:00",
+      "keywords": [
+        "Getty Images",
+        "Stability AI",
+        "版權"
+      ],
+      "related": []
+    },
     {
       "title": "德州資料中心投資計畫達 4 兆美元，但三分之二的專案尚無客戶",
       "summary": "美國德州計畫中的資料中心投資高達 4 兆美元，但其中三分之二的業務尚未獲得客戶，且佔了整體電力申請容量的 61%。這顯示出 AI 熱潮帶動的資料中心投資計畫可能已經超越了實際市場需求。",
@@ -154,6 +169,21 @@
       "related": []
     },
     {
+      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
+      "summary": "瑞典林雪平大學利用人工智慧從龐大舊文獻與資料庫中，成功挖掘出過去被忽略的 33 種 MXene 並再造 11 種新材料。這項數秒完成的環保製程將助攻儲能與磁性科技發展。",
+      "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T08:30:57+00:00",
+      "keywords": [
+        "MXene",
+        "新材料",
+        "材料科學"
+      ],
+      "related": []
+    },
+    {
       "title": "微軟以自家編程 AI 急追 OpenAI，與 GPT-6.3 僅剩 2 分差距",
       "summary": "微軟自家開發的編程 AI 模型性能大幅提升，在短短三週內評分大增，追平舊版並與最新的 GPT-6.3 僅剩 2 分之差。這顯示微軟在編程 AI 領域正急起直追，縮小與 OpenAI 的技術差距。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
@@ -181,6 +211,21 @@
         "製造 AX",
         "AI 팩토리",
         "Capgemini"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
+      "summary": "麻省理工學院（MIT）最新調查顯示，隨著人工智慧在數學領域接連取得突破，近八成的年輕數學研究者開始重新思考未來的學術職涯規劃。",
+      "url": "https://technews.tw/2026/12/12/ai-impacts-mathematics/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T07:30:11+00:00",
+      "keywords": [
+        "MIT",
+        "數學",
+        "學術職涯"
       ],
       "related": []
     },
@@ -352,6 +397,21 @@
       "related": []
     },
     {
+      "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
+      "summary": "丹麥研究團隊發表於《Nature》的最新研究顯示，透過單張手機照片就能由 AI 預測死亡風險。其精準度甚至超越傳統急診評估達 34%。",
+      "url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T06:00:11+00:00",
+      "keywords": [
+        "醫療 AI",
+        "死亡風險",
+        "Nature"
+      ],
+      "related": []
+    },
+    {
       "title": "ChatGPT 在電腦諮詢中捕捉到中風疑似症狀並建議急診",
       "summary": "一名 60 歲男子在與 ChatGPT 進行日常電腦技術支援對話時，AI 發現其輸入文字與表達異常並建議就醫，最終確診為暫時性腦缺血發作。這顯示 AI 在非醫療專屬對話中也能敏銳察覺健康異常，具備潛在的醫療輔助價值。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218366",
@@ -377,6 +437,36 @@
       "keywords": [
         "AI regulation",
         "national security"
+      ],
+      "related": []
+    },
+    {
+      "title": "從例行整理到資料產品，資料代理如何為企業 AI 打好地基",
+      "summary": "隨著企業加速導入人工智慧，資料是否能即時且可靠地供 AI 使用成為核心門檻。資料代理（Data Agent）的導入正協助企業從例行資料整理邁向資料產品，打好 AI 應用地基。",
+      "url": "https://technews.tw/2026/12/12/how-data-agents-can-help-enterprises-scale-ai/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T03:30:55+00:00",
+      "keywords": [
+        "資料代理",
+        "企業 AI",
+        "資料產品"
+      ],
+      "related": []
+    },
+    {
+      "title": "讓頂級創投 a16z 認錯追投 16.5 億元，Pangram 憑什麼稱霸 AI 偵測市場？",
+      "summary": "Pangram 原名為 Checkfor.ai，曾被知名創投 Andreessen Horowitz（a16z）嫌棄。如今它憑藉強大的實力讓創投認錯並追投 16.5 億元，稱霸 AI 偵測市場。",
+      "url": "https://technews.tw/2026/12/12/a16z-leads-50-million-investment-in-pangram/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T03:00:14+00:00",
+      "keywords": [
+        "Pangram",
+        "a16z",
+        "AI 偵測"
       ],
       "related": []
     },
@@ -411,6 +501,21 @@
       "related": []
     },
     {
+      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因",
+      "summary": "瑞典烏普薩拉大學研究團隊開發出一套名為 GlioTrace 的人工智慧工具。這項技術成功追蹤腦癌細胞的移動，有助於揭開神經膠質母細胞瘤難以根治的原因。",
+      "url": "https://technews.tw/2026/12/12/ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T02:30:19+00:00",
+      "keywords": [
+        "GlioTrace",
+        "AI",
+        "腦癌"
+      ],
+      "related": []
+    },
+    {
       "title": "Databricks高管：企業評估AI應看工作成本而非Token數量",
       "summary": "Databricks亞太及日本區副總裁指出，企業不應過度迷信Token使用量，而應關注每個工作任務的實際成本與效益。透過評估不同模型的耗費與時間，才能正確衡量AI代理的導入成效。",
       "url": "https://zdnet.co.kr/view/?no=20261211145354",
@@ -437,6 +542,36 @@
         "AI",
         "data center",
         "Schneider Electric"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 時代的股神投資準則，巴菲特最後一筆大單為何是 Google",
+      "summary": "投資大師巴菲特在 2026 年底以 96 歲高齡辭世，留給新一代投資人許多深刻反思。在 AI 時代的浪潮下，他生前最後一筆大單選擇了 Google。",
+      "url": "https://finance.technews.tw/2026/12/12/buffett-ai-investment-rules-google-final-trade/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T02:00:18+00:00",
+      "keywords": [
+        "巴菲特",
+        "Google",
+        "投資準則"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 中國子公司落腳上海，搶攻 AI 硬體商機",
+      "summary": "外電報導指出，OpenAI 已在中國大陸成立首家子公司，主要負責支援供應鏈營運。此舉顯示 OpenAI 正積極布局以搶攻當地的 AI 硬體商機。",
+      "url": "https://technews.tw/2026/12/12/openai-first-chinese-subsidiary-shanghai-ai-hardware/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T01:55:43+00:00",
+      "keywords": [
+        "OpenAI",
+        "中國",
+        "供應鏈"
       ],
       "related": []
     },
@@ -497,6 +632,21 @@
         "AI",
         "人才招募",
         "工程師"
+      ],
+      "related": []
+    },
+    {
+      "title": "台灣十年拚 2 GW 算力建設，沙崙智慧創新算力中心動土",
+      "summary": "總統賴清德出席台南沙崙「智慧創新算力中心」動土典禮，宣布推動「台灣智慧國家行動方案」。此計畫規劃在未來十年內全力衝刺 2 GW 的算力建設。",
+      "url": "https://technews.tw/2026/12/12/taiwan-2gw-computing-power-shalun-smart-center-breaks-ground/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T01:09:16+00:00",
+      "keywords": [
+        "算力中心",
+        "沙崙",
+        "台灣智慧國家行動方案"
       ],
       "related": []
     },
@@ -588,6 +738,21 @@
         "AI",
         "發明人",
         "專利"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 新藥早期實驗過關率高，但二期臨床成功率僅 19.5%",
+      "summary": "人工智慧研發新藥的資金持續湧入，但早期臨床數據顯示，藥物探索加速未必等於提高成功率。AI 設計的藥物在二期臨床試驗的成功率僅有 19.5%。",
+      "url": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T00:30:41+00:00",
+      "keywords": [
+        "AI 新藥",
+        "臨床試驗",
+        "藥物探索"
       ],
       "related": []
     },
@@ -8562,38 +8727,6 @@
         "消費應用"
       ],
       "related": []
-    },
-    {
-      "title": "AWS 要為 AI 代理改造 IT 基礎架構（下）：加速推論、控管成本，以縱深信任管理代理行動",
-      "summary": "AWS 透過 Ergo、Bedrock Gateway、Greenlight 與 Assurance 等機制，加速推論並控管成本，同時將代理身分、行為規則與稽核機制納入部署架構，並擴大 Continuum 資安服務。這顯示企業部署 AI 代理時，治理、成本控制與資安稽核已成為核心考量。",
-      "url": "https://www.ithome.com.tw/news/181170",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T19:21:00+08:00",
-      "keywords": [
-        "AWS",
-        "Bedrock Gateway",
-        "Continuum",
-        "AI代理"
-      ],
-      "related": []
-    },
-    {
-      "title": "AWS 要為 AI 代理改造 IT 基礎架構（上）：升級算力與網路，用 DuckDB 重整分析核心",
-      "summary": "因應 AI 代理成為資料與算力的超級使用者，AWS 著手擴充運算與網路基礎設施，並導入 DuckDB 與 Context 來改造資料查詢及業務知識的使用方式。這反映出雲端巨頭正從底層架構重新設計系統，以承載大規模 AI 代理工作負載。",
-      "url": "https://www.ithome.com.tw/news/181169",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-09T19:09:00+08:00",
-      "keywords": [
-        "AWS",
-        "DuckDB",
-        "AI代理",
-        "基礎架構"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8686,7 +8819,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
