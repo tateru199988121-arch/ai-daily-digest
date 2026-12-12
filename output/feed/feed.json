@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-13T03:00:42.225504+08:00",
+  "updated_at": "2026-12-13T03:30:30.081214+08:00",
   "entries": [
+    {
+      "title": "探討人工智慧價值在各方之間的分配問題",
+      "summary": "本文指出早期工業革命的衝突核心在於利益分配，令人意外的是，我們目前卻很少討論 AI 所創造的價值該如何在 AI 實驗室、部署企業以及勞工之間進行分配。這項議題對於未來 AI 技術的普及與社會影響至關重要。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m",
+      "category": "產業",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-12T19:23:08.509000+00:00",
+      "keywords": [
+        "AI",
+        "industrial revolutions",
+        "labor"
+      ],
+      "related": []
+    },
     {
       "title": "使用 Astra 6.3 Ultra 生成極致 AI 風格影片",
       "summary": "有開發者在 ChatGPT iOS 的 Work 模式下，對 Astra 6.3 Ultra 輸入生成極致 AI 垃圾影片的提示詞。這展示了當前多模態模型在特定指令下的極端創作表現。",
@@ -8476,21 +8491,6 @@
         "OpenAI"
       ],
       "related": []
-    },
-    {
-      "title": "在 Lenovo ThinkStation PGX（NVIDIA GB10）上用小型語言模型 24 小時能打造什麼",
-      "summary": "Hugging Face 分享了在搭載 NVIDIA GB10 的 Lenovo ThinkStation PGX 工作站上，利用小型語言模型（Small Language Models）於 24 小時內完成開發實作的經驗。這展示了本地端硬體結合輕量模型快速原型開發的實用潛力。",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-09T19:14:53+00:00",
-      "keywords": [
-        "Hugging Face",
-        "NVIDIA GB10",
-        "Small Language Models"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8559,7 +8559,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "bair": {
@@ -8623,7 +8623,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 5,
       "error": null
     }
   }
