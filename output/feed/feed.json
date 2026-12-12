@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-12T15:00:41.821640+08:00",
+  "updated_at": "2026-12-12T15:30:54.225920+08:00",
   "entries": [
+    {
+      "title": "OpenAI 的 GPT-6.2 在分子結構分析中達到專家水準，並親自開發分析程式",
+      "summary": "OpenAI 的通用 AI 模型 GPT-6.2 Astra 在生物科學的分子結構分析中展現專家級水準，甚至能自行開發 GPU 程式。這項技術成功將 3D 密度地圖的重建時間縮短了一半。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T16:27:20+09:00",
+      "keywords": [
+        "GPT-6.2 Astra",
+        "OpenAI",
+        "cryo-EM"
+      ],
+      "related": []
+    },
+    {
+      "title": "「極具實力的領導者」Palantir 執行長打破沉默談黃仁勳：NVIDIA 無可取代",
+      "summary": "Palantir 執行長 Alex Karp 公開表示 NVIDIA 是一家市值數兆美元的關鍵企業，並稱讚黃仁勳是產業巨擘。他認為目前沒有人能取代 NVIDIA 在市場上扮演的角色。",
+      "url": "https://www.inside.com.tw/article/43155-palantir-ceo-alex-karp-nvidia-jensen",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-12T15:19:00+08:00",
+      "keywords": [
+        "Palantir",
+        "NVIDIA",
+        "黃仁勳"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 發布高效能 AI「GPT-6.3 Astra」，訂閱額度增至 3 倍",
+      "summary": "OpenAI 於 2026 年 12 月 12 日正式推出 GPT-6.3 Astra，性能較前代大幅提升。執行長山姆・奧特曼形容這是「完全復活」，並宣布訂閱用戶的使用額度提高三倍。",
+      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-12T16:15:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Sam Altman"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 利用 Gemini 4 解決數學難題，產生高達 17 億 8000 萬行證明程式碼",
+      "summary": "Google 透過「Gemini 4」與多重 agent 系統，成功證明了數學界長達 20 年的「大體積 q-穩定性猜想」。研究團隊利用 17 億 8000 萬行的程式碼來驗證 AI 所提出的新證明方法。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-12T16:14:35+09:00",
+      "keywords": [
+        "Gemini 4",
+        "Google",
+        "mathematics"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 推出 GPT-6.3 Astra！首度原生理解影音，AI 代理可獨立工作逾 24 小時",
+      "summary": "OpenAI 推出了全新旗艦模型 GPT-6.3 Astra，首度具備原生理解影音的能力。其 AI 代理更可獨立執行任務超過 24 小時，為應用場景帶來重大突破。",
+      "url": "https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-12T15:06:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "MiniMax 限制 M4 模型加密破解能力，中國 AI 亦開始調整公開尺度",
       "summary": "MiniMax 在開發最新 AI 模型 M4 時發現其加密破解能力超出預期，為防止技術遭惡意濫用，決定在公開版本中限制部分功能。此舉顯示即使採用開源策略的中國 AI 企業，也開始針對高風險領域調整模型的公開範圍。",
@@ -133,6 +208,21 @@
         "AI",
         "data center",
         "Schneider Electric"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN：AI 時代：1700年以來的人工智慧公開時間軸",
+      "summary": "這是一個展示自 1700 年以來人工智慧發展歷史的開源時間軸專案。它記錄了 AI 發展的重要里程碑，讓大眾能一窺人工智慧的演進史。",
+      "url": "https://eraofai.org/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-12T01:34:36+00:00",
+      "keywords": [
+        "AI Era",
+        "timeline",
+        "Open Source"
       ],
       "related": []
     },
@@ -8475,21 +8565,6 @@
         "營收"
       ],
       "related": []
-    },
-    {
-      "title": "海光信息最新 GPU 本月登場，傳運算叢集效能媲美國際主流",
-      "summary": "中國晶片業者海光信息預計於本月推出新一代 GPU，中媒報導其運算叢集效能可望媲美國際主流產品。這顯示中國本土 AI 算力晶片正持續追趕，試圖在出口管制下建立自主供應鏈。",
-      "url": "https://technews.tw/2026/12/09/hygon-information-technology-dcu-4g/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-09T07:04:04+00:00",
-      "keywords": [
-        "海光信息",
-        "GPU",
-        "中國晶片"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8530,11 +8605,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -8582,11 +8657,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -8598,7 +8673,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
