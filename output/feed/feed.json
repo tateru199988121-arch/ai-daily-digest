@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-12T08:01:01.715135+08:00",
+  "updated_at": "2026-12-12T08:30:49.412001+08:00",
   "entries": [
+    {
+      "title": "Zoox 共同創辦人的最新專案是變形外送機器人",
+      "summary": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-12T00:11:21+00:00",
+      "keywords": [
+        "Hyprlabs",
+        "Tim Kentley-Klay",
+        "外送機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "為 Datasette 新增 GraphQL 支援並透過 Datasette Agent 組合查詢",
+      "summary": "開發者推出了 datasette-graphql 外掛程式，為 Datasette 增加了 GraphQL 支援。這項功能結合 Datasette Agent，能讓使用者更有效率地組合與執行資料查詢。這對於需要整合多種資料源的開發者來說是一項實用的工具更新。",
+      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-11T23:52:35+00:00",
+      "keywords": [
+        "Datasette",
+        "GraphQL",
+        "Datasette Agent"
+      ],
+      "related": []
+    },
     {
       "title": "Google SynthID 檢測器現在可檢查 C2PA 元數據",
       "summary": "Google 的 SynthID 檢測器現在能夠識別 C2PA 內容憑證，以標記更多 AI 生成或編輯的媒體，並提供製作背景資訊。SynthID 是一種由 Google 開發的水印方法，可用於指出上傳內容是否由 AI 製作或編輯。",
@@ -8763,7 +8793,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "theverge_ai": {
@@ -8807,7 +8837,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -8823,7 +8853,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 39,
+      "count": 35,
       "error": null
     },
     "inside_tw": {
