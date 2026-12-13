@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-14T00:01:31.572979+08:00",
+  "updated_at": "2026-12-14T00:31:06.051420+08:00",
   "entries": [
+    {
+      "title": "網路上流傳的 AI 維京人迷因背後還有更多內涵",
+      "summary": "這些 AI 影片呼應了極右翼政治運動周遭常見的維京風格意象。這類內容在網路上流傳，引發外界對 AI 生成內容與政治意識形態結合的關注。",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-13T16:00:00+00:00",
+      "keywords": [
+        "AI",
+        "viking",
+        "slop"
+      ],
+      "related": []
+    },
     {
       "title": "Grafana Labs 推出專門用於可觀測性的開源權重 AI 模型「Grafana O11y-1 Flash」，支援本地 AI 進行事件調查",
       "summary": "主導開源監控工具 Grafana 開發的 Grafana Labs，公開了一款專注於可觀測性且具備開放權重的 AI 模型。該模型旨在透過本地 AI 技術來協助進行事件調查等任務。",
@@ -7069,21 +7084,6 @@
         "RCS"
       ],
       "related": []
-    },
-    {
-      "title": "Y Combinator 是否仍接受非 AI 新創公司？",
-      "summary": "討論在目前市場高度聚焦 AI 的熱潮下，YC 是否還會接受非 AI 領域的新創團隊。這反映了創投圈對多元化投資的關切與市場趨勢的轉變。",
-      "url": "https://news.ycombinator.com/item?id=50840177",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-10T16:14:23+00:00",
-      "keywords": [
-        "Y Combinator",
-        "startup",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7116,7 +7116,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "theverge_ai": {
@@ -7176,7 +7176,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
