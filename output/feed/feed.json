@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:31:01.820952+08:00",
+  "updated_at": "2026-12-14T01:39:03.560066+08:00",
   "entries": [
     {
       "title": "網路上流傳的 AI 維京人迷因背後還有更多內涵",
@@ -6822,21 +6822,6 @@
         "AI safety"
       ],
       "related": []
-    },
-    {
-      "title": "給一般人的密碼學",
-      "summary": "聯邦政府指出 AI 公司發現了保護網際網路的密碼學中存在弱點。相關細節雖然零散，但突顯了 AI 與網路安全交集的重要性。",
-      "url": "https://www.theverge.com/tech/1053594/explainer-cryptography-terms-elliptic-curve-post-quantum-ai",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-10T12:37:01-05:00",
-      "keywords": [
-        "Cryptography",
-        "AI",
-        "security"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6929,7 +6914,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
