@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:01:00.068961+08:00",
+  "updated_at": "2026-12-13T12:30:56.602204+08:00",
   "entries": [
     {
       "title": "英國警告：少數 Big Tech AI 集中化將引發系統性風險",
@@ -7378,54 +7378,6 @@
         "Vega",
         "Physical AI",
         "3D重建"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta Muse AI 代理人在臺灣上線，整合至 Facebook 與 Messenger",
-      "summary": "Meta 個人 AI 代理人 Muse 正式在臺灣上線，並直接整合至 Facebook 與 Messenger。使用者可在熟悉的聊天介面中請 AI 代理人安排活動、設定提醒及處理待辦事項，大幅降低日常使用 AI 代理人的門檻。",
-      "url": "https://www.ithome.com.tw/news/181196",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T12:25:00+08:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "Facebook",
-        "Messenger"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國草案擬限制開放權重 AI 模型的公開發布",
-      "summary": "一份美國法案草案（PDF）曝光，內容可能對開放權重（open weights）AI 模型的公開發布施加限制。這項立法動向若持續推進，將直接衝擊開源 AI 社群的技術流通與全球開發者取得先進模型的管道。",
-      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-      "category": "產業",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-10T04:24:35+00:00",
-      "keywords": [
-        "open weights",
-        "美國法案",
-        "AI 監管",
-        "開源模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "駭客用 AI 框架 ARTEX 自動串接攻擊鏈，FBI 警告：最快 3 小時就外洩資料",
-      "summary": "美國聯邦調查局（FBI）發出警告，指出 AI 正大幅加快網路入侵速度。駭客利用 AI 框架 ARTEX 自動串接攻擊鏈，最快僅需 3 小時就能外洩資料。",
-      "url": "https://infosecu.technews.tw/2026/12/10/fbi-warning-ai-compresses-cyberattack-timeline-data-exfiltration-3-hours/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T04:10:19+00:00",
-      "keywords": [
-        "FBI",
-        "ARTEX",
-        "資安",
-        "駭客"
       ],
       "related": []
     }
