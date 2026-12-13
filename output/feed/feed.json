@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:01:13.259545+08:00",
+  "updated_at": "2026-12-14T04:30:37.181548+08:00",
   "entries": [
     {
       "title": "Claude 用戶的最大訴求是 AI 安全性",
@@ -1097,6 +1097,22 @@
         "OpenAI",
         "Schanuel's conjecture",
         "數學"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI Agent 破解 HDMI 的 HDCP 2.x 加密，使用來自 303 台顯示器的金鑰",
+      "summary": "一個 AI agent 成功破解了 HDMI 的 HDCP 2.x 加密機制，其方法是利用來自 303 台不同顯示器的金鑰進行分析。這項突破展示了 AI 在資安逆向工程與密碼學破解上的強大潛力，對於數位版權管理技術帶來新的安全挑戰。這項進展突顯了自動化代理在處理複雜資安任務時的威脅與能力。",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "category": "研究",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-12T21:18:38+00:00",
+      "keywords": [
+        "AI agent",
+        "HDCP 2.x",
+        "HDMI",
+        "encryption"
       ],
       "related": []
     },
@@ -6640,38 +6656,6 @@
         "Business Model"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 執行長達里奧·阿莫迪獲選時代雜誌「年度風雲人物」，連續兩年由 AI 領袖入選",
-      "summary": "時代雜誌宣佈 Anthropic 執行長達里奧·阿莫迪為 2026 年「年度風雲人物」，表彰其在主導 AI 開發競爭及推動技術潛力與風險討論上的影響力。這是時代雜誌繼去年的「AI 設計師們」之後，連續第二年將此殊榮頒給 AI 領域的重要推手。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218318",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T05:20:47+09:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "TIME",
-        "年度風雲人物"
-      ],
-      "related": []
-    },
-    {
-      "title": "Databox 如何利用 Amazon Bedrock AgentCore Memory 將個性化功能融入 Genie",
-      "summary": "Databox 為其 AI 分析師 Genie 導入 Amazon Bedrock AgentCore Memory 以提供長期記憶功能，讓它能跨對話保留每個用戶的上下文。小型團隊選擇受管記憶體服務的原因、Genie 如何在每輪對話前載入記憶體，以及上線後的成果。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-10T20:12:17+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "Databox",
-        "AgentCore Memory",
-        "Genie"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6716,7 +6700,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
@@ -6764,7 +6748,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
