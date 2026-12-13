@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:31:16.178596+08:00",
+  "updated_at": "2026-12-13T10:01:00.468018+08:00",
   "entries": [
     {
       "title": "Google 宣布「Gemini 4」快取儲存將加收 25% 額外費用，明年 1 月實施",
@@ -7455,69 +7455,6 @@
         "能源供應"
       ],
       "related": []
-    },
-    {
-      "title": "Carl Pei 表示 Nothing 在 AI 穿戴裝置領域的目標不只是挑戰者",
-      "summary": "Nothing 執行長 Carl Pei 表示，公司在 AI 穿戴裝置領域志在成為超越挑戰者的角色。他也坦言 Nothing 目前在內部流程上尚未完全成為 AI 原生企業，並希望加快轉型腳步以因應市場競爭。",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T02:00:00+00:00",
-      "keywords": [
-        "Nothing",
-        "Carl Pei",
-        "AI穿戴裝置"
-      ],
-      "related": []
-    },
-    {
-      "title": "IIS 伺服器存在重大漏洞 NemesIIS，影響 Windows Server 2012 至 2025 所有版本",
-      "summary": "資安公司 Searchlight Cyber 揭露重大漏洞 NemesIIS（CVE-2026-142748），影響 Windows Server 2012 到 2025 所有版本。攻擊者只需傳送單一 HTTP 請求，即可在未經身分驗證的情況下於 IIS 伺服器或 ASP.NET Framework 遠端執行任意程式碼，企業維運團隊需高度警戒。",
-      "url": "https://www.ithome.com.tw/news/181175",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T09:52:00+08:00",
-      "keywords": [
-        "NemesIIS",
-        "IIS",
-        "Windows Server",
-        "資安漏洞"
-      ],
-      "related": []
-    },
-    {
-      "title": "美議員華倫：嚴管 AI 企業，觸法高層也得坐牢",
-      "summary": "美國聯邦參議員華倫在智庫演說中提出規範 AI 產業的計畫，主張政府應派遣官方監察員進駐各公司。她並認為對於觸法的 AI 企業高層，應該處以入獄服刑的嚴厲懲罰。",
-      "url": "https://technews.tw/2026/12/10/senator-warren-strict-ai-regulation-prison-executives/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T01:40:18+00:00",
-      "keywords": [
-        "AI 監管",
-        "Elizabeth Warren",
-        "美國國會",
-        "AI 企業"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenRouter 年度報告：AI 代理人占近 8 成 token 用量，開放權重模型成主流",
-      "summary": "AI 模型聚合與推論路由平臺 OpenRouter 發布《2026年AI現況報告》，指出今年 11 月 AI 代理人已占該平臺 79% 的 token 用量，較去年 12 月的 19% 大幅成長。同時，開放權重模型的單周 token 用量占比也從去年 12 月初的 31% 攀升至今年 11 月底的 78%，顯示自動化代理工作流與開放模型正迅速成為開發主流。",
-      "url": "https://www.ithome.com.tw/news/181173",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T09:39:00+08:00",
-      "keywords": [
-        "OpenRouter",
-        "AI代理人",
-        "開放權重模型",
-        "token"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7562,7 +7499,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -7610,7 +7547,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
