@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T23:30:48.173984+08:00",
+  "updated_at": "2026-12-14T00:01:31.572979+08:00",
   "entries": [
     {
       "title": "Grafana Labs 推出專門用於可觀測性的開源權重 AI 模型「Grafana O11y-1 Flash」，支援本地 AI 進行事件調查",
@@ -29,6 +29,22 @@
         "Tetris",
         "AI",
         "cyberattacks"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 單價腰斬、用量卻暴增 4.5 倍！企業深陷算力「成本反彈」，分層路由成省錢關鍵",
+      "summary": "儘管 AI 模型單價持續走低，但企業的實際使用量卻暴增 4.5 倍，導致整體支出並未明顯下降，陷入算力成本反彈的困境。產業分析指出，分層路由（Tiered Routing）將成為企業降低 AI 運算成本的關鍵策略。",
+      "url": "https://finance.technews.tw/2026/12/13/ai-cost-myth/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-13T14:45:52+00:00",
+      "keywords": [
+        "AI",
+        "成本反彈",
+        "分層路由",
+        "算力"
       ],
       "related": []
     },
@@ -7066,37 +7082,6 @@
         "Y Combinator",
         "startup",
         "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Muse 現已整合 Adobe、HubSpot 等多個商業平台",
-      "summary": "Muse 宣佈擴大整合範圍，除了原有的 Shopify 和 Slack 等應用外，現在也將連線至 Adobe、HubSpot、Zendesk 等多個主流商業平台。這有助於用戶在日常工作流程中更流暢地串接各種工具。",
-      "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T16:00:00+00:00",
-      "keywords": [
-        "Muse",
-        "HubSpot",
-        "Adobe",
-        "integration"
-      ],
-      "related": []
-    },
-    {
-      "title": "我們與 Farm Bureau 合作以支援美國農民",
-      "summary": "Google 宣佈與 Farm Bureau 展開合作，共同為美國農民提供支援與協助。這項工作展現了科技巨頭將 AI 與數位工具應用於傳統農業領域的實踐。",
-      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-10T16:00:00+00:00",
-      "keywords": [
-        "Google",
-        "Farm Bureau",
-        "agriculture"
       ],
       "related": []
     }
