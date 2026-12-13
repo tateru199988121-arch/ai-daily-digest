@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-14T06:31:18.905443+08:00",
+  "updated_at": "2026-12-14T07:01:32.135407+08:00",
   "entries": [
+    {
+      "title": "Anthropic透過AI訪問49萬名Claude用戶，最多訴求為「更安全的AI」",
+      "summary": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T07:52:31+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI調查"
+      ],
+      "related": []
+    },
+    {
+      "title": "AVEVA發表產業用AI願景，強化進軍汽車與資料中心等四大領域",
+      "summary": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T07:30:00+09:00",
+      "keywords": [
+        "AVEVA",
+        "產業用AI",
+        "CONNECT"
+      ],
+      "related": []
+    },
     {
       "title": "GPT-6.3 Astra 在影片創作與 3D 模型製作上表現驚人 (社群轉發)",
       "summary": "社群網路轉發關於 OpenAI 新模型 GPT-6.3 Astra 在影片創作與 3D 模型製作領域展現強大能力的報導與討論。這突顯出該模型在推出後迅速引發了技術社群的關注。",
@@ -6600,38 +6630,6 @@
         "Testimony"
       ],
       "related": []
-    },
-    {
-      "title": "網路防禦在 AI 時代該如何重新審視？OpenAI 與日本 IT 大廠提出因應對策",
-      "summary": "面對 AI 時代帶來的資安挑戰，OpenAI 與日本國內的 IT 大廠共同探討了網路防禦機制的全面檢視與調整方向。業界正尋求因應自動化攻擊與新型態威脅的具體防護策略。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003933/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T08:00:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "資安",
-        "網路防禦",
-        "AI 時代"
-      ],
-      "related": []
-    },
-    {
-      "title": "攻擊面管理市場成長 56.7%，ITR 指出「可視化之後」的新角色需求",
-      "summary": "根據 ITR 統計，日本國內的攻擊面管理（ASM）服務市場在 2025 年度大幅成長 56.7%，達到 72.7 億日圓。企業導入該服務的動機與需求正從單純的資產「可視化」轉變為更主動的防禦防範。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/11/news022.html",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T08:00:00+09:00",
-      "keywords": [
-        "ASM",
-        "攻擊面管理",
-        "資安",
-        "ITR"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6732,7 +6730,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "jp_publickey": {
