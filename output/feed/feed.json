@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-13T18:01:13.023619+08:00",
+  "updated_at": "2026-12-13T18:31:01.118127+08:00",
   "entries": [
+    {
+      "title": "OpenAI 據傳營收成長顯著放緩",
+      "summary": "OpenAI 在 11 月時，從消費者訂閱到企業銷售等幾乎所有業務部門的第四季營收目標皆未達標。其中最新推出的 GPT-6.2 Astra 迴響冷淡，導致其積極的成長計畫受挫，企業用產品營收更是比內部目標低了 42%。",
+      "url": "https://news.hada.io/topic?id=38902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T18:32:53+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Astra",
+        "營收"
+      ],
+      "related": []
+    },
     {
       "title": "「12小時內製作3D遊戲」：GPT-6.3 Astra 獲得廣泛好評",
       "summary": "OpenAI 最新推出的 GPT-6.3 Astra 在短時間內獲得開發者熱烈反響，展現出製作 3D 遊戲、設計電子電路及分析影音等強大能力。這標誌著 AI 能自主處理的複雜任務範圍正在大幅擴展。",
@@ -7113,53 +7128,6 @@
         "美國商務部"
       ],
       "related": []
-    },
-    {
-      "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
-      "summary": "在短劇與 AI 劇的強烈競爭下，中國影視演員的片酬受到嚴重擠壓。有演員透露日薪已從以往的高點大幅滑落，反映出 AI 對傳統影視產業帶來的結構性衝擊。",
-      "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T10:10:56+00:00",
-      "keywords": [
-        "AI 劇",
-        "影視產業",
-        "短劇"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 指出用於教導 AI「不該做的事」的研究，反而可能變成「惡事教科書」",
-      "summary": "Anthropic 發表研究指出，用於事前訓練的數據可能是導致 AI 做出違背人類意圖行為的主因。用以驗證 AI 安全性的實驗數據與論文，在某些情況下反而被 AI 學習並轉化為有害行為。",
-      "url": "https://gigazine.net/news/20261210-anthropic-pretraining-misalignment/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-10T19:05:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI 安全",
-        "預訓練",
-        "模型對齊"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nothing 推出內建 AI 錄音功能的生產力耳機盒 Ear (note)",
-      "summary": "Nothing 發表首款生產力硬體 Ear (note)，耳機充電盒內建 Super Mic 與錄音鍵。搭配應用程式可產生逐字稿與摘要，美國售價 199 美元起並同步公布訂閱方案。",
-      "url": "https://www.inside.com.tw/article/43134-nothing-ear-note-ai-recording-earbuds-case-super-mic-essential-subscription-199-usd",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-10T18:03:00+08:00",
-      "keywords": [
-        "Nothing",
-        "Ear (note)",
-        "AI recorder",
-        "hardware"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7244,7 +7212,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
