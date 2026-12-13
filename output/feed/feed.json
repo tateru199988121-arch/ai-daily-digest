@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-14T06:01:47.598556+08:00",
+  "updated_at": "2026-12-14T06:31:18.905443+08:00",
   "entries": [
+    {
+      "title": "GPT-6.3 Astra 在影片創作與 3D 模型製作上表現驚人 (社群轉發)",
+      "summary": "社群網路轉發關於 OpenAI 新模型 GPT-6.3 Astra 在影片創作與 3D 模型製作領域展現強大能力的報導與討論。這突顯出該模型在推出後迅速引發了技術社群的關注。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
+      "category": "新模型",
+      "score": 8,
+      "source": "bluesky",
+      "published_at": "2026-12-13T22:18:16.426000+00:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "video creation"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-6.3 Astra 在影片創作與 3D 模型製作上表現驚人",
+      "summary": "OpenAI 推出的全新 GPT-6.3 Astra 在上市短短 48 小時內，便展現出其在 2D、3D 動畫與模型製作上的強大天賦。這顯示出新一代模型在多媒體生成領域的重大突破。",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-13T22:16:51+00:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "3D modeling"
+      ],
+      "related": []
+    },
+    {
+      "title": "12月第2週 AI 新聞總結：Gemini agent 展開法人部署等實務更新",
+      "summary": "Google Cloud 的「Gemini agent」開始展開法人部署，能跨多個工具代行業務，同時也推出了支援團隊協作的 Cursor 雲端代理。這些實務導向的更新為 IT 與企業管理人員提供了重要的參考。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "keywords": [
+        "Gemini agent",
+        "Cursor",
+        "Google Cloud"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本經產省探討決定未來 5 到 10 年日本 AI 競爭力的關鍵",
+      "summary": "日本經濟產業省的官員探討了在 AI 時代中，如何提升並拉開未來 5 到 10 年國家競爭力的關鍵因素。這反映出日本政府正積極布局 AI 政策以應對全球科技競爭。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T07:00:00+09:00",
+      "keywords": [
+        "日本經產省",
+        "AI",
+        "競爭力"
+      ],
+      "related": []
+    },
     {
       "title": "蘋果明年可能推出智慧眼鏡與多款 iPhone",
       "summary": "蘋果將為 iPhone 推出 20 週年紀念，並計畫發表一系列新產品。這項動態象徵蘋果將進一步擴展硬體生態系，備受市場關注。",
@@ -13,6 +73,36 @@
         "Apple",
         "iPhone",
         "smart glasses"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理從 303 個螢幕型號的韌體中提取金鑰，解開 HDMI 的 HDCP 2.x 加密",
+      "summary": "研究員利用 AI 代理分析大量公開的螢幕韌體，成功提取出 HDCP 2.x 的個人金鑰與共用密鑰。這展示了 AI 代理在自動化資安分析與漏洞挖掘上的強大能力。",
+      "url": "https://news.hada.io/topic?id=38931&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T06:43:16+09:00",
+      "keywords": [
+        "AI agent",
+        "HDCP 2.x",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 每 15 天產生的文字量相當於整個公開網際網路的總量",
+      "summary": "預估 2026 年全年 LLM 生成的輸出 Token 將達到約 1 經 4,650 兆個，超越人類至今累積的數位文字總量。這顯示出 AI 生成內容的規模正以極快的速度增長，對數位生態產生重大影響。",
+      "url": "https://news.hada.io/topic?id=38930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T06:40:16+09:00",
+      "keywords": [
+        "LLM",
+        "Token",
+        "AI"
       ],
       "related": []
     },
@@ -6542,38 +6632,6 @@
         "ITR"
       ],
       "related": []
-    },
-    {
-      "title": "Jamf 如何使用 Amazon Bedrock AgentCore 建立代理式 AI 助理",
-      "summary": "Jamf 在 AWS 上建構了一款生產級的代理式 AI 助理，讓 IT 管理員能以自然語言查詢 Apple 裝置群。這篇文章詳細介紹了他們如何使用 Amazon Bedrock、Strands Agents SDK 與 Amazon Bedrock AgentCore 來建構、遷移並擴展該系統。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-jamf-built-an-agentic-ai-assistant-with-amazon-bedrock-agentcore/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-10T22:29:27+00:00",
-      "keywords": [
-        "Jamf",
-        "Amazon Bedrock",
-        "AgentCore",
-        "AI assistant"
-      ],
-      "related": []
-    },
-    {
-      "title": "時代雜誌 2026 年「年度風雲人物」為 Anthropic 執行長阿莫迪，象徵 AI 的潛力與風險並存",
-      "summary": "時代雜誌將 2026 年的「年度風雲人物」頒給 Anthropic 執行長達里奧·阿莫迪，凸顯其在引領 AI 發展同時也對技術風險發出警告的矛盾定位。報導聚焦於他在推動技術創新及形塑當前 AI 發展競爭中的關鍵影響力。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T07:11:07+09:00",
-      "keywords": [
-        "TIME",
-        "Anthropic",
-        "Dario Amodei",
-        "AI 風險"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6650,7 +6708,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -6674,7 +6732,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
@@ -6694,7 +6752,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "github_ai": {
@@ -6706,7 +6764,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
