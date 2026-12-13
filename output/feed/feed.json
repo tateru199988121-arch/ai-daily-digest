@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T22:31:03.310264+08:00",
+  "updated_at": "2026-12-13T23:01:31.140360+08:00",
   "entries": [
     {
       "title": "Anthropic 公布針對全球 50 萬人進行的 AI 影響與期望調查結果",
@@ -7116,67 +7116,6 @@
         "NemesIIS"
       ],
       "related": []
-    },
-    {
-      "title": "投資舊金山",
-      "summary": "OpenAI 承諾向房屋加速器基金 (Housing Accelerator Fund) 提供高達 1 億美元的貸款，目標是幫助舊金山停滯不前的住房項目破土動工。這顯示出 AI 企業開始積極參與當地社區與基礎建設的投資。",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:openai",
-      "published_at": "2026-12-10T15:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "舊金山",
-        "投資"
-      ],
-      "related": []
-    },
-    {
-      "title": "專訪設計 Anthropic 瘋狂公司結構的人",
-      "summary": "本文專訪了幫助 Anthropic 設計特殊公司結構的哈佛法學教授 Noah Feldman，該結構包含一個可以罷免多數董事會成員的長期利益信託 (LTBT)。這種獨特的治理模式引發了外界對 AI 安全與公司治理的高度關注。",
-      "url": "https://www.theverge.com/podcast/1049441/anthropic-ai-structure-noah-feldman-corporate-governance-ipo-control-dario-amodei",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-10T10:00:00-05:00",
-      "keywords": [
-        "Anthropic",
-        "Noah Feldman",
-        "公司治理"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nscale 的 Anthropic 資料中心因 Nvidia 的撙節政策而暫停",
-      "summary": "隨著 Nvidia 的撙節時代來臨，Nscale 宣佈暫停為 Anthropic 建設資料中心的工程。這反映出當前基礎設施建設與晶片供應成本對 AI 產業擴張帶來的實際影響。",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T14:58:02+00:00",
-      "keywords": [
-        "Nscale",
-        "Anthropic",
-        "Nvidia",
-        "資料中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 翻譯工程師為抗議 AI 遞迴自我改進而辭職",
-      "summary": "一名 Google 翻譯工程師因抗議 AI 進行遞迴自我改進（recursive self improvement）而選擇辭職。這反映出業界對於 AI 自我演進技術的倫理與安全擔憂。",
-      "url": "https://whyileftgoogle.ai/",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-10T14:57:43+00:00",
-      "keywords": [
-        "Google",
-        "AI safety",
-        "recursive self improvement"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7190,7 +7129,7 @@
     },
     "google_ai": {
       "count": 0,
-      "error": null
+      "error": "ReadTimeout: The read operation timed out"
     },
     "microsoft_ai": {
       "count": 0,
@@ -7269,7 +7208,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
@@ -7285,7 +7224,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
