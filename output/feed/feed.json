@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T11:01:04.368276+08:00",
+  "updated_at": "2026-12-13T11:30:57.847681+08:00",
   "entries": [
+    {
+      "title": "英國警告：少數 Big Tech AI 集中化將引發系統性風險",
+      "summary": "英國央行英格蘭銀行與金融行為監督局在報告中警告，金融業過度依賴少數基礎模型與雲端基礎設施，可能導致「模型單一化」與第三方集中風險。這種現象若發生將對整個金融體系造成系統性風險。",
+      "url": "https://zdnet.co.kr/view/?no=20261213101641",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T12:23:06+09:00",
+      "keywords": [
+        "Big Tech",
+        "AI",
+        "英格蘭銀行",
+        "系統性風險"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 擴展黎曼猜想證明通過 Lean 驗證",
       "summary": "OpenAI 提交的關於黎曼猜想等 5 個定理的格式驗證已全數通過。這些證明基於 Mathlib 編寫了近 20 萬行的 Lean 程式碼，並在安全環境中成功建構與驗證。這項進展展示了 AI 在解決複雜數學證明上的潛力。",
@@ -13,6 +29,54 @@
         "OpenAI",
         "Lean",
         "黎曼猜想"
+      ],
+      "related": []
+    },
+    {
+      "title": "職業高中將學習 AI Agent 與雲端：KOSA 支援課程改革",
+      "summary": "因應生成式 AI 與 AI Agent 的普及，韓國人工智慧軟體產業協會（KOSA）支援職業高中的課程改革。此舉旨在將企業實際需求的職務能力納入教學，縮小學校教育與產業現場的人力供需落差。",
+      "url": "https://zdnet.co.kr/view/?no=20261213112319",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T11:23:19+09:00",
+      "keywords": [
+        "KOSA",
+        "AI Agent",
+        "雲端",
+        "教育改革"
+      ],
+      "related": []
+    },
+    {
+      "title": "RaonMeta 與動物保健師協會共同開發 AI 虛擬實習內容",
+      "summary": "RaonMeta 與韓國動物保健師協會合作，利用 AI 與 XR 虛擬實習平台「Metademy」共同開發動物臨床實習教育內容。此平台透過虛擬實境重現動物醫院現場，並提供 AI 實習分析與回饋功能以優化教育。",
+      "url": "https://zdnet.co.kr/view/?no=20261213111815",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T11:20:57+09:00",
+      "keywords": [
+        "RaonMeta",
+        "Metademy",
+        "XR",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta AI 讀取人類大腦活動，復原 30 秒影片、聲音與對話",
+      "summary": "Meta 公布了「Brain Perception Decoder」研究，成功利用大腦訊號連續重建長達 30 秒的影片、聲音與對話內容。這項突破超越了以往僅能恢復靜態圖像或極短影片的限制，為腦機介面與 AI 認知科學帶來重要進展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218386",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T11:00:46+09:00",
+      "keywords": [
+        "Meta",
+        "Brain Perception Decoder",
+        "AI",
+        "腦機介面"
       ],
       "related": []
     },
@@ -7379,53 +7443,6 @@
         "學習"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 公布 ChatGPT 單次查詢耗能，少數重度任務拉高平均近九倍",
-      "summary": "OpenAI 發表技術報告，首度公開 ChatGPT 與 Codex 單次查詢所消耗的電力、用水與碳足跡。報告指出少數重度任務會將平均耗能拉高將近九倍。",
-      "url": "https://technews.tw/2026/12/10/openai-power-users-are-driving-up-water-and-energy-use/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T03:30:10+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "耗能",
-        "碳足跡"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 暴力防護升級，OpenAI 推主動干預新制：異常即警示、最重永久停權",
-      "summary": "OpenAI 宣布在 ChatGPT 中導入全新的安全干預措施，針對持續且異常的對話進行主動干預。系統將視情況給予警示、結束對話，最重可導致帳號永久停權。",
-      "url": "https://technews.tw/2026/12/10/chatgpt-brute-force-protection-mechanism/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T03:20:41+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "資安",
-        "停權"
-      ],
-      "related": []
-    },
-    {
-      "title": "美參議員提案暫停 AI 資料中心建設一年，須滿足五項嚴格條件才可開工",
-      "summary": "美國參議員霍利提出《AI 資料中心暫停興建法案》，提議暫停 AI 資料中心建設一年。開工前必須先滿足五項嚴格的條件。",
-      "url": "https://technews.tw/2026/12/10/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T03:10:46+00:00",
-      "keywords": [
-        "AI 資料中心",
-        "法案",
-        "美國參議院"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7518,7 +7535,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
