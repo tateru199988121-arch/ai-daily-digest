@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-13T13:31:28.244355+08:00",
+  "updated_at": "2026-12-13T14:01:00.065343+08:00",
   "entries": [
+    {
+      "title": "Google暫停與涉及向中國AI企業提供數據疑雲的數據標註新創Mercor業務合作",
+      "summary": "大型AI企業Google已暫停與提供AI學習與評估數據的「Mercor」之業務合作。此舉的背景是由於Mercor涉嫌同時向中國的主要AI研究所出售數據。",
+      "url": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-13T15:00:00+09:00",
+      "keywords": [
+        "Google",
+        "Mercor",
+        "AI數據"
+      ],
+      "related": []
+    },
+    {
+      "title": "a'log：利用AI整理凌亂文字的文字型部落格服務",
+      "summary": "這是一個專為想記錄想法卻對整理文字感到疲憊的人所設計的文字型部落格服務，由AI協助將內容潤飾。開發者希望藉此減少人們分享想法時的非效率因素，提供不同於IG或YouTube的輕量交流體驗。",
+      "url": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T13:55:17+09:00",
+      "keywords": [
+        "a'log",
+        "AI",
+        "部落格"
+      ],
+      "related": []
+    },
     {
       "title": "英國警告：少數 Big Tech AI 集中化將引發系統性風險",
       "summary": "英國央行英格蘭銀行與金融行為監督局在報告中警告，金融業過度依賴少數基礎模型與雲端基礎設施，可能導致「模型單一化」與第三方集中風險。這種現象若發生將對整個金融體系造成系統性風險。",
@@ -7303,21 +7333,6 @@
         "AI Agent"
       ],
       "related": []
-    },
-    {
-      "title": "美股多頭未完，華爾街喊標普 500「明年再漲 17%」",
-      "summary": "儘管近期 AI 概念股遭遇賣壓，但華爾街主要券商仍看好 2027 年美股表現。基於 AI 持續的龐大投資需求，多頭認為標普 500 有望再漲 17%。",
-      "url": "https://finance.technews.tw/2026/12/10/wall-street-sees-sp-500-rising-another-17-next-year/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T05:50:38+00:00",
-      "keywords": [
-        "美股",
-        "標普 500",
-        "AI 投資"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7410,7 +7425,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
@@ -7426,7 +7441,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
