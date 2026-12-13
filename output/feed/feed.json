@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T12:30:56.602204+08:00",
+  "updated_at": "2026-12-13T13:01:22.775038+08:00",
   "entries": [
     {
       "title": "英國警告：少數 Big Tech AI 集中化將引發系統性風險",
@@ -7333,53 +7333,6 @@
         "日股"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 揭露 AI 推論耗電量，單次請求平均可讓電視運作逾 2 分鐘",
-      "summary": "OpenAI 分析 ChatGPT 與 Codex 的實際推論紀錄，揭露單次請求平均耗電量為 2.9 瓦時，約可讓電視運作超過 2 分鐘。這項數據約為中位數的 9 倍，顯示少數高運算需求的複雜任務大幅拉高了整體平均耗電，也為外界評估 AI 能源消耗提供了實際參考。",
-      "url": "https://www.ithome.com.tw/news/181193",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T12:50:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "AI 推論耗電"
-      ],
-      "related": []
-    },
-    {
-      "title": "迎接 AI 浪潮，阿里巴巴成立企業 AI 事業部",
-      "summary": "中國科技巨擘阿里巴巴宣布成立企業人工智慧事業部，藉此整合旗下 4 大業務團隊與企業級軟體產品。此舉旨在全面迎接持續擴大的 AI 浪潮。",
-      "url": "https://technews.tw/2026/12/10/alibaba-establishes-enterprise-ai-business-unit/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T04:40:45+00:00",
-      "keywords": [
-        "阿里巴巴",
-        "企業 AI",
-        "組織重組"
-      ],
-      "related": []
-    },
-    {
-      "title": "Niantic Spatial 推出空間智慧基礎模型 Vega，加速真實世界 3D 重建",
-      "summary": "空間智慧業者 Niantic Spatial 推出專為實體 AI（Physical AI）打造的基礎模型 Vega。該模型能加速 3D 空間重建並提供精準的視覺定位能力，可望支援機器人導航與工業巡檢等實體場域應用。",
-      "url": "https://www.ithome.com.tw/news/181198",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T12:33:00+08:00",
-      "keywords": [
-        "Niantic Spatial",
-        "Vega",
-        "Physical AI",
-        "3D重建"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7512,7 +7465,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 3,
       "error": null
     }
   }
