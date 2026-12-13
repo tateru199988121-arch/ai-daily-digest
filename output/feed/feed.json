@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:31:34.231439+08:00",
+  "updated_at": "2026-12-13T17:58:33.946466+08:00",
   "entries": [
     {
       "title": "「12小時內製作3D遊戲」：GPT-6.3 Astra 獲得廣泛好評",
@@ -7207,38 +7207,6 @@
         "Physical AI"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 透過「Dots」測試代客通話功能，加入 AI 電話代理競爭",
-      "summary": "OpenAI 正在小規模測試個人 AI 代理「Dots」代表用戶撥打電話的功能。隨著這項功能的推出，個人 AI 助理的競爭已逐漸擴展至與真人直接通話並處理事務的領域。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-10T18:44:34+09:00",
-      "keywords": [
-        "OpenAI",
-        "Dots",
-        "AI 代理",
-        "語音助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "當 AI 算力走向邊緣端，機器人為什麼仍需要雲端？AWS 解讀 Physical AI 商機",
-      "summary": "隨著 AI 從數位世界走向物理世界，即時運算需求轉移至邊緣端，但機器人的模型開發、模擬測試與持續學習仍依賴雲端。這為雲端服務業者創造了新的成長動能。",
-      "url": "https://www.inside.com.tw/article/43141-aws-reinvent-2026-physical-ai-cloud-edge-computing",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-10T17:43:00+08:00",
-      "keywords": [
-        "AWS",
-        "Physical AI",
-        "edge computing",
-        "robotics"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7335,7 +7303,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "jp_itmedia_ai": {
