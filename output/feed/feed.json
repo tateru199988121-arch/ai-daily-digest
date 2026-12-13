@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-13T10:53:48.190224+08:00",
+  "updated_at": "2026-12-13T11:01:04.368276+08:00",
   "entries": [
+    {
+      "title": "OpenAI 擴展黎曼猜想證明通過 Lean 驗證",
+      "summary": "OpenAI 提交的關於黎曼猜想等 5 個定理的格式驗證已全數通過。這些證明基於 Mathlib 編寫了近 20 萬行的 Lean 程式碼，並在安全環境中成功建構與驗證。這項進展展示了 AI 在解決複雜數學證明上的潛力。",
+      "url": "https://news.hada.io/topic?id=38884&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T11:36:38+09:00",
+      "keywords": [
+        "OpenAI",
+        "Lean",
+        "黎曼猜想"
+      ],
+      "related": []
+    },
     {
       "title": "「領先推動資訊化」的決心，在 AI 時代同樣不可或缺",
       "summary": "韓國網路革命的標語「雖然工業化遲了，但資訊化要領先」曾是 IT 強國的基石。在 AI 時代，面對新核心基礎設施，同樣需要這種不依循傳統順序、優先搶先投資的洞察與決心。",
@@ -7411,37 +7426,6 @@
         "美國參議院"
       ],
       "related": []
-    },
-    {
-      "title": "歐巴馬曝馬斯克十年前就進白宮警告：AI 恐摧毀人類，籲政府出手控管",
-      "summary": "美國前總統歐巴馬透露，馬斯克早在十年前就曾進入白宮提出警告，指 AI 恐將摧毀人類。他藉此呼籲政府應當出手進行控管。",
-      "url": "https://technews.tw/2026/12/10/obama-discusses-ai-risks/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T03:00:15+00:00",
-      "keywords": [
-        "馬斯克",
-        "AI 監管",
-        "白宮"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 公布子代理人 minis，擴大開放企業使用 Gemini Agent",
-      "summary": "Google 宣布擴大開放企業級 AI 代理人 Gemini Agent，並推出專責特定任務的子代理人 minis。這項更新讓 AI 從個人工作助理進一步演進為團隊中的 AI 同事，協助企業進行日常分工與任務執行。",
-      "url": "https://www.ithome.com.tw/news/181188",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T10:55:00+08:00",
-      "keywords": [
-        "Google",
-        "Gemini Agent",
-        "minis",
-        "企業AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7534,7 +7518,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
@@ -7550,7 +7534,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
