@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:01:26.417173+08:00",
+  "updated_at": "2026-12-13T15:31:07.530557+08:00",
   "entries": [
     {
       "title": "Midjourney 推出「V9」，圖像生成正式導入「推論模式」",
@@ -14,6 +14,37 @@
         "V9",
         "Thinking Mode",
         "Image Generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車與起亞透過「Shucle」推出無人計程車，15 日於上網開跑",
+      "summary": "現代汽車與起亞將利用 AI 智慧移動平台「Shucle」，進軍無人自動駕駛計程車市場。這項 Level 4 自動駕駛計程車服務將於 15 日在首爾上岩洞正式向市民提供。",
+      "url": "https://zdnet.co.kr/view/?no=20261213154752",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T15:47:52+09:00",
+      "keywords": [
+        "Hyundai",
+        "Kia",
+        "Shucle",
+        "autonomous taxi"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓全民皆可使用的「大家的 AI」將於 15 日推出",
+      "summary": "南韓 ZDNet 報導指出，一項名為「大家的 AI」的全民人工智慧服務將於 15 日正式上線。該服務旨在讓全國民眾都能便捷地使用 AI 技術。",
+      "url": "https://zdnet.co.kr/view/?no=20261213154751",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T15:47:51+09:00",
+      "keywords": [
+        "AI",
+        "ZDNet",
+        "Korea"
       ],
       "related": []
     },
@@ -616,6 +647,21 @@
         "OpenAI",
         "Schanuel's conjecture",
         "數學"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 破解了俄羅斯末日無線電，最著名的數字廣播電台",
+      "summary": "人工智慧成功破解了俄羅斯著名的末日廣播數字電台訊號。這項突破展示了 AI 在解密與分析神祕通訊方面的強大能力。",
+      "url": "https://100toolkit.com/blog/uvb-76/",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-12T21:12:56+00:00",
+      "keywords": [
+        "AI",
+        "Russia",
+        "numbers station"
       ],
       "related": []
     },
@@ -7303,22 +7349,6 @@
         "AI Alignment"
       ],
       "related": []
-    },
-    {
-      "title": "IIS伺服器存在重大漏洞NemesIIS，Windows Server用戶須注意",
-      "summary": "資安公司揭露重大漏洞NemesIIS，攻擊者傳送單一特製HTTP請求即可在未經身分驗證下於IIS伺服器執行任意程式碼。影響範圍涵蓋多個版本的Windows Server。",
-      "url": "https://www.ithome.com.tw/news/181205",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T15:12:00+08:00",
-      "keywords": [
-        "IIS",
-        "vulnerability",
-        "NemesIIS",
-        "cybersecurity"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7363,7 +7393,7 @@
       "error": null
     },
     "hn": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -7411,11 +7441,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -7427,7 +7457,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
