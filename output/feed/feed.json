@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:31:06.051420+08:00",
+  "updated_at": "2026-12-14T01:01:26.630672+08:00",
   "entries": [
     {
       "title": "網路上流傳的 AI 維京人迷因背後還有更多內涵",
@@ -6930,160 +6930,6 @@
         "AI Governance"
       ],
       "related": []
-    },
-    {
-      "title": "進入 Omniverse：開發者如何透過前沿 AI Agent 將想法轉化為模擬",
-      "summary": "開發者正將前沿 AI 模型與 NVIDIA Omniverse 結合，將資產、物理和渲染連接起來。這項技術能協助實現從構思到互動模擬應用的自動化建構。",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:nvidia",
-      "published_at": "2026-12-10T17:00:35+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Omniverse",
-        "AI Agents",
-        "Simulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "SynthID Detector 的新更新",
-      "summary": "Google 更新了 SynthID Detector 以檢查 C2PA 內容憑證，並推出了 Verify AI API。這項更新有助於加強內容來源的驗證與 AI 生成內容的追蹤。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "keywords": [
-        "SynthID",
-        "C2PA",
-        "Verify AI API",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "如何使用 NVIDIA Halos SAFE 評估自動駕駛車輛行為與安全效能",
-      "summary": "本文介紹如何使用 NVIDIA Halos SAFE 進行自動駕駛車輛的安全驗證與行為評估。這有助於開發者確保自駕系統在各種情境下的穩定與安全性。",
-      "url": "https://developer.nvidia.com/blog/how-to-evaluate-autonomous-vehicle-behavior-and-safety-performance-with-nvidia-halos-safe/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Autonomous Vehicle",
-        "Safety Validation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Playground 正在向全球更多國家與語言擴展",
-      "summary": "Google Playground 現已擴展至全球 30 多個新國家及 40 多種語言。這讓更多使用者能在不用寫程式的情況下，建立並分享瀏覽器遊戲。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "keywords": [
-        "Google Playground",
-        "No-code",
-        "Browser Games"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Search Live 在語音對話中新增視覺回應功能",
-      "summary": "Google Search Live 現在可以在語音對話中提供視覺回應來支援互動。這項更新提升了使用者在進行語音搜尋時的多模態體驗。",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "keywords": [
-        "Google",
-        "Search Live",
-        "voice"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 MockOptix 更快開發 NVIDIA OptiX 應用程式",
-      "summary": "NVIDIA 推出了 MockOptix 工具，旨在協助開發者更快速地開發 OptiX 應用程式。這能加速光線追蹤與模擬相關的開發流程。",
-      "url": "https://developer.nvidia.com/blog/develop-nvidia-optix-applications-faster-with-mockoptix/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-10T17:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "OptiX",
-        "MockOptix",
-        "Rendering"
-      ],
-      "related": []
-    },
-    {
-      "title": "GUESS 如何利用 Amazon Bedrock 建構可購買的穿搭造型",
-      "summary": "GUESS 在 Amazon Bedrock 上建構虛擬造型助理，能將開放式請求轉化為來自其即時目錄的完整可購買穿搭造型。該架構採用可檢視的 JSON 搜尋計畫與混合檢索技術。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-10T16:52:43+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "GenAI",
-        "Virtual Stylist"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 與 NVIDIA 運用 TorchTitan 在 Vera Rubin NVL72 上將 Muse Spark 開放預訓練工作負載加速 4 倍",
-      "summary": "Meta 的 PyTorch 團隊與 NVIDIA 合作，透過 TorchTitan 在 NVIDIA Vera Rubin NVL72 上，將基於 Muse Spark 開放預訓練模型的工作負載速度提升至初期基線的 4 倍。這項成果展現了大規模硬體與軟體協同優化的強大效能。",
-      "url": "https://pytorch.org/blog/meta-and-nvidia-accelerate-a-muse-spark-open-pretraining-workload-4x-on-vera-rubin-nvl72-with-torchtitan/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:pytorch",
-      "published_at": "2026-12-10T16:52:32+00:00",
-      "keywords": [
-        "PyTorch",
-        "NVIDIA",
-        "TorchTitan",
-        "Meta"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN：Cekura – 評測語音 AI 的情感智能",
-      "summary": "這是一個在 Hacker News 上展示的專案，名為 Cekura，專門用於評測語音 AI 的情感智能。這有助於開發者了解與提升語音 AI 在情感理解與表達上的表現。",
-      "url": "https://news.ycombinator.com/item?id=50840628",
-      "category": "開發工具",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-10T16:47:56+00:00",
-      "keywords": [
-        "Cekura",
-        "Voice AI",
-        "Show HN"
-      ],
-      "related": []
-    },
-    {
-      "title": "Instinct 透過 RCS 支援將其 AI agent 帶入 Google Messages",
-      "summary": "AI 助理透過與 Google 的合作擴大其觸及範圍，讓使用者能直接透過 RCS 與其互動，無需下載新應用程式。這項整合提升了 AI agent 在日常訊息應用中的便利性。",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T16:39:55+00:00",
-      "keywords": [
-        "AI agent",
-        "Google Messages",
-        "RCS"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7176,7 +7022,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
