@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:01:12.995467+08:00",
+  "updated_at": "2026-12-14T03:31:20.992033+08:00",
   "entries": [
     {
       "title": "網路上流傳的 AI 維京人迷因背後還有更多內涵",
@@ -6674,50 +6674,6 @@
         "財報"
       ],
       "related": []
-    },
-    {
-      "title": "Google 全新 Gemini 語音轉錄模型直接內建於應用程式中",
-      "summary": "Google 推出兩款全新的 AI 語音轉錄模型，並直接整合至 Gemini 應用程式中。新模型提供更高的準確度，並允許使用者新增最多 1,000 個自訂詞彙。",
-      "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-10T14:29:32-05:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "AI transcription"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nemotron 模型背後的開放資料",
-      "summary": "本文公開了 Nemotron 系列模型背後所使用的開放資料集。這有助於促進開源 AI 社群的透明度與進一步研究。",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-10T19:15:09+00:00",
-      "keywords": [
-        "Nemotron",
-        "open data"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 Amazon Bedrock AgentCore 中透過連續洞察追蹤 Agent 失敗",
-      "summary": "Amazon Bedrock AgentCore 推出了全新的連續洞察功能，能持續追蹤並分組 Agent 的重複失敗情況。這有助於開發者識別重複出現的問題，並判斷是否為提示詞或工具出狀況。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-10T19:11:01+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "AgentCore",
-        "agent failures"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6754,7 +6710,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "ithome_ai": {
@@ -6838,7 +6794,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "github_ai": {
@@ -6850,7 +6806,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
