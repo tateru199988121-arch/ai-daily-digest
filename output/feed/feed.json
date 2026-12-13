@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T21:31:13.563692+08:00",
+  "updated_at": "2026-12-13T22:00:49.833543+08:00",
   "entries": [
     {
       "title": "Anthropic 公布針對全球 50 萬人進行的 AI 影響與期望調查結果",
@@ -7177,86 +7177,6 @@
         "recursive self improvement"
       ],
       "related": []
-    },
-    {
-      "title": "AI 新創競相為創意應用打造專屬控制介面",
-      "summary": "新創公司 Flora 推出了名為 Ivy 的 AI agent，捨棄傳統的聊天機器人對話框，改用數位白板來連接 Photoshop 與 Figma 等創意工具。這反映出 AI 應用正朝向更直覺的視覺化工作流程發展。",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "keywords": [
-        "AI agent",
-        "Flora",
-        "Ivy",
-        "Photoshop"
-      ],
-      "related": []
-    },
-    {
-      "title": "我戴著 Google 時髦的新款 AI 眼鏡體驗了一週",
-      "summary": "作者在紐約街頭戴著搭載 Android XR 眼鏡的 Gemini 進行了一週的測試，Gemini 可以透過眼鏡聆聽並推薦附近的咖啡廳。這展示了穿戴式裝置與多模態 AI 助理結合的實際應用潛力。",
-      "url": "https://www.theverge.com/tech/1053553/warby-parker-gentle-monster-google-android-xr-smart-glasses-hands-on",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-10T09:00:00-05:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Android XR",
-        "AI 眼鏡"
-      ],
-      "related": []
-    },
-    {
-      "title": "向人權捍衛者致敬",
-      "summary": "在國際人權日這天，OpenAI 分享了相關資源，協助使用 AI 的人權捍衛者保護帳戶安全、管理資料及回報疑慮。這展現了推動 AI 安全與支援人權工作的重視。",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:openai",
-      "published_at": "2026-12-10T14:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Human Rights Day",
-        "安全",
-        "AI 政策"
-      ],
-      "related": []
-    },
-    {
-      "title": "AlphaFold Kinome：繪製細胞內部結構圖",
-      "summary": "AlphaFold Kinome 利用 3D 蛋白質結構，跨六個物種繪製出細胞如何傳遞信號的內部網絡。這項成果有助於科學界更深入理解細胞內部的運作機制。",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-10T13:59:25+00:00",
-      "keywords": [
-        "AlphaFold",
-        "Kinome",
-        "3D protein structure",
-        "生物科技"
-      ],
-      "related": []
-    },
-    {
-      "title": "PyTorch Profiler 整合 Spyre 支援",
-      "summary": "PyTorch Profiler 透過全新的 REGISTER_PRIVATEUSE1_PROFILER 巨集，讓任何外部加速器後端都能進行效能分析，不需再將程式碼寫入 PyTorch Kineto 中。這項更新大幅提升了第三方硬體後端整合效能分析工具的便利性。",
-      "url": "https://pytorch.org/blog/pytorch-profiler-integration-with-spyre/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:pytorch",
-      "published_at": "2026-12-10T13:50:28+00:00",
-      "keywords": [
-        "PyTorch",
-        "Profiler",
-        "Spyre",
-        "Kineto"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7349,7 +7269,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
