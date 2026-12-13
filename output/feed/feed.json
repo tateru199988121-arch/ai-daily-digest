@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-13T19:01:23.644740+08:00",
+  "updated_at": "2026-12-13T19:31:01.768992+08:00",
   "entries": [
+    {
+      "title": "Tatum 於「2026 資訊保護產業人之夜」榮獲科學技術情報通信部長官獎等兩項大獎",
+      "summary": "南韓雲端與 AI 安全企業 Tatum Security 在「2026 資訊保護產業人之夜」活動中，獲得長官表彰與優秀資訊保護技術兩項大獎。該活動旨在肯定國內資訊保護產業的發展貢獻。",
+      "url": "https://zdnet.co.kr/view/?no=20261213195329",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T19:53:29+09:00",
+      "keywords": [
+        "Tatum Security",
+        "AI 安全",
+        "資訊保護",
+        "南韓"
+      ],
+      "related": []
+    },
     {
       "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
       "summary": "安碁資訊將資安檢測範圍拓展至AI模型與應用，並將AI代理引入滲透測試與紅隊演練流程。透過AI與紅隊顧問的分工合作，兼顧了檢測效率與風險管理。",
@@ -77,6 +93,22 @@
       "related": []
     },
     {
+      "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
+      "summary": "OpenAI 發布了旗艦模型 GPT-6.3 Astra 新版本，標榜能自主運作超過一天。此舉旨在緊追競爭對手 Anthropic 並搶攻自主 AI 市場。",
+      "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-13T09:13:41+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "Anthropic",
+        "自主 AI"
+      ],
+      "related": []
+    },
+    {
       "title": "SKT 超個人化 AI 推薦技術連續獲 NeurIPS 與 CIKM 採納",
       "summary": "SK電訊以克服顧客利用紀錄不足等痛點的 AI 推薦技術，分別在 NeurIPS 2026 與 CIKM 2026 獲得論文採納。這證明其在超個人化 AI 推薦領域的研究獲得國際學會肯定。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
@@ -140,6 +172,22 @@
       "related": []
     },
     {
+      "title": "AI 被指污染人類心智心理，公共妨害訴訟恐成法律攻防焦點",
+      "summary": "富比士專欄作家探討生成式 AI 與 LLM 是否正在製造傷害人類心智的心理污染。這類議題未來可能使公共妨害訴訟成為法律攻防的焦點。",
+      "url": "https://infosecu.technews.tw/2026/12/13/insistence-that-ai-is-spewing-psychological-pollution-into-human-minds/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-13T07:30:48+00:00",
+      "keywords": [
+        "生成式 AI",
+        "LLM",
+        "心理污染",
+        "法律"
+      ],
+      "related": []
+    },
+    {
       "title": "Google：透過套用最新模型，「Gemini Notebook」幻覺減少 93%",
       "summary": "Google 宣布將 AI 研究與文件分析服務「Gemini Notebook」的基礎模型替換為最新一代模型，使幻覺現象大幅減少 93%。這項改進顯著提升了基於使用者提供資料回答時的準確度，降低了事實錯誤與引用錯誤來源的問題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218388",
@@ -151,6 +199,22 @@
         "Google",
         "Gemini Notebook",
         "幻覺減少"
+      ],
+      "related": []
+    },
+    {
+      "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
+      "summary": "鴻海在台灣數位健康論壇中揭露其醫療模型布局，目標將名醫的腦袋變成 AI。團隊並計畫在三年內完成系列取證工作。",
+      "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-13T07:00:43+00:00",
+      "keywords": [
+        "鴻海",
+        "AI",
+        "醫療模型",
+        "數位健康"
       ],
       "related": []
     },
@@ -264,6 +328,21 @@
       "related": []
     },
     {
+      "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
+      "summary": "專家指出生成式 AI 被要求自我審視時，往往只是在替先前的舊答案找理由，而非真正的重新推理。這揭示了目前模型在自我審查上的盲點。",
+      "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-13T03:30:36+00:00",
+      "keywords": [
+        "生成式 AI",
+        "自我審查",
+        "推理"
+      ],
+      "related": []
+    },
+    {
       "title": "英國警告：少數 Big Tech AI 集中化將引發系統性風險",
       "summary": "英國央行英格蘭銀行與金融行為監督局在報告中警告，金融業過度依賴少數基礎模型與雲端基礎設施，可能導致「模型單一化」與第三方集中風險。這種現象若發生將對整個金融體系造成系統性風險。",
       "url": "https://zdnet.co.kr/view/?no=20261213101641",
@@ -370,6 +449,22 @@
         "Google",
         "Gemini 4",
         "Prompt Caching"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+      "summary": "美國團隊開發了一套 AI 模型，僅需分析腹部 3D 外型便能估算內臟脂肪。這項技術可用來預測心臟衰竭與慢性腎臟病等疾病風險。",
+      "url": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-13T01:30:36+00:00",
+      "keywords": [
+        "AI",
+        "3D 外型",
+        "心臟衰竭",
+        "醫療"
       ],
       "related": []
     },
@@ -525,6 +620,22 @@
         "Anthropic",
         "生物學",
         "醫學研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "比利時新創 Belfort Labs 推端對端加密 AI 聊天機器人 Bel-0，速度與隱私仍有明顯限制",
+      "summary": "比利時新創 Belfort Labs 發表了號稱全球首款端對端加密的大型語言模型 Bel-0 研究預覽版。不過，該模型在速度與隱私方面仍存在明顯的限制。",
+      "url": "https://finance.technews.tw/2026/12/13/an-actual-end-to-end-encrypted-ai-chatbot-has-arrived-sort-of/",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-13T00:30:24+00:00",
+      "keywords": [
+        "Belfort Labs",
+        "Bel-0",
+        "LLM",
+        "端對端加密"
       ],
       "related": []
     },
@@ -1074,6 +1185,21 @@
         "rsLoRA",
         "GGUF",
         "PEFT"
+      ],
+      "related": []
+    },
+    {
+      "title": "太陽黑子相撞累積磁能，模擬重現 X 級閃焰爆發過程",
+      "summary": "美國國家科學基金會國家大氣研究中心利用模擬重現了太陽黑子相撞產生龐大能量的過程。這項研究有助於理解太陽最強烈閃焰爆發的推手。",
+      "url": "https://technews.tw/2026/12/13/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-16/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-12T16:00:08+00:00",
+      "keywords": [
+        "太陽黑子",
+        "AI",
+        "NSF NCAR"
       ],
       "related": []
     },
@@ -7083,51 +7209,6 @@
         "Compliance"
       ],
       "related": []
-    },
-    {
-      "title": "ChatGPT 網頁版服務異常波及多項功能，OpenAI 已修復但未公布原因",
-      "summary": "ChatGPT 網頁版下午發生歷史對話無法載入等服務異常，並波及多項延伸功能。OpenAI 隨後宣佈問題已解決，但尚未對外公布具體的故障原因。",
-      "url": "https://www.ithome.com.tw/news/181213",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T19:15:00+08:00",
-      "keywords": [
-        "ChatGPT",
-        "OpenAI",
-        "當機"
-      ],
-      "related": []
-    },
-    {
-      "title": "衛福部揭醫療資安韌性轉型 4 大布局，目標醫院遭駭停機 4 週仍能營運",
-      "summary": "衛福部公布醫療資安韌性四大布局，包含設立區域韌性中心與國家級資安日誌資料湖。目標是確保醫院遭遇駭客攻擊導致系統停擺四週時，依然能夠維持基本營運。",
-      "url": "https://www.ithome.com.tw/news/181212",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T19:11:00+08:00",
-      "keywords": [
-        "衛福部",
-        "醫療資安",
-        "資安韌性"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國央行攜手金融機構 CEO 推動四大韌性工作，AI 資安威脅成重點",
-      "summary": "英國系統性韌性委員會將金融體系合作提升至 CEO 層級，共同推動四大韌性工作。其中明確將 AI 資安威脅與密碼敏捷性列為核心防範重點。",
-      "url": "https://www.ithome.com.tw/news/181211",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T19:02:00+08:00",
-      "keywords": [
-        "資安",
-        "AI 威脅",
-        "英國央行"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7220,7 +7301,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
