@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:01:26.630672+08:00",
+  "updated_at": "2026-12-14T01:31:01.820952+08:00",
   "entries": [
     {
       "title": "網路上流傳的 AI 維京人迷因背後還有更多內涵",
@@ -6837,99 +6837,6 @@
         "security"
       ],
       "related": []
-    },
-    {
-      "title": "Gemini Notebook 升級承諾減少 93% 的幻覺現象",
-      "summary": "Google 對 Gemini Notebook 進行了模型升級，承諾能提供更快且更準確的回答。這項改進大幅降低了 AI 回應中的幻覺機率，提升實用性。",
-      "url": "https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-10T17:25:57+00:00",
-      "keywords": [
-        "Gemini",
-        "Notebook",
-        "Google",
-        "Hallucination"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini Transcribe 1",
-      "summary": "出現名為 Gemini Transcribe 1 的專案或討論。這與 Gemini 模型的語音轉文字能力或相關應用開發有關。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "category": "新模型",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-10T17:17:34+00:00",
-      "keywords": [
-        "Gemini",
-        "Transcribe"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 Amazon SageMaker AI 最佳化工具加速資料準備",
-      "summary": "Amazon SageMaker AI 最佳化工具提供 Agent 引導式的體驗，協助使用者將任務描述轉換為可訓練的資料。其涵蓋了生成合成標記資料、品質評分、去重複化與格式化等步驟。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-10T17:09:29+00:00",
-      "keywords": [
-        "AWS",
-        "SageMaker",
-        "AI Optimizer",
-        "Data Preparation"
-      ],
-      "related": []
-    },
-    {
-      "title": "針對真實世界語音的準確、強韌轉錄",
-      "summary": "Deepmind 推出了針對真實世界複雜音訊環境設計的高準確度語音轉錄技術。這能提升語音辨識在嘈雜或不完美真實情境下的表現。",
-      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-10T17:06:40+00:00",
-      "keywords": [
-        "Deepmind",
-        "Transcription",
-        "Audio",
-        "Speech Recognition"
-      ],
-      "related": []
-    },
-    {
-      "title": "490k 人向 Anthropic 透露他們對 AI 的期望",
-      "summary": "有近 49 万人向 Anthropic 表達了他們對人工智慧產品的需求與期望。這項大規模調查反映了大眾對未來 AI 功能與應用的具體想像。",
-      "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-10T17:04:23+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI",
-        "user demand"
-      ],
-      "related": []
-    },
-    {
-      "title": "從批准到執行：Hyland 與 AWS 如何透過 AgentCore 建立 AI Agent 治理機制",
-      "summary": "Hyland 與 AWS 在 Amazon Bedrock AgentCore 上建立並測試了一個原型，賦予每個 AI Agent 版本安全護照。這有助於加強 AI agent 執行的安全控管、審查與權限撤銷機制。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-10T17:02:23+00:00",
-      "keywords": [
-        "AWS",
-        "AgentCore",
-        "Amazon Bedrock",
-        "AI Governance"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6962,11 +6869,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "ithome_ai": {
