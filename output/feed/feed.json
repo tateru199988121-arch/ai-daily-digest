@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-14T05:01:45.761874+08:00",
+  "updated_at": "2026-12-14T05:31:17.668792+08:00",
   "entries": [
+    {
+      "title": "利用 AI 探索各行各業的轉型潛力",
+      "summary": "雖然市場上有許多創辦人將 AI 產品銷售給各產業，但親自用 AI 來轉型產業的人相對較少。作者透過 GPT-6.3 Astra 檢視了 1,012 個北美產業分類（NAICS），並發想 AI 轉型這些行業的創新方式。這類構想能為實際產業應用提供豐富的靈感。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f",
+      "category": "產業",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-13T21:07:11.516000+00:00",
+      "keywords": [
+        "AI",
+        "GPT-6.3 Astra",
+        "Industry Transformation"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 宣稱證明了香努爾猜想 (Shanuel's Conjecture)",
+      "summary": "OpenAI 發布了一份關於證明數學上「香努爾猜想」的 PDF 文件與相關主張。這項進展展示了 AI 模型在複雜純數學領域進行推理與證明的潛力。相關研究備受數學界與 AI 社群的關注。",
+      "url": "https://news.hada.io/topic?id=38927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T05:38:58+09:00",
+      "keywords": [
+        "OpenAI",
+        "Shanuel's Conjecture",
+        "Mathematics"
+      ],
+      "related": []
+    },
     {
       "title": "Claude 用戶的最大訴求是 AI 安全性",
       "summary": "Anthropic 對近 50 萬名 Claude 與 Claude Code 用戶進行調查，了解 AI 對他們生活的影響及需求。結果顯示，用戶最關心的核心議題是 AI 的安全性。",
@@ -43,6 +73,37 @@
         "AI Agents",
         "資安",
         "Malicious Campaign"
+      ],
+      "related": []
+    },
+    {
+      "title": "無遊戲開發經驗者藉由 AI 在 3 週內打造 144 平方公里的開放世界",
+      "summary": "一名沒有遊戲或 3D 模型製作經驗的開發者，僅花費 3 週就利用 AI 打造出 144 平方公里的波蘭家鄉開放世界遊戲。這個專案起初是為了製作虛擬旅遊地圖，隨後在女兒的童趣要求下擴展成可供跨國探險的遊戲。這突顯了 AI 正在大幅降低複雜數位內容創作的門檻。",
+      "url": "https://news.hada.io/topic?id=38919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T03:43:08+09:00",
+      "keywords": [
+        "AI",
+        "Open World",
+        "Game Development"
+      ],
+      "related": []
+    },
+    {
+      "title": "RSCode：由 AI Agent 以 Rust 重新實現的 VS Code",
+      "summary": "開發者使用 Rust 與 GPUI 基底原生應用程式重新實現 VS Code 的核心功能，並維持原有的 UI、捷徑與設定。它能透過 Bun 執行的擴充功能主機來支援現有的 VS Code 擴充外掛，提供極佳的效能表現。這項專案展示了 AI 在重構大型軟體系統上的強大能力。",
+      "url": "https://news.hada.io/topic?id=38917&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T02:43:36+09:00",
+      "keywords": [
+        "RSCode",
+        "Rust",
+        "VS Code",
+        "AI agent"
       ],
       "related": []
     },
@@ -6578,68 +6639,6 @@
         "Apple"
       ],
       "related": []
-    },
-    {
-      "title": "在 Amazon IVS 上使用 WebRTC 建立對話式語音 Agent",
-      "summary": "本文介紹如何結合 Amazon IVS Real-Time Streaming 與 Amazon Nova 2.5 Sonic，在 WebRTC 上建立對話式語音 agent。透過無頭 Linux Go 服務接收瀏覽器音訊並連接 Amazon Bedrock，以提供低延遲的語音互動。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-10T21:29:28+00:00",
-      "keywords": [
-        "Amazon IVS",
-        "WebRTC",
-        "Amazon Nova 2.5 Sonic",
-        "Amazon Bedrock"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳表示 Nvidia 將「保留 AI 雲端系統所有權」以打擊晶片走私",
-      "summary": "Nvidia 執行長黃仁勳在美國眾議院情報委員會的閉門聽證會書面證詞中宣佈，將採取新的合規政策。透過保留電腦系統的所有權，Nvidia 旨在防範晶片走私與轉讓問題。",
-      "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-10T16:28:16-05:00",
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "晶片走私",
-        "AI cloud"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳提出阻止 Nvidia 晶片外流的計畫",
-      "summary": "Nvidia 執行長黃仁勳本月第三度赴國會作證，說明並應對晶片走私與轉移的問題。此舉顯示美國對高效能 AI 晶片出口管制的持續重視與監管壓力。",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T21:20:03+00:00",
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "晶片管制的策略"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 工程師因「AI 開發步調過於魯莽」而辭職",
-      "summary": "在 Google 工作 14 年的工程師 Jeff Klinger 公開宣佈辭職，抗議公司放棄不開發 AI 武器的立場，以及過於魯莽的 AI 開發步調。這反映出科技巨頭內部對於 AI 發展速度與倫理界線的爭議日益加劇。",
-      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T21:14:59+00:00",
-      "keywords": [
-        "Google",
-        "Jeff Klinger",
-        "AI 倫理"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6684,7 +6683,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 3,
       "error": null
     },
     "hf_papers": {
@@ -6732,7 +6731,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
@@ -6760,19 +6759,19 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 0,
+      "count": 3,
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-12&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
       "error": null
     },
     "bluesky": {
-      "count": 0,
+      "count": 1,
       "error": null
     }
   }
