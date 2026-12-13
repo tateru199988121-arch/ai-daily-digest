@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-13T08:01:05.358915+08:00",
+  "updated_at": "2026-12-13T08:31:18.951795+08:00",
   "entries": [
+    {
+      "title": "硬體成本飆升對 2027 年之後 Wikimedia 社群的影響",
+      "summary": "由於 AI 資料中心擴散導致硬體短缺，Wikimedia 基金會的硬體採購成本在短期內大幅增加三倍。這將對依賴自建伺服器運作的 Wikimedia 帶來顯著的財務與營運壓力。",
+      "url": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T09:09:06+09:00",
+      "keywords": [
+        "Wikimedia",
+        "AI",
+        "Hardware"
+      ],
+      "related": []
+    },
+    {
+      "title": "阿茲海默症論文中發現重複使用的圖片",
+      "summary": "研究人員透過自動化比對，發現在阿茲海默症領域的高引用研究群組中存在圖像重複使用的情況，部分甚至將同一張圖片標示為不同的實驗條件。這凸顯了科學界在維護論文數據真實性上面臨的挑戰。",
+      "url": "https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T08:44:12+09:00",
+      "keywords": [
+        "Alzheimer",
+        "GPU",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 公布 12 篇數學難題證明論文 展現獨家解法",
       "summary": "OpenAI 透過內部模型針對多項世界級數學難題發表了 12 篇證明論文。此舉與 Anthropic 的研究相互呼應，顯示各大 AI 企業在數學與邏輯推理領域的競爭日益白熱化。",
@@ -76,6 +106,21 @@
         "Anthropic",
         "Nasdaq 100",
         "CoreWeave"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 關於廣義黎曼猜想的證明通過 Lean 驗證",
+      "summary": "OpenAI 針對廣義黎曼猜想的數學證明已經通過了 Lean 互動式定理證實器的檢查。這項進展展示了 AI 在輔助複雜數學證明與嚴格驗證上的潛力。",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "category": "研究",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-12T22:48:46+00:00",
+      "keywords": [
+        "OpenAI",
+        "Riemann Hypothesis",
+        "Lean"
       ],
       "related": []
     },
@@ -7388,38 +7433,6 @@
         "雲端電腦"
       ],
       "related": []
-    },
-    {
-      "title": "《紐約客》前漫畫編輯助陣，AI 判斷哪句圖說好笑勝過人類受試者",
-      "summary": "土耳其科克大學等研究機構與《紐約客》前漫畫編輯合作進行實驗，發現 AI 判斷哪句漫畫圖說好笑的表現甚至超越了人類受試者。這展現了 AI 在幽默感與文本理解上的進展。",
-      "url": "https://ccc.technews.tw/2026/12/10/think-ai-isnt-funny-researchers-are-teaching-it-how-to-land-a-punchline/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T00:30:46+00:00",
-      "keywords": [
-        "AI 幽默感",
-        "The New Yorker",
-        "漫畫圖說",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "68% 企業面試必問 AI 卻有 53% 不影響錄用，揭開徵才新局：比的不是工具而是實作成果",
-      "summary": "人工智慧正在改寫企業招募與人才管理的邏輯。研究與業界觀察指出，雖然多數企業面試會問 AI，但實作成果與實際應用能力才是決定錄用的關鍵。",
-      "url": "https://technews.tw/2026/12/10/ai-era-talent-reshaping/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T00:10:09+00:00",
-      "keywords": [
-        "AI 招募",
-        "企業面試",
-        "實作成果",
-        "職場趨勢"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7452,7 +7465,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -7464,7 +7477,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
@@ -7512,7 +7525,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
@@ -7520,7 +7533,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "jp_publickey": {
