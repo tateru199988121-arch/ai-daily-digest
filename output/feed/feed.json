@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-13T15:31:07.530557+08:00",
+  "updated_at": "2026-12-13T16:01:17.898596+08:00",
   "entries": [
+    {
+      "title": "【AI 模型新訊】Niantic 的物理 AI、Google 的即時音樂生成模型等 4 款",
+      "summary": "《Pokémon GO》開發商分拆出的 Niantic Spatial 公開了物理 AI 基礎模型「Vega」，能利用多種影像與感測資料快速重現 3D 空間。該模型在空間重構速度上比現有技術快上許多，展現強大的空間智慧應用潛力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218391",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T16:32:45+09:00",
+      "keywords": [
+        "Niantic Spatial",
+        "Vega",
+        "物理 AI",
+        "3D 空間"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google：透過套用最新模型，「Gemini Notebook」幻覺減少 93%",
+      "summary": "Google 宣布將 AI 研究與文件分析服務「Gemini Notebook」的基礎模型替換為最新一代模型，使幻覺現象大幅減少 93%。這項改進顯著提升了基於使用者提供資料回答時的準確度，降低了事實錯誤與引用錯誤來源的問題。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218388",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T16:12:13+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Notebook",
+        "幻覺減少"
+      ],
+      "related": []
+    },
     {
       "title": "Midjourney 推出「V9」，圖像生成正式導入「推論模式」",
       "summary": "Midjourney 推出搭載「推論模式」的最新圖像生成模型 V9，並將其設為預設模型。V9 能處理比前代長最多 4 倍的提示詞，大幅強化了處理複雜場景與精準實現使用者指令的能力。",
@@ -7269,84 +7300,6 @@
         "普達系統",
         "智慧零售",
         "AIoT"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 推出 Claude Explore 頁面讓團隊取用同事打造的 AI 小工具",
-      "summary": "AI 新創 Anthropic 宣佈在 Claude 推出全新「Explore」頁面，讓團隊成員能夠互相取用與分享同事所打造的客製化 AI 小工具。這有助於在企業內部推廣實用的 AI 應用與協作。",
-      "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T08:00:55+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Explore"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 新創利用機器人打破中國在製造業的壟斷地位",
-      "summary": "以開發影像生成 AI 模型聞名的 Black Forest Labs，正計畫將其技術應用於驅動機器人。此舉旨在協助歐洲重振其過往的工業輝煌與製造業實力。",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "keywords": [
-        "Black Forest Labs",
-        "robotics",
-        "manufacturing",
-        "AI startup"
-      ],
-      "related": []
-    },
-    {
-      "title": "利用 AI 重建分子結構",
-      "summary": "OpenAI 與 Ligo Biosciences 打造了 CryoAnalysisBench 來測試 AI 在 100 個冷凍電鏡任務上的表現。GPT-6.2 Astra 在部分較簡單的分子結構上達到了與專家相當的結果。",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:openai",
-      "published_at": "2026-12-10T08:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.2 Astra",
-        "CryoAnalysisBench",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
-      "summary": "GitHub 上出現熱門的 TypeScript AI 專案 openclaw/openclaw，號稱能在任何作業系統與平台上真正執行任務。",
-      "url": "https://github.com/openclaw/openclaw",
-      "category": "開發工具",
-      "score": 6,
-      "source": "github_ai",
-      "published_at": "2026-12-10T07:45:56+00:00",
-      "keywords": [
-        "GitHub",
-        "TypeScript",
-        "Open Source",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "引用 Claude Model 4 相關研究與對齊思考",
-      "summary": "引述 Anthropic 關於模型對齊與預訓練的研究內容，探討評審人員與模型自身推理過程之間的互動與可見性機制。",
-      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-10T07:35:15+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI Alignment"
       ],
       "related": []
     }
