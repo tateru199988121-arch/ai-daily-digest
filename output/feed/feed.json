@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-13T20:31:05.129577+08:00",
+  "updated_at": "2026-12-13T21:01:27.938071+08:00",
   "entries": [
+    {
+      "title": "Anthropic 公布針對全球 50 萬人進行的 AI 影響與期望調查結果",
+      "summary": "AI 企業 Anthropic 公布了一項針對 180 個國家、約 50 萬人進行的大規模調查，探討 AI 如何改變民眾生活以及大眾對 AI 開發企業的期望。這項名為「Your thoughts on AI」的調查有助於了解全球大眾對人工智慧發展的真實看法與需求。",
+      "url": "https://gigazine.net/news/20261213-anthropic-thoughts-ai/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-13T22:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Your thoughts on AI",
+        "AI 影響力",
+        "調查"
+      ],
+      "related": []
+    },
+    {
+      "title": "Clumel 推出全端 AI 安全平台「Clumit Security Platform」全力進軍全球市場",
+      "summary": "Clumel 推出了涵蓋資料收集、資產識別、威脅探測、AI 代理調查分析及企業 AI 保護的全端 AI 安全平台。該公司將憑藉自身 AI 原創技術，正面迎戰全球領先的資安企業。這項新產品有助於協助企業在導入 AI 的同時確保資安防護的完整性。",
+      "url": "https://zdnet.co.kr/view/?no=20261213212030",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T21:20:30+09:00",
+      "keywords": [
+        "Clumel",
+        "Clumit Security Platform",
+        "AI 安全",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "具備舊世代作業系統風格 GUI 卻支援 AI agent 的 Linux 桌面環境「Olo Desktop」",
       "summary": "Olo Desktop 是一款作為 1990 年代 BeOS 精神後繼系統開發的 Linux 桌面環境。它在維持舊世代外觀的同時，具備了以 Rust 寫成以及預設支援 AI agent 操作的先進特色。",
@@ -29,6 +61,22 @@
         "Google",
         "Nano Banana 3",
         "AI 編輯"
+      ],
+      "related": []
+    },
+    {
+      "title": "三星電子傳將考慮對韓國 AI 晶片新創 Rebellions 投資 2 億美元股權",
+      "summary": "三星電子正在考慮向專門設計 NPU 的韓國 AI 半導體新創企業 Rebellions 投資約 2 億美元。加上其他海內外創投的計畫投資額，總募資規模預計可達 3 億美元。這項投資將有助於強化韓國本土的 AI 晶片生態系與產業競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261213201725",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T20:28:24+09:00",
+      "keywords": [
+        "三星電子",
+        "Rebellions",
+        "AI 晶片",
+        "NPU"
       ],
       "related": []
     },
@@ -7209,21 +7257,6 @@
         "Kineto"
       ],
       "related": []
-    },
-    {
-      "title": "Palantir 前員工新創 Conduct 估值達 13.5 億美元，專注填補 AI 程式碼工具的不足",
-      "summary": "前 Palantir 員工創立的新創公司 Conduct 在不到六個月內估值飆升 4.5 倍，達到 13.5 億美元。該公司主要透過 AI 技術協助企業進行軟體現代化改造，獲得投資人高度青睞。這顯示市場正積極看好能解決現有 AI 程式碼工具盲點的企業級解決方案。",
-      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T13:00:00+00:00",
-      "keywords": [
-        "Palantir",
-        "Conduct",
-        "AI coding tools"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7308,7 +7341,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -7316,7 +7349,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
@@ -7332,7 +7365,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
