@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-13T14:31:17.922081+08:00",
+  "updated_at": "2026-12-13T15:01:26.417173+08:00",
   "entries": [
+    {
+      "title": "Midjourney 推出「V9」，圖像生成正式導入「推論模式」",
+      "summary": "Midjourney 推出搭載「推論模式」的最新圖像生成模型 V9，並將其設為預設模型。V9 能處理比前代長最多 4 倍的提示詞，大幅強化了處理複雜場景與精準實現使用者指令的能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218389",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T15:48:15+09:00",
+      "keywords": [
+        "Midjourney",
+        "V9",
+        "Thinking Mode",
+        "Image Generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sakana AI 公布能用物理數據直接製作模擬器的 AI",
+      "summary": "Sakana AI 開源推出了名為「AutoSim」的 AI 系統，能利用物理數據自動構建模擬器。這項技術利用現有的編碼代理，自動化過去需要研究人員手動執行的物理模型設計與改善工作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218390",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T15:36:20+09:00",
+      "keywords": [
+        "Sakana AI",
+        "AutoSim",
+        "Open Source",
+        "Simulator"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN：No Slop UI - 針對 Claude Code 與 Codex 的免費 UI 設計技能",
+      "summary": "這是一個能讓 AI 代理讀取並重複使用的 UI 設計技能檔案，可減少重複的 UI 修改請求。它能以最小的變更改善介面，讓使用者更快找到所需資訊並凸顯重要內容。",
+      "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-13T15:32:29+09:00",
+      "keywords": [
+        "Claude Code",
+        "Codex",
+        "UI Design",
+        "Agent"
+      ],
+      "related": []
+    },
     {
       "title": "Google暫停與涉及向中國AI企業提供數據疑雲的數據標註新創Mercor業務合作",
       "summary": "大型AI企業Google已暫停與提供AI學習與評估數據的「Mercor」之業務合作。此舉的背景是由於Mercor涉嫌同時向中國的主要AI研究所出售數據。",
