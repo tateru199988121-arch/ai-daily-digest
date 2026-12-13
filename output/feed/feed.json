@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-13T19:31:01.768992+08:00",
+  "updated_at": "2026-12-13T20:01:15.270997+08:00",
   "entries": [
+    {
+      "title": "具備舊世代作業系統風格 GUI 卻支援 AI agent 的 Linux 桌面環境「Olo Desktop」",
+      "summary": "Olo Desktop 是一款作為 1990 年代 BeOS 精神後繼系統開發的 Linux 桌面環境。它在維持舊世代外觀的同時，具備了以 Rust 寫成以及預設支援 AI agent 操作的先進特色。",
+      "url": "https://gigazine.net/news/20261213-olo-desktop/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-13T20:50:00+09:00",
+      "keywords": [
+        "Olo Desktop",
+        "Linux",
+        "AI agent",
+        "Rust"
+      ],
+      "related": []
+    },
+    {
+      "title": "我試用了 Google 的 Nano Banana 3：AI 編輯時代正式來臨",
+      "summary": "Google 推出的最新影像模型允許使用者以極高精度調整光線、分離圖層與編輯文字。這使得將合成調整偽裝成真實照片變得比以往更加容易。",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-13T11:30:00+00:00",
+      "keywords": [
+        "Google",
+        "Nano Banana 3",
+        "AI 編輯"
+      ],
+      "related": []
+    },
     {
       "title": "Tatum 於「2026 資訊保護產業人之夜」榮獲科學技術情報通信部長官獎等兩項大獎",
       "summary": "南韓雲端與 AI 安全企業 Tatum Security 在「2026 資訊保護產業人之夜」活動中，獲得長官表彰與優秀資訊保護技術兩項大獎。該活動旨在肯定國內資訊保護產業的發展貢獻。",
@@ -7193,22 +7224,6 @@
         "AI coding tools"
       ],
       "related": []
-    },
-    {
-      "title": "針對澳洲用戶的額外隱私資訊",
-      "summary": "說明 OpenAI 的電腦程式可能如何使用個人資訊來管理帳戶並為澳洲用戶提供個人化服務。這項資訊幫助用戶了解其隱私權與資料處理方式。",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:openai",
-      "published_at": "2026-12-10T12:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Privacy",
-        "Australia",
-        "Compliance"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7245,7 +7260,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "ithome_ai": {
@@ -7293,7 +7308,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
@@ -7301,7 +7316,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
@@ -7317,7 +7332,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
