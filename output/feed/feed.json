@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:01:00.065343+08:00",
+  "updated_at": "2026-12-13T14:31:17.922081+08:00",
   "entries": [
     {
       "title": "Google暫停與涉及向中國AI企業提供數據疑雲的數據標註新創Mercor業務合作",
@@ -7271,68 +7271,6 @@
         "cybersecurity"
       ],
       "related": []
-    },
-    {
-      "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
-      "summary": "技嘉集團旗下技鋼科技宣佈位於新北市土城的首座自有算力中心正式啟用，正式跨足 GPU 算力租賃市場。此舉顯示 AI 伺服器業者正加速向下游算力服務市場延伸。",
-      "url": "https://technews.tw/2026/12/10/giga-computing-computing-power-center/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T06:31:05+00:00",
-      "keywords": [
-        "技鋼",
-        "GPU",
-        "算力中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "技鋼自有算力中心啟用，技嘉集團跨足 GPU 算力租賃市場",
-      "summary": "AI 伺服器業者加速向下游延伸，技嘉集團旗下技鋼科技宣布啟用位於新北市土城的首座自有算力中心 G1。此舉宣告技嘉集團正式跨足 GPU 算力租賃市場。",
-      "url": "https://finance.technews.tw/2026/12/10/giga-computing-computing-power-center/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T06:31:05+00:00",
-      "keywords": [
-        "技嘉",
-        "技鋼",
-        "GPU",
-        "算力中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 加入 AI Agent 可愛化戰局，但 minis 究竟長什麼樣子？",
-      "summary": "繼 Meta 的 Jolly 與 OpenAI 的 Dots 之後，Google 也加入了 AI Agent 的可愛化戰局，推出名為 minis 的小型代理。不過 minis 究竟長什麼樣子，仍有待 Google 親自揭曉。",
-      "url": "https://www.inside.com.tw/article/43136-google-gemini-minis-ai-agent-workspace",
-      "category": "新模型",
-      "score": 6,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-10T14:18:00+08:00",
-      "keywords": [
-        "Google",
-        "AI Agent",
-        "minis"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 暴力對話可被強制結束、帳號停權 24 小時！Dots 同步測試替你打電話",
-      "summary": "OpenAI 為 ChatGPT 新增暴力干預機制，會依嚴重程度給予警告、結束對話或暫停帳號。同時，其 AI 代理 Dots 也正在小規模測試代撥電話功能，通話時會表明 AI 身分以擴展互動能力。",
-      "url": "https://www.inside.com.tw/article/43137-openai-chatgpt-violence-interventions-dots-phone-calls",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-10T14:17:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Dots",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7377,7 +7315,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "hf_papers": {
