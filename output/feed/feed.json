@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-14T03:31:20.992033+08:00",
+  "updated_at": "2026-12-14T04:01:13.259545+08:00",
   "entries": [
+    {
+      "title": "Claude 用戶的最大訴求是 AI 安全性",
+      "summary": "Anthropic 對近 50 萬名 Claude 與 Claude Code 用戶進行調查，了解 AI 對他們生活的影響及需求。結果顯示，用戶最關心的核心議題是 AI 的安全性。",
+      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-13T19:33:17+00:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "AI safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 每 15 天產生的內容相當於整個公開網際網路",
+      "summary": "數據顯示目前人工智慧每 15 天所產生的文字量，已經足以達到整個公開網際網路的規模。這突顯了 AI 內容生成速度驚人，未來網路上的人工合成內容比例將大幅上升。",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-13T19:06:06+00:00",
+      "keywords": [
+        "AI",
+        "內容生成",
+        "網際網路"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI Hulud：針對 AI Agents 的惡意攻擊活動正在蔓延",
+      "summary": "資安研究發現名為 AI Hulud 的即時惡意攻擊活動正專門針對 AI Agents 進行擴散。這顯示隨著 AI Agents 普及，針對性的資安威脅與漏洞利用也隨之增加。",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-13T18:47:49+00:00",
+      "keywords": [
+        "AI Agents",
+        "資安",
+        "Malicious Campaign"
+      ],
+      "related": []
+    },
     {
       "title": "網路上流傳的 AI 維京人迷因背後還有更多內涵",
       "summary": "這些 AI 影片呼應了極右翼政治運動周遭常見的維京風格意象。這類內容在網路上流傳，引發外界對 AI 生成內容與政治意識形態結合的關注。",
@@ -6627,53 +6672,6 @@
         "Genie"
       ],
       "related": []
-    },
-    {
-      "title": "Amazon 預計於 2027 年推出行動 AI 裝置，Panay 表示這正是客戶所渴望的",
-      "summary": "Amazon 高層 Panos Panay 暗示公司將於 2027 年推出智慧眼鏡等多種外型的行動 AI 裝置。他強調消費者對於此類創新硬體有著實質的需求。",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-10T19:48:22+00:00",
-      "keywords": [
-        "Amazon",
-        "AI gadgets",
-        "smart glasses"
-      ],
-      "related": []
-    },
-    {
-      "title": "ZAYA1.5-8B-Diffusion 達到 61.1% SWE-bench 準確率且解碼速度提升 2.1 倍",
-      "summary": "ZAYA1.5-8B-Diffusion 模型在 SWE-bench Verified 測試中獲得 61.1% 的成績，同時解碼速度比以往快了 2.1 倍。這項技術展現了擴散模型在程式碼生成與解決任務上的強大潛力與效率提升。",
-      "url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
-      "category": "新模型",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-10T19:39:30+00:00",
-      "keywords": [
-        "ZAYA1.5-8B-Diffusion",
-        "SWE-bench",
-        "Diffusion",
-        "AI Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA 提交延遲的季報，執行長黃仁勳基本薪資調降至 1 美元",
-      "summary": "NVIDIA 在延長期限的最後一天提交了因內部會計控制問題而延遲的季報。同時，因應調查中暴露出的內部報告漏洞，執行長黃仁勳的年度基本薪資被調降至 1 美元，並限制其績效獎金與新股票獎勵。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218317",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T04:35:00+09:00",
-      "keywords": [
-        "NVIDIA",
-        "黃仁勳",
-        "季報",
-        "財報"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6706,7 +6704,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -6718,7 +6716,7 @@
       "error": null
     },
     "hn": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -6806,7 +6804,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 0,
       "error": null
     }
   }
