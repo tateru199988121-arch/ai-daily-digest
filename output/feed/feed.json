@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-13T18:31:01.118127+08:00",
+  "updated_at": "2026-12-13T19:01:23.644740+08:00",
   "entries": [
+    {
+      "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
+      "summary": "安碁資訊將資安檢測範圍拓展至AI模型與應用，並將AI代理引入滲透測試與紅隊演練流程。透過AI與紅隊顧問的分工合作，兼顧了檢測效率與風險管理。",
+      "url": "https://www.ithome.com.tw/news/181251",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-13T18:46:00+08:00",
+      "keywords": [
+        "AI",
+        "紅隊演練",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "[朴俊성의 SW] 2026年代理編碼結算與2027年任務",
+      "summary": "2026年AI代理編碼從展示走向日常業務，核心討論從程式碼可用性轉為如何驗證與管理。本文探討了生成式AI對開發者、SaaS與SI產業的影響，以及AI代理的架構與成功條件。",
+      "url": "https://zdnet.co.kr/view/?no=20261213191815",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T19:18:15+09:00",
+      "keywords": [
+        "AI agent",
+        "SaaS",
+        "SW工程"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 據傳營收成長顯著放緩",
       "summary": "OpenAI 在 11 月時，從消費者訂閱到企業銷售等幾乎所有業務部門的第四季營收目標皆未達標。其中最新推出的 GPT-6.2 Astra 迴響冷淡，導致其積極的成長計畫受挫，企業用產品營收更是比內部目標低了 42%。",
@@ -7098,36 +7128,6 @@
         "英國央行"
       ],
       "related": []
-    },
-    {
-      "title": "技鋼啟用旗下首座 AI 算力中心 GAIFA，跨足 GPU 算力租賃市場",
-      "summary": "技鋼首座自有 AI 算力中心 GAIFA 於土城啟用，提供裸機及 GPU 算力租賃，未來並計畫推出 Token 運算服務。該場域同時用於驗證液冷與高密度機櫃等先進基礎建設技術。",
-      "url": "https://www.ithome.com.tw/news/181210",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T18:51:00+08:00",
-      "keywords": [
-        "技鋼",
-        "GAIFA",
-        "GPU 租賃"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 季報稱台灣出貨「有可能」違反出口規定面臨大額罰款",
-      "summary": "Nvidia 補交財報指出，正檢視台灣部分受管制產品出貨是否符合美國規定，可能面臨重大罰款。目前 SEC、司法部與商務部也針對相關事項展開調查。",
-      "url": "https://www.inside.com.tw/article/43135-nvidia-10-q-taiwan-shipments-review-fines-reasonably-possible-material-megaspeed-sec-doj-commerce",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-10T18:32:00+08:00",
-      "keywords": [
-        "Nvidia",
-        "出口管制",
-        "美國商務部"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7168,7 +7168,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "hn": {
