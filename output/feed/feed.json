@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T07:01:32.135407+08:00",
+  "updated_at": "2026-12-14T07:30:47.057117+08:00",
   "entries": [
     {
       "title": "Anthropic透過AI訪問49萬名Claude用戶，最多訴求為「更安全的AI」",
@@ -13,6 +13,36 @@
         "Anthropic",
         "Claude",
         "AI調查"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: CodeVibe 2.0 - 多個 AI 程式碼代理協同開發與審查工具",
+      "summary": "CodeVibe 2.0 是一個允許多個 AI 程式碼代理共同開發並相互審查程式碼的工具。開發者分享了在 AI 達到使用量限制時，讓不同代理自動接手工作的實測經驗。",
+      "url": "https://news.hada.io/topic?id=38936&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T07:47:46+09:00",
+      "keywords": [
+        "CodeVibe 2.0",
+        "AI coding agent",
+        "Claude Code"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rust 需要去中心化以改善決策效率",
+      "summary": "文章指出 Rust 語言面臨決策過度集中與提案審理緩慢的問題，建議透過工具鏈分叉來鼓勵新功能實驗。隨著 LLM 降低了重新實現編譯器的成本，開發者對建構速度的不滿也日益浮現。",
+      "url": "https://news.hada.io/topic?id=38935&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T07:42:14+09:00",
+      "keywords": [
+        "Rust",
+        "LLM",
+        "compiler"
       ],
       "related": []
     },
@@ -6598,38 +6628,6 @@
         "作弊行為"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 結束常時稼動 AI 代理「Claude Duet」的研究預覽，日本付費方案用戶亦可使用",
-      "summary": "Anthropic 宣布結束常時運行 AI 代理「Claude Duet」的研究預覽並取消候補名單，開放全球超過 150 個國家與地區的 Pro、Max、Ultra 等付費方案使用，Team 方案也將於 12 月 17 日啟用。此次更新將審批頻率減少約三分之一，並進一步強化了功能整合。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003939/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T08:27:01+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Duet",
-        "AI 代理",
-        "付費方案"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 執行長黃仁勳的機密證詞引發眾議院情報委員會成員憤怒",
-      "summary": "在 Nvidia 執行長黃仁勳進行閉門作證後，眾議院情報委員會成員對其內容感到憤怒。共和黨議員 Pat Fallon 形容這場聽證會讓人感到極度不適。",
-      "url": "https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-10T23:21:20+00:00",
-      "keywords": [
-        "Jensen Huang",
-        "Nvidia",
-        "House Intel Committee",
-        "Testimony"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6722,7 +6720,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
