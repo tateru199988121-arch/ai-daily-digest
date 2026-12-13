@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-13T17:00:53.102267+08:00",
+  "updated_at": "2026-12-13T17:31:34.231439+08:00",
   "entries": [
+    {
+      "title": "「12小時內製作3D遊戲」：GPT-6.3 Astra 獲得廣泛好評",
+      "summary": "OpenAI 最新推出的 GPT-6.3 Astra 在短時間內獲得開發者熱烈反響，展現出製作 3D 遊戲、設計電子電路及分析影音等強大能力。這標誌著 AI 能自主處理的複雜任務範圍正在大幅擴展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T18:20:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "AI game development"
+      ],
+      "related": []
+    },
+    {
+      "title": "紐森卸任前強化 AI 規制：推動 RSI 限制與強制申報 AI 解雇",
+      "summary": "美國加州州長紐森簽署新的 AI 行政命令，內容包含限制 AI 的遞歸自我改進（RSI）、授權緊急停用危險模型，並將自明年起強制申報由 AI 引起的群體解雇。此舉展現出加州持續加速推進嚴格 AI 監管的決心。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T18:15:00+09:00",
+      "keywords": [
+        "Gavin Newsom",
+        "AI regulation",
+        "RSI"
+      ],
+      "related": []
+    },
+    {
+      "title": "SKT 超個人化 AI 推薦技術連續獲 NeurIPS 與 CIKM 採納",
+      "summary": "SK電訊以克服顧客利用紀錄不足等痛點的 AI 推薦技術，分別在 NeurIPS 2026 與 CIKM 2026 獲得論文採納。這證明其在超個人化 AI 推薦領域的研究獲得國際學會肯定。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T18:05:00+09:00",
+      "keywords": [
+        "SKT",
+        "NeurIPS",
+        "CIKM",
+        "CURE"
+      ],
+      "related": []
+    },
+    {
+      "title": "軟銀賣掉曾獲黃仁勳推薦的資料中心企業",
+      "summary": "軟銀因故將剛透過黃仁勳推薦收購的資料中心新創 SkyVault 又賣回給原所有人。這顯示輝達 AI 晶片相關風波已開始對全球 AI 基礎設施投資造成影響。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-13T18:03:37+09:00",
+      "keywords": [
+        "SoftBank",
+        "NVIDIA",
+        "SkyVault"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "這是一個在 GitHub 上獲得高達 39.6 萬顆星標、使用 TypeScript 開發的 AI 專案。它主打能夠在任何作業系統與平台上真正執行任務的 AI 代理工具。這項專案備受開發者關注，展現了跨平台 AI 執行的強大潛力。",
@@ -7176,86 +7237,6 @@
         "Physical AI",
         "edge computing",
         "robotics"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 推出 Claude 工作工具共用功能，方便同事修改與重複使用應用程式",
-      "summary": "Anthropic 推出了名為「Explore」的網頁與桌面版功能，讓組織內部成員能搜尋並重複使用他人以 Claude 建立的應用程式與儀表板。此功能旨在減少員工重複建立相似工具的狀況，並根據業務需求進行修改。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218312",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-10T18:28:33+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Explore",
-        "應用程式"
-      ],
-      "related": []
-    },
-    {
-      "title": "Neuralink 試驗參與者利用意念操控機械臂自主進食，實現 9 年來首個感恩節自主用餐",
-      "summary": "Neuralink 的 BCI 臨床試驗參與者在沒有工程師現場支援的情況下，成功在家中透過意念操控機械臂自主用餐。這標誌著該技術的臨床試驗範圍擴大，讓患者能在日常生活中享有更高獨立性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218307",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-10T18:22:19+09:00",
-      "keywords": [
-        "Neuralink",
-        "BCI",
-        "腦機介面",
-        "機械臂"
-      ],
-      "related": []
-    },
-    {
-      "title": "QVAC TranscribePsy2：從手機到 GPU 的更高準確度多語言語音辨識",
-      "summary": "Hugging Face 上架了 QVAC TranscribePsy2 相關項目，提供從手機端到 GPU 端皆能運作的更高準確度多語言語音辨識能力。",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "category": "新模型",
-      "score": 6,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-10T09:18:08+00:00",
-      "keywords": [
-        "speech recognition",
-        "multilingual",
-        "QVAC",
-        "audio"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 協調 16 個 AI 代理改善汽車設計，成功降低 9.3% 空氣阻力",
-      "summary": "OpenAI 與馬自達的團隊展開合作，利用 16 個 AI 代理協同工作，在模擬中找到降低汽車空氣阻力 9.3% 的設計方案。這項成果展示了先進通用 AI 模型在專業工程與複雜模擬領域的應用潛力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218296",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-10T18:12:02+09:00",
-      "keywords": [
-        "OpenAI",
-        "AI agent",
-        "Mazda",
-        "模擬"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 推出名為「探索」的官方功能，可免費使用實用的社群應用程式",
-      "summary": "Anthropic 推出了名為「探索」的全新測試版功能，讓用戶能夠在平台上尋找並共享他人建立的 Artifacts 應用程式。這項功能促進了團隊內部的工具共享與再利用，減少重複開發相同應用的需要。",
-      "url": "https://gigazine.net/news/20261210-claude-explore/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-10T18:07:00+09:00",
-      "keywords": [
-        "Claude",
-        "Artifacts",
-        "Anthropic",
-        "Explore"
       ],
       "related": []
     }
