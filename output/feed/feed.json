@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-13T08:31:18.951795+08:00",
+  "updated_at": "2026-12-13T09:00:44.181753+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：n8n-io/n8n",
+      "summary": "GitHub 熱門 AI 專案：n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-13T01:00:23+00:00",
+      "keywords": [
+        "n8n",
+        "TypeScript",
+        "workflow automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "SK海力士連續兩年榮獲 GSA Awards 亞太區優秀半導體企業獎",
+      "summary": "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
+      "url": "https://zdnet.co.kr/view/?no=20261213090019",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T09:26:19+09:00",
+      "keywords": [
+        "SK하이닉스",
+        "GSA Awards",
+        "HBM"
+      ],
+      "related": []
+    },
+    {
+      "title": "樂天超市升級「AI Sommelier」服務，結合門市庫存與折扣資訊",
+      "summary": "롯데마트, 할인·재고까지 알려주는 ‘AI 소믈리에’ 개편",
+      "url": "https://zdnet.co.kr/view/?no=20261213084431",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-13T09:25:55+09:00",
+      "keywords": [
+        "AI Sommelier",
+        "Bottle Bunker",
+        "樂天마트"
+      ],
+      "related": []
+    },
     {
       "title": "硬體成本飆升對 2027 年之後 Wikimedia 社群的影響",
       "summary": "由於 AI 資料中心擴散導致硬體短缺，Wikimedia 基金會的硬體採購成本在短期內大幅增加三倍。這將對依賴自建伺服器運作的 Wikimedia 帶來顯著的財務與營運壓力。",
@@ -7367,70 +7412,6 @@
         "Datasette Agent",
         "local models",
         "SQL"
-      ],
-      "related": []
-    },
-    {
-      "title": "Adobe 財測遜、市場憂設計軟體前景 盤後挫",
-      "summary": "創意軟體巨頭 Adobe 上季營收成長放緩，下一財年營收展望也低於市場預期。市場同時擔憂生成式 AI 工具的盛行將對傳統設計軟體前景造成衝擊，導致其盤後股價下挫。",
-      "url": "https://finance.technews.tw/2026/12/10/adobe-closes-fy26-with-record-revenue/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-10T00:50:49+00:00",
-      "keywords": [
-        "Adobe",
-        "財報",
-        "生成式 AI",
-        "軟體前景"
-      ],
-      "related": []
-    },
-    {
-      "title": "開源 AI 程式開發工具 OpenCode 支援 15 種影音格式，新增請求自動復原機制",
-      "summary": "開源 AI 程式開發工具 OpenCode 2.4.6 透過 Gemini 原生 API 新增支援 15 種影音格式，並加入請求自動復原機制。當附件數量或請求容量超限時，系統會自動移出較舊的多媒體資料並重試，提升多模態開發流程的穩定性。",
-      "url": "https://www.ithome.com.tw/news/181171",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-10T08:40:00+08:00",
-      "keywords": [
-        "OpenCode",
-        "Gemini",
-        "多媒體",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 在最新 10-Q 文件中針對業務問題發布多項新警告",
-      "summary": "Nvidia 在官方 10-Q 文件中坦承並警告多項業務風險，涵蓋出口合規、中國市場銷售以及 neocloud 相關困境。這些揭露反映出該公司在快速擴張的同時，正面臨法規與供應鏈生態的實質挑戰。",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-10T00:38:14+00:00",
-      "keywords": [
-        "Nvidia",
-        "10-Q",
-        "neocloud",
-        "出口合規"
-      ],
-      "related": []
-    },
-    {
-      "title": "台灣 Meta Muse 開放註冊！免費配雲端電腦的全能 AI 助理",
-      "summary": "Meta 的個人 AI 助理 Muse 已在台灣開放註冊使用，提供免費額度讓用戶預約店家與整理工作資料。本文整理了該服務的額度、功能限制以及風險。",
-      "url": "https://www.inside.com.tw/article/43131-meta-muse-taiwan-hands-on-free-cloud-computer-agent",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-10T08:36:00+08:00",
-      "keywords": [
-        "Meta Muse",
-        "AI 助理",
-        "台灣註冊",
-        "雲端電腦"
       ],
       "related": []
     }
