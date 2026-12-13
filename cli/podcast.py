@@ -498,11 +498,31 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
         "rising_keywords": (issue.get("keywords") or [])[:6],
         "learn": issue.get("learn"),
     }
-    seo_rule = (
-        f"\n\nSEO 標題規定：第一行請先輸出 `TITLE: <40字內、含今天前2~3個最熱門AI關鍵字的{lang}單集標題>`"
-        "（不要加日期與節目品牌名，系統會自動補上）；第二行起才是雙人對話。"
-        "結尾帶過 learn 時可提醒聽眾「原文與實作連結已放在單集資訊欄與網站」。"
-    )
+    seo_rules = {
+        "zh-TW": (
+            "\n\nSEO 標題規定：第一行請先輸出 `TITLE: <40字內、含今天前2~3個最熱門AI關鍵字的繁體中文單集標題>`"
+            "（不要加日期與節目品牌名，系統會自動補上）；第二行起才是雙人對話。"
+            "結尾帶過 learn 時可提醒聽眾「原文與實作連結已放在單集資訊欄與網站」。"
+        ),
+        "ja": (
+            "\n\nSEOタイトル規則：最初の1行目は必ず100%自然な日本語のみ（中国語の漢字表現は厳禁）で "
+            "`TITLE: <38文字以内・今日の注目AIキーワード2〜3個を含む日本語タイトル>` を出力してください"
+            "（日付や番組名は自動で付与されるため不要です）。2行目から2人の会話を書いてください。"
+            "最後に learn に触れる際は「詳細リンクは番組の概要欄と公式サイトに掲載しています」と自然に案内してください。"
+        ),
+        "ko": (
+            "\n\nSEO 제목 규칙: 첫 번째 줄은 반드시 100% 자연스러운 한국어(중국어 표현 금지)로 "
+            "`TITLE: <38자 이내, 오늘 핵심 AI 키워드 2~3개가 들어간 한국어 에피소드 제목>`을 출력하세요"
+            "(날짜와 방송명은 자동 추가되므로 넣지 마세요). 둘째 줄부터 두 진행자의 대화를 작성하세요."
+            "마무리에서 learn 항목을 언급할 때 '원문과 실습 링크는 에피소드 설명란과 웹사이트에 정리해 두었습니다'라고 자연스럽게 안내하세요."
+        ),
+        "en": (
+            "\n\nSEO Title Rule: On line 1, output `TITLE: <concise English episode title under 65 chars featuring the top 2-3 hottest AI keywords today>` "
+            "(do not include the date or show name; they are appended automatically). Start the two-host dialogue on line 2. "
+            "When mentioning the learn item at the end, note that all links are in the show notes and website."
+        ),
+    }
+    seo_rule = seo_rules.get(lang, seo_rules["en"])
     if lang == "zh-TW":
         template = (
             Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
