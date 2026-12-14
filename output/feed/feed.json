@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-14T11:01:10.923607+08:00",
+  "updated_at": "2026-12-14T11:31:20.402320+08:00",
   "entries": [
+    {
+      "title": "Google 發表用於電網效率化的 AI 模型「CANOS-PST」與「CANOS-Switch」",
+      "summary": "Google DeepMind 推出了名為 CANOS-PST 和 CANOS-Switch 的 AI 模型，旨在解決電力網中電力分配與切換的高成本問題。這有助於大幅提升送配電網調度的運作效率。",
+      "url": "https://gigazine.net/news/20261214-google-canos-pst-switch/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T12:30:00+09:00",
+      "keywords": [
+        "Google DeepMind",
+        "CANOS-PST",
+        "CANOS-Switch",
+        "Power Grid"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 發表衡量 AI 日常任務幫助程度的基準「PSIVal」，可評估數年長周期任務表現",
+      "summary": "Meta 推出了名為「PSIVal」的新基準測試，專門用來評估 AI 智能體執行需要數月甚至數年長期規劃任務的能力。測試情境包含購屋、照顧父母及轉換職涯等複雜的生活決策。",
+      "url": "https://gigazine.net/news/20261214-meta-psival/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T12:25:00+09:00",
+      "keywords": [
+        "Meta",
+        "PSIVal",
+        "AI Agent",
+        "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "WithHuman：在執行前驗證編碼智能體 Tool Call 的開源安全引擎",
+      "summary": "WithHuman 是一個開源安全引擎，用於檢查 Claude Code 或 Cursor 等編碼智能體的 Tool Call 是否在授權範圍內。它能在執行前攔截越權操作，並提供線上測試與透過 Homebrew 安裝的方式。",
+      "url": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T12:04:16+09:00",
+      "keywords": [
+        "WithHuman",
+        "Coding Agent",
+        "Tool Call",
+        "Security Engine"
+      ],
+      "related": []
+    },
+    {
+      "title": "受生成 AI 影響大的職缺初任給減少 11%，美國就業數據分析顯示企業在薪資談判中佔優勢",
+      "summary": "一項針對美國就業數據的研究指出，在生成 AI 曝露度高的職位中，ChatGPT 發布後薪資與跳槽率出現下降。這顯示相關職缺的求職動能放緩，企業在薪資談判上更具優勢。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T12:00:00+09:00",
+      "keywords": [
+        "Generative AI",
+        "Wage Effects",
+        "ChatGPT"
+      ],
+      "related": []
+    },
     {
       "title": "Seagate 2027 年資料中心 HDD 供給提前售罄，價格頻頻調漲需求仍未見衰退",
       "summary": "硬碟大廠 Seagate 2027 年預定生產的資料中心 HDD 供給額度已提前售罄。隨著 AI 普及帶動儲存需求暴增，即便 Seagate 多次調漲售價，市場需求依然沒有減弱的跡象。",
@@ -29,6 +92,21 @@
         "華為",
         "AI模型",
         "大模型參數"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓成 AI 助理兵家必爭之地，業界標準建立仍是一大考驗",
+      "summary": "隨著國內外 AI 助理競爭白熱化，南韓政府計劃制定 AI 智能體綜合對策。然而因各方利益與安全責任考量，短期內要達成統一規範仍需時間。",
+      "url": "https://zdnet.co.kr/view/?no=20261214110321",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T11:51:30+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "AI 비서",
+        "정부 정책"
       ],
       "related": []
     },
@@ -206,6 +284,52 @@
       "related": []
     },
     {
+      "title": "韓議員呼籲：將製造業know-how轉化為 AI 資產已到黃金時刻，應部署青年 FDE",
+      "summary": "韓國議員指出國家戰略產業面臨熟練技工退休、技術流失的危機，亟需推動將製造技術轉化為 AI 資產。官方正推動將青年 AI 專業人才部署至製造現場，以傳承技術經驗。",
+      "url": "https://zdnet.co.kr/view/?no=20261214111454",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T11:16:42+09:00",
+      "keywords": [
+        "製造業",
+        "K-FDE",
+        "AI 자산"
+      ],
+      "related": []
+    },
+    {
+      "title": "要放手將任務交給 AI 智能體，明確的報酬與責任至關重要",
+      "summary": "透過過去航空公司聊天室因錯誤承諾而面臨法律責任的案例，突顯出 AI 智能體在實際應用中的法律與信任問題。這顯示在賦予 AI 自主權時，其規範與承諾的界線必須更加清晰。",
+      "url": "https://zdnet.co.kr/view/?no=20261214110411",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T11:14:42+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "챗봇",
+        "Chatbot"
+      ],
+      "related": []
+    },
+    {
+      "title": "Brils 選定卡達作為進軍中東的據點",
+      "summary": "Brils 代表參與韓卡製造業 AI 大轉型商務圓桌會議，正式宣佈以卡達為中東業務的進軍樞紐。此舉旨在配合卡達推動工廠智慧化的國家戰略，拓展當地 AI 與機器人市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261214094548",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T11:00:51+09:00",
+      "keywords": [
+        "Brils",
+        "카타르",
+        "M.AX",
+        "AI"
+      ],
+      "related": []
+    },
+    {
       "title": "Show GN：EIMIBOOK – 記錄並重現文字寫作過程的 3D 書庫",
       "summary": "在 AI 能快速生成文章的時代，開發者打造了能記錄人類寫作過程的平台。編輯器會記錄輸入、刪除與暫停，並在重現時顯示總執筆時間與修改率，讀者還能在特定段落留下留言。",
       "url": "https://news.hada.io/topic?id=38960&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -323,6 +447,21 @@
         "Anthropic",
         "AI",
         "研發"
+      ],
+      "related": []
+    },
+    {
+      "title": "年輕觀眾對 AI 製作內容的興趣正在減弱",
+      "summary": "近期觀察指出，年輕觀衆對於人工智慧生成的內容逐漸失去興趣。這反映出純 AI 產出內容在吸引特定受眾上可能面臨疲乏或瓶頸。",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-14T01:37:28+00:00",
+      "keywords": [
+        "AI-made content",
+        "Young viewers",
+        "Media"
       ],
       "related": []
     },
@@ -593,6 +732,37 @@
         "Forescout",
         "AI資安",
         "網路戰"
+      ],
+      "related": []
+    },
+    {
+      "title": "WaveRL：大型語音語言模型中用於表達性語音蒸餾的強化學習",
+      "summary": "大型語音語言模型（LALMs）需要生成語意正確且自然、具表達力的語音。該研究提出 WaveRL 以解決現今 LALMs 在聲學表達力上落後於專門 TTS 模型的問題。",
+      "url": "https://huggingface.co/papers/2612.18324",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "WaveRL",
+        "LALMs",
+        "Reinforcement Learning",
+        "TTS"
+      ],
+      "related": []
+    },
+    {
+      "title": "VistaSpec：防止長視野多模態智能體中的推測解碼退化",
+      "summary": "現有的視覺語言生成加速技術在長視野多模態 agents 中會隨著互動輪數增加而出現速度優勢遞減。VistaSpec 旨在解決此問題，避免推測解碼效能退化。",
+      "url": "https://huggingface.co/papers/2612.14598",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "VistaSpec",
+        "Multimodal Agents",
+        "Speculative Decoding"
       ],
       "related": []
     },
@@ -5605,127 +5775,6 @@
         "Gavel-1"
       ],
       "related": []
-    },
-    {
-      "title": "SGA Solutions：AI 加速攻擊，鎖定「修補空窗期」",
-      "summary": "隨著金融與企業資安事件頻傳，人工智慧更加速了攻擊的速度與規模。英國國家網路安全中心指出，AI 能夠協助攻擊者尋找漏洞並開發攻擊程式碼，大幅提升攻擊效率。",
-      "url": "https://zdnet.co.kr/view/?no=20261211122715",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T12:27:15+09:00",
-      "keywords": [
-        "Cybersecurity",
-        "AI",
-        "漏洞"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic、OpenAI、Meta 主動式代理比一比：察覺急件、處理撞期、跨裝置分派各有勝負",
-      "summary": "日本媒體評測了 Anthropic、OpenAI 與 Meta 的主動式 AI 代理，發現它們在察覺急件、處理行程撞期及跨裝置分派任務上各有優劣。這顯示各大廠的 AI 代理技術已進入實用化與差異化競爭階段。",
-      "url": "https://technews.tw/2026/12/11/anthropic-openai-meta-active-agents-comparison-urgent-conflicts-cross-device/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T03:25:21+00:00",
-      "keywords": [
-        "AI 代理",
-        "Anthropic",
-        "OpenAI",
-        "Meta"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 揭露 20 年 PHP 漏洞迫使多國關站，能找漏洞也能助攻擊成資安最大變數",
-      "summary": "兩項藏匿長達 20 年的 PHP 程式碼重大漏洞在 AI 協助下被揭露，迫使多國網站緊急關站修補。這突顯出 AI 在資安領域雙面刃的特性，既能協助防守也能加速漏洞挖掘與攻擊。",
-      "url": "https://infosecu.technews.tw/2026/12/11/php-major-security-crisis/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T03:20:23+00:00",
-      "keywords": [
-        "PHP 漏洞",
-        "資安",
-        "AI 攻擊"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta Muse 擴充商務工具整合，測試 Meta One 方案提供使用額度",
-      "summary": "Meta 宣布 Muse 將擴大整合 Adobe、HubSpot 等商業工具，並針對符合資格的用戶測試 Meta One 方案以提供使用額度。此舉有助於強化 Meta 在企業商務市場的 AI 工具應用。",
-      "url": "https://technews.tw/2026/12/11/more-ways-to-get-work-done-with-muse/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T03:19:08+00:00",
-      "keywords": [
-        "Meta Muse",
-        "商務工具",
-        "Meta One"
-      ],
-      "related": []
-    },
-    {
-      "title": "阿里巴巴推出能將圖像、影片、文字和音訊皆透過程式碼生成並整合至單一 SVG 檔的 AI「Qwen-SVG」",
-      "summary": "阿里巴巴的 Qwen 團隊發表了「Qwen-SVG」，這是一種能將圖像、影片、文字與音訊全部以程式碼生成的 AI 模型。它能將多種不同的媒體類型統整在一個 SVG 檔案中，且在生成後還能透過修改程式碼來編輯個別構成要素。這為多媒體內容的生成與後續編輯提供了全新的技術路徑。",
-      "url": "https://gigazine.net/news/20261211-qwen-svg/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T12:17:00+09:00",
-      "keywords": [
-        "Qwen-SVG",
-        "Alibaba",
-        "SVG"
-      ],
-      "related": []
-    },
-    {
-      "title": "Chrome 升級「技能」，Gemini 可自動套用並支援參考檔案",
-      "summary": "Google 宣布更新 Chrome 瀏覽器中 Gemini 的「技能」功能，新增自動套用與支援參考檔案等特點。這次升級讓使用者能更流暢地在瀏覽器中呼叫 AI 協助處理複雜任務。",
-      "url": "https://technews.tw/2026/12/11/google-makes-it-easier-to-automate-browser-tasks-with-ai-skills-in-chrome/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T03:10:46+00:00",
-      "keywords": [
-        "Chrome",
-        "Gemini",
-        "AI 技能"
-      ],
-      "related": []
-    },
-    {
-      "title": "股市崩跌只是序曲，負財富效應來了",
-      "summary": "隨著 AI 市場逆風與股市大跌，實體經濟與商家已感受到寒冬，市場擔憂負財富效應將引發經濟衰退。專家分析指出，資本市場的波動正逐步傳導至一般消費與商業活動。",
-      "url": "https://finance.technews.tw/2026/12/11/the-bursting-of-the-ai-%e2%80%8b%e2%80%8bbubble-is-merely-a-prelude-a-stock-market-crash-could-trigger-an-economic-recession/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T03:08:19+00:00",
-      "keywords": [
-        "股市崩跌",
-        "負財富效應",
-        "經濟衰退"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA 推動海外業務全面重組：由販售 AI 晶片轉為「租賃」",
-      "summary": "NVIDIA 為了防止 AI 晶片非法流向特定國家，正在全面重組其海外業務模式。執行長黃仁勳在美國下議院聽證會的備忘錄中指出，將不再向部分海外雲端業者販售 AI 晶片，改為出租完備的計算系統並保留所有權。此舉旨在嚴格掌控晶片的流向與最終使用者。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T12:06:10+09:00",
-      "keywords": [
-        "NVIDIA",
-        "AI 晶片",
-        "黃仁勳"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5770,11 +5819,11 @@
       "error": null
     },
     "hn": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "hf_papers": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "nvidia_dev": {
@@ -5818,7 +5867,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
@@ -5826,7 +5875,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "jp_publickey": {
