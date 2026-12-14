@@ -1,6 +1,216 @@
 {
-  "updated_at": "2026-12-14T15:31:12.381226+08:00",
+  "updated_at": "2026-12-14T16:31:00.654130+08:00",
   "entries": [
+    {
+      "title": "LG CNS調查資安事件，確認員工與合作夥伴個資外洩可能",
+      "summary": "LG CNS在調查近期的資安入侵事件時，發現外部非授權系統存取紀錄，並確認部分前現任員工與合作夥伴個資有外洩可能。目前公司正積極分析訪問紀錄與安全日誌以釐清影響範圍。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218443",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T17:21:33+09:00",
+      "keywords": [
+        "LG CNS",
+        "資安",
+        "個資外洩"
+      ],
+      "related": []
+    },
+    {
+      "title": "阿里巴發布「Qwen-SVG」透過單一程式碼生成圖像與動畫",
+      "summary": "阿里巴巴發布了結合視覺、語言與音效的實驗性系統「Qwen-SVG」，能以向量圖形格式一次生成圖像、動畫與音效。用戶不需重新生成整個畫面，只需修改程式碼即可調整特定元素。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218441",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T17:20:00+09:00",
+      "keywords": [
+        "Qwen-SVG",
+        "阿里巴巴",
+        "多模態"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI前CTO創立公司發布基盤模型「Inkling 2 Mini Base」",
+      "summary": "由OpenAI前CTO Mira Murati創立的Thinking Machines Lab，正式發布微調前的基礎模型「Inkling 2 Mini Base」。此模型讓開發者能在微調前測試其獨家學習技術。",
+      "url": "https://gigazine.net/news/20261214-inkling-2-mini-base/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T17:03:00+09:00",
+      "keywords": [
+        "Inkling 2 Mini Base",
+        "Thinking Machines Lab",
+        "基盤模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "三星傳將砸3000億韓元投資AI晶片新創Rebellions",
+      "summary": "三星電子傳出計畫投資3000億韓元入股南韓AI推論晶片新創Rebellions，使其估值突破5兆韓元。該新創在台灣也設有據點，並與台灣廠商攜手開發新一代AI伺服器。",
+      "url": "https://www.inside.com.tw/article/43168-samsung-rebellions-ai-chip-investment",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-14T15:58:00+08:00",
+      "keywords": [
+        "三星",
+        "Rebellions",
+        "AI晶片"
+      ],
+      "related": []
+    },
+    {
+      "title": "SolsLux加入OpenAI與微軟等主導的「AI上下文標準合作體」",
+      "summary": "南韓AI企業SolsLux宣佈加入由OpenAI、微軟、輝達與Notion主導的全球AI標準化合作體「Interoperable Context」。這有助於用戶在切換AI工具時保留工作指引與知識。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218432",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T16:52:39+09:00",
+      "keywords": [
+        "SolsLux",
+        "Interoperable Context",
+        "MCP"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府將「眾人的AI」與半導體結合推向全球服務",
+      "summary": "南韓科學技術情報通信部發表「眾人的AI」發展願景，將其與AI半導體結合推進全球化服務。同時採取依據利用成效進行差異化支援的機制，藉此促進企業間的良性競爭。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218440",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T16:51:28+09:00",
+      "keywords": [
+        "眾人的AI",
+        "南韓",
+        "AI 풀스택"
+      ],
+      "related": []
+    },
+    {
+      "title": "Black Forest Labs推出「FLUX 3.1 Video」影音合成評比奪冠",
+      "summary": "以圖片生成聞名的Black Forest Labs推出全新影音合成模型「FLUX 3.1 Video」，在多重參照影片生成評估中奪下第一。該模型在維持人物與產品特徵的同時，也提升了生成速度並降低成本。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218438",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T16:40:00+09:00",
+      "keywords": [
+        "FLUX 3.1 Video",
+        "Black Forest Labs",
+        "影音生成"
+      ],
+      "related": []
+    },
+    {
+      "title": "OECD調查顯示：僅6%成人在工作每日使用AI，市場期待落空",
+      "summary": "OECD針對62國的調查顯示，多數人雖會使用AI，但每日在工作使用的比例僅有6%。這反映出儘管AI產業投資龐大，其實際生產力提升效果仍未達市場預期。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218419",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T16:40:00+09:00",
+      "keywords": [
+        "OECD",
+        "AI",
+        "生產力"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic遭控遊說華府操控AI監管，恐打壓開源模型",
+      "summary": "美國AI監管辯論聚焦於「監管俘獲」疑慮，大型業者被指控遊說推動低算力門檻。此舉恐提高合規成本，進而打壓新創公司與開源模型發展。",
+      "url": "https://www.inside.com.tw/article/43165-anthropic-david-sacks-ai-regulation-compute-threshold-open-source",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-14T15:35:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "開源模型",
+        "AI監管"
+      ],
+      "related": []
+    },
+    {
+      "title": "臺北市政府推動AI轉型，打造8萬人智慧城市新工作模式",
+      "summary": "面對公務人力短缺與過勞壓力，臺北市政府正透過建構全府AI共通能力與導入AI代理人協作。讓AI成為全體公務員日常工作的好幫手，全面展開智慧城市轉型之路。",
+      "url": "https://www.ithome.com.tw/article/181249",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T15:33:00+08:00",
+      "keywords": [
+        "臺北市政府",
+        "AI轉型",
+        "智慧城市"
+      ],
+      "related": []
+    },
+    {
+      "title": "健策部分資訊系統遭攻擊，駭客組織宣稱取得資料",
+      "summary": "散熱零組件廠健策精密部分資訊系統遭到攻擊，公司已採取隔離與復原措施。儘管駭客組織宣稱取得資料，但健策尚未說明是否發生資料外洩。",
+      "url": "https://www.ithome.com.tw/news/181285",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T15:33:00+08:00",
+      "keywords": [
+        "健策",
+        "資安",
+        "駭客"
+      ],
+      "related": []
+    },
+    {
+      "title": "臺北市政府推動全府8萬人AI無門檻應用的擴散篇實踐",
+      "summary": "臺北市資訊局從共通需求出發，率先測試核銷、比對等4項AI Agent應用，力求在2027年底前實現全府人人都能用AI。透過TaipeiON整合與種子人員推展，逐步將AI導入各機關與學校。",
+      "url": "https://www.ithome.com.tw/news/179779",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T15:32:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "臺北市政府",
+        "TaipeiON"
+      ],
+      "related": []
+    },
+    {
+      "title": "臺北市政府治理AI Agent：從算力工序到資安防護",
+      "summary": "臺北市政府從技術、算力、資安及行政制度四個層面建立AI Agent治理機制，透過傳統程式與LLM分工降低GPU需求。並採取資料分流、沙盒隔離與人類審核等措施確保安全。",
+      "url": "https://www.ithome.com.tw/news/179732",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T15:32:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "臺北市政府",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "臺北市政府從公務缺工到催生CiviClaw的起源篇",
+      "summary": "面對公務人力短缺，臺北市資訊局建立內部實驗團隊，以OpenClaw與Gemini打造公務代理人CiviClaw。透過自主新聞產製實驗，驗證了AI Agent執行多步驟任務的能力，為後續導入奠定基礎。",
+      "url": "https://www.ithome.com.tw/news/179690",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T15:32:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "CiviClaw",
+        "Gemini"
+      ],
+      "related": []
+    },
     {
       "title": "Ideogram 4.6 Dev 等 5 款 AI 模型新作發表",
       "summary": "Ideogram 推出了 93 億參數規模的開源圖像生成與編輯模型 Ideogram 4.6 Dev。該模型支援文字生成圖像以及透過自然語言指令修改現有圖像，供開發者下載並應用於服務中。",
@@ -13,6 +223,111 @@
         "Ideogram",
         "open-weight",
         "image generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "SK電訊推出「A.dot All」讓長者也能用語音輕鬆使用AI",
+      "summary": "SK電訊代表在「眾人的AI」發表會上介紹新服務「A.dot All」，讓不熟悉應用程式操作的長者能直接透過通話詢問並獲取福利資訊。這展現了跨越數位落差、讓全民便利使用AI的願景。",
+      "url": "https://zdnet.co.kr/view/?no=20261214162352",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T16:25:48+09:00",
+      "keywords": [
+        "SK텔레콤",
+        "A.dot All",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國카카오推出全民AI助理「톡톡박사」推動大眾化",
+      "summary": "韓國카카오推出了結合5000萬用戶通訊軟體的AI助理「톡톡박사」，旨在處理日常繁瑣業務並推動AI大眾化。未來更計畫讓用戶與小商家的AI代理人相互溝通，直接完成預約等工作。",
+      "url": "https://zdnet.co.kr/view/?no=20261214161503",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T16:19:18+09:00",
+      "keywords": [
+        "카카오",
+        "톡톡박사",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "專家指出：優先善用AI代理人的企業將能掌握商業契機",
+      "summary": "學者在「卡카오 業務展 2026」中指出，隨著進入代理式AI時代，企業應轉向說服AI代理人並善用其提升生產力。率先應用AI代理人的企業將能在市場中取得競爭優勢。",
+      "url": "https://zdnet.co.kr/view/?no=20261214160140",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T16:12:22+09:00",
+      "keywords": [
+        "AI agent",
+        "KAIST",
+        "生產力"
+      ],
+      "related": []
+    },
+    {
+      "title": "SAS利用AI與數據分析技術打擊保險詐欺",
+      "summary": "面對透過社群媒體組織化與生成式AI偽造證明資料的新型保險詐欺，SAS運用AI與數據分析來追蹤異常理賠。此技術有助於自動化調查流程並減少保險金流失。",
+      "url": "https://zdnet.co.kr/view/?no=20261214161009",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T16:11:56+09:00",
+      "keywords": [
+        "SAS",
+        "AI agent",
+        "保險詐欺"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓總統李재명表示「眾人的AI」需要大家共同灌溉成長",
+      "summary": "南韓總統李재명在「眾人的AI」服務發表會上發表視讯致詞，形容該自主模型如同需要眾人智慧共同培育的孩童。他呼吁國民運用經驗與智慧，打造最聰明、最便利的南韓專屬AI。",
+      "url": "https://zdnet.co.kr/view/?no=20261214160717",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T16:09:35+09:00",
+      "keywords": [
+        "眾人的AI",
+        "南韓",
+        "生成式AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "永林軟體舉辦「2026夥伴日」並表揚7家優秀夥伴",
+      "summary": "韓國軟體企業永林軟體於首爾舉辦「2026夥伴日」活動，展現今年業務成果並頒獎表揚7家優秀合作夥伴。這類活動凝聚了軟體與AI生態系中各企業的合作能量。",
+      "url": "https://zdnet.co.kr/view/?no=20261214093634",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T16:09:02+09:00",
+      "keywords": [
+        "永林軟體",
+        "夥伴日",
+        "SW"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓智慧財產處試辦基於AI的「仿冒商品確認服務」",
+      "summary": "南韓智慧財產處針對線上購買的疑似仿冒商品，推出免費的AI確認服務，消費者可提交照片與購買證明以獲得商標權人鑑定。此舉旨在應對日益增加的線上仿冒商品消費糾紛與 피해。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218434",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T16:05:00+09:00",
+      "keywords": [
+        "AI",
+        "智慧財產處",
+        "仿冒商品"
       ],
       "related": []
     },
@@ -1686,6 +2001,21 @@
         "LLM",
         "agent",
         "world model"
+      ],
+      "related": []
+    },
+    {
+      "title": "SwingState：評估AI預測代理人搜尋、修正與決策能力的基準",
+      "summary": "本文介紹了名為SwingState的AI預測代理人能力與安全基準，主要透過預測市場價格與人工監督來評估預測準確度。這項基準有助於追蹤並介入代理人的決策過程，提升AI預測的可靠性。",
+      "url": "https://huggingface.co/papers/2612.17741",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "SwingState",
+        "AI forecasting",
+        "benchmark"
       ],
       "related": []
     },
@@ -5556,159 +5886,6 @@
         "토큰화"
       ],
       "related": []
-    },
-    {
-      "title": "從平民車到電動車強國：「全民 AI」能學到的逆襲文法",
-      "summary": "針對政府推動的全民 AI 服務所受到的延誤與批評，韓國媒體認為不應只當追趕者。透過早期不完美的投資與挑戰，才能真正確保技術主權與未來競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261211143233",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T17:24:59+09:00",
-      "keywords": [
-        "모두의 AI",
-        "AI",
-        "인공지능"
-      ],
-      "related": []
-    },
-    {
-      "title": "崔泰源：AI 代理與實體 AI 將引領「多職」時代",
-      "summary": "韓國商會會長崔泰源表示，AI 代理與實體 AI 將突破現有人力極限並帶動記憶體晶片需求。同時勞動市場也應轉型，迎向一個人擁有十張名片的「多職」時代。",
-      "url": "https://zdnet.co.kr/view/?no=20261211172241",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T17:22:41+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "피지컬 AI",
-        "멀티잡"
-      ],
-      "related": []
-    },
-    {
-      "title": "FANZA 推出「成人向 AI 圖片生成服務」，支援自訂畫風與色調",
-      "summary": "日本成人向電子商務網站 FANZA 推出了名為「工作室β」的全新服務。該服務允許用戶在平台上直接生成並發布 AI 圖片，且支援自訂畫風與色調。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T17:21:58+09:00",
-      "keywords": [
-        "FANZA",
-        "AI 圖片生成",
-        "成人娛樂"
-      ],
-      "related": []
-    },
-    {
-      "title": "星展前三季賺 103 億超車去年！執行總裁陳淑珊喊讓每項任務都有 AI 代理",
-      "summary": "星展集團執行總裁陳淑珊來台交流時表示，星展前三季獲利已超越去年同期。她並在會中喊出目標，要讓集團內的每項任務都有 AI 代理（AI Agent）來協助執行。",
-      "url": "https://finance.technews.tw/2026/12/11/dbs-remit/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T08:16:57+00:00",
-      "keywords": [
-        "星展銀行",
-        "AI Agent",
-        "金融科技"
-      ],
-      "related": []
-    },
-    {
-      "title": "美封殺中國獲取晶片管道，東南亞資料中心多項建設急喊卡",
-      "summary": "隨著美國限制中國企業透過海外資料中心遠端存取先進 AI 晶片，原本蓬勃發展的東南亞資料中心產業受到嚴重衝擊。許多相關建設專案目前正面臨停擺危機。",
-      "url": "https://technews.tw/2026/12/11/southeast-asia-data-center-stopped/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T08:08:28+00:00",
-      "keywords": [
-        "資料中心",
-        "東南亞",
-        "晶片禁令"
-      ],
-      "related": []
-    },
-    {
-      "title": "【評論】AWS 的 AI 野心，與它務實的商業盤算",
-      "summary": "本文透過與 AWS 多位高階主管交流的觀察，深入分析了 AWS 在人工智慧領域展現出的宏大技術野心。同時，也剖析了其背後高度務實的商業策略與盤算。",
-      "url": "https://www.inside.com.tw/article/43150-aws-reinvent-2026-ambition-and-pragmatism",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-11T16:04:00+08:00",
-      "keywords": [
-        "AWS",
-        "雲端運算",
-        "商業策略"
-      ],
-      "related": []
-    },
-    {
-      "title": "政府擴大資安情資通報，2027年起透過公協會通知企業並導入 AI 健檢",
-      "summary": "數發部將建立公協會聯絡清單，預計於 2027 年 1 月起透過產業組織轉發重要資安警訊。政府也引進國際業者的先進 AI 檢測工具，優先協助關鍵基礎設施進行資安健檢並擴大稽核。",
-      "url": "https://www.ithome.com.tw/news/181241",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T15:45:00+08:00",
-      "keywords": [
-        "資安",
-        "AI 健檢",
-        "數發部",
-        "關鍵基礎設施"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理 Instinct 在 WhatsApp 移除前推出自己的應用程式",
-      "summary": "隨著 WhatsApp 政策調整，AI 代理新創如 Instinct 與 Twin 等紛紛面臨被移除 WhatsApp 的困境，因此 Instinct 開始推出自己的獨立應用程式。這顯示了 AI 代理服務正積極轉向獨立平臺發展。",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-11T07:41:20+00:00",
-      "keywords": [
-        "Instinct",
-        "AI agent",
-        "WhatsApp",
-        "Twin"
-      ],
-      "related": []
-    },
-    {
-      "title": "美議員提《TRACE 法案》，擬要求 GitHub、Hugging Face 上傳下載中國 AI 模型須實名登記",
-      "summary": "美國聯邦眾議員提出《TRACE 法案》，計畫強制要求 GitHub 與 Hugging Face 等平台。未來用戶在該平台上傳或下載中國 AI 模型時，必須進行實名登記。",
-      "url": "https://infosecu.technews.tw/2026/12/11/us-bill-targets-anonymous-access-to-foreign-ai-hacking-tools/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T07:40:53+00:00",
-      "keywords": [
-        "TRACE 法案",
-        "GitHub",
-        "Hugging Face",
-        "中國 AI 模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "您的兒子是開源 AI 黑客嗎？",
-      "summary": "這是一篇透過諷刺父親因兒子自行下載執行 AI 而沒收電腦的虛構文章，探討企業偏好授權 AI 的心態。文章列舉了十項所謂的「危險信號」，凸顯大眾對自主使用開源 AI 與本地推論的迷思。",
-      "url": "https://news.hada.io/topic?id=38800&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T16:36:14+09:00",
-      "keywords": [
-        "Open Source",
-        "Local Inference",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5749,7 +5926,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -5757,7 +5934,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "nvidia_dev": {
@@ -5801,11 +5978,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
