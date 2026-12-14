@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-14T15:12:41.398845+08:00",
+  "updated_at": "2026-12-14T15:31:12.381226+08:00",
   "entries": [
+    {
+      "title": "Ideogram 4.6 Dev 等 5 款 AI 模型新作發表",
+      "summary": "Ideogram 推出了 93 億參數規模的開源圖像生成與編輯模型 Ideogram 4.6 Dev。該模型支援文字生成圖像以及透過自然語言指令修改現有圖像，供開發者下載並應用於服務中。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T16:25:50+09:00",
+      "keywords": [
+        "Ideogram",
+        "open-weight",
+        "image generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 26 個代理運營一人公司的 Claude Code 韓文指南",
+      "summary": "分享了利用 26 個 Claude Code 代理來自動化執行企劃、程式碼編寫與部署等任務的實戰經驗與教學。文章透過實際除錯案例，探討了權限模式、hooks 與次級代理在一人公司運作中的應用。",
+      "url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T16:02:44+09:00",
+      "keywords": [
+        "Claude Code",
+        "agent",
+        "automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 的「傑文斯悖論」動搖了嗎？權杖消耗增加 89%，但支出持平",
+      "summary": "分析指出，雖然企業的 AI 權杖（token）使用量大幅飆升，但由於權杖價格下降，企業的整體 AI 支出並未顯著增加。這顯示 AI 成本降低帶來的需求暴增，並未直接轉化為 AI 企業營收的同比例增長。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218435",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T15:59:20+09:00",
+      "keywords": [
+        "AI cost",
+        "Jevons paradox",
+        "tokens"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 與 NVIDIA 透過 Vera Rubin 將 8,160 億參數模型訓練效率提升 4 倍",
       "summary": "Meta 與 NVIDIA 利用次世代 AI 運算平台 Vera Rubin NVL72，將 8,160 億參數規模模型的訓練效率提升至原本的最多 4 倍。這項成果結合了硬體效能改善與開源訓練軟體的最佳化。",
@@ -29,6 +74,21 @@
         "大家的 AI",
         "科學技術情報通信部",
         "AI 服務"
+      ],
+      "related": []
+    },
+    {
+      "title": "個人化 Harness 套件：讓 AI 程式碼代理準時記住我的規則",
+      "summary": "一位擁有24年經驗的遊戲企劃人員公開了解決AI編碼代理因規則過長而被截斷問題的個人套件。透過在正確的時刻僅載入所需的規則，確保AI能有效遵循開發指令。",
+      "url": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T15:21:06+09:00",
+      "keywords": [
+        "AI coding",
+        "agent",
+        "developer tools"
       ],
       "related": []
     },
@@ -1374,6 +1434,21 @@
       "related": []
     },
     {
+      "title": "LingSante-3.1-flash：推進醫療智慧的前沿",
+      "summary": "推出了總參數達560B的開源混合專家模型LingSante-3.1-flash，旨在強化醫療推理與專業判斷並保留通用能力。此模型針對醫療保健工作流程進行優化，有助於提升醫療領域的AI應用效能。",
+      "url": "https://huggingface.co/papers/2612.16318",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "LingSante-3.1-flash",
+        "MoE",
+        "醫療AI"
+      ],
+      "related": []
+    },
+    {
       "title": "Forescout預測2027年AI自主防禦恐釀重大營運中斷，網路戰將轉向干擾日常生活",
       "summary": "Forescout預測2027年最嚴重的資安中斷事件可能來自企業自行部署的AI防禦系統錯誤決策。同時，網路戰重心可能轉向干擾民眾日常生活，將攻擊目標擴及空調與資料中心冷卻設備等環境控制系統。",
       "url": "https://www.ithome.com.tw/news/181204",
@@ -1596,6 +1671,21 @@
         "Voice Agents",
         "X-Live",
         "Dual-Agent Architecture"
+      ],
+      "related": []
+    },
+    {
+      "title": "CoWISE：聯合訓練 LLM 代理與世界模型以表達和使用世界資訊",
+      "summary": "探討如何聯合訓練大型語言模型代理與世界模型，以更有效地預期行動結果並運用資訊。這項研究有助於解決傳統世界模型浪費容量在無關細節上的問題，提升代理決策品質。",
+      "url": "https://huggingface.co/papers/2612.18226",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "world model"
       ],
       "related": []
     },
@@ -5619,53 +5709,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "中國企業尋求在美國租用輝達晶片算力，繞開出口管制",
-      "summary": "隨著華盛頓持續收緊輝達 AI 晶片的出口限制，部分中國企業開始尋求在美國本土租用輝達晶片的算力。此舉旨在繞過美國官方的出口管制政策。",
-      "url": "https://technews.tw/2026/12/11/chinese-companies-seek-legal-access-to-nvidia-computing-power-in-the-us/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T07:30:59+00:00",
-      "keywords": [
-        "Nvidia",
-        "算力租賃",
-        "出口管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta AI代理應用「Muse」在韓推出首日即吸引27萬日活躍用戶",
-      "summary": "Meta旗下AI代理App「Muse」在韓國正式推出一天後，便創下40萬下載量與27萬日活躍用戶（DAU）的佳績。這股勢頭正急起直追當地市場領先者「Pickle」。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218360",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T16:28:03+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI agent",
-        "mobile app"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic將AI研究自動化的災難性風險評級從「低」改為「不確定」",
-      "summary": "向來重視AI安全的Anthropic更新了其風險評估，將自家模型用於研發下一代AI的災難性風險從「低」上調至「不確定」。公司坦言，隨著模型能力持續提升，原先的低風險評級已無法自信維持。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218361",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T16:24:07+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI safety",
-        "risk evaluation",
-        "automation"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5714,7 +5757,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 21,
+      "count": 23,
       "error": null
     },
     "nvidia_dev": {
@@ -5758,7 +5801,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
