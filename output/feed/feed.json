@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-14T08:30:33.973220+08:00",
+  "updated_at": "2026-12-14T09:01:00.118273+08:00",
   "entries": [
+    {
+      "title": "介紹用於製作網頁應用程式影片展示的CLI工具「shot-scraper video」",
+      "summary": "作者介紹了一款名為「shot-scraper video」的命令列工具，能根據 storyboard.yml 檔案自動生成網頁應用的影片展示。該格式便於AI代理編寫，以協助產出工作展示影片。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
+      "category": "開發工具",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-14T00:51:05.495000+00:00",
+      "keywords": [
+        "shot-scraper",
+        "CLI",
+        "video",
+        "datasette"
+      ],
+      "related": []
+    },
+    {
+      "title": "短劇的進化：從網小說廣告到AI製作，獲利的始終是平台",
+      "summary": "中國短劇在8年間迅速成長為千億規模的龐大產業，並發展出高頻率反轉與特定付費節點的敘事公式。龐大的營收多數重新投入於平台廣告投放中。",
+      "url": "https://news.hada.io/topic?id=38945&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T09:30:02+09:00",
+      "keywords": [
+        "숏드라마",
+        "웹소설",
+        "AI 제작",
+        "콘텐츠 산업"
+      ],
+      "related": []
+    },
+    {
+      "title": "PhoneBox：將閒置Android手機化身PC監控儀表板與觸控控制器",
+      "summary": "這是一款開源應用程式，可讓使用者將Android手機變成電腦效能監控畫面或實體串流控制台。透過瀏覽器編輯器能自由組合小工具，監控系統數據並執行巨集。",
+      "url": "https://news.hada.io/topic?id=38944&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T09:27:02+09:00",
+      "keywords": [
+        "PhoneBox",
+        "안드로이드",
+        "오픈소스",
+        "모니터링"
+      ],
+      "related": []
+    },
+    {
+      "title": "美五分之一購物者透過AI展開購物，消費金額更高",
+      "summary": "在年末促銷期間，有五分之一的美國消費者利用AI比價與尋找禮物推薦。數據顯示使用AI購水的消費者結度金額較一般消費者更高，促使零售商紛紛強化AI搜尋與聊天機器人。",
+      "url": "https://zdnet.co.kr/view/?no=20261214085803",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T09:23:59+09:00",
+      "keywords": [
+        "AI 쇼핑",
+        "블랙프라이데이",
+        "세일즈포스",
+        "유통"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 產品負責人建議「GPT-6.3 Astra」使用 low 或 medium 設定",
       "summary": "OpenAI 產品負責人 Tibo 在 X 上建議使用者將「GPT-6.3 Astra」設定為 low 或 medium 模式來使用。這項建議同時搭配了第三者機構的性能評估結果供外界參考。",
@@ -18,6 +82,70 @@
       "related": []
     },
     {
+      "title": "Tomasz Tunguz公布2027年AI市場12大預測",
+      "summary": "Theory Ventures的Tomasz Tunguz公開了針對2027年的12項AI市場新預測。報告指出AI安全代幣支出將超越編碼代理，且企業AI主權將成為主流趨勢。",
+      "url": "https://news.hada.io/topic?id=38943&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T09:20:03+09:00",
+      "keywords": [
+        "Tomasz Tunguz",
+        "AI 시장",
+        "전망",
+        "AI 주권"
+      ],
+      "related": []
+    },
+    {
+      "title": "加溫晶片參與FuriosaAI第3代AI加速器開發，規模達296億韓元",
+      "summary": "半導體設計解決方案企業加溫晶片將加入FuriosaAI次世代資料中心AI加速器開發專案。雙方簽署委託設計合約，加溫晶片將負責設計與整合支援工作。",
+      "url": "https://zdnet.co.kr/view/?no=20261214084114",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T09:17:48+09:00",
+      "keywords": [
+        "가온칩스",
+        "퓨리오사AI",
+        "AI 가속기",
+        "반도체"
+      ],
+      "related": []
+    },
+    {
+      "title": "文體部等機構舉辦「AI時代，2027年未來展望」論壇",
+      "summary": "南韓文化體育觀光部將與經濟人文社會研究會及KDI國際政策大學院共同舉辦展望大會。活動將聚焦探討AI時代下的文化、經濟與未來趨勢發展。",
+      "url": "https://zdnet.co.kr/view/?no=20261214091540",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T09:15:48+09:00",
+      "keywords": [
+        "문체부",
+        "KDI",
+        "AI 시대",
+        "전망대회"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google「AI眼鏡」支援以語音使用KakaoTalk",
+      "summary": "Kakao與Google合作，讓使用者能在XR智慧眼鏡上透過語音回覆KakaoTalk訊息與接聽電話。這項功能方便使用者在行動中或不便拿出手機時直接操作通訊軟體。",
+      "url": "https://zdnet.co.kr/view/?no=20261214083709",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T09:05:53+09:00",
+      "keywords": [
+        "카카오",
+        "구글",
+        "인텔리전트 아이웨어",
+        "카카오톡"
+      ],
+      "related": []
+    },
+    {
       "title": "新書推薦：《使用 FastAPI 打造生成式 AI 服務》",
       "summary": "作者 Ali Parande 推出新書，逐步指導開發者如何將生成式 AI 模型構建為實際運營環境中高品質的服務。這本書幫助開發者在兼顧安全、效能與成本的情況下，掌握打造可擴展 AI 應用所需的實務能力。這對於想要將 LLM 聊天機器人推進到可承受高流量的生產環境的開發者來說非常重要。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218277",
@@ -30,6 +158,38 @@
         "生成式 AI",
         "LLM",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓首度營運無人駕駛計程車，15日起於上岩上路",
+      "summary": "南韓首度推出駕駛座無人的自律駕駛計程車載客服務，由軟體企業RideFlux於首爾上岩洞展開。車輛將能自行判斷行駛狀況並應對突發狀況。",
+      "url": "https://zdnet.co.kr/view/?no=20261214085948",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T08:59:48+09:00",
+      "keywords": [
+        "자율주행",
+        "라이드플럭스",
+        "자율주행택시",
+        "상암"
+      ],
+      "related": []
+    },
+    {
+      "title": "KLOOK透過Meta的AI代理「Muse」支援國內旅遊預訂",
+      "summary": "KLOOK整合Meta個人AI代理「Muse」推出旅遊商品搜尋與預訂功能。隨著Muse在南韓正式推出，國內旅客可透過與AI對話輕鬆完成商品探索、比較與預訂付款。",
+      "url": "https://zdnet.co.kr/view/?no=20261214085501",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T08:55:01+09:00",
+      "keywords": [
+        "K룩",
+        "Muse",
+        "Meta",
+        "AI 에이전트"
       ],
       "related": []
     },
@@ -5595,145 +5755,6 @@
         "智慧製造"
       ],
       "related": []
-    },
-    {
-      "title": "IBM 重押量子運算技術，CEO 喊千億美元營收願景",
-      "summary": "科技巨頭 IBM 看好量子運算的商業化前景，預估未來十年內相關業務年營收有望達 300 億美元。IBM 正積極推動量子技術的實際應用與市場佈局。",
-      "url": "https://technews.tw/2026/12/11/ibm-sees-30-billion-in-annual-quantum-revenue-potential-within-a-decade/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T01:00:07+00:00",
-      "keywords": [
-        "IBM",
-        "量子運算",
-        "商業化"
-      ],
-      "related": []
-    },
-    {
-      "title": "ServiceNow推出開源CSP協定，讓AI代理人共享解決問題的經驗",
-      "summary": "ServiceNow推出開源CSP協定，能將員工與AI代理人共同解決問題的方法與判斷依據整理成知識紀錄。這些紀錄經人工核准後，可供不同團隊的代理人搜尋及採用，有助於累積與共享AI協作經驗。",
-      "url": "https://www.ithome.com.tw/news/181215",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T09:00:00+08:00",
-      "keywords": [
-        "ServiceNow",
-        "CSP",
-        "AI agents",
-        "open source"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia股價完全回吐黃仁勳帶動的漲幅",
-      "summary": "Nvidia執行長黃仁勳在11月23日受到英雄式的歡迎並帶動股價上漲。然而在不到三週的時間內，Nvidia的股價幾乎已經完全回吐了當時所獲得的漲幅。這反映出短期市場情緒的波動與調整。",
-      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-11T00:55:42+00:00",
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "stock"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 時代最難找的人才，近半雇主說批判性思考最難招募",
-      "summary": "在 AI 快速重塑就業市場之際，近半數雇主指出「批判性思考」是目前最難招募到的技能。求職者不應只依賴熟練 AI 工具，更需要具備獨立思考與判斷的能力。",
-      "url": "https://technews.tw/2026/12/11/employers-ranked-ai-tool-skills-last-of-8-in-a-gallup-survey-of-2500-hiring-managers/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T00:45:23+00:00",
-      "keywords": [
-        "批判性思考",
-        "人才招募",
-        "就業市場"
-      ],
-      "related": []
-    },
-    {
-      "title": "道庫機器人榮獲 2026 年「先進安全產業之夜」警察廳長獎等三項大獎",
-      "summary": "道庫機器人憑藉自主研發的 AI 自律巡邏機器人與整合監控解決方案，在韓國「先進安全產業之夜」活動中榮獲警察廳長獎等三項安全與治安領域大獎。該公司目前已將技術應用於警察、公共機構及產業設施中。",
-      "url": "https://zdnet.co.kr/view/?no=20261211091605",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T09:41:50+09:00",
-      "keywords": [
-        "道庫機器人",
-        "AI 巡邏機器人",
-        "智慧安防",
-        "機器人"
-      ],
-      "related": []
-    },
-    {
-      "title": "漏洞氾濫是累積四十年的技術債：探討軟體安全與 AI 檢測的瓶頸轉移",
-      "summary": "AI 大量發現的漏洞並非製造了全新缺陷，而是對業界長年累積且延遲修復的程式碼進行了一次全面審查。隨著漏洞發現成本驟降，瓶頸已從「偵測」轉移至「驗證與修補」能力，突顯出為了趕進度而刻意忽略的安全技術債問題。",
-      "url": "https://news.hada.io/topic?id=38776&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T09:41:17+09:00",
-      "keywords": [
-        "AI 漏洞",
-        "技術債",
-        "資安",
-        "程式碼審查"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 需求旺，太陽誘電擬在馬國蓋 MLCC 新廠、提前 2 年投產",
-      "summary": "面對激增的 AI 需求，日本積層陶瓷電容大廠太陽誘電決定在馬來西亞興建新廠並提前兩年投產。此舉顯示 AI 基礎建設的龐大需求正帶動上游電子零組件擴產。",
-      "url": "https://technews.tw/2026/12/11/ai-boom-taiyo-yuden-malaysia-mlcc-plant-early-production/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T00:40:39+00:00",
-      "keywords": [
-        "太陽誘電",
-        "MLCC",
-        "AI 基礎建設"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟 LLM 程式碼編寫效能達到前沿水準，媲美 GPT-6.2 Astra 但成本僅約十分之一",
-      "summary": "根據 Artificial Analysis 的報告，微軟的 AI 模型「MAI Code 2.1」在程式碼編寫表現上與 OpenAI 的「GPT-6.2 Astra」相當。然而，其運行成本僅有後者的約十分之一。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T09:38:05+09:00",
-      "keywords": [
-        "微軟",
-        "MAI Code 2.1",
-        "LLM",
-        "GPT-6.2 Astra"
-      ],
-      "related": []
-    },
-    {
-      "title": "Artex：AI 自主滲透測試系統",
-      "summary": "Artex 是一個新推出的 AI 自主滲透測試系統。它能夠自動化執行資安滲透測試相關的任務。",
-      "url": "https://github.com/BaaRai/ARTEX",
-      "category": "應用",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-11T00:31:36+00:00",
-      "keywords": [
-        "Artex",
-        "AI",
-        "Penetration Testing"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5866,7 +5887,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
