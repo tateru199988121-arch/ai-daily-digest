@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-14T10:00:53.558432+08:00",
+  "updated_at": "2026-12-14T10:30:32.913179+08:00",
   "entries": [
+    {
+      "title": "利用AI調查約1.47萬篇阿茲海默症研究論文，發現17個著名研究團隊重複使用圖片",
+      "summary": "前NASA工程師利用AI分析約1.47萬篇阿茲海默症論文中的8.6萬張圖片，發現高引用率的前200個研究群組中有17個存在圖片重複使用的情況。部分案例中，同一張圖片被當作不同病患或實驗的數據使用，引發學術誠信疑慮。",
+      "url": "https://gigazine.net/news/20261214-reused-data-alzheimers-papers/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T11:30:00+09:00",
+      "keywords": [
+        "AI",
+        "學術造假",
+        "阿茲海默症",
+        "論文審查"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Duet向150多國付費訂閱用戶開放，包含臺灣",
+      "summary": "Anthropic宣佈AI代理人Claude Duet結束研究預覽階段，推出獨立應用程式並向超過150個國家的付費訂閱用戶開放。用戶可直接設定工作目標，由Duet自行規劃並執行任務，不需逐項下達指令。",
+      "url": "https://www.ithome.com.tw/news/181270",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T10:25:00+08:00",
+      "keywords": [
+        "Claude Duet",
+        "Anthropic",
+        "AI agent",
+        "付費訂閱"
+      ],
+      "related": []
+    },
+    {
+      "title": "Miso Information Technology推出透過醫患對話編寫病歷的「Dr.M」",
+      "summary": "AI解決方案企業Miso Information Technology推出醫療專用AI系統「Dr.M」，能自動將診所內醫師與病患的對話轉換為文字，並依據醫療機構格式生成病歷初稿。該系統旨在減輕醫師記錄負擔，並已通過韓國產業技術試驗院的性能評估。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218408",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T11:23:26+09:00",
+      "keywords": [
+        "Miso Information Technology",
+        "Dr.M",
+        "醫療AI",
+        "病歷自動化"
+      ],
+      "related": []
+    },
+    {
+      "title": "大法院長彈劾案通過之際，韓俊호聽證會與LG能源解決方案遭受網路攻擊成話題",
+      "summary": "根據AI與大數據分析，韓國12月第二週的熱門議題包含南韓憲政史上首次通過大法院長彈劾소추안，以及演員離世與LG能源解決方案遭網路攻擊事件。其中大法院長彈劾案表決佔據了最高的搜尋量與社會關注度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218358",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T11:21:43+09:00",
+      "keywords": [
+        "大法院長",
+        "彈劾",
+        "LG能源解決方案",
+        "網路攻擊"
+      ],
+      "related": []
+    },
     {
       "title": "Show GN：EIMIBOOK – 記錄並重現文字寫作過程的 3D 書庫",
       "summary": "在 AI 能快速生成文章的時代，開發者打造了能記錄人類寫作過程的平台。編輯器會記錄輸入、刪除與暫停，並在重現時顯示總執筆時間與修改率，讀者還能在特定段落留下留言。",
@@ -32,6 +96,37 @@
       "related": []
     },
     {
+      "title": "TelePIX招募太空開拓者培訓計畫參與者",
+      "summary": "太空AI綜合解決方案企業TelePIX宣布招募第三期太空開拓者培訓計畫（Fellowship）參與者。本次招募涵蓋太空AI、物理AI與衛星系統工程三大領域，提供學員實際參與太空技術開發專案的機會。",
+      "url": "https://zdnet.co.kr/view/?no=20261214104348",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T10:43:48+09:00",
+      "keywords": [
+        "TelePIX",
+        "太空AI",
+        "物理AI",
+        "培訓計畫"
+      ],
+      "related": []
+    },
+    {
+      "title": "建國大學2027學年度招收1472名學生，首度開設人工智慧學系",
+      "summary": "韓國建國大學公布2027學年度正修入學招生計畫，因應學術結構改組，將首度開設人工智慧學系。本次總計招收1472名學生，調整部分學院與科系以強化未來科技人才培育。",
+      "url": "https://zdnet.co.kr/view/?no=20261214104306",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T10:43:06+09:00",
+      "keywords": [
+        "建國大學",
+        "人工智慧學系",
+        "招生"
+      ],
+      "related": []
+    },
+    {
       "title": "美國擴大先進半導體及量子運算出口管制，納入晶片背面供電技術",
       "summary": "美國商務部擴大了科技出口管制範圍，除了量子電腦相關設備與設計軟體外，也正式將晶片背面供電技術納入管制。此舉旨在進一步控管關鍵半導體技術的流向。",
       "url": "https://www.ithome.com.tw/news/181267",
@@ -43,6 +138,21 @@
         "半導體",
         "出口管制",
         "量子運算"
+      ],
+      "related": []
+    },
+    {
+      "title": "買股票、減子公司：過去3年Kakao有何改變",
+      "summary": "歷經快速擴張與經營爭議後，Kakao在過去3年間推動了經營階層薪酬與集團業務結構等全方位改革。公司透過高層自購股票、將薪酬與股東報酬掛鉤及精簡非核心子公司，積極強化責任經營與內需實力。",
+      "url": "https://zdnet.co.kr/view/?no=20261214100051",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T10:40:46+09:00",
+      "keywords": [
+        "Kakao",
+        "經營改革",
+        "公司治理"
       ],
       "related": []
     },
@@ -77,6 +187,22 @@
       "related": []
     },
     {
+      "title": "LG電子工業用機器人AI獲得UL Solutions安全認證，宣稱「世界第一」",
+      "summary": "LG電子的視覺語言行動（VLA）技術獲得全球認證機構UL Solutions的安全認證（UL 3115），成為全球首個獲得該認證的機器人用物理AI技術。該技術利用美國工廠人形機器人的測試數據開發，能理解視覺與語言指令來生成物理動作。",
+      "url": "https://zdnet.co.kr/view/?no=20261214084352",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T10:31:53+09:00",
+      "keywords": [
+        "LG電子",
+        "VLA",
+        "UL Solutions",
+        "物理AI"
+      ],
+      "related": []
+    },
+    {
       "title": "以資料撰寫測試：驗證 AI 生成程式碼是否如預期運作的方法",
       "summary": "Thoughtworks 開發者訪談顯示，全員對現有測試的信賴度不足。當 AI 協助新增功能並修改程式碼與測試時，人工作業難以確保測試依然正確。這使得人工與 AI 之間的驗證測試變得至關重要。",
       "url": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -88,6 +214,38 @@
         "AI coding",
         "test",
         "Thoughtworks"
+      ],
+      "related": []
+    },
+    {
+      "title": "KAIST教授團隊運用AI技術重現巴미안大石佛",
+      "summary": "KAIST教授團隊利用AI技術重建了2001年遭塔利班炸毀的阿富汗6世紀巴미안大石佛。重建後的石佛目前正在香港故宮博物院的「絲路文化交流與佛教美術」特別展中展出。",
+      "url": "https://zdnet.co.kr/view/?no=20261214100216",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T10:30:02+09:00",
+      "keywords": [
+        "AI",
+        "KAIST",
+        "文化資產",
+        "巴미안大石佛"
+      ],
+      "related": []
+    },
+    {
+      "title": "EDB推出AI代理控制功能，在資料庫中管理權限與行為",
+      "summary": "EDB在其資料庫平台「EDB Postgres AI」中推出代理治理功能，讓企業能直接在資料庫內部管理AI代理的資料存取權限與業務執行歷史。隨著AI代理投入核心業務的案例增加，此舉旨在阻斷越權行為並強化企業的資料控制權。",
+      "url": "https://zdnet.co.kr/view/?no=20261214101432",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T10:14:51+09:00",
+      "keywords": [
+        "AI agent",
+        "EDB Postgres AI",
+        "資料庫",
+        "資安"
       ],
       "related": []
     },
@@ -5598,114 +5756,6 @@
         "成本優勢"
       ],
       "related": []
-    },
-    {
-      "title": "南韓防衛事業廳長：快速部署 AI 與無人機，全方位擴大韓美合作",
-      "summary": "南韓新任防衛事業廳長將人工智慧與無人機等先進技術的快速前力化以及擴大美國市場合作，列為防衛產業的新躍升任務。他提出了防衛力改善事業管理、先進技術導入、海外市場擴大、供應鏈強化及清廉等五大政策方向。",
-      "url": "https://zdnet.co.kr/view/?no=20261211112816",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T11:28:16+09:00",
-      "keywords": [
-        "AI",
-        "國防",
-        "無人機"
-      ],
-      "related": []
-    },
-    {
-      "title": "任職 14 年 Google 資深工程師辭職，公開信憂 AI 發展失控與公司背離武器禁令",
-      "summary": "Google 資深工程師 Jeff Klinger 在任職 14 年後宣佈辭職，主因是擔憂 AI 發展失控以及公司背離原有的武器禁令。這封公開信再次引發科技界對 AI 倫理與軍事應用的反思。",
-      "url": "https://technews.tw/2026/12/11/google-engineer-resigns-over-reckless-pace-of-ai-development/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T02:25:50+00:00",
-      "keywords": [
-        "Google",
-        "AI 倫理",
-        "武器禁令"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 工程師以「AI 開發步伐魯莽」為由宣佈離職",
-      "summary": "在 Google 任職 14 年的資深工程師 Jeff Klingner 宣佈離職，主要原因是他對 AI 安全性隱憂以及當前 AI 開發的魯莽步伐感到擔憂。此事件反映出業界對 AI 發展速度與安全性之間的拉鋸。",
-      "url": "https://gigazine.net/news/20261211-google-engineer-resigns-reckless-pace-ai-development/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T11:20:00+09:00",
-      "keywords": [
-        "Google",
-        "AI safety",
-        "resignation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta AI Agent「Muse」與 Adobe 合作，整合 Photoshop 與 Acrobat 功能",
-      "summary": "Meta 針對中小企業推出 AI 功能「Muse for Small Business」，宣佈與 Adobe 等七家服務商建立合作關係。美國地區將率先推出「Adobe for Muse」，讓用戶直接從 Muse 呼叫 Photoshop 與 Acrobat 的功能。同時，Meta 也擴充了針對 Claude 與 Copilot 的圖像編輯與整合功能。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003946/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T11:14:25+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "Adobe",
-        "Photoshop"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 企業 Anthropic 執行長 Dario Amodei 當選時代雜誌 2026 年度風雲人物",
-      "summary": "Anthropic 共同創辦人兼執行長 Dario Amodei 獲選為《時代雜誌》（TIME）2026 年度的「年度風雲人物」。這項殊榮過去曾授予歐巴馬與伊隆·馬斯克等知名人物。",
-      "url": "https://gigazine.net/news/20261211-person-of-the-year-dario-amodei/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T11:13:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "TIME",
-        "Person of the Year"
-      ],
-      "related": []
-    },
-    {
-      "title": "commercial-license-skill：探討使用 AI 製作應用程式卻在部署前卡住的故事",
-      "summary": "使用 AI 能快速做出應用程式的畫面與功能，但在部署時若未注意依賴項目的開源授權（如 MIT、GPL、AGPL 等），可能會觸犯團隊政策甚至面臨法律風險。這提醒開發者在發布 AI 生成的程式碼前必須審查依賴授權。",
-      "url": "https://news.hada.io/topic?id=38783&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T11:02:38+09:00",
-      "keywords": [
-        "AI",
-        "license",
-        "开源",
-        "deployment"
-      ],
-      "related": []
-    },
-    {
-      "title": "遭控批准 BT 下載盜版音樂訓練 AI，音樂巨頭再告 Anthropic 並求償逾 32 億美元",
-      "summary": "多家音樂出版商再度對 Anthropic 提告，指控其執行長批准使用 BT 下載盜版音樂來訓練 AI 模型，並求償超過 32 億美元。這標誌著 AI 訓練資料版權爭議持續升級。",
-      "url": "https://technews.tw/2026/12/11/anthropic-sued-copyright-infringement/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T02:00:58+00:00",
-      "keywords": [
-        "Anthropic",
-        "版權訴訟",
-        "音樂版權"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5746,7 +5796,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "hn": {
@@ -5798,7 +5848,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
@@ -5814,7 +5864,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "kr_aitimes": {
