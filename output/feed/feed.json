@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-14T13:31:38.662648+08:00",
+  "updated_at": "2026-12-14T14:01:26.752058+08:00",
   "entries": [
+    {
+      "title": "S2W 開發可在 AI 編碼中維護原始碼著作權的「SWIFT」技術",
+      "summary": "S2W 開發了一款名為「SWIFT」的原始碼數位浮水印技術，旨在保護程式碼著作權。即使 AI 程式碼代理生成的程式碼經過 LLM 重寫，該技術仍能強健地驗證出處與所有權。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218412",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T14:47:49+09:00",
+      "keywords": [
+        "S2W",
+        "SWIFT",
+        "watermarking",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "RideFlux 營運韓國首款「無駕駛座」自動駕駛計程車供一般民眾使用",
+      "summary": "RideFlux 在首爾上岩洞啟動了韓國首個駕駛座無人的自動駕駛計程車一般民眾服務。此實證事業在國土交通部許可下進行，雖無駕駛員但配置了安全管理員及遠端監控。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218409",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T14:46:35+09:00",
+      "keywords": [
+        "RideFlux",
+        "autonomous taxi",
+        "자율주행"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 引入可監控 AI 代理危險行為的新 AI 功能",
+      "summary": "Anthropic 在其企業用代理平台「Claude Managed Agents」中新增了風險偵測功能。此功能利用另一個 AI 來檢測代理執行業務時的危險行為，實現管理與監督的自動化。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218427",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T14:41:53+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Managed Agents",
+        "risk detection"
+      ],
+      "related": []
+    },
+    {
+      "title": "Exnexi 在美國介紹工業用 AI 代理「Sailux」",
+      "summary": "AI 專門企業 Exnexi 在紐約的展覽中展示了智慧經理 AI 裝置「Sailux」。該裝置結合了語音辨識與個人化工作配置，能自動化處理資料收集和報告撰寫等重複性工作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218428",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T14:35:00+09:00",
+      "keywords": [
+        "Exnexi",
+        "Sailux",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "柯達為防範AI網路攻擊，重啟百年歷史的「微縮膠片」生產",
       "summary": "美國菲林製造商柯達面對AI時代的網路攻擊與數據偽造威脅，決定重啟微縮膠片的生產。這項原本因數位技術發展而沒落的傳統記錄技術，在AI時代重新成為保護長期重要數據的安全手段。",
@@ -1116,6 +1177,21 @@
       "related": []
     },
     {
+      "title": "Qwen-Image-2.1：一個通用、快速且強大的開源圖像生成基礎模型",
+      "summary": "Qwen-Image-2.1 填補了現有開源圖像生成模型在通用性上的不足，提供快速且強大的生成能力。它改變了以往多數開源模型僅專注於特定垂直領域的限制。",
+      "url": "https://huggingface.co/papers/2612.18943",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Qwen-Image-2.1",
+        "image generation",
+        "foundation model"
+      ],
+      "related": []
+    },
+    {
       "title": "Forescout預測2027年AI自主防禦恐釀重大營運中斷，網路戰將轉向干擾日常生活",
       "summary": "Forescout預測2027年最嚴重的資安中斷事件可能來自企業自行部署的AI防禦系統錯誤決策。同時，網路戰重心可能轉向干擾民眾日常生活，將攻擊目標擴及空調與資料中心冷卻設備等環境控制系統。",
       "url": "https://www.ithome.com.tw/news/181204",
@@ -1339,6 +1415,36 @@
         "StreamJIT",
         "視訊互動",
         "推論"
+      ],
+      "related": []
+    },
+    {
+      "title": "從覆蓋率到檢查：SystemVerilog 測試平台刺激與檢查的後訓練配方",
+      "summary": "本研究探討硬體開發中設計驗證的核心挑戰，針對 LLM 提出的測試平台生成進行後訓練優化。這有助於改善自動化測試生成，並解決設計覆蓋率不足的問題。",
+      "url": "https://huggingface.co/papers/2612.17179",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "SystemVerilog",
+        "LLM",
+        "design verification"
+      ],
+      "related": []
+    },
+    {
+      "title": "影格注意力：用於高效視訊擴散模型的影格感知稀疏注意力",
+      "summary": "本論文提出一種新的稀疏注意力機制，透過對一小部分關鍵區塊計算 softmax 注意力來加速視訊擴散 Transformers。這項技術能有效提升視訊生成效率並降低計算負擔。",
+      "url": "https://huggingface.co/papers/2612.16349",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "video diffusion",
+        "sparse attention",
+        "Transformers"
       ],
       "related": []
     },
@@ -5627,145 +5733,6 @@
         "NVIDIA"
       ],
       "related": []
-    },
-    {
-      "title": "Konan Technology 於南韓昌原開設「製造 AX 技術中心」等動態",
-      "summary": "Konan Technology 宣布在南韓昌原市開設「慶南製造 AX 技術中心」，作為支援當地製造業導入 AI 諮詢與技術驗證的據點。該中心將協助企業挖掘 AI 應用業務，並建立產學研合作體系。此外，NC AI 也與相關機構展開了多項人才培訓與專案合作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218353",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T15:00:00+09:00",
-      "keywords": [
-        "Konan Technology",
-        "manufacturing AX",
-        "AI center"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek 目標企業市值達 330 兆韓元，預計明年 2 月初申請上市",
-      "summary": "消息指出，DeepSeek 正評估進行首次公開募股（IPO），目標估值高達 2500 億美元（約 330 兆韓元）。這大約是數個月前募資估值的近三倍，該公司計劃在明年 2 月初提交上市申請。若監管審查順利，預計將於明年年中正式登陸股市。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218349",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T14:53:00+09:00",
-      "keywords": [
-        "DeepSeek",
-        "IPO",
-        "valuation"
-      ],
-      "related": []
-    },
-    {
-      "title": "「GPU 故障，可以交給 AI 嗎？」Vessl AI 公開障礙應對評估基準",
-      "summary": "Vessl AI 推出了一項名為「GC-Bench」的新基準，專門用來評估 AI 代理在 GPU 叢集障礙應對上的能力。面對複雜且成因多樣的 GPU 錯誤警告，該基準能測試 AI 找出真正原因並在權限內進行適當處置的表現。這有助於提升 AI 系統在資料中心維運上的可靠性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218334",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T14:44:14+09:00",
-      "keywords": [
-        "Vessl AI",
-        "GC-Bench",
-        "GPU cluster",
-        "fault tolerance"
-      ],
-      "related": []
-    },
-    {
-      "title": "重返 NVIDIA CEO 的黃仁勳，薪水降至 1 美元",
-      "summary": "NVIDIA 執行長黃仁勳在經歷短暫辭職風波後於 2026 年 11 月下旬重返 CEO 職位。根據 NVIDIA 提交給美國證券交易委員會（SEC）的文件顯示，黃仁勳重任 CEO 後的年度基本薪資已被調降至 1 美元。這項薪酬調整引起了外界與媒體的關注。",
-      "url": "https://gigazine.net/news/20261211-jensen-huang-pay/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T14:43:00+09:00",
-      "keywords": [
-        "Jensen Huang",
-        "NVIDIA",
-        "salary"
-      ],
-      "related": []
-    },
-    {
-      "title": "Clalion 與 GPU 營運管理專門企業 Tensor 結盟，進軍 AIDC 全端業務",
-      "summary": "Clalion 與 GPU 營運管理解決方案企業 Tensor 簽署業務協議，全面合作進軍 AIDC（AI 資料中心）全端業務。Clalion 將成為 Tensor 旗下 GPU 營運管理解決方案「AI Pub」的南韓供應夥伴。雙方未來將在技術支援、行銷與聯合業務開發上展開合作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218352",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T14:42:26+09:00",
-      "keywords": [
-        "Clalion",
-        "Tensor",
-        "AIDC",
-        "GPU management"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳 DeepSeek 明年 2 月申請科創板上市",
-      "summary": "根據港媒引述路透社報導，知情人士透露中國 AI 新創企業 DeepSeek 正尋求在首次公開發行（IPO）中，於明年 2 月申請科創板上市。",
-      "url": "https://finance.technews.tw/2026/12/11/deepseek-reportedly-plans-to-apply-for-star-market-listing-in-february-next-year/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T05:40:28+00:00",
-      "keywords": [
-        "DeepSeek",
-        "IPO",
-        "科創板"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過視覺化程式碼與架構來協助理解軟體專案",
-      "summary": "文章指出使用atlas工具將系統元件與關係視覺化，能有效取代LLM長篇大論的程式碼解釋。透過容器與連線清楚呈現系統架構，有助於開發者快速掌握複雜儲存庫與開源工具的運作方式。",
-      "url": "https://news.hada.io/topic?id=38794&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T14:38:07+09:00",
-      "keywords": [
-        "atlas",
-        "visualization",
-        "LLM",
-        "architecture"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 籌備「GPT-6.3 Astra」跡象曝光，捕捉到「持續推論」功能",
-      "summary": "在推出頂級 AI 模型「GPT-6.2 Astra」後不到一個月，OpenAI 籌備後續模型的跡象便被捕捉到。新模型預計將加入名為「持續推論（Persistent Reasoning）」的新功能。這項消息是由知名字情報導帳號從企業端網頁原始碼中發現的。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218355",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T14:38:04+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3",
-        "Persistent Reasoning"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳美國政府與前沿AI實驗室正加速推動淘汰開放權重AI模型",
-      "summary": "有消息指出美國政府與前沿AI實驗室正研擬推動淘汰開放權重模型的政策。預期的規管方式可能包含客戶身分確認（KYC）義務與巨額罰款，並可能對Hugging Face與GitHub等平台造成連鎖影響。",
-      "url": "https://news.hada.io/topic?id=38793&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T14:35:06+09:00",
-      "keywords": [
-        "open-weight",
-        "KYC",
-        "Hugging Face",
-        "regulation"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5814,7 +5781,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 14,
+      "count": 17,
       "error": null
     },
     "nvidia_dev": {
