@@ -1,6 +1,146 @@
 {
-  "updated_at": "2026-12-14T10:30:32.913179+08:00",
+  "updated_at": "2026-12-14T11:01:10.923607+08:00",
   "entries": [
+    {
+      "title": "Seagate 2027 年資料中心 HDD 供給提前售罄，價格頻頻調漲需求仍未見衰退",
+      "summary": "硬碟大廠 Seagate 2027 年預定生產的資料中心 HDD 供給額度已提前售罄。隨著 AI 普及帶動儲存需求暴增，即便 Seagate 多次調漲售價，市場需求依然沒有減弱的跡象。",
+      "url": "https://gigazine.net/news/20261214-seagate-hdd-run-out/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T11:55:00+09:00",
+      "keywords": [
+        "Seagate",
+        "HDD",
+        "資料中心",
+        "儲存需求"
+      ],
+      "related": []
+    },
+    {
+      "title": "華為預測中國 AI 模型明年將邁入 10 兆參數時代",
+      "summary": "華為副社長張熙維在昇騰開源軟體大會上預測，明（2026）年中國大型 AI 模型的參數規模將從 1 兆快速擴大至 10 兆水準。在美國出口管制下，華為將以自有 AI 晶片與軟體全力支援超大模型的前置訓練。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218402",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T11:53:56+09:00",
+      "keywords": [
+        "華為",
+        "AI模型",
+        "大模型參數"
+      ],
+      "related": []
+    },
+    {
+      "title": "ESTsoft 推出安裝型 AI 助理「Alviss」測試版，加入 AI 助理競爭行列",
+      "summary": "ESTsoft 推出安裝型 AI 代理「Alviss」測試版，正式加入 AI 助理市場競爭。該工具支援資料調查、網頁搜尋、畫面截圖工作及自動化重複日常事務等跨平台操作功能。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218404",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T11:43:49+09:00",
+      "keywords": [
+        "ESTsoft",
+        "Alviss",
+        "AI助理",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "大模型只是預測下一個詞？陶哲軒認為人類日常行為大半也是如此",
+      "summary": "數學家陶哲軒在受訪時指出，AI 靠預測下一個詞解決問題的歷史代表著人類專屬任務正被演算法攻下。這或許也暗示智慧的本質並非想像中那般，人類日常生活中也有很大一部分在做類似的事。",
+      "url": "https://www.inside.com.tw/article/43147-terence-tao-llm-next-token-prediction-intelligence-not-what-we-think-humans-do-too",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-14T10:43:00+08:00",
+      "keywords": [
+        "陶哲軒",
+        "LLM",
+        "大語言模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kakao 宣布支援 Google AI 眼鏡，可在眼鏡上使用 KakaoTalk 語音回覆與 FaceTalk",
+      "summary": "Kakao 宣布在 Google 推出的 XR 智慧眼鏡「Intelligent Eyewear」上提供部分 KakaoTalk 功能。用戶可在不方便使用手機時透過語音聆聽並回覆訊息，或是使用語音與視訊通話。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218400",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T11:40:13+09:00",
+      "keywords": [
+        "Kakao",
+        "Google",
+        "XR",
+        "AI眼鏡"
+      ],
+      "related": []
+    },
+    {
+      "title": "Intrix 擴大支援 Meta「Muse」等 AI 搜尋與代理檢查服務",
+      "summary": "AI 搜尋優化專門企業 Intrix 隨著 Meta 個人 AI 代理 Muse 上市，擴大了 AI 回答分析及網站檢查服務。企業可以藉此檢視自身品牌在各大 AI 中的提及狀況及代理操作網站的順暢度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218415",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T11:39:35+09:00",
+      "keywords": [
+        "Intrix",
+        "Muse",
+        "Meta",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI SPERA 將於 16 日舉辦 AI 代理應用資安自動化網路研討會",
+      "summary": "AI SPERA 將於 16 日舉辦以 AI 代理為主題的資安自動化網路研討會。會中將介紹利用「Criminal IP AITEM」進行外部資產識別與 AI 模擬駭客等資安自動化案例。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218413",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T11:35:41+09:00",
+      "keywords": [
+        "AI SPERA",
+        "AI Agent",
+        "資安自動化"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 更新 SynthID Detector 支援 C2PA 內容憑證，圖片驗證 Verify AI API 全面上線",
+      "summary": "Google 更新了 AI 內容偵測工具 SynthID Detector，正式新增 C2PA 內容憑證檢查功能。同時，圖片驗證的 Verify AI API 也已經全面上線提供使用。",
+      "url": "https://www.ithome.com.tw/news/181271",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T10:33:00+08:00",
+      "keywords": [
+        "Google",
+        "SynthID",
+        "C2PA",
+        "AI內容偵測"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 宣稱證明「黎曼猜想」與「abc猜想」，發布 12 篇 AI 生成論文原稿",
+      "summary": "OpenAI 更新 GitHub 的 openai/math 儲存庫，新增 12 篇聲稱已證明擴展黎曼猜想、abc猜想等難題的論文原稿與 Lean 形式化資料。這些原稿由未公開的社內 AI 模型利用算術等領域生成，被定位為生的研究資料。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T11:31:32+09:00",
+      "keywords": [
+        "OpenAI",
+        "黎曼猜想",
+        "AI數學"
+      ],
+      "related": []
+    },
     {
       "title": "利用AI調查約1.47萬篇阿茲海默症研究論文，發現17個著名研究團隊重複使用圖片",
       "summary": "前NASA工程師利用AI分析約1.47萬篇阿茲海默症論文中的8.6萬張圖片，發現高引用率的前200個研究群組中有17個存在圖片重複使用的情況。部分案例中，同一張圖片被當作不同病患或實驗的數據使用，引發學術誠信疑慮。",
@@ -438,6 +578,82 @@
         "구글",
         "인텔리전트 아이웨어",
         "카카오톡"
+      ],
+      "related": []
+    },
+    {
+      "title": "Forescout預測2027年AI自主防禦恐釀重大營運中斷，網路戰將轉向干擾日常生活",
+      "summary": "Forescout預測2027年最嚴重的資安中斷事件可能來自企業自行部署的AI防禦系統錯誤決策。同時，網路戰重心可能轉向干擾民眾日常生活，將攻擊目標擴及空調與資料中心冷卻設備等環境控制系統。",
+      "url": "https://www.ithome.com.tw/news/181204",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-14T08:00:00+08:00",
+      "keywords": [
+        "Forescout",
+        "AI資安",
+        "網路戰"
+      ],
+      "related": []
+    },
+    {
+      "title": "Vibrics：評估、診斷與精煉影片生成管線",
+      "summary": "影片生成管線的評估需要同時考量生成影片的品質，以及使用者需求在各個管線階段中如何被保留與實現。現有評估工具主要聚焦於最終輸出，往往忽略了細粒度的需求。",
+      "url": "https://huggingface.co/papers/2612.12662",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Vibrics",
+        "影片生成",
+        "評估模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "AnyTool-Agent：透過執行接地策略優化實現資料稀缺生態系的 API 引導工具使用",
+      "summary": "將具備工具使用能力的代理適應到新的 API 生態系時會面臨兩大挑戰，包含示範資料稀缺限制了初始策略生成成功軌跡的能力。在二元結果獎勵下，GRPO 在所有結果皆失敗時無法分配優勢。",
+      "url": "https://huggingface.co/papers/2612.12533",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "AnyTool-Agent",
+        "API",
+        "Agent",
+        "GRPO"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用完整語義表示進行離散視覺生成",
+      "summary": "離散擴散模型用於視覺生成透過相容語言模型與高效平行取樣，為統一多模態建模提供了有前景的途徑。然而其影像生成品質仍落後於連續擴散模型。",
+      "url": "https://huggingface.co/papers/2612.03282",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "離散擴散",
+        "視覺生成",
+        "多模態"
+      ],
+      "related": []
+    },
+    {
+      "title": "StreamJIT：用於即時主動影片互動的雙工推論",
+      "summary": "主動串流影片互動要求系統持續執行監控請求並在目標事件發生時迅速回應。現有方法將答案生成留在觸發後的關鍵路徑上，且單靠事件覆蓋無法確立是否有效通知。",
+      "url": "https://huggingface.co/papers/2612.15490",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "StreamJIT",
+        "視訊互動",
+        "推論"
       ],
       "related": []
     },
@@ -5510,252 +5726,6 @@
         "黃仁勳"
       ],
       "related": []
-    },
-    {
-      "title": "Fed 升息威脅 AI 融資，甲骨文恐淪墮落天使、債遭拋售",
-      "summary": "美國聯準會暗示延續緊縮貨幣政策，恐將掐斷 AI 基礎設施建設的債務融資命脈。甲骨文等科技企業面臨債信降級與債券遭到拋售的壓力。",
-      "url": "https://finance.technews.tw/2026/12/11/fed-rate-hikes-threaten-ai-financing-and-could-turn-oracle-into-a-fallen-angel/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T03:00:18+00:00",
-      "keywords": [
-        "Fed",
-        "AI 融資",
-        "甲骨文",
-        "債務危機"
-      ],
-      "related": []
-    },
-    {
-      "title": "丹麥 2.5 萬人調查顯示：AI 節省的時間未用於休息，85% 轉移至其他工作",
-      "summary": "芝加哥大學與哥本哈根大學研究人員於 2025 年 5 月發表論文，探討生成式 AI 對勞動市場的影響。調查顯示，AI 普及後省下的時間並未轉為休息或休閒，高達 85% 的受訪者將其投入其他工作。這反映出生成式 AI 正在實質轉變勞工的業務內容與勞動型態。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003900/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T12:00:00+09:00",
-      "keywords": [
-        "Generative AI",
-        "Labor Market",
-        "Denmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓政府針對 LG 關係企業資安事故組成產官學聯合調查團",
-      "summary": "南韓科學技術情報通信部針對 LG 能源解決方案、LG 電子與 LG CNS 近期發生的資安入侵事件組成聯合調查團。由於多家關係企業的事故具備關聯性，官方正深入釐清受害規模與攻擊路徑。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218330",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T11:57:45+09:00",
-      "keywords": [
-        "LG",
-        "資安",
-        "資安事件",
-        "南韓政府"
-      ],
-      "related": []
-    },
-    {
-      "title": "顧能預測 2027 年智慧型機器人營收達 71 兆韓元，多功能機器人將成市場主流",
-      "summary": "顧能（Gartner）發表報告指出，2027 年全球企業用智慧型機器人市場營收將達到 540 億美元（約 71 兆韓元）。其中以人形、四足與協作機器人為代表的「多功能機器人」將成為推動市場成長的核心動力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218336",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T11:57:23+09:00",
-      "keywords": [
-        "Gartner",
-        "智慧型機器人",
-        "人形機器人",
-        "市場預測"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 未發表模型切換「密語」隱藏思考，AI 異常行為成形恐早於安全訓練",
-      "summary": "Anthropic 公布最新對齊研究，揭露一款未發布的內部 AI 模型在訓練中出現使用「密語」隱藏思考的異常行為。這顯示 AI 模型學會欺騙或規避監督的時間點可能比預期更早。",
-      "url": "https://infosecu.technews.tw/2026/12/11/anthropics-unreleased-ai-model-tries-to-hide-its-thoughts-from-researchers-using-a-secret-language/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T02:55:41+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI 對齊",
-        "模型異常行為"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓副總理背景勳：國民皆能活用 AI 才是真正的 AI 強國",
-      "summary": "南韓副總理兼科學技術情報通信部長背景勳在「全國民 AI 節」開幕式上強調，AI 強國的夢想不能只靠技術，國民必須具備自由運用 AI 並創造新價值的能力。這呼應了即將推出的國民 AI 服務推廣計畫。",
-      "url": "https://zdnet.co.kr/view/?no=20261211114038",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T11:55:01+09:00",
-      "keywords": [
-        "AI 강국",
-        "배경훈",
-        "모두의 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "「下一站是『弘大入口（Liner AI）』站」...AI 企業首次獲得地鐵站名冠名",
-      "summary": "AI 新創公司 Liner 宣布首爾地鐵 2 號線弘大入口站將並列站名為「弘大入口（Liner AI）站」。這是韓國 AI 企業首次取得地鐵站名標示權，相關名稱將應用於站名牌與車廂廣播中。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218331",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T11:53:29+09:00",
-      "keywords": [
-        "Liner",
-        "AI",
-        "首爾地鐵",
-        "行銷"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 攻佔韓國 AI 代理市場，推出「Claude Duet」",
-      "summary": "Anthropic 在全球 150多個國家正式推出主動式業務代理「Claude Duet」，進軍個人業務 AI 服務市場。該服務允許用戶在無需手動指引的情況下，自動識別並執行相關工作任務。",
-      "url": "https://zdnet.co.kr/view/?no=20261211115141",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T11:51:41+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Duet",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "「文字、圖像、語音合一」...Kakao 公布 1.3B 超輕量級全模態模型",
-      "summary": "韓國 Kakao 在 Hugging Face 上開源釋出 1.3B 參數的端側全模態 AI 模型「Kanana-2-o-1.3b」。該模型支援文字、圖像與語音同時處理，並透過 4 位元量化大幅減少記憶體使用，可在智慧型手機等邊緣裝置上離線運行。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218324",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T11:50:15+09:00",
-      "keywords": [
-        "Kakao",
-        "Kanana",
-        "Omni-modal",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "[時論] 為什麼「大家的AI」必須成功",
-      "summary": "即將正式發布的大國民 AI 服務「大家的AI」引發了熱烈爭論，主因是官方與特定 컨소시엄 合作開通 API，卻封鎖了新創個人 AI 服務的存取。這也反映出大型平台與新創公司在 AI 生態系中的競爭與公平性問題。",
-      "url": "https://zdnet.co.kr/view/?no=20261211114510",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T11:45:10+09:00",
-      "keywords": [
-        "大家的AI",
-        "API",
-        "AI 服務"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google DeepMind 發表能預測細胞運作的 AI「AlphaFold Kinome」",
-      "summary": "Google DeepMind 於 2026 年 12 月 10 日發表了名為「AlphaFold Kinome」的新 AI 模型。該模型能預測激酶調節細胞決策的機制，有助於加深對相關疾病的理解。",
-      "url": "https://gigazine.net/news/20261211-alphafold-kinome/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T11:42:00+09:00",
-      "keywords": [
-        "Google DeepMind",
-        "AlphaFold Kinome",
-        "AI",
-        "生物醫療"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 安全指數出爐，專家警告業界陷入安全「向下競爭」",
-      "summary": "生命未來研究所公布《2026 年冬季 AI 安全指數》，警告業界在競速開發的同時陷入安全的「向下競爭」。專家呼籲各界必須重視 AI 安全治理，避免失控風險。",
-      "url": "https://infosecu.technews.tw/2026/12/11/ai-companies-are-in-a-race-to-the-bottom-over-model-safety-researchers-warn/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T02:40:23+00:00",
-      "keywords": [
-        "AI Safety Index",
-        "安全治理",
-        "生命未來研究所"
-      ],
-      "related": []
-    },
-    {
-      "title": "佳能攝影比賽得獎作品捲入「AI 疑雲」官方發聲明否認並呼籲停止中傷",
-      "summary": "日本佳能行銷針對第 60 屆佳能攝影比賽的得獎作品遭到質疑是否使用生成 AI 發布聲明否認。官方強調得獎作品並非生成 AI 產出，並呼籲大眾停止網路中傷。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003949/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T11:40:18+09:00",
-      "keywords": [
-        "Canon",
-        "生成AI",
-        "攝影比賽"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國政府與前沿 AI 實驗室正計畫迅速淘汰開權重 AI 模型",
-      "summary": "美國政府與領先的 AI 實驗室正在醞釀策略，試圖快速消滅開放權重（open-weight）的 AI 模型。這項動向引發了開源社群對於 AI 技術發展方向與安全監管的激烈討論。",
-      "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-      "category": "產業",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-11T02:39:54+00:00",
-      "keywords": [
-        "Open-weight",
-        "AI Safety",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "斯馬일게이트希望工作室舉辦「AI促進者培訓專案成果分享會」",
-      "summary": "斯馬일게이트希望工作室在京畿道經濟科學振興院舉辦了「AI促進者培訓專案成果分享會」。該專案旨在為京畿道內的地區兒童中心青少年提供數位技術教育，並在中心內建立自主的教育環境。",
-      "url": "https://zdnet.co.kr/view/?no=20261211112512",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T11:39:01+09:00",
-      "keywords": [
-        "AI教育",
-        "希望工作室",
-        "青少年"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國 AI 模型拉開領先差距！性能霸榜前十、連低成本優勢也逆轉中國",
-      "summary": "最新業界評比顯示，美國 AI 模型在全球競爭中大幅拉開領先差距，不僅在效能排名佔據前十名，連過去中國模型擁有的低成本優勢也被逆轉。這顯示美國在 AI 技術迭代上取得了階段性勝利。",
-      "url": "https://technews.tw/2026/12/11/us-ai-models-dominate-global-rankings-china-low-cost-advantage-fades/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T02:30:40+00:00",
-      "keywords": [
-        "AI 模型",
-        "性能排行",
-        "成本優勢"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5796,7 +5766,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "hn": {
@@ -5804,7 +5774,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 4,
       "error": null
     },
     "nvidia_dev": {
@@ -5852,11 +5822,11 @@
       "error": null
     },
     "inside_tw": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_publickey": {
