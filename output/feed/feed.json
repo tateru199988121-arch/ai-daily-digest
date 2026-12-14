@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:31:59.334979+08:00",
+  "updated_at": "2026-12-15T02:01:13.649410+08:00",
   "entries": [
     {
       "title": "Google 以 Gemini Agent 迎戰 Meta 的 Muse",
@@ -88,6 +88,21 @@
         "Google",
         "Gemini",
         "Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini AI 迎來類似 Muse 的 agent 改造",
+      "summary": "Google 正在對 Gemini 進行重大改版，使其外觀與運作方式更類似於 Meta 的 Muse 等熱門 AI agent。這項更新讓 Google 在 agent 領域急起直追。",
+      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-14T12:00:00-05:00",
+      "keywords": [
+        "Gemini",
+        "Google",
+        "agent"
       ],
       "related": []
     },
@@ -3547,6 +3562,21 @@
       "related": []
     },
     {
+      "title": "EvidenceQuest：用於網頁代理可重現評估的基準",
+      "summary": "這是一項針對工具使用型 agent 的基準測試，旨在測量真實任務表現而非事實回憶。它透過四項要求建立，提供更嚴格且具決定性的評分機制。",
+      "url": "https://huggingface.co/papers/2612.16826",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "EvidenceQuest",
+        "web agents",
+        "benchmark"
+      ],
+      "related": []
+    },
+    {
       "title": "Vibrics：評估、診斷與精煉影片生成管線",
       "summary": "影片生成管線的評估需要同時考量生成影片的品質，以及使用者需求在各個管線階段中如何被保留與實現。現有評估工具主要聚焦於最終輸出，往往忽略了細粒度的需求。",
       "url": "https://huggingface.co/papers/2612.12662",
@@ -6851,22 +6881,6 @@
         "AI 產業"
       ],
       "related": []
-    },
-    {
-      "title": "VAGUE Desktop 專案：明言排除 AI 的 CDE Fork 桌面環境",
-      "summary": "VAGUE 是 Common Desktop Environment (CDE) 的 Fork 版本，其名稱代表 Visually Antiquated Graphical User Environment，並明確標榜不使用 AI。該專案將復古的桌面環境帶入現代的 Linux 與 UNIX 系統中。",
-      "url": "https://news.hada.io/topic?id=38820&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-12T03:00:53+09:00",
-      "keywords": [
-        "VAGUE",
-        "CDE",
-        "Linux",
-        "Desktop Environment"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6903,11 +6917,11 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 16,
       "error": null
     },
     "hn": {
@@ -6915,7 +6929,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 41,
+      "count": 42,
       "error": null
     },
     "nvidia_dev": {
@@ -6959,7 +6973,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 39,
       "error": null
     },
     "inside_tw": {
