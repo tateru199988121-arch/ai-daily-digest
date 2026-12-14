@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-14T09:01:00.118273+08:00",
+  "updated_at": "2026-12-14T09:30:47.124548+08:00",
   "entries": [
+    {
+      "title": "NVIDIA AI 伺服器 B300 受美國出口管制影響，中國黑市價格飆升破 4 億日圓",
+      "summary": "受美國對中國的晶片出口限制影響，NVIDIA 用於 AI 的 B300 伺服器取得難度大增。目前在中國黑市中，其價格已飆升至高達 270 萬美元（約 4 億 3500 萬日圓）。",
+      "url": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T10:14:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "B300",
+        "AI 伺服器",
+        "晶片管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "所有 Agent Harness 缺少的東西——將一切皆為插件",
+      "summary": "文章探討將 Agent Harness 的所有組件設計成插件，以便在不影響現有功能的情況下獨立新增或替換新功能。這有助於應對 AI 模型快速發展所帶來的架構淘汰與重構問題。",
+      "url": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T10:10:02+09:00",
+      "keywords": [
+        "agent",
+        "Harness",
+        "plugin",
+        "runtime"
+      ],
+      "related": []
+    },
     {
       "title": "介紹用於製作網頁應用程式影片展示的CLI工具「shot-scraper video」",
       "summary": "作者介紹了一款名為「shot-scraper video」的命令列工具，能根據 storyboard.yml 檔案自動生成網頁應用的影片展示。該格式便於AI代理編寫，以協助產出工作展示影片。",
@@ -14,6 +46,22 @@
         "CLI",
         "video",
         "datasette"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google Magenta RealTime 3：能聆聽人類演奏並即時伴奏的 AI",
+      "summary": "這是 Google DeepMind 公開的 23 億參數音樂生成模型，能根據人類的即時演奏或哼唱進行即興伴奏。當演奏的節拍或和弦改變時，AI 也會即時調整，為音樂創作與互動帶來全新的即時體驗。",
+      "url": "https://news.hada.io/topic?id=38946&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T09:37:02+09:00",
+      "keywords": [
+        "Google DeepMind",
+        "Magenta RealTime 3",
+        "AI",
+        "音樂生成"
       ],
       "related": []
     },
@@ -5707,54 +5755,6 @@
         "pull request"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 推出 GPT-6.2 Astra，僅需數小時即可完成專家級的複雜分子結構分析",
-      "summary": "OpenAI 透過官方網站公開最新 AI 模型「GPT-6.2 Astra」在分子結構分析上的研究成果，並與 Rigel Biosciences 共同開發基準測試。該模型在部分實驗中將原本需要數週的分析時間縮短至數小時，大幅提升了生醫研究的效率。",
-      "url": "https://zdnet.co.kr/view/?no=20261211095938",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T10:28:06+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.2 Astra",
-        "分子結構",
-        "生醫研究"
-      ],
-      "related": []
-    },
-    {
-      "title": "Neocloud、AI 基建股慘綠，馬斯克：債務危機已至",
-      "summary": "獲輝達投資的新興 AI 雲端服務商 Nscale 因融資問題暫停營運，引發市場對 AI 基建股的擔憂。特斯拉執行長馬斯克也直言 AI 產業的債務危機已經到來。",
-      "url": "https://finance.technews.tw/2026/12/11/neocloud-ai-infrastructure-stocks-plunge-musk-debt-crisis/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T01:20:51+00:00",
-      "keywords": [
-        "Neocloud",
-        "Nscale",
-        "AI 基礎設施",
-        "債務危機"
-      ],
-      "related": []
-    },
-    {
-      "title": "科歐隆인더스트리與 28 家合作夥伴強化供應鏈，並討論設備管理的 AI 轉型",
-      "summary": "科歐隆인더스트리舉辦了供應商大會，與國內外 28 家化學與素材領域的核心合作夥伴探討共同應對外在不確定性。雙方並針對製造設備的 AI 應用、品質與成本改善等合作項目進行了深入交流。",
-      "url": "https://zdnet.co.kr/view/?no=20261211100732",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T10:07:32+09:00",
-      "keywords": [
-        "科歐隆",
-        "供應鏈",
-        "AI 轉型",
-        "智慧製造"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5847,7 +5847,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
@@ -5863,7 +5863,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
