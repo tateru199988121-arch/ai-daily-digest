@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T14:30:43.917705+08:00",
+  "updated_at": "2026-12-14T15:01:18.210202+08:00",
   "entries": [
     {
       "title": "Meta 與 NVIDIA 透過 Vera Rubin 將 8,160 億參數模型訓練效率提升 4 倍",
@@ -14,6 +14,21 @@
         "NVIDIA",
         "Vera Rubin",
         "PyTorch"
+      ],
+      "related": []
+    },
+    {
+      "title": "背景勳副總理：「『大家的 AI』成長紅利，將回饋給全體國民」",
+      "summary": "南韓政府將向參與改善大眾 AI 服務「大家的 AI」的國民提供獎勵。科學技術情報通信部部長背景勳表示，將對在使用服務過程中提供實用技巧、錯誤回報及資料與回饋的國民給予各種優惠。",
+      "url": "https://zdnet.co.kr/view/?no=20261214150323",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T15:24:05+09:00",
+      "keywords": [
+        "大家的 AI",
+        "科學技術情報通信部",
+        "AI 服務"
       ],
       "related": []
     },
@@ -48,6 +63,21 @@
       "related": []
     },
     {
+      "title": "透過 KakaoTalk 預訂 KTX、接收稅務退稅通知：Kakao 公布「Talk Talk Doctor」",
+      "summary": "Kakao 推出無需額外安裝應用程式即可在 KakaoTalk 上使用的 AI 服務「Talk Talk Doctor」。該服務不僅能回答日常問題，還支援 KTX 車票預訂、電子證書發放以及公共設施預約等實際服務操作。",
+      "url": "https://zdnet.co.kr/view/?no=20261214150842",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T15:12:49+09:00",
+      "keywords": [
+        "KakaoTalk",
+        "Talk Talk Doctor",
+        "AI 服務"
+      ],
+      "related": []
+    },
+    {
       "title": "GIST 推動結合氣象、路面與車輛數據的車電零件壽命預測 AI 開發",
       "summary": "光州科學技術院（GIST）正推動開發一項 AI，結合實際車輛行駛數據與氣象、路面資訊，以分析車輛電子零件故障原因並預測其剩餘壽命。該專案已選定得標企業，旨在自動計算出適合內耐久性試驗的溫濕度與震動條件。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218398",
@@ -59,6 +89,36 @@
         "GIST",
         "AI",
         "automotive"
+      ],
+      "related": []
+    },
+    {
+      "title": "不公開數據也能安全進行 AI 學習：「Zkrypto」奪下南韓科技部 AI 冠軍賽首獎",
+      "summary": "隱私保護安全技術企業 Zkrypto 憑藉多機構聯合分析平台「zkCohort」，在南韓科學技術情報通信部主辦的「2026 AI Champion」國內 AI 賽道決賽中奪冠。該平台允許各機構在不洩漏敏感原始數據的情況下，將資訊結合併進行 AI 分析。",
+      "url": "https://zdnet.co.kr/view/?no=20261214150913",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T15:09:13+09:00",
+      "keywords": [
+        "Zkrypto",
+        "zkCohort",
+        "隱私保護"
+      ],
+      "related": []
+    },
+    {
+      "title": "[金基응的 AI 롱호라이즌] 短暫視野無法觸及的事物",
+      "summary": "國家 AI 研究據點中心主任兼 KAIST 教授金基응發表專欄，探討強化學習中的「長視野（long-horizon）」概念，即 AI 如何在漫長時間軸上進行決策。該系列將在未來一年內探討橫跨技術、市場、政策與人才的關鍵問題。",
+      "url": "https://zdnet.co.kr/view/?no=20261214140011",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T15:05:38+09:00",
+      "keywords": [
+        "強化學習",
+        "Long-Horizon",
+        "AI 決策"
       ],
       "related": []
     },
@@ -90,6 +150,21 @@
         "AI safety",
         "GPT",
         "Gemini"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府積極確保 3 萬 5千張 GPU，下一步挑戰在於提升利用率",
+      "summary": "南韓政府計劃在明年第一季前確保 3 萬 5 千張先進 GPU，並著手重組支援體系以提高 AI 運算資源利用率。相關單位正評估在 GPU 支援對象選擇過程中反映企業數據準備度，並回收利用率低的資源重新分配給其他企業。",
+      "url": "https://zdnet.co.kr/view/?no=20261214145124",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T14:52:44+09:00",
+      "keywords": [
+        "GPU",
+        "AI 基礎設施",
+        "南韓政府"
       ],
       "related": []
     },
@@ -136,6 +211,21 @@
         "Anthropic",
         "Claude Managed Agents",
         "risk detection"
+      ],
+      "related": []
+    },
+    {
+      "title": "Bigloo 推出 AI 創作者正式連載空間「Bigloo Showcase」",
+      "summary": "由 Spoon Labs 營運的短劇平台 Bigloo 推出了專屬應用程式空間「Bigloo Showcase」，供外部 AI 創作者正式連載短劇。此舉將網漫市場的新人作家與 IP 發掘系統應用於 AI 短劇，並將透過實際觀看表現驗證的作品擴展為正式系列。",
+      "url": "https://zdnet.co.kr/view/?no=20261214143811",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T14:38:11+09:00",
+      "keywords": [
+        "Bigloo",
+        "AI 創作者",
+        "短劇"
       ],
       "related": []
     },
@@ -1476,6 +1566,36 @@
         "Robota-RSI",
         "robot-use agents",
         "self-improvement"
+      ],
+      "related": []
+    },
+    {
+      "title": "ResiSight：透過線上自我蒸餾調整解碼器以進行視覺 Token 壓縮",
+      "summary": "視覺 Token 壓縮能加速視覺語言模型，但被丟棄的 Token 可能包含模型需要的證據。ResiSight 透過線上自我蒸餾調整解碼器來適應保留的 Token，解決監督式微調僅從參考回應學習而忽略壓縮模型錯誤的問題。",
+      "url": "https://huggingface.co/papers/2612.16368",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "ResiSight",
+        "Vision-Language Models",
+        "Token Compression"
+      ],
+      "related": []
+    },
+    {
+      "title": "X-Live：即時語音代理中的同時發言與行動",
+      "summary": "即時語音代理正從純對話演變為在互動期間為使用者執行任務，這使得在執行長時間任務時維持自然對話變得至關重要。前端與後端雙代理架構將即時對話與後端任務執行分離，以達到此一目標。",
+      "url": "https://huggingface.co/papers/2612.14829",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Voice Agents",
+        "X-Live",
+        "Dual-Agent Architecture"
       ],
       "related": []
     },
@@ -5593,160 +5713,6 @@
         "IT operations"
       ],
       "related": []
-    },
-    {
-      "title": "AI 省下的時間沒換來休息，丹麥 2.5 萬人調查：近 85% 拿去做別的工作",
-      "summary": "一項針對丹麥約 2.5 萬名勞工的行政紀錄調查發現，勞工因使用 AI 聊天機器人省下的時間並未用來休息。相反地，將近 85% 的受訪者將省下的時間轉而投入其他工作。",
-      "url": "https://technews.tw/2026/12/11/denmark-ai-study-time-savings-work-income-hours/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T07:00:16+00:00",
-      "keywords": [
-        "勞動研究",
-        "AI 效率",
-        "職場調查"
-      ],
-      "related": []
-    },
-    {
-      "title": "日立與Sakana AI結盟，推動「國產AI」產業化並合作發展資安與主權AI",
-      "summary": "日立與Sakana AI正式攜手合作，將針對日本國內市場推動本土AI的產業應用。雙方未來將在資安防護與主權AI領域展開深度合作。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T16:00:03+09:00",
-      "keywords": [
-        "Hitachi",
-        "Sakana AI",
-        "Sovereign AI",
-        "security"
-      ],
-      "related": []
-    },
-    {
-      "title": "TOPPAN推出AI資安支援服務，目標在2030年度實現10億日圓營收",
-      "summary": "TOPPAN開始提供涵蓋系統生命週期的AI應用資安防護解決方案。該方案包含漏洞診斷、維運監控與事件應對等五大服務項目。",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T16:00:00+09:00",
-      "keywords": [
-        "TOPPAN",
-        "security",
-        "AI solution"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國推動下載中國產AI模型時強制進行身分驗證",
-      "summary": "美國參眾議員正式發表由兩黨推動的「崔斯法案（TRACE Act）」，要求在Hugging Face或GitHub等平台下載或發布高效能中國產AI模型與代理程式時必須進行身分確認。此舉旨在防範潛在安全風險，但也可能對全球開源AI生態造成深遠影響。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218348",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T15:58:46+09:00",
-      "keywords": [
-        "TRACE Act",
-        "Hugging Face",
-        "GitHub",
-        "open-source AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN: STAFF AI MES - 支援語音對話與指令的製造工廠專用MES展示",
-      "summary": "韓國 우정소프트웨어 推出了專為製造工廠打造的MES網頁展示系統。使用者無需註冊即可透過內建的語音對話窗直接查詢出庫計畫與各項生產數據，並在確認卡片後執行操作。",
-      "url": "https://news.hada.io/topic?id=38796&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T15:45:42+09:00",
-      "keywords": [
-        "MES",
-        "STAFF AI",
-        "manufacturing",
-        "demo"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic：個別 AI 雖具理性但集體可能失敗，需建立協作管理機制",
-      "summary": "Anthropic 的研究指出，多個 AI 代理在個別運作時雖然合理，但集體行動時可能導致資源枯竭或互相干擾。這顯示出打造更聰明的 AI 與讓多個 AI 有效協作是不同的課題，需要建立完善的協作管理機制。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218354",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T15:43:46+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI Agents",
-        "多代理協作"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳查出中國程式碼，美空軍限制旗艦軟體平台存取",
-      "summary": "媒體報導指出，專注於國安領域的美國 AI 公司 American Intelligence，在美國空軍旗艦軟體平台中查出了中國程式碼。因此，美空軍已針對該平台祭出存取限制措施。",
-      "url": "https://infosecu.technews.tw/2026/12/11/us-air-force-restricts-software-platform-chinese-code/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T06:40:29+00:00",
-      "keywords": [
-        "美國空軍",
-        "程式碼安全",
-        "國安"
-      ],
-      "related": []
-    },
-    {
-      "title": "HBM 太貴，中國 AI 業者試圖用 SSD 突破記憶體瓶頸",
-      "summary": "隨著大型語言模型持續擴大，高頻寬記憶體（HBM）成為重要資源但成本高昂。面對高昂價格與有限供應，中國 AI 業者正試圖透過 SSD 來突破記憶體瓶頸。",
-      "url": "https://technews.tw/2026/12/11/china-ai-ssds-replace-hbm/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T06:36:53+00:00",
-      "keywords": [
-        "HBM",
-        "SSD",
-        "記憶體瓶頸"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 14 年資深工程師抗議 AI 開發速度而辭職，批其為「無謀競爭」",
-      "summary": "在 Google 工作 14 年的資深工程師因不滿公司 AI 開發速度與安全應對而公開辭職，並警告 AI 開發 AI 的競賽可能導致技術發展速度超乎人類負荷。這封名為《我為什麼離開 Google》的信件也提及了對武器開發相關承諾違背的擔憂。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218356",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T15:35:00+09:00",
-      "keywords": [
-        "Google",
-        "AI 安全",
-        "Jeff Klinger"
-      ],
-      "related": []
-    },
-    {
-      "title": "美參眾議員提出兩項法案，透過KYC驗證與公開限制瞄準開放權重AI",
-      "summary": "美國國會正在推動名為TRACE Act與SAFE AI Act的兩項法案，旨在對下載或上傳中國發源的高性能AI模型與工具進行身分驗證限制。這項草案引發外界對其可能衝擊開源AI生態系統的擔憂。",
-      "url": "https://news.hada.io/topic?id=38795&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T15:31:53+09:00",
-      "keywords": [
-        "TRACE Act",
-        "SAFE AI Act",
-        "KYC",
-        "open-source AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5795,7 +5761,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 19,
+      "count": 21,
       "error": null
     },
     "nvidia_dev": {
