@@ -388,7 +388,7 @@ def build_seo_episode_title(
     cfg = get_lang_config(lang)
     short_date = issue_date[5:].replace("-", "/") if len(issue_date) >= 10 else issue_date
     brand = cfg.get("short_brand") or cfg["title_tpl"].format(date=issue_date)
-    cleaned_ai = re.sub(r"\s+", " ", (ai_title or "")).strip(" \t\r\n#*「」\\"'")
+    cleaned_ai = re.sub(r"\s+", " ", (ai_title or "")).strip(" \t\r\n#*「」\"'")
     # 跨日避重：AI 標題若與昨日頭條主題高度重疊，改用今日重點組標題
     if cleaned_ai and prev_topics and _is_follow_up(cleaned_ai, prev_topics):
         cleaned_ai = ""
