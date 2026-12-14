@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-15T02:01:13.649410+08:00",
+  "updated_at": "2026-12-15T02:31:39.638194+08:00",
   "entries": [
+    {
+      "title": "Apple 正在延遲推出 Siri Recap 與 Live Rewind 功能",
+      "summary": "Apple 宣佈延遲公開發布 Siri Recap 與 Live Rewind 兩項功能，以便持續完善並處理各界回饋。這兩項功能原本可將 Apple Watch 變成常時聆聽的裝置。此舉顯示 Apple 對產品品質與隱私回饋的重視。",
+      "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-14T13:16:12-05:00",
+      "keywords": [
+        "Apple",
+        "Siri",
+        "Apple Watch"
+      ],
+      "related": []
+    },
+    {
+      "title": "Apple 執行長 John Ternus 表示他每天多次使用 AI，不只限於 Siri",
+      "summary": "Apple 高層表示公司在 AI 上並非被動，而是避免為了科技而推出技術。面對先前 AI 功能推進較慢的批評，Apple 正持續調整步調。這反映出 Apple 對於 AI 應用的審慎策略。",
+      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-14T12:37:01-05:00",
+      "keywords": [
+        "Apple",
+        "John Ternus",
+        "Siri",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "Google 以 Gemini Agent 迎戰 Meta 的 Muse",
       "summary": "Google 推出的免費 Gemini Agent 採用連續對話執行緒，甚至會在使用者開口前主動協助。這項新功能象徵著傳統聊天機器人時代的結束。",
@@ -3577,6 +3608,21 @@
       "related": []
     },
     {
+      "title": "在 CodeRabbit 中，設計師利用 Codex 將點子化為軟體",
+      "summary": "設計師 Isabella Wang 利用 Codex 將其設計直接帶到生產環境，完成從首次 Pull Request 到受客戶喜愛的動畫。這展現了 AI 工具如何協助非純工程背景人員實現軟體開發。重要性在於提升跨領域協作與開發效率。",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "CodeRabbit",
+        "Codex",
+        "AI"
+      ],
+      "related": []
+    },
+    {
       "title": "Vibrics：評估、診斷與精煉影片生成管線",
       "summary": "影片生成管線的評估需要同時考量生成影片的品質，以及使用者需求在各個管線階段中如何被保留與實現。現有評估工具主要聚焦於最終輸出，往往忽略了細粒度的需求。",
       "url": "https://huggingface.co/papers/2612.12662",
@@ -3724,6 +3770,21 @@
         "ProbTraj",
         "probabilistic forecasting",
         "benchmarking"
+      ],
+      "related": []
+    },
+    {
+      "title": "Config2Weights：從架構配置生成 LLM 初始化參數",
+      "summary": "從頭訓練大型語言模型成本高昂，促使權重空間生成模型的研究興起以直接合成參數。現有的生成方法大多僅限於小型視覺模型，此研究嘗試拓展至 LLM 領域。這對降低模型訓練成本具有潛在影響。",
+      "url": "https://huggingface.co/papers/2612.18451",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Config2Weights",
+        "參數生成"
       ],
       "related": []
     },
@@ -6866,26 +6927,11 @@
         "OpenAI"
       ],
       "related": []
-    },
-    {
-      "title": "為什麼昏暗的軟體工廠是未來的前進方向",
-      "summary": "本文探討了軟體開發可以借鏡製造業的轉型經驗，從過去的後端修補思維轉向更高品質的生產方式。這對於未來提升 AI 與軟體工程的生產效率具有重要啟示。",
-      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-11T18:23:07+00:00",
-      "keywords": [
-        "軟體工程",
-        "製造業",
-        "AI 產業"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "deepmind": {
@@ -6917,7 +6963,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -6929,7 +6975,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 42,
+      "count": 43,
       "error": null
     },
     "nvidia_dev": {
