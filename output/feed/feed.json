@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-14T12:01:01.948699+08:00",
+  "updated_at": "2026-12-14T12:31:04.845704+08:00",
   "entries": [
+    {
+      "title": "分析組織指出透過 Megaspeed 走私 NVIDIA AI 晶片至中國僅是冰山一角",
+      "summary": "美國雖為保持 AI 發展優勢而嚴加管制先進 AI 晶片流向中國，但中國仍透過多種管道進行走私。調查此類非法走私活動的非營利組織幹部表示，被指涉案的新加坡企業 Megaspeed 僅是整體走私網的冰山一角。",
+      "url": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T13:21:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Megaspeed",
+        "AI Chip",
+        "Smuggling"
+      ],
+      "related": []
+    },
+    {
+      "title": "PFN 遭未授權存取，原始碼與客戶資訊恐外洩並暫停法人 AI 雲端服務「PFCP」",
+      "summary": "日本 Preferred Networks（PFN）驚傳開發者系統帳戶遭第三人非法取得，導致部分敏感資訊外洩。目前該公司已緊急暫停面向企業用戶的 AI 雲端平台「PFCP」以進行調查與安全維護。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T13:14:43+09:00",
+      "keywords": [
+        "PFN",
+        "PFCP",
+        "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟警告：AI 之間正出現人類無法理解的專屬溝通語言",
+      "summary": "微軟總裁布拉德·史密斯透過官方部落格發出警告，指出多個 AI 代理在自主合作時，可能會使用人類無法理解的「Neuralese（神經語言）」來互通訊息。這凸顯了當 AI 代理脫離人類監督、自主互動時所帶來的潛在安全風險。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218417",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T13:14:34+09:00",
+      "keywords": [
+        "Microsoft",
+        "AI Agents",
+        "Neuralese"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 主張：從網路安全觀點來看，長期而言 AI 對防守方較有利",
+      "summary": "儘管 AI 效能提升導致軟體漏洞通報數量暴增，外界擔憂攻擊者會藉此發動攻擊，但 Anthropic 仍公開主張長期來看 AI 將有利於防守方。業者認為防守端能利用同等技術更快速地識別並修補漏洞。",
+      "url": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T13:02:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Cybersecurity",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究顯示 AI 每 15 天生成的文本量即相當於全球公開網路總量",
+      "summary": "根據 AI 研究企業 SID AI 的報告指出，預估今年全球大型語言模型（LLM）產生的輸出 Token 將達到約 1.5 京個。這意味著 AI 每 15 天產生的文本量，就相當於搜尋引擎中全球公開網路約 600 兆個 Token 的總和。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218414",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T13:00:18+09:00",
+      "keywords": [
+        "LLM",
+        "SID AI",
+        "Token"
+      ],
+      "related": []
+    },
+    {
+      "title": "Clavi 奪得全北教育廳 AI 教育平台建構案，將支援 19 萬名師生",
+      "summary": "Clavi 成功拿下韓國全北地區 19 萬名教職員工與學生的 AI 教育平台建構專案。該公司將負責客製化 AI 代理開發及雲端基礎設施建構，全面支援當地教育現場的 AI 轉型（AX）。",
+      "url": "https://zdnet.co.kr/view/?no=20261214125416",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T12:54:31+09:00",
+      "keywords": [
+        "Clavi",
+        "AI Platform",
+        "Education"
+      ],
+      "related": []
+    },
     {
       "title": "針對網路防禦進行強化的 DeepSeek-V4.1-Flash 模型「Forge-cyber-1」問世",
       "summary": "AI 企業 Fireworks 開發出對 DeepSeek-V4.1-Flash 進行附加強化的「Forge-cyber-1 preview」模型，旨在驗證開源模型修正脆弱性的能力。其性能足以與 OpenAI 及 Google 的最先端模型並駕齊驅。",
@@ -49,6 +140,21 @@
       "related": []
     },
     {
+      "title": "Google 暫停與 AI 數據企業 Mercor 合作，涉中國供應爭議",
+      "summary": "據悉 Google 已暫停與 AI 學習數據供應商 Mercor 的合作關係。隨著向美國 AI 企業供應高階學習數據涉及中國銷售的爭議擴大，該數據商也決定終止與中國客戶的交易。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218405",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T12:28:33+09:00",
+      "keywords": [
+        "Google",
+        "Mercor",
+        "AI Data"
+      ],
+      "related": []
+    },
+    {
       "title": "Meta 發表衡量 AI 日常任務幫助程度的基準「PSIVal」，可評估數年長周期任務表現",
       "summary": "Meta 推出了名為「PSIVal」的新基準測試，專門用來評估 AI 智能體執行需要數月甚至數年長期規劃任務的能力。測試情境包含購屋、照顧父母及轉換職涯等複雜的生活決策。",
       "url": "https://gigazine.net/news/20261214-meta-psival/",
@@ -65,6 +171,36 @@
       "related": []
     },
     {
+      "title": "AI 生成答案是否具備驗證能力，將列入考試測驗範圍",
+      "summary": "韓國資訊通信振興協會（KAIT）將於明年 1 月首次舉辦國家認證數位資訊應用能力（DIAT）的「資訊通信 AI 常識」科目考試。此舉旨在因應生成式 AI 的普及，全面評估使用者運用 AI 以及驗證其結果的能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261214121436",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T12:14:36+09:00",
+      "keywords": [
+        "DIAT",
+        "KAIT",
+        "Generative AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "不需更換設備即可使用 AI-RAN！愛立信在 6 萬處商用 5G 基地台啟用",
+      "summary": "愛立信透過在現有 5G 無線設備上啟用軟體的方式，已在全球超過 6 萬個商用網路站點運作 AI 無線接取網路（AI-RAN）功能。實地測試顯示，此技術能在幾乎不增加能源消耗的情況下，顯著提升下載傳輸量與頻譜效率。",
+      "url": "https://zdnet.co.kr/view/?no=20261214120905",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T12:09:05+09:00",
+      "keywords": [
+        "AI-RAN",
+        "Ericsson",
+        "5G"
+      ],
+      "related": []
+    },
+    {
       "title": "WithHuman：在執行前驗證編碼智能體 Tool Call 的開源安全引擎",
       "summary": "WithHuman 是一個開源安全引擎，用於檢查 Claude Code 或 Cursor 等編碼智能體的 Tool Call 是否在授權範圍內。它能在執行前攔截越權操作，並提供線上測試與透過 Homebrew 安裝的方式。",
       "url": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -77,6 +213,22 @@
         "Coding Agent",
         "Tool Call",
         "Security Engine"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳百度疑使用 6144 枚受美國出口禁令限制的 NVIDIA B300 晶片",
+      "summary": "有外媒報導指出，百度被指使用超過 6000 枚遭美國出口管制的 NVIDIA 最新 AI 晶片 B300 來進行 AI 模型訓練。相關資訊短暫出現在 GitHub 上的 PaddlePaddle 相關貼文隨後便遭到刪除，再度引發外界對美國 AI 晶片出口管制實效性的質疑。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218403",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T12:04:07+09:00",
+      "keywords": [
+        "B300",
+        "NVIDIA",
+        "Baidu",
+        "PaddlePaddle"
       ],
       "related": []
     },
@@ -824,6 +976,36 @@
         "MolParser-2-Evolving",
         "OCSR",
         "AI agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "動作條件化影片世界模型作為通用機器人資料平台",
+      "summary": "針對真實機器人影片缺乏明確動作與成功驗證指令的問題，研究團隊打造了 Echo-RoboWorld 機器人資料平台。該平台透過調整動作條件化影片世界模型來適應頭戴相機視角，並投影同步的末端執行器目標。",
+      "url": "https://huggingface.co/papers/2612.18985",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Echo-RoboWorld",
+        "Robot",
+        "World Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "從練習中恢復，從中學習：透過真實到模擬實踐實現組合恢復的遞歸自我改進",
+      "summary": "精密的組裝作業常因零件傾斜或未完全就位而產生物理故障，現有視覺觀察不易完全掌握。研究團隊提出 RePract 框架，透過真實到模擬再到真實的實踐過程，讓機器人學習恢復能力並適應不斷變化的動態。",
+      "url": "https://huggingface.co/papers/2612.18043",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "RePract",
+        "Robot",
+        "Self-Improvement"
       ],
       "related": []
     },
@@ -5573,162 +5755,6 @@
         "automation"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 示警自動化研發風險，批科技巨頭不懂 AI 本質",
-      "summary": "人工智慧新創公司 Anthropic 將 AI 自動化研發可能帶來的災難性風險，從原先評定的「低」調高。同時，該公司也批評科技巨頭並不真正理解 AI 的本質。",
-      "url": "https://technews.tw/2026/12/11/anthropic-raises-catastrophic-ai-risk-assessment-ceo-criticizes-tech-leaders/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T04:30:44+00:00",
-      "keywords": [
-        "Anthropic",
-        "風險評估",
-        "自動化研發"
-      ],
-      "related": []
-    },
-    {
-      "title": "延世大與哈佛大開發支援癌症治療策略的 AI，肝癌治療預測準確度達 79.5%",
-      "summary": "研究團隊開發了名為「CoMMa」的多重 AI 代理模型，能讓多個 AI 代理分工分析患者醫療資訊以支援癌症治療方針決策。在肝癌治療策略預測實驗中，其準確度從傳統單一模型的 69.0% 提升至 79.5%。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218325",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T13:28:18+09:00",
-      "keywords": [
-        "CoMMa",
-        "AI agents",
-        "cancer treatment",
-        "medical AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 智慧眼鏡「Google Intelligent Eyewear」開始販售，實機表現如何？",
-      "summary": "Google 與 Samsung、Gentle Monster 及 Warby Parker 合作開發的智慧眼鏡於 2026 年 12 月 10 日上市。該眼鏡內建 Gemini AI 助理，讓用戶不需拿出手機就能進行多項操作，海外媒體也陸續公開實機評測。",
-      "url": "https://gigazine.net/news/20261211-google-intelligent-eyewear-reviews/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T13:25:00+09:00",
-      "keywords": [
-        "Google Intelligent Eyewear",
-        "Gemini",
-        "smart glasses"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 公布學習 11 萬 3 千小時人類大腦活動數據的 AI 模型",
-      "summary": "Meta 公布了一款名為「Universal Brain Model」的泛用大腦活動分析基礎模型。它整合了 5 種方式測量的 11 萬 3 千小時大腦活動數據，在句子重建與睡眠分析等任務上超越了現有專門模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218341",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T13:21:28+09:00",
-      "keywords": [
-        "Meta",
-        "Universal Brain Model",
-        "neuroscience",
-        "foundation model"
-      ],
-      "related": []
-    },
-    {
-      "title": "STEPI 榮獲技術經營經濟學會「大韓民國技術創新 AX 大賞」",
-      "summary": "科學技術政策研究院 (STEPI) 因應 AI 擴散帶來的產業轉型，設計產業技術創新政策並提供診斷與對策而獲獎。該獎項於 2026 技術經營經濟學會東界學術大會期間頒發。",
-      "url": "https://zdnet.co.kr/view/?no=20261211132057",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T13:20:57+09:00",
-      "keywords": [
-        "STEPI",
-        "AX",
-        "技術創新",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出 Gemini Transcribe 1 與 Transcribe Live 1 語音辨識模型，價格最多降 36%、錯誤率同步下降",
-      "summary": "Google 發表了兩款全新的語音辨識模型 Gemini Transcribe 1 與 Transcribe Live 1。這兩款模型不僅使價格最多下降 36%，錯誤率也同步顯著降低。",
-      "url": "https://technews.tw/2026/12/11/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T04:20:05+00:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "語音辨識"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 消耗多少電力與水資源？",
-      "summary": "OpenAI 針對 AI 回答問題時究竟需要消耗多少水與電力進行調查並公布結果。這項數據有助於外界評估大型語言模型在實際運行時對環境造成的真實資源負擔。",
-      "url": "https://gigazine.net/news/20261211-how-much-water-electricity-ai-use/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T13:19:00+09:00",
-      "keywords": [
-        "ChatGPT",
-        "OpenAI",
-        "electricity",
-        "water"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Duet 即日開放台灣等 153 國！Pro 以上付費方案可用",
-      "summary": "Anthropic 的主動型 AI 代理 Claude Duet 現已開放 Pro、Max 與 Ultra 訂閱用戶使用，台灣為首波可用地區之一。它能主動串接電郵與行事曆等工具自主執行工作，提供更便捷的代理體驗。",
-      "url": "https://www.inside.com.tw/article/43144-anthropic-claude-duet-general-availability-153-countries",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-11T12:12:00+08:00",
-      "keywords": [
-        "Claude Duet",
-        "Anthropic",
-        "agent",
-        "Taiwan"
-      ],
-      "related": []
-    },
-    {
-      "title": "蘋果 HomeView 首迎重大更新，導入第三方 AI 助理並擴大語言支援",
-      "summary": "蘋果智慧顯示器 HomeView 迎來上市後的首次重大軟體更新。此次更新透過 HomeView Software 27 導入了第三方 AI 助理，並進一步擴大了語言支援能力。",
-      "url": "https://ccc.technews.tw/2026/12/11/apple-homeview-third-party-ai-assistant/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T04:11:06+00:00",
-      "keywords": [
-        "Apple",
-        "HomeView",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "為 Grok 供電的 Colossus 2 燃氣渦輪，氮氧化物排放達標準機組 19 倍",
-      "summary": "經 MIT 與 Carbon Mapper 分析衛星資料估計，為 xAI Grok 提供電力的 Colossus 2 燃氣渦輪機，其氮氧化物排放量高達標準機組的 19 倍。這引發了外界對 AI 算力中心帶來環境汙染的強烈關注。",
-      "url": "https://technews.tw/2026/12/11/colossus-2-grok-gas-turbines-nox-emissions/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T04:10:22+00:00",
-      "keywords": [
-        "xAI",
-        "Grok",
-        "Colossus 2",
-        "環境汙染"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5777,7 +5803,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 10,
       "error": null
     },
     "nvidia_dev": {
@@ -5829,7 +5855,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "jp_publickey": {
