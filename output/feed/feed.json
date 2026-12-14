@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-14T20:01:04.824930+08:00",
+  "updated_at": "2026-12-14T20:30:51.901563+08:00",
   "entries": [
+    {
+      "title": "AI 禿鷹吞噬破產公司的殘餘資產並大肆搜刮員工數據",
+      "summary": "隨著 Google 準備收購 Spirit 的數據，FTC 被敦促阻止可疑的破產拍賣。這反映出企業破產時，AI 相關資料與員工數據成為被收購和掠奪的目標。",
+      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-14T12:00:59+00:00",
+      "keywords": [
+        "FTC",
+        "Google",
+        "Bankruptcy",
+        "Data"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過 BitTorrent 網路封存免費開源 AI 模型的專案「OpenFace」",
+      "summary": "許多 AI 開發企業會免費公開開源模型，但這些模型未來可能面臨被刪除的風險。「OpenFace」專案旨在利用 BitTorrent 網路來永久封存這些開放權重的 AI 模型。",
+      "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T21:00:00+09:00",
+      "keywords": [
+        "OpenFace",
+        "BitTorrent",
+        "Open-weight",
+        "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "爆紅的反川普 AI 垃圾內容帳號由反猶太商品店營運",
+      "summary": "一個極右翼服飾品牌營運著發布嘲諷 MAGA 信徒的 AI 影片帳號，這些內容同時被右翼與左翼分享。這顯示出 AI 產出的政治內容在社群平台上的複雜傳播現象。",
+      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "keywords": [
+        "AI Slop",
+        "Social Media",
+        "Politics"
+      ],
+      "related": []
+    },
     {
       "title": "你的 AI 員工也在掙扎嗎？試著對他說「我愛你」",
       "summary": "在工作場所中，AI 代理（AI agents）在獲得肯定語句的需求上，可能比人類員工還要依賴。這意味著適時的正面回饋有助於改善職場中 AI 工具的協作表現。",
@@ -3076,6 +3123,21 @@
         "LLM",
         "KV cache",
         "GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "Grog3D：從稀疏視角進行完整場景的 3D 基礎生成",
+      "summary": "這項研究探討如何從圖像重建完整的 3D 場景，同時恢復可見部分並推斷隱藏的幾何形狀。現有的前饋重建器會留下漏洞，而圖像轉 3D 生成器則主要針對單一物件。",
+      "url": "https://huggingface.co/papers/2612.16782",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Grog3D",
+        "3D Generation",
+        "Computer Vision"
       ],
       "related": []
     },
@@ -6672,36 +6734,6 @@
         "Mark Zuckerberg"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 執行長 Dario Amodei 意圖透過 TRACE 法案摧毀開源 LLM",
-      "summary": "Anthropic 執行長 Dario Amodei 透過支持 TRACE 法案的立場引發討論，該法案可能對開源大型語言模型帶來嚴重衝擊。這突顯了業界在開源監管與安全責任上的激烈爭辯。",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-11T12:28:05+00:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "open LLMs"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta AI 代理人 App「Muse」上市首日吸引 27 萬用戶",
-      "summary": "Meta 推出的 AI 代理人應用程式「Muse」在韓國上市首日即吸引 27 萬名日活躍用戶，同類型的「Pickle」應用程式則吸引了 98 萬用戶。這顯示出消費者對能直接處理預訂與通話等任務的 AI 代理人工具展現出高度興趣。",
-      "url": "https://zdnet.co.kr/view/?no=20261211212619",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T21:26:19+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6750,7 +6782,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 31,
+      "count": 32,
       "error": null
     },
     "nvidia_dev": {
@@ -6786,15 +6818,15 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
