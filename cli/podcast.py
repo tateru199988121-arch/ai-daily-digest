@@ -283,7 +283,11 @@ def target_char_range(item_count: int, lang: str = "zh-TW") -> tuple[int, int]:
 
 def _extract_short_topic_phrase(title: str, max_len: int = 18) -> str:
     cleaned = re.sub(r"[「」『』【】\[\]\(\)（）\"'`]+", "", (title or "").strip())
-    cleaned = re.split(r"[：:|｜—–\-，,。！？!?]", cleaned)[0].strip()
+    segments = [s.strip() for s in re.split(r"[：:|｜—–，,。！？!?]|\s-\s", cleaned) if s.strip()]
+    cleaned = segments[0] if segments else ""
+    # 「GitHub 熱門 AI 專案：n8n ...」這類泛稱前綴，改取冒號後的實質主題
+    if len(segments) > 1 and re.search(r"(專案|新聞|快訊|焦點|動態)$", cleaned):
+        cleaned = segments[1]
     if len(cleaned) <= max_len:
         return cleaned
     return cleaned[:max_len].rstrip()
