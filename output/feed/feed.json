@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T03:00:56.644519+08:00",
+  "updated_at": "2026-12-15T03:30:49.637268+08:00",
   "entries": [
+    {
+      "title": "OpenAI 宣稱 ChatGPT 透過 Skydive 控制電腦的速度比人類更快",
+      "summary": "OpenAI 正在為 ChatGPT 的 macOS 桌面應用程式推出重大升級，宣稱它現在可以控制電腦以極快的速度完成任務。此功能被稱為 Skydive，並使用 OpenAI 的 GPT-6.1 Terra 模型運作。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "category": "新模型",
+      "score": 10,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-14T14:00:00-05:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Skydive",
+        "GPT-6.1 Terra"
+      ],
+      "related": []
+    },
     {
       "title": "re:Invent 2026 回顧：透過 Amazon Bedrock、AgentCore 與 Strands 控制 AI 成本並管理代理艦隊",
       "summary": "在 re:Invent 2026 大會上，AI 代理成為核心議題，Amazon 推出了一系列新功能來協助企業控制 AI 成本並治理代理艦隊。這些工具讓開發者能夠更有效地管理 AI 代理在商業系統中的運作並選擇建構環境。",
@@ -58,6 +74,21 @@
       "keywords": [
         "AI clone",
         "economy"
+      ],
+      "related": []
+    },
+    {
+      "title": "見證 Skydive",
+      "summary": "Skydive 讓 ChatGPT 能夠即時看到並操作你的 Mac 電腦。使用者可以透過打字或語音給予指令，並在它工作時引導它。",
+      "url": "https://openai.com/index/meet-skydive",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:openai",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "keywords": [
+        "ChatGPT",
+        "Skydive",
+        "Mac"
       ],
       "related": []
     },
@@ -223,6 +254,20 @@
         "NVIDIA cuOpt",
         "Coding Agents",
         "MIP"
+      ],
+      "related": []
+    },
+    {
+      "title": "越戰老兵的 Agent Orange 與較高骨髓化生不良症候群相關",
+      "summary": "一項新研究指出，Agent Orange 與越戰退伍軍人的較高骨髓化生不良症候群有關。此發現凸顯了過去軍事化學物質對老兵健康長期的重大影響。",
+      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-14T16:45:03+00:00",
+      "keywords": [
+        "Agent Orange",
+        "Myelodysplastic Syndromes"
       ],
       "related": []
     },
@@ -3682,6 +3727,21 @@
       "related": []
     },
     {
+      "title": "語言模型在錯誤的 Lean 4 報告下的表現：初步決策與最終證明",
+      "summary": "本研究探討當 proof assistant 顯示錯誤結果時，語言模型如何應對。研究團隊使用 14 對基礎的 Lean 4 陳述與 7 種模型部署進行測試，觀察模型的反應。",
+      "url": "https://huggingface.co/papers/2612.02471",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Language Models",
+        "Lean 4",
+        "proof assistant"
+      ],
+      "related": []
+    },
+    {
       "title": "Vibrics：評估、診斷與精煉影片生成管線",
       "summary": "影片生成管線的評估需要同時考量生成影片的品質，以及使用者需求在各個管線階段中如何被保留與實現。現有評估工具主要聚焦於最終輸出，往往忽略了細粒度的需求。",
       "url": "https://huggingface.co/papers/2612.12662",
@@ -6941,26 +7001,11 @@
         "資安漏洞"
       ],
       "related": []
-    },
-    {
-      "title": "記下 2027 年 PyTorch 會議的日期",
-      "summary": "PyTorch Conference 將於 2027 年擴大在歐洲、中國、印度和北美舉辦全球社群聚會。此活動旨在加速開放智慧並探索最新技術。",
-      "url": "https://pytorch.org/blog/save-the-dates-for-pytorch-conferences-in-2027/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:pytorch",
-      "published_at": "2026-12-11T19:27:20+00:00",
-      "keywords": [
-        "PyTorch",
-        "Conference",
-        "AI community"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -6992,7 +7037,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "ithome_ai": {
@@ -7004,7 +7049,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 43,
+      "count": 44,
       "error": null
     },
     "nvidia_dev": {
@@ -7048,7 +7093,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 39,
       "error": null
     },
     "inside_tw": {
