@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-14T13:01:24.601917+08:00",
+  "updated_at": "2026-12-14T13:31:38.662648+08:00",
   "entries": [
+    {
+      "title": "柯達為防範AI網路攻擊，重啟百年歷史的「微縮膠片」生產",
+      "summary": "美國菲林製造商柯達面對AI時代的網路攻擊與數據偽造威脅，決定重啟微縮膠片的生產。這項原本因數位技術發展而沒落的傳統記錄技術，在AI時代重新成為保護長期重要數據的安全手段。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218425",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T14:28:13+09:00",
+      "keywords": [
+        "AI",
+        "Cyber Security",
+        "Microfilm"
+      ],
+      "related": []
+    },
+    {
+      "title": "埃森哲稱AI代理的權限越界為「全新經營風險」，企業該如何進行統制？",
+      "summary": "在多供應商環境下使用AI代理時，充分的治理機制已成為基本前提。埃森哲的AI事業負責人探討瞭如何防止權限越界、資訊外洩以及超出預算等新型經營風險。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T14:20:00+09:00",
+      "keywords": [
+        "AI Agent",
+        "Governance",
+        "Accenture"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta發表Brain Perception Decoder，透過AI掃描人腦還原影片、聲音與對白",
+      "summary": "Meta研究團隊發表了Brain Perception Decoder，利用志願者觀看影集時的fMRI腦部掃描數據，成功還原出長達30秒的影片、聲音與對白大意。不過該研究目前仍限於實驗室階段，尚未經過同儕審查且程式碼尚未公開。",
+      "url": "https://www.inside.com.tw/article/43153-meta-brain-perception-decoder-fmri-video-audio-dialogue-reconstruction-four-volunteers",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-14T13:04:00+08:00",
+      "keywords": [
+        "Meta",
+        "Brain Perception Decoder",
+        "fMRI"
+      ],
+      "related": []
+    },
+    {
+      "title": "「大家的AI」於15日正式推出，透過電話、KakaoTalk與電視使用國產AI",
+      "summary": "南韓科學技術情報通訊部與SK電訊、Kakao、KT合作推出「大家的AI」服務，讓國民能透過電話、簡訊、KakaoTalk與電視等熟悉管道使用本土AI。該服務不僅能回答問題，還能協助處理火車票預訂與證明書申領等日常生活業務。",
+      "url": "https://zdnet.co.kr/view/?no=20261214093006",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T14:00:03+09:00",
+      "keywords": [
+        "AI",
+        "SK Telecom",
+        "Kakao"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI在確認性能的同時修正CAD設計圖",
+      "summary": "FAI發表了專為結構設計打造的AI代理「Φ-DesignAgent」，能根據現有CAD數據與需求書自動進行設計變更與模擬。系統能反覆迭代以產出符合規範的多個設計方案，並輸出可編輯的CAD數據以及詳細的模擬報告。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T14:00:00+09:00",
+      "keywords": [
+        "AI Agent",
+        "CAD",
+        "Simulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓行政安全部選定64個機構進行公共數據品質認證，強化AI應用基礎",
+      "summary": "南韓政府為強化人工智慧應用基礎，持續推進公共數據品質管理。行政安全部舉辦了「2026年公共數據品質認證授獎儀式」，向64個展現優異數據管理水準的公共機構授證，以確保高品質量公開以利AI學習與服務開發。",
+      "url": "https://zdnet.co.kr/view/?no=20261214135908",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T13:59:32+09:00",
+      "keywords": [
+        "AI",
+        "Public Data",
+        "Data Quality"
+      ],
+      "related": []
+    },
     {
       "title": "資安院揭露 AI 漏洞挖掘成果：64次實測發現逾2千個嚴重及高風險漏洞",
       "summary": "臺灣資安院運用 AI 主動挖掘資安漏洞，完成 64 次實測並發現超過 2,100 個高風險漏洞，平均每個漏洞處理成本僅約 1 千元。數位發展部預計自明年 1 月起，全面推動政府與關鍵基礎設施的原始碼漏洞挖掘。",
@@ -14,6 +104,21 @@
         "AI",
         "漏洞挖掘",
         "數位發展部"
+      ],
+      "related": []
+    },
+    {
+      "title": "Instagram與Muse等傳出故障災情，用戶回報問題頻傳",
+      "summary": "美國Meta旗下的Instagram以及AI服務Muse等產品，在X平台上被大量用戶回報發生服務故障與異常。相關的不穩定狀況引起了社群使用者的廣泛關注。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T13:56:28+09:00",
+      "keywords": [
+        "Meta",
+        "Instagram",
+        "Muse"
       ],
       "related": []
     },
@@ -33,6 +138,21 @@
       "related": []
     },
     {
+      "title": "年輕觀眾對AI生成內容迅速失去興趣",
+      "summary": "美國阿爾法世代與Z世代在半年內的調查顯示，他們對電影與電視製作中使用AI的各項調查表現出日益增加的排斥感。對於AI參與劇本創作或音樂生成的內容，觀眾的觀看與聆聽意願均呈現顯著下降趨勢。",
+      "url": "https://news.hada.io/topic?id=38969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T13:34:44+09:00",
+      "keywords": [
+        "AI",
+        "Content",
+        "Z세대"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 發布論文稱其 AI 已證明「ABC猜想」、「沙努爾猜想」等數學難題",
       "summary": "OpenAI 發表論文指出，其內部 AI 模型已成功證明 ABC 猜想與擴展黎曼猜想等數學難題。此研究應用了 OpenAI 在 2026 年 11 月解決矩陣乘法複雜度難題時所使用的數學理論。",
       "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
@@ -45,6 +165,36 @@
         "ABC猜想",
         "擴展黎曼猜想",
         "數學證明"
+      ],
+      "related": []
+    },
+    {
+      "title": "半導體出口達630億美元，南韓出口額占比首度突破半數",
+      "summary": "南韓11月整體出口額中，半導體產業貢獻了630億美元，佔總出口額的51.8%，為歷史首次突破五成。隨著AI伺服器對企業級SSD的需求增加，帶動資通訊（ICT）出口與貿易順差創下歷史新高。",
+      "url": "https://zdnet.co.kr/view/?no=20261214110130",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T13:29:58+09:00",
+      "keywords": [
+        "AI",
+        "SSD",
+        "ICT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: ocr-rs –基於Rust打造的本地AI OCR，支援수식、圖表識別與MCP",
+      "summary": "開發者推出了一款基於Rust與GPUI開發的獨立桌面端OCR應用程式，無需複雜的Python環境或獨立推理伺服器即可運行。該工具支援PaddleOCR-VL 1.8並提供MCP支援，能將圖像與PDF轉換為Markdown、HTML等格式。",
+      "url": "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T13:28:12+09:00",
+      "keywords": [
+        "Rust",
+        "OCR",
+        "MCP"
       ],
       "related": []
     },
@@ -106,6 +256,21 @@
         "Anthropic",
         "Cybersecurity",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "慶祝創立20週年，庫콘擴大AI與穩定幣業務",
+      "summary": "韓國金融數據企業庫콘（Qcon）在慶祝成立20週年之際，宣佈將AI模型上下文協定（MCP）、全球支付與穩定幣列為三大核心成長動力，擴大業務領域。此舉標誌著該公司從傳統金融數據服務進一步進軍AI與數位資產市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261214130006",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T13:00:54+09:00",
+      "keywords": [
+        "AI",
+        "MCP",
+        "Stablecoin"
       ],
       "related": []
     },
@@ -1098,6 +1263,21 @@
         "Transformers",
         "Attention Maps",
         "Random Feature Approximation"
+      ],
+      "related": []
+    },
+    {
+      "title": "從我的機器人到你的機器人：將本地經驗轉化為可轉移的機器人技能",
+      "summary": "機器人開發者在實作與除錯時會累積寶貴經驗，但將其轉移到新設備或場景通常需要重新收集數據與訓練模型。本研究探討如何將這類經驗轉化為可轉移的機器人技能，以減少重新訓練的成本。",
+      "url": "https://huggingface.co/papers/2612.17072",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Robot",
+        "Machine Learning",
+        "Model Weights"
       ],
       "related": []
     },
@@ -5586,143 +5766,6 @@
         "regulation"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 鉅額支出惹憂，CEO：沒新模型也能應付",
-      "summary": "前沿 AI 實驗室 Anthropic 即將掛牌上市，其龐大的算力及基礎設施支出承諾備受市場關注。對此，Anthropic 執行長表示即便沒有推出新模型也能應付營運。",
-      "url": "https://finance.technews.tw/2026/12/11/anthropic-spending-concerns-ceo-cope-without-new-models/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T05:30:59+00:00",
-      "keywords": [
-        "Anthropic",
-        "IPO",
-        "算力支出"
-      ],
-      "related": []
-    },
-    {
-      "title": "12名 AI 員工正在運作：漢컴「Nomadian」美國上市在即",
-      "summary": "漢컴將推出由各職務 AI 代理組成的團隊平台，旨在協助 1 人創業家與小型企業減輕工作負擔並提高營運效率。該公司即將在美國推出全球 AI 勞動力平台「Nomadian」的測試版，並公開了相關示範影片。這款平台允許企業僱用 AI 員工來組成團隊並支援日常運作。",
-      "url": "https://zdnet.co.kr/view/?no=20261211142501",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T14:27:44+09:00",
-      "keywords": [
-        "Hancom",
-        "Nomadian",
-        "AI workforce"
-      ],
-      "related": []
-    },
-    {
-      "title": "谷歌在Chrome浏览器的Gemini中引入技能自动套用功能",
-      "summary": "Google在Chrome浏览器的Gemini中引入了根据情境自动套用已储存AI技能的功能。使用者在进行重复作业时，无须重复输入指令或手动选择技能，AI便会自动反映个人工作偏好。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218346",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T14:17:27+09:00",
-      "keywords": [
-        "Gemini",
-        "Chrome",
-        "Google",
-        "Skills"
-      ],
-      "related": []
-    },
-    {
-      "title": "Inhance 的「AgentOS」獲得 GS 認證 1 等級，加速進軍公共採購市場",
-      "summary": "Inhance 的 AI 代理作業系統「AgentOS V1」獲得南韓資通訊技術協會（TTA）的軟體品質（GS）認證 1 等級。GS 認證基於國際標準評估軟體的功能、效能與安全性。這項國家級品質認證有助於該公司加速進軍公共採購市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261211141524",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T14:15:24+09:00",
-      "keywords": [
-        "AgentOS",
-        "GS certification",
-        "public procurement"
-      ],
-      "related": []
-    },
-    {
-      "title": "Chrome内建Gemini新功能：透过对话建立技能、上传参考档案并自动套用",
-      "summary": "Google宣布更新Chrome内建Gemini的技能（Skills）功能，带来了技能建立、参考资料運用及自动套用机制。這让使用者能更方便地透过AI处理重复性任务。",
-      "url": "https://www.ithome.com.tw/news/181233",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T13:15:00+08:00",
-      "keywords": [
-        "Gemini in Chrome",
-        "Google",
-        "Skills"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓美半導體簽署 200 億韓元庫藏股信託合約",
-      "summary": "韓美半導體宣布已簽署規模達 200 億韓元的庫藏股取得信託合約，合約期限至明年 6 月。此舉旨在穩定股價並提升股東價值。受惠於 HBM 與先進 AI 封裝製造設施投資的擴大，該公司持續維持穩健的營收成長。",
-      "url": "https://zdnet.co.kr/view/?no=20261211132126",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T14:08:45+09:00",
-      "keywords": [
-        "Hanmi Semiconductor",
-        "buyback",
-        "HBM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic正式推出工作用AI代理人「Claude Duet」，支援全球153个国家",
-      "summary": "Anthropic正式推出不需等待指令、能主动寻找并处理工作的AI代理人「Claude Duet」。该服务结束研究预览并向包含韩国在内的153个国家开放，展开市场竞争。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218345",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T14:06:22+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Duet",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "AWS开源NeptuneMemory，让AI代理人跨工具共享长期记忆",
-      "summary": "AWS推出了开源长期记忆系统NeptuneMemory，能让Claude Code和Codex等AI开发工具共享专案决策与经验。这让代理人能够在跨工作阶段中检索并使用这些累积的长期记忆。",
-      "url": "https://www.ithome.com.tw/news/181226",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T13:05:00+08:00",
-      "keywords": [
-        "AWS",
-        "NeptuneMemory",
-        "AI agent",
-        "Claude Code"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic揭露AI已能自主完成部分研发工作，实测能力达自动化AI研发安全门槛",
-      "summary": "Anthropic发布AI研发风险更新报告，指出其内部模型Model 7的实际能力已达到自动化AI研发安全门槛。整体AI能力的进步速度估计已增至过往的2.17倍。",
-      "url": "https://www.ithome.com.tw/news/181232",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T13:03:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Model 7",
-        "AI safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5771,7 +5814,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "nvidia_dev": {
@@ -5819,7 +5862,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
