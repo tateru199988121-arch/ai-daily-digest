@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T15:01:18.210202+08:00",
+  "updated_at": "2026-12-14T15:12:41.398845+08:00",
   "entries": [
     {
       "title": "Meta 與 NVIDIA 透過 Vera Rubin 將 8,160 億參數模型訓練效率提升 4 倍",
@@ -5666,53 +5666,6 @@
         "automation"
       ],
       "related": []
-    },
-    {
-      "title": "Facebook 前設計師打造 AI 信件軟體 Sunflower，主打「更安靜的收件匣」",
-      "summary": "由 Facebook 早期設計師共同創辦的新創公司 Sunflower，推出了一款主打「更安靜收件匣」的 AI 信件管理軟體。該產品旨在透過人工智慧改善使用者的電子郵件體驗。",
-      "url": "https://technews.tw/2026/12/11/sunflower-launches-gmail-app-with-10-pro-plan-and-4-2m-raised/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T07:10:37+00:00",
-      "keywords": [
-        "Sunflower",
-        "AI 郵件",
-        "新創"
-      ],
-      "related": []
-    },
-    {
-      "title": "針對「AI破解密碼」傳聞的深度解析與現狀評估",
-      "summary": "近期一系列關於Anthropic的格子論文、PQC過渡建議與模型弱點聲明引發「AI破譯密碼」的恐慌。實際上，這涉及對結構化格子理論的理論性增進，但目前的標準參數在現有計算成本下對現行密碼學標準並無實質影響。",
-      "url": "https://news.hada.io/topic?id=38798&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T16:09:44+09:00",
-      "keywords": [
-        "Anthropic",
-        "PQC",
-        "cryptography",
-        "lattice"
-      ],
-      "related": []
-    },
-    {
-      "title": "Grafana推出開放權重AI模型，用於協助系統事故調查與評估代理人任務",
-      "summary": "Grafana發表了兩類專用AI模型，旨在協助IT人員追查系統故障原因，並分析AI代理人的對話與工具調用紀錄來評估任務完成度。其中有3款模型支援企業自行部署。",
-      "url": "https://www.ithome.com.tw/news/181238",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T15:06:00+08:00",
-      "keywords": [
-        "Grafana",
-        "open-weight models",
-        "AI agent",
-        "IT operations"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5805,7 +5758,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
