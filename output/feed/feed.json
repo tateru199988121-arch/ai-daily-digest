@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-14T11:31:20.402320+08:00",
+  "updated_at": "2026-12-14T12:01:01.948699+08:00",
   "entries": [
+    {
+      "title": "針對網路防禦進行強化的 DeepSeek-V4.1-Flash 模型「Forge-cyber-1」問世",
+      "summary": "AI 企業 Fireworks 開發出對 DeepSeek-V4.1-Flash 進行附加強化的「Forge-cyber-1 preview」模型，旨在驗證開源模型修正脆弱性的能力。其性能足以與 OpenAI 及 Google 的最先端模型並駕齊驅。",
+      "url": "https://gigazine.net/news/20261214-forge-cyber-1/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T12:40:00+09:00",
+      "keywords": [
+        "Forge-cyber-1",
+        "DeepSeek-V4.1-Flash",
+        "Fireworks",
+        "網路防禦"
+      ],
+      "related": []
+    },
+    {
+      "title": "可本地執行的音樂生成 AI「ACE Music v1 Flash」登場，幾秒內即可創作帶有日文人聲的歌曲",
+      "summary": "可於個人電腦本機執行的開源音樂生成 AI「ACE Music v1 Flash」正式公開，具備超越商用模型的性能。實測顯示它能在短時間內生成帶有日文人聲的歌曲，提供免費且高效的音樂創作新選擇。",
+      "url": "https://gigazine.net/news/20261214-ace-music-v1-flash/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T12:35:00+09:00",
+      "keywords": [
+        "ACE Music v1 Flash",
+        "音樂生成 AI",
+        "開源模型"
+      ],
+      "related": []
+    },
     {
       "title": "Google 發表用於電網效率化的 AI 模型「CANOS-PST」與「CANOS-Switch」",
       "summary": "Google DeepMind 推出了名為 CANOS-PST 和 CANOS-Switch 的 AI 模型，旨在解決電力網中電力分配與切換的高成本問題。這有助於大幅提升送配電網調度的運作效率。",
@@ -763,6 +794,36 @@
         "VistaSpec",
         "Multimodal Agents",
         "Speculative Decoding"
+      ],
+      "related": []
+    },
+    {
+      "title": "Lento 1.0：透過極簡完整介面解鎖即時通用機器人代理",
+      "summary": "基於大型視覺語言模型的機器人代理因遠端 API、繁瑣思考鏈與視覺歷史增長而難以即時控制。Lento 1.0 透過極簡完整介面解決此問題，解鎖即時通用機器人代理應用。這對提升機器人反應速度與泛化能力具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.18627",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Robot-use agents",
+        "VLM",
+        "Lento 1.0"
+      ],
+      "related": []
+    },
+    {
+      "title": "MolParser-2-Evolving：無需人工標註的自我演化 OCSR 系統",
+      "summary": "隨著科學文獻中 AI 代理增加，將分子圖形轉換為機器可讀格式的光學化學結構識別需求日益迫切。MolParser-2-Evolving 實現了無需人工標註的自我演化光學化學結構識別系統。這能大幅降低成本並提升科學文獻分析的準確度。",
+      "url": "https://huggingface.co/papers/2612.18167",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "MolParser-2-Evolving",
+        "OCSR",
+        "AI agents"
       ],
       "related": []
     },
@@ -5668,113 +5729,6 @@
         "環境汙染"
       ],
       "related": []
-    },
-    {
-      "title": "Google DeepMind 公開預測細胞信號傳遞的「AlphaFold Kinome」",
-      "summary": "Google DeepMind 公開了能預測細胞內部蛋白質間信號傳遞關係的 AI 模型「AlphaFold Kinome」。該技術基於 AlphaFold 3 開發，能進一步分析細胞運作原理，預期將應用於癌症等疾病病因釐清及新治療標靶的發掘。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218337",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T12:57:21+09:00",
-      "keywords": [
-        "Google DeepMind",
-        "AlphaFold Kinome",
-        "AlphaFold 3"
-      ],
-      "related": []
-    },
-    {
-      "title": "讓 AI 算力跟著電力走，日本 NTT DOCOMO BUSINESS 攜手 Emerald AI 探索供需平衡",
-      "summary": "日本 NTT DOCOMO BUSINESS 與 Emerald AI 合作，依據電力供需與再生能源狀況動態調整 AI 運算功率。這項合作旨在讓 AI 資料中心具備彈性用電能力，平衡算力急遽成長與有限電力供應的衝突。",
-      "url": "https://www.ithome.com.tw/news/181228",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T11:55:00+08:00",
-      "keywords": [
-        "NTT DOCOMO BUSINESS",
-        "Emerald AI",
-        "AI data center",
-        "energy"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發布語音轉文字 AI「Gemini Transcribe 1」與「Gemini Transcribe Live 1」，支援日文且抗噪能力強",
-      "summary": "Google 於 2026 年 12 月 10 日推出了語音轉文字 AI「Gemini Transcribe 1」與「Gemini Transcribe Live 1」。這是 Gemini Audio 系列中首個採用新命名規則的模型，被視為開啟語音模型新時代的關鍵。",
-      "url": "https://gigazine.net/news/20261211-google-gemini-transcribe/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T12:54:00+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Transcribe 1",
-        "Gemini Audio"
-      ],
-      "related": []
-    },
-    {
-      "title": "60 歲男問電腦問題打字混亂，ChatGPT 察覺異常急示警「快就醫」確診小中風",
-      "summary": "一名 60 歲男子透過 ChatGPT 尋求電腦技術支援時，因打字混亂被 AI 察覺語句異常並發出急診警示，送醫後確診為小中風。這則案例展示了 AI 在日常對話中意外發揮醫療預警的潛力。",
-      "url": "https://technews.tw/2026/12/11/chatgpt-detects-confused-speech-warns-60-year-old-man-possible-stroke/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T03:50:35+00:00",
-      "keywords": [
-        "ChatGPT",
-        "醫療預警",
-        "小中風"
-      ],
-      "related": []
-    },
-    {
-      "title": "亞馬遜預計從明年起陸續推出搭載「Alexa」的行動裝置",
-      "summary": "亞馬遜計畫自 2027 年起推出一系列搭載 AI 助理「Alexa」的行動裝置，將其應用範圍從智慧家庭擴展至日常生活。此舉旨在全力進軍個人化 AI 代理市場。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218335",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-11T12:46:01+09:00",
-      "keywords": [
-        "Amazon",
-        "Alexa",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發表專注於語音轉文字的「Gemini Transcribe 1」，YouTube 字幕精準度大幅提升",
-      "summary": "Google 推出了專門用於語音轉文字的 AI 模型「Gemini Transcribe 1」及即時通訊用的「Gemini Transcribe Live 1」。此模型實現了精準度提升與 API 費用調降，並自即日起導入 Gemini 應用程式、YouTube 自動字幕與 Chrome 等服務。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/11/2000003953/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T12:32:56+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Transcribe 1",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "Grafana 針對可觀測性公開開源權重模型",
-      "summary": "Grafana Labs 推出了用於儀表板編寫與故障調查的 O11y-1 Flash，以及評估 AI 代理任務執行狀況的 Gavel-1 模型。其中的 O11y-1 Flash 是透過 Qwen3.8-27B 微調而成，並採用 Apache 2.0 授權開源。",
-      "url": "https://news.hada.io/topic?id=38788&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T12:32:00+09:00",
-      "keywords": [
-        "Grafana Labs",
-        "O11y-1 Flash",
-        "open weights",
-        "Gavel-1"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5823,7 +5777,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
