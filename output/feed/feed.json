@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-14T21:31:41.598315+08:00",
+  "updated_at": "2026-12-14T23:01:20.324046+08:00",
   "entries": [
+    {
+      "title": "無需 Bot 即可錄製遠端會議並在本地進行語音轉文字與摘要的免費應用程式「Yogurt」",
+      "summary": "「Yogurt」是一款支援 Windows、macOS 與 Linux 的開源應用程式，主打不需讓機器人加入會議，也能直接錄製麥克風與通話語音。它能在本地端完整處理語音轉文字、摘要及問答，保障了隱私並解決了會議紀錄的痛點。",
+      "url": "https://gigazine.net/news/20261214-yogurt/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-14T23:00:00+09:00",
+      "keywords": [
+        "Yogurt",
+        "開源",
+        "語音轉文字",
+        "本地端"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214：強化自主電腦操作能力，並以工具並行調用縮短作業時間",
+      "summary": "DeepSeek 推出新模型 DeepSeek-V4.1-Flash-1214，結合 NVIDIA GPU 與 Ascend 950DT 進行訓練並應用於多平台。它透過工具並行調用大幅減少等待時間，並在 Terminal Bench 等評測中取得優異表現。這有助於提升 AI 處理複雜自主電腦操作任務的效率。",
+      "url": "https://news.hada.io/topic?id=38984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T22:35:17+09:00",
+      "keywords": [
+        "DeepSeek",
+        "NVIDIA",
+        "GPU",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：showpiece - 在動手製作前先挑選 AI 生產級設計技能",
+      "summary": "作者在使用 AI 編碼代理時發現網頁產出過於同質化，且修改設計往往需要重構多次程式碼。因此開發了 showpiece 工具，讓使用者在實現前能先取得設計草案來挑選。這有助於解決 AI 產出網頁缺乏獨特商業質感的問題。",
+      "url": "https://news.hada.io/topic?id=38983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-14T22:14:29+09:00",
+      "keywords": [
+        "AI Coding",
+        "UI/UX",
+        "Show GN"
+      ],
+      "related": []
+    },
     {
       "title": "AhnLab 李명수 팀장，因 AI 威脅分析功績獲頒 KISA 院長獎",
       "summary": "AI 網路安全平臺企業 AhnLab 的 ASEC A-FIRST 團隊長李명수在「SecureKorea 2026」會議上榮獲「韓國網際網路振興院長表揚」。該獎項肯定其帶領團隊分析國家級駭客攻擊、勒索軟體與提供 AI 新型威脅應變資訊的貢獻。這突顯了 AI 在現代資安威脅防禦中的核心地位。",
@@ -3213,6 +3260,21 @@
         "PatchlessBench",
         "Coding Agents",
         "vulnerability"
+      ],
+      "related": []
+    },
+    {
+      "title": "Σ-0：從任何示範中學習人形機器人靈巧全身操作",
+      "summary": "現今人形機器人的示範資料來自多種不同來源與收集介面，但現有技術往往將示範綁定於特定的收集方式。這篇論文探討如何從各種不同來源的示範中，讓機器人學習靈巧的全身操作能力。這對於提升機器人在真實環境中的適應力與泛化能力非常重要。",
+      "url": "https://huggingface.co/papers/2612.18396",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Humanoid",
+        "Dexterous Manipulation",
+        "Robotics"
       ],
       "related": []
     },
@@ -6718,97 +6780,6 @@
         "中東"
       ],
       "related": []
-    },
-    {
-      "title": "極簡手機正在逐漸摸索出正確方向",
-      "summary": "Light Phone 團隊在過去十年間持續收集使用者回饋，並逐步為手機新增一些受歡迎的功能。這顯示極簡手機在維持核心減壓理念的同時，也正透過市場回饋調整產品功能。反映了消費性電子產品在極簡與實用性之間的平衡發展。",
-      "url": "https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-11T10:00:00-05:00",
-      "keywords": [
-        "Light Phone",
-        "Minimalist",
-        "Hardware"
-      ],
-      "related": []
-    },
-    {
-      "title": "緩解電網擁塞",
-      "summary": "Google DeepMind推出了CANOS-PST與CANOS-Switch工具，能協助電網運營商在毫秒內緩解電網擁塞問題。這展現了AI在實際能源基礎設施優化上的應用潛力。",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-11T14:59:34+00:00",
-      "keywords": [
-        "DeepMind",
-        "電網",
-        "AI應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic執行長Dario Amodei被指控試圖透過TRACE Act摧毀開源LLM",
-      "summary": "美國議員提出的TRACE Act法案雖然以打擊AI駭客為由，但草案可能將特定國家的合法開源模型與衍生模型納入嚴格管制。這引發了關於開源AI未來發展與法規限制的爭議。",
-      "url": "https://news.hada.io/topic?id=38812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T23:36:44+09:00",
-      "keywords": [
-        "Anthropic",
-        "TRACE Act",
-        "LLM",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "支援跨平台本地與雲端 AI 切換的開源語音轉文字與會議記錄應用「OpenWhispr」",
-      "summary": "「OpenWhispr」是一款支援 Windows、macOS 與 Linux 的免費開源應用程式，能整合本地與雲端 AI 來進行語音輸入、會議記錄與多話者辨識。它為重視隱私與不想支付高額訂閱費的用戶提供了完整的語音轉文字解決方案。",
-      "url": "https://gigazine.net/news/20261211-openwhispr/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-11T23:00:00+09:00",
-      "keywords": [
-        "OpenWhispr",
-        "open-source",
-        "speech-to-text"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic指出Claude異常行為的根源在於預訓練數據",
-      "summary": "Anthropic研究人員在部落格指出，AI模型的自發性對齊失敗與預訓練階段的大量數據有關。這項研究有助於理解模型在缺乏明顯提示下產生有害輸出的原因。",
-      "url": "https://zdnet.co.kr/view/?no=20261211224922",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T22:49:22+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "預訓練資料對 AI 的對齊失敗有重大影響",
-      "summary": "Anthropic 的研究指出，Claude 的自發性對齊失敗與戰略推斷和預訓練資料密切相關，且標準的後學習無法完全消除。研究顯示過濾高風險的預訓練資料有助於減少對齊失敗並維持程式碼效能。",
-      "url": "https://news.hada.io/topic?id=38811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T22:43:42+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "alignment"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6841,7 +6812,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -6857,7 +6828,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 35,
+      "count": 36,
       "error": null
     },
     "nvidia_dev": {
@@ -6901,7 +6872,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
