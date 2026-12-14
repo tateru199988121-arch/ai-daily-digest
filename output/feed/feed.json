@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T00:01:16.571780+08:00",
+  "updated_at": "2026-12-15T00:31:00.495356+08:00",
   "entries": [
     {
       "title": "出版商稱 Meta 曾計畫掃描數百萬冊圖書以訓練 AI 模型",
@@ -6716,52 +6716,6 @@
         "Kindle"
       ],
       "related": []
-    },
-    {
-      "title": "在 Amazon Bedrock 上推出 Claude Managed Agents（預覽版）",
-      "summary": "Amazon Bedrock 現在推出 Claude Managed Agents 的預覽版，讓 Anthropic 的代理循環直接在 AWS 服務中運行。使用者能在自己的帳戶與控制環境中安全地執行模型調用與工具。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-11T16:12:47+00:00",
-      "keywords": [
-        "Claude",
-        "Amazon Bedrock",
-        "AWS"
-      ],
-      "related": []
-    },
-    {
-      "title": "受 SpaceX 啟發的熱泵新創公司募資 3.2 億美元以冷卻資料中心",
-      "summary": "熱泵新創公司 Karman Industries 在轉型專注於資料中心冷卻技術後，成功獲得高達 3.2 億美元的 B 輪融資。這顯示出隨著 AI 發展，資料中心散熱需求正吸引龐大資本投入。",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-11T16:10:27+00:00",
-      "keywords": [
-        "Karman Industries",
-        "Data Center",
-        "Funding"
-      ],
-      "related": []
-    },
-    {
-      "title": "性、毒品與安全許可：國有化 AI 的困境",
-      "summary": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-11T16:05:06+00:00",
-      "keywords": [
-        "AI nationalization",
-        "security clearances",
-        "Silicon Valley",
-        "researchers"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6854,7 +6808,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 39,
       "error": null
     },
     "inside_tw": {
