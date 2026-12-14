@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T08:03:42.694987+08:00",
+  "updated_at": "2026-12-14T08:30:33.973220+08:00",
   "entries": [
+    {
+      "title": "OpenAI 產品負責人建議「GPT-6.3 Astra」使用 low 或 medium 設定",
+      "summary": "OpenAI 產品負責人 Tibo 在 X 上建議使用者將「GPT-6.3 Astra」設定為 low 或 medium 模式來使用。這項建議同時搭配了第三者機構的性能評估結果供外界參考。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T09:21:51+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "Tibo",
+        "LLM"
+      ],
+      "related": []
+    },
     {
       "title": "新書推薦：《使用 FastAPI 打造生成式 AI 服務》",
       "summary": "作者 Ali Parande 推出新書，逐步指導開發者如何將生成式 AI 模型構建為實際運營環境中高品質的服務。這本書幫助開發者在兼顧安全、效能與成本的情況下，掌握打造可擴展 AI 應用所需的實務能力。這對於想要將 LLM 聊天機器人推進到可承受高流量的生產環境的開發者來說非常重要。",
@@ -14,6 +30,22 @@
         "生成式 AI",
         "LLM",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "shot-scraper 新增 video 功能，協助 AI agent 製作操作影片",
+      "summary": "Simon Willison 為 shot-scraper 工具新增了 video 指令，讓 AI agent 能夠透過自動化錄製網頁操作來展示工作成果。這項功能有助於提升 agent 的互動視覺化能力，讓使用者更容易檢視其執行過程。",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-13T23:45:15+00:00",
+      "keywords": [
+        "shot-scraper",
+        "agent",
+        "Datasette",
+        "video"
       ],
       "related": []
     },
@@ -5702,98 +5734,6 @@
         "Penetration Testing"
       ],
       "related": []
-    },
-    {
-      "title": "從光線、動作到字幕，揭開 AI 影片的破綻",
-      "summary": "AI 生成影片在社群平台上日益普及，但也逐漸被用於製作假新聞與假畫面。本文探討如何從光線、動作與字幕等細節，辨識出 AI 生成影片的破綻。",
-      "url": "https://technews.tw/2026/12/11/10-ways-to-spot-ai-generated-viral-videos-in-your-feed/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T00:30:30+00:00",
-      "keywords": [
-        "AI 影片",
-        "假新聞",
-        "深度偽造"
-      ],
-      "related": []
-    },
-    {
-      "title": "CLI-Anything：協助 AI 代理操作現有應用程式的命令列工具生成器",
-      "summary": "「CLI-Anything」能藉由應用程式的原始碼或 API 文件，讓編碼代理自動產生可供其他代理重複呼叫的命令列工具。這項工具使 AI 能實際調用 Blender 或 LibreOffice 等原生軟體的後端與圖形功能來執行任務。",
-      "url": "https://news.hada.io/topic?id=38774&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-11T09:30:02+09:00",
-      "keywords": [
-        "CLI-Anything",
-        "AI 代理",
-        "命令列工具",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國 AI 安全研究所發布 3 項前端 AI 安全標準草案，搶佔國際 AI 規範主導權",
-      "summary": "英國 AI 安全研究所（AISI）公開了 3 項針對前端 AI 系統的安全標準草案，旨在與國際社會探討如何防止 AI 超出人類控制。在美中競爭 AI 技術主導權的背景下，英國正試圖憑藉其在安全評估領域的實力來主導國際 AI 規範的制定。",
-      "url": "https://zdnet.co.kr/view/?no=20261211082735",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T09:28:26+09:00",
-      "keywords": [
-        "英國",
-        "AISI",
-        "AI 安全",
-        "國際標準"
-      ],
-      "related": []
-    },
-    {
-      "title": "彭博：美晶片管制新規上路，輝達 B300 伺服器中國黑市飆漲三成",
-      "summary": "美國政府為阻止中國企業獲取輝達先進 AI 硬體而推出新管制措施，導致輝達 B300 伺服器在中國黑市價格暴漲三成。這反映出地緣政治對高階 AI 晶片供應鏈的強烈衝擊。",
-      "url": "https://technews.tw/2026/12/11/nvidia-chip-prices-jump-30-percent-in-china-black-market-after-us-curbs/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T00:25:59+00:00",
-      "keywords": [
-        "NVIDIA",
-        "B300",
-        "晶片管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "時代雜誌 2026 風雲人物，Anthropic 執行長阿莫迪獲選",
-      "summary": "美國《時代雜誌》公布 2026 年年度風雲人物，由 AI 公司 Anthropic 執行長達里歐·阿莫迪獲選。此榮譽凸顯了 AI 產業在近年對全球社會與科技發展的巨大影響力。",
-      "url": "https://technews.tw/2026/12/11/times-new-cover-dario-amodei/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T00:20:50+00:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "TIME"
-      ],
-      "related": []
-    },
-    {
-      "title": "動嘴就能跟 AI 對話，美新創 Tacit 開發「讀唇」無線耳機預計 2027 年底開賣",
-      "summary": "美國新創 Tacit 正在開發一款能讀唇的無線耳機，使用者只需做出說話嘴型、無需發出聲音，即可與電腦對話。這項技術為未來的人機互動提供全新的無聲操作方式。",
-      "url": "https://technews.tw/2026/12/11/tacit-lip-reading-ai-earphones/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-11T00:10:15+00:00",
-      "keywords": [
-        "Tacit",
-        "讀唇耳機",
-        "人機互動"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5870,7 +5810,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "mit_tr_ai": {
@@ -5894,7 +5834,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "jp_publickey": {
