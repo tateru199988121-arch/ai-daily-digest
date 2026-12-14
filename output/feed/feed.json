@@ -1,6 +1,49 @@
 {
-  "updated_at": "2026-12-14T23:01:20.324046+08:00",
+  "updated_at": "2026-12-14T23:31:15.403120+08:00",
   "entries": [
+    {
+      "title": "出版商稱 Meta 曾計畫掃描數百萬冊圖書以訓練 AI 模型",
+      "summary": "根據 Politico 報導，內部文件顯示 Meta 曾計畫購買數百萬本實體書並透過工業掃描器來訓練 AI 模型，藉此避開版權與書籍盜版爭議。這突顯了大型科技公司在獲取高品質 AI 訓練資料時面臨的法律與道德爭議。",
+      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-14T10:27:04-05:00",
+      "keywords": [
+        "Meta",
+        "AI training",
+        "copyright"
+      ],
+      "related": []
+    },
+    {
+      "title": "Stack Overflow 執行長堅稱該平台沒有在消亡",
+      "summary": "Stack Overflow 執行長 Prashanth Chandrasekar 在專訪中談到 AI 時代與 agent 對平台的衝擊，並堅決否認該平台正在走向衰亡。這凸顯了傳統開發者社群在生成式 AI 崛起下面臨轉型與生存的挑戰。",
+      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-14T10:00:00-05:00",
+      "keywords": [
+        "Stack Overflow",
+        "agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：你如何應對 AI 焦慮？",
+      "summary": "這是一則 Hacker News 的討論串，探討開發者與大眾如何面對人工智慧快速發展所帶來的焦慮感。反映了當前社會在 AI 浪潮下普遍存在的心理壓力和調適需求。",
+      "url": "https://news.ycombinator.com/item?id=50890747",
+      "category": "產業",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-14T14:50:12+00:00",
+      "keywords": [
+        "Ask HN",
+        "AI anxiety"
+      ],
+      "related": []
+    },
     {
       "title": "無需 Bot 即可錄製遠端會議並在本地進行語音轉文字與摘要的免費應用程式「Yogurt」",
       "summary": "「Yogurt」是一款支援 Windows、macOS 與 Linux 的開源應用程式，主打不需讓機器人加入會議，也能直接錄製麥克風與通話語音。它能在本地端完整處理語音轉文字、摘要及問答，保障了隱私並解決了會議紀錄的痛點。",
@@ -3275,6 +3318,20 @@
         "Humanoid",
         "Dexterous Manipulation",
         "Robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "不在你認為的地方：機器人策略中哪些步驟才重要",
+      "summary": "本研究挑戰了機器人學習中「接觸事件（如抓取與釋放）最重要」的傳統假設，並對視覺語言動作模型進行測試。這有助於釐清機器人控制策略中真正關鍵的執行階段，對提升機器人學習效率至關重要。",
+      "url": "https://huggingface.co/papers/2612.03212",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "robot learning",
+        "vision-language-action models"
       ],
       "related": []
     },
@@ -6765,21 +6822,6 @@
         "LLM"
       ],
       "related": []
-    },
-    {
-      "title": "Insight Partners 在 ADGM 開設辦事處，擴大中東全球版圖",
-      "summary": "AI 與軟體領域的主要投資公司 Insight Partners 宣布在阿拉伯聯合大公國阿布達比的國際金融中心 ADGM 開設新辦事處。此舉旨在更緊密地與當地投資者、合作夥伴以及向中東擴展業務的投資企業進行合作。",
-      "url": "https://zdnet.co.kr/view/?no=20261212001004",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T00:10:04+09:00",
-      "keywords": [
-        "Insight Partners",
-        "ADGM",
-        "中東"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6816,7 +6858,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 0,
+      "count": 2,
       "error": null
     },
     "ithome_ai": {
@@ -6824,11 +6866,11 @@
       "error": null
     },
     "hn": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "hf_papers": {
-      "count": 36,
+      "count": 37,
       "error": null
     },
     "nvidia_dev": {
@@ -6884,7 +6926,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "jp_gigazine": {
