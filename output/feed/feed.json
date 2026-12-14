@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-14T16:31:00.654130+08:00",
+  "updated_at": "2026-12-14T17:00:58.156053+08:00",
   "entries": [
+    {
+      "title": "Dario Amodei：「目前還沒有危險到不能發布的 AI 模型」",
+      "summary": "Anthropic CEO Dario Amodei 表示，至今開發的 AI 模型中，還沒有哪一個模型是因為太危險或無法預測而決定不予發布。同時他也批評 Nvidia 與 Meta 等主要科技企業經營者並未充分理解 AI 的不可預測性與風險。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218442",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T17:50:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "Nvidia",
+        "Meta"
+      ],
+      "related": []
+    },
+    {
+      "title": "Waymo 分析 3.55 億公里行駛數據：人身傷害保險理賠率比人類低 95%",
+      "summary": "根據全球再 reinsurance 公司瑞士再保險分析 3.55 億公里的實際道路行駛數據，Waymo 無人自駕車的人身傷害相關保險理賠率比人類駕駛低 95% 以上。隨著商業運營規模擴大，自駕車與人類駕駛的安全差距也進一步擴大。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218436",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-14T17:44:27+09:00",
+      "keywords": [
+        "Waymo",
+        "Swiss Re",
+        "Autonomous Driving"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini 的「Gem」即將廢止：你需要知道的遷移策略與將業務部門培養為「社內 FDE」的方法",
+      "summary": "AIworker 開始提供免費資料，解答如何讓現業部門員工運用 AI 建立自部署機制，以及如何應對從「Gem」過渡到「スキル（技能）」的準備工作。這有助於企業推動內部 AI 應用的轉型與人才培訓。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/14/news031.html",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-14T17:30:00+09:00",
+      "keywords": [
+        "Gemini",
+        "Gem",
+        "AIworker"
+      ],
+      "related": []
+    },
     {
       "title": "LG CNS調查資安事件，確認員工與合作夥伴個資外洩可能",
       "summary": "LG CNS在調查近期的資安入侵事件時，發現外部非授權系統存取紀錄，並確認部分前現任員工與合作夥伴個資有外洩可能。目前公司正積極分析訪問紀錄與安全日誌以釐清影響範圍。",
@@ -1764,6 +1810,21 @@
       "related": []
     },
     {
+      "title": "RSI-Compass：用於評估自主研究、自我改進與遞歸自我改進的可擴展框架",
+      "summary": "人工智慧系統是否能從自身的研究經驗中學習以成為更強大的研究員，是該領域的關鍵開放問題之一。隨著前沿 agents 開始執行長視野的機器學習任務，評估框架的重要性日益顯著。",
+      "url": "https://huggingface.co/papers/2612.18769",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "RSI-Compass",
+        "Autonomous Research",
+        "Self-Improvement"
+      ],
+      "related": []
+    },
+    {
       "title": "Forescout預測2027年AI自主防禦恐釀重大營運中斷，網路戰將轉向干擾日常生活",
       "summary": "Forescout預測2027年最嚴重的資安中斷事件可能來自企業自行部署的AI防禦系統錯誤決策。同時，網路戰重心可能轉向干擾民眾日常生活，將攻擊目標擴及空調與資料中心冷卻設備等環境控制系統。",
       "url": "https://www.ithome.com.tw/news/181204",
@@ -2016,6 +2077,21 @@
         "SwingState",
         "AI forecasting",
         "benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用空間證據思考：用於影片空間理解的 3D 基礎證據學習",
+      "summary": "影片空間推理需要模型整合跨幀的視覺資訊來理解空間關係。僅以最終答案監督訓練的模型容易利用訓練分佈中的偏見，而未能學會識別支援結論的視覺證據。",
+      "url": "https://huggingface.co/papers/2612.17323",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "Video spatial reasoning",
+        "3D-Grounded Evidence",
+        "HF Papers"
       ],
       "related": []
     },
@@ -5796,96 +5872,6 @@
         "AI 워크스테이션"
       ],
       "related": []
-    },
-    {
-      "title": "Gemini AI 代理全球推出，包含日本，企業工作方式將如何改變？",
-      "summary": "もう「AI＝新入社員」の企業も――GeminiのAIエージェント、日本含め提供開始　仕事のやり方はどう変わる？",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/11/news039.html",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-11T18:00:00+09:00",
-      "keywords": [
-        "Gemini",
-        "AI agent",
-        "Google Cloud"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenFace：開源 AI 模型的永久檔案庫",
-      "summary": "推出了 OpenFace 作為開源 AI 模型的永久檔案庫。這對於推動開源社群的模型保存與透明度具有重要意義。",
-      "url": "https://openface.co/",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-11T08:57:01+00:00",
-      "keywords": [
-        "OpenFace",
-        "open-source",
-        "AI models"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 執行長山姆・奧特曼的護照影像遭到外洩",
-      "summary": "由於多國出入境與簽證系統的認證漏洞，導致外部人員可直接查看數百萬旅客的資料。這起資安事件波及多國政要與企業領袖，其中包括 OpenAI 執行長山姆・奧特曼的護照資訊。",
-      "url": "https://zdnet.co.kr/view/?no=20261211174416",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T17:56:44+09:00",
-      "keywords": [
-        "OpenAI",
-        "Sam Altman",
-        "보안"
-      ],
-      "related": []
-    },
-    {
-      "title": "Synapsoft 為財報分析 AI 新增財務數值驗證功能",
-      "summary": "Synapsoft 在其企業財報分析服務「DartPoint AI」中加入了驗證及修正財務數據的功能。此舉能有效處理後續報告中會計期間數值改變的問題，經專家審查後自動反映。",
-      "url": "https://zdnet.co.kr/view/?no=20261211173834",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T17:38:48+09:00",
-      "keywords": [
-        "사이냅소프트",
-        "DartPoint AI",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub Desktop 4.0 讓 Copilot 自動拆分及建立 Git 提交",
-      "summary": "GitHub Desktop 4.0 讓開發者可以交由 Copilot，將程式碼變更依修改目的自動拆分為多筆提交。此外，它還支援個人與工作帳號分別設定提交身分，避免混用電子郵件地址。",
-      "url": "https://www.ithome.com.tw/news/181242",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T16:36:00+08:00",
-      "keywords": [
-        "GitHub Desktop",
-        "Copilot",
-        "Git"
-      ],
-      "related": []
-    },
-    {
-      "title": "申鉉松：代幣化與 AI 時代下，中央銀行的信任依舊是「常數」",
-      "summary": "韓國銀行總裁申鉉松指出，AI 與半導體雖能強勁帶動經濟成長，但必須搭配企業與國家層級的治理創新。在金融系統轉變的浪潮中，中央銀行將扮演守護信任的常數角色。",
-      "url": "https://zdnet.co.kr/view/?no=20261211152605",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-11T17:32:25+09:00",
-      "keywords": [
-        "한국은행",
-        "AI",
-        "토큰화"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5934,7 +5920,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 24,
+      "count": 26,
       "error": null
     },
     "nvidia_dev": {
