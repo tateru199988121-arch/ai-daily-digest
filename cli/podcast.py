@@ -189,6 +189,7 @@ def select_podcast_entries(
         rel = entry.get("related")
         return len(rel) if isinstance(rel, list) else 0
 
+    prev_topics = issue.get("_prev_topics") if isinstance(issue.get("_prev_topics"), dict) else None
     def _effective_score(entry: dict[str, Any]) -> int:
         base = _score(entry)
         rel_count = _rel_count(entry)
@@ -198,7 +199,12 @@ def select_podcast_entries(
             bonus += 1
         if src in local_sources and base >= 6:
             bonus = max(bonus, 1)
-        return min(10, base + bonus)
+        score = min(10, base + bonus)
+        # 跨日去重：昨日頭條事件的後續報導降權，避免連續兩天同一頭條
+        if _is_follow_up(str(entry.get("title") or ""), prev_topics):
+            entry["_follow_up"] = True
+            score = max(0, score - 3)
+        return score
 
     # 排除其他地區的純在地中低分新聞（除非是 >= 9 分的跨國特大新聞）
     eligible = [
@@ -283,6 +289,88 @@ def _extract_short_topic_phrase(title: str, max_len: int = 18) -> str:
     return cleaned[:max_len].rstrip()
 
 
+# --- 跨日主題去重：避免連續兩天用同一事件當頭條、標題寫得太像 ---
+_ENTITY_RE = re.compile(r"[A-Za-z][A-Za-z0-9.\-]{1,}")
+_CJK_RUN_RE = re.compile(r"[一-鿿぀-ヿ가-힯]{2,}")
+
+
+def _topic_tokens(text: str) -> tuple[set[str], set[str]]:
+    """抽出主題比對用的 (英文實體詞, 中日韓二元組)。"""
+    entities = {
+        m.group(0).lower().strip(".-")
+        for m in _ENTITY_RE.finditer(text or "")
+        if len(m.group(0).strip(".-")) >= 2
+    }
+    bigrams: set[str] = set()
+    for run in _CJK_RUN_RE.findall(text or ""):
+        bigrams.update(run[i : i + 2] for i in range(len(run) - 1))
+    return entities, bigrams
+
+
+def load_previous_topics(
+    issue_date: str, output_dir: Path, *, lookback_days: int = 2, top_n: int = 6
+) -> dict[str, Any]:
+    """讀前 1~2 天的 issue JSON，彙整昨日頭條主題（供跨日去重與標題避重）。"""
+    from datetime import date as _date, timedelta
+
+    entities: set[str] = set()
+    bigrams: set[str] = set()
+    phrases: list[str] = []
+    try:
+        base = _date.fromisoformat(str(issue_date)[:10])
+    except ValueError:
+        return {"entities": entities, "bigrams": bigrams, "phrases": phrases}
+    for back in range(1, lookback_days + 1):
+        prev_path = Path(output_dir) / f"{(base - timedelta(days=back)).isoformat()}.json"
+        if not prev_path.is_file():
+            continue
+        try:
+            prev_issue = json.loads(prev_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        # 用昨日實際播報選出的重點當昨日頭條（原始分數跨來源不可比，如 GitHub 星數）
+        prev_picked = select_podcast_entries(prev_issue, lang="zh-TW")
+        if not prev_picked:
+            prev_entries = [
+                e for e in prev_issue.get("entries", []) if isinstance(e, dict)
+            ]
+            def _s(e: dict[str, Any]) -> float:
+                v = e.get("score")
+                return float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else 0.0
+
+            prev_picked = sorted(prev_entries, key=_s, reverse=True)
+        for entry in prev_picked[:top_n]:
+            title = str(entry.get("title") or "")
+            e_tokens, b_tokens = _topic_tokens(title)
+            entities |= e_tokens
+            bigrams |= b_tokens
+            phrase = _extract_short_topic_phrase(title)
+            if phrase and phrase not in phrases:
+                phrases.append(phrase)
+    return {"entities": entities, "bigrams": bigrams, "phrases": phrases[:8]}
+
+
+_GENERIC_ENTITIES = {
+    "ai", "github", "google", "openai", "meta", "microsoft", "apple",
+    "the", "new", "top", "best", "how", "what", "why", "use", "using",
+}
+
+
+def _is_follow_up(title: str, prev: dict[str, Any] | None) -> bool:
+    """判斷今日新聞是否為昨日頭條事件的後續（實體重疊且主題詞重疊達門檻）。"""
+    if not prev:
+        return False
+    entities, bigrams = _topic_tokens(title)
+    shared_entities = (entities & set(prev.get("entities") or set())) - _GENERIC_ENTITIES
+    if len(shared_entities) >= 2:
+        return True
+    if len(shared_entities) == 1 and bigrams:
+        prev_bigrams = set(prev.get("bigrams") or set())
+        overlap = len(bigrams & prev_bigrams) / len(bigrams)
+        return overlap >= 0.30
+    return False
+
+
 def build_seo_episode_title(
     issue_date: str,
     picked: list[dict[str, Any]],
@@ -290,12 +378,16 @@ def build_seo_episode_title(
     lang: str = "zh-TW",
     keywords: list[str] | None = None,
     ai_title: str = "",
+    prev_topics: dict[str, Any] | None = None,
 ) -> str:
     """產出含當天最火 AI 關鍵字的 Podcast SEO 單集標題（供 Spotify / Apple / YouTube 搜尋曝光）。"""
     cfg = get_lang_config(lang)
     short_date = issue_date[5:].replace("-", "/") if len(issue_date) >= 10 else issue_date
     brand = cfg.get("short_brand") or cfg["title_tpl"].format(date=issue_date)
-    cleaned_ai = re.sub(r"\s+", " ", (ai_title or "")).strip(" \t\r\n#*「」\"'")
+    cleaned_ai = re.sub(r"\s+", " ", (ai_title or "")).strip(" \t\r\n#*「」\\"'")
+    # 跨日避重：AI 標題若與昨日頭條主題高度重疊，改用今日重點組標題
+    if cleaned_ai and prev_topics and _is_follow_up(cleaned_ai, prev_topics):
+        cleaned_ai = ""
     if cleaned_ai and len(cleaned_ai) >= 8:
         if short_date not in cleaned_ai and issue_date not in cleaned_ai:
             return f"{cleaned_ai[:60]}｜{brand} {short_date}"
@@ -304,7 +396,10 @@ def build_seo_episode_title(
     sep = "、" if lang == "zh-TW" else ("・" if lang in ("ja", "ko") else ", ")
     phrases: list[str] = []
     seen_lower: set[str] = set()
-    for entry in picked[:3]:
+    # 組標題時優先用非後續報導的重點，避免標題又回到昨日頭條
+    non_follow = [e for e in picked if not e.get("_follow_up")]
+    phrase_source = (non_follow if len(non_follow) >= 2 else picked)[:3]
+    for entry in phrase_source:
         p = _extract_short_topic_phrase(str(entry.get("title") or ""), max_len=20 if lang != "en" else 28)
         if p and p.lower() not in seen_lower:
             phrases.append(p)
@@ -492,6 +587,7 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
                 "category": e.get("category"),
                 "source": e.get("source"),
                 "score": e.get("score"),
+                "follow_up_of_yesterday": bool(e.get("_follow_up")),
             }
             for e in picked
         ],
@@ -523,6 +619,25 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
         ),
     }
     seo_rule = seo_rules.get(lang, seo_rules["en"])
+    prev_topics = issue.get("_prev_topics") if isinstance(issue.get("_prev_topics"), dict) else None
+    prev_phrases = list(prev_topics.get("phrases") or []) if prev_topics else []
+    if prev_phrases:
+        prev_text = "、".join(prev_phrases[:5])
+        if lang == "zh-TW":
+            seo_rule += (
+                f"\n\n跨日避重規定：昨日頭條主題包含「{prev_text}」。"
+                "今日標題不得重用昨日的首發措辭（如「震撼登場」「正式發表」）；"
+                "若今日重點是同一事件的後續（highlights 中 follow_up_of_yesterday=true），"
+                "標題與開場須以「後續實測、影響、成本變化」等新角度切入，並在對話中點明這是後續發展。"
+                "標題的每個宣稱都必須能在今日 highlights 中找到對應，不得加入 highlights 沒有的議題。"
+            )
+        else:
+            seo_rule += (
+                f"\n\nCross-day rule: yesterday's headline topics included: {prev_text}. "
+                "Do not reuse launch-style framing for the same event; if a highlight has "
+                "follow_up_of_yesterday=true, frame it as a follow-up (hands-on results, impact, cost) "
+                "and say so in the dialogue. Every claim in the title must map to today's highlights."
+            )
     if lang == "zh-TW":
         template = (
             Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
@@ -1264,6 +1379,10 @@ def generate_podcast_for_issue(
     cfg = get_lang_config(lang)
     issue = json.loads(issue_json_path.read_text(encoding="utf-8"))
     issue_date = str(issue.get("date") or issue_json_path.stem).strip()
+    # 跨日去重：載入昨日頭條主題，選題降權後續報導、標題避開昨日措辭
+    prev_topics = load_previous_topics(issue_date, issue_json_path.parent)
+    if prev_topics.get("phrases"):
+        issue["_prev_topics"] = prev_topics
     picked = select_podcast_entries(issue, lang=lang)
     podcast_dir.mkdir(parents=True, exist_ok=True)
 
@@ -1286,6 +1405,7 @@ def generate_podcast_for_issue(
         lang=lang,
         keywords=issue.get("keywords") if isinstance(issue.get("keywords"), list) else None,
         ai_title=ai_title,
+        prev_topics=prev_topics if prev_topics.get("phrases") else None,
     )
 
     try:
