@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-15T01:00:56.119237+08:00",
+  "updated_at": "2026-12-15T01:31:59.334979+08:00",
   "entries": [
+    {
+      "title": "Google 以 Gemini Agent 迎戰 Meta 的 Muse",
+      "summary": "Google 推出的免費 Gemini Agent 採用連續對話執行緒，甚至會在使用者開口前主動協助。這項新功能象徵著傳統聊天機器人時代的結束。",
+      "url": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-14T17:01:57+00:00",
+      "keywords": [
+        "Gemini Agent",
+        "Google",
+        "chatbot"
+      ],
+      "related": []
+    },
+    {
+      "title": "小型模型修改可以移除 AI 的拒絕行為，但基於訓練的防禦依然存在",
+      "summary": "微軟研究人員發現，雖然名為 Sparbliterate 的新技術能移除 AI 的拒絕回答行為，但名為 Fool's Gold 的防禦機制對此依然有效。這項研究有助於提升 AI 安全性與防範有害請求。",
+      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:ms_research",
+      "published_at": "2026-12-14T17:01:03+00:00",
+      "keywords": [
+        "Microsoft",
+        "AI safety",
+        "refusal behavior"
+      ],
+      "related": []
+    },
+    {
+      "title": "當 AI 模型不斷進步時，企業應該投資什麼？",
+      "summary": "NVIDIA 發表文章探討在開源模型與訓練技術快速演進的背景下，企業如何利用開放技術堆疊來建構專門的 AI 系統與應用。這為企業在 AI 浪潮中的策略投資提供了實用建議。",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:nvidia",
+      "published_at": "2026-12-14T17:00:57+00:00",
+      "keywords": [
+        "NVIDIA",
+        "Nemotron",
+        "enterprise AI"
+      ],
+      "related": []
+    },
     {
       "title": "探索 AI 輔助的隱私漏洞挖掘",
       "summary": "為了持續測試隱私漏洞並確保實作符合隱私需求，團隊正在實驗 AI 輔助的管道。該管道將龐大的隱私需求庫作為輸入資料進行自動化測試。",
@@ -13,6 +58,21 @@
         "AI",
         "Privacy",
         "Vulnerability"
+      ],
+      "related": []
+    },
+    {
+      "title": "免費的 Gemini Agent 於今日開始在 Gemini 應用程式中推出",
+      "summary": "Google 推出的 Gemini Agent 支援行動裝置、網頁、macOS 與 Windows，並採用單一連續的聊天串設計。這標誌著 AI 助理正朝向更流暢、跨平台的互動體驗邁進。",
+      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-14T17:00:04+00:00",
+      "keywords": [
+        "Gemini",
+        "Gemini Agent",
+        "Google"
       ],
       "related": []
     },
@@ -58,6 +118,21 @@
         "NVIDIA cuOpt",
         "Coding Agents",
         "MIP"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：你如何應對 AI 帶來的焦慮？",
+      "summary": "Hacker News 上討論了面對近年 AI 熱潮與可能大量取代白領工作的擔憂。社群成員探討了如何調適因技術快速發展而帶來的心理壓力和對就業市場的不安。",
+      "url": "https://news.hada.io/topic?id=38991&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T01:36:04+09:00",
+      "keywords": [
+        "Hacker News",
+        "AI anxiety",
+        "career"
       ],
       "related": []
     },
@@ -163,6 +238,21 @@
         "AhnLab",
         "KISA",
         "threat analysis"
+      ],
+      "related": []
+    },
+    {
+      "title": "Radio ga ga 用類比旋鈕與電子紙顯示器取代螢幕以提供 AI 音訊",
+      "summary": "這是一項結合 AI 音訊與復古硬體設計的創新嘗試，以類比旋鈕與 e-ink 顯示器取代傳統螢幕。為 AI 互動裝置提供了跳脫傳統介面的新思路。",
+      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
+      "category": "應用",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-14T12:20:10+00:00",
+      "keywords": [
+        "AI audio",
+        "e-ink",
+        "hardware"
       ],
       "related": []
     },
@@ -3438,6 +3528,21 @@
         "Claude",
         "Codex",
         "World Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "EfficientJev：使用二進位平衡排列的無資料型別化決策加速",
+      "summary": "大型語言模型 agent 經常需要在動態環境中進行有效率的型別化決策。這項研究探討了如何解決基於預填充選項評分時所產生的順序偏差問題。對於優化 agent 決策效率具有重要研究價值。",
+      "url": "https://huggingface.co/papers/2612.17597",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "Decision Acceleration"
       ],
       "related": []
     },
@@ -6762,41 +6867,11 @@
         "Desktop Environment"
       ],
       "related": []
-    },
-    {
-      "title": "我們可能不再需要倒傳遞來微調 LLM 了",
-      "summary": "這則討論探討了機器學習領域中繞過傳統倒傳遞（Backpropagation）來微調大型語言模型的新方法。這可能改變現有模型訓練與優化的運作方式與運算成本。",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "category": "研究",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-11T17:12:56+00:00",
-      "keywords": [
-        "LLM",
-        "Backpropagation",
-        "Fine-Tune"
-      ],
-      "related": []
-    },
-    {
-      "title": "我向我的 agent 要一個 Kubernetes 叢集，它幫我建了 Buubernetes",
-      "summary": "開發者透過 AI agent 請求建立 Kubernetes 叢集，結果 agent 自行打造了一個名為 Buubernetes 的系統。這展示了 AI agent 在軟體工程領域中展現出高度的自主性與創造力。",
-      "url": "https://blog.nginx.org/blog/i-asked-my-agent-for-a-kubernetes-cluster-it-built-me-buubernetes-complete-with-nginx-gateway-fabric-your-agent-can-do-it-to",
-      "category": "應用",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-11T17:03:34+00:00",
-      "keywords": [
-        "agent",
-        "Kubernetes",
-        "Buubernetes"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "deepmind": {
@@ -6809,10 +6884,10 @@
     },
     "microsoft_ai": {
       "count": 0,
-      "error": "TooManyRedirects: Exceeded maximum allowed redirects."
+      "error": null
     },
     "nvidia": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "huggingface": {
@@ -6836,11 +6911,11 @@
       "error": null
     },
     "hn": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "hf_papers": {
-      "count": 40,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -6848,7 +6923,7 @@
       "error": null
     },
     "ms_research": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "meta_eng_ml": {
@@ -6876,15 +6951,15 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 39,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
