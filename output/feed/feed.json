@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-14T19:01:35.022008+08:00",
+  "updated_at": "2026-12-14T19:31:18.450015+08:00",
   "entries": [
+    {
+      "title": "黃仁勳醜聞醞釀多年，且若無川普便不可能發生",
+      "summary": "本文深入剖析 Nvidia 與川普政府如何共同建立通往中國的非法晶片供應鏈並從中獲利。這項事件反映出半導體產業與地緣政治之間的複雜交織。",
+      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-14T11:00:00+00:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "Trump",
+        "China"
+      ],
+      "related": []
+    },
     {
       "title": "研究指出 AI 傾向搜尋符合自身推測的資訊，且提高推論水平會使情況惡化",
       "summary": "研究發現生成AI在執行網路搜尋時，會先進行猜測並傾向優先收集符合該推測的資訊。這項傾向在提升 AI 的推論水平時反而會更加嚴重。",
@@ -2457,6 +2473,21 @@
         "diffusion model",
         "video editing",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "MAGE：利用意外尺規進行度量代理幾何估計",
+      "summary": "現代幾何估計模型能從圖像中恢復相對場景幾何，但往往難以準確估計其度量尺度。該研究探討如何解決精確估計尺度所需的大量真實世界數據收集難題。",
+      "url": "https://huggingface.co/papers/2612.17342",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "MAGE",
+        "geometry estimation",
+        "Agentic"
       ],
       "related": []
     },
@@ -6051,21 +6082,6 @@
         "微軟研究"
       ],
       "related": []
-    },
-    {
-      "title": "微軟MAI Code 2.1模型終端機評測成績翻倍，程式代理綜合指標追平GPT-6.2 Astra",
-      "summary": "微軟推出MAI Code 2.1程式開發代理人模型，其代理評測分數從39分提升至53分並追平GPT-6.2 Astra。其中終端機操作評測成績翻倍，程式碼庫問答表現更以68%超越對手。",
-      "url": "https://www.ithome.com.tw/news/181250",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-11T19:05:00+08:00",
-      "keywords": [
-        "MAI Code 2.1",
-        "微軟",
-        "GPT-6.2 Astra"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6114,7 +6130,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 29,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
