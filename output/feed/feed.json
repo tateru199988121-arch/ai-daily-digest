@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-15T04:01:05.595400+08:00",
+  "updated_at": "2026-12-15T04:31:01.940840+08:00",
   "entries": [
+    {
+      "title": "OpenAI 公布「Skydive」：電腦控制速度提升高達 26 倍",
+      "summary": "OpenAI 推出了基於 GPT-6.1 Terra 的即時電腦控制技術「Skydive」，能根據語音指令即時操作滑鼠與鍵盤。該技術將反應速度提升高達 26 倍，讓使用者能與 AI 在同一個畫面上進行即時協作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218444",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T05:13:36+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "GPT-6.1 Terra",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "從試用走向生產：企業規模化部署 AWS Quick 的關鍵要素",
+      "summary": "文章探討了 AWS Quick 在成功完成先導計畫後，邁向企業級生產環境所面臨的挑戰與應對策略。內容將經驗歸納為治理、整合等四大面向，助團隊在應對更多數據與使用者時確保安全性與實質成效。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-14T20:02:11+00:00",
+      "keywords": [
+        "AWS Quick",
+        "enterprise",
+        "deployment",
+        "pilot"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 與 NORAD 共同為「NORAD 追蹤聖誕老人」帶來更多佳節驚喜",
       "summary": "OpenAI 與 NORAD 在 Holiday Workshop 中推出了三項佳節活動。使用者可以幫精靈換裝、設計自己的玩具，或為經典的節日故事加入個人風格的改編。",
@@ -1522,6 +1554,22 @@
         "FlashHill",
         "ColdStart",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "WSJ：AI 如何影響哈佛大學的 Math 55",
+      "summary": "華爾街日報報導了人工智慧對哈佛大學以難度聞名的數學課程 Math 55 所帶來的影響與衝擊。這反映出頂尖學術機構在面對 AI 工具普及時，教學與評量方式正經歷轉變。",
+      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-14T06:52:28+00:00",
+      "keywords": [
+        "WSJ",
+        "Math 55",
+        "Harvard",
+        "AI"
       ],
       "related": []
     },
@@ -7016,21 +7064,6 @@
         "AI 安全"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 推出「GPT-6.3 Astra」，Altman 宣告「我們回來了」",
-      "summary": "OpenAI 推出強化了編碼、專業任務與多模態能力，且能最長 24 小時自主作業的最新旗艦模型「GPT-6.3 Astra」。此舉旨在透過提升性能與成本效益並將訂閱使用額度提高三倍，來挽回前作的頹勢並推動日常應用。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218363",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T05:29:41+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "Sam Altman"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7075,7 +7108,7 @@
       "error": null
     },
     "hn": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -7095,7 +7128,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "pytorch": {
