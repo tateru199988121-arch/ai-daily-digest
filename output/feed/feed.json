@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-15T05:31:40.691059+08:00",
+  "updated_at": "2026-12-15T06:01:10.625240+08:00",
   "entries": [
+    {
+      "title": "「人類不再是智力中心」...世界頂尖數學家過去一年的心路歷程",
+      "summary": "知名數學家陶哲軒在受訪時將 AI 的崛起比喻為「認知哥白尼革命」，坦言感受到衝擊與對人類智力地位的省思。這凸顯了頂尖學者面對 AI 快速發展時的哲學與心態轉變。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218410",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T07:00:00+09:00",
+      "keywords": [
+        "Terence Tao",
+        "Cognitive Copernican Revolution",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "程式化推論：將請求編譯成自我驗證程式",
+      "summary": "本篇 Hugging Face 文章探討了程式化推論的概念，將請求編譯為具備自我驗證能力的程式。這有助於提升大型語言模型輸出的正確性與可靠度。",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-14T21:49:44+00:00",
+      "keywords": [
+        "Programmatic Inference",
+        "Hugging Face",
+        "Self-Verifying Programs"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 發表能透過語音自由操作 Mac 的「Skydive」",
+      "summary": "OpenAI 推出透過語音與文字即時操作 Mac 的新功能「Skydive」，透過將即時畫面與聲音輸入 GPT-6.1 Terra 模型中。此功能比傳統截圖方式快上 26 倍，並自即日起向 Pro 與 Business Premium 用戶推出。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004025/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T06:49:14+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "GPT-6.1 Terra"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 與國內 3 家 IT 服務商及 Megazone 擴大供應 Claude",
+      "summary": "Anthropic 宣佈與韓國及日本共 9 家合作夥伴推出「Claude 夥伴網路」經銷計畫，擴大企業市場銷售。其中南韓包含三星 SDS、LG CNS、SK AX 與 Megazone Cloud 等四家企業參與。",
+      "url": "https://zdnet.co.kr/view/?no=20261214174309",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T06:00:02+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Megazone Cloud"
+      ],
+      "related": []
+    },
     {
       "title": "Google 免費推出個人版 Gemini agent，首波優先提供南韓等 4 國",
       "summary": "Google 推出能管理郵件與行程並主動提醒的個人版 Gemini agent，率先在美國、加拿大、澳洲和南韓等 4 國免費推出。這將使當地的 AI 服務競爭變得更加激烈。",
@@ -242,6 +302,21 @@
         "ChatGPT",
         "Skydive",
         "Mac"
+      ],
+      "related": []
+    },
+    {
+      "title": "保險是解答嗎？",
+      "summary": "Dean Ball 探討保險公司如何透過獨立評估來定價前沿 AI agent 在研究實驗室中失控的風險。這為 AI 安全與風險管理提供了全新的商業保險視角。",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "keywords": [
+        "AI agents",
+        "Insurance",
+        "Risk Management"
       ],
       "related": []
     },
@@ -957,6 +1032,21 @@
       "related": []
     },
     {
+      "title": "BAIR 參與 CDC 2026 會議",
+      "summary": "柏克萊人工智慧研究室（BAIR）將參與第 65 屆 IEEE 決策與控制會議（CDC 2026）。這是一個展示最新控制與 AI 研究成果的重要學術交流平台。",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:bair",
+      "published_at": "2026-12-14T01:00:00-08:00",
+      "keywords": [
+        "BAIR",
+        "CDC 2026",
+        "IEEE"
+      ],
+      "related": []
+    },
+    {
       "title": "三星電子考慮投資 Rebellion，次世代「R200」晶片代工去向備受關注",
       "summary": "三星電子正透過其創投基金評估對南韓 AI 晶片新創 Rebellion 進行約 2 億美元的股權投資。業界分析認為，此舉的核心目的在於將這家潛力新創納入未來客戶名單，並牽動次世代「R200」晶片尋找晶圓代工合作夥伴的走向。",
       "url": "https://zdnet.co.kr/view/?no=20261214162400",
@@ -1209,6 +1299,21 @@
         "Inkling 2 Mini Base",
         "Thinking Machines Lab",
         "基盤模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "羅塞塔神經元的規模定律：通用性、疊加與專門化",
+      "summary": "本文研究了神經元群體如何使用 Rosetta Neurons 進行規模擴展。這有助於理解神經網路中的通用性與專門化現象。",
+      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:bair",
+      "published_at": "2026-12-14T00:00:00-08:00",
+      "keywords": [
+        "Rosetta Neurons",
+        "Scaling Laws",
+        "Neural Networks"
       ],
       "related": []
     },
@@ -7018,42 +7123,11 @@
         "Hacker News"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic研究預測：2028年底AI可能在多數認知任務超越人類專家",
-      "summary": "Anthropic研究人員指出，若無額外調節措施，AI在2028年底前有超過五成機率在多數認知任務中超越人類最高專家。這項基於經濟學研究的報告警告，AI的自我改善與發展速度可能比預期更快。庫存與發展時程正受到高度關注。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218338",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T07:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "超智能",
-        "Recursive Self-Improvement"
-      ],
-      "related": []
-    },
-    {
-      "title": "Radius 正式推出 Pi 推論服務並導入付費會員機制",
-      "summary": "Earendil 將 Pi 的選擇型付費服務 Radius 從阿爾法階段正式推出，提供整合多種前源與開源模型的推論服務。使用者可透過 Pi 原生推論層直接設定虛擬模型、路由規則與預算，並享有月費 15 至 195 美元的會員方案。",
-      "url": "https://news.hada.io/topic?id=38830&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-12T06:42:46+09:00",
-      "keywords": [
-        "Radius",
-        "Pi",
-        "Earendil",
-        "Inference"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "deepmind": {
@@ -7073,7 +7147,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mistral": {
@@ -7081,7 +7155,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -7121,7 +7195,7 @@
       "error": null
     },
     "bair": {
-      "count": 0,
+      "count": 2,
       "error": null
     },
     "simon_willison": {
