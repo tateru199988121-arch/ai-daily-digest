@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-14T20:30:51.901563+08:00",
+  "updated_at": "2026-12-14T21:31:41.598315+08:00",
   "entries": [
+    {
+      "title": "AhnLab 李명수 팀장，因 AI 威脅分析功績獲頒 KISA 院長獎",
+      "summary": "AI 網路安全平臺企業 AhnLab 的 ASEC A-FIRST 團隊長李명수在「SecureKorea 2026」會議上榮獲「韓國網際網路振興院長表揚」。該獎項肯定其帶領團隊分析國家級駭客攻擊、勒索軟體與提供 AI 新型威脅應變資訊的貢獻。這突顯了 AI 在現代資安威脅防禦中的核心地位。",
+      "url": "https://zdnet.co.kr/view/?no=20261214212739",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T21:27:39+09:00",
+      "keywords": [
+        "AhnLab",
+        "KISA",
+        "threat analysis"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sparrow 參加「GITEX GLOBAL 2026」：加速拓展中東與非洲業務",
+      "summary": "應用程式安全專門企業 Sparrow 參加了於杜拜舉行的「GITEX GLOBAL 2026」展會。會中 Sparrow 推廣了軟體供應鏈安全解決方案，並積極開拓中東與非洲地區的政府及金融機構客戶。這有助於提升其在國際資安市場的影響力。",
+      "url": "https://zdnet.co.kr/view/?no=20261214211858",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T21:18:58+09:00",
+      "keywords": [
+        "Sparrow",
+        "GITEX GLOBAL 2026",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "音訊功率放大器架構的突破：Goodix 公布新世代中功率數位音訊功率放大器",
+      "summary": "隨著 AI 裝置與智慧音訊產品持續演進，Goodix 於 2026 年 12 月 14 日發表新世代中功率數位音訊功率放大器產品系列。該系列在大幅提升系統電源效率與降低成本的同時，仍能實現高解析度音質。這對優化智慧硬體音效架構有著關鍵助益。",
+      "url": "https://zdnet.co.kr/view/?no=20261214211002",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T21:10:02+09:00",
+      "keywords": [
+        "Goodix",
+        "audio power amplifier",
+        "AI devices"
+      ],
+      "related": []
+    },
     {
       "title": "AI 禿鷹吞噬破產公司的殘餘資產並大肆搜刮員工數據",
       "summary": "隨著 Google 準備收購 Spirit 的數據，FTC 被敦促阻止可疑的破產拍賣。這反映出企業破產時，AI 相關資料與員工數據成為被收購和掠奪的目標。",
@@ -45,6 +90,21 @@
         "AI Slop",
         "Social Media",
         "Politics"
+      ],
+      "related": []
+    },
+    {
+      "title": "崇實大學李정현教授研究團隊以 AI 保安技術實現 6 億韓元技術轉移",
+      "summary": "韓國崇實大學 AI 軟體學部李정현教授團隊透過生成式 AI 基於惡性程式碼分析的研究，成功在美、歐、日申請專利並簽署總額 6.27 韓元的技術轉移合約。這顯示出生成式 AI 在資安分析與二進位檔漏洞檢測上的商業價值與實質突破。",
+      "url": "https://zdnet.co.kr/view/?no=20261214204022",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-14T20:40:22+09:00",
+      "keywords": [
+        "AI",
+        "malware analysis",
+        "patent"
       ],
       "related": []
     },
@@ -3142,6 +3202,21 @@
       "related": []
     },
     {
+      "title": "PatchlessBench：Coding Agents 能否在 Patchless Window 內找出高嚴重性修補程式？",
+      "summary": "開源軟體漏洞修復後但在公告前的空窗期被稱為 patchless window，此時攻擊者可藉由公開 commit 尋找漏洞。研究團隊推出 PatchlessBench 以測試 Coding Agents 在此期間辨識重大修補程式的能力。這對於自動化資安防禦與縮短威脅應變時間具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.13924",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "PatchlessBench",
+        "Coding Agents",
+        "vulnerability"
+      ],
+      "related": []
+    },
+    {
       "title": "Vibrics：評估、診斷與精煉影片生成管線",
       "summary": "影片生成管線的評估需要同時考量生成影片的品質，以及使用者需求在各個管線階段中如何被保留與實現。現有評估工具主要聚焦於最終輸出，往往忽略了細粒度的需求。",
       "url": "https://huggingface.co/papers/2612.12662",
@@ -3258,6 +3333,36 @@
       "keywords": [
         "LLM",
         "multi-agent",
+        "benchmarking"
+      ],
+      "related": []
+    },
+    {
+      "title": "DecisionScore：探索用於摘要評估的決策模型",
+      "summary": "自動摘要評估目前主要依賴 PLM 評估器與 LLM 評判員，但前者效率高卻缺乏靈活性，後者靈活性高但成本昂貴。該研究探索決策模型以改善摘要評估的表現。這有助於在評估品質與運算成本之間取得更好的平衡。",
+      "url": "https://huggingface.co/papers/2612.15773",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "DecisionScore",
+        "summarization",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "ProbTraj：機率預測的基準測試與後訓練",
+      "summary": "本文介紹 ProbTraj，用於機率預測器的基準測試與後訓練。ProbTraj-Bench 透過精確定義的事件與預測截止點、凍結證據和已解析結果，來評估機率品質與有效輸出覆蓋率。這能顯著提升各類預測模型的評估標準化與準確度。",
+      "url": "https://huggingface.co/papers/2612.12443",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "keywords": [
+        "ProbTraj",
+        "probabilistic forecasting",
         "benchmarking"
       ],
       "related": []
@@ -6704,36 +6809,6 @@
         "alignment"
       ],
       "related": []
-    },
-    {
-      "title": "參議員 Elizabeth Warren 磨刀霍霍準備對付 AI 產業",
-      "summary": "美國參議員 Elizabeth Warren 準備利用她擔任參議院銀行委員會新任主席的權力來約束 AI 產業，甚至不惜以監禁威脅企業高管。這顯示美國政界正準備對 AI 企業造成的危害追究嚴格的民刑事責任。",
-      "url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-11T08:00:00-05:00",
-      "keywords": [
-        "Elizabeth Warren",
-        "AI industry",
-        "regulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 的 Muse Charm 略顯過於可愛",
-      "summary": "體驗 Meta 的 Muse Charm 後發現它確實相當迷人，但其定位與實際受眾引發討論。這款硬體裝置主要反映了祖克柏希望將 AI 裝置推向大眾市場的企圖心。",
-      "url": "https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-11T08:00:00-05:00",
-      "keywords": [
-        "Meta",
-        "Muse Charm",
-        "Mark Zuckerberg"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6782,7 +6857,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 32,
+      "count": 35,
       "error": null
     },
     "nvidia_dev": {
