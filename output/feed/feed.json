@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-15T02:31:39.638194+08:00",
+  "updated_at": "2026-12-15T03:00:56.644519+08:00",
   "entries": [
+    {
+      "title": "re:Invent 2026 回顧：透過 Amazon Bedrock、AgentCore 與 Strands 控制 AI 成本並管理代理艦隊",
+      "summary": "在 re:Invent 2026 大會上，AI 代理成為核心議題，Amazon 推出了一系列新功能來協助企業控制 AI 成本並治理代理艦隊。這些工具讓開發者能夠更有效地管理 AI 代理在商業系統中的運作並選擇建構環境。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
+      "category": "開發工具",
+      "score": 9,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-14T18:44:07+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "Strands",
+        "re:Invent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Apple iOS 27.3 更新擴展 Siri AI 功能",
+      "summary": "Apple 發布了 iOS 27.3 更新，為 iPhone 上的 Siri AI 帶來了擴展功能，同時也更新了 Safari、Health 與 Apple TV 應用程式。這是繼 9 月份 iOS 27 推出 Siri AI 大改版之後的又一次重大軟體更新。",
+      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-14T13:32:19-05:00",
+      "keywords": [
+        "Apple",
+        "iOS 27.3",
+        "Siri AI"
+      ],
+      "related": []
+    },
     {
       "title": "Apple 正在延遲推出 Siri Recap 與 Live Rewind 功能",
       "summary": "Apple 宣佈延遲公開發布 Siri Recap 與 Live Rewind 兩項功能，以便持續完善並處理各界回饋。這兩項功能原本可將 Apple Watch 變成常時聆聽的裝置。此舉顯示 Apple 對產品品質與隱私回饋的重視。",
@@ -17,6 +48,20 @@
       "related": []
     },
     {
+      "title": "AI 分身經濟",
+      "summary": "這篇報導探討了人工智慧分身的崛起與相關經濟現象，訪談了半退休的腎臟科醫生 Brian Michel。這個現象反映出 AI 技術正逐漸延伸到個人化與數位分身的應用領域。",
+      "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-14T18:07:49+00:00",
+      "keywords": [
+        "AI clone",
+        "economy"
+      ],
+      "related": []
+    },
+    {
       "title": "Apple 執行長 John Ternus 表示他每天多次使用 AI，不只限於 Siri",
       "summary": "Apple 高層表示公司在 AI 上並非被動，而是避免為了科技而推出技術。面對先前 AI 功能推進較慢的批評，Apple 正持續調整步調。這反映出 Apple 對於 AI 應用的審慎策略。",
       "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
@@ -29,6 +74,20 @@
         "John Ternus",
         "Siri",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Agent",
+      "summary": "Google 推出了 Gemini Agent，這是一項旨在提升自動化與智慧代理能力的新發展。它能幫助使用者處理更複雜的任務，展現出 AI 在互動與執行上的新進展。",
+      "url": "https://gemini.google/overview/agent/",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-14T17:12:31+00:00",
+      "keywords": [
+        "Gemini",
+        "Agent"
       ],
       "related": []
     },
@@ -6897,36 +6956,6 @@
         "AI community"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 表示 GPT-6.3 Astra 現在能原生理解視訊與音訊",
-      "summary": "OpenAI 推出全新的旗艦 AI 模型 GPT-6.3 Astra，這是該公司首次實現原生理解音訊與視訊的能力。此模型不再需要將動態影像與聲音拆解成靜態圖片或文字轉錄，能帶來更流暢的感知體驗。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-11T14:00:00-05:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "多模態"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "summary": "社群關注關於 GPT-6.3 Astra 的相關討論與動態。這代表了 OpenAI 模型持續迭代的最新傳聞或進展。",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "category": "新模型",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-11T18:57:48+00:00",
-      "keywords": [
-        "GPT-6.3",
-        "Astra",
-        "OpenAI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6963,7 +6992,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -6991,7 +7020,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "pytorch": {
@@ -7007,7 +7036,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "wired_ai": {
@@ -7019,7 +7048,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 39,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
