@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-15T17:01:38.488743+08:00",
+  "updated_at": "2026-12-15T17:30:45.068203+08:00",
   "entries": [
+    {
+      "title": "「Kling 4.5 Preview」公開：單次最高生成 45 秒影片",
+      "summary": "快手（Kwai）公開了可單次生成最高 45 秒影片的 AI 模型「Kling 4.5 Preview」。該模型改善了場景間的一致性、情緒表現及音效生成能力，支援高達 1 萬 6 千個 token 的提示詞。這項更新讓 AI 影片能跨越短片限制，朝向製作完整故事邁進。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T18:15:23+09:00",
+      "keywords": [
+        "Kling 4.5 Preview",
+        "影片生成",
+        "快手"
+      ],
+      "related": []
+    },
+    {
+      "title": "Suno 推出「v6.1」：改善人聲發音並在長音樂中維持音質",
+      "summary": "音樂生成 AI 專門公司 Suno 推出了改善人聲發音與音質的「v6.1」及多樣性更高的「v6.1 Wild」。新版本修正了長曲音質下降的問題，並增強了多語言發音與音源編輯功能。這讓使用者能更精準地實現細緻的音樂創作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218478",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T18:03:36+09:00",
+      "keywords": [
+        "Suno",
+        "v6.1",
+        "音樂生成 AI"
+      ],
+      "related": []
+    },
     {
       "title": "醫院遭受黑客攻擊不能只靠IT搶救！衛福部發布3大資安指引，揭露全院應變及復原機制",
       "summary": "台灣衛福部發布3大醫療資安指引，要求醫院建立臨床、資安與資訊三組共同應變機制。透過事前授權、離線作業與隔離環境重建，確保醫院遭受駭客攻擊時仍能維持基本醫療服務。",
@@ -89,6 +119,22 @@
         "機器人",
         "AI",
         "硬體"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟揭露駭客鎖定 IIS 伺服器發動攻擊，NemesIIS 之外另有零時差漏洞遭利用",
+      "summary": "微軟警告駭客除了利用 NemesIIS 漏洞入侵 IIS 伺服器外，另一個重大零時差漏洞 CVE-2026-105519 也遭到利用。駭客藉此獲得存取權限並企圖搜刮憑證、竊取金鑰與部署後門。這對企業資安防護帶來了迫切的威脅。",
+      "url": "https://www.ithome.com.tw/news/181338",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T16:21:00+08:00",
+      "keywords": [
+        "微軟",
+        "IIS",
+        "零時差漏洞",
+        "資安"
       ],
       "related": []
     },
@@ -1413,6 +1459,21 @@
       "related": []
     },
     {
+      "title": "巴西 Nubank 將為 AI agents 提供 MCP server",
+      "summary": "巴西金融科技公司 Nubank 宣佈將為 AI agents 提供模型上下文協議（MCP）伺服器。這項舉措有助於 AI agents 與其系統進行更緊密的整合與互動。這顯示出金融產業正逐步開放基礎設施以支援 agent 應用。",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "category": "應用",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-15T01:24:02+00:00",
+      "keywords": [
+        "Nubank",
+        "MCP server",
+        "AI agents"
+      ],
+      "related": []
+    },
+    {
       "title": "AI 時代中，新創公司招募的兩種人才類型與逐漸消失的中間層",
       "summary": "早期新創公司的創辦人目前正集中招募具備強烈主動性的 AI 原生人才，以及能為其設計基礎設施的領域專家。相對地，對 AI 缺乏深度應用的中間層則容易因依賴過去經驗而面臨淘汰風險。",
       "url": "https://news.hada.io/topic?id=39018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -2147,6 +2208,21 @@
         "multi-agent",
         "agent systems",
         "framework"
+      ],
+      "related": []
+    },
+    {
+      "title": "ReWAM：世界動作建模表示中心分析的統一框架",
+      "summary": "這篇論文提出了 ReWAM，這是一個統一的框架，用於研究自動駕駛中世界表示如何影響規劃。它探討了世界動作模型（WAMs）在學習未來場景動態與動作時的關聯與影響。這有助於釐清表示方式對自駕車決策規劃的實際作用。",
+      "url": "https://huggingface.co/papers/2612.22746",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "ReWAM",
+        "World-Action Models",
+        "自動駕駛"
       ],
       "related": []
     },
@@ -8569,37 +8645,6 @@
         "AI 安全"
       ],
       "related": []
-    },
-    {
-      "title": "應該允許 AI 達到什麼程度的自主性？",
-      "summary": "本文透過歷史上的間諜案引出資訊安全與組織內權限管理的難題，探討在人工智慧時代中，應該賦予 AI 多少程度的自主權限。這有助於組織在提升效率與防範機密外洩之間取得平衡。",
-      "url": "https://zdnet.co.kr/view/?no=20261212181028",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T18:10:28+09:00",
-      "keywords": [
-        "AI",
-        "自主性",
-        "資訊安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國全力爭取 AI 安全主導權，在 G20 前夕居中斡旋美中協議",
-      "summary": "英國政府、情報機構及中央銀行等全面出動，積極建立 AI 安全防護網。隨著英國將擔任明年 G20 主席國，正積極居中協調美國與中國參與國際 AI 安全協議的簽署。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T18:04:20+09:00",
-      "keywords": [
-        "UK",
-        "G20",
-        "AI safety",
-        "US"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8640,15 +8685,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 29,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
@@ -8692,7 +8737,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
