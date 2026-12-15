@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-15T15:01:16.560833+08:00",
+  "updated_at": "2026-12-15T15:31:32.480800+08:00",
   "entries": [
+    {
+      "title": "任天堂更新官方 eShop 指南以排除劣質 AI 遊戲",
+      "summary": "為了清理線上商店中充斥的劣質 AI 遊戲與未加工的資產搬運遊戲，任天堂更新並實施了更嚴格的指南。此舉旨在維持官方平台的遊戲品質，打擊濫用自動化工具產生的抄襲作品。",
+      "url": "https://gigazine.net/news/20261215-nintendo-update-eshop-guidelines-ban-copycat/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T16:20:00+09:00",
+      "keywords": [
+        "Nintendo",
+        "eShop",
+        "AI 遊戲"
+      ],
+      "related": []
+    },
+    {
+      "title": "人類能正常閱讀但 AI 讀不懂的字型「Sans AI」問世",
+      "summary": "澳洲 RMIT 大學開發出名為「Sans AI」的新字型，人類可以輕鬆閱讀，但會干擾 AI 的自動文字收集。這項技術旨在防止著作物在未經授權的情況下被用於 AI 訓練，可應用於網站與 PDF 中。",
+      "url": "https://gigazine.net/news/20261215-sans-ai/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T16:18:00+09:00",
+      "keywords": [
+        "Sans AI",
+        "RMIT大學",
+        "字型防護"
+      ],
+      "related": []
+    },
+    {
+      "title": "Xenon 再次贏得韓國瓦斯公社「Agentic AI」升級專案合約",
+      "summary": "韓國企業 Xenon 獲得韓國瓦斯公社約 23 億韓元的「Agentic AI 基礎建設與生成式 AI 升級專案」合約。此專案延續去年的合作，將原本以搜尋和問答為主的 AI 系統，進一步升級為能實際執行業務的 Agent 系統。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218476",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T16:17:12+09:00",
+      "keywords": [
+        "Agentic AI",
+        "Xenon",
+        "GenOS"
+      ],
+      "related": []
+    },
     {
       "title": "百度、騰訊與阿里新型AI模型中發現NVIDIA出口管制Blackwell GPU痕跡",
       "summary": "報告指出百度、騰訊與阿里的AI模型和公開數據中，留有美國出口管制的 NVIDIA Blackwell GPU 特殊運算模式或使用痕跡。這顯示中國境內可能有多處設施配備了受管制的晶片進行模型訓練。",
@@ -1560,6 +1605,21 @@
       "related": []
     },
     {
+      "title": "ScaleMore：擴展機器人操作的物件運動表示法",
+      "summary": "為了解決世界動作模型常過於專注合成冗長像素而忽略物理動態的問題，研究推出了 ScaleMore 框架。該方法將重點從像素生成轉向時空、以物件為中心的運動生成，提升機器人操作表現。",
+      "url": "https://huggingface.co/papers/2612.22658",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Robotic Manipulation",
+        "World action models",
+        "ScaleMore"
+      ],
+      "related": []
+    },
+    {
       "title": "具有時間延伸潛在動作世界模型的階層式強化學習",
       "summary": "世界模型支援反事實推理和規劃，但在長視野任務中，預測誤差會隨視野累積而惡化。本研究透過時間抽象化來減少連續預測次數，藉此緩解預測誤差累積的問題。",
       "url": "https://huggingface.co/papers/2612.20272",
@@ -1616,6 +1676,21 @@
         "World action models",
         "AuxGeoWAM",
         "robotic manipulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "常態是相對的：將時序異常檢測視為上下文比較",
+      "summary": "本研究提出一種全新的時序異常檢測方法，透過上下文比較來判斷資料是否異常，解決了傳統檢測器需要針對每個系統重新訓練或缺乏標準的痛點。這有助於提升各類系統在時序資料分析上的準確性與適應能力。",
+      "url": "https://huggingface.co/papers/2612.20787",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Time-Series",
+        "Anomaly Detection",
+        "In-Context Comparison"
       ],
       "related": []
     },
@@ -8144,112 +8219,6 @@
         "Capgemini"
       ],
       "related": []
-    },
-    {
-      "title": "AI 接連突破數學難題，MIT 調查：近八成青年學者重新思考學術職涯",
-      "summary": "麻省理工學院（MIT）最新調查顯示，隨著人工智慧在數學領域接連取得突破，近八成的年輕數學研究者開始重新思考未來的學術職涯規劃。",
-      "url": "https://technews.tw/2026/12/12/ai-impacts-mathematics/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T07:30:11+00:00",
-      "keywords": [
-        "MIT",
-        "數學",
-        "學術職涯"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 的 GPT-6.2 在分子結構分析中達到專家水準，並親自開發分析程式",
-      "summary": "OpenAI 的通用 AI 模型 GPT-6.2 Astra 在生物科學的分子結構分析中展現專家級水準，甚至能自行開發 GPU 程式。這項技術成功將 3D 密度地圖的重建時間縮短了一半。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218367",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T16:27:20+09:00",
-      "keywords": [
-        "GPT-6.2 Astra",
-        "OpenAI",
-        "cryo-EM"
-      ],
-      "related": []
-    },
-    {
-      "title": "「極具實力的領導者」Palantir 執行長打破沉默談黃仁勳：NVIDIA 無可取代",
-      "summary": "Palantir 執行長 Alex Karp 公開表示 NVIDIA 是一家市值數兆美元的關鍵企業，並稱讚黃仁勳是產業巨擘。他認為目前沒有人能取代 NVIDIA 在市場上扮演的角色。",
-      "url": "https://www.inside.com.tw/article/43155-palantir-ceo-alex-karp-nvidia-jensen",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-12T15:19:00+08:00",
-      "keywords": [
-        "Palantir",
-        "NVIDIA",
-        "黃仁勳"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發布高效能 AI「GPT-6.3 Astra」，訂閱額度增至 3 倍",
-      "summary": "OpenAI 於 2026 年 12 月 12 日正式推出 GPT-6.3 Astra，性能較前代大幅提升。執行長山姆・奧特曼形容這是「完全復活」，並宣布訂閱用戶的使用額度提高三倍。",
-      "url": "https://gigazine.net/news/20261212-gpt-6-3-astra/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-12T16:15:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "Sam Altman"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 利用 Gemini 4 解決數學難題，產生高達 17 億 8000 萬行證明程式碼",
-      "summary": "Google 透過「Gemini 4」與多重 agent 系統，成功證明了數學界長達 20 年的「大體積 q-穩定性猜想」。研究團隊利用 17 億 8000 萬行的程式碼來驗證 AI 所提出的新證明方法。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218371",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T16:14:35+09:00",
-      "keywords": [
-        "Gemini 4",
-        "Google",
-        "mathematics"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推出 GPT-6.3 Astra！首度原生理解影音，AI 代理可獨立工作逾 24 小時",
-      "summary": "OpenAI 推出了全新旗艦模型 GPT-6.3 Astra，首度具備原生理解影音的能力。其 AI 代理更可獨立執行任務超過 24 小時，為應用場景帶來重大突破。",
-      "url": "https://www.inside.com.tw/article/43154-openai-gpt-6-3-astra-native-video-audio",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-12T15:06:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "SDT 代表尹지원建議分階段建立大規模軍用 AI 與量子混合資料中心",
-      "summary": "SDT 代表尹지원在國防創新論壇上建議，應透過驗證分阶段建立專為軍用AI與量子混合的資料中心，以在國內直接接收與分析偵察衛星影像。這項提案旨在讓軍方能在自身控制下，更快速且安全地擴展國防 AI 與應用宇宙資訊。",
-      "url": "https://zdnet.co.kr/view/?no=20261212160444",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T16:04:44+09:00",
-      "keywords": [
-        "SDT",
-        "AI",
-        "量子",
-        "資料中心"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8298,7 +8267,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 21,
+      "count": 23,
       "error": null
     },
     "nvidia_dev": {
@@ -8342,7 +8311,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
