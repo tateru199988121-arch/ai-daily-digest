@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-16T06:31:19.429898+08:00",
+  "updated_at": "2026-12-16T07:01:05.435257+08:00",
   "entries": [
+    {
+      "title": "俄羅斯組織惡用AI假徵才誘騙至烏克蘭戰場，Anthropic、OpenAI與Meta聯手應對",
+      "summary": "Anthropic指出有俄羅斯組織利用Claude等AI工具進行假徵才，透過社群廣告偽裝成非戰鬥職缺來招募外國人並安裝監控應用程式。OpenAI與Meta也隨即調查並停止相關活動，其中Meta刪除了約1,400個帳號。這起事件凸顯了大型AI模型遭惡意利用於網路作戰與欺詐招募的資安風險。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T07:37:30+09:00",
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "Meta",
+        "Claude"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：obra/superpowers",
       "summary": "這是一個在 GitHub 上獲得高度關注的 agentic skills 框架與軟體開發方法論專案。它旨在提供一套適用於 AI 代理的技能與協作開發模式。",
@@ -10169,99 +10185,6 @@
         "IPO"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 公布 12 篇數學難題證明論文 展現獨家解法",
-      "summary": "OpenAI 透過內部模型針對多項世界級數學難題發表了 12 篇證明論文。此舉與 Anthropic 的研究相互呼應，顯示各大 AI 企業在數學與邏輯推理領域的競爭日益白熱化。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218380",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T08:00:59+09:00",
-      "keywords": [
-        "OpenAI",
-        "mathematics",
-        "research",
-        "Riemann hypothesis"
-      ],
-      "related": []
-    },
-    {
-      "title": "資安專家也差點受騙 AI 徹底改變網路釣魚生態",
-      "summary": "資安高層分享自身差點落入高擬真 AI 釣魚郵件陷阱的經驗。這顯示惡意攻擊者正利用生成式 AI 創造出極難辨識的精準詐騙手法。",
-      "url": "https://zdnet.co.kr/view/?no=20261211192950",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T08:00:03+09:00",
-      "keywords": [
-        "phishing",
-        "security",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 提高 AI 研究自動化風險評估並發布 RSI 預測論文",
-      "summary": "Anthropic 將 AI 研究自動化的風險評估從「低」調升至「不確實」，並延後次期模型的預訓練。同時發布研究預測，在「遞迴自我改善」（RSI）機轉下，AI 能力可能在 2028 年底前急遽加速。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-13T07:57:07+09:00",
-      "keywords": [
-        "Anthropic",
-        "RSI",
-        "AI safety",
-        "research"
-      ],
-      "related": []
-    },
-    {
-      "title": "預估三年內半數企業應用將採用「Vibe Coding」非開發者時代來臨",
-      "summary": "根據 Gartner 報告指出，未來幾年內將有大量企業應用透過 AI 進行「Vibe Coding」製作。這將使非技術背景的員工也能直接建構業務所需軟體，改變企業 IT 組織的角色。",
-      "url": "https://zdnet.co.kr/view/?no=20261213075121",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T07:57:00+09:00",
-      "keywords": [
-        "Vibe Coding",
-        "Gartner",
-        "AI",
-        "enterprise"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 上市一個月後納入那斯達克 100 指數",
-      "summary": "Claude 開發商 Anthropic 在掛牌上市僅一個月後，便宣佈將被納入那斯達克 100 指數。同時，AI 雲端公司 CoreWeave 則在此次調整中被移除。",
-      "url": "https://zdnet.co.kr/view/?no=20261213075026",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T07:50:26+09:00",
-      "keywords": [
-        "Anthropic",
-        "Nasdaq 100",
-        "CoreWeave"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 關於廣義黎曼猜想的證明通過 Lean 驗證",
-      "summary": "OpenAI 針對廣義黎曼猜想的數學證明已經通過了 Lean 互動式定理證實器的檢查。這項進展展示了 AI 在輔助複雜數學證明與嚴格驗證上的潛力。",
-      "url": "https://math.mit.edu/~drew/erh/",
-      "category": "研究",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-12T22:48:46+00:00",
-      "keywords": [
-        "OpenAI",
-        "Riemann Hypothesis",
-        "Lean"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10319,7 +10242,7 @@
     },
     "ms_research": {
       "count": 0,
-      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.microsoft.com/en-us/research/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "error": null
     },
     "meta_eng_ml": {
       "count": 0,
