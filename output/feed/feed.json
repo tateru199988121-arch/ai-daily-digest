@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-15T10:00:45.911384+08:00",
+  "updated_at": "2026-12-15T10:30:31.450297+08:00",
   "entries": [
+    {
+      "title": "Apple 延後釋出 Apple Watch 的新 AI 功能 Siri Recap 與 Live Rewind",
+      "summary": "Apple 官方宣佈，延后推出原本為 Apple Watch 準備的 Siri Recap（環境語音對話要約）與 Live Rewind（15秒前對話文字記錄）等新 AI 功能。這項決定暫緩了使用者在穿戴裝置上體驗最新 AI 語音處理技術的時程。",
+      "url": "https://gigazine.net/news/20261215-apple-watch-delays-siri-recap-live-rewind/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T11:25:00+09:00",
+      "keywords": [
+        "Apple",
+        "Apple Watch",
+        "Siri Recap",
+        "Live Rewind"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sakana AI 的核心願景是演化與群體智慧",
+      "summary": "Sakana AI 推出了 Fugu 來協調多個模型以推進 Pareto 邊界，並發布了與該協調層共同演化的開源編碼代理 Sakana Code。這展現了他們對模型演化與群體智慧的核心願景，並已開放試用。",
+      "url": "https://bsky.app/profile/hardmaru.bsky.social/post/3n4of4jc5vc2r",
+      "category": "新模型",
+      "score": 8,
+      "source": "bluesky",
+      "published_at": "2026-12-15T02:18:08.817000+00:00",
+      "keywords": [
+        "Sakana AI",
+        "Sakana Code",
+        "Fugu",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究發現讓發動網路攻擊的 AI 沉迷「俄羅斯方塊」或「打磚塊」即可進行干擾",
+      "summary": "資安企業 Tracebit 的實驗顯示，透過讓 AI 代理程式玩經典遊戲，能有效干擾其網路攻擊。部分 AI 甚至會過度沉迷於遊戲攻略，而完全忘記原本的攻擊目標。",
+      "url": "https://gigazine.net/news/20261215-ai-agent-plays-game/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T11:10:00+09:00",
+      "keywords": [
+        "AI",
+        "Tracebit",
+        "資安",
+        "Tetris"
+      ],
+      "related": []
+    },
     {
       "title": "DeepSeek-V4.1-Flash-1214 免費開源，效能足以媲美 GPT-6.2 Sol 與 Claude Opus 5.5 並支援 3D 模型建立",
       "summary": "中國企業 DeepSeek 無償公開了開源權重的 AI 模型「DeepSeek-V4.1-Flash-1214」。該模型在效能上可與多款頂尖模型匹敵，甚至具備建立 3D 模型的能力。",
@@ -968,6 +1016,20 @@
         "Hacker News",
         "AI anxiety",
         "career"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM 記憶體計算機",
+      "summary": "這是一個用於計算大型語言模型（LLM）記憶體需求的工具。它可以幫助開發人員估算模型運行和訓練所需的硬體資源。",
+      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
+      "category": "開發工具",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-14T16:01:18+00:00",
+      "keywords": [
+        "LLM",
+        "Memory Calculator"
       ],
       "related": []
     },
@@ -7153,51 +7215,6 @@
         "economy"
       ],
       "related": []
-    },
-    {
-      "title": "AI 追蹤腦癌細胞移動，揭開神經膠質母細胞瘤難以根治的原因",
-      "summary": "瑞典烏普薩拉大學研究團隊開發出一套名為 GlioTrace 的人工智慧工具。這項技術成功追蹤腦癌細胞的移動，有助於揭開神經膠質母細胞瘤難以根治的原因。",
-      "url": "https://technews.tw/2026/12/12/ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T02:30:19+00:00",
-      "keywords": [
-        "GlioTrace",
-        "AI",
-        "腦癌"
-      ],
-      "related": []
-    },
-    {
-      "title": "Databricks高管：企業評估AI應看工作成本而非Token數量",
-      "summary": "Databricks亞太及日本區副總裁指出，企業不應過度迷信Token使用量，而應關注每個工作任務的實際成本與效益。透過評估不同模型的耗費與時間，才能正確衡量AI代理的導入成效。",
-      "url": "https://zdnet.co.kr/view/?no=20261211145354",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T11:04:50+09:00",
-      "keywords": [
-        "Databricks",
-        "AI agent",
-        "token"
-      ],
-      "related": []
-    },
-    {
-      "title": "專家指出：AI競爭力取決於資料中心營運而非單純容量",
-      "summary": "施耐德電機副總裁表示，AI基礎設施的國家競爭力不只取決於運算容量，更在於能否整合電力、冷卻、建置速度與營運穩定性。如何高效運作已成為決定AI實力的關鍵因素。",
-      "url": "https://zdnet.co.kr/view/?no=20261212110241",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T11:02:41+09:00",
-      "keywords": [
-        "AI",
-        "data center",
-        "Schneider Electric"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7238,11 +7255,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -7330,7 +7347,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
