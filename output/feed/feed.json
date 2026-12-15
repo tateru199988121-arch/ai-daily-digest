@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T11:45:40.418093+08:00",
+  "updated_at": "2026-12-15T12:00:58.493133+08:00",
   "entries": [
+    {
+      "title": "即使是「沒有 API 的現有系統」AI 也能操作——不同於 RPA 與 CUA 的新方法",
+      "summary": "Techtouch 推出了「Techtouch UI Agent」，讓 AI 代理透過業務畫面直接操作系統。即使是沒有 API 的 Web 系統，也能在不修改系統的情況下自動執行從輸入到附件上傳的流程。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T12:45:00+09:00",
+      "keywords": [
+        "AI agent",
+        "Techtouch UI Agent",
+        "RPA",
+        "CUA"
+      ],
+      "related": []
+    },
     {
       "title": "Google 免費 AI 助理 Gemini Agent 推出，可代勞信件、購物與通話",
       "summary": "Google 在 Gemini app 推出全新 Gemini Agent 分頁，提供連續對話並能主動整理信件與行事曆。它還能替使用者登入網站、比價、結帳與打電話，目前已在特定國家免費推出。",
@@ -928,6 +944,22 @@
         "Typed decision models",
         "對抗性攻擊",
         "金融風險評估"
+      ],
+      "related": []
+    },
+    {
+      "title": "Irodori-TTS v5 技術報告",
+      "summary": "本文介紹了開源日語文字轉語音模型 Irodori-TTS v5，該模型採用基於流匹配（flow matching）訓練的擴散變壓器。單一模型即可支援從最長 120 秒的參考音訊中進行零樣本語音複製。",
+      "url": "https://huggingface.co/papers/2612.20156",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Irodori-TTS",
+        "TTS",
+        "flow matching",
+        "voice cloning"
       ],
       "related": []
     },
@@ -7715,7 +7747,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "nvidia_dev": {
@@ -7759,7 +7791,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 22,
       "error": null
     },
     "inside_tw": {
