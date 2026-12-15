@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-15T12:00:58.493133+08:00",
+  "updated_at": "2026-12-15T12:31:04.877788+08:00",
   "entries": [
+    {
+      "title": "支援連續對話的全新「Geminiエージェント」登場，Gemini Live同步推出即時處理任務的更新",
+      "summary": "Google宣佈免費全球推出透過與Gemini持續對話來完成任務的「Geminiエージェント」。同時，支援語音交談的Gemini Live也迎來能即時處理任務的更新。",
+      "url": "https://gigazine.net/news/20261215-gemini-agent/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T13:25:00+09:00",
+      "keywords": [
+        "Gemini",
+        "Gemini agent",
+        "Gemini Live",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "蠕蟲Shai-Hulud出現變種，鎖定AI程式碼助理而來",
+      "summary": "資安公司揭露名為AI Hulud的新型供應鏈攻擊，攻擊者利用竊取的GitHub權杖在儲存庫植入惡意AI代理設定檔。當開發者開啟受感染專案時，AI代理便會觸發惡意程式竊取憑證並進一步散布。",
+      "url": "https://www.ithome.com.tw/news/181316",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T12:24:00+08:00",
+      "keywords": [
+        "AI Hulud",
+        "supply chain attack",
+        "GitHub",
+        "AI assistant"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用AI將累積的2D圖面轉化為3D模型",
+      "summary": "丸紅資訊系統公司宣佈推出AI自動3D數據轉換服務「theia」的訂閱銷售。該服務能自動識別2D圖面的投影圖與尺寸，最快在1小時內生成可用於製造的3D模型，並支援多種參數化3D CAD格式。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T13:00:00+09:00",
+      "keywords": [
+        "theia",
+        "3D CAD",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "即使是「沒有 API 的現有系統」AI 也能操作——不同於 RPA 與 CUA 的新方法",
       "summary": "Techtouch 推出了「Techtouch UI Agent」，讓 AI 代理透過業務畫面直接操作系統。即使是沒有 API 的 Web 系統，也能在不修改系統的情況下自動執行從輸入到附件上傳的流程。",
@@ -809,6 +856,21 @@
       "related": []
     },
     {
+      "title": "Alpöge–Anonymous–Claude Lean 證明的驗證",
+      "summary": "本文探討了針對 Alpöge–Anonymous–Claude 的 Lean 形式化證明的驗證工作。這對於確保自動生成或輔助生成的數學與邏輯證明之正確性具有重要意義。",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+      "category": "研究",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-15T00:05:28+00:00",
+      "keywords": [
+        "Lean",
+        "proof verification",
+        "Claude"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI更新旗艦模型GPT-6.3 Astra，新增24小時持續推理與原生影音理解能力",
       "summary": "OpenAI推出新一代模型GPT-6.3 Astra，支援透過API自主執行任務長達24小時，並具備直接分析聲音與影片的原生理解能力。這項更新讓模型能反覆測試及修正解法，並自行提高取樣影格率以辨識細節。",
       "url": "https://www.ithome.com.tw/news/181279",
@@ -960,6 +1022,66 @@
         "TTS",
         "flow matching",
         "voice cloning"
+      ],
+      "related": []
+    },
+    {
+      "title": "CoGrow：用於掌握長視野任務的代理共演化",
+      "summary": "為了解決長視野任務，代理方法通常利用由大型預訓練模型驅動的高階規劃器，將任務分解為技能並調用低階控制器來執行。這項研究探討了如何透過共演化機制來提升代理處理複雜長任務的能力。",
+      "url": "https://huggingface.co/papers/2612.18192",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "agent",
+        "CoGrow",
+        "long-horizon tasks"
+      ],
+      "related": []
+    },
+    {
+      "title": "MSP：從權重空間程式設計到模型空間程式設計的基礎模型零梯度修復",
+      "summary": "基礎模型經常在分子手性等領域不變性上失敗，而在稀疏數據上微調又面臨遺忘風險。研究團隊介紹了模型空間程式設計（MSP），這是一種零梯度修復範式，允許單一修補程式共同修改基礎模型。",
+      "url": "https://huggingface.co/papers/2612.20369",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "MSP",
+        "foundation models",
+        "Weight-Space Programming"
+      ],
+      "related": []
+    },
+    {
+      "title": "具有時間延伸潛在動作世界模型的階層式強化學習",
+      "summary": "世界模型支援反事實推理和規劃，但在長視野任務中，預測誤差會隨視野累積而惡化。本研究透過時間抽象化來減少連續預測次數，藉此緩解預測誤差累積的問題。",
+      "url": "https://huggingface.co/papers/2612.20272",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "World Models",
+        "Hierarchical Reinforcement Learning",
+        "latent action"
+      ],
+      "related": []
+    },
+    {
+      "title": "MTVEdit-Bench：多輪影片編輯中可編輯性與影音品質的基準測試",
+      "summary": "在多輪影片編輯中，每次編輯後的剪輯都會成為下一次編輯的輸入，容易累積亮度損失、視覺偽影與音訊失真。該基準測試使用獨立控制項來探討重複編輯對影片品質的影響。",
+      "url": "https://huggingface.co/papers/2612.20174",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "MTVEdit-Bench",
+        "video editing",
+        "benchmark"
       ],
       "related": []
     },
@@ -7739,15 +7861,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 7,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -7791,7 +7913,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 22,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
