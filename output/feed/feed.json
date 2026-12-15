@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-16T03:31:53.326632+08:00",
+  "updated_at": "2026-12-16T04:01:01.175655+08:00",
   "entries": [
+    {
+      "title": "AI agents 正面臨繁重雜務的問題",
+      "summary": "雖然 AI agent 團隊已經完成了許多不可思議的任務，但目前很難評估它們實際上完成了多少實質工作。這顯示出 agent 在實際應用中遭遇了效率與產出衡量的瓶頸。",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T19:48:51+00:00",
+      "keywords": [
+        "AI agents",
+        "產業觀察",
+        "效率"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon Bedrock Guardrails 針對 AgentCore Policy 引入新效果支援",
+      "summary": "Amazon Bedrock Guardrails 現在在 AgentCore Policy 中支援四種新效果，包含輸入與輸出遮蔽、抑制輸出以及中斷輸出。開發者可以透過自然語言表達這些控制，並將其轉換為處理工具輸出和模型輸入的政策。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-15T19:38:01+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "Guardrails",
+        "AI agents",
+        "Policy"
+      ],
+      "related": []
+    },
     {
       "title": "使用 SageMaker AI 最佳化工具中的線上模型監控來監控、比較和改進模型",
       "summary": "Amazon SageMaker AI 線上模型監控每幾分鐘就會根據品質標準對模型的即時回答進行評分，且無需真實標籤。我們透過 SageMaker AI 最佳化工具進行端到端設定，以捕捉檢索退化、對較便宜的模型進行影子測試並進行微調。",
@@ -488,6 +519,21 @@
         "越戰老兵",
         "醫學研究",
         "MDS"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 解決了比爾猜想（Beal's Conjecture）",
+      "summary": "OpenAI 透過 PDF 文件宣佈解決了數學界的重大難題「比爾猜想」。這項突破展示了 AI 在高難度數學研究上的潛力與重大進展。",
+      "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "category": "研究",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-15T15:15:41+00:00",
+      "keywords": [
+        "OpenAI",
+        "Beal's Conjecture",
+        "數學"
       ],
       "related": []
     },
@@ -10095,42 +10141,11 @@
         "AI 規範"
       ],
       "related": []
-    },
-    {
-      "title": "展示 GPT-6 與 GPT-6.3 在 3D 重建任務上的差距",
-      "summary": "這則貼文比較了 GPT-6 與幾個月後的 GPT-6.3 在 3D 重建任務上的表現差距。透過讓兩者使用 Blender 重建牛頓紀念碑並進行導覽，展示了新版本能力的提升。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4iof36hp22n",
-      "category": "新模型",
-      "score": 8,
-      "source": "bluesky",
-      "published_at": "2026-12-12T19:48:01.252000+00:00",
-      "keywords": [
-        "GPT-6",
-        "GPT-6.3",
-        "Blender",
-        "3D"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 的 abc 猜想證明",
-      "summary": "OpenAI 發表了關於數學中著名難題「abc 猜想」的證明相關 PDF 文件。這展現了 AI 在高階數學理論研究與證明上的潛力與進展。",
-      "url": "https://news.hada.io/topic?id=38865&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T04:34:37+09:00",
-      "keywords": [
-        "OpenAI",
-        "abc 猜想",
-        "數學證明"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "deepmind": {
@@ -10158,7 +10173,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
@@ -10170,7 +10185,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
@@ -10190,7 +10205,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "pytorch": {
@@ -10218,7 +10233,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
