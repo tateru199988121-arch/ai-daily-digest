@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-15T16:31:29.625928+08:00",
+  "updated_at": "2026-12-15T17:01:38.488743+08:00",
   "entries": [
+    {
+      "title": "醫院遭受黑客攻擊不能只靠IT搶救！衛福部發布3大資安指引，揭露全院應變及復原機制",
+      "summary": "台灣衛福部發布3大醫療資安指引，要求醫院建立臨床、資安與資訊三組共同應變機制。透過事前授權、離線作業與隔離環境重建，確保醫院遭受駭客攻擊時仍能維持基本醫療服務。",
+      "url": "https://www.ithome.com.tw/news/181340",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T16:58:00+08:00",
+      "keywords": [
+        "資安",
+        "衛福部",
+        "醫療資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "針對AI編碼智能體的惡意蠕蟲入侵400多個GitHub儲存庫",
+      "summary": "資安研究發現名為「AI Hulud」的惡意程式攻擊活動，透過GitHub儲存庫攻擊AI編碼智能體。這導致開發者即使未親自執行惡意程式，AI在讀取專案時也可能使PC與帳號受害，形成新型態供應鏈攻擊。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218480",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T17:56:11+09:00",
+      "keywords": [
+        "AI編碼",
+        "惡意程式",
+        "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "梅里安-韋斯特公佈2026年度代表字為「Agency」：AI時代的人類主體性",
+      "summary": "美國辭書出版商梅里安-韋斯特宣佈將「Agency（能動性／主體性）」選為2026年度代表字。隨著AI具備代替人類判斷與行動的能力，人類的自主性與意誌發揮也成為重要的社會議題。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218491",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T17:41:46+09:00",
+      "keywords": [
+        "Agency",
+        "梅里安-韋斯特",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府明年將投入1200億韓元推動資安特化AI模型連線計畫",
+      "summary": "南韓政府為應對日益高漲的AI資安威脅，預計於明年投入1200億韓元確保網路安全特化AI模型的競爭力。南韓網際網路安全局（KISA）舉辦說明會，推動「網路安全特化基礎模型（特派模）」開發與產業應用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218482",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T17:34:02+09:00",
+      "keywords": [
+        "資安",
+        "AI模型",
+        "KISA"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 與 Anthropic 加密漏洞簡報因美國政府審查而延遲 6 周",
       "summary": "由於美國政府介入進行國家安全評估與應對準備，導致 OpenAI 和 Anthropic 關於先進 AI 模型加密漏洞的業界簡報延遲了約 6 周。這凸顯出當頂尖 AI 企業發現具備國安影響力的科學成果時，政府介入審查的程序正變得日益複雜。",
@@ -14,6 +74,21 @@
         "Anthropic",
         "加密漏洞",
         "美國政府"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI教導機器人思考，現在它們需要學會移動",
+      "summary": "現今的機器人在規劃方面表現出色，但仍無法可靠且快速地執行這些計劃。僅靠語義理解、網路資料或人類影片無法解決此問題，每項工作都必須在機器人實際環境中反覆練習。",
+      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-15T08:24:23+00:00",
+      "keywords": [
+        "機器人",
+        "AI",
+        "硬體"
       ],
       "related": []
     },
@@ -62,6 +137,21 @@
         "AI 員工",
         "企業自動化",
         "外販"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kakao分享小商戶AI成長戰略等簡訊",
+      "summary": "Kakao於首爾舉辦「Kakao Business Fair 2026」，吸引約4000名小商戶與小型品牌參與。會中介紹了「AI Business Manager」與「Kanana 상담매니저」等服務，展現如何利用AI推動業務成長。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218458",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T17:00:00+09:00",
+      "keywords": [
+        "Kakao",
+        "AI Business Manager",
+        "小商戶"
       ],
       "related": []
     },
@@ -1919,6 +2009,21 @@
         "humanoid control",
         "motion diffusion",
         "robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "ArtRL：針對智能體強化學習的線上自適應任務重寫",
+      "summary": "長序列任務的智能體強化學習（RL）是LLM訓練的關鍵階段，但隨著策略改善常面臨效能停滯問題。本文介紹了ArtRL方法，透過動態調整任務來解決過於簡單或無法達成的任務所造成的學習訊號缺乏。",
+      "url": "https://huggingface.co/papers/2612.21970",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Agentic RL",
+        "LLM",
+        "ArtRL"
       ],
       "related": []
     },
@@ -8495,51 +8600,6 @@
         "US"
       ],
       "related": []
-    },
-    {
-      "title": "任務框架會改變 Claude Code 的運作方式嗎？",
-      "summary": "針對 Claude 程式碼生成效率的疑慮，學者針對 AI 代理 Claude Code 進行了初步研究，探討提供輸出使用與審查資訊（任務框架）是否會改變其程式碼生成行為。這有助於了解如何透過調整提示與背景資訊來優化 AI 開發工具的表現。",
-      "url": "https://gigazine.net/news/20261212-claude-sabotages/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-12T18:00:00+09:00",
-      "keywords": [
-        "Claude Code",
-        "AI agent",
-        "Xinya Du"
-      ],
-      "related": []
-    },
-    {
-      "title": "比爾蓋茲認為黃仁勳並非不可取代，並批評川普介入 NVIDIA 董事會決策",
-      "summary": "在科技領袖聲援黃仁勳之際，微軟創辦人比爾蓋茲公開表示 NVIDIA 擁有足夠人才延續技術優勢，並非無可取代。同時，他也質疑川普政府介入企業人事與董事會決策的做法。",
-      "url": "https://www.inside.com.tw/article/43157-bill-gates-jensen-huang-nvidia-trump-intervention",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-12T16:58:00+08:00",
-      "keywords": [
-        "NVIDIA",
-        "黃仁勳",
-        "比爾蓋茲"
-      ],
-      "related": []
-    },
-    {
-      "title": "翻出你的 Game Boy 老卡帶！Vibe Coding 為復古遊戲硬體解鎖新玩法",
-      "summary": "任天堂早期的遊戲卡帶隱藏了許多有趣的硬體，如復古相機與震動馬達等。現在透過 AI 寫程式工具，玩家可以輕鬆為這些老舊的遊戲硬體開發出全新用途。",
-      "url": "https://www.inside.com.tw/article/43156-epilogue-operator-sdk-nintendo-cartridges-vibe-coding",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-12T16:42:00+08:00",
-      "keywords": [
-        "Game Boy",
-        "Vibe Coding",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8580,7 +8640,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hn": {
@@ -8588,7 +8648,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 28,
+      "count": 29,
       "error": null
     },
     "nvidia_dev": {
@@ -8612,7 +8672,7 @@
       "error": null
     },
     "bair": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "simon_willison": {
@@ -8620,7 +8680,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "wired_ai": {
@@ -8632,7 +8692,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
