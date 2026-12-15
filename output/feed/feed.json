@@ -1,6 +1,118 @@
 {
-  "updated_at": "2026-12-15T15:31:32.480800+08:00",
+  "updated_at": "2026-12-15T16:01:12.631757+08:00",
   "entries": [
+    {
+      "title": "Anthropic 企業版 Claude 導入「模型路由器」，自動依工作任務選擇最佳模型",
+      "summary": "Anthropic 在企業版 Claude 中推出了「模型路由器」（Model Router）測試功能，能根據對話與任務難度自動選擇最合適的 AI 模型與推理水準。這項功能有助於企業在控制成本的同時，讓員工在適當的業務上使用高效能模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T16:57:46+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Model Router",
+        "Enterprise"
+      ],
+      "related": []
+    },
+    {
+      "title": "Perplexity 以 47 兆韓元估值完成新一輪融資，輝達參與投資",
+      "summary": "Perplexity 成功完成新一輪融資，其企業估值較前次暴增 75% 達到 350 億美元（約 47 兆韓元），輝達也參與了這筆重大投資。隨著企業用 AI 代理業務的成長，其企業客戶營收已佔總營收的一半。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218484",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T16:53:46+09:00",
+      "keywords": [
+        "Perplexity",
+        "Nvidia",
+        "AI agent",
+        "funding"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國對 Meta 發布臨時命令：禁止封鎖 WhatsApp 內的競爭對手 AI 代理",
+      "summary": "英國競爭市場管理局（CMA）對 Meta 發布臨時命令，要求其在調查期間不得封鎖其他競爭對手的 AI 代理使用 WhatsApp。此舉旨在防止 Meta 利用通訊軟體市場的支配地位，為自身的 AI 代理「Muse」營造不公平的競爭環境。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218474",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T16:40:44+09:00",
+      "keywords": [
+        "Meta",
+        "WhatsApp",
+        "CMA",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "三星電子運用 AI 通信網實證機器人應用：仁川執行安全檢測、靈岩進行精密焊接",
+      "summary": "三星電子攜手韓國電信商，在工業現場利用 AI 5G 獨立組網（SA）通信技術實證物理 AI 服務。其中包含在仁川石化廠透過巡邏機器人即時分析影像來偵測火災與異常，以及在靈岩造船廠測試四足步行機器人進行精密焊接。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218446",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T16:38:02+09:00",
+      "keywords": [
+        "Samsung",
+        "AI-RAN",
+        "robotics",
+        "5G SA"
+      ],
+      "related": []
+    },
+    {
+      "title": "降低病患風險警報漏報率：全南大學等團隊驗證 AI 早期預警系統效能",
+      "summary": "國際聯合研究團隊開發了一款可預測患者病情惡化的 AI 系統，並成功驗證其早期預警效能。結果顯示，導入 AI 系統後，主要風險警報的漏報率從原本的 26% 至 29% 顯著降低至 9% 至 15%。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218448",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T16:36:32+09:00",
+      "keywords": [
+        "AI healthcare",
+        "early warning",
+        "patient safety",
+        "medical AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "引領公教體系擁抱 AI 浪潮！宏庭科技取得 Google Cloud 公部門與教育專業認證",
+      "summary": "宏庭科技宣佈取得 Google Cloud 的公部門與教育機構專業認證，證明其在協助政府機關與大專院校推動數位轉型上具備深厚實力。此認證突顯了其在雲端與 AI 應用中兼顧資安合規與服務品質的專業表現。",
+      "url": "https://www.inside.com.tw/article/43181-Microfusion%20Technology",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-15T15:32:00+08:00",
+      "keywords": [
+        "Microfusion",
+        "Google Cloud",
+        "public sector",
+        "digital transformation"
+      ],
+      "related": []
+    },
+    {
+      "title": "上班族 AI 學習從「學」轉為「習」：休넷發布 AI 學習趨勢報告",
+      "summary": "韓國企業教育機構休넷發布的報告指出，職場上的 AI 學習已從單純學習工具用法，轉為在實際業務中應用 AI。這項趨勢反映在近年來相關課程需求的大幅成長上。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218479",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T16:30:08+09:00",
+      "keywords": [
+        "Hunet",
+        "AI learning",
+        "L&D",
+        "workplace"
+      ],
+      "related": []
+    },
     {
       "title": "任天堂更新官方 eShop 指南以排除劣質 AI 遊戲",
       "summary": "為了清理線上商店中充斥的劣質 AI 遊戲與未加工的資產搬運遊戲，任天堂更新並實施了更嚴格的指南。此舉旨在維持官方平台的遊戲品質，打擊濫用自動化工具產生的抄襲作品。",
@@ -73,6 +185,22 @@
         "Cloudflare",
         "AI computing",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "技術產業正在拋棄 50 年來累積的軟體工程智慧",
+      "summary": "隨著 LLM 大幅降低寫程式的成本，許多企業反而將低品質程式碼堆疊至既有架構中。這導致技術產業開始忽視過去 50 年來累積的軟體工程原則與技術負債管理智慧。",
+      "url": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T15:38:54+09:00",
+      "keywords": [
+        "software engineering",
+        "LLM",
+        "tech debt",
+        "code quality"
       ],
       "related": []
     },
@@ -1691,6 +1819,70 @@
         "Time-Series",
         "Anomaly Detection",
         "In-Context Comparison"
+      ],
+      "related": []
+    },
+    {
+      "title": "CG-DIS：針對消費級筆電的節能大型語言模型動態推論技術",
+      "summary": "研究提出信心閘控動態推論技術，旨在解決消費級筆電上同時運行大小模型時的能源消耗問題。實驗顯示，傳統基於提示詞的路由器在多個基準測試中幾乎無法帶來顯著效益。",
+      "url": "https://huggingface.co/papers/2612.19911",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "CG-DIS",
+        "LLM",
+        "dynamic inference",
+        "laptop"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ego-MINT：從自我中心人類與機器人數據學習通用操作策略",
+      "summary": "Ego-MINT 旨在解決結合機器人示範、人類示範與未標註自我中心影片訓練視覺-語言-動作政策時的實體不匹配與不對稱監督問題。這項研究克服了異質性數據中精確軌跡難以轉移的挑戰，提取出抽象的行為模式。",
+      "url": "https://huggingface.co/papers/2612.19892",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Ego-MINT",
+        "VLA",
+        "robotics",
+        "multimodal"
+      ],
+      "related": []
+    },
+    {
+      "title": "CAMEL 框架：擴展代理系統與應用的綜合框架",
+      "summary": "CAMEL 框架旨在提供一個研究基礎設施，用以尋找代理系統的規模化定律。該研究假設代理系統的擴展潛力源自於代理數量、環境以及演化機制的規模化。",
+      "url": "https://huggingface.co/papers/2612.18082",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "CAMEL",
+        "multi-agent",
+        "agent systems",
+        "framework"
+      ],
+      "related": []
+    },
+    {
+      "title": "RuqLM：小型阿拉伯語語言模型的規模化研究",
+      "summary": "本研究探討了阿拉伯語小型語言模型在表面形式、詞彙多樣性與實體持久性上的規模化表現。研究指出，相較於英文的小型模型，阿拉伯語在詞形黏著與性別一致性等方面有其獨特的發展曲線。",
+      "url": "https://huggingface.co/papers/2612.19103",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "RuqLM",
+        "Arabic",
+        "LLM",
+        "scale"
       ],
       "related": []
     },
@@ -8259,7 +8451,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 10,
       "error": null
     },
     "hn": {
@@ -8267,7 +8459,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 23,
+      "count": 27,
       "error": null
     },
     "nvidia_dev": {
@@ -8291,7 +8483,7 @@
       "error": null
     },
     "bair": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "simon_willison": {
@@ -8311,11 +8503,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
