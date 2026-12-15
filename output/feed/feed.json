@@ -1,6 +1,112 @@
 {
-  "updated_at": "2026-12-15T14:31:09.488510+08:00",
+  "updated_at": "2026-12-15T15:01:16.560833+08:00",
   "entries": [
+    {
+      "title": "百度、騰訊與阿里新型AI模型中發現NVIDIA出口管制Blackwell GPU痕跡",
+      "summary": "報告指出百度、騰訊與阿里的AI模型和公開數據中，留有美國出口管制的 NVIDIA Blackwell GPU 特殊運算模式或使用痕跡。這顯示中國境內可能有多處設施配備了受管制的晶片進行模型訓練。",
+      "url": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T16:00:00+09:00",
+      "keywords": [
+        "Baidu",
+        "NVIDIA",
+        "Blackwell"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare 簽署 115 億美元 AI 運算合約，算力供應擴大至網路基礎設施企業",
+      "summary": "Cloudflare 與美國主要 AI 企業簽署了金額達 86 億美元、為期 7 年的龐大運算供應合約。隨著 AI 代理（Agent）興起推動 CPU 需求增長，AI 運算資源的競爭已延伸至網路基礎設施領域。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218477",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T15:41:32+09:00",
+      "keywords": [
+        "Cloudflare",
+        "AI computing",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "甲骨文稱AI基建資金已備足至2030年，將靠客戶與供應商延後1,100億美元支出",
+      "summary": "甲骨文公佈財報顯示雲端營收強勁，並表示建置 AI 資料中心的投資資金已到位。公司已交付 OpenAI 所需算力，藉此回應外界對其財務狀況的質疑。",
+      "url": "https://www.inside.com.tw/article/43178-oracle-ai-data-center-fully-funded-fy2030",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-15T14:33:00+08:00",
+      "keywords": [
+        "Oracle",
+        "OpenAI",
+        "AI data center"
+      ],
+      "related": []
+    },
+    {
+      "title": "專欄：實體 AI，簡單好用才能大賣",
+      "summary": "創投與產業專家探討實體 AI（Physical AI）機器人何時能迎來大量導入與商業爆發。文章指出，降低使用門檻與提供完整的解決方案是產品能否普及的關鍵條件。",
+      "url": "https://zdnet.co.kr/view/?no=20261215145414",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T15:29:36+09:00",
+      "keywords": [
+        "Physical AI",
+        "robotics",
+        "VC"
+      ],
+      "related": []
+    },
+    {
+      "title": "GenesisNest 推出企業專屬 AI 知識解決方案「AnsPick」",
+      "summary": "GenesisNest 推出旨在解決企業痛點的 AI 知識解決方案「AnsPick」。該方案能針對不同企業的產品、規定與工作方式提供精準解答，同時兼顧企業內部資料的安全需求。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218472",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T15:26:41+09:00",
+      "keywords": [
+        "GenesisNest",
+        "AnsPick",
+        "AI knowledge solution"
+      ],
+      "related": []
+    },
+    {
+      "title": "騰訊與阿里模型出現「Blackwell」使用痕跡，中國AI企業增至6家",
+      "summary": "獨立研究機構報告指出，騰訊與阿里的AI模型中發現了美國出口管制對象 Nvidia Blackwell GPU 的運算痕跡。這顯示中國已有6家AI企業被發現可能透過偽裝或其他方式使用受管制的晶片。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218471",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T15:26:02+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Blackwell",
+        "Tencent",
+        "Alibaba"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rebellions 朴成鉉：將韓國打造成「NPU的故鄉」，大型商業化僅剩一步之遙",
+      "summary": "南韓AI半導體企業 Rebellions 舉辦公部門AI轉型（AX）會議，積極推動國產神經網路處理器（NPU）的應用。此舉旨在擴大國產AI半導體在公共領域的普及與商業化進程。",
+      "url": "https://zdnet.co.kr/view/?no=20261215151251",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T15:22:19+09:00",
+      "keywords": [
+        "Rebellions",
+        "NPU",
+        "AX"
+      ],
+      "related": []
+    },
     {
       "title": "企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
       "summary": "面對日益嚴峻的 AI 攻擊態勢，資安院呼籲企業建立「誤停不究責」機制，以解決無主資產持續曝險的問題。透過尖叫測試與責任反轉，協助企業加速清理舊系統並縮減攻擊面。",
@@ -137,6 +243,21 @@
         "聯合國",
         "AI風險",
         "兒童安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "紅帽修復超過1000個未公開的安全性漏洞，強化AI威脅應對",
+      "summary": "紅帽透過「Lightwell」工具尋找並修復了傳統安全工具難以偵測的軟體漏洞，涵蓋超過1000個新發現的漏洞。此舉旨在加強對AI基礎設施與企業Java環境的安全威脅應對能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261215140315",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T14:03:29+09:00",
+      "keywords": [
+        "Red Hat",
+        "Lightwell",
+        "security vulnerabilities"
       ],
       "related": []
     },
@@ -1424,6 +1545,21 @@
       "related": []
     },
     {
+      "title": "Valen-Decision-1.5 技術報告",
+      "summary": "Valen-Decision-1.5 是一個包含五個快速、非深思熟慮（System One）多模態決策模型的開源系列。模型能在單次前向傳遞中直接返回預測機率，而無需解碼文字。",
+      "url": "https://huggingface.co/papers/2612.19976",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Valen-Decision-1.5",
+        "multimodal",
+        "decision models"
+      ],
+      "related": []
+    },
+    {
       "title": "具有時間延伸潛在動作世界模型的階層式強化學習",
       "summary": "世界模型支援反事實推理和規劃，但在長視野任務中，預測誤差會隨視野累積而惡化。本研究透過時間抽象化來減少連續預測次數，藉此緩解預測誤差累積的問題。",
       "url": "https://huggingface.co/papers/2612.20272",
@@ -1465,6 +1601,21 @@
         "LoopServe",
         "LoopLMs",
         "Transformer"
+      ],
+      "related": []
+    },
+    {
+      "title": "AuxGeoWAM：世界動作模型的輔助幾何去噪",
+      "summary": "這篇論文探討世界動作模型（WAMs）在機器人操作學習中的應用，指出重建場景外觀並未能明確約束夾爪、物體與放置目標之間的相對3D位置。這有助於改善機器人視覺預測與動作生成的準確性。",
+      "url": "https://huggingface.co/papers/2612.21728",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "World action models",
+        "AuxGeoWAM",
+        "robotic manipulation"
       ],
       "related": []
     },
@@ -8099,37 +8250,6 @@
         "資料中心"
       ],
       "related": []
-    },
-    {
-      "title": "MiniMax 限制 M4 模型加密破解能力，中國 AI 亦開始調整公開尺度",
-      "summary": "MiniMax 在開發最新 AI 模型 M4 時發現其加密破解能力超出預期，為防止技術遭惡意濫用，決定在公開版本中限制部分功能。此舉顯示即使採用開源策略的中國 AI 企業，也開始針對高風險領域調整模型的公開範圍。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218365",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T15:51:58+09:00",
-      "keywords": [
-        "MiniMax",
-        "M4",
-        "AI安全",
-        "開源策略"
-      ],
-      "related": []
-    },
-    {
-      "title": "終端機用編碼代理 Crush 1.0 發布",
-      "summary": "Crush 是一款可連接所需 AI 模型並在終端機中執行程式碼修改與指令的編碼代理。1.0 版本新增了使用者與代理可互相交出鍵盤控制權的互動式終端機，並針對長對話進行智慧壓縮以節省上下文空間。",
-      "url": "https://news.hada.io/topic?id=38845&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-12T15:38:17+09:00",
-      "keywords": [
-        "Crush",
-        "Turtle",
-        "AI coding agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8170,15 +8290,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
-      "count": 19,
+      "count": 21,
       "error": null
     },
     "nvidia_dev": {
@@ -8222,11 +8342,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "jp_itmedia_ai": {
