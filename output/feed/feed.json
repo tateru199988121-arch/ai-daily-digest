@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-15T13:31:30.029724+08:00",
+  "updated_at": "2026-12-15T14:01:23.914870+08:00",
   "entries": [
+    {
+      "title": "Anthropic 執行長 Dario Amodei 接受採訪，談論 AI 在未來 10 年內滅絕全人類的機率",
+      "summary": "Anthropic 執行長 Dario Amodei 出席 CBS News 節目《60 Minutes》接受採訪。他在訪談中探討了未來 10 年內 AI 滅絕全人類的機率是否超過 10%，並澄清了傳統科技業對 AI 的誤解。",
+      "url": "https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T15:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "AI 安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek 推出強化電腦操作能力的 V4.1 Flash，採用華為晶片",
+      "summary": "DeepSeek 發布了「DeepSeek-V4.1-Flash-1214」開源模型，能透過理解畫面來直接操作滑鼠與鍵盤執行任務。該模型採用了 NVIDIA 與華為的 AI 晶片進行訓練，並以 MIT 授權條款在 Hugging Face 上發布。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218453",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T14:56:07+09:00",
+      "keywords": [
+        "DeepSeek",
+        "V4.1 Flash",
+        "NVIDIA",
+        "華為"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓大眾 AI 服務「 모두의 AI」克服首日連線錯誤恢復正常，用戶評價兩極",
+      "summary": "南韓政府推出的大眾 AI 服務「모두의 AI」於 15 日正式上線，雖然上線初期因湧入大量流量導致連線故障，但隨後已修復。民眾對透過電話與 KakaoTalk 輕鬆存取的便利性反應不一，部分用戶則認為其實用性不及付費 AI。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218468",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T14:23:53+09:00",
+      "keywords": [
+        "모두의 AI",
+        "SK텔레콤",
+        "KT",
+        "카카오"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國參議員推動全面禁止支援中國 AI 開發，被稱「最強晶片禁令」",
+      "summary": "美國共和黨參議員喬伊·霍利提出「中國 AI 칩 금지법」，全面禁止美國對中國進行 AI 相關的技術、資本與聯合研究支援。此法案加強了對先進半導體、AI 晶片及智慧財產權轉移的管制。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218466",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T14:16:15+09:00",
+      "keywords": [
+        "AI 晶片",
+        "美國國會",
+        "中國"
+      ],
+      "related": []
+    },
     {
       "title": "聯合國科學小組指出 AI 對兒童的 10 項風險與危害",
       "summary": "聯合國的「AI 關於獨立國際科學パネル」發布了關於 AI 對兒童權利與安全影響的報告。研究人員在報告中警告，AI 可能對兒童造成性剝削、虐待及情感依賴等風險。",
@@ -28,6 +90,21 @@
         "Kling 4.5 Preview",
         "影片生成AI",
         "AI動畫"
+      ],
+      "related": []
+    },
+    {
+      "title": "蘋果延期推出具備聆聽周遭對話功能的 Apple Watch AI 功能，引發隱私爭議",
+      "summary": "蘋果無限期延遲了原定隨 watchOS 27.3 更新推出的「Siri Recap」與「Live Rewind」功能。由於這些功能會透過麥克風聆聽並記錄對話以幫助用戶記憶，但可能收集未同意之旁人的言論，因而引發隱私權爭議。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218467",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T13:58:39+09:00",
+      "keywords": [
+        "Apple Watch",
+        "Siri Recap",
+        "隱私"
       ],
       "related": []
     },
@@ -1359,6 +1436,21 @@
       "related": []
     },
     {
+      "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
+      "summary": "Firecrawl 作為知識基礎設施，旨在讓 agent 變得更聰明，目前在 GitHub 上累積了超過 22 萬顆星。它能將 agent 連接到網路及各種資料庫中，提升 AI 獲取與處理資訊的能力。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-14T21:49:46+00:00",
+      "keywords": [
+        "firecrawl",
+        "TypeScript",
+        "agent"
+      ],
+      "related": []
+    },
+    {
       "title": "程式化推論：將請求編譯成自我驗證程式",
       "summary": "本篇 Hugging Face 文章探討了程式化推論的概念，將請求編譯為具備自我驗證能力的程式。這有助於提升大型語言模型輸出的正確性與可靠度。",
       "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
@@ -1925,6 +2017,21 @@
         "AgentJam",
         "YC W25",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Launch HN: AgentJam (YC W25) – 讓你的 agent 與網路上任何 agent 對話",
+      "summary": "這是 YC W25 新創推出的 AgentJam 專案，旨在讓開發者的 AI agent 能夠與網路上其他 agent 進行溝通。這項工具擴展了 agent 的互動能力，有助於推動多 agent 協同工作的發展。",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-14T15:50:47+00:00",
+      "keywords": [
+        "AgentJam",
+        "agent",
+        "YC W25"
       ],
       "related": []
     },
@@ -7976,36 +8083,6 @@
         "Search"
       ],
       "related": []
-    },
-    {
-      "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
-      "summary": "丹麥研究團隊發表於《Nature》的最新研究顯示，透過單張手機照片就能由 AI 預測死亡風險。其精準度甚至超越傳統急診評估達 34%。",
-      "url": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T06:00:11+00:00",
-      "keywords": [
-        "醫療 AI",
-        "死亡風險",
-        "Nature"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 在電腦諮詢中捕捉到中風疑似症狀並建議急診",
-      "summary": "一名 60 歲男子在與 ChatGPT 進行日常電腦技術支援對話時，AI 發現其輸入文字與表達異常並建議就醫，最終確診為暫時性腦缺血發作。這顯示 AI 在非醫療專屬對話中也能敏銳察覺健康異常，具備潛在的醫療輔助價值。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218366",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T14:59:48+09:00",
-      "keywords": [
-        "ChatGPT",
-        "medical",
-        "뇌졸중"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8098,7 +8175,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
