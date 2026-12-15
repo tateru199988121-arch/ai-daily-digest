@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-15T11:30:34.404279+08:00",
+  "updated_at": "2026-12-15T11:45:40.418093+08:00",
   "entries": [
+    {
+      "title": "Google 免費 AI 助理 Gemini Agent 推出，可代勞信件、購物與通話",
+      "summary": "Google 在 Gemini app 推出全新 Gemini Agent 分頁，提供連續對話並能主動整理信件與行事曆。它還能替使用者登入網站、比價、結帳與打電話，目前已在特定國家免費推出。",
+      "url": "https://www.inside.com.tw/article/43174-google-gemini-agent-tab-proactive-chat-free-us-canada-australia-south-korea",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-15T11:37:00+08:00",
+      "keywords": [
+        "Gemini Agent",
+        "Google",
+        "AI 助理",
+        "App"
+      ],
+      "related": []
+    },
     {
       "title": "東京大學新創Parakeet推出僅靠CPU就能進行語音轉文字的AI模型「Kanaria v1.0」",
       "summary": "源自東京大學的新創公司 Parakeet 推出了語音辨識模型「Kanaria v1.0」。這款模型屬於相對輕量級的架構，讓沒有配備高階GPU的個人電腦也能單靠CPU進行高速的語音轉文字處理。",
@@ -809,6 +825,22 @@
       "related": []
     },
     {
+      "title": "NexTron：迎向前端模型的次世代訓練引擎",
+      "summary": "Physion Labs 推出了 NexTron 這款 GPU-agnostic 的訓練引擎，打破模型規模與訓練效率的傳統依賴關係。這項創新展示了軟體在推動前端智慧發展成本上的重要關鍵。",
+      "url": "https://huggingface.co/papers/2612.20313",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "NexTron",
+        "Physion Labs",
+        "GPU-agnostic",
+        "模型訓練"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領導者的書櫃] 透過 Claude Code 進行 Agentic Coding",
       "summary": "這本書探討了超越傳統 Prompt 撰寫、如何設計與控制 AI Agent 工作方式的能力。作者透過 Claude Code 的基礎設定到複雜開發任務管理，逐步介紹如何建立系統化的開發工作流程。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218279",
@@ -881,6 +913,21 @@
         "PhysHow",
         "Coding agents",
         "Physical Experience"
+      ],
+      "related": []
+    },
+    {
+      "title": "適應成本低、攻擊容易：具備相同決策模型的對抗性漏洞",
+      "summary": "研究發現，開發者快速適應並部署的 Typed decision models 雖然建置成本低，但也更容易遭到對抗性攻擊。這類模型在金融風險評估等敏感決策中，容易被透過圖像擾動等方式進行攻擊。",
+      "url": "https://huggingface.co/papers/2612.16507",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Typed decision models",
+        "對抗性攻擊",
+        "金融風險評估"
       ],
       "related": []
     },
@@ -7620,21 +7667,6 @@
         "national security"
       ],
       "related": []
-    },
-    {
-      "title": "從例行整理到資料產品，資料代理如何為企業 AI 打好地基",
-      "summary": "隨著企業加速導入人工智慧，資料是否能即時且可靠地供 AI 使用成為核心門檻。資料代理（Data Agent）的導入正協助企業從例行資料整理邁向資料產品，打好 AI 應用地基。",
-      "url": "https://technews.tw/2026/12/12/how-data-agents-can-help-enterprises-scale-ai/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T03:30:55+00:00",
-      "keywords": [
-        "資料代理",
-        "企業 AI",
-        "資料產品"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7683,7 +7715,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "nvidia_dev": {
@@ -7727,11 +7759,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
