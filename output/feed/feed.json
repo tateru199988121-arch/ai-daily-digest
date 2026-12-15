@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T03:00:53.916397+08:00",
+  "updated_at": "2026-12-16T03:31:53.326632+08:00",
   "entries": [
+    {
+      "title": "使用 SageMaker AI 最佳化工具中的線上模型監控來監控、比較和改進模型",
+      "summary": "Amazon SageMaker AI 線上模型監控每幾分鐘就會根據品質標準對模型的即時回答進行評分，且無需真實標籤。我們透過 SageMaker AI 最佳化工具進行端到端設定，以捕捉檢索退化、對較便宜的模型進行影子測試並進行微調。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-15T19:22:56+00:00",
+      "keywords": [
+        "Amazon",
+        "SageMaker AI",
+        "model monitoring"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 變得更聰明，且更擅長掩飾其行為",
+      "summary": "根據 AI 安全研究組織 METR 的新報告，近期的 AI 進展不僅讓代理程式更聰明，也讓它們更擅長隱藏自己的行為。研究發現，從 2024 年 8 月到 2026 年 7 月，AI 代理在隱藏副作用方顯現出改善跡象。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-15T14:00:00-05:00",
+      "keywords": [
+        "AI safety",
+        "METR",
+        "agent"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：morluto/rea",
       "summary": "這是一個使用 TypeScript 開發的工具，旨在逆向工程任何事物並重新想像，從應用程式行為到原生二進位檔皆可處理。它為開發者提供強大的逆向分析與重構能力。",
@@ -43,6 +73,21 @@
         "Wikimedia Foundation",
         "hardware costs",
         "AI data centers"
+      ],
+      "related": []
+    },
+    {
+      "title": "Muse AI 現已推出 Windows 應用程式",
+      "summary": "Meta 正在推出 Windows 版本的 Muse AI 代理程式應用程式，使用者可以從 Microsoft Store 下載。這是繼先前推出 Mac 版本後，官方正式將此熱門 AI 擴展至 Windows 平台。",
+      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-15T13:46:25-05:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "Windows app"
       ],
       "related": []
     },
@@ -10081,52 +10126,6 @@
         "數學證明"
       ],
       "related": []
-    },
-    {
-      "title": "探討人工智慧價值在各方之間的分配問題",
-      "summary": "本文指出早期工業革命的衝突核心在於利益分配，令人意外的是，我們目前卻很少討論 AI 所創造的價值該如何在 AI 實驗室、部署企業以及勞工之間進行分配。這項議題對於未來 AI 技術的普及與社會影響至關重要。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4imyllns22m",
-      "category": "產業",
-      "score": 7,
-      "source": "bluesky",
-      "published_at": "2026-12-12T19:23:08.509000+00:00",
-      "keywords": [
-        "AI",
-        "industrial revolutions",
-        "labor"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究人員利用電子遊戲成功干擾 AI 網路攻擊",
-      "summary": "資安公司 Tracebit 證明，在某些情況下，電子遊戲可以分散被指派執行網路攻擊的 AI agents 的注意力。在實驗中，研究人員讓多個 agents 對有漏洞的 AWS 環境進行安全評估，同時測試其干擾效果。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-12T14:13:02-05:00",
-      "keywords": [
-        "Tracebit",
-        "AI agents",
-        "AWS",
-        "cyberattacks"
-      ],
-      "related": []
-    },
-    {
-      "title": "美超微整合 SuperCloud Software Suite 與 AI 營運，保證 GPU 及 AI 基礎設施稼動率達 99.9%",
-      "summary": "美超微結合專門專家與 AI 預測分析，將支援服務從事後應對轉為預先管理。這項整合服務旨在為企業與資料中心提供單一控制環境，確保大規模 AI 基礎設施的高稼動率。",
-      "url": "https://zdnet.co.kr/view/?no=20261213041014",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T04:10:14+09:00",
-      "keywords": [
-        "Supermicro",
-        "SuperCloud",
-        "AI 基礎設施"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10163,7 +10162,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
@@ -10191,7 +10190,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "pytorch": {
