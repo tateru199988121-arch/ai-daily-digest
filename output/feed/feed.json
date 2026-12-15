@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-15T11:01:02.778038+08:00",
+  "updated_at": "2026-12-15T11:30:34.404279+08:00",
   "entries": [
+    {
+      "title": "東京大學新創Parakeet推出僅靠CPU就能進行語音轉文字的AI模型「Kanaria v1.0」",
+      "summary": "源自東京大學的新創公司 Parakeet 推出了語音辨識模型「Kanaria v1.0」。這款模型屬於相對輕量級的架構，讓沒有配備高階GPU的個人電腦也能單靠CPU進行高速的語音轉文字處理。",
+      "url": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T12:22:00+09:00",
+      "keywords": [
+        "Kanaria v1.0",
+        "Parakeet",
+        "ASR",
+        "CPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek更新V4.1 Flash模型，強化自主電腦操作與AI自我改進能力",
+      "summary": "DeepSeek釋出V4.1 Flash模型更新，除了顯著強化AI代理人自主操作電腦及處理複雜任務的表現外，還進一步加快了執行長行程任務時的速度。",
+      "url": "https://www.ithome.com.tw/news/181305",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T11:03:00+08:00",
+      "keywords": [
+        "DeepSeek",
+        "V4.1 Flash",
+        "AI Agent",
+        "Model Update"
+      ],
+      "related": []
+    },
+    {
+      "title": "Theori與Naver團隊簽署資安MOU，透過AI模擬攻擊「Xint」擴大合作",
+      "summary": "AI資安企業Theori宣布與Naver及Naver Pay簽署資訊安全業務合作備忘錄。三方將在先前導入AI自主滲透測試平台「Xint」的基礎上，進一步在模擬攻擊、AI資安技術研發及專業人才培育等方面展開長期合作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218462",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T12:01:36+09:00",
+      "keywords": [
+        "Theori",
+        "Naver",
+        "Xint",
+        "AI Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "NASA與能源部等約80個美國政府機構暴露於大規模AI駭客攻擊中",
+      "summary": "資安業者分析資料顯示，美國NASA、能源部及專利商標局等約80個聯邦與地方政府機構，遭受了利用AI發動的大規模駭客攻擊。此次攻擊在微軟發布網頁伺服器軟體安全修補程式後短短數小時內便展開。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218449",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T12:00:48+09:00",
+      "keywords": [
+        "NASA",
+        "Cyberattack",
+        "AI",
+        "Microsoft"
+      ],
+      "related": []
+    },
+    {
+      "title": "倒閉潮達歷史新高水準，AI將如何改變「街頭房仲業」？",
+      "summary": "傳統且高度依賴人工的房仲產業正面臨AI提升生產力的浪費與變革浪潮。由於產業本身具備濃厚的人工色彩，導入高科技工具預期將為整體生產力帶來飛躍性的提升與轉型機會。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T12:00:00+09:00",
+      "keywords": [
+        "Real Estate",
+        "AI",
+        "Productivity",
+        "Digital Transformation"
+      ],
+      "related": []
+    },
+    {
+      "title": "裴俊錫GameDex執行長：「將成為遊戲企業迎向全球成功的基石」",
+      "summary": "隨著AI技術發展降低了遊戲開發門檻，市場上的作品數量激增，如何將完成的作品順利推向全球市場變得至關重要。GameDex執行長裴俊錫分享了AI帶來的產業變化，並期許公司能成為遊戲商成功出海的幕後推手。",
+      "url": "https://zdnet.co.kr/view/?no=20261215114959",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T11:59:04+09:00",
+      "keywords": [
+        "GameDex",
+        "AI",
+        "Global",
+        "Game Development"
+      ],
+      "related": []
+    },
     {
       "title": "Meta被爆為訓練AI曾大量買斷全球掃描器來掃描書籍",
       "summary": "內部記錄顯示，Meta為了進行AI模型的訓練，曾大規模搶購掃描器來掃描實體書籍。這類行為反映出AI企業在獲取訓練資料時，因使用圖書內容而面臨的版權爭議與批評。",
@@ -17,6 +113,22 @@
       "related": []
     },
     {
+      "title": "Meta與微軟接連發生服務中斷，影響AI、企業業務與航班運作",
+      "summary": "Meta與微軟的主要服務相繼發生異常，導致多國的社群媒體、AI代理人、企業雲端系統以及航班運作受到影響。其中Instagram回報的障礙次數一度超過18萬起，顯示大型科技服務故障對全球日常運作的衝擊。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218450",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T11:52:05+09:00",
+      "keywords": [
+        "Meta",
+        "Microsoft",
+        "Outage",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
       "title": "Google重新打造Gemini個人AI代理人，迎戰Meta Muse與OpenAI Dots",
       "summary": "Google全面重塑Gemini個人AI代理人，並同步擴充Gemini Live的任務執行功能。此舉旨在迎戰來自Meta Muse及OpenAI Dots等競爭對手的挑戰。",
       "url": "https://www.ithome.com.tw/news/181302",
@@ -28,6 +140,54 @@
         "Google",
         "Gemini",
         "Gemini Live"
+      ],
+      "related": []
+    },
+    {
+      "title": "Fortinet公開保護AI代理人的資安新功能",
+      "summary": "資安大廠Fortinet在AWS re:Invent 2026大會上，公開了三項針對AI與雲端安全的全新功能。其中包括服務型FortiAIGate等工具，讓企業無需自行建置基礎設施便能直接保護AI應用程式與代理人。",
+      "url": "https://zdnet.co.kr/view/?no=20261215114924",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T11:50:26+09:00",
+      "keywords": [
+        "Fortinet",
+        "FortiAIGate",
+        "AI Agent",
+        "Cloud Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "受困於「非接觸」框架的網路銀行，在「AI代理人」時代門檻前遭遇法規高牆",
+      "summary": "南韓網路銀行迎來開辦10週年之際，在導入AI代理人時面臨了現行法規與結構性衝突的挑戰。專家指出，以自動化交易為核心設計的現行法規，正制約著具備自主性與人工監督機制的AI金融服務發展。",
+      "url": "https://zdnet.co.kr/view/?no=20261215111234",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T11:46:06+09:00",
+      "keywords": [
+        "AI Agent",
+        "Internet Bank",
+        "Regulation",
+        "Digital Bank"
+      ],
+      "related": []
+    },
+    {
+      "title": "網紅與社群媒體搜尋折扣資訊成主流，伴隨詐騙被害風險警報",
+      "summary": "調查顯示，Z世代網購族群中有48%透過網紅與社群媒體尋找折扣資訊，而此趨勢也遭到不法分子利用。資安企業卡斯퍼스키（Kaspersky）指出，利用AI與深度偽造（Deepfake）的詐騙手法隨之增加，呼籲大眾提高警覺。",
+      "url": "https://zdnet.co.kr/view/?no=20261215114403",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T11:45:26+09:00",
+      "keywords": [
+        "Z세대",
+        "Kaspersky",
+        "Deepfake",
+        "AI Scam"
       ],
       "related": []
     },
@@ -62,6 +222,22 @@
       "related": []
     },
     {
+      "title": "金地勳接任LG HelloVision執行長：扎根現場基本功並加速AX創新",
+      "summary": "LG HelloVision新任執行長金地勳上任後隨即展開現場視察，首要行程便是走訪廣播通訊基礎設施與客戶中心。他計畫以現場為中心的溝通，全面強化本業競爭力並加速推動AI轉型（AX）。",
+      "url": "https://zdnet.co.kr/view/?no=20261215091340",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T11:42:46+09:00",
+      "keywords": [
+        "LG HelloVision",
+        "金地勳",
+        "AX",
+        "AI Transformation"
+      ],
+      "related": []
+    },
+    {
       "title": "Claude可立即製作個人化手機小工具，支援iPhone與Android",
       "summary": "透過Claude，使用者可以根據個人需求快速製作適用的手機小工具。此功能目前已經支援iPhone與Android雙平台。",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
@@ -73,6 +249,22 @@
         "Claude",
         "widget",
         "smartphone"
+      ],
+      "related": []
+    },
+    {
+      "title": "KT推出生活緊密結合的國民AI「EumCube」",
+      "summary": "南韓電信商KT推出名為「EumCube」的國民AI服務，旨在讓民眾在各種生活領域中輕鬆運用AI。使用者可透過Genie TV、客服專線、入口網站及行動App等多種管道與AI進行語音互動。",
+      "url": "https://zdnet.co.kr/view/?no=20261215094639",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T11:42:20+09:00",
+      "keywords": [
+        "KT",
+        "EumCube",
+        "Genie TV",
+        "AI Service"
       ],
       "related": []
     },
@@ -168,6 +360,22 @@
       "related": []
     },
     {
+      "title": "GPT-6.3 Astra在影片製作與3D建模中展現怪物級實力",
+      "summary": "OpenAI的GPT-6.3 Astra在生成6張靜態圖片後，親自編寫了一套用於30秒影片的C++動畫引擎。它透過流體模擬實現眼淚效果，並運用Python處理語音合成與背景音樂，展現出強大的多媒體創作能力。",
+      "url": "https://news.hada.io/topic?id=39024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T11:37:37+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "C++",
+        "Python"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI推出Skydive讓AI即時操控電腦，挑戰傳統鍵盤及滑鼠操作模式",
       "summary": "OpenAI推出全新的電腦操作介面Skydive，允許使用者透過語音或文字指揮AI即時操作電腦。這項功能支援人機共同操作，使用者不必等到AI完成任務，就能隨時介入及調整指令。",
       "url": "https://www.ithome.com.tw/news/181301",
@@ -227,6 +435,22 @@
         "Tracebit",
         "資安",
         "Tetris"
+      ],
+      "related": []
+    },
+    {
+      "title": "展示GN：免安裝、在瀏覽器直接執行的12款單一HTML5迷妳遊戲（包含Orbital Slingshot）",
+      "summary": "本文整理並開源了12款不需要額外組建或安裝引擎、僅靠單一HTML5檔案即可在瀏覽器運行的迷妳遊戲。其中包含方便直接操作體驗、程式碼僅103行的重力場拼圖遊戲 Orbital Slingshot。",
+      "url": "https://news.hada.io/topic?id=39022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T11:06:25+09:00",
+      "keywords": [
+        "HTML5",
+        "Orbital Slingshot",
+        "Open Source",
+        "Mini Game"
       ],
       "related": []
     },
@@ -612,6 +836,51 @@
         "OpenPhysics-Bench",
         "AI agent",
         "physics"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenOCRv2技術報告：邁向開源通用OCR系統的2.0時代",
+      "summary": "實用的光學字元識別（OCR）需要在各種場景、文件和語言中準確且高效地回傳圖片中的文字及其位置。通用的視覺語言模型（VLM）容易產生文字幻覺、難以進行文字定位，因此發展上面臨挑戰。",
+      "url": "https://huggingface.co/papers/2612.19433",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "OpenOCRv2",
+        "OCR",
+        "VLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "ArcheOne-3D：在野外環境中定位任意3D物件",
+      "summary": "多模態大型語言模型（MLLMs）為視覺語言理解建立了一個通用介面，並在各種視覺任務中展現出強大效能。然而，現今多數MLLM仍然以2D為中心，這類範式對於空間理解來說並不足夠。",
+      "url": "https://huggingface.co/papers/2612.19038",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "ArcheOne-3D",
+        "MLLMs",
+        "3D Object"
+      ],
+      "related": []
+    },
+    {
+      "title": "PhysHow：將程序知識接地至物理體驗中",
+      "summary": "編碼代理（Coding agents）進步神速，是由於每個軟體任務都能透過執行測試來檢查。然而，物理程序卻沒有這類檢查機制，導致AI難以正確理解現實世界中如實驗操作等物理步驟的細節。",
+      "url": "https://huggingface.co/papers/2612.17324",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "PhysHow",
+        "Coding agents",
+        "Physical Experience"
       ],
       "related": []
     },
@@ -7406,7 +7675,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -7414,7 +7683,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 1,
+      "count": 4,
       "error": null
     },
     "nvidia_dev": {
@@ -7458,7 +7727,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
