@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-15T19:31:18.300274+08:00",
+  "updated_at": "2026-12-15T20:00:56.204977+08:00",
   "entries": [
+    {
+      "title": "2026 年的 AI 娛樂產業表現仍顯粗糙",
+      "summary": "儘管過去業界熱烈討論生成式 AI 如何轉型好萊塢，但實際推出的影視作品數量有限。到了 2026 年，雖然許多工作室與科技公司展示了當代 AI 的應用成果，但相關娛樂內容在品質上仍顯得不夠成熟。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049455/2026-ai-films-movies-david-fincher-interpositive-ash-koosha-darren-aronofsky",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-15T07:00:00-05:00",
+      "keywords": [
+        "generative AI",
+        "Hollywood",
+        "entertainment"
+      ],
+      "related": []
+    },
+    {
+      "title": "國科會揭臺灣智慧國家行動方案，拚十年建置至少 2GW 主權 AI 算力基礎設施",
+      "summary": "臺灣智慧國家行動方案聚焦主權 AI 基礎建設、關鍵技術研發及產業轉型三大支柱，計畫在十年內帶動千億美元投資並由政府出資約一成。該方案將建立跨算力中心資源調度機制，並預計自 2027 年起優先推動智慧醫療及中小微企業智慧化。",
+      "url": "https://www.ithome.com.tw/news/181351",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T19:39:00+08:00",
+      "keywords": [
+        "主權AI",
+        "算力",
+        "臺灣"
+      ],
+      "related": []
+    },
+    {
+      "title": "駭客利用 AI 代理人框架發動供應鏈攻擊，數百家企業受害",
+      "summary": "德國 DEUTZ 引擎診斷軟體的更新管道遭到入侵，駭客利用 AI 代理人框架反覆散布憑證竊取程式。這起攻擊造成數百家企業、超過千臺裝置受害，顯示供應鏈安全面臨新的 AI 威脅。",
+      "url": "https://www.ithome.com.tw/news/181346",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T19:33:00+08:00",
+      "keywords": [
+        "AI agent",
+        "供應鏈攻擊",
+        "資安"
+      ],
+      "related": []
+    },
     {
       "title": "Fujifilm 發出警告：vibe-coded 韌體在網路上病毒式傳播",
       "summary": "隨著容易取得的 AI 編碼工具普及，自定義相機韌體變得極為流行，但 Fujifilm 呼吁攝影師不要盲目跟風。Fujifilm 在週一發布的聲明中警告，使用者若修改規格或安裝官方以外的軟體可能會造成相機損壞或其他風險。",
@@ -28,6 +73,21 @@
         "勞動部",
         "AI 治理",
         "職場應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：모두다AI - 可同時向多個韓國 AI 服務提問的 Chrome 擴充功能",
+      "summary": "這是一個能將相同問題同時發送給 KT 이음큐브、SKT 에이닷올與카카오 톡톡박사等三個 AI 服務，並在畫面上並排比較答案的 Chrome 擴充功能。使用者只需在 Chrome 中登入這三個服務即可直接使用，不需要額外註冊或 API 金鑰。",
+      "url": "https://news.hada.io/topic?id=39049&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T19:32:47+09:00",
+      "keywords": [
+        "Chrome extension",
+        "AI",
+        "GitHub"
       ],
       "related": []
     },
@@ -8824,41 +8884,11 @@
         "Naver"
       ],
       "related": []
-    },
-    {
-      "title": "AI 粉絲電影缺乏早期低成本前作的人文魅力",
-      "summary": "今年多數大型 AI 電影（例如 Odysseus: The Fall）多半只是對好萊塢大片的拙劣模仿，缺乏專業製作的高級感。評論指出這些作品雖然試圖模仿商業大片的視覺與質感，但卻失去了低成本前作所具備的人文魅力。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-12T07:00:00-05:00",
-      "keywords": [
-        "AI",
-        "film",
-        "Odysseus: The Fall"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ask HN：有哪些適合學習 AI 的技術書籍推薦？",
-      "summary": "有開發者在 Hacker News 上發起討論，希望能推薦用於學習 AI 的技術書籍與論文。發文者特別希望尋找能深入探討數學細節的深度學習與 AI 學習資源。",
-      "url": "https://news.hada.io/topic?id=38849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-12T20:37:21+09:00",
-      "keywords": [
-        "AI",
-        "Hacker News",
-        "機器學習"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -8890,11 +8920,11 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -8938,7 +8968,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
