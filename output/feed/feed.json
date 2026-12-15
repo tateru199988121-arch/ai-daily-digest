@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-16T02:31:43.287426+08:00",
+  "updated_at": "2026-12-16T03:00:53.916397+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：morluto/rea",
+      "summary": "這是一個使用 TypeScript 開發的工具，旨在逆向工程任何事物並重新想像，從應用程式行為到原生二進位檔皆可處理。它為開發者提供強大的逆向分析與重構能力。",
+      "url": "https://github.com/morluto/rea",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-15T18:59:53+00:00",
+      "keywords": [
+        "TypeScript",
+        "reverse engineer",
+        "rea"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "summary": "這是一個以 Python 開發、標榜「會與你一起成長的 AI agent」的開源專案。在 GitHub 上獲得了相當高的星標關注度，吸引開發者探索個人化 Agent 的應用。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-15T18:59:31+00:00",
+      "keywords": [
+        "Python",
+        "hermes-agent",
+        "NousResearch"
+      ],
+      "related": []
+    },
+    {
+      "title": "維基百科發行商硬體成本三倍跳，因 AI 資料中心推高價格",
+      "summary": "Wikimedia Foundation 現在必須支付更高的費用來營運其 2,500 台伺服器。這顯示了 AI 基礎設施的快速擴張正對全球硬體與伺服器市場成本造成顯著壓力。",
+      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-15T18:49:20+00:00",
+      "keywords": [
+        "Wikimedia Foundation",
+        "hardware costs",
+        "AI data centers"
+      ],
+      "related": []
+    },
     {
       "title": "史丹佛調查顯示多數美國聊天機器人使用者獲得實質幫助",
       "summary": "根據一項針對 1,853 名美國聊天機器人使用者的史丹佛調查，高達 79% 的受訪者表示 AI 替他們節省了時間，44% 節省了金錢。整體而言，高達 83% 的人認為 AI 對他們的生活產生了正面影響。",
@@ -4076,6 +4121,21 @@
         "SciSchema.org",
         "scientific process",
         "structured schemas"
+      ],
+      "related": []
+    },
+    {
+      "title": "以有限參考庫審計基於排名的評估",
+      "summary": "當空間支援稀疏時，排名測試可能會遺漏校準替代方案會拒絕的情況。這項研究審計了一項地震測試，該測試對相同的模擬目錄進行擬合和評分，並刪除其支援範圍之外的觀察事件。",
+      "url": "https://huggingface.co/papers/2612.21959",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "rank test",
+        "spatial support",
+        "auditing"
       ],
       "related": []
     },
@@ -10067,21 +10127,6 @@
         "AI 基礎設施"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 員工利用新獲得的財富建造龐大的末日避難所",
-      "summary": "報導指出 Anthropic 的員工正利用獲得的新財富來建造大規模的末日避難所。這反映了科技新貴對於未來極端風險的擔憂與資金流向。",
-      "url": "https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-12T18:43:23+00:00",
-      "keywords": [
-        "Anthropic",
-        "doomsday",
-        "wealth"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10118,7 +10163,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 8,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -10146,7 +10191,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "pytorch": {
@@ -10170,11 +10215,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
