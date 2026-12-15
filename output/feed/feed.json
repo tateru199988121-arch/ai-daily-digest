@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-15T16:01:12.631757+08:00",
+  "updated_at": "2026-12-15T16:31:29.625928+08:00",
   "entries": [
+    {
+      "title": "OpenAI 與 Anthropic 加密漏洞簡報因美國政府審查而延遲 6 周",
+      "summary": "由於美國政府介入進行國家安全評估與應對準備，導致 OpenAI 和 Anthropic 關於先進 AI 模型加密漏洞的業界簡報延遲了約 6 周。這凸顯出當頂尖 AI 企業發現具備國安影響力的科學成果時，政府介入審查的程序正變得日益複雜。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218488",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T17:29:11+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "加密漏洞",
+        "美國政府"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 被爆計畫掃描多達 2000 萬本書籍，遭質疑規避 AI 訓練版權費",
+      "summary": "根據法庭文件揭露，Meta 曾推進名為「專案貝倫 (Project Vellum)」的大規模計畫，購買多達 2000 萬本實體書進行數位化以用於 AI 訓練。雖然此舉意在降低非法複製書籍的法律風險，但作者與出版商批評這是刻意規避支付 AI 訓練版權費的手段。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218485",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T17:04:36+09:00",
+      "keywords": [
+        "Meta",
+        "Project Vellum",
+        "AI 版權",
+        "書籍掃描"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek 推出新版本「DeepSeek-V4.1-Flash」，並採用華為 GPU 進行訓練",
+      "summary": "DeepSeek 公開了其 AI 模型新版本「DeepSeek-V4.1-Flash-1214」的權重，並採用了商用合規的 MIT 授權條款釋出。該版本在訓練過程中同時搭配使用了華為 GPU，並針對「RSI」相關能力進行了提升。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T17:04:30+09:00",
+      "keywords": [
+        "DeepSeek",
+        "DeepSeek-V4.1-Flash",
+        "MIT授權",
+        "華為 GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "NEC 將推出「全員 AI 部門」對外銷售，超過 200 名 AI 員工如何改變業務？",
+      "summary": "日本 NEC 宣布其內部「全員 AI 部門」運作的 AI 員工已超過 200 名，並開發了監督 AI 員工工作表現的機制。NEC 計畫將這些在社內累積的技術與經驗打包，向外部市場進行銷售。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T17:00:00+09:00",
+      "keywords": [
+        "NEC",
+        "AI 員工",
+        "企業自動化",
+        "外販"
+      ],
+      "related": []
+    },
+    {
+      "title": "今年全球半導體設備營收上看 244 兆韓元，刷新歷史最高紀錄",
+      "summary": "根據國際半導體產業協會（SEMI）預測，今年全球半導體製造設備營收將年增 35.1% 達到約 1820 億美元（約 244 兆韓元）。由於 AI 運算需求的增長，帶動了晶圓加工、測試與封裝等整體製程設備投資擴大，預計未來幾年將連續創下新高。",
+      "url": "https://zdnet.co.kr/view/?no=20261215163052",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T16:59:10+09:00",
+      "keywords": [
+        "SEMI",
+        "半導體設備",
+        "AI 運算",
+        "營收預測"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 企業版 Claude 導入「模型路由器」，自動依工作任務選擇最佳模型",
       "summary": "Anthropic 在企業版 Claude 中推出了「模型路由器」（Model Router）測試功能，能根據對話與任務難度自動選擇最合適的 AI 模型與推理水準。這項功能有助於企業在控制成本的同時，讓員工在適當的業務上使用高效能模型。",
@@ -18,6 +98,22 @@
       "related": []
     },
     {
+      "title": "Com2usN 於防衛產業展推出 AI 心靈照護品牌「Mua」以管理軍人壓力",
+      "summary": "Com2usN 參與韓國國際地軍방위산업전展出其 AI 心靈照護品牌「Mua」，並積極評估與智慧眼鏡等輕量化裝置的整合。此舉旨在順應穿戴裝置輕量化趨勢，並將服務擴展至國防等國內外市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261215165717",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T16:57:17+09:00",
+      "keywords": [
+        "Com2usN",
+        "Mua",
+        "AI 心靈照護",
+        "國防應用"
+      ],
+      "related": []
+    },
+    {
       "title": "Perplexity 以 47 兆韓元估值完成新一輪融資，輝達參與投資",
       "summary": "Perplexity 成功完成新一輪融資，其企業估值較前次暴增 75% 達到 350 億美元（約 47 兆韓元），輝達也參與了這筆重大投資。隨著企業用 AI 代理業務的成長，其企業客戶營收已佔總營收的一半。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218484",
@@ -30,6 +126,22 @@
         "Nvidia",
         "AI agent",
         "funding"
+      ],
+      "related": []
+    },
+    {
+      "title": "Wihome 建議將「大家的 AI」正名為純韓語「韓슬 (Hansl)」",
+      "summary": "韓國企業 Wihome 提出將大眾使用的 AI 命名為純韓語「韓슬 (Hansl)」並將人工智慧通稱為「슬기샘 (Seulgisaem)」的倡議。他們計劃收集國民意見與支持後，正式向政府提出命名建議。",
+      "url": "https://zdnet.co.kr/view/?no=20261215164403",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T16:44:03+09:00",
+      "keywords": [
+        "Wihome",
+        "韓슬",
+        "AI 命名",
+        "韓國"
       ],
       "related": []
     },
@@ -98,6 +210,22 @@
       "related": []
     },
     {
+      "title": "Cafe24 於「第 33 屆企業創新大賞」榮獲產業通商資源部長官獎",
+      "summary": "Cafe24 因將 AI 技術結合商務與 IT 業務、改善線上商業環境的成就，在企業創新大賞中獲頒產業通商資源部長官獎。該獎項肯定了企業透過導入尖端技術在經營創新與 ESG 實踐上的貢獻。",
+      "url": "https://zdnet.co.kr/view/?no=20261215161459",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T16:30:57+09:00",
+      "keywords": [
+        "Cafe24",
+        "企業創新大賞",
+        "AI 結合商務",
+        "ESG"
+      ],
+      "related": []
+    },
+    {
       "title": "上班族 AI 學習從「學」轉為「習」：休넷發布 AI 學習趨勢報告",
       "summary": "韓國企業教育機構休넷發布的報告指出，職場上的 AI 學習已從單純學習工具用法，轉為在實際業務中應用 AI。這項趨勢反映在近年來相關課程需求的大幅成長上。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218479",
@@ -110,6 +238,38 @@
         "AI learning",
         "L&D",
         "workplace"
+      ],
+      "related": []
+    },
+    {
+      "title": "合約管理疏忽釀禍：86% 企業負責人曾遭遇問題",
+      "summary": "AI 合約平台 Modusign 發布調查報告指出，多數企業雖導入數位系統，但合約管理仍依賴手工作業。這導致許多企業因未能發現不利條款或錯過自動續約期，而蒙受金錢損失與合約糾紛。",
+      "url": "https://zdnet.co.kr/view/?no=20261215162731",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T16:28:46+09:00",
+      "keywords": [
+        "Modusign",
+        "合約管理",
+        "AI 平台",
+        "實態調查"
+      ],
+      "related": []
+    },
+    {
+      "title": "Xenon 承接韓國瓦斯公社 23 億韓元規模 AI 高效升級專案",
+      "summary": "韓國 Xenon 獲得韓國瓦斯公社約 23 億韓元的「エージェンティック AI 基礎建立及生成式 AI 高效升級專案」。該公司將自本月起正式投入此項業務，以強化企業的 AI 應用能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261215100426",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T16:28:26+09:00",
+      "keywords": [
+        "Xenon",
+        "韓國瓦斯公社",
+        "生成式 AI",
+        "AI 升級"
       ],
       "related": []
     },
@@ -1744,6 +1904,21 @@
         "Robotic Manipulation",
         "World action models",
         "ScaleMore"
+      ],
+      "related": []
+    },
+    {
+      "title": "直接文字驅動的人形機器人控制作為運動擴散",
+      "summary": "文字驅動的人形機器人控制通常依賴獨立的追蹤策略或教師模仿來訓練動作空間策略。這兩種範式在進行規劃時，仍然需要額外訓練追蹤器，因而導致大量的計算消耗與語意退化。",
+      "url": "https://huggingface.co/papers/2612.22772",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "humanoid control",
+        "motion diffusion",
+        "robotics"
       ],
       "related": []
     },
@@ -8365,52 +8540,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "AI 挖掘舊文獻找回 33 種 MXene、再造 11 種新材料，數秒環保製程助攻儲能與磁性科技",
-      "summary": "瑞典林雪平大學利用人工智慧從龐大舊文獻與資料庫中，成功挖掘出過去被忽略的 33 種 MXene 並再造 11 種新材料。這項數秒完成的環保製程將助攻儲能與磁性科技發展。",
-      "url": "https://technews.tw/2026/12/12/ai-uncovers-forgotten-2d-materials/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T08:30:57+00:00",
-      "keywords": [
-        "MXene",
-        "新材料",
-        "材料科學"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟以自家編程 AI 急追 OpenAI，與 GPT-6.3 僅剩 2 分差距",
-      "summary": "微軟自家開發的編程 AI 模型性能大幅提升，在短短三週內評分大增，追平舊版並與最新的 GPT-6.3 僅剩 2 分之差。這顯示微軟在編程 AI 領域正急起直追，縮小與 OpenAI 的技術差距。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218374",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T17:27:23+09:00",
-      "keywords": [
-        "Microsoft",
-        "OpenAI",
-        "MAI 코드",
-        "Coding Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "[專欄] 將成本結算與品質判定也交給 AI 處理的話...製造業 AX 的三個悖論",
-      "summary": "文章探討製造業在導入 AI 轉型（AX）時面臨的挑戰，包括結果準確性疑慮以及預算超出預期等問題。這顯示出企業在將 AI 應用於品質檢測與成本控制時，需要更全面的擴展策略與考量。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218342",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T17:01:20+09:00",
-      "keywords": [
-        "製造 AX",
-        "AI 팩토리",
-        "Capgemini"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8459,7 +8588,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 27,
+      "count": 28,
       "error": null
     },
     "nvidia_dev": {
@@ -8503,7 +8632,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
