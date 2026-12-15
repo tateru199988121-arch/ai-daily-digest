@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T04:01:01.175655+08:00",
+  "updated_at": "2026-12-16T04:31:18.261878+08:00",
   "entries": [
+    {
+      "title": "更可愛的機器人能更快進入尋常百姓家嗎？",
+      "summary": "Tuesday Labs 正押注於外型可愛且具親和力的機器人，認為這比看起來像魔鬼終結者的機器人能更快進入一般家庭。這項策略探討了實體 AI 在家用市場普及的設計切入點。",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T20:28:45+00:00",
+      "keywords": [
+        "Physical AI",
+        "Robotics",
+        "Tuesday Labs"
+      ],
+      "related": []
+    },
+    {
+      "title": "用 Python 學習資料分析：以貝 Bayesian 統計進行二元配置變異數分析",
+      "summary": "本文介紹如何透過 Python 以貝氏統計進行傳統的二元配置變異數分析。文章以實驗為例，探討サクラ（暗樁）的意見與參與者事前知識如何影響判斷結果。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news016.html",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T05:00:00+09:00",
+      "keywords": [
+        "Python",
+        "Bayesian",
+        "Data Analysis"
+      ],
+      "related": []
+    },
     {
       "title": "AI agents 正面臨繁重雜務的問題",
       "summary": "雖然 AI agent 團隊已經完成了許多不可思議的任務，但目前很難評估它們實際上完成了多少實質工作。這顯示出 agent 在實際應用中遭遇了效率與產出衡量的瓶頸。",
@@ -29,6 +59,21 @@
         "Guardrails",
         "AI agents",
         "Policy"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM 時代的 Go 專案貢獻規範",
+      "summary": "隨著 LLM 讓程式碼編寫變得容易，Go 專案提交的變更數量大增但合併率卻降至 30%。專案要求貢獻者在提交前必須親自審查並完全理解內容，強調「為什麼需要此變更」的重要性高過於如何實現。",
+      "url": "https://news.hada.io/topic?id=39065&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T04:36:50+09:00",
+      "keywords": [
+        "Go",
+        "LLM",
+        "Open Source"
       ],
       "related": []
     },
@@ -3938,6 +3983,21 @@
         "HighSchoolBench",
         "Multimodal LLM",
         "benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "用於高效圖像與影片生成的粗到稀疏擴散模型",
+      "summary": "擴散模型在視覺內容生成中被廣泛使用，但擴散變壓器中的自注意力機制會隨著生成token數呈二次方規模增長，導致高解析度和長影片的擴展成本極高。本研究提出了新的方法來解決運算效率與規模化的瓶頸。",
+      "url": "https://huggingface.co/papers/2612.10446",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Diffusion",
+        "Transformer",
+        "Video Generation"
       ],
       "related": []
     },
@@ -10173,7 +10233,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "theverge_ai": {
@@ -10189,7 +10249,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 46,
+      "count": 47,
       "error": null
     },
     "nvidia_dev": {
@@ -10205,7 +10265,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "pytorch": {
