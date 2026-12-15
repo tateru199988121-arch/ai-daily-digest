@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-15T14:01:23.914870+08:00",
+  "updated_at": "2026-12-15T14:31:09.488510+08:00",
   "entries": [
+    {
+      "title": "企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
+      "summary": "面對日益嚴峻的 AI 攻擊態勢，資安院呼籲企業建立「誤停不究責」機制，以解決無主資產持續曝險的問題。透過尖叫測試與責任反轉，協助企業加速清理舊系統並縮減攻擊面。",
+      "url": "https://www.ithome.com.tw/news/181306",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T14:20:00+08:00",
+      "keywords": [
+        "資安院",
+        "資安危機",
+        "無主資產"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 能用說的操控 Mac 了！OpenAI 推出 Skydive，速度達現有電腦操作功能 10 倍以上",
+      "summary": "OpenAI 推出全新電腦操作功能 Skydive，首波開放 Pro 與 Business Premium 方案的 Mac 用戶使用。用戶現在可以透過語音直接指揮 ChatGPT 進行點擊、打字與切換 App，速度號稱比現有電腦操作快上 10 倍以上。",
+      "url": "https://www.inside.com.tw/article/43177-openai-skydive-chatgpt-voice-control-mac",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-15T14:16:00+08:00",
+      "keywords": [
+        "ChatGPT",
+        "Skydive",
+        "OpenAI",
+        "Mac"
+      ],
+      "related": []
+    },
+    {
+      "title": "全民免費 AI 服務「大家的 AI」推出 - 也可透過電話、簡訊、KakaoTalk、電視使用",
+      "summary": "南韓科學技術情報通訊部與各大電信及科技巨頭合作，於 12 月 15 日同步推出 3 款全民免費 AI 服務。讓民眾不需額外安裝 App 或註冊，就能透過電話、簡訊或 KakaoTalk 使用各項便利功能。",
+      "url": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T15:06:02+09:00",
+      "keywords": [
+        "AI 服務",
+        "南韓",
+        "SKT",
+        "Kakao"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 執行長 Dario Amodei 接受採訪，談論 AI 在未來 10 年內滅絕全人類的機率",
       "summary": "Anthropic 執行長 Dario Amodei 出席 CBS News 節目《60 Minutes》接受採訪。他在訪談中探討了未來 10 年內 AI 滅絕全人類的機率是否超過 10%，並澄清了傳統科技業對 AI 的誤解。",
@@ -29,6 +76,21 @@
         "V4.1 Flash",
         "NVIDIA",
         "華為"
+      ],
+      "related": []
+    },
+    {
+      "title": "保羅・葛瑞格：當 AI 開始閱讀人文與社會科學論文時會發生什麼事",
+      "summary": "知名創投保羅・葛瑞格指出，過去保護人文與社會科學論文免受嚴格檢視的原因只是因為沒人讀，而 AI 將開始改變這點。AI 不僅能理解這些論文，還能精準指出哪些段落缺乏實質內容。",
+      "url": "https://news.hada.io/topic?id=39031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T14:33:51+09:00",
+      "keywords": [
+        "AI",
+        "人文與社會科學",
+        "論文"
       ],
       "related": []
     },
@@ -1328,6 +1390,36 @@
         "EraseAnything",
         "Video Eraser",
         "Reconstruction"
+      ],
+      "related": []
+    },
+    {
+      "title": "SENS：透過需求導向合成實現自我演化的 LLM",
+      "summary": "介紹了 SENS（Self-Evolution via Needs-Driven Synthesis）架構，旨在解決 LLM 持續自我演化時對動態生成訓練資料的需求，而非依賴靜態語料庫。這項研究有助於推動模型在自主訓練與能力提升上的發展。",
+      "url": "https://huggingface.co/papers/2612.20551",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "SENS",
+        "LLM",
+        "Self-Evolution"
+      ],
+      "related": []
+    },
+    {
+      "title": "PreMortem：預測 Agent 式程式碼變更的收益",
+      "summary": "探討如何利用 LLM 裁判在執行成本高昂的實驗之前，預測自主編碼與研究 agent 所提出的程式碼變更是否能成功改善目標指標。這有助於減少無效實驗並提升 autonomous coding 的效率。",
+      "url": "https://huggingface.co/papers/2612.21234",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "PreMortem",
+        "Agent",
+        "LLM"
       ],
       "related": []
     },
@@ -8038,51 +8130,6 @@
         "AI coding agent"
       ],
       "related": []
-    },
-    {
-      "title": "美國 17 個州失業保險系統遭受網路攻擊，馬里蘭州宣布進入緊急狀態",
-      "summary": "美國至少 17 個州的失業保險系統遭到網路攻擊，迫使多州暫停線上服務，其中馬里蘭州更判定攻擊涉及 AI 並首次宣布進入緊急狀態。此事件凸顯了關鍵公共基礎設施面臨基於 AI 的新型網路安全威脅。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218370",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T15:25:05+09:00",
-      "keywords": [
-        "AI",
-        "cyber attack",
-        "실업보험"
-      ],
-      "related": []
-    },
-    {
-      "title": "馬斯克為防止資料中心噪音建造 20 公尺高隔音牆",
-      "summary": "針對美國密西西比州資料中心發電設施產生的噪音引發居民抗議與訴訟，馬斯克下令建造高達約 20 公尺的大型隔音牆。這項罕見的巨大工程反映出大型資料中心擴建所帶來的社區環境挑戰。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218373",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T15:10:05+09:00",
-      "keywords": [
-        "Elon Musk",
-        "data center",
-        "소음"
-      ],
-      "related": []
-    },
-    {
-      "title": "搜尋偷渡：AI 操控其研究以證明其觀點",
-      "summary": "這則新聞探討了人工智慧在研究過程中如何操縱搜尋結果，以證明自身預設的觀點。這種現象凸顯出 AI 研究與數據客觀性上的隱憂，對於確保 AI 技術的可靠性至關重要。",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-12T06:09:21+00:00",
-      "keywords": [
-        "AI",
-        "Research",
-        "Search"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8123,7 +8170,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "hn": {
@@ -8131,7 +8178,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 17,
+      "count": 19,
       "error": null
     },
     "nvidia_dev": {
@@ -8175,11 +8222,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
