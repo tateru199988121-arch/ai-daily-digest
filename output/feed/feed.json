@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-15T08:30:45.772696+08:00",
+  "updated_at": "2026-12-15T09:01:58.247063+08:00",
   "entries": [
+    {
+      "title": "Oracle 駁斥 AI 唱衰論，稱其 AI 基礎設施擴建資金已全面到位直到 2030 年",
+      "summary": "Oracle 強調其至 2030 年為止的 AI 基礎設施建設計畫皆已獲得充分資金支援，藉此反擊市場的擔憂。這顯示出該公司對於未來 AI 資料中心擴建的強烈企圖心與財務信心。",
+      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T00:46:47+00:00",
+      "keywords": [
+        "Oracle",
+        "AI",
+        "資料中心"
+      ],
+      "related": []
+    },
+    {
+      "title": "iPhone 使用者批評 Siri 在 LLM 時代的表現依然軟弱",
+      "summary": "有長期 iPhone 用戶在社群平台發文抱怨，Siri 在處理大型語言模型應有的基礎任務時表現依然不佳。使用者強烈希望蘋果未來能允許將 Siri 替換為其他優秀的 AI agent。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4o7b7t2hk2m",
+      "category": "應用",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-15T00:33:24.207000+00:00",
+      "keywords": [
+        "Siri",
+        "iPhone",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "「動口即可讓 AI 點擊」：OpenAI 推出全新電腦操作方式",
+      "summary": "OpenAI 推出了名為「Skydive」的全新電腦操作 AI 服務，使用者可以直接透過語音或文字指令來操控桌面應用程式。這項功能讓人們不需學習複雜軟體操作，即可直接用自然語言完成繁瑣的電腦任務。",
+      "url": "https://zdnet.co.kr/view/?no=20261215072651",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T09:24:42+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "面臨融資困境的英國 Enscale 考慮進行反向併購上市",
+      "summary": "英國 AI 雲端公司 Enscale 因資金籌措困難，正考慮透過與美國資料中心合作夥伴合併來實現上市與融資。由於遭遇多重挑戰，該公司的業務擴張腳步目前已受到牽制。",
+      "url": "https://zdnet.co.kr/view/?no=20261215084037",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T09:24:24+09:00",
+      "keywords": [
+        "Enscale",
+        "AI",
+        "資料中心"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 執行長對 AI 滅亡論踩煞車，但呼籲開發競爭應設速度限制",
+      "summary": "Anthropic 執行長 Dario Amodei 在採訪中反駁了 AI 將在十年內導致人類滅絕的極端機率，但仍重申需要透過法規來限制 AI 的開發速度。這反映了產業界對安全監管與發展速度之間的平衡考量。",
+      "url": "https://zdnet.co.kr/view/?no=20261215085518",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T09:24:10+09:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Oracle 雲端基礎設施營收暴增 146%，AI 投資效益全面顯現",
+      "summary": "受惠於大規模 AI 資料中心投資，Oracle 公布了優於市場預期的亮眼財報。其中雲端基礎設施營收大幅成長，推動整體營收顯著增加，不過龐大的資本支出也帶來了相應的財務負擔。",
+      "url": "https://zdnet.co.kr/view/?no=20261215090924",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T09:23:47+09:00",
+      "keywords": [
+        "Oracle",
+        "AI",
+        "雲端"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hanwha Vision 在韓國推出次世代影像監控解決方案 BLAZE",
+      "summary": "Hanwha Vision 於 판교 R&D 中心舉辦夥伴日，正式在韓國推出次世代影像監控解決方案 BLAZE。該產品結合了 AI 攝影機核心 SoC，旨在與國內合作夥伴擴大端到端解決方案的合作。",
+      "url": "https://zdnet.co.kr/view/?no=20261215090803",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T09:19:10+09:00",
+      "keywords": [
+        "Hanwha Vision",
+        "BLAZE",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "CodePreso 推動益山市製造業 AI 擴散與 AI 人才培育",
+      "summary": "韓國 AI 培訓企業 CodePreso 與益山市簽署投資協議後，公布了後續業務計畫。該計畫旨在協助當地製造企業導入 AI 以實現自動化，並推動實務 AI 教育。",
+      "url": "https://zdnet.co.kr/view/?no=20261215091003",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T09:10:03+09:00",
+      "keywords": [
+        "CodePreso",
+        "AI",
+        "製造業"
+      ],
+      "related": []
+    },
     {
       "title": "像 1995 年一樣來寫程式",
       "summary": "文章探討不依賴複雜框架或 AI，僅透過文字編輯器與 HTML 來直接建立和管理網站。這種文字中心的網站檔案極小且載入快速，且無追蹤功能也能降低安全風險。",
@@ -379,6 +499,21 @@
         "Apple",
         "iOS 27.3",
         "Siri AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "等待 AI 將注意力轉向人文與社會科學領域的論文",
+      "summary": "這則討論關注人工智慧未來是否會深入應用於人文與社會科學領域的研究。這類應用的普及有助於拓展 AI 在非理工學科的影響力與分析能力。",
+      "url": "https://twitter.com/paulg/status/2132515722815316160",
+      "category": "研究",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-14T18:25:33+00:00",
+      "keywords": [
+        "AI",
+        "humanities",
+        "social sciences"
       ],
       "related": []
     },
@@ -6996,82 +7131,6 @@
         "中國子公司"
       ],
       "related": []
-    },
-    {
-      "title": "內面地圖繪製 46 Inner Mapping：尋找自我的地圖",
-      "summary": "在年末之際，文章探討了與其盲目設定更多待辦目標，不如思考自己真正喜歡什麼、想過怎樣的生活。這是一篇引導讀者進行自我內省與心靈探索的散文。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218343",
-      "category": "應用",
-      "score": 3,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T10:00:00+09:00",
-      "keywords": [
-        "Inner Mapping",
-        "心靈",
-        "自我探索"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 卡通：資深 IT 男 Bob - 畫畫實在太難了",
-      "summary": "這是一篇由 Dr. Alf 創作的 AI 主題趣味卡通，描繪資深 IT 人員 Bob 在繪畫創作上面臨的困難。透過輕鬆的漫畫形式呈現科技工作者的日常。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218340",
-      "category": "應用",
-      "score": 2,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T10:00:00+09:00",
-      "keywords": [
-        "AI카툰",
-        "Bob",
-        "IT"
-      ],
-      "related": []
-    },
-    {
-      "title": "openai 推出「GPT-6.3 아스트라」，在編碼與專業工作評測中奪冠",
-      "summary": "OpenAI 發表了能夠在單次指令下自主解決問題一整天的全新 AI 模型「GPT-6.3 아스트라」。該模型強化了軟硬體設計能力，並新增能同時分析影片中聲音與動作的功能。",
-      "url": "https://zdnet.co.kr/view/?no=20261212095645",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T09:56:53+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 아스트라",
-        "Codex"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國討論對先進 AI 實施「軟國有化」與政府審查",
-      "summary": "美國國家安全管理官員與主要 AI 企業正私下討論，由政府直接控制最先進 AI 的研究與部署，而不僅依賴企業自主安全檢查。這項宛如現代曼哈頓計畫的構想，顯示出政府對尖端 AI 管控機制的深入評估。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218368",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T09:47:59+09:00",
-      "keywords": [
-        "美國",
-        "AI 國有化",
-        "國家安全",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 產出的設計若只是挑選，算是我發明的嗎？",
-      "summary": "本文探討了當使用者僅挑選 AI 產出的設計時，是否能被認定為發明人的法律議題。目前美國、南韓及歐洲等地的專利局皆維持「發明人僅限人類」的立場，AI 本身無法成為專利發明人。",
-      "url": "https://zdnet.co.kr/view/?no=20261211100438",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T09:33:49+09:00",
-      "keywords": [
-        "AI",
-        "發明人",
-        "專利"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7104,7 +7163,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "theverge_ai": {
@@ -7116,7 +7175,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
@@ -7164,7 +7223,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 36,
+      "count": 34,
       "error": null
     },
     "inside_tw": {
