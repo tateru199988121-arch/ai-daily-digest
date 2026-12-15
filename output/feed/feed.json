@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-15T13:01:53.752569+08:00",
+  "updated_at": "2026-12-15T13:31:30.029724+08:00",
   "entries": [
+    {
+      "title": "聯合國科學小組指出 AI 對兒童的 10 項風險與危害",
+      "summary": "聯合國的「AI 關於獨立國際科學パネル」發布了關於 AI 對兒童權利與安全影響的報告。研究人員在報告中警告，AI 可能對兒童造成性剝削、虐待及情感依賴等風險。",
+      "url": "https://gigazine.net/news/20261215-un-ai-harming-childrens-rights-safety/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T14:10:00+09:00",
+      "keywords": [
+        "聯合國",
+        "AI風險",
+        "兒童安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "用影片生成 AI「Kling 4.5 Preview」製作的「日本風動畫」令人驚艷",
+      "summary": "Kling 4.5 Preview 展現了動態的カメラワーク（鏡頭運鏡）與日本風戰鬥動畫的節奏感，角色崩壞少且表現力備受關注。這項成果讓許多人驚嘆 AI 動畫的發展速度。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T14:02:52+09:00",
+      "keywords": [
+        "Kling 4.5 Preview",
+        "影片生成AI",
+        "AI動畫"
+      ],
+      "related": []
+    },
     {
       "title": "HPE 與 NVIDIA 深化 AI 工廠合作，強化代理與權杖成本控管",
       "summary": "HPE 與 NVIDIA 合作協助企業建立與營運自主型 AI，提供涵蓋 AI 代理執行權限、資料存取範圍、基礎設施使用量到權杖成本的整合管理環境。透過 HPE 企業私有雲 AI 導入混合模型路由等新功能，協助企業大規模安全部署 AI。這對企業級 AI 治理具有重要意義。",
@@ -1013,6 +1043,21 @@
       "related": []
     },
     {
+      "title": "感謝失敗：從錯誤嘗試中獲得更好的測試時搜尋",
+      "summary": "測試時擴展（TTS）方法是 LLM 評估和後訓練的核心，不僅能提升推理準確性，還能支援強化學習。該研究探討如何從錯誤嘗試中改善測試時的搜尋表現。",
+      "url": "https://huggingface.co/papers/2612.21487",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Test-Time Search",
+        "LLM",
+        "Reinforcement Learning"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領導者的書櫃] 透過 Claude Code 進行 Agentic Coding",
       "summary": "這本書探討了超越傳統 Prompt 撰寫、如何設計與控制 AI Agent 工作方式的能力。作者透過 Claude Code 的基礎設定到複雜開發任務管理，逐步介紹如何建立系統化的開發工作流程。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218279",
@@ -1180,6 +1225,36 @@
       "related": []
     },
     {
+      "title": "BiSeek：將生成式影片語言模型用於細粒度感知",
+      "summary": "細粒度影片理解需要將語言理解與特定時間和區域相結合。該研究探討了如何利用生成式影片語言模型的原生位置來保留時空索引，以提供語義上下文。",
+      "url": "https://huggingface.co/papers/2612.20721",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "BiSeek",
+        "Video-Language Models",
+        "Perception"
+      ],
+      "related": []
+    },
+    {
+      "title": "EraseAnything：用於物件與覆蓋物的統一影片擦除器",
+      "summary": "移除選定物件可能需要同時移除遮罩外的陰影或反射，而覆蓋物擦除則可能未指定確切位置。EraseAnything 透過空間或語義選擇來實現全畫面重建的條件化擦除。",
+      "url": "https://huggingface.co/papers/2612.20776",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "EraseAnything",
+        "Video Eraser",
+        "Reconstruction"
+      ],
+      "related": []
+    },
+    {
       "title": "具有時間延伸潛在動作世界模型的階層式強化學習",
       "summary": "世界模型支援反事實推理和規劃，但在長視野任務中，預測誤差會隨視野累積而惡化。本研究透過時間抽象化來減少連續預測次數，藉此緩解預測誤差累積的問題。",
       "url": "https://huggingface.co/papers/2612.20272",
@@ -1206,6 +1281,21 @@
         "MTVEdit-Bench",
         "video editing",
         "benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "LoopServe：在循環步驟粒度下高效提供循環語言模型服務",
+      "summary": "循環語言模型（LoopLMs）在每個 token 的多個循環步驟中迭代權重共享的 Transformer 區塊。現有系統僅在 token 間邊界進行排程，而該研究旨在提升其服務效率。",
+      "url": "https://huggingface.co/papers/2612.20507",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "LoopServe",
+        "LoopLMs",
+        "Transformer"
       ],
       "related": []
     },
@@ -7916,21 +8006,6 @@
         "뇌졸중"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
-      "summary": "Firecrawl 是一個 TypeScript 開發的知識基礎設施專案，旨在讓 AI agent 連接網路並變得更聰明。透過此工具，開發者能更有效率地將網頁內容轉化為 agent 可用的資料。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "category": "開發工具",
-      "score": 7,
-      "source": "github_ai",
-      "published_at": "2026-12-12T05:20:36+00:00",
-      "keywords": [
-        "Firecrawl",
-        "TypeScript",
-        "agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7979,7 +8054,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 13,
+      "count": 17,
       "error": null
     },
     "nvidia_dev": {
@@ -8023,11 +8098,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 17,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
