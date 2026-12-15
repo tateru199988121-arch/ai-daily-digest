@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-15T20:00:56.204977+08:00",
+  "updated_at": "2026-12-15T21:01:40.832057+08:00",
   "entries": [
+    {
+      "title": "英國 CMA 命令 WhatsApp 在封鎖 Instinct 後必須允許其他 AI 代理",
+      "summary": "英國競爭暨市場管理局（CMA）裁定，Meta 在調查進行期間必須允許競爭對手的 AI 代理在 WhatsApp 上運行。這項決定有助於防止平台壟斷，並促進通訊軟體中的 AI 生態競爭。",
+      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T12:41:58+00:00",
+      "keywords": [
+        "CMA",
+        "WhatsApp",
+        "AI agents",
+        "Meta"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM 記憶體計算器工具",
+      "summary": "這是一個能計算模型權重與 KV 快取所佔記憶體，藉此推估 LLM 推論所需 GPU 記憶體的工具。它能根據指定的 GPU 記憶體與預留空間，自動挑選出符合條件的高分模型，有助於開發者評估硬體需求。",
+      "url": "https://news.hada.io/topic?id=39051&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T21:32:24+09:00",
+      "keywords": [
+        "LLM",
+        "KV Cache",
+        "GPU 記憶體"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 現在允許在 iOS 和 Android 上建立小工具",
+      "summary": "Claude 推出了新功能，讓使用者能在 iOS 與 Android 裝置上自訂專屬的小工具（Widgets）。這些小工具本質上是無需提交至應用程式商店就能在裝置上執行的微型應用程式。",
+      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T12:24:20+00:00",
+      "keywords": [
+        "Claude",
+        "Widgets",
+        "iOS",
+        "Android"
+      ],
+      "related": []
+    },
+    {
+      "title": "Neuralwatt 聲稱無需新建發電廠即可使推論容量加倍",
+      "summary": "Neuralwatt 開發出了一款軟體，據稱能讓當今的資料中心在不增加額外電力消耗的情況下，處理兩倍的推論負擔。這對面臨能源挑戰的 AI 資料中心來說具有重大意義。",
+      "url": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T12:00:00+00:00",
+      "keywords": [
+        "Neuralwatt",
+        "Inference",
+        "Data Centers"
+      ],
+      "related": []
+    },
     {
       "title": "2026 年的 AI 娛樂產業表現仍顯粗糙",
       "summary": "儘管過去業界熱烈討論生成式 AI 如何轉型好萊塢，但實際推出的影視作品數量有限。到了 2026 年，雖然許多工作室與科技公司展示了當代 AI 的應用成果，但相關娛樂內容在品質上仍顯得不夠成熟。",
@@ -62,6 +124,21 @@
       "related": []
     },
     {
+      "title": "쿤텍發表 AI 網路攻防演練核心技術研發成果",
+      "summary": "南韓資安企業쿤텍正推動政府研發專案，開發基於自主進化 AI 的網路攻防核心技術，並推進虛擬網路戰場生成與管理技術的實地應用。這項技術旨在自動化網路攻防過程，以因應各種複雜的資安威脅。",
+      "url": "https://zdnet.co.kr/view/?no=20261215200725",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T20:07:25+09:00",
+      "keywords": [
+        "AI",
+        "網路安全",
+        "쿤텍"
+      ],
+      "related": []
+    },
+    {
       "title": "勞動部發布職場 AI 應用指引，錄取、考核與解僱等人事決策仍應由人工判斷",
       "summary": "台灣勞動部發布了職場 AI 應用指引，針對企業導入 AI 提出風險評估與人工覆核等建議。指引明確指出，涉及錄取、考核、陞遷或解僱等重要人事決策，最終仍應由人員進行判斷，落實 AI 風險治理。",
       "url": "https://www.ithome.com.tw/news/181348",
@@ -88,6 +165,21 @@
         "Chrome extension",
         "AI",
         "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國商用AI軟體協會會長強調AI投資應帶動國產軟體成長",
+      "summary": "韓國商用人工智慧軟體協會於活動中強調，政府的 AI 政策不僅應關注預算投入，更需檢視國內軟體企業是否成長並取得新市場。這反映出各國在推動 AI 發展時，對於本土軟體產業鏈與經濟效益的重視。",
+      "url": "https://zdnet.co.kr/view/?no=20261215190520",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T19:07:30+09:00",
+      "keywords": [
+        "AI 政策",
+        "軟體企業",
+        "韓國"
       ],
       "related": []
     },
@@ -2445,6 +2537,21 @@
         "TAM",
         "3D point tracker",
         "manipulation policy"
+      ],
+      "related": []
+    },
+    {
+      "title": "高幀率影片理解的雙流視覺感知技術",
+      "summary": "目前的 Video-LLMs 多依賴單一靜態影像視覺編碼器與稀疏影格取樣，在處理高幀率影片理解時面臨根本上的困難。本研究提出了雙流視覺感知方法，以改善高幀率影片的理解能力。這對多媒體分析與模型效能提升至關重要。",
+      "url": "https://huggingface.co/papers/2612.21727",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Video-LLMs",
+        "Visual Perception",
+        "High-Frame-Rate"
       ],
       "related": []
     },
@@ -8852,38 +8959,6 @@
         "中國 AI"
       ],
       "related": []
-    },
-    {
-      "title": "AI 安全風險創造了「危險的緊縮視窗」",
-      "summary": "前 CISA 主管 Jen Easterly 接受 WIRED 專訪，深入探討當前由駭客攻擊、系統中斷與恐懼交織而成的 AI 安全危機時刻。這項議題凸顯了隨著 AI 技術普及，資安防護與風險管控已進入關鍵的緊迫期。",
-      "url": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-12T13:00:00+00:00",
-      "keywords": [
-        "AI Security",
-        "CISA",
-        "Jen Easterly",
-        "WIRED"
-      ],
-      "related": []
-    },
-    {
-      "title": "掌上 Agent 之戰，誰會是贏家？",
-      "summary": "本週多款個人 AI agent 在韓國市場密集推出，包括 Meta 的 Muse、Anthropic 的 Claude Duet 以及本土的「모두의 AI」與 Naver 的 Bird。這顯示 AI 應用正從單純聊天轉向主動執行的個人與工作代理服務。類別屬於新模型。",
-      "url": "https://zdnet.co.kr/view/?no=20261212212202",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T21:22:02+09:00",
-      "keywords": [
-        "AI agent",
-        "Muse",
-        "Claude Duet",
-        "Naver"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8916,7 +8991,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 6,
+      "count": 9,
       "error": null
     },
     "theverge_ai": {
@@ -8928,11 +9003,11 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
-      "count": 34,
+      "count": 35,
       "error": null
     },
     "nvidia_dev": {
@@ -8972,7 +9047,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
