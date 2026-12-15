@@ -1,6 +1,85 @@
 {
-  "updated_at": "2026-12-15T12:31:04.877788+08:00",
+  "updated_at": "2026-12-15T13:01:53.752569+08:00",
   "entries": [
+    {
+      "title": "HPE 與 NVIDIA 深化 AI 工廠合作，強化代理與權杖成本控管",
+      "summary": "HPE 與 NVIDIA 合作協助企業建立與營運自主型 AI，提供涵蓋 AI 代理執行權限、資料存取範圍、基礎設施使用量到權杖成本的整合管理環境。透過 HPE 企業私有雲 AI 導入混合模型路由等新功能，協助企業大規模安全部署 AI。這對企業級 AI 治理具有重要意義。",
+      "url": "https://zdnet.co.kr/view/?no=20261215135658",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T13:58:00+09:00",
+      "keywords": [
+        "HPE",
+        "NVIDIA",
+        "AI 代理",
+        "企業 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 開放用戶以 Claude 自製手機主畫面小工具",
+      "summary": "Anthropic 開放 Claude 付費訂閱用戶使用自然語言指令來設計個人化的小工具（Widget）。用戶不僅能自由決定外觀、內容與功能，還能串接外部資料、透過 AI 分析資訊，並在背景自動更新內容。這項功能大幅提升了 AI 助理的實用性與個人化體驗。",
+      "url": "https://www.ithome.com.tw/news/181321",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T12:53:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Widget",
+        "小工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓俊호 長官強調「沉重責任感」：推動政府創新與國民安全",
+      "summary": "南韓新任行政安全部長韓俊호在首場國務會議上強調，身負政府創新與國民安全重任的責任感。未來將以 AI 促進行政服務創新、確保公共資訊系統穩定及加強氣候變遷災害應對作為主要施政方向。這顯示出政府部門積極導入 AI 的決心。",
+      "url": "https://zdnet.co.kr/view/?no=20261215133656",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T13:48:01+09:00",
+      "keywords": [
+        "行政安全部",
+        "AI",
+        "政府創新"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sakana AI 開源發布代理框架「Sakana Code」，並限時提供 10 美元免費額度",
+      "summary": "Sakana AI 正式發表並開源了其編碼代理（Coding Agent）工具「Sakana Code」。官方並提供先到先得的 10 美元免費使用額度供開發者體驗。這項工具將有助於提升開發者的寫程式效率。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004039/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T13:43:58+09:00",
+      "keywords": [
+        "Sakana AI",
+        "Sakana Code",
+        "開源",
+        "Coding Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "【10 種用法一次看】Apple Siri AI 繁體中文版登場！能一次處理千封郵件、整理桌面",
+      "summary": "全新版本的 Siri 能夠理解使用者的個人情境、感知螢幕內容、搜尋網路資訊，並跨 App 執行更複雜的任務。繁體中文版的推出讓台灣用戶能更便利地體驗 AI 帶來的智慧助理功能。這對於日常生產力的提升具有顯著幫助。",
+      "url": "https://www.inside.com.tw/article/43176-apple-siri-ai-traditional-chinese-ios-27-3",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-15T12:27:00+08:00",
+      "keywords": [
+        "Apple",
+        "Siri",
+        "AI",
+        "繁體中文"
+      ],
+      "related": []
+    },
     {
       "title": "支援連續對話的全新「Geminiエージェント」登場，Gemini Live同步推出即時處理任務的更新",
       "summary": "Google宣佈免費全球推出透過與Gemini持續對話來完成任務的「Geminiエージェント」。同時，支援語音交談的Gemini Live也迎來能即時處理任務的更新。",
@@ -141,6 +220,21 @@
         "Cyberattack",
         "AI",
         "Microsoft"
+      ],
+      "related": []
+    },
+    {
+      "title": "將熟練工人的大腦知識轉化為 AI：SKAI 繪製未來工廠藍圖",
+      "summary": "SKAI 利用國產圖形數據庫（DB）原創技術，致力於降低製造現場的 AI 運營成本並實現數據資產化。該策略旨在將分散在各生產線和熟練工人中的製造訣竅轉化為 AI 可重用的知識，從而提高實體 AI 的導入效果。這有助於推動智慧製造與產業數位轉型。",
+      "url": "https://zdnet.co.kr/view/?no=20261215113620",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T12:00:07+09:00",
+      "keywords": [
+        "SKAI",
+        "圖形數據庫",
+        "製造 AI"
       ],
       "related": []
     },
@@ -1052,6 +1146,36 @@
         "MSP",
         "foundation models",
         "Weight-Space Programming"
+      ],
+      "related": []
+    },
+    {
+      "title": "機器人使用代理的自我拍攝上下文學習",
+      "summary": "通用基礎模型可透過上下文示範作為控制機器人的機器人使用代理，無需進行特定任務訓練。然而，這需要為每個任務和機器人收集專家示範，因此研究人員提出了新的解決方案來克服此限制。這項研究對於推動機器人自動化具有重要價值。",
+      "url": "https://huggingface.co/papers/2612.20074",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Self-Shot",
+        "In-Context Learning",
+        "Robot-Use Agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "Flux 學會書寫",
+      "summary": "多模態擴散 Transformer (MM-DiTs) 同時關注圖像與文字符號，引入了圖像到文字的反饋與隱式視覺基礎語義。這項技術使它們在統一理解與生成方面極具潛力，為多模態 AI 的發展開啟了新方向。這項進展有助於提升AI模型在文字與圖像結合任務上的表現。",
+      "url": "https://huggingface.co/papers/2612.06439",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "Flux",
+        "MM-DiTs",
+        "Diffusion Transformers"
       ],
       "related": []
     },
@@ -7807,20 +7931,6 @@
         "agent"
       ],
       "related": []
-    },
-    {
-      "title": "人工智慧領域已出現某種程度的「軟性國有化」",
-      "summary": "目前控制AI唯一的實質監管力量來自國家安全機構，導致該領域已經出現一定程度的「軟性國有化」現象。這項發展凸顯出國家安全在當前AI發展與治理中所扮演的核心角色。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4h4mzhbt22n",
-      "category": "產業",
-      "score": 7,
-      "source": "bluesky",
-      "published_at": "2026-12-12T04:57:40.789000+00:00",
-      "keywords": [
-        "AI regulation",
-        "national security"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7869,7 +7979,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 11,
+      "count": 13,
       "error": null
     },
     "nvidia_dev": {
@@ -7913,7 +8023,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 17,
       "error": null
     },
     "inside_tw": {
