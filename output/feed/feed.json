@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-15T08:00:37.022256+08:00",
+  "updated_at": "2026-12-15T08:30:45.772696+08:00",
   "entries": [
+    {
+      "title": "像 1995 年一樣來寫程式",
+      "summary": "文章探討不依賴複雜框架或 AI，僅透過文字編輯器與 HTML 來直接建立和管理網站。這種文字中心的網站檔案極小且載入快速，且無追蹤功能也能降低安全風險。",
+      "url": "https://news.hada.io/topic?id=39010&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T09:06:50+09:00",
+      "keywords": [
+        "HTML",
+        "文字編輯器",
+        "網頁開發"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI更新旗艦模型GPT-6.3 Astra，新增24小時持續推理與原生影音理解能力",
       "summary": "OpenAI推出新一代模型GPT-6.3 Astra，支援透過API自主執行任務長達24小時，並具備直接分析聲音與影片的原生理解能力。這項更新讓模型能反覆測試及修正解法，並自行提高取樣影格率以辨識細節。",
@@ -30,6 +45,22 @@
         "Rust",
         "Infire",
         "多GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "[AI領導者的書櫃] 透過 Claude Code 進行 Agentic Coding",
+      "summary": "這本書探討了超越傳統 Prompt 撰寫、如何設計與控制 AI Agent 工作方式的能力。作者透過 Claude Code 的基礎設定到複雜開發任務管理，逐步介紹如何建立系統化的開發工作流程。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218279",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T09:00:00+09:00",
+      "keywords": [
+        "Claude Code",
+        "Agentic Coding",
+        "MCP",
+        "Context Engineering"
       ],
       "related": []
     },
@@ -7039,128 +7070,6 @@
         "AI",
         "發明人",
         "專利"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 新藥早期實驗過關率高，但二期臨床成功率僅 19.5%",
-      "summary": "人工智慧研發新藥的資金持續湧入，但早期臨床數據顯示，藥物探索加速未必等於提高成功率。AI 設計的藥物在二期臨床試驗的成功率僅有 19.5%。",
-      "url": "https://technews.tw/2026/12/12/ais-drug-discovery-boom-faces-new-test-proving-its-medicines-work/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T00:30:41+00:00",
-      "keywords": [
-        "AI 新藥",
-        "臨床試驗",
-        "藥物探索"
-      ],
-      "related": []
-    },
-    {
-      "title": "unslop-anything - 尋找並修復 AI 感 UI 的 Agent 技能",
-      "summary": "unslop-anything 是一個能找出並修復行動應用程式與網站中「AI 感」設計及妨礙使用問題的 Agent 技能。它支援多種主流開發工具與 CLI，能直接檢查執行中的畫面並指出程式碼檔案與行號。",
-      "url": "https://news.hada.io/topic?id=38837&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-12T09:30:02+09:00",
-      "keywords": [
-        "unslop-anything",
-        "UI",
-        "Agent",
-        "Claude Code"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發表 GPT-6.3 Astra，支援影音直接理解",
-      "summary": "OpenAI 正式發表最上位 AI 模型 GPT-6.3 Astra，新增直接理解影片與語音的能力，並導入可自律運作超過一天的 Persistent mode。其標準速度下的使用額度與 API 價格皆維持前代水準，同時大幅提升程式編寫與專業業務效能。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-12T09:26:31+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "Persistent mode"
-      ],
-      "related": []
-    },
-    {
-      "title": "越南推動 2027 年底前普及 5.63GW 屋頂型太陽光電",
-      "summary": "越南產業貿易部擬定計畫，將在 2027 年底前於全國 34 個省市普及 5.63GW 的自用屋頂型太陽光電。此舉旨在應對不斷增長的電力需求，預估整體投資額約 3 兆 4500 億韓元。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218323",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T09:20:00+09:00",
-      "keywords": [
-        "越南",
-        "太陽光電",
-        "再生能源"
-      ],
-      "related": []
-    },
-    {
-      "title": "Zoox 共同創辦人的最新專案是變形外送機器人",
-      "summary": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-12T00:11:21+00:00",
-      "keywords": [
-        "Hyprlabs",
-        "Tim Kentley-Klay",
-        "外送機器人"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓政府推動利用 AI 開發國家職務能力標準",
-      "summary": "南韓政府計畫利用 AI 來開發與改善國家職務能力標準（NCS），透過 AI 依據徵才公告、論文與法規草擬初稿，再交由專家審查與批准。此舉旨在將產業現場的變動更迅速地融入標準之中。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218326",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T09:10:00+09:00",
-      "keywords": [
-        "南韓政府",
-        "國家職務能力標準",
-        "NCS",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "HP 勾勒 AI 工作環境：PC 會寫會議記錄、讀白板",
-      "summary": "HP 在美國舉辦的「앰플리파이 2026」年會上展示了搭載 Intel 次世代處理器的 AI PC 及多款新硬體與軟體。其中包含能自動記錄會議內容的 AI 功能，旨在提升企業工作環境的生產力與便利性。",
-      "url": "https://zdnet.co.kr/view/?no=20261211210149",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T09:05:52+09:00",
-      "keywords": [
-        "HP",
-        "AI PC",
-        "앰플리파이 2026"
-      ],
-      "related": []
-    },
-    {
-      "title": "形式化驗證流於形式的問題",
-      "summary": "隨著 AI 接管困難且枯燥的程式碼形式化工作，業界出現了無法提升軟體安全性的「形式化驗證流於形式」現象。因為形式驗證只能確認特定屬性，若無法解讀 AI 產出的規格或程式碼差異，盲目相信 AI 的證明成功將帶來隱患。",
-      "url": "https://news.hada.io/topic?id=38835&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-12T09:02:48+09:00",
-      "keywords": [
-        "AI",
-        "形式化驗證",
-        "軟體安全"
       ],
       "related": []
     }
