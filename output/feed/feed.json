@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-15T19:01:25.713861+08:00",
+  "updated_at": "2026-12-15T19:31:18.300274+08:00",
   "entries": [
+    {
+      "title": "Fujifilm 發出警告：vibe-coded 韌體在網路上病毒式傳播",
+      "summary": "隨著容易取得的 AI 編碼工具普及，自定義相機韌體變得極為流行，但 Fujifilm 呼吁攝影師不要盲目跟風。Fujifilm 在週一發布的聲明中警告，使用者若修改規格或安裝官方以外的軟體可能會造成相機損壞或其他風險。",
+      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-15T06:30:59-05:00",
+      "keywords": [
+        "Fujifilm",
+        "firmware",
+        "AI coding tools"
+      ],
+      "related": []
+    },
     {
       "title": "勞動部發布職場 AI 應用指引，錄取、考核與解僱等人事決策仍應由人工判斷",
       "summary": "台灣勞動部發布了職場 AI 應用指引，針對企業導入 AI 提出風險評估與人工覆核等建議。指引明確指出，涉及錄取、考核、陞遷或解僱等重要人事決策，最終仍應由人員進行判斷，落實 AI 風險治理。",
@@ -2355,6 +2370,21 @@
         "SWE-Quant",
         "Coding Agents",
         "Quantitative Finance"
+      ],
+      "related": []
+    },
+    {
+      "title": "追蹤動作模型：將 3D 點追蹤器重新 purposed 為可推廣的操作策略",
+      "summary": "本文提出 Track Action Model (TAM)，將預訓練的影片擴散 3D 點追蹤器轉化為機器人操作策略。它能從單一 RGB-D 觀察與指令中預測 3D 場景運動，並透過動作頭部讀取這些動態以執行任務。這項研究有助於提升機器人在複雜環境中的泛化操作能力。",
+      "url": "https://huggingface.co/papers/2612.22942",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "TAM",
+        "3D point tracker",
+        "manipulation policy"
       ],
       "related": []
     },
@@ -8824,21 +8854,6 @@
         "機器學習"
       ],
       "related": []
-    },
-    {
-      "title": "英國法院裁定：僅因照片遭學習，AI 模型不構成非法複製品",
-      "summary": "英國抗訴法院一致裁定，僅將有版權的照片用於 AI 模型訓練，不能視為模型本身就是非法複製品。此判決駁回了圖片供應商 Getty Images 對 Stability AI 的版權侵權上訴。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218379",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-12T20:18:32+09:00",
-      "keywords": [
-        "Getty Images",
-        "Stability AI",
-        "版權"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8875,7 +8890,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
@@ -8887,7 +8902,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 33,
+      "count": 34,
       "error": null
     },
     "nvidia_dev": {
@@ -8923,7 +8938,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
