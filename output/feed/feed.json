@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-16T07:01:05.435257+08:00",
+  "updated_at": "2026-12-16T07:31:38.223648+08:00",
   "entries": [
+    {
+      "title": "Google 發表音樂生成 AI「Lyria 4」，支援哼唱生成與局部編輯",
+      "summary": "Google 發布了音樂生成 AI「Lyria 4」，能夠透過哼唱或歌聲生成長達 5 分鐘的高音質音樂，並支援歌詞、樂器等局部修改及翻譯。該技術預計將透過 Gemini API、Google Flow Music 以及 Gemini 與 YouTube 應用程式逐步推出。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T08:22:48+09:00",
+      "keywords": [
+        "Google",
+        "Lyria 4",
+        "Gemini API",
+        "AI 音樂"
+      ],
+      "related": []
+    },
+    {
+      "title": "埃森哲指出「現有業務 AI 化」的極限，應如何「重新打造」業務？",
+      "summary": "埃森哲指出，僅僅導入 AI 但維持原有業務流程將難以見效，企業必須從根本上「重新打造」業務流程。這點出了企業在 AI 轉型深水區時所必須面對的關鍵課題。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T08:00:00+09:00",
+      "keywords": [
+        "アクセンチュア",
+        "AI 導入",
+        "業務改革"
+      ],
+      "related": []
+    },
     {
       "title": "俄羅斯組織惡用AI假徵才誘騙至烏克蘭戰場，Anthropic、OpenAI與Meta聯手應對",
       "summary": "Anthropic指出有俄羅斯組織利用Claude等AI工具進行假徵才，透過社群廣告偽裝成非戰鬥職缺來招募外國人並安裝監控應用程式。OpenAI與Meta也隨即調查並停止相關活動，其中Meta刪除了約1,400個帳號。這起事件凸顯了大型AI模型遭惡意利用於網路作戰與欺詐招募的資安風險。",
@@ -14,6 +45,20 @@
         "OpenAI",
         "Meta",
         "Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Decision 2",
+      "summary": "Google 相關的 Gemini Decision 2 專案或討論引起關注。這可能涉及到決策模型或相關應用的更新。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "category": "新模型",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-15T22:07:20+00:00",
+      "keywords": [
+        "Gemini",
+        "Decision"
       ],
       "related": []
     },
@@ -762,6 +807,22 @@
         "機器手臂",
         "模擬訓練",
         "Hugging Face"
+      ],
+      "related": []
+    },
+    {
+      "title": "HarnessKG：LLM 上下文工程的演進超圖記憶體",
+      "summary": "這是一篇關於 HarnessKG 的技術報導，探討如何透過演進超圖記憶體來改善 LLM 的上下文工程。這對於提升大型語言模型在複雜資訊處理上的表現具有潛在的研究價值。",
+      "url": "https://arxiv.org/abs/2612.19018",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-15T15:44:26+00:00",
+      "keywords": [
+        "HarnessKG",
+        "LLM",
+        "Memory",
+        "Context Engineering"
       ],
       "related": []
     },
@@ -10229,7 +10290,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -10261,7 +10322,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "mit_tr_ai": {
