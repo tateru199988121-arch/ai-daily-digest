@@ -1,6 +1,178 @@
 {
-  "updated_at": "2026-12-15T09:31:26.705776+08:00",
+  "updated_at": "2026-12-15T10:00:45.911384+08:00",
   "entries": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 免費開源，效能足以媲美 GPT-6.2 Sol 與 Claude Opus 5.5 並支援 3D 模型建立",
+      "summary": "中國企業 DeepSeek 無償公開了開源權重的 AI 模型「DeepSeek-V4.1-Flash-1214」。該模型在效能上可與多款頂尖模型匹敵，甚至具備建立 3D 模型的能力。",
+      "url": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T10:44:00+09:00",
+      "keywords": [
+        "DeepSeek",
+        "open-weight",
+        "AI model"
+      ],
+      "related": []
+    },
+    {
+      "title": "Oxide 的技術審查方式",
+      "summary": "Oxide 將技術審查視為團隊共享責任以及確保程式碼易於維護的重要過程。其中特別強調工程師必須親自閱讀並審查包含透過 LLM 產生的程式碼，才能提交給同事進行進一步審查。",
+      "url": "https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T10:39:36+09:00",
+      "keywords": [
+        "code review",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 免費公開對抗 Muse 的「Gemini Agent」，日本尚未推出，與現有 Tasks 有何不同",
+      "summary": "Google 重新整合現有的代理功能，並透過與 Gmail、Google Calendar 等龐大自社服務的深度整合來應對市場競爭。目前該功能正在陸續推出，但各地區開放時程有所不同。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T10:35:41+09:00",
+      "keywords": [
+        "Gemini",
+        "Google",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 助理也出現貧富差距：AI 大眾化面臨考驗",
+      "summary": "隨著 AI 助理的普及，基於經濟能力產生的 AI 使用落差成為新的不平等因素。各大科技公司紛紛針對個人 AI 代理推出不同的訂閱方案，高級訂閱者享有比免費版高出許多的使用額度與更強大的模型。",
+      "url": "https://zdnet.co.kr/view/?no=20261215091246",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T10:26:35+09:00",
+      "keywords": [
+        "AI agent",
+        "subscription"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gmission 入選國家 K-Testbed，展開 AI 安全監控解決方案實證",
+      "summary": "Gmission 的 AI 影片分析安全監控解決方案入選南韓水資源公社營運的國家 K-Testbed 計畫。這項合作將推動該解決方案在公共場域的實際驗證與創新採購應用。",
+      "url": "https://zdnet.co.kr/view/?no=20261215102448",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T10:25:04+09:00",
+      "keywords": [
+        "K-Testbed",
+        "AI security"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 時代中，新創公司招募的兩種人才類型與逐漸消失的中間層",
+      "summary": "早期新創公司的創辦人目前正集中招募具備強烈主動性的 AI 原生人才，以及能為其設計基礎設施的領域專家。相對地，對 AI 缺乏深度應用的中間層則容易因依賴過去經驗而面臨淘汰風險。",
+      "url": "https://news.hada.io/topic?id=39018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T10:20:02+09:00",
+      "keywords": [
+        "AI startup",
+        "employment"
+      ],
+      "related": []
+    },
+    {
+      "title": "Innogrid 與 Bespin Global 攜手進攻公共 AI 代理市場",
+      "summary": "Innogrid 與 Bespin Global 決定將既有的雲端合作擴大至公共人工智慧（AI）代理業務。雙方將結合雲端基礎設施與 AI 平台技術，共同開發與推廣符合公共機構資料與業務特性的 AI 代理服務。",
+      "url": "https://zdnet.co.kr/view/?no=20261215101839",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T10:18:59+09:00",
+      "keywords": [
+        "AI agent",
+        "cloud"
+      ],
+      "related": []
+    },
+    {
+      "title": "SNAP-STT：可在無 GPU 的 PC、智慧型手機與小型裝置上運行的輕量韓國語語音辨識引擎",
+      "summary": "這是開發者推出的一款韓國語專用原生語音辨識引擎，能在不依賴外接 GPU 的情況下，於一般電腦或樹莓派等小型裝置上運行。開發者同時分享了即時網頁試用與 Android 離線應用程式供大眾測試。",
+      "url": "https://news.hada.io/topic?id=39017&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T10:16:13+09:00",
+      "keywords": [
+        "STT",
+        "speech recognition",
+        "edge AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "用對話尋找適合的車：車봇推出「AI Car Finder」",
+      "summary": "車봇移動公司推出了對話式新車探索與報價服務「AI Car Finder」，作為 App 改版的核心功能。用戶可以透過單一對話完成車輛推薦、報價、財務條件比較及購買諮詢。",
+      "url": "https://zdnet.co.kr/view/?no=20261215101543",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T10:15:43+09:00",
+      "keywords": [
+        "AI concierge",
+        "automotive"
+      ],
+      "related": []
+    },
+    {
+      "title": "三星電子將於 2027 年電視搭載「AI 運動模式」",
+      "summary": "三星電子宣佈將在 2027 年的 AI 電視中推出「AI 運動模式」，支援的賽事種類從原本的足球擴大至 8 項。該功能可即時辨識賽事轉播，並依據不同運動特性提供最佳化的畫質與音效。",
+      "url": "https://zdnet.co.kr/view/?no=20261215092322",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T10:13:55+09:00",
+      "keywords": [
+        "Samsung",
+        "AI TV"
+      ],
+      "related": []
+    },
+    {
+      "title": "連續 51 個月停滯的青年就業時鐘：AI 開始剝奪工作機會了嗎？",
+      "summary": "南韓 29 歲以下青年層的就業保險 51 個月持續減少，創下歷史最長紀錄。這顯示出就業市場的嚴峻，並引發外界對於人工智慧（AI）是否正逐漸取代人類工作的擔憂。",
+      "url": "https://zdnet.co.kr/view/?no=20261215093447",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-15T10:04:53+09:00",
+      "keywords": [
+        "employment",
+        "AI impact"
+      ],
+      "related": []
+    },
+    {
+      "title": "Baidu Unlimited-SVG：將圖片轉換為可編輯 SVG 程式碼的 AI 模型",
+      "summary": "這是一款能將一般圖片分析並重新繪製成結構化向量圖形（SVG）的多模態模型。它改善了以往大模型在轉換複雜圖片時的速度與成本問題，適合用於圖标、標誌與插圖的編輯。",
+      "url": "https://news.hada.io/topic?id=39015&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T09:50:02+09:00",
+      "keywords": [
+        "DeepSeek-OCR",
+        "SVG",
+        "multimodal"
+      ],
+      "related": []
+    },
     {
       "title": "Oracle 駁斥 AI 唱衰論，稱其 AI 基礎設施擴建資金已全面到位直到 2030 年",
       "summary": "Oracle 強調其至 2030 年為止的 AI 基礎設施建設計畫皆已獲得充分資金支援，藉此反擊市場的擔憂。這顯示出該公司對於未來 AI 資料中心擴建的強烈企圖心與財務信心。",
@@ -13,6 +185,21 @@
         "Oracle",
         "AI",
         "資料中心"
+      ],
+      "related": []
+    },
+    {
+      "title": "all-uncensored-ai：尋找並安裝適合你電腦的無檢索 AI 模型的工具",
+      "summary": "這是一個能透過單一指令分析電腦 GPU、VRAM 與儲存空間，並自動推薦並安裝本地無檢審 AI 模型的工具。它收錄了大量無檢審與原始模型，協助用戶輕鬆在本地端運行合適的 AI。",
+      "url": "https://news.hada.io/topic?id=39014&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-15T09:40:02+09:00",
+      "keywords": [
+        "Ollama",
+        "AI model",
+        "local LLM"
       ],
       "related": []
     },
@@ -7011,81 +7198,6 @@
         "Schneider Electric"
       ],
       "related": []
-    },
-    {
-      "title": "AI 時代的股神投資準則，巴菲特最後一筆大單為何是 Google",
-      "summary": "投資大師巴菲特在 2026 年底以 96 歲高齡辭世，留給新一代投資人許多深刻反思。在 AI 時代的浪潮下，他生前最後一筆大單選擇了 Google。",
-      "url": "https://finance.technews.tw/2026/12/12/buffett-ai-investment-rules-google-final-trade/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T02:00:18+00:00",
-      "keywords": [
-        "巴菲特",
-        "Google",
-        "投資準則"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 中國子公司落腳上海，搶攻 AI 硬體商機",
-      "summary": "外電報導指出，OpenAI 已在中國大陸成立首家子公司，主要負責支援供應鏈營運。此舉顯示 OpenAI 正積極布局以搶攻當地的 AI 硬體商機。",
-      "url": "https://technews.tw/2026/12/12/openai-first-chinese-subsidiary-shanghai-ai-hardware/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T01:55:43+00:00",
-      "keywords": [
-        "OpenAI",
-        "中國",
-        "供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN：AI 時代：1700年以來的人工智慧公開時間軸",
-      "summary": "這是一個展示自 1700 年以來人工智慧發展歷史的開源時間軸專案。它記錄了 AI 發展的重要里程碑，讓大眾能一窺人工智慧的演進史。",
-      "url": "https://eraofai.org/",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-12T01:34:36+00:00",
-      "keywords": [
-        "AI Era",
-        "timeline",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "GSMA懸賞徵求能阻止金融詐欺的AI企業",
-      "summary": "GSMA宣佈將提供資金支援，協助利用AI檢測金融詐欺並提供在地化語言金融諮詢的企業。此舉旨在減少非洲與亞洲行動金融普及地區的詐欺受害情況並保護弱勢族群。",
-      "url": "https://zdnet.co.kr/view/?no=20261212103434",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-12T10:34:34+09:00",
-      "keywords": [
-        "GSMA",
-        "AI",
-        "fintech"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-6.3 Astra 在 AA 評估中比 Claude Fable 5.2 低 1 分，但成本僅約四分之一",
-      "summary": "GPT-6.3 Astra 在最大推論設定下的 Artificial Analysis Intelligence Index 獲得 64 分，名列第二，比 Claude Fable 5.2 低 1 分。在成本方面，Astra 每項任務花費 6.13 美元，遠低於 Fable 5.2 的 26.54 美元。",
-      "url": "https://news.hada.io/topic?id=38840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-12T10:32:27+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "Claude Fable 5.2",
-        "Artificial Analysis"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7126,7 +7238,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 13,
       "error": null
     },
     "hn": {
@@ -7178,7 +7290,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 30,
+      "count": 28,
       "error": null
     },
     "inside_tw": {
