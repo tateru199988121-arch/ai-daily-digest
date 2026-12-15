@@ -1,6 +1,187 @@
 {
-  "updated_at": "2026-12-15T10:30:31.450297+08:00",
+  "updated_at": "2026-12-15T11:01:02.778038+08:00",
   "entries": [
+    {
+      "title": "Meta被爆為訓練AI曾大量買斷全球掃描器來掃描書籍",
+      "summary": "內部記錄顯示，Meta為了進行AI模型的訓練，曾大規模搶購掃描器來掃描實體書籍。這類行為反映出AI企業在獲取訓練資料時，因使用圖書內容而面臨的版權爭議與批評。",
+      "url": "https://gigazine.net/news/20261215-meta-book-scanning/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T11:57:00+09:00",
+      "keywords": [
+        "Meta",
+        "AI training",
+        "book scanning"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google重新打造Gemini個人AI代理人，迎戰Meta Muse與OpenAI Dots",
+      "summary": "Google全面重塑Gemini個人AI代理人，並同步擴充Gemini Live的任務執行功能。此舉旨在迎戰來自Meta Muse及OpenAI Dots等競爭對手的挑戰。",
+      "url": "https://www.ithome.com.tw/news/181302",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T10:52:00+08:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Gemini Live"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI發表支援語音即時操控電腦的AI功能「Skydive」，反應速度提升高達26倍",
+      "summary": "OpenAI發表ChatGPT的新功能「Skydive」，讓使用者能透過語音或文字指令即時操作電腦。相較於傳統操作功能，其回應速度提升高達26倍，並能讓使用者與AI共同處理畫面任務。",
+      "url": "https://gigazine.net/news/20261215-openai-skydive/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T11:45:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "ChatGPT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic在南韓與日本首次導入經銷商，IT服務三巨頭與Megazone銷售Claude",
+      "summary": "Anthropic在南韓與日本推出首個「Claude合作夥伴網路（CPN）」經銷商計畫，包含三星SDS、LG CNS、SK AX等IT服務大廠加入銷售行列。這將有助於雙方擴大在企業間交易（B2B）AI市場的佈局。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218457",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T11:43:03+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "CPN"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude可立即製作個人化手機小工具，支援iPhone與Android",
+      "summary": "透過Claude，使用者可以根據個人需求快速製作適用的手機小工具。此功能目前已經支援iPhone與Android雙平台。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-15T11:42:40+09:00",
+      "keywords": [
+        "Claude",
+        "widget",
+        "smartphone"
+      ],
+      "related": []
+    },
+    {
+      "title": "Quantum AI啟動新韓人壽「AI開發代理人」建構計畫",
+      "summary": "Quantum AI宣布參與新韓人壽的「AX基於智慧型開發代理人建構事業」，目標在明年3月上線。該計畫旨在打造結合AI執行力與人類判斷的「DEVX」平台，串聯IT開發的全過程以提升生產力與品質。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218454",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T11:40:45+09:00",
+      "keywords": [
+        "Quantum AI",
+        "DEVX",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Intellivix於SK仁川石化工廠實證AI安全管制",
+      "summary": "Intellivix與SK Telecom合作，在SK仁川石化工廠完成基於實體AI的產業安全管制服務實證。該項目結合了AI-RAN 5G網路環境、AI影像分析與四足步行AI巡邏機器人進行危險區域監控。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218452",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T11:40:10+09:00",
+      "keywords": [
+        "Intellivix",
+        "Physical AI",
+        "ARGOS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude新增可製作智慧型手機小工具功能",
+      "summary": "Claude現在新增了能為Android與iPhone製作「小工具（Widget）」的功能。使用者只需向Claude提出請求，即可快速打造符合個人需求的智慧型手機小工具。",
+      "url": "https://gigazine.net/news/20261215-claude-widget/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-15T11:40:00+09:00",
+      "keywords": [
+        "Claude",
+        "widget",
+        "Android",
+        "iPhone"
+      ],
+      "related": []
+    },
+    {
+      "title": "Enhance大規模招募FDE資深職缺，預計明年初擴編50%",
+      "summary": "為了支援企業的AI轉型（AX），Enhance宣布大規模招募現場配置型工程師（FDE）等相關資深職缺。該公司計畫在明年初將相關人力擴增50%以上，涵蓋建構策略與後端數據工程等領域。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218451",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T11:39:42+09:00",
+      "keywords": [
+        "Enhance",
+        "FDE",
+        "AX"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國深度學習公司文件AI代理下半年合約金額增長4.6倍",
+      "summary": "韓國深度學習公司的文件AI代理解決方案「DEEP Agent」在今年下半年表現亮眼，新採購合約金額較去年同期成長約4.6倍。該解決方案主要用於自動化文件資訊提取、交叉驗證與比對工作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218447",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T11:39:01+09:00",
+      "keywords": [
+        "DEEP Agent",
+        "AI agent",
+        "document AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "isSoft將於明年公開AR光波導量產品質檢驗自動化設備",
+      "summary": "光學解決方案公司isSoft宣布，將於2027年1月正式公開自行開發的AR光波導量產品質檢驗自動化設備。這項設備有助於在大量生產中維持AR眼鏡核心光學部件的性能與品質一致性。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218461",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-15T11:38:13+09:00",
+      "keywords": [
+        "AR",
+        "waveguide",
+        "isSoft"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI推出Skydive讓AI即時操控電腦，挑戰傳統鍵盤及滑鼠操作模式",
+      "summary": "OpenAI推出全新的電腦操作介面Skydive，允許使用者透過語音或文字指揮AI即時操作電腦。這項功能支援人機共同操作，使用者不必等到AI完成任務，就能隨時介入及調整指令。",
+      "url": "https://www.ithome.com.tw/news/181301",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T10:33:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "Apple 延後釋出 Apple Watch 的新 AI 功能 Siri Recap 與 Live Rewind",
       "summary": "Apple 官方宣佈，延后推出原本為 Apple Watch 準備的 Siri Recap（環境語音對話要約）與 Live Rewind（15秒前對話文字記錄）等新 AI 功能。這項決定暫緩了使用者在穿戴裝置上體驗最新 AI 語音處理技術的時程。",
@@ -416,6 +597,21 @@
         "Agentic Coding",
         "MCP",
         "Context Engineering"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenPhysics-Bench：在物理學前沿衡量自主式AI研究",
+      "summary": "這項研究推出了OpenPhysics-Bench，是一個包含七個物理學子領域中共50個研究任務的基準測試。此工具旨在解決當最佳解未知時，如何衡量自主式AI代理在物理學開放性問題上是否取得可驗證進展的難題。",
+      "url": "https://huggingface.co/papers/2612.18501",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "keywords": [
+        "OpenPhysics-Bench",
+        "AI agent",
+        "physics"
       ],
       "related": []
     },
@@ -7170,51 +7366,6 @@
         "資料產品"
       ],
       "related": []
-    },
-    {
-      "title": "讓頂級創投 a16z 認錯追投 16.5 億元，Pangram 憑什麼稱霸 AI 偵測市場？",
-      "summary": "Pangram 原名為 Checkfor.ai，曾被知名創投 Andreessen Horowitz（a16z）嫌棄。如今它憑藉強大的實力讓創投認錯並追投 16.5 億元，稱霸 AI 偵測市場。",
-      "url": "https://technews.tw/2026/12/12/a16z-leads-50-million-investment-in-pangram/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-12T03:00:14+00:00",
-      "keywords": [
-        "Pangram",
-        "a16z",
-        "AI 偵測"
-      ],
-      "related": []
-    },
-    {
-      "title": "免費工具「tsuzuri」讓AI編碼代理以一句一句方式撰寫與審查日文文章",
-      "summary": "針對AI一次性產出長篇日文文章難以微調的問題，推出名為「tsuzuri」的免費技能與瀏覽應用程式。它能讓AI編碼代理帶領寫作意圖與文法功能，逐句撰寫與審查文章並支援差異比對。",
-      "url": "https://gigazine.net/news/20261212-tsuzuri/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-12T12:00:00+09:00",
-      "keywords": [
-        "tsuzuri",
-        "AI agent",
-        "coding"
-      ],
-      "related": []
-    },
-    {
-      "title": "現今AI模型能力與經濟實際應用之間存在十年的落差",
-      "summary": "評論指出，目前AI模型能做到的事情與經濟體實際全面利用這些能力之間，存在超過十年的落差。這意味著即便AI技術發展現在停止，未來幾年仍將持續帶來巨大的經濟與社會變革。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4gutmdskc2n",
-      "category": "研究",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-12T02:38:11.989000+00:00",
-      "keywords": [
-        "AI",
-        "capability",
-        "economy"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7255,7 +7406,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hn": {
@@ -7263,7 +7414,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "nvidia_dev": {
@@ -7307,11 +7458,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 28,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
