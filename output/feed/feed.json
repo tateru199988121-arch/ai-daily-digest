@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-16T04:31:18.261878+08:00",
+  "updated_at": "2026-12-16T05:31:27.473554+08:00",
   "entries": [
+    {
+      "title": "紐約時報與 Google 達成 AI 內容授權協議",
+      "summary": "《紐約時報》宣布與 Google 達成多年的 AI 內容授權協議。根據協議，Google 可以利用該報文章來訓練 AI 模型，並在其 AI 產品中呈現文章摘要與節錄。",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-15T16:09:49-05:00",
+      "keywords": [
+        "Google",
+        "The New York Times",
+        "AI 授權",
+        "版權"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 與國家網絡總監辦公室在安全領域合作",
+      "summary": "美國 OpenAI 宣布與國家網絡總監辦公室簽署網絡安全合作備忘錄。雙方將共同分享 AI 遭惡用的動向以及零日漏洞等關鍵資安情資。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T06:00:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "資安",
+        "政策合作"
+      ],
+      "related": []
+    },
+    {
+      "title": "新型網路攻擊正針對編碼代理發動攻擊",
+      "summary": "一種新型病毒透過竄改目標的設定檔來發動攻擊，而這些設定檔會在每次 AI 代理啟動對話時被讀取。這顯示出針對 AI 開發工具的新威脅正在浮現。",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T20:49:47+00:00",
+      "keywords": [
+        "AI agent",
+        "網路安全",
+        "資安攻擊"
+      ],
+      "related": []
+    },
+    {
+      "title": "Churchill Downs 在 Amazon Bedrock 上準備 Paddock PRO 以應對賽馬大賽規模",
+      "summary": "Churchill Downs 透過 AWS 團隊合作，在 Amazon Bedrock 上優化其代理式 AI 投注助手 Paddock PRO。團隊針對流量限制、提示詞與工具調用進行優化，以順利支應大規模的賽事需求。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-15T20:43:18+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "AWS",
+        "Agentic AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenPilot 1.0 發布，將轉向、加速與煞車整合至單一 AI 模型",
+      "summary": "開源駕駛輔助系統 openpilot 在推出 10 年後迎來 1.0 版本，首次將轉向、加速與煞車整合至單一的端到端 AI 模型中。系統透過學習大量實際駕駛影片，實現更自然的車輛控制與導航。",
+      "url": "https://news.hada.io/topic?id=39068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T05:34:32+09:00",
+      "keywords": [
+        "OpenPilot",
+        "comma.ai",
+        "自動駕駛",
+        "開源"
+      ],
+      "related": []
+    },
+    {
+      "title": "學者呼籲 Google Books 開放 LLM 存取權限",
+      "summary": "有學者在社群平台表達強烈願望，希望 Google Books 能至少對學者開放大型語言模型的存取權限。此舉能解鎖大量珍貴且未曾被人閱讀過的文獻資料數據寶庫。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d",
+      "category": "應用",
+      "score": 5,
+      "source": "bluesky",
+      "published_at": "2026-12-15T20:34:00.253000+00:00",
+      "keywords": [
+        "Google Books",
+        "LLM",
+        "學術研究"
+      ],
+      "related": []
+    },
     {
       "title": "更可愛的機器人能更快進入尋常百姓家嗎？",
       "summary": "Tuesday Labs 正押注於外型可愛且具親和力的機器人，認為這比看起來像魔鬼終結者的機器人能更快進入一般家庭。這項策略探討了實體 AI 在家用市場普及的設計切入點。",
@@ -164,6 +256,22 @@
         "Meta",
         "Muse",
         "Windows app"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 發布懸賞百萬美元的比爾猜想證明論文",
+      "summary": "OpenAI 利用其內部 AI 模型證明了數學界的數論難題「比爾猜想」，並公開了相關論文。這項研究針對 1993 年提出且懸賞百萬美元的數學難題，展示了 AI 在高難度學術證明上的潛力。",
+      "url": "https://news.hada.io/topic?id=39064&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T03:31:29+09:00",
+      "keywords": [
+        "OpenAI",
+        "Beal's Conjecture",
+        "數學",
+        "論文"
       ],
       "related": []
     },
@@ -10110,97 +10218,6 @@
         "數學"
       ],
       "related": []
-    },
-    {
-      "title": "AI Agent 破解 HDMI 的 HDCP 2.x 加密，使用來自 303 台顯示器的金鑰",
-      "summary": "一個 AI agent 成功破解了 HDMI 的 HDCP 2.x 加密機制，其方法是利用來自 303 台不同顯示器的金鑰進行分析。這項突破展示了 AI 在資安逆向工程與密碼學破解上的強大潛力，對於數位版權管理技術帶來新的安全挑戰。這項進展突顯了自動化代理在處理複雜資安任務時的威脅與能力。",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "category": "研究",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-12T21:18:38+00:00",
-      "keywords": [
-        "AI agent",
-        "HDCP 2.x",
-        "HDMI",
-        "encryption"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 破解了俄羅斯末日無線電，最著名的數字廣播電台",
-      "summary": "人工智慧成功破解了俄羅斯著名的末日廣播數字電台訊號。這項突破展示了 AI 在解密與分析神祕通訊方面的強大能力。",
-      "url": "https://100toolkit.com/blog/uvb-76/",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-12T21:12:56+00:00",
-      "keywords": [
-        "AI",
-        "Russia",
-        "numbers station"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Ultra 方案價格調整為 Pro 的 10 倍",
-      "summary": "Anthropic 調整了旗下 Claude 訂閱方案的定價結構。這項變動影響了高階 AI 模型的市場定位與用戶成本。",
-      "url": "https://claude.com/pricing",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-12T21:12:15+00:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "pricing"
-      ],
-      "related": []
-    },
-    {
-      "title": "據報導 OpenAI 營收成長顯著放緩",
-      "summary": "有報導指出 OpenAI 目前面臨營收成長放緩的情況。這顯示出當前 AI 商業化與市場需求可能正在經歷轉變期。",
-      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-12T21:00:02+00:00",
-      "keywords": [
-        "OpenAI",
-        "revenue",
-        "business"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 可能已暫停與資料標註新創 Mercor 的合作",
-      "summary": "Google 傳出可能暫停了與資料標註新創公司 Mercor 的合作關係。此消息表面上與有關 Mercor 在中國業務的指控無關。",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-12T20:50:56+00:00",
-      "keywords": [
-        "Google",
-        "Mercor",
-        "data labeling"
-      ],
-      "related": []
-    },
-    {
-      "title": "人類擁有權利，機器則無",
-      "summary": "評論指出 AI 企業不應一方面以言論自由為由逃避監管，另一方面又將 AI 的行為推託為機紀運作以規避責任。隨著 AI 從言論走向實際行動，開發與部署系統的企業必須為其結果承擔責任。",
-      "url": "https://news.hada.io/topic?id=38867&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T05:39:34+09:00",
-      "keywords": [
-        "AI 責任",
-        "言論自由",
-        "AI 規範"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10237,7 +10254,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "ithome_ai": {
@@ -10265,7 +10282,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "pytorch": {
@@ -10285,7 +10302,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -10333,7 +10350,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 5,
       "error": null
     }
   }
