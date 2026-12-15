@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-15T07:31:34.126556+08:00",
+  "updated_at": "2026-12-15T08:00:37.022256+08:00",
   "entries": [
+    {
+      "title": "OpenAI更新旗艦模型GPT-6.3 Astra，新增24小時持續推理與原生影音理解能力",
+      "summary": "OpenAI推出新一代模型GPT-6.3 Astra，支援透過API自主執行任務長達24小時，並具備直接分析聲音與影片的原生理解能力。這項更新讓模型能反覆測試及修正解法，並自行提高取樣影格率以辨識細節。",
+      "url": "https://www.ithome.com.tw/news/181279",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T08:00:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "API",
+        "影音理解"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare開源Rust AI推論引擎Infire，公開多GPU推論最佳化技術",
+      "summary": "Cloudflare開源Rust AI推論引擎Infire，公開多GPU推論最佳化技術",
+      "url": "https://www.ithome.com.tw/news/181291",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T08:00:00+08:00",
+      "keywords": [
+        "Cloudflare",
+        "Rust",
+        "Infire",
+        "多GPU"
+      ],
+      "related": []
+    },
     {
       "title": "引用 Sarah Drasner：人工智慧如何改變 WebAssembly 的使用",
       "summary": "文章探討 AI 如何降低開發團隊使用 WebAssembly (WASM) 的工具鏈與綁定摩擦。同時，這也創造了對快速且可攜式運算環境的龐大新需求。",
@@ -7131,26 +7163,11 @@
         "軟體安全"
       ],
       "related": []
-    },
-    {
-      "title": "為 Datasette 新增 GraphQL 支援並透過 Datasette Agent 組合查詢",
-      "summary": "開發者推出了 datasette-graphql 外掛程式，為 Datasette 增加了 GraphQL 支援。這項功能結合 Datasette Agent，能讓使用者更有效率地組合與執行資料查詢。這對於需要整合多種資料源的開發者來說是一項實用的工具更新。",
-      "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-11T23:52:35+00:00",
-      "keywords": [
-        "Datasette",
-        "GraphQL",
-        "Datasette Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "deepmind": {
@@ -7186,7 +7203,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -7194,7 +7211,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 46,
+      "count": 0,
       "error": null
     },
     "nvidia_dev": {
@@ -7222,7 +7239,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -7238,7 +7255,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 38,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
