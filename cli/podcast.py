@@ -769,7 +769,7 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
         if prev_openings:
             joined = "；".join(f"「{o}」" for o in prev_openings[:3])
             seo_rule += f"前幾天的開場是：{joined}。今天的開場不得重複這些用詞、句式或結構，換一個完全不同的切入點。"
-        else:
+    else:
         seo_rule += (
             "\n\nOpening rules (important): "
             + _OPENING_STYLE_EN[style]
