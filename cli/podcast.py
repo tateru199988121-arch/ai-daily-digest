@@ -375,6 +375,37 @@ def _is_follow_up(title: str, prev: dict[str, Any] | None) -> bool:
     return False
 
 
+def _phrase_fits_lang(phrase: str, lang: str) -> bool:
+        """備援標題片語的語言檢查：避免中文原文標題漏進英/日/韓標題。
+    
+    picked 的來源標題多為中文新聞標題；AI 標題缺失或被跨日避重擋下時，
+    備援組標題必須先過語言檢查，不合格的片語直接丟棄，改用關鍵字或預設模板。
+    """
+    if lang == "zh-TW":
+        return True
+    text = (phrase or "").strip()
+    if not text:
+        return False
+    cjk = sum(1 for ch in text if "\u4e00" <= ch <= "\u9fff")
+    kana = sum(1 for ch in text if "\u3040" <= ch <= "\u30ff")
+    hangul = sum(1 for ch in text if "\uac00" <= ch <= "\ud7a3")
+    latin = sum(1 for ch in text if ch.isascii() and ch.isalpha())
+    if lang == "en":
+        # 英文標題不得含中文/日文/韓文字元，且必須有英文字母
+        return latin > 0 and cjk == 0 and kana == 0 and hangul == 0
+    if lang == "ko":
+        # 韓文標題：含韓文字元，或純拉丁實體名（如 GPT-6.3 Astra）；含漢字又無韓文視為中文漏入
+        if hangul > 0:
+            return True
+        return latin > 0 and cjk == 0 and kana == 0
+    if lang == "ja":
+        # 日文標題：含假名，或純拉丁實體名；只有漢字沒有假名視為中文漏入
+        if kana > 0:
+            return True
+        return latin > 0 and cjk == 0 and hangul == 0
+    return True
+
+
 def build_seo_episode_title(
     issue_date: str,
     picked: list[dict[str, Any]],
@@ -389,7 +420,10 @@ def build_seo_episode_title(
     short_date = issue_date[5:].replace("-", "/") if len(issue_date) >= 10 else issue_date
     brand = cfg.get("short_brand") or cfg["title_tpl"].format(date=issue_date)
     cleaned_ai = re.sub(r"\s+", " ", (ai_title or "")).strip(" \t\r\n#*「」\"'")
-    # 跨日避重：AI 標題若與昨日頭條主題高度重疊，改用今日重點組標題
+    # 語言檢查：AI 標題若不是目標語言（例如英文集數拿到中文標題），視同缺失走備援
+    if cleaned_ai and not _phrase_fits_lang(cleaned_ai, lang):
+        cleaned_ai = ""
+        # 跨日避重：AI 標題若與昨日頭條主題高度重疊，改用今日重點組標題
     if cleaned_ai and prev_topics and _is_follow_up(cleaned_ai, prev_topics):
         cleaned_ai = ""
     if cleaned_ai and len(cleaned_ai) >= 8:
@@ -405,13 +439,14 @@ def build_seo_episode_title(
     phrase_source = (non_follow if len(non_follow) >= 2 else picked)[:3]
     for entry in phrase_source:
         p = _extract_short_topic_phrase(str(entry.get("title") or ""), max_len=20 if lang != "en" else 28)
-        if p and p.lower() not in seen_lower:
+        # 語言檢查：來源標題多為中文，非中文集數只收符合目標語言的片語
+        if p and _phrase_fits_lang(p, lang) and p.lower() not in seen_lower:
             phrases.append(p)
             seen_lower.add(p.lower())
     if len(phrases) < 2 and keywords:
         for kw in keywords[:3]:
             k = str(kw).strip()
-            if k and k.lower() not in seen_lower:
+            if k and _phrase_fits_lang(k, lang) and k.lower() not in seen_lower:
                 phrases.append(k)
                 seen_lower.add(k.lower())
             if len(phrases) >= 3:
