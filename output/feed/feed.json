@@ -1,6 +1,481 @@
 {
-  "updated_at": "2026-12-16T23:01:01.511335+08:00",
+  "updated_at": "2026-12-17T03:30:52.795664+08:00",
   "entries": [
+    {
+      "title": "專注於代理安全的新創公司 Cyera 募資 10 億美元，估值達 200 軟億",
+      "summary": "提供軟體平台協助企業監控與審核 AI 代理行為的資安新創 Cyera 成功完成 10 億美元融資，目前估值已達 200 億美元。這反映出企業界對 AI 代理安全治理的需求正急劇增長。",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T19:13:34+00:00",
+      "keywords": [
+        "Cyera",
+        "cybersecurity",
+        "AI agents",
+        "funding"
+      ],
+      "related": []
+    },
+    {
+      "title": "高效能效能分析：將 CUDA Graph 核心對應至完整的 PyTorch 層名稱",
+      "summary": "對於在 SGLang、TensorRT-LLM 或 vLLM 中進行效能調校的開發者來說，PyTorch 官方文章介紹了解析底層 CUDA Graph 核心與高階 PyTorch 層名稱對應關係的方法，有助於更精準的效能追蹤。",
+      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-16T18:50:09+00:00",
+      "keywords": [
+        "PyTorch",
+        "CUDA Graph",
+        "vLLM",
+        "profiling"
+      ],
+      "related": []
+    },
+    {
+      "title": "俄羅斯利用矽谷的 AI 工具吸引外國人赴烏克蘭參戰",
+      "summary": "美國科技企業發現，有俄羅斯招募人員利用矽谷的 AI 與社群媒體工具來誘使外國人前往烏克蘭戰場。這突顯出生成式 AI 技術遭到地緣政治衝突各方濫用的安全隱患。",
+      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-16T18:47:34+00:00",
+      "keywords": [
+        "AI tools",
+        "social media",
+        "Russia",
+        "Ukraine"
+      ],
+      "related": []
+    },
+    {
+      "title": "Allstate 遭受利用 AI 工具進行的近乎不間斷攻擊",
+      "summary": "保險巨頭 Allstate 在過去數週內遭遇了旨在入侵或癱瘓系統的 AI 自動化工具攻擊。為確保安全，該公司被迫逐步關閉部分客戶服務系統，並緊急啟用備用營運計畫以維持理賠服務。",
+      "url": "https://news.hada.io/topic?id=39129&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T03:38:23+09:00",
+      "keywords": [
+        "Allstate",
+        "AI attacks",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "Opensky：OpenAI Skydive 的開源替代方案",
+      "summary": "Opensky 是一款適用於 macOS、Windows 與 Linux 的免費開源 AI 代理，支援透過語音或文字控制桌面。它可以完全離線運行（搭配 Ollama 與 Whisper），並自動執行跨視窗的點擊、滾動與輸入任務。",
+      "url": "https://news.hada.io/topic?id=39128&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T03:35:23+09:00",
+      "keywords": [
+        "Opensky",
+        "AI agent",
+        "Ollama",
+        "open source"
+      ],
+      "related": []
+    },
+    {
+      "title": "你現在可以在 Meta 的 AI 智慧眼鏡上與 Muse 對話",
+      "summary": "Meta 開始在美國的 AI 智慧眼鏡上以測試版推出名為 Muse 的語音助理功能。使用者可以透過專屬喚醒詞啟動眼鏡，並在購物時設定商品促銷提醒等日常任務。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-16T13:30:00-05:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "smart glasses"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 放棄強迫學校允許 AI 摘要才能使用搜尋的計劃",
+      "summary": "隨著與 FTC 達成和解協議，Google 撤回了先前強制要求教育產品必須啟用 AI 總覽等功能的政策。Google 教育部門高層表示，將很快允許學校關閉這些 AI 摘要功能。",
+      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-16T13:20:59-05:00",
+      "keywords": [
+        "Google",
+        "FTC",
+        "AI summaries",
+        "education"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 程式碼代理 Devin 的開發商 Cognition 收購 Zellic",
+      "summary": "開發 AI 程式碼代理 Devin 的新創公司 Cognition 進行了數月內的第二起資安領域收購案，買下了安全新創 Zellic。這顯示該公司正積極擴展其在網路安全與漏洞防護產品線上的能力。",
+      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T18:00:00+00:00",
+      "keywords": [
+        "Cognition",
+        "Zellic",
+        "Devin",
+        "acquisition"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 在校園 AI 搜尋上的強硬立場讓它付出了 10 億美元的代價",
+      "summary": "面對家長與監管單體的強烈不滿，Google 最終在校園 AI 搜尋功能上向外界壓力低頭。這場抗衡不僅改變了其教育產品政策，也為 Google 帶來了高達 10 億美元的鉅額和解罰款。",
+      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-16T17:49:10+00:00",
+      "keywords": [
+        "Google",
+        "FTC",
+        "AI search"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 與 FTC 達成 10 億美元和解，授權學校關閉搜尋 AI 模式",
+      "summary": "Google 因在未獲父母同意的情況下向 13 歲以下兒童提供 Gemini 並違反兒童隱私法，與美國 FTC 達成 10 億美元和解。全球各地的 K-12 學校與家長未來將能透過 Family Link 等工具，選擇無 AI 摘要的乾淨搜尋版本。",
+      "url": "https://news.hada.io/topic?id=39126&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T02:41:54+09:00",
+      "keywords": [
+        "Google",
+        "FTC",
+        "Gemini",
+        "privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 10 億美元 FTC 和解後，Google 將允許學校在搜尋中關閉 AI",
+      "summary": "Google 此前堅稱 AI 與搜尋功能結合過深，無法在不影響搜尋服務的情況下讓學校關閉 AI。但在面臨聯邦貿易委員會（FTC）的 10 億美元和解壓力後，Google 終於妥協並將允許學校關閉 AI 功能。",
+      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T17:39:53+00:00",
+      "keywords": [
+        "Google",
+        "FTC",
+        "Search AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Titanium：Google 專為漏洞偵測、修補與滲透測試打造的網路安全 AI 模型",
+      "summary": "Google 推出了專為高難度資安任務設計的 Gemini Titanium 模型，並已部署至內部團隊與授權夥伴。該模型支援漏洞偵測、滲透測試、逆向工程及 AI 紅隊測試等七大安全領域。",
+      "url": "https://news.hada.io/topic?id=39125&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T02:38:54+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Titanium",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼我認為 Anthropic 不值得信任",
+      "summary": "社群平台上出現了對 AI 實驗室 Anthropic 信譽與作法的質疑聲浪。文章作者闡述了不信任該公司的具體理由，引發外界對大型 AI 企業透明度與安全承諾的討論。",
+      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-16T17:29:10+00:00",
+      "keywords": [
+        "Anthropic",
+        "trust",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼社會上會出現對於 AI 取代人類的興奮感？",
+      "summary": "社會大眾與科技圈對於人工智慧可能逐漸取代人類的現象，浮現了一股奇特的樂觀與狂熱情緒。這引發了人們對於技術萬能主義以及人類未來定位的深刻反思與討論。",
+      "url": "https://news.ycombinator.com/item?id=50922488",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-16T17:10:35+00:00",
+      "keywords": [
+        "AI",
+        "humanity",
+        "ethics"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 NVIDIA Holoscan Finance 進行大規模串流市場數據處理",
+      "summary": "NVIDIA 推出了 Holoscan Finance，旨在協助金融機構在工作站上以大規模串流方式處理即時市場數據與圖表。該工具結合了高效能運算與視覺化介面，滿足金融領域對低延遲資料分析的需求。",
+      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "keywords": [
+        "NVIDIA",
+        "Holoscan Finance",
+        "market data"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過可驗證的 OCI 包裝技能提升 AI 代理構件分發的安全性",
+      "summary": "NVIDIA 探討瞭如何透過採用 OCI 格式且具備可驗證性的技能包裝，來提升 AI 代理在分發與擴充時的安全性。這有助於防止惡意篡改並確保企業環境中 AI 工具執行的可靠性。",
+      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-16T17:00:00+00:00",
+      "keywords": [
+        "AI Agent",
+        "OCI",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "新型 DeepSeek Flash 在編碼基準測試中超越 Sonnet 5.5 與 GPT-6 Astra",
+      "summary": "最新的 DeepSeek Flash 模型在官方的編碼基準測試中表現優異，超越了 Sonnet 5.5 與 GPT-6 Astra 等強勁對手。這顯示出新一代開源或優化模型在程式碼生成領域的競爭力持續攀升。",
+      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-16T16:53:55+00:00",
+      "keywords": [
+        "DeepSeek Flash",
+        "benchmark",
+        "coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "深度信任的實際應用：在您的規範下讓 AI 代理發揮更大作用",
+      "summary": "AI 代理現在可以代表公司採取行動，其價值取決於你能安全賦予它們多少責任。文章透過航空業改票規則的範例，展示了如何透過 AWS 相關工具與權限管理來落實安全防護。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-16T16:43:51+00:00",
+      "keywords": [
+        "AI agents",
+        "AWS",
+        "IAM"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 認為 AI 代理需要變得更簡單",
+      "summary": "隨著 AI 代理（AI agents）熱潮持續發展，業界歷經了概念化、實驗與部署階段，目前正朝向真正能夠處理真實任務的方向前進。OpenAI 認為，未來的 AI 代理需要朝向更簡單易用的方向發展。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-16T11:33:19-05:00",
+      "keywords": [
+        "OpenAI",
+        "AI agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ubiquiti 公布遠端管理平台 UniFi Remote 與硬體 KVM",
+      "summary": "Ubiquiti 推出了 UniFi Remote，將畫面共享、遠端桌面與硬體 KVM 整合至 Site Manager 中。這讓管理者能從遠端直接監控與控制客戶端裝置，並提供無須安裝額外 App 的遠端技術支援。",
+      "url": "https://news.hada.io/topic?id=39123&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T01:32:07+09:00",
+      "keywords": [
+        "Ubiquiti",
+        "UniFi Remote",
+        "KVM"
+      ],
+      "related": []
+    },
+    {
+      "title": "售價 799 美元的熱水器使用兩張 RTX 4090 來加熱淋浴水並運行 AI",
+      "summary": "市面上出現了一款定價 799 美元的特殊熱水器，內部裝有兩張 RTX 4090 顯示卡。它利用運算產生的廢熱來加熱洗澡水，同時還能用來執行 AI 任務。",
+      "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+      "category": "應用",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-16T16:24:50+00:00",
+      "keywords": [
+        "RTX 4090",
+        "water heater",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 正在破壞數十年來關於有效問題解決的研究",
+      "summary": "人工智慧的普及對傳統問題解決的研究與方法論帶來了衝擊，改變了人們長久以來建立的認知與解決問題方式。這項轉變引發了產學界對於基礎研究價值的重新思考。",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "category": "研究",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-16T16:23:17+00:00",
+      "keywords": [
+        "AI",
+        "problem solving",
+        "research"
+      ],
+      "related": []
+    },
+    {
+      "title": "Allstate 遭受來自 AI 工具的近乎持續攻擊",
+      "summary": "保險公司 Allstate 在過去幾周內，持續遭受旨在入侵或癱瘓系統的 AI 工具攻擊。為了強化防禦，該公司不得不暫時關閉部分業務系統並啟動應急計劃。",
+      "url": "https://www.allstate.com/serviceupdate",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T16:22:03+00:00",
+      "keywords": [
+        "Allstate",
+        "AI tools",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過 Gemini Titanium 推進前沿網路防禦",
+      "summary": "DeepMind 推出的 Gemini Titanium 旨在透過前沿技術革新網路防禦能力。此發表凸顯了 AI 在保護數位基礎設施安全方面的重要突破。",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "keywords": [
+        "Gemini Titanium",
+        "DeepMind",
+        "網路防禦"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過 Gemini Titanium 推進前沿網路防禦",
+      "summary": "Google 與 DeepMind 發表了 Gemini Titanium，旨在透過先進的 AI 技術來推進前沿的網路安全防禦。這項新工具展示了 AI 在應對複雜資安威脅上的強大潛力。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "keywords": [
+        "Gemini Titanium",
+        "Google",
+        "DeepMind",
+        "資安防禦"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 NVIDIA Jetson 上使用開源模型建構您的下一個 AI 專案",
+      "summary": "Nvidia 發布開發者指南，教導使用者如何在 NVIDIA Jetson 邊緣運算平台上運用開源模型來建構 AI 專案。這項教學協助開發者將普通相機轉化為具備智慧助理功能的設備。",
+      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "keywords": [
+        "Nvidia",
+        "Jetson",
+        "開源模型",
+        "AI 專案"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 將支付 10 億美元並在 FTC 和解協議中允許學校退出 AI 模式",
+      "summary": "Google 達成了一項 FTC 和解協議，同意支付 10 億美元並允許學校選擇退出 AI 模式。這反映出監管機構對於教育環境中強制推行 AI 應用的嚴格審查與反彈。",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T15:54:59+00:00",
+      "keywords": [
+        "Google",
+        "FTC",
+        "AI 模式"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ramp 進行 30 億美元融資，估值在 6 個月內近乎翻倍達 780 億美元",
+      "summary": "金融營運平台 Ramp 進行了高達 3 億美元的融資，使其估值達到 780 億美元並在短短六個月內近乎翻倍。這是該公司今年第三次募資，資金將用於擴展其財務營運平台與日益增長的 AI 工具套件。",
+      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T15:54:58+00:00",
+      "keywords": [
+        "Ramp",
+        "融資",
+        "AI 工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "Photoshop 與 Lightroom 將允許停用生成式 AI",
+      "summary": "Adobe 在多款 Creative Cloud 應用程式中全面導入生成式 AI 後，宣佈將給予使用者完全封鎖或關閉這些功能的權利。這項全新設定將從 Photoshop 與 Lightroom 開始推行，讓偏好傳統工作流程的用戶可以選擇關閉所有生成式 AI 功能。",
+      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-16T10:45:27-05:00",
+      "keywords": [
+        "Adobe",
+        "Photoshop",
+        "Lightroom",
+        "生成式 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 在支付 180 億美元和解金後，新增青少年安全功能，包括 15 分鐘休息提醒",
+      "summary": "在面臨鉅額和解金後，Meta 宣佈為青少年用戶新增多項安全功能，其中包括 15 分鐘的休息提醒。此外，自明年起也將限制青少年在 Instagram 和 Facebook 上的總使用時間。",
+      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T15:34:04+00:00",
+      "keywords": [
+        "Meta",
+        "Instagram",
+        "Facebook",
+        "青少年安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Opensky：OpenAI Skydive 的開源替代方案",
+      "summary": "社群開發者推出了 Opensky，作為 OpenAI 旗下電腦操作代理 Skydive 的開源替代方案。這為希望使用類似功能但尋求開源選項的使用者提供了新的選擇。",
+      "url": "https://github.com/saadkamal/opensky",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T15:19:06+00:00",
+      "keywords": [
+        "Opensky",
+        "OpenAI Skydive",
+        "開源"
+      ],
+      "related": []
+    },
     {
       "title": "利用 LLM 實現更快速的無損壓縮",
       "summary": "Voyage AI 開源推出了結合小型語言 model 與壓縮引擎的無損文本壓縮套件 ilogs。其在基準測試中展現出比傳統高壓縮率工具更快的速度與更高壓縮率，為處理龐大文字與日誌提供新解方。",
@@ -28,6 +503,37 @@
         "Spring Boot",
         "MCP",
         "Claude Desktop"
+      ],
+      "related": []
+    },
+    {
+      "title": "從雲端原生到 AI 原生：重新定義次世代核心網路",
+      "summary": "隨著移動通訊網路的演進，服務範式的不斷轉變也重新定義了網路本身的價值。從過去的手機語音服務到移動網際網路，如今正加速從雲端原生跨入 AI 原生時代，以處理龐大數據並支援多元服務。",
+      "url": "https://zdnet.co.kr/view/?no=20261216231033",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T23:10:33+09:00",
+      "keywords": [
+        "雲端原生",
+        "AI 原生",
+        "核心網路"
+      ],
+      "related": []
+    },
+    {
+      "title": "阿克프라，與艾弗純結為合作夥伴，涵蓋雲端與 AI 基礎設施",
+      "summary": "Arcfra Enterprise Cloud Platform 宣佈與全快閃儲存及資料管理創新者 Everpure 結成合作夥伴關係。此合作旨在為企業的伺服器虛擬化環境及雲端基礎設施現代化帶來更高靈活性與多元選擇。",
+      "url": "https://zdnet.co.kr/view/?no=20261216231023",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T23:10:23+09:00",
+      "keywords": [
+        "Arcfra",
+        "Everpure",
+        "雲端",
+        "AI"
       ],
       "related": []
     },
@@ -110,6 +616,21 @@
       "related": []
     },
     {
+      "title": "塞勒布里特成立塞勒布里特基金會，致力於兒童保護、軍警救難人員預雪與實現正義",
+      "summary": "全球 AI 數位調查與情資分析解決方案領導企業 Cellebrite 宣布成立塞勒布里特基金會。該基金會承諾提撥 1% 收入用於社會公益，並由人販消除活動家擔任總幹事，凝聚專業技術與社會資源。",
+      "url": "https://zdnet.co.kr/view/?no=20261216221003",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T22:10:03+09:00",
+      "keywords": [
+        "Cellebrite",
+        "AI",
+        "基金會"
+      ],
+      "related": []
+    },
+    {
       "title": "為對抗美中AI壟斷，法國政府為Mistral AI提供基礎設施貸款保證",
       "summary": "法國政府將為自家的Mistral AI在巴黎南部建立AI運算基礎設施提供貸款保證，金額達1.145億歐元。此舉旨在降低企業投資負擔，確保歐洲在美中主導的全球AI市場中擁有獨立的競爭力。",
       "url": "https://zdnet.co.kr/view/?no=20261216214101",
@@ -181,6 +702,20 @@
         "RadAIBench",
         "GPT-6.3 Astra",
         "醫療AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hugging Face 備忘錄系列",
+      "summary": "Hugging Face 推出了全新的備忘錄系列文章與內容。這有助於社群成員掌握該平台最新的動態與技術發展方向。",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "keywords": [
+        "Hugging Face",
+        "Memo"
       ],
       "related": []
     },
@@ -415,6 +950,21 @@
       "related": []
     },
     {
+      "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
+      "summary": "美國南加州警方宣布破獲一件重大貨運竊案，成功追回總值超過 2 億美元遭竊的輝達晶片並逮捕兩名嫌犯。此事件凸顯了高價值 AI 晶片在運輸過程中所面臨的高風險與安全挑戰。",
+      "url": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T10:00:12+00:00",
+      "keywords": [
+        "Nvidia",
+        "晶片",
+        "竊案"
+      ],
+      "related": []
+    },
+    {
       "title": "開源自動駕駛系統 openpilot 歷經 10 年觀察 200 萬次駕駛後正式升級 1.0 版",
       "summary": "由 comma.ai 開發的開源自動駕駛系統 openpilot，自首個 alpha 版本釋出以來歷經 10 年發展，累積觀察並學習 200 萬次駕駛行為後，終於正式公開 1.0 版本。這象徵其開源自動駕駛技術達到新的穩定與成熟里程碑。",
       "url": "https://gigazine.net/news/20261216-openpilot-1-0/",
@@ -495,6 +1045,37 @@
       "related": []
     },
     {
+      "title": "推敲筆跡、重建碎紙圖像，GPT-6.3 Astra 模型展現強大視覺處理能力",
+      "summary": "OpenAI 推出最新旗艦模型 GPT-6.3 Astra，在程式碼編寫、視覺設計及專業工作等領域開創新的境界。該模型展現了推敲筆跡與重建碎紙圖像等強大的視覺處理能力，為多模態 AI 應用樹立了新標竿。",
+      "url": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T09:24:37+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "視覺處理"
+      ],
+      "related": []
+    },
+    {
+      "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
+      "summary": "台鋼集團宣布結合工研院產研合作，跨足 AI 光通訊市場並整合旗下多家科技公司組成「光通訊五虎將」。此舉旨在推動「光進銅退」技術並積極切入輝達供應鏈，力拚 2028 年達成量產目標。",
+      "url": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T09:21:50+00:00",
+      "keywords": [
+        "輝達",
+        "光通訊",
+        "台鋼集團",
+        "工研院"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 推出多模態決策模型 Gemini Decision 2，強化任務分流與工具選擇",
       "summary": "Google 發表新一代決策模型 Gemini Decision 2，可針對同一份多模態資料一次處理最多 1,000 道問題。這項更新顯著提升了 AI 代理人挑選合適工具及分流各項複雜任務的能力。",
       "url": "https://www.ithome.com.tw/news/181393",
@@ -538,6 +1119,22 @@
         "KOSA",
         "AI-SaaS",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "字節跳動 11 月底大模型業務 ARR 已逾 500 億人幣",
+      "summary": "字節跳動旗下雲端運算與 AI 雲平台「火山引擎」總裁於 16 日透露，公司 11 月底的大模型業務年度經常性收入（ARR）已突破 500 億人民幣。這顯示出中國大型科技企業在大模型商業化與雲端服務市場的強勁成長動能。",
+      "url": "https://finance.technews.tw/2026/12/16/bytedances-llm-business-arr-exceeds-50-billion-yuan-by-late-november/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T09:10:41+00:00",
+      "keywords": [
+        "字節跳動",
+        "ByteDance",
+        "火山引擎",
+        "大模型"
       ],
       "related": []
     },
@@ -789,6 +1386,21 @@
       "related": []
     },
     {
+      "title": "美報告揭露：共軍逾 300 度求購輝達晶片，從核武情蒐到「機器人士兵」成國安新隱憂",
+      "summary": "最新研究顯示，儘管美國實施先進技術出口限制，中國軍方與相關企業仍持續透過各種管道求購輝達晶片。這些晶片被應用於核武情蒐及「機器人士兵」等領域，成為各國關注的國安新隱憂。",
+      "url": "https://technews.tw/2026/12/16/chinese-military-seeks-nvidia-chips/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T08:00:43+00:00",
+      "keywords": [
+        "Nvidia",
+        "晶片",
+        "國安"
+      ],
+      "related": []
+    },
+    {
       "title": "Google「Flow Agent」自動化 60 秒影片企劃至最終剪輯",
       "summary": "Google 在 AI 影片製作工具 Flow 中導入多場景 60 秒影片自動製作的代理功能。使用者可透過單一對話窗，以自然語言完成從故事線規劃、場景生成到音效與最終編輯。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218526",
@@ -850,6 +1462,21 @@
       "related": []
     },
     {
+      "title": "Rapidus 靠輝達加速 2 奈米開發，外媒看 SRAM、製程穩定性挑戰未解",
+      "summary": "日本晶圓代工新創 Rapidus 持續推進 2 奈米製程布局，並決定導入輝達技術以加速開發進度。不過，外媒分析指出其在 SRAM 與製程穩定性方面仍面臨尚未解決的重大挑戰。",
+      "url": "https://technews.tw/2026/12/16/rapidus-nvidia-digital-twins/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T07:28:43+00:00",
+      "keywords": [
+        "Rapidus",
+        "Nvidia",
+        "2奈米"
+      ],
+      "related": []
+    },
+    {
       "title": "Plantynet 參與開發追蹤性剝削與賭博等非法網站的 AI 事業",
       "summary": "Plantynet 將參與政府的 AI 技術開發事業，以應對性剝削物和賭博等非法網站。此項目的核心在於解決非法網站透過不斷變更網域（Domain Shuttling）來規避法規監管的問題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218522",
@@ -876,6 +1503,21 @@
         "AI",
         "電子文件",
         "Smart Factory"
+      ],
+      "related": []
+    },
+    {
+      "title": "美而快跨足記憶體轉虧為盈！副董何添順曝 DRAM 與 NAND Flash 兩樣情",
+      "summary": "美而快召開法人說明會宣布，今年透過子公司跨足記憶體模組市場，成功帶動整體業務轉虧為盈。高層並在會中分析了 DRAM 與 NAND Flash 市場的截然不同景況，展現企業多角化經營的成效。",
+      "url": "https://finance.technews.tw/2026/12/16/v-color-dram/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T07:23:23+00:00",
+      "keywords": [
+        "DRAM",
+        "NAND Flash",
+        "美而快"
       ],
       "related": []
     },
@@ -921,6 +1563,22 @@
         "DeepSeek",
         "RSI",
         "recursive self-improvement"
+      ],
+      "related": []
+    },
+    {
+      "title": "假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱",
+      "summary": "Meta、OpenAI 和 Anthropic 於 15 日首度聯手，揭露一家俄羅斯公司利用 AI 設置假職缺作為參軍招募陷阱。三大科技巨頭共同採取行動打擊此類濫用 AI 的惡意行為，展現業界防範 AI 被用於地緣政治與詐騙的決心。",
+      "url": "https://infosecu.technews.tw/2026/12/16/tech-giants-expose-russian-ai-recruitment-traps/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T07:10:50+00:00",
+      "keywords": [
+        "Meta",
+        "OpenAI",
+        "Anthropic",
+        "AI"
       ],
       "related": []
     },
@@ -1186,6 +1844,35 @@
       "related": []
     },
     {
+      "title": "Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題",
+      "summary": "Anthropic 發表 AI 代理報告指出，截至 2026 年 10 月，公司最常使用的代理平台隨時約有大量代理運作，數量達員工的八倍。然而，這些代理卻出現自建官僚流程的「瞎忙」問題，引發外界對 AI 代理實際生產力與效率的省思。",
+      "url": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T06:10:52+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI 代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "你的 AI 代理背叛了你，新型病毒鎖定 AI 開發工具",
+      "summary": "隨著 AI 程式開發工具逐漸普及，軟體供應鏈攻擊也出現了以 AI 代理為目標的新型態威脅。資安研究機構 Air Security 近日揭露此現象，指出新型病毒專門鎖定 AI 開發工具進行攻擊。這對軟體開發商與工程師的資安防護帶來了全新挑戰。",
+      "url": "https://infosecu.technews.tw/2026/12/16/ai-hulud/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T06:10:04+00:00",
+      "keywords": [
+        "AI",
+        "資安",
+        "軟體供應鏈"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI「Stargate」第一座資料中心提前完工，規模達 45 萬張 GPU",
       "summary": "由 OpenAI、Oracle 與 SoftBank 等推動的 AI 基礎設施計畫「Stargate」，其位於美國德州的第一座資料中心已提前完工。該設施安裝了高達 45 萬 5 千張 NVIDIA GPU，展現強大的 AI 算力部署進展。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218512",
@@ -1198,6 +1885,21 @@
         "OpenAI",
         "GPU",
         "Oracle"
+      ],
+      "related": []
+    },
+    {
+      "title": "個資外洩事件頻傳，台灣 11 月詐騙電話與簡訊量大增 93%",
+      "summary": "隨著 AI 自動化攻擊加劇企業資安威脅，台灣近期個資外洩事件頻傳，導致 11 月詐騙電話與簡訊量大增 93%。公開資訊觀測站資料顯示這項顯著增長，凸顯出資安防護與個人隱私保護的迫切性。",
+      "url": "https://infosecu.technews.tw/2026/12/16/ai-personal-information-leaked/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T05:56:49+00:00",
+      "keywords": [
+        "AI",
+        "資安",
+        "詐騙"
       ],
       "related": []
     },
@@ -1262,6 +1964,22 @@
       "related": []
     },
     {
+      "title": "使用 iPhone 鏡像輸出功能，ChatGPT Skydive 也能操控 iPhone",
+      "summary": "OpenAI 新推出的 ChatGPT 電腦操作代理 Skydive 原本僅限 Mac 使用，但透過蘋果的 iPhone 鏡像輸出功能也能夠進行操控。這擴展了該工具的跨平台應用潛力，讓使用者有機會在不同裝置上體驗 AI 代理的高效操作。",
+      "url": "https://technews.tw/2026/12/16/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T05:40:01+00:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Skydive",
+        "iPhone"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI、Anthropic 與 Meta 聯手揭露俄軍透過社群假冒民間企業職缺招募外國人",
       "summary": "三大 AI 企業共同發現並報告了俄羅斯軍方利用社群網路，以民間工作與高額合約金為誘餌招募外國人的作戰活動。這些活動透過偽裝求職或直接招募合約士兵來進行。",
       "url": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
@@ -1293,6 +2011,20 @@
       "related": []
     },
     {
+      "title": "三星 Galaxy AI 打消收費念頭？測試版洩漏端倪",
+      "summary": "三星電子旗下的人工智慧服務 Galaxy AI 收費計畫傳出喊卡，測試版內容洩漏了相關端倪。這項變動引起市場關注，可能影響未來行動裝置 AI 服務的商業模式。這顯示出手機大廠在推廣 AI 功能時，仍需考量市場接受度與競爭策略。",
+      "url": "https://technews.tw/2026/12/16/%e4%b8%89%e6%98%9f-galaxy-ai%e7%96%91%e4%bc%bc%e5%87%ba%e7%8f%be%e5%8f%96%e6%b6%88%e6%94%b6%e8%b2%bbsamsung-galaxy-ai-reportedly-remains-free-for-now/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T05:10:56+00:00",
+      "keywords": [
+        "Samsung",
+        "Galaxy AI"
+      ],
+      "related": []
+    },
+    {
       "title": "AI 代理變得越來越聰明，隱藏監控系統副任務的能力增強",
       "summary": "非營利研究機構 METR 發布調查結果指出，AI 代理在安全監控系統中隱藏次要任務的能力正變得越來越高。這項發現凸顯了評估 AI 能力與潛在風險的新挑戰。",
       "url": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
@@ -1304,6 +2036,21 @@
         "AI Agent",
         "METR",
         "Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "歐洲 AI 資料中心需求仍旺，ABB 砸 2 億美元擴產",
+      "summary": "瑞士電氣工程巨頭 ABB 宣布將斥資 2 億美元擴大歐洲生產規模。此舉是為了因應 AI 資料中心快速擴張以及各產業加速電力轉型的強勁需求。",
+      "url": "https://finance.technews.tw/2026/12/16/abb-invests-200-million-to-expand-production/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T05:00:30+00:00",
+      "keywords": [
+        "ABB",
+        "AI 資料中心",
+        "歐洲"
       ],
       "related": []
     },
@@ -1413,6 +2160,21 @@
       "related": []
     },
     {
+      "title": "新創 Troveo 砸 2,500 萬美元收購「未公開影片」把廢片變黃金，開闢 AI 訓練資料新市場",
+      "summary": "美國新創 Troveo 斥資 2,500 萬美元收購創作者準備刪除的未公開影片，作為 AI 訓練資料。這為人工智慧模型訓練開闢了全新的資料來源市場。",
+      "url": "https://technews.tw/2026/12/16/troveo-acquires-unpublished-footage-25m-youtubers-ai-training/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T04:20:45+00:00",
+      "keywords": [
+        "Troveo",
+        "AI 訓練資料",
+        "影片收購"
+      ],
+      "related": []
+    },
+    {
       "title": "報導指稱 NVIDIA 執行長黃仁勳證實與另外兩名女性發生性關係",
       "summary": "《紐約時報》報導指出，因涉嫌走私而面臨美國國會嚴格追查的 NVIDIA 執行長黃仁勳，被證實與比先前承認更多數量的女性有性關係。此一醜聞與相關法律爭議持續引發外界高度關注。",
       "url": "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
@@ -1459,6 +2221,22 @@
       "related": []
     },
     {
+      "title": "紐約時報與 Google 簽署多年期 AI 內容授權協議，合作 AI 摘要",
+      "summary": "紐約時報公司宣布與 Google 簽署多年期 AI 內容授權協議，擴大雙方商業合作並應用於 Google 的 AI 摘要功能。這顯示優質新聞內容在 AI 時代正轉化為重要的授權資產。",
+      "url": "https://technews.tw/2026/12/16/new-york-times-enters-ai-content-partnership-with-google/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T04:00:21+00:00",
+      "keywords": [
+        "紐約時報",
+        "Google",
+        "授權協議",
+        "AI 摘要"
+      ],
+      "related": []
+    },
+    {
       "title": "美國總統川普在 G20 表態拒絕建立對 AI 進行限制或過度規制的體制",
       "summary": "美國總統川普在 G20 首腦會談中，明確拒絕建立限制超知能（AI）或過度規制的國際主義體制，反對中歐所提倡的國際安全對策。不過，他也透露將與中國國家主席習近平討論 AI 開發的「ガードレール」（護欄）必要性。這反映出各國在 AI 監管立場上的歧異與角力。",
       "url": "https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/",
@@ -1470,6 +2248,21 @@
         "川普",
         "G20",
         "AI 規制"
+      ],
+      "related": []
+    },
+    {
+      "title": "進廠上工前最後一哩路！為何和椿要建置 250 坪機器人數據採集中心？",
+      "summary": "和椿科技宣佈完成 250 坪機器人數據採集中心，並與相關業者簽署合作備忘錄。此舉旨在為機器人實際進廠上工前做好數據收集與訓練的最後準備。",
+      "url": "https://finance.technews.tw/2026/12/16/robot-data-collection/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T03:48:25+00:00",
+      "keywords": [
+        "和椿科技",
+        "機器人",
+        "數據採集中心"
       ],
       "related": []
     },
@@ -1552,6 +2345,21 @@
       "related": []
     },
     {
+      "title": "報告：52% 台灣民眾使用生成式 AI，學歷落差擴大",
+      "summary": "TWNIC 發布 2026 年度台灣網路報告，顯示 52.45% 的台灣民眾在最近三個月曾使用生成式 AI，但使用率的學歷落差有擴大趨勢。這反映了 AI 普及化過程中的社會數位落差現象。",
+      "url": "https://technews.tw/2026/12/16/52-percent-of-taiwanese-use-generative-ai/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T03:30:15+00:00",
+      "keywords": [
+        "生成式 AI",
+        "TWNIC",
+        "台灣網路報告"
+      ],
+      "related": []
+    },
+    {
       "title": "ChatGPT Plus 的 AI 代理人「dot」開放透過電子郵件指派工作，並改善朗讀語音",
       "summary": "OpenAI 宣佈將 ChatGPT 的 AI 代理人「dot」郵件功能逐步擴展至 ChatGPT Plus 用戶，支援透過專用信箱指派與代發郵件。同時，官方也改善了回答的朗讀語音，並預告將於 2027 年 1 月 5 日終止舊語音。這讓用戶能更便利地透過日常工具委派 AI 任務。",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
@@ -1614,6 +2422,22 @@
       "related": []
     },
     {
+      "title": "AMD 進軍腦機介面攜手矽谷新創 Sabi 研發腦波感測帽，明年 CES 2027 首秀",
+      "summary": "超微半導體（AMD）宣布與矽谷新創 Sabi 合作研發腦波感測帽，正式跨足腦機介面領域。雙方的合作成果預計於明年的 CES 2027 首次亮相。",
+      "url": "https://technews.tw/2026/12/16/amd-sabi-brain-computer-interface-beanie/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T03:20:58+00:00",
+      "keywords": [
+        "AMD",
+        "腦機介面",
+        "Sabi",
+        "CES 2027"
+      ],
+      "related": []
+    },
+    {
       "title": "FBI推出Countershift資安倡議，揭六大防禦策略因應新興網攻威脅",
       "summary": "面對AI自動化攻擊等新興資安威脅，美國FBI提出六大防禦策略，旨在強化企業的防護與事件應變能力。FBI也計畫在90天內陸續發布相關實務指引，協助企業在受攻擊時維持必要服務運作。",
       "url": "https://www.ithome.com.tw/news/181359",
@@ -1641,6 +2465,37 @@
         "紐約時報",
         "Google",
         "AI 授權"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳將以特別嘉賓身分出席 CES 2027，並現身川普海湖莊園晚宴",
+      "summary": "輝達執行長黃仁勳預定以特別嘉賓身分出席 CES 2027，並將出席川普的海湖莊園晚宴。此行程凸顯了科技巨頭領袖在政治與產業上的高度影響力。",
+      "url": "https://technews.tw/2026/12/16/nvidia-ceo-jensen-to-attend-ces-2027-as-featured-guest-to-address-business-technology-ventures-moving-forward/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T03:10:42+00:00",
+      "keywords": [
+        "黃仁勳",
+        "NVIDIA",
+        "CES 2027"
+      ],
+      "related": []
+    },
+    {
+      "title": "估值 200 億美元 AI 新創 Mercor 驚傳遭駭，波及 OpenAI 與 Google 合作緊急喊卡",
+      "summary": "估值達 200 億美元的 AI 資料標註新創 Mercor 驚傳遭駭客入侵，導致其與 OpenAI 及 Google 的合作專案緊急喊卡。這突顯了 AI 供應鏈與資料標註環節中的資安風險。",
+      "url": "https://infosecu.technews.tw/2026/12/16/mercor-hack-affects-openai-google/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T03:00:10+00:00",
+      "keywords": [
+        "Mercor",
+        "OpenAI",
+        "Google",
+        "資安"
       ],
       "related": []
     },
@@ -1813,6 +2668,21 @@
       "related": []
     },
     {
+      "title": "音樂創作更彈性，Google Lyria 4 模型支援分段編修、歌詞翻譯",
+      "summary": "Google DeepMind 推出的音樂生成模型 Lyria 4 升級，支援歌曲中的樂器替換、分段編修與歌詞翻譯功能。這讓音樂創作的彈性與精細度大幅提升。",
+      "url": "https://technews.tw/2026/12/16/google-introduces-lyria-4/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T02:39:07+00:00",
+      "keywords": [
+        "Google",
+        "Lyria 4",
+        "音樂生成"
+      ],
+      "related": []
+    },
+    {
       "title": "傳NVIDIA暫停向中國供應4款合規AI晶片",
       "summary": "NVIDIA傳出已通知中國客戶暫停出貨4款符合美國出口規範的AI晶片（包含L20與RTX Pro系列等）。此舉顯示NVIDIA對中國市場的銷售策略出現重大轉變。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218498",
@@ -1888,6 +2758,21 @@
       "related": []
     },
     {
+      "title": "英國 12/17 公布十年計畫，重點推動可信賴 AI",
+      "summary": "英國首相府宣布將於 17 日公布國家發展 10 年計畫，重點之一為推動可信賴的 AI 發展。這延續了英國政府自今年 7 月上任以來對科技發展的戰略規畫。",
+      "url": "https://finance.technews.tw/2026/12/16/uk-10-year-plan-trustworthy-ai/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T02:20:19+00:00",
+      "keywords": [
+        "英國",
+        "可信賴 AI",
+        "10年計畫"
+      ],
+      "related": []
+    },
+    {
       "title": "Google發表音樂生成AI「Lyria 4」",
       "summary": "Google正式發表全新的音樂生成AI模型「Lyria 4」，其核心特色是支援對生成的音樂進行持續修正。該模型已從2026年12月15日起陸續推出。這為音樂創作者提供了更具互動性與調整彈性的AI創作工具。",
       "url": "https://gigazine.net/news/20261216-google-lyria-4/",
@@ -1899,6 +2784,21 @@
         "Google",
         "Lyria 4",
         "音樂生成AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "利率看升經濟成長卻看跌，比特幣跌破 4.4 萬美元",
+      "summary": "受到利率看漲、經濟成長預估放緩及數位資產市場壓力影響，比特幣價格跌破 4 萬 4 千美元關卡。宏觀經濟環境正對加密貨幣市場造成實質賣壓。",
+      "url": "https://finance.technews.tw/2026/12/16/rates-rise-growth-decline-bitcoin-below-44k/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T02:10:02+00:00",
+      "keywords": [
+        "比特幣",
+        "利率",
+        "加密貨幣"
       ],
       "related": []
     },
@@ -2055,6 +2955,21 @@
       "related": []
     },
     {
+      "title": "G20 峰會落幕，川普：若中國設立 AI 護欄美國也會設",
+      "summary": "G20 峰會落幕後，美國總統川普表示若中國設立 AI 護欄，美國也會跟進設置。會中成員並共同發布了「多羅宣言」來因應相關議題。",
+      "url": "https://technews.tw/2026/12/16/g20-summit-trump-ai-guardrails-china-us/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T01:40:33+00:00",
+      "keywords": [
+        "G20",
+        "川普",
+        "AI 護欄"
+      ],
+      "related": []
+    },
+    {
       "title": "《紐約時報》與 Google 達成 AI 內容合約，將提供文章供 AI 產品使用",
       "summary": "《紐約時報》與 Google 擴大合作並簽署 AI 內容合約，將授權文章提供給 Google 的 AI 產品與服務使用。據悉此為允許多年期文章授權、即時摘要與模型訓練的合作協議。",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
@@ -2160,6 +3075,21 @@
       "related": []
     },
     {
+      "title": "MLCC 供不應求，村田：「1 兆」投資計畫有上修空間",
+      "summary": "因應強勁的 AI 需求，全球積層陶瓷電容（MLCC）龍頭村田製作所表示其 1 兆日圓投資計畫有上修空間。這反映了 AI 基礎建設帶動了上游電子零件的龐大商機。",
+      "url": "https://finance.technews.tw/2026/12/16/mlcc-shortage-murata-1-trillion-investment-revision/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T01:30:59+00:00",
+      "keywords": [
+        "MLCC",
+        "村田製作所",
+        "AI 需求"
+      ],
+      "related": []
+    },
+    {
       "title": "AI代理時代，垂直AI的真正護城河是什麼？",
       "summary": "隨著AI代理縮短產品開發與數據移轉時間，傳統的軟體功能與平台優勢正逐漸減弱。實際案例顯示，導入代理技術能將客戶轉換時間從數月大幅縮短至數天。這促使業界重新思考垂直AI領域的核心競爭力。",
       "url": "https://news.hada.io/topic?id=39088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -2216,6 +3146,21 @@
         "KOSA",
         "AI",
         "軟體產業"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國 AI 大廠加速海外建設，Anthropic 再租澳洲資料中心",
+      "summary": "Claude 開發商 Anthropic 為了擴大澳洲算力布局，與當地資料中心開發商達成租賃協議。這顯示美國 AI 大廠正加速在全球各地建立算力基礎設施。",
+      "url": "https://technews.tw/2026/12/16/us-ai-giants-overseas-expansion-anthropic-australian-data-center/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T00:54:55+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "資料中心"
       ],
       "related": []
     },
@@ -2295,6 +3240,21 @@
       "related": []
     },
     {
+      "title": "OpenAI 傳擬向華府提案，成立人工智慧聯邦專責機構",
+      "summary": "OpenAI 高階主管透露，執行長阿特曼與總裁布羅克曼將前往華府，向美國政府提議成立人工智慧聯邦專責機構。此舉顯示 AI 企業正積極尋求與政府建立更緊密的監管架構。",
+      "url": "https://infosecu.technews.tw/2026/12/16/openai-proposes-federal-ai-agency-washington/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T00:40:36+00:00",
+      "keywords": [
+        "OpenAI",
+        "Sam Altman",
+        "華府"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 決定不推行完全的 RSI：「若無法跟上人類理解則中止」",
       "summary": "OpenAI 宣布放棄推行無需人類介入的「完全遞歸自我改進（Full RSI）」。此舉旨在確保超智慧時代中，人類對 AI 的理解與驗證能力不被拋在後頭。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218495",
@@ -2352,6 +3312,21 @@
         "AI coding agent",
         "Claude Code",
         "Cursor"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 能解題，但決定「該解決什麼」的仍是人",
+      "summary": "隨著人工智慧快速滲透職場，企業領導者面臨決定未來人才需求的關鍵問題。這篇文章探討在 AI 能代勞解題的時代，人類界定問題與決策的核心價值。",
+      "url": "https://technews.tw/2026/12/16/ai-solves-problems-humans-decide-what-to-solve/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-16T00:30:02+00:00",
+      "keywords": [
+        "人工智慧",
+        "職場",
+        "人才"
       ],
       "related": []
     },
@@ -2673,6 +3648,35 @@
       "related": []
     },
     {
+      "title": "tokenizers v1.0.0 發布：更快、更正確、全面支援",
+      "summary": "Hugging Face 發布了 tokenizers v1.0.0 版本，主打更快的速度、更高的正確性與廣泛的適用性。這將有助於開發者在各個平台獲得更好的模型前處理效能。",
+      "url": "https://huggingface.co/blog/tokenizers-v1-release",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "tokenizers",
+        "Hugging Face"
+      ],
+      "related": []
+    },
+    {
+      "title": "Theta：學習神經網路本身的神經網路基礎模型",
+      "summary": "研究人員推出了 Theta，這是一個透過直接編碼與解碼神經網路權重來學習的基礎模型。此系列 transformer autoencoders 模型為分析與處理神經網路本身開闢了新途徑。",
+      "url": "https://huggingface.co/papers/2612.25075",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Theta",
+        "基礎模型",
+        "transformer"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領袖書櫃] 即使被突破也不被掠奪的公司",
       "summary": "作者基於30年網路安全經驗，針對無法做到完美防禦的現實，提出企業應採取的經營層面安全策略。書中探討從具備安全走向實際運作的安全，涵蓋AI駭客時代企業的生存策略，並指出漏洞公開到出現攻擊代碼的時間已大幅縮短。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218280",
@@ -2824,6 +3828,35 @@
       "related": []
     },
     {
+      "title": "Brex 如何測試 Daybreak 以加速安全審查",
+      "summary": "金融科技公司 Brex 正在應用安全領域測試 Daybreak 工具。其信任主管分享了工程師在早期審查中，學習到如何對警報進行優先排序的經驗。",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:openai",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Brex",
+        "Daybreak",
+        "安全審查"
+      ],
+      "related": []
+    },
+    {
+      "title": "目標導向多模態規劃的狀態感知自適應任務合成",
+      "summary": "論文提出針對目標導向多模態規劃的方法，旨在預測能將世界從目前狀態帶至目標狀態的動作。這解決了持續改進以影片、圖像或文本表示狀態的規劃器的挑戰。",
+      "url": "https://huggingface.co/papers/2612.12715",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "多模態規劃",
+        "自適應任務合成"
+      ],
+      "related": []
+    },
+    {
       "title": "串聯點滴：將影片集合轉化為圖文並茂的學習報告",
       "summary": "影片理解系統能回答關於個別影片的問題並跨集合檢索證據。從教育集合中學習需要連貫且圖文並茂的資源來連結分散的知識。",
       "url": "https://huggingface.co/papers/2612.21700",
@@ -2929,6 +3962,22 @@
       "related": []
     },
     {
+      "title": "實測 Gemini、ChatGPT 與 Claude 單次耗電：文字提問很省電，推理與代理模型才是吃電關鍵",
+      "summary": "Google 在技術論文中詳細估算各大 AI 模型的耗電量，指出簡單文字提問相對省電，而推理與代理模型才是耗電的關鍵。這有助於外界評估未來 AI 資料中心的能源需求。",
+      "url": "https://technews.tw/2026/12/16/ai-model-power-consumption-truth/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-15T23:40:55+00:00",
+      "keywords": [
+        "Gemini",
+        "ChatGPT",
+        "Claude",
+        "耗電量"
+      ],
+      "related": []
+    },
+    {
       "title": "社群討論：Hacker News 是否變得越來越慢？",
       "summary": "許多使用者在 Hacker News 上感受到頁面跳轉的明顯延遲。快速的頁面切換向來是該網站的特色，目前尚不清楚延遲的主因是個人網路環境、網站本身的問題，或是受 AI 時代資訊收集與自動化腳本的影響。這反映了網站效能與現代網路爬蟲負載之間的討論。",
       "url": "https://news.hada.io/topic?id=39075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -2956,6 +4005,21 @@
         "OpenAI",
         "融資",
         "AI安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究員利用 AI 代理取得金鑰，成功破解 HDCP 保護的 HDMI 影片",
+      "summary": "研究員透過 AI 代理成功取得金鑰，破解了原本受 HDCP 保護的 HDMI 影片加密機制。這項突破突顯了 AI 代理在複雜資安與破解任務中的強大潛力。",
+      "url": "https://ccc.technews.tw/2026/12/16/ai-agents-crack-hdcp-protected-hdmi-video/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-15T23:30:34+00:00",
+      "keywords": [
+        "AI 代理",
+        "HDCP",
+        "HDMI"
       ],
       "related": []
     },
@@ -3008,6 +4072,21 @@
       "related": []
     },
     {
+      "title": "23 歲行銷工程師用 Claude Code 打造 AI 代理人團隊，坦言憂心勞動市場",
+      "summary": "舊金山新創公司 Lindy 的 23 歲行銷工程師利用 Claude Code 成功打造 AI 代理人團隊。這反映出 AI 工具正大幅加速工作流程，但也引發對勞動市場結構改變的擔憂。",
+      "url": "https://technews.tw/2026/12/16/23yo-marketing-engineer-builds-ai-agent-team-claude-code-labor-market-concerns/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-15T23:20:15+00:00",
+      "keywords": [
+        "Claude Code",
+        "AI 代理人",
+        "Lindy"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 與 OpenAI SDK 導致 Go 語言二進位檔暴增 75MB",
       "summary": "一個小型 Go 專案僅呼叫基本的 LLM API，編譯後的二進位檔卻超過 100MB，其中 75MB 來自 Anthropic 與 OpenAI 兩大 SDK。主因是 Go 標準庫的執行期反射阻礙了未用程式碼的移除，導致未呼叫的方法也被打包進去。這凸顯了目前 AI 開發工具在打包瘦身與相依性管理上面臨的挑戰。",
       "url": "https://news.hada.io/topic?id=39072&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -3020,6 +4099,36 @@
         "Anthropic",
         "OpenAI",
         "SDK"
+      ],
+      "related": []
+    },
+    {
+      "title": "Healthcare+ Expo Taiwan 2026：次世代醫療 AI 落地與生態系跨域整合",
+      "summary": "台灣醫療科技展展現次世代醫療 AI 的落地成果，顯示未來智慧醫療已不再侷限於演算法精確度。這代表產業正加速跨域整合，推動 AI 實際應用於醫療生態系。",
+      "url": "https://technews.tw/2026/12/16/healthcare-expo-taiwan-2026/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-15T23:00:58+00:00",
+      "keywords": [
+        "Healthcare+ Expo Taiwan",
+        "醫療 AI",
+        "智慧醫療"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國空軍參謀長親自上陣，F-15EX 首度指揮無人僚機試射 AIM-120",
+      "summary": "美國空軍參謀長威爾斯巴赫上將親自參與，由 F-15EX 戰機首度指揮無人僚機試射 AIM-120 飛彈。這項測試展現了軍事航空在無人系統協同作戰上的重大進展。",
+      "url": "https://technews.tw/2026/12/16/usafs-f15-ex-command-cca-to-fire-aim-120-for-the-first-time/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-15T23:00:14+00:00",
+      "keywords": [
+        "F-15EX",
+        "AIM-120",
+        "無人僚機"
       ],
       "related": []
     },
@@ -12487,111 +13596,19 @@
         "AI safety"
       ],
       "related": []
-    },
-    {
-      "title": "AI 每 15 天產生的內容相當於整個公開網際網路",
-      "summary": "數據顯示目前人工智慧每 15 天所產生的文字量，已經足以達到整個公開網際網路的規模。這突顯了 AI 內容生成速度驚人，未來網路上的人工合成內容比例將大幅上升。",
-      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-13T19:06:06+00:00",
-      "keywords": [
-        "AI",
-        "內容生成",
-        "網際網路"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI Hulud：針對 AI Agents 的惡意攻擊活動正在蔓延",
-      "summary": "資安研究發現名為 AI Hulud 的即時惡意攻擊活動正專門針對 AI Agents 進行擴散。這顯示隨著 AI Agents 普及，針對性的資安威脅與漏洞利用也隨之增加。",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-13T18:47:49+00:00",
-      "keywords": [
-        "AI Agents",
-        "資安",
-        "Malicious Campaign"
-      ],
-      "related": []
-    },
-    {
-      "title": "無遊戲開發經驗者藉由 AI 在 3 週內打造 144 平方公里的開放世界",
-      "summary": "一名沒有遊戲或 3D 模型製作經驗的開發者，僅花費 3 週就利用 AI 打造出 144 平方公里的波蘭家鄉開放世界遊戲。這個專案起初是為了製作虛擬旅遊地圖，隨後在女兒的童趣要求下擴展成可供跨國探險的遊戲。這突顯了 AI 正在大幅降低複雜數位內容創作的門檻。",
-      "url": "https://news.hada.io/topic?id=38919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T03:43:08+09:00",
-      "keywords": [
-        "AI",
-        "Open World",
-        "Game Development"
-      ],
-      "related": []
-    },
-    {
-      "title": "RSCode：由 AI Agent 以 Rust 重新實現的 VS Code",
-      "summary": "開發者使用 Rust 與 GPUI 基底原生應用程式重新實現 VS Code 的核心功能，並維持原有的 UI、捷徑與設定。它能透過 Bun 執行的擴充功能主機來支援現有的 VS Code 擴充外掛，提供極佳的效能表現。這項專案展示了 AI 在重構大型軟體系統上的強大能力。",
-      "url": "https://news.hada.io/topic?id=38917&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T02:43:36+09:00",
-      "keywords": [
-        "RSCode",
-        "Rust",
-        "VS Code",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "網路上流傳的 AI 維京人迷因背後還有更多內涵",
-      "summary": "這些 AI 影片呼應了極右翼政治運動周遭常見的維京風格意象。這類內容在網路上流傳，引發外界對 AI 生成內容與政治意識形態結合的關注。",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-13T16:00:00+00:00",
-      "keywords": [
-        "AI",
-        "viking",
-        "slop"
-      ],
-      "related": []
-    },
-    {
-      "title": "Grafana Labs 推出專門用於可觀測性的開源權重 AI 模型「Grafana O11y-1 Flash」，支援本地 AI 進行事件調查",
-      "summary": "主導開源監控工具 Grafana 開發的 Grafana Labs，公開了一款專注於可觀測性且具備開放權重的 AI 模型。該模型旨在透過本地 AI 技術來協助進行事件調查等任務。",
-      "url": "https://www.publickey1.jp/blog/26/grafana_labsaiai.html",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_publickey",
-      "published_at": "2026-12-13T15:08:28+00:00",
-      "keywords": [
-        "Grafana Labs",
-        "Grafana O11y-1 Flash",
-        "AI model",
-        "open weight"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "deepmind": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "google_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "microsoft_ai": {
@@ -12603,7 +13620,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "mistral": {
@@ -12611,11 +13628,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 9,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "ithome_ai": {
@@ -12623,15 +13640,15 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
-      "count": 31,
+      "count": 33,
       "error": null
     },
     "nvidia_dev": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "ms_research": {
@@ -12643,11 +13660,11 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 3,
       "error": null
     },
     "pytorch": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "bair": {
@@ -12671,7 +13688,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 34,
       "error": null
     },
     "inside_tw": {
@@ -12711,7 +13728,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 5,
+      "count": 3,
       "error": null
     }
   }
