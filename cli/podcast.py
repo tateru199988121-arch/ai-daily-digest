@@ -354,6 +354,76 @@ def load_previous_topics(
     return {"entities": entities, "bigrams": bigrams, "phrases": phrases[:8]}
 
 
+# 幽默試作日期（僅 zh-TW）：試作後由使用者決定是否常駐，未列入的日期不啟用
+HUMOR_TRIAL_DATES = {"2026-12-17"}
+
+OPENING_STYLES = (
+    "headline_hook",
+    "question",
+    "follow_up_callback",
+    "one_takeaway",
+)
+
+_OPENING_STYLE_ZH = {
+    "headline_hook": "開場型態：直接拋今天最大條新聞的具體事實當鉤子（例如先講結果或數字），第二句才自我介紹，不要先寒暄。",
+    "question": "開場型態：用一個跟今天頭條有關、聽眾會有感的問題開場，另一位主持人接話回答或吐槽，再自然帶入自我介紹。",
+    "follow_up_callback": "開場型態：先接續昨天的話題（點明「昨天聊到…今天有後續」），用新進展當鉤子；若今天沒有明顯後續新聞，改用今天頭條的具體事實開場。",
+    "one_takeaway": "開場型態：先用一句話給出「今天最值得記住的一件事」，再展開；不要先寒暄或報流水帳。",
+}
+
+_OPENING_STYLE_EN = {
+    "headline_hook": "Opening style: lead with the concrete fact or number from today's biggest story as the hook; introduce yourselves in the second exchange, no small talk first.",
+    "question": "Opening style: open with a relatable question tied to today's top story; the other host answers or jokes back, then slide into introductions.",
+    "follow_up_callback": "Opening style: start by following up on yesterday's topic (name it explicitly) with today's new development as the hook; if there is no clear follow-up story, lead with today's top concrete fact instead.",
+    "one_takeaway": "Opening style: state the single most memorable takeaway of today in one sentence first, then expand; no small talk or rundown first.",
+}
+
+_BANNED_OPENING_PHRASES_ZH = "資訊量超大、資訊量真的很大、目不暇給、眼花撩亂、重磅消息、大洗牌、集體開外掛"
+
+
+def opening_style_for_date(issue_date: str) -> str:
+    """依日期決定今日開場型態（四種輪替，避免天天同模板）。"""
+    from datetime import date as _date
+
+    try:
+        d = _date.fromisoformat(str(issue_date)[:10])
+    except ValueError:
+        return OPENING_STYLES[0]
+    return OPENING_STYLES[d.toordinal() % len(OPENING_STYLES)]
+
+
+def load_previous_openings(
+    issue_date: str, podcast_dir: Path, *, lang: str = "zh-TW", lookback_days: int = 3
+) -> list[str]:
+    """讀前幾天同語言集數的開場白（前兩輪對話），供開場跨日避重。"""
+    from datetime import date as _date, timedelta
+
+    openings: list[str] = []
+    try:
+        base = _date.fromisoformat(str(issue_date)[:10])
+    except ValueError:
+        return openings
+    for back in range(1, lookback_days + 1):
+        prev_date = (base - timedelta(days=back)).isoformat()
+        meta_path = Path(podcast_dir) / f"{_podcast_stem(prev_date, lang)}.json"
+        if not meta_path.is_file():
+            continue
+        try:
+            meta = json.loads(meta_path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        script = str(meta.get("script") or "")
+        if not script:
+            continue
+        turns = parse_dialogue_turns(script, lang=lang)
+        if not turns:
+            continue
+        opening = " ".join(text for _, text in turns[:2]).strip()
+        if opening:
+            openings.append(opening[:220])
+    return openings
+
+
 _GENERIC_ENTITIES = {
     "ai", "github", "google", "openai", "meta", "microsoft", "apple",
     "the", "new", "top", "best", "how", "what", "why", "use", "using",
@@ -677,6 +747,37 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
                 "follow_up_of_yesterday=true, frame it as a follow-up (hands-on results, impact, cost) "
                 "and say so in the dialogue. Every claim in the title must map to today's highlights."
             )
+    # 開場輪替與跨日避重：依日期輪替開場型態，並避開前幾天的開場用詞與句式
+    issue_date = str(issue.get("date") or "")
+    style = opening_style_for_date(issue_date)
+    prev_openings = issue.get("_prev_openings") if isinstance(issue.get("_prev_openings"), list) else []
+    if lang == "zh-TW":
+        seo_rule += (
+            "\n\n開場規定（重要）："
+            + _OPENING_STYLE_ZH[style]
+            + f"開場禁用罐頭詞：{_BANNED_OPENING_PHRASES_ZH}；不要用「今天消息很多」這類空泛開場。"
+            "自我介紹一句帶過即可（仍須自然帶過「本節目由 AI 語音為您播報」）。"
+        )
+        # 幽默試作（2026-12-17 一天，僅中文）：笑點綁概念、用生活場景把抽象概念演給聽眾看
+        if issue_date in HUMOR_TRIAL_DATES:
+            seo_rule += (
+                "\n\n幽默規定（試作）：整集安排 2～3 處輕鬆笑點，笑點必須綁當下聊的新聞概念，"
+                "用荒謬或貼切的生活場景把抽象概念演給聽眾看，落點回到資訊本身（例如把 AI 代理人講成「動作超快的實習生，隨時可以拍肩喊停」、"
+                "把權限邊界講成「不能開的抽屜」）。主持人可互相吐槽或自嘲。不要冷笑話連發、不要諧音梗過量、"
+                "不要為了好笑犧牲資訊正確性；涉及資安事故、裁員、災害等嚴肅新聞時不開玩笑。"
+            )
+        if prev_openings:
+            joined = "；".join(f"「{o}」" for o in prev_openings[:3])
+            seo_rule += f"前幾天的開場是：{joined}。今天的開場不得重複這些用詞、句式或結構，換一個完全不同的切入點。"
+        else:
+        seo_rule += (
+            "\n\nOpening rules (important): "
+            + _OPENING_STYLE_EN[style]
+            + " Do not open with generic lines like 'so much news today' or 'a huge day for AI'; be specific."
+        )
+        if prev_openings:
+            joined = "; ".join(f'"{o}"' for o in prev_openings[:3])
+            seo_rule += f" Recent episodes opened with: {joined}. Today's opening must not reuse their wording, phrasing, or structure."
     if lang == "zh-TW":
         template = (
             Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
@@ -1422,6 +1523,10 @@ def generate_podcast_for_issue(
     prev_topics = load_previous_topics(issue_date, issue_json_path.parent)
     if prev_topics.get("phrases"):
         issue["_prev_topics"] = prev_topics
+    # 開場跨日避重：載入前幾天同語言集數的開場白
+    prev_openings = load_previous_openings(issue_date, podcast_dir, lang=lang)
+    if prev_openings:
+        issue["_prev_openings"] = prev_openings
     picked = select_podcast_entries(issue, lang=lang)
     podcast_dir.mkdir(parents=True, exist_ok=True)
 
