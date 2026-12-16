@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T18:10:30.932109+08:00",
+  "updated_at": "2026-12-16T18:31:14.566743+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
+      "summary": "這個名為 openclaw/openclaw 的 TypeScript 專案在 GitHub 上獲得高度關注，累積超過 39 萬顆星。它標榜為能在任何作業系統與平臺上真正執行任務的 AI 工具。",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-16T10:31:02+00:00",
+      "keywords": [
+        "GitHub",
+        "TypeScript",
+        "openclaw"
+      ],
+      "related": []
+    },
+    {
+      "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
+      "summary": "歐洲互通性委員會認可新版歐洲互通性框架，並提出公部門大規模導入 AI 的發展方向。其中包含研議歐洲共通的 AI 代理人身分驗證機制，以因應未來民眾及企業透過 AI 代理人辦理政府業務的需求。",
+      "url": "https://www.ithome.com.tw/news/181402",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T18:26:00+08:00",
+      "keywords": [
+        "AI代理人",
+        "歐盟",
+        "身分驗證"
+      ],
+      "related": []
+    },
     {
       "title": "開源自動駕駛系統 openpilot 歷經 10 年觀察 200 萬次駕駛後正式升級 1.0 版",
       "summary": "由 comma.ai 開發的開源自動駕駛系統 openpilot，自首個 alpha 版本釋出以來歷經 10 年發展，累積觀察並學習 200 萬次駕駛行為後，終於正式公開 1.0 版本。這象徵其開源自動駕駛技術達到新的穩定與成熟里程碑。",
@@ -566,6 +596,22 @@
         "Nutanix",
         "AI agent",
         "CIO"
+      ],
+      "related": []
+    },
+    {
+      "title": "【資安日報】12月16日，蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
+      "summary": "資安公司 ESET 揭露新型自我擴散蠕蟲程式 NemesIIS Autohunt，利用重大漏洞 CVE-2026-142748 入侵 IIS 與 ASP.NET 伺服器。此攻擊涵蓋全球超過 100 個國家，其中臺灣被列為優先攻擊的 34 個國家之一。",
+      "url": "https://www.ithome.com.tw/news/181387",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T14:56:00+08:00",
+      "keywords": [
+        "NemesIIS Autohunt",
+        "ESET",
+        "IIS",
+        "資安"
       ],
       "related": []
     },
@@ -2148,6 +2194,21 @@
         "LLM agents",
         "long-term memory",
         "CertMem"
+      ],
+      "related": []
+    },
+    {
+      "title": "德國電信如何將對話轉化為連結",
+      "summary": "德國電信利用 OpenAI 模型與 Codex 在通話中建立即時 AI 翻譯功能，打破語言障礙並加速創新。這項技術展現了 AI 在電信領域的實際應用潛力，能有效提升跨國溝通效率。",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "Deutsche Telekom"
       ],
       "related": []
     },
@@ -12199,26 +12260,11 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "[朴俊성의 SW] 2026年代理編碼結算與2027年任務",
-      "summary": "2026年AI代理編碼從展示走向日常業務，核心討論從程式碼可用性轉為如何驗證與管理。本文探討了生成式AI對開發者、SaaS與SI產業的影響，以及AI代理的架構與成功條件。",
-      "url": "https://zdnet.co.kr/view/?no=20261213191815",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T19:18:15+09:00",
-      "keywords": [
-        "AI agent",
-        "SaaS",
-        "SW工程"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -12254,7 +12300,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 20,
+      "count": 22,
       "error": null
     },
     "hn": {
