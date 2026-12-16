@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T05:03:44.987995+08:00",
+  "updated_at": "2026-12-17T05:30:54.479020+08:00",
   "entries": [
     {
       "title": "可在 NVIDIA GeForce 與 AMD Radeon 之間直接共享 VRAM 的「VRAMShare」",
@@ -193,6 +193,38 @@
         "cybersecurity",
         "AI agents",
         "funding"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cellebrite 收購網路情報領先企業 Vetrilo",
+      "summary": "提供 AI 數位調查與情資分析的 Cellebrite 宣布收購網路安全與威脅情報企業 Vetrilo。這次收購將使其探討領域擴展至影片等線上最初威脅徵兆，並開拓企業客戶市場。此舉有助於強化其數位風險保護與威脅情報分析能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261217041015",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T04:10:15+09:00",
+      "keywords": [
+        "Cellebrite",
+        "Vetrilo",
+        "AI",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "美等國政府高層將擔任 CES 2027 創新政策專案主要演講者",
+      "summary": "美國消費者技術協會（CTA）宣佈將邀請美國內閣閣員、各國部長及監管官員等高層擔任 CES 2027 的主要演講者。這些官員將齊聚探討包括 AI 在內的快速發展新技術相關政策。此舉有助於推動全球產官學界對前沿科技監管與發展的交流。",
+      "url": "https://zdnet.co.kr/view/?no=20261217041004",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T04:10:04+09:00",
+      "keywords": [
+        "CES 2027",
+        "CTA",
+        "AI",
+        "政策"
       ],
       "related": []
     },
@@ -13775,21 +13807,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "利用 AI 探索各行各業的轉型潛力",
-      "summary": "雖然市場上有許多創辦人將 AI 產品銷售給各產業，但親自用 AI 來轉型產業的人相對較少。作者透過 GPT-6.3 Astra 檢視了 1,012 個北美產業分類（NAICS），並發想 AI 轉型這些行業的創新方式。這類構想能為實際產業應用提供豐富的靈感。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4ldbktsec2f",
-      "category": "產業",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-13T21:07:11.516000+00:00",
-      "keywords": [
-        "AI",
-        "GPT-6.3 Astra",
-        "Industry Transformation"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13826,7 +13843,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
