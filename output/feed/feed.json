@@ -1,6 +1,159 @@
 {
-  "updated_at": "2026-12-16T10:31:13.401050+08:00",
+  "updated_at": "2026-12-16T11:01:08.860362+08:00",
   "entries": [
+    {
+      "title": "NVIDIA發布決策模型「Nemotron 3.5 Decision」並採開源權重的形式公開",
+      "summary": "NVIDIA於2026年12月15日正式推出決策模型「Nemotron 3.5 Decision」。該模型以開源權重（Open-weight）形式釋出，並支援透過後續訓練來進一步強化效能。",
+      "url": "https://gigazine.net/news/20261216-nvidia-nemotron-decision/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Nemotron",
+        "開源模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta個人AI助理「Muse」推出Windows原生應用程式",
+      "summary": "Meta正式推出Windows版本的個人AI代理「Muse」，用戶可自Microsoft Store免費下載。該應用程式在獲得授權後，可直接讀取、編輯PC檔案並操作電腦應用程式。",
+      "url": "https://gigazine.net/news/20261216-meta-muse-for-windows/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T11:55:00+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "Windows",
+        "AI代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "Naver推出個人化AI代理App「Bird」，加入AI助理市場競爭",
+      "summary": "南韓網路巨頭Naver正式推出個人化AI代理App「Bird」，並上架Google Play與Apple App Store。Naver期望透過緊密連結自家服務生態系，在激烈的AI助理市場中搶占先機。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218501",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T11:54:24+09:00",
+      "keywords": [
+        "Naver",
+        "Bird",
+        "AI代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta個人AI助理「Muse」整合KakaoPay支付功能",
+      "summary": "Meta與KakaoPay達成合作，將支付功能導入其個人AI代理「Muse」中。用戶未來可在App內直接進行商品探索與結帳，提升購物便利性。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218496",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T11:51:32+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "KakaoPay",
+        "AI代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "克릿벤처스，投資AI數學教育新創「Almighty Campus」",
+      "summary": "創投公司克릿벤처스對AI數學教育公司Almighty Campus進行了A輪投資。該公司利用自主研發的AI系統，協助學生完成從學習診斷、規劃到題目解析的全套輔導。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218497",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T11:51:00+09:00",
+      "keywords": [
+        "Almighty Campus",
+        "AI教育",
+        "A輪投資"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI宣稱利用內部AI證明百萬美元數學難題「比爾猜想」",
+      "summary": "OpenAI發表了一篇長達45頁的論文，宣稱利用內部AI模型成功證明了數學難題「比爾猜想」。其隨附的形式證明亦通過了外部數學家的電腦驗證。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218499",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T11:48:10+09:00",
+      "keywords": [
+        "OpenAI",
+        "數學難題",
+        "比爾猜想"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mac版Gemini迎來重大更新，免費開放電腦操作與整合Apple原生App",
+      "summary": "繼推出Gemini Agent後，Google陸續為Mac及Windows版Gemini App推出重大更新。Mac版本現在免費開放電腦操作功能，並深度整合Apple原生App。",
+      "url": "https://www.inside.com.tw/article/43185-google-gemini-mac-free-computer-use-apple-apps",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-16T10:44:00+08:00",
+      "keywords": [
+        "Gemini",
+        "Mac",
+        "Apple",
+        "Gemini Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA對中國銷售策略急轉彎，傳4款合規AI晶片暫停出貨",
+      "summary": "市場傳出NVIDIA針對中國市場的銷售策略出現重大調整，暫停供應4款符合美國出口規範的AI晶片。這項決定打破了以往針對法規特別開發低階晶片的模式。",
+      "url": "https://www.inside.com.tw/article/43184-nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-16T10:44:00+08:00",
+      "keywords": [
+        "NVIDIA",
+        "AI晶片",
+        "中國市場"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳NVIDIA暫停向中國供應4款合規AI晶片",
+      "summary": "NVIDIA傳出已通知中國客戶暫停出貨4款符合美國出口規範的AI晶片（包含L20與RTX Pro系列等）。此舉顯示NVIDIA對中國市場的銷售策略出現重大轉變。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218498",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T11:36:05+09:00",
+      "keywords": [
+        "NVIDIA",
+        "AI晶片",
+        "出口管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "國泰人壽深化數位轉型，打造可信任的企業級AI",
+      "summary": "國泰人壽結合十年大數據與數位流程，採取個人工具與企業系統雙軌並進的策略。透過多代理架構與零信任治理，將AI應用於文件解析、客服與業務陪練等六大場景。",
+      "url": "https://www.ithome.com.tw/article/181362",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T10:36:00+08:00",
+      "keywords": [
+        "國泰人壽",
+        "AI轉型",
+        "多代理架構"
+      ],
+      "related": []
+    },
     {
       "title": "運用Fly.io的Sprites 2.0沙箱平臺為Datasette Agent新增沙箱程式碼執行功能",
       "summary": "開發者利用Fly.io的新沙箱平臺Sprites 2.0，成功為Datasette Agent整合安全執行的程式碼沙箱功能。並透過影片展示了實際應用的雛形與操作過程。這有助於提升AI代理執行外部程式碼時的安全性。",
@@ -62,6 +215,21 @@
       "related": []
     },
     {
+      "title": "高通執行長將擔任CES 2027 Foundry基調演說嘉賓",
+      "summary": "美國消費技術協會宣布，高通執行長克里斯蒂亞諾·阿蒙將於明年1月舉辦的「CES 2027 Foundry」中發表基調演說。該活動聚焦於AI、量子技術及區塊鏈等領域。",
+      "url": "https://zdnet.co.kr/view/?no=20261216110442",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T11:05:00+09:00",
+      "keywords": [
+        "Qualcomm",
+        "CES 2027",
+        "基調演說"
+      ],
+      "related": []
+    },
+    {
       "title": "Show GN：以Rust重構的Chromium專案",
       "summary": "開發者推出移除冗餘後台追蹤與AI功能的Chromium輕量化分支版本。此版本透過縮減內存配置與啟用Rust功能來優化資源使用。這為追求瀏覽器效能與隱私的用戶提供新選擇。",
       "url": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -73,6 +241,83 @@
         "Chromium",
         "Rust",
         "開源專案"
+      ],
+      "related": []
+    },
+    {
+      "title": "SES AI擴大電池產能並優化生產設備",
+      "summary": "SES AI位於忠州的電池工廠自10月起正式投產後便立即展開擴產。團隊正針對處理速度較慢的設備進行增購，以提升明年的電池產量。",
+      "url": "https://zdnet.co.kr/view/?no=20261216084711",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T11:00:01+09:00",
+      "keywords": [
+        "SES AI",
+        "電池",
+        "產能"
+      ],
+      "related": []
+    },
+    {
+      "title": "金融業競相推出「超級App」，面臨AI時代零UI的反思",
+      "summary": "國內金融機構為掌握客戶接觸點，積極推動整合服務的「原앱（One-App）」。然而這與強調不需開啟應用程式的AIエージェント（AI代理）時代趨勢產生結構性矛盾。",
+      "url": "https://zdnet.co.kr/view/?no=20261216085126",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T10:58:02+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "金融",
+        "One-App"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟企業版Copilot周活躍用戶突破8千萬，一年內成長一倍",
+      "summary": "微軟透露其企業版AI助理Copilot的周活躍用戶數在一年內實現倍增，突破8千萬人。同時，官方也改善了用戶留存率與AI回答的品質。",
+      "url": "https://zdnet.co.kr/view/?no=20261216085604",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T10:57:32+09:00",
+      "keywords": [
+        "Microsoft",
+        "Copilot",
+        "AI助理"
+      ],
+      "related": []
+    },
+    {
+      "title": "CoreWeave融資43億美元以採購Meta所需的GPU",
+      "summary": "美國AI雲端企業CoreWeave完成43億美元的貸款協議，用於採購約6萬個NVIDIA GB300 GPU並建構相關基礎設施。此舉旨在滿足Meta的長期供應需求，加速AI基礎設施的擴充。",
+      "url": "https://zdnet.co.kr/view/?no=20261216090337",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T10:57:13+09:00",
+      "keywords": [
+        "CoreWeave",
+        "GPU",
+        "Meta",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "美中雙方探討AI安全治理與潛在規範",
+      "summary": "美國總統川普在G20峰會期間表示，將與中國國家主席習近平探討引入AI安全保護裝置。雙方正評估建立相關AI技術規範，以應對人工智慧發展帶來的潛在風險。",
+      "url": "https://zdnet.co.kr/view/?no=20261216084656",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T10:56:14+09:00",
+      "keywords": [
+        "AI",
+        "G20",
+        "川普",
+        "習近平"
       ],
       "related": []
     },
@@ -10602,21 +10847,6 @@
         "系統性風險"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 擴展黎曼猜想證明通過 Lean 驗證",
-      "summary": "OpenAI 提交的關於黎曼猜想等 5 個定理的格式驗證已全數通過。這些證明基於 Mathlib 編寫了近 20 萬行的 Lean 程式碼，並在安全環境中成功建構與驗證。這項進展展示了 AI 在解決複雜數學證明上的潛力。",
-      "url": "https://news.hada.io/topic?id=38884&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T11:36:38+09:00",
-      "keywords": [
-        "OpenAI",
-        "Lean",
-        "黎曼猜想"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10657,7 +10887,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 24,
+      "count": 23,
       "error": null
     },
     "hn": {
@@ -10709,7 +10939,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 33,
+      "count": 30,
       "error": null
     },
     "inside_tw": {
