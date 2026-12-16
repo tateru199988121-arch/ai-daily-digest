@@ -314,13 +314,21 @@ def test_seo_episode_title_and_social_json_and_bluesky_facets(tmp_path):
     assert "12/12" in seo
 
     # Fallback deterministic SEO title without ai_title
+    # 語言檢查（2026-12-16 修正）：中文來源標題不得漏進日文標題，改走預設模板
     seo_fb = build_seo_episode_title(
         "2026-12-12",
         [{"title": "日立與Sakana AI結盟：推動國產AI"}],
         lang="ja",
     )
-    assert "日立與Sakana AI結盟" in seo_fb
-    assert "12/12" in seo_fb
+    assert "日立與Sakana AI結盟" not in seo_fb
+    assert "2026-12-12" in seo_fb
+    # 含假名的日文片語可正常組標題
+    seo_ja = build_seo_episode_title(
+        "2026-12-12",
+        [{"title": "日立とSakana AIが提携：国産AIを推進"}],
+        lang="ja",
+    )
+    assert "12/12" in seo_ja
 
     post_text = "🎧 最新快報\nSpotify: https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9"
     facets = build_url_facets(post_text)
