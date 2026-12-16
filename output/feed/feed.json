@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T04:01:45.157025+08:00",
+  "updated_at": "2026-12-17T04:30:34.174134+08:00",
   "entries": [
+    {
+      "title": "透過 Gemini Live 1 與 Gemini Live Duplex 1 推動自然對話的極限",
+      "summary": "Google 宣佈推出 Gemini Live 1 與 Gemini Live Duplex 1，進一步推動自然對話技術的邊界。這項更新將提升 AI 互動的流暢度與擬真感，提供更先進的對話體驗。",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "keywords": [
+        "Gemini Live",
+        "Gemini Live Duplex",
+        "Google"
+      ],
+      "related": []
+    },
     {
       "title": "Sevii 如何使用 Amazon Bedrock 打造自主網路防禦 Agent",
       "summary": "Sevii 在 AWS 上建立自主防禦與修復平台，利用 Amazon Bedrock 驅動自主 Cyber Warrior agents。這讓系統能以機器速度進行威脅的追捕、調查與修復。",
@@ -13,6 +28,21 @@
         "Amazon Bedrock",
         "agent",
         "cyber defense"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 違背了解決有效問題數十年研究的結果",
+      "summary": "超過五十年的研究顯示，多數問題最困難的階段在於尋找與定義問題，但目前的 AI 模型僅被訓練來解決已明確定義的問題。在藝術與分子生物學研究中，重新建構問題或探索假設的參與者能獲得更好的成果，顯示複雜任務中問題與解法空間需要共同演化。",
+      "url": "https://news.hada.io/topic?id=39132&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T04:51:56+09:00",
+      "keywords": [
+        "AI",
+        "problem solving",
+        "research"
       ],
       "related": []
     },
@@ -13634,7 +13664,7 @@
       "error": null
     },
     "deepmind": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "google_ai": {
@@ -13658,7 +13688,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "theverge_ai": {
@@ -13718,7 +13748,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 34,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
