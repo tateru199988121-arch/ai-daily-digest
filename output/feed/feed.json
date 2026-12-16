@@ -1,6 +1,82 @@
 {
-  "updated_at": "2026-12-16T12:01:10.917468+08:00",
+  "updated_at": "2026-12-16T13:01:23.127628+08:00",
   "entries": [
+    {
+      "title": "Anthropic 公布內部 AI 使用狀況，AI 代理數量為人類的 8 倍以上",
+      "summary": "開發 Claude 的 Anthropic 公司公開了 2026 年內部員工使用 AI 的狀況，指出 Claude 已經承擔了大量業務。其中，社群內運作的 AI 代理數量更是超過人類員工數量的 8 倍以上。",
+      "url": "https://gigazine.net/news/20261216-anthropic-ai-work/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T13:46:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "首爾大學研究團隊開發出 Google 級 AI 天氣預報模型，節省 90% 運算資源",
+      "summary": "韓國首爾大學研究團隊開發出名為「Astra Weather」的 AI 前地球氣候機率預報模型，其性能與 Google DeepMind 的 GenCast 相當，但學習所需的運算資源大減 90%。這項突破性的研發成果源自於韓國官方的極限挑戰 R&D 專案。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218504",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T13:39:18+09:00",
+      "keywords": [
+        "Astra Weather",
+        "GenCast",
+        "weather prediction"
+      ],
+      "related": []
+    },
+    {
+      "title": "報導指稱 NVIDIA 執行長黃仁勳證實與另外兩名女性發生性關係",
+      "summary": "《紐約時報》報導指出，因涉嫌走私而面臨美國國會嚴格追查的 NVIDIA 執行長黃仁勳，被證實與比先前承認更多數量的女性有性關係。此一醜聞與相關法律爭議持續引發外界高度關注。",
+      "url": "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T13:14:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Jensen Huang"
+      ],
+      "related": []
+    },
+    {
+      "title": "疑似 AI 代理利用 Citrix NetScaler 漏洞發動攻擊，6 小時內完成偵察、組態竊取及建立 Shell",
+      "summary": "資安公司 Defused Cyber 揭露了一起疑似 AI 代理利用 Citrix NetScaler 重大漏洞（CVE-2026-141110）的攻擊活動。攻擊者利用公開的 PoC 在約 6 小時內完成網路偵察、竊取組態、建立監聽 Shell 等惡意操作。",
+      "url": "https://www.ithome.com.tw/news/181374",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T12:13:00+08:00",
+      "keywords": [
+        "Citrix NetScaler",
+        "CVE-2026-141110",
+        "AI agent",
+        "cyberattack"
+      ],
+      "related": []
+    },
+    {
+      "title": "包含 NASA 在內的多個政府機關遭駭客利用 AI 工具入侵，破口是 NemesIIS 漏洞",
+      "summary": "攻擊者疑似運用 ARTEX AI 代理框架，透過 NemesIIS 漏洞在不到 13 小時內成功入侵 81 臺美國政府伺服器（包含 NASA）並植入 Web Shell 後門。這顯示出 AI 驅動的自動化攻擊正加速政府機關面臨的資安威脅。",
+      "url": "https://www.ithome.com.tw/news/181373",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T12:13:00+08:00",
+      "keywords": [
+        "NASA",
+        "AI agent",
+        "NemesIIS",
+        "ARTEX"
+      ],
+      "related": []
+    },
     {
       "title": "美國總統川普在 G20 表態拒絕建立對 AI 進行限制或過度規制的體制",
       "summary": "美國總統川普在 G20 首腦會談中，明確拒絕建立限制超知能（AI）或過度規制的國際主義體制，反對中歐所提倡的國際安全對策。不過，他也透露將與中國國家主席習近平討論 AI 開發的「ガードレール」（護欄）必要性。這反映出各國在 AI 監管立場上的歧異與角力。",
@@ -48,6 +124,22 @@
       "related": []
     },
     {
+      "title": "Meta 在將 Instinct 移出 WhatsApp 後，於印度推出 Muse",
+      "summary": "Meta 在將 Instinct 應用程式強制移出 WhatsApp 之後，選定在印度市場推出 Muse 應用程式。該款新應用程式在印度發表初期僅提供 iOS 版本。",
+      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T03:42:00+00:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "WhatsApp",
+        "India"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 揭露內部 AI 代理人數量已達員工人數 8 倍",
       "summary": "Anthropic 公布其內部 AI 代理人的數量已膨脹至員工人數的 8 倍之多。該研究探討了員工如何指揮龐大的 AI 代理人團隊，以及多代理人協作是否能有效加速 AI 研發、軟體開發與科學研究的進度。這展現了未來組織運作與研發效率的新模式。",
       "url": "https://www.ithome.com.tw/news/181366",
@@ -59,6 +151,22 @@
         "Anthropic",
         "AI agent",
         "軟體開發"
+      ],
+      "related": []
+    },
+    {
+      "title": "巴西 Nubank 將為 AI 代理提供 MCP 服務器",
+      "summary": "巴西 Nubank 帳戶連接至 AI 後，使用者將能透過對話查詢帳戶與卡片資訊，並在線上商城請求 Pix 支付。此功能支援開放標準 MCP，可與 ChatGPT、Claude 及 Grok Bot 等工具進行連接。",
+      "url": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T12:32:52+09:00",
+      "keywords": [
+        "Nubank",
+        "MCP",
+        "AI agent",
+        "Pix"
       ],
       "related": []
     },
@@ -75,6 +183,21 @@
         "dot",
         "OpenAI",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 攻擊工具正對技術債發起追繳保證金",
+      "summary": "這篇文章探討了隨著 AI 攻擊工具的普及與發展，過去累積的軟體技術債正在以安全漏洞和遭受攻擊的形式向科技界發動「追繳保證金」。這凸顯了現代資安防護與程式碼品質維護的迫切性。",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T03:26:39+00:00",
+      "keywords": [
+        "AI attack tools",
+        "tech debt",
+        "security"
       ],
       "related": []
     },
@@ -248,6 +371,21 @@
       "related": []
     },
     {
+      "title": "Douzone Bizon 舉辦 AX 領導力論壇，為 AI 治理與業務創新提供解決方案",
+      "summary": "Douzone Bizon 旨在協助 AI 時代企業經營高層應對法律與制度挑戰並制定業務創新策略。該公司舉辦了第 41 屆 AX 領導力論壇，探討 AI 轉型趨勢與經營現場的實際應用方案。",
+      "url": "https://zdnet.co.kr/view/?no=20261216114540",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T11:45:50+09:00",
+      "keywords": [
+        "Douzone Bizon",
+        "AX",
+        "AI governance"
+      ],
+      "related": []
+    },
+    {
       "title": "Mac版Gemini迎來重大更新，免費開放電腦操作與整合Apple原生App",
       "summary": "繼推出Gemini Agent後，Google陸續為Mac及Windows版Gemini App推出重大更新。Mac版本現在免費開放電腦操作功能，並深度整合Apple原生App。",
       "url": "https://www.inside.com.tw/article/43185-google-gemini-mac-free-computer-use-apple-apps",
@@ -275,6 +413,21 @@
         "NVIDIA",
         "AI晶片",
         "中國市場"
+      ],
+      "related": []
+    },
+    {
+      "title": "南木 AX 獲選為韓國優秀雲端企業，榮獲科學技術情報通信部長官獎",
+      "summary": "南木 AX 因開發與供應國產雲端軟體，並對韓國 AI 與雲端產業發展做出貢獻而受到肯定。該公司在「第 5 屆 AI·雲端人之夜」活動中榮獲副總理兼科學技術情報通信部長官獎。",
+      "url": "https://zdnet.co.kr/view/?no=20261216114102",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T11:41:09+09:00",
+      "keywords": [
+        "나무AX",
+        "AI",
+        "cloud"
       ],
       "related": []
     },
@@ -488,6 +641,20 @@
         "Anthropic",
         "Meta",
         "AI security"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 LLM 實現速度更快無損壓縮",
+      "summary": "這篇報導探討了如何利用大型語言模型（LLM）來達成速度更快的無損資料壓縮技術。這展示了生成式 AI 在傳統電腦科學與資料壓縮領域的新應用可能。",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "category": "應用",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T01:42:12+00:00",
+      "keywords": [
+        "LLM",
+        "lossless compression"
       ],
       "related": []
     },
@@ -853,6 +1020,36 @@
       "related": []
     },
     {
+      "title": "Just-in-Time Worlds：隨你而行且不斷成長的代理世界模型",
+      "summary": "研究團隊旨在打造一個不是預先撰寫、而是隨著使用者移動而成長的世界模型。這種即時世界必須在使用者抵達前創建新區域、回應互動，並在目前視野之外持續演化。",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "world model",
+        "Agentic",
+        "video models"
+      ],
+      "related": []
+    },
+    {
+      "title": "Delta-Softmax Attention：具有金鑰選擇性擦除與常數記憶體縮放的無界回憶",
+      "summary": "長上下文推理必須保持持久事實的可存取性，同時捨棄被覆蓋的狀態。然而傳統的注意力機制會帶來線性記憶體增長或排序限制，本研究為此提出了全新的 Delta-Softmax Attention。",
+      "url": "https://huggingface.co/papers/2612.20844",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Delta-Softmax Attention",
+        "long-context",
+        "memory scaling"
+      ],
+      "related": []
+    },
+    {
       "title": "Anneal：從單一世界模型中獲取第一人稱影片的手部姿勢、相機軌跡與動作語言",
       "summary": "這項研究旨在從人類的第一人稱視角 RGB 影片中，將原始記錄轉換為對齊的監督資料，包含雙手與頭部相機的 3D 姿勢以及動作語言。這能解決現有多模型管線在處理機器人靈巧操作監督時的不足，提升資料處理效率。",
       "url": "https://huggingface.co/papers/2612.24835",
@@ -879,6 +1076,83 @@
         "AV-DuplexBench",
         "full-duplex",
         "audio-visual"
+      ],
+      "related": []
+    },
+    {
+      "title": "Edge-Expert VLA：用於視覺-語言-動作模型的有效多視角整合",
+      "summary": "這篇研究探討視覺-語言-動作（VLA）模型如何利用互補的相機視角來減輕遮擋問題並克服機器人操作中的能見度限制。然而，傳統的多視角處理會增加視覺編碼成本，並在大型 Vi 中引入大量視覺符號。",
+      "url": "https://huggingface.co/papers/2612.15996",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "VLA",
+        "Vision-Language-Action",
+        "Vi",
+        "robotic manipulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "360°-JEPA：潛在預測就是你所需要的一切",
+      "summary": "這項研究探討了純粹預訓練的視覺編碼器是否能透過單純的潛在預測掌握 360 度全景幾何。在球體上，3D 相機旋轉既不會遮擋表面也不依賴場景深度，每個視角方向在經歷非線性變形時仍能保持其物理特性。",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "360°-JEPA",
+        "visual encoders",
+        "latent prediction"
+      ],
+      "related": []
+    },
+    {
+      "title": "觸覺迴圈：用於接觸豐富操作的階層式視觸覺世界動作模型",
+      "summary": "本文介紹了 TouchAtlas，這是一個包含 32,081 筆多模態軌跡的大型視覺-觸覺-語言-動作資料集，涵蓋 105 項任務與 26 種接觸行為。它捕捉了多樣化的任務內策略以及在不同任務約束下的共用接觸行為。",
+      "url": "https://huggingface.co/papers/2612.13532",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "TouchAtlas",
+        "visuo-tactile",
+        "multimodal",
+        "robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sage Evolve：由黑箱動態觀測驅動的自我演化框架",
+      "summary": "維持自我演化的後訓練關鍵在於評估是否能持續顯現真正的能力差距，而非僅靠訓練執行，因為靜態基準很容易飽和並引發過擬合。研究團隊推出了名為 Sage Evolve 的開源框架來應對這項挑戰。",
+      "url": "https://huggingface.co/papers/2612.24800",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Sage Evolve",
+        "self-evolving",
+        "open-source"
+      ],
+      "related": []
+    },
+    {
+      "title": "I-WAM：利用監督互動符號從人類影片進行資料高效的上下文學習",
+      "summary": "上下文機器人模仿要求策略在自己的工作空間內執行單一人類影片中展示的操作任務，且在測試時不需更新權重。現有的世界動作模型直接以原始人類影片作為條件，並推斷示範的互動。",
+      "url": "https://huggingface.co/papers/2612.21000",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "I-WAM",
+        "in-context learning",
+        "robot imitation"
       ],
       "related": []
     },
@@ -11000,21 +11274,6 @@
         "AI數據"
       ],
       "related": []
-    },
-    {
-      "title": "a'log：利用AI整理凌亂文字的文字型部落格服務",
-      "summary": "這是一個專為想記錄想法卻對整理文字感到疲憊的人所設計的文字型部落格服務，由AI協助將內容潤飾。開發者希望藉此減少人們分享想法時的非效率因素，提供不同於IG或YouTube的輕量交流體驗。",
-      "url": "https://news.hada.io/topic?id=38893&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T13:55:17+09:00",
-      "keywords": [
-        "a'log",
-        "AI",
-        "部落格"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11047,7 +11306,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
@@ -11055,15 +11314,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 24,
+      "count": 21,
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 3,
+      "count": 10,
       "error": null
     },
     "nvidia_dev": {
@@ -11107,7 +11366,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
