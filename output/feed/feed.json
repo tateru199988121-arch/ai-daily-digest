@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-17T04:30:34.174134+08:00",
+  "updated_at": "2026-12-17T05:01:14.603956+08:00",
   "entries": [
+    {
+      "title": "可在 NVIDIA GeForce 與 AMD Radeon 之間直接共享 VRAM 的「VRAMShare」",
+      "summary": "VRAMShare 是一款允許在 NVIDIA 與 AMD GPU 之間直接共享 VRAM 的軟體，能在不支援 CUDA P2P 的環境下強化不同硬卡的協同運作。它與 llama.cpp、PyTorch 和 vLLM 等主要 AI 框架相容，提供比系統 RAM 更快速的資料傳輸。",
+      "url": "https://gigazine.net/news/20261217-vramshare/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T06:00:00+09:00",
+      "keywords": [
+        "VRAMShare",
+        "GPU",
+        "Nvidia",
+        "AMD"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國各州總檢察長表示，約束前沿 AI 不需要制定新法律",
+      "summary": "四位美國州總檢察長正在援引長期存在的過失、公害和其他現有法律來阻止具潛在危險的前沿 AI 發展，而不是等待立法機關通過新的安全立法。",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T20:48:54+00:00",
+      "keywords": [
+        "AI Regulation",
+        "State Attorneys General"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 推出網路安全模型「Gemini Titanium」，表現超越 Mythos",
+      "summary": "Google 推出了專門針對網路安全的 AI 模型，能自動處理軟體漏洞發現、駭客攻擊可能性驗證及安全修補程式編寫。其主要評估表現甚至超越了 Anthropic 的未公開模型 Claude Mythos，基於安全考量將僅提供給經過驗證的合作夥伴。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T05:48:04+09:00",
+      "keywords": [
+        "Gemini Titanium",
+        "Google",
+        "Cybersecurity",
+        "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "我的 AI 代理開始預測我的需求，這讓我感到害怕",
+      "summary": "AI 代理正變得極其聰明、功能強大且具有主動性，能夠預測使用者的需求。這引發了外界對於如何掌控這些高度自主性 AI 的討論與省思。",
+      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-16T20:45:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "Autonomous AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "延續中的 Jensen Huang 醜聞：時間軸",
+      "summary": "本文整理了自 NVIDIA 共同創辦人兼執行長 Jensen Huang 辭職與復職以來所發生事件的最新時間軸。記錄了該事件發展過程中的關鍵時間點。",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T20:40:00+00:00",
+      "keywords": [
+        "Jensen Huang",
+        "Nvidia"
+      ],
+      "related": []
+    },
+    {
+      "title": "Muse 在美國 Meta AI 眼鏡上線",
+      "summary": "這項升級讓 Meta AI 眼鏡的佩戴者能夠存取 Muse 的連線應用程式與服務，並跨裝置延續對話，還能使用自定義的喚醒詞。這擴展了穿戴式裝置上的 AI 應用生態。",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T20:38:07+00:00",
+      "keywords": [
+        "Meta AI",
+        "Muse",
+        "Smart Glasses"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 AWS Quick 與 Listen Labs 建立具備代理能力的客戶研究工作流程",
+      "summary": "透過將 Listen Labs MCP 伺服器連接至 AWS Quick，使用者可以在單一對話中完成從目標設定到洞察產出的客戶研究。此功能支援設計與發起帶有人工審批步驟的 AI 主持概念測試，並將訪談轉化為洞察摘要。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-16T20:36:31+00:00",
+      "keywords": [
+        "AWS",
+        "Listen Labs",
+        "AI Agents",
+        "MCP"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Live 1 與 Gemini Live Duplex 1",
+      "summary": "Google 推出了 Gemini Live 的最新版本，進一步提升語音互動與即時對話的能力。這有助於強化 AI 助理在自然對話與雙向交流上的應用。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "category": "新模型",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T20:07:25+00:00",
+      "keywords": [
+        "Gemini Live",
+        "Gemini Live Duplex",
+        "Google"
+      ],
+      "related": []
+    },
     {
       "title": "透過 Gemini Live 1 與 Gemini Live Duplex 1 推動自然對話的極限",
       "summary": "Google 宣佈推出 Gemini Live 1 與 Gemini Live Duplex 1，進一步推動自然對話技術的邊界。這項更新將提升 AI 互動的流暢度與擬真感，提供更先進的對話體驗。",
@@ -43,6 +163,20 @@
         "AI",
         "problem solving",
         "research"
+      ],
+      "related": []
+    },
+    {
+      "title": "超出 Alpöge–Anon–Claude 放棄的 41 個定理之外的進一步定理",
+      "summary": "這是一篇關於數學定理探索的文章，探討了在特定研究脈絡之外的進一步數學成果。內容涉及數學證明的延伸與推導。",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "category": "研究",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-16T19:15:05+00:00",
+      "keywords": [
+        "Theorems",
+        "Mathematics"
       ],
       "related": []
     },
@@ -3748,6 +3882,21 @@
         "SkillRefiner",
         "agent",
         "procedural knowledge"
+      ],
+      "related": []
+    },
+    {
+      "title": "IDEdit：用於忠實影片編輯的身份保留後訓練",
+      "summary": "基於指令的影片編輯需要在執行所需轉換的同時，保留原始影片的內容、結構與動作。這項研究針對現有評估與獎勵信號難以區分預期編輯與非預期變化的問題提出了解決方案。",
+      "url": "https://huggingface.co/papers/2612.25016",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "IDEdit",
+        "Video Editing",
+        "Post-Training"
       ],
       "related": []
     },
@@ -13641,21 +13790,6 @@
         "Industry Transformation"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 宣稱證明了香努爾猜想 (Shanuel's Conjecture)",
-      "summary": "OpenAI 發布了一份關於證明數學上「香努爾猜想」的 PDF 文件與相關主張。這項進展展示了 AI 模型在複雜純數學領域進行推理與證明的潛力。相關研究備受數學界與 AI 社群的關注。",
-      "url": "https://news.hada.io/topic?id=38927&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T05:38:58+09:00",
-      "keywords": [
-        "OpenAI",
-        "Shanuel's Conjecture",
-        "Mathematics"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13688,7 +13822,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 11,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
@@ -13700,11 +13834,11 @@
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
-      "count": 34,
+      "count": 35,
       "error": null
     },
     "nvidia_dev": {
@@ -13740,7 +13874,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
@@ -13748,7 +13882,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 34,
       "error": null
     },
     "inside_tw": {
@@ -13788,7 +13922,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 2,
       "error": null
     }
   }
