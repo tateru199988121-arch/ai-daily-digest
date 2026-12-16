@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-16T16:00:37.597276+08:00",
+  "updated_at": "2026-12-16T16:30:48.482889+08:00",
   "entries": [
+    {
+      "title": "瑞士 ERP 大廠及州政府 IT 服務商接連遭 AI 輔助網攻",
+      "summary": "瑞士大型 ERP 軟體商 Abacus 與州政府 IT 服務商 Bedag 近期接連遭遇 AI 輔助的網路攻擊。事件造成部分資料外洩與政府行政系統被迫暫時下線，導致資訊服務中斷。",
+      "url": "https://www.ithome.com.tw/news/181377",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T16:26:00+08:00",
+      "keywords": [
+        "AI attack",
+        "Abacus",
+        "Bedag"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI「GPT-6 Cyber」在舊攻擊失效時即時更改攻擊方式",
+      "summary": "OpenAI 的安全專化模型 GPT-6 Cyber 在面對網頁伺服器漏洞時，展現了在舊攻擊手法失效時即時尋找並切換新攻擊方式的能力。這顯示 AI 的網安攻擊能力已進步到能主動適應真實環境的階段。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T17:13:48+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6 Cyber",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "台灣電信三雄布局 5G 獨立組網，愛立信估全球 5G 門號明年超越 4G",
+      "summary": "愛立信報告指出台灣三大電信積極布署 5G 獨立組網以提供更佳網速。同時預估全球 5G 門號數量將在明年超越 4G，未來 AI 與 6G 將進一步驅動網路轉型。",
+      "url": "https://www.inside.com.tw/article/43193-2026-1216-Ericsson",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-16T16:11:00+08:00",
+      "keywords": [
+        "5G SA",
+        "愛立信",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓副部長背景勳：正考慮「大家的 AI」與「Pickle」連動方案",
+      "summary": "南韓科學技術情報通信部長背景勳表示，正評估將大國民 AI 服務「大家的 AI」與 AI 代理「Pickle」進行技術連動。不過他也指出 Pickle 並非採用南韓本土 AI 技術，這是兩者主要差異。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218527",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T17:06:40+09:00",
+      "keywords": [
+        "大家的新創AI",
+        "Pickle",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 公布 AI 使用實態：科學家每周省 8 小時、90% 對話與工作無關",
+      "summary": "Google 發布兩份 AI 應用研究報告，顯示科學研究人員使用 AI 平均每周可節省 8 小時。同時調查也指出，一般使用者有高達 10 分之 9 的 AI 對話內容與工作無關。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218524",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T17:05:47+09:00",
+      "keywords": [
+        "Google",
+        "AI in Science",
+        "ATLAS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google「Flow Agent」自動化 60 秒影片企劃至最終剪輯",
+      "summary": "Google 在 AI 影片製作工具 Flow 中導入多場景 60 秒影片自動製作的代理功能。使用者可透過單一對話窗，以自然語言完成從故事線規劃、場景生成到音效與最終編輯。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218526",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T16:55:00+09:00",
+      "keywords": [
+        "Google",
+        "Flow",
+        "AI video"
+      ],
+      "related": []
+    },
     {
       "title": "谷歌「Antigravity」修復縮短 SSD 壽命的錯誤：3個半小時內寫入 287GB",
       "summary": "谷歌 AI 編碼工具「Antigravity」被發現會重複向 SSD 寫入不必要的數據，進而縮短儲存裝置壽命。谷歌目前已經發布了旨在減少數據寫入量的更新來修復此錯誤。",
@@ -1760,6 +1850,36 @@
         "TileStream",
         "Video Understanding",
         "Codec"
+      ],
+      "related": []
+    },
+    {
+      "title": "更多代理、更多回音：為什麼 LLM 多代理系統會忽略只有一個代理知道的事",
+      "summary": "研究發現，當有利於正確答案的事實分散在多個代理之間，而共用事實指向別處時，LLM 多代理系統會傾向共用事實，增加代理反而使表現變差。這重現了人類群體心理學中的隱藏檔案陷阱。",
+      "url": "https://huggingface.co/papers/2612.24280",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "multi-agent",
+        "hidden-profile trap"
+      ],
+      "related": []
+    },
+    {
+      "title": "CertMem：透過確定性答案實現可靠的 LLM 代理長期記憶",
+      "summary": "長期記憶是 LLM 代理持續互動的核心元件，但現行記憶假設衝突事實只有單一贏家。這項研究提出了 CertMem，旨在提升代理長期記憶的可靠性。",
+      "url": "https://huggingface.co/papers/2612.24625",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "LLM agents",
+        "long-term memory",
+        "CertMem"
       ],
       "related": []
     },
@@ -11891,7 +12011,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 21,
+      "count": 23,
       "error": null
     },
     "nvidia_dev": {
@@ -11923,7 +12043,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "wired_ai": {
@@ -11935,7 +12055,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
