@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T03:30:52.795664+08:00",
+  "updated_at": "2026-12-17T04:01:45.157025+08:00",
   "entries": [
+    {
+      "title": "Sevii 如何使用 Amazon Bedrock 打造自主網路防禦 Agent",
+      "summary": "Sevii 在 AWS 上建立自主防禦與修復平台，利用 Amazon Bedrock 驅動自主 Cyber Warrior agents。這讓系統能以機器速度進行威脅的追捕、調查與修復。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-16T19:53:32+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "agent",
+        "cyber defense"
+      ],
+      "related": []
+    },
     {
       "title": "專注於代理安全的新創公司 Cyera 募資 10 億美元，估值達 200 軟億",
       "summary": "提供軟體平台協助企業監控與審核 AI 代理行為的資安新創 Cyera 成功完成 10 億美元融資，目前估值已達 200 億美元。這反映出企業界對 AI 代理安全治理的需求正急劇增長。",
@@ -2561,6 +2576,21 @@
       "related": []
     },
     {
+      "title": "HF 熱門開源模型：LoyalAI/loyal-6gb",
+      "summary": "HF 熱門模型：LoyalAI/loyal-6gb",
+      "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+      "category": "新模型",
+      "score": 6,
+      "source": "hf_models",
+      "published_at": "2026-12-16T02:51:33+00:00",
+      "keywords": [
+        "LoyalAI",
+        "text-generation",
+        "gguf"
+      ],
+      "related": []
+    },
+    {
       "title": "Meta個人AI助理「Muse」整合KakaoPay支付功能",
       "summary": "Meta與KakaoPay達成合作，將支付功能導入其個人AI代理「Muse」中。用戶未來可在App內直接進行商品探索與結帳，提升購物便利性。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218496",
@@ -3673,6 +3703,21 @@
         "Theta",
         "基礎模型",
         "transformer"
+      ],
+      "related": []
+    },
+    {
+      "title": "SkillRefiner：從歷史 Agent 軌跡進行離線技能精進",
+      "summary": "該研究探討如何利用歷史 Agent 軌跡來精進程式性知識，以協助 Agent 解決複雜任務。現有的技能精進方法成本高昂或在環境不可重播時難以實施，此研究提供了解決此痛點的新方向。",
+      "url": "https://huggingface.co/papers/2612.22969",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "SkillRefiner",
+        "agent",
+        "procedural knowledge"
       ],
       "related": []
     },
@@ -13581,21 +13626,6 @@
         "Mathematics"
       ],
       "related": []
-    },
-    {
-      "title": "Claude 用戶的最大訴求是 AI 安全性",
-      "summary": "Anthropic 對近 50 萬名 Claude 與 Claude Code 用戶進行調查，了解 AI 對他們生活的影響及需求。結果顯示，用戶最關心的核心議題是 AI 的安全性。",
-      "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-13T19:33:17+00:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "AI safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13628,7 +13658,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
@@ -13644,7 +13674,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 33,
+      "count": 34,
       "error": null
     },
     "nvidia_dev": {
@@ -13724,7 +13754,7 @@
       "error": null
     },
     "hf_models": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "bluesky": {
