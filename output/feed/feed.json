@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-16T11:01:08.860362+08:00",
+  "updated_at": "2026-12-16T11:30:41.913094+08:00",
   "entries": [
+    {
+      "title": "使用AI的科學家回報平均每週節省8小時",
+      "summary": "調查顯示，使用AI的科學家平均每週可節省8小時的工作時間，且有三分之二的人表示AI讓他們得以探討過去無法實踐的研究問題。然而，也有觀點指出AI反而促使科學家轉向較安全的非冒險性研究。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d",
+      "category": "研究",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-16T03:26:14.025000+00:00",
+      "keywords": [
+        "科學研究",
+        "AI效率",
+        "自動化研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "FBI揭自動化網攻的應變與防禦措施，Countershift倡議率先發布兩份指引",
+      "summary": "FBI透過Countershift資安倡議率先發布兩份實務指引，建議企業預先明訂可自動執行的防禦措施以應對自動化網攻。這些指引協助企業在資安人員介入前減緩攻擊，並提供具體測試方法驗證防護成效。",
+      "url": "https://www.ithome.com.tw/news/181356",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T11:26:00+08:00",
+      "keywords": [
+        "FBI",
+        "Countershift",
+        "自動化網攻",
+        "資安指引"
+      ],
+      "related": []
+    },
+    {
+      "title": "FBI推出Countershift資安倡議，揭六大防禦策略因應新興網攻威脅",
+      "summary": "面對AI自動化攻擊等新興資安威脅，美國FBI提出六大防禦策略，旨在強化企業的防護與事件應變能力。FBI也計畫在90天內陸續發布相關實務指引，協助企業在受攻擊時維持必要服務運作。",
+      "url": "https://www.ithome.com.tw/news/181359",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T11:20:00+08:00",
+      "keywords": [
+        "FBI",
+        "Countershift",
+        "資安防禦",
+        "AI攻擊"
+      ],
+      "related": []
+    },
+    {
+      "title": "紐約時報與Google簽署AI內容授權協議",
+      "summary": "紐約時報宣佈與Google簽署多 年AI內容使用合約，將提供內容用於文章摘要與AI模型訓練。這顯示出該媒體在對未授權使用採取法律訴訟的同時，也積極擴大與付費合作企業的夥伴關係。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218502",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T12:16:46+09:00",
+      "keywords": [
+        "紐約時報",
+        "Google",
+        "AI 授權"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA發布決策模型「Nemotron 3.5 Decision」並採開源權重的形式公開",
       "summary": "NVIDIA於2026年12月15日正式推出決策模型「Nemotron 3.5 Decision」。該模型以開源權重（Open-weight）形式釋出，並支援透過後續訓練來進一步強化效能。",
@@ -13,6 +75,21 @@
         "NVIDIA",
         "Nemotron",
         "開源模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "讓AI實際「創業」？7個AI代理在現實社會中經營公司，支出與利潤如何？",
+      "summary": "研究人員發表了一項名為「Make no mistakes: Autonomous companies in the wild」的研究，探討AI代理是否能在現實市場中自律地創立並經營公司以獲利。這項實驗展示了AI在真實商業環境中的自主運作能力與財務表現。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000003915/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T12:00:00+09:00",
+      "keywords": [
+        "AI agent",
+        "自主公司",
+        "The General Intelligence Company of New York"
       ],
       "related": []
     },
@@ -10816,37 +10893,6 @@
         "部落格"
       ],
       "related": []
-    },
-    {
-      "title": "叫 AI「再檢查一次」沒用？專家揭自我審查盲點：模型只是在替舊答案找理由",
-      "summary": "專家指出生成式 AI 被要求自我審視時，往往只是在替先前的舊答案找理由，而非真正的重新推理。這揭示了目前模型在自我審查上的盲點。",
-      "url": "https://technews.tw/2026/12/13/generative-ai-self-correction-pitfalls/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-13T03:30:36+00:00",
-      "keywords": [
-        "生成式 AI",
-        "自我審查",
-        "推理"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國警告：少數 Big Tech AI 集中化將引發系統性風險",
-      "summary": "英國央行英格蘭銀行與金融行為監督局在報告中警告，金融業過度依賴少數基礎模型與雲端基礎設施，可能導致「模型單一化」與第三方集中風險。這種現象若發生將對整個金融體系造成系統性風險。",
-      "url": "https://zdnet.co.kr/view/?no=20261213101641",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T12:23:06+09:00",
-      "keywords": [
-        "Big Tech",
-        "AI",
-        "英格蘭銀行",
-        "系統性風險"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10887,7 +10933,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "hn": {
@@ -10939,7 +10985,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 30,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
@@ -10979,7 +11025,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 5,
       "error": null
     }
   }
