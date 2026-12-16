@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-16T08:00:33.161602+08:00",
+  "updated_at": "2026-12-16T08:21:50.123159+08:00",
   "entries": [
+    {
+      "title": "[AI領袖書櫃] 即使被突破也不被掠奪的公司",
+      "summary": "作者基於30年網路安全經驗，針對無法做到完美防禦的現實，提出企業應採取的經營層面安全策略。書中探討從具備安全走向實際運作的安全，涵蓋AI駭客時代企業的生存策略，並指出漏洞公開到出現攻擊代碼的時間已大幅縮短。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218280",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T09:00:00+09:00",
+      "keywords": [
+        "網路安全",
+        "AI",
+        "企業生存策略"
+      ],
+      "related": []
+    },
     {
       "title": "保險巨頭 Allstate 坦承大規模技術故障是由 AI 驅動的網路攻擊所引起",
       "summary": "保險巨頭 Allstate 證實其遭遇的大規模技術中斷是由 AI 驅動的網路攻擊所導致。公司目前仍在調查事件的範圍與影響程度，但堅稱預期不會造成重大的財務衝擊。這顯示出企業正面臨越來越多利用人工智慧發動的高級網路安全威脅。",
@@ -10266,51 +10281,6 @@
         "樂天마트"
       ],
       "related": []
-    },
-    {
-      "title": "拉丁美洲水上太陽光電發電量最多提升 6%，結合水力可節省投資成本",
-      "summary": "一項針對拉丁美洲 3 個國家的模擬分析指出，水上太陽光電的第一年發電量比同容量的陸上太陽光電增加了 5.6% 至 6.0%。研究也顯示，透過共用現有水力發電設施的變電所與輸电线路等方式，能有效降低水上太陽光電高昂的初期投資成本。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218274",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T09:20:00+09:00",
-      "keywords": [
-        "水上太陽光電",
-        "拉丁美洲",
-        "發電效率"
-      ],
-      "related": []
-    },
-    {
-      "title": "京畿道推動在高風險火災現場導入 AI 鎮壓機器人",
-      "summary": "南韓京畿道為了保障消防員的安全並改善工作環境，計畫在物流倉庫及地下空間等高風險火災現場導入具備實體 AI 的火災鎮壓機器人與無人鎮壓車輛。該道預計在 2030 年前建構出利用 AI 的現場指揮安全管理支援系統。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218332",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T09:15:00+09:00",
-      "keywords": [
-        "AI 機器人",
-        "京畿道",
-        "消防安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "硬體成本飆升對 2027 年之後 Wikimedia 社群的影響",
-      "summary": "由於 AI 資料中心擴散導致硬體短缺，Wikimedia 基金會的硬體採購成本在短期內大幅增加三倍。這將對依賴自建伺服器運作的 Wikimedia 帶來顯著的財務與營運壓力。",
-      "url": "https://news.hada.io/topic?id=38880&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T09:09:06+09:00",
-      "keywords": [
-        "Wikimedia",
-        "AI",
-        "Hardware"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10347,7 +10317,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 8,
+      "count": 10,
       "error": null
     },
     "ithome_ai": {
@@ -10355,8 +10325,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 10,
+      "error": null
     },
     "hf_papers": {
       "count": 0,
