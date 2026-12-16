@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-17T07:01:43.917537+08:00",
+  "updated_at": "2026-12-17T07:30:43.243210+08:00",
   "entries": [
+    {
+      "title": "超級電腦物理計算不及，ウェザーニューズ以 AI 突破即時豪雨預測難關",
+      "summary": "傳統超級電腦難以應付即時的氣象預測，而ウェザーニューズ透過 AI 技術在物理模型鞭長莫及的領域實現了降雨預測。開發人員分享了提升預測精度的困難點以及相關的應對工夫。這項應用展示了 AI 在氣象預報領域的強大突破潛力。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000003930/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T08:00:00+09:00",
+      "keywords": [
+        "AI預測",
+        "氣象",
+        "ウェザーニューズ"
+      ],
+      "related": []
+    },
+    {
+      "title": "硬體附加軟體成 AI 攻擊標的，製造業該如何保護自社軟體",
+      "summary": "隨著 AI 技術演進，製造業產品中嵌入的軟體面臨被短時間解析與惡意利用的高風險。專家探討了如何透過 Sentinel Envelope Plus 等保護措施來加強軟體安全與収益化戰略。這對重視資安與智慧財產權的製造業具備高度參考價值。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/17/news039.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T08:00:00+09:00",
+      "keywords": [
+        "Sentinel Envelope Plus",
+        "製造業",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 推出 Gemini Live 1 與 Gemini Live Duplex 1 語音及影像代理模型",
+      "summary": "Google 公開了支援 70 多種語言的即時語音模型 Gemini Live 1，以及針對英文最佳化的全雙工視訊對話模型 Gemini Live Duplex 1。Gemini Live Duplex 1 支援全雙工模式，能在使用者說話時持續處理語音與影像，實現不中斷的流暢互動。這項技術大幅提升了 AI 語音與影像互動的即時性與自然度。",
+      "url": "https://news.hada.io/topic?id=39142&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T07:47:04+09:00",
+      "keywords": [
+        "Gemini Live",
+        "Google",
+        "Duplex"
+      ],
+      "related": []
+    },
     {
       "title": "大企業面臨「AI疲勞」困境：生成AI雖節省時間，卻有約四成使用者感到負擔增加",
       "summary": "根據一項關於「AI疲勞」的調查顯示，雖然約有七成大手企業員工感受到生成AI縮短了工作時間，但也有約四成人員表示工作負擔反而增加。這反映出企業在導入生成AI時，伴隨著繁瑣與泥濘的實際運作挑戰。記取此現象，顯示技術效率與實際工作負擔之間仍存在落差。",
@@ -4068,6 +4113,21 @@
         "IDEdit",
         "Video Editing",
         "Post-Training"
+      ],
+      "related": []
+    },
+    {
+      "title": "RehearseBot：代理操作在物理沙盒中的規格基礎預演",
+      "summary": "為了解決機器人在真實場景中試錯成本高且不可逆的問題，研究團隊推出了 RehearseBot。這是一個多代理框架，能將觀察到的場景重建為物理沙盒供代理進行迭代測試。此研究有助於機器人代理安全且快速地進行學習與測試。",
+      "url": "https://huggingface.co/papers/2612.24939",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "RehearseBot",
+        "agent",
+        "robot"
       ],
       "related": []
     },
@@ -13749,38 +13809,6 @@
         "video"
       ],
       "related": []
-    },
-    {
-      "title": "雲端大廠從買家變賣家！亞馬遜明年底開賣自研 AI 晶片 Trainium，如何突圍輝達、Google 兩座大山？",
-      "summary": "亞馬遜自研 AI 晶片 Trainium 即將對外銷售，正式跨入晶片供應市場。此舉象徵雲端大廠角色轉變，未來將挑戰輝達與 Google 的主導地位。",
-      "url": "https://technews.tw/2026/12/14/google-tpu-shipments-rival-nvidia-amazon-worries-cloud-chips/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-13T23:30:28+00:00",
-      "keywords": [
-        "Trainium",
-        "Amazon",
-        "AI 晶片",
-        "Nvidia"
-      ],
-      "related": []
-    },
-    {
-      "title": "Inticube 推出結合「機器人跆拳V」IP 的 AI 角色對話服務「WhoChu」",
-      "summary": "Inticube 正式推出結合對話式 AI 技術與官方 IP 的 AI 娛樂平台「WhoChu」。用戶可以與原著世界觀中的 AI 角色即時對話並參與各種故事，標誌著該公司從企業客服市場擴展至 B2C 服務。這有助於推動 AI 技術在娛樂與 IP 結合應用的發展。",
-      "url": "https://zdnet.co.kr/view/?no=20261214082811",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T08:28:18+09:00",
-      "keywords": [
-        "Inticube",
-        "WhoChu",
-        "AI 角色",
-        "IP"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13829,7 +13857,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 35,
+      "count": 36,
       "error": null
     },
     "nvidia_dev": {
@@ -13857,8 +13885,8 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 1,
+      "error": null
     },
     "mit_tr_ai": {
       "count": 3,
@@ -13873,7 +13901,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 30,
       "error": null
     },
     "inside_tw": {
