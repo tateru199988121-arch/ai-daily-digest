@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-16T14:00:55.830134+08:00",
+  "updated_at": "2026-12-16T14:30:57.971249+08:00",
   "entries": [
+    {
+      "title": "特斯拉「FSD」有望進軍歐盟 27 國，預計明年 1 月獲最終批准",
+      "summary": "歐盟成員國投票贊成特斯拉在全歐盟範圍內引入先進駕駛輔助技術「監督型 FSD」。這為特斯拉在歐洲市場鋪平了道路，讓其能以 AI 驅動的駕駛軟體作為競爭優勢。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218514",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T15:19:56+09:00",
+      "keywords": [
+        "特斯拉",
+        "FSD",
+        "歐盟",
+        "自動駕駛"
+      ],
+      "related": []
+    },
+    {
+      "title": "「GOM Player 導入 AI」，新增 AI 自動配音與影片升頻功能",
+      "summary": "GOM & Company 正式推出搭載 AI 自動配音與影片升頻功能的頂級影片播放器「GOM Player+10」。核心功能「AI 自動配音」支援 18 種語言，無需額外錄音或編輯即可將影片語音轉換為其他語言。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218515",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T15:14:10+09:00",
+      "keywords": [
+        "GOM Player",
+        "AI 語音",
+        "影片升頻"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tomorrow Robotics 公布實體 AI 整合平台「HABILIS Console」",
+      "summary": "實體 AI 專門企業 Tomorrow Robotics 公布了「HABILIS Console 1.0」開發與營運平台。該平台將機器人軟體安裝、資料收集、AI 模型訓練部署及控制等功能整合為一，大幅簡化開發環境的建構。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218513",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T15:12:51+09:00",
+      "keywords": [
+        "Tomorrow Robotics",
+        "HABILIS Console",
+        "Physical AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI「Stargate」第一座資料中心提前完工，規模達 45 萬張 GPU",
+      "summary": "由 OpenAI、Oracle 與 SoftBank 等推動的 AI 基礎設施計畫「Stargate」，其位於美國德州的第一座資料中心已提前完工。該設施安裝了高達 45 萬 5 千張 NVIDIA GPU，展現強大的 AI 算力部署進展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218512",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T15:00:58+09:00",
+      "keywords": [
+        "Stargate",
+        "OpenAI",
+        "GPU",
+        "Oracle"
+      ],
+      "related": []
+    },
     {
       "title": "MakinaRocks 與 LIG System 攜手合作拓展國防與製造領域的 AI 業務",
       "summary": "MakinaRocks 與 LIG System 簽署業務合作協議，將結合 LIG System 的國防與製造資訊系統經驗與 MakinaRocks 的 AI 作業系統 Runway。雙方將在國防製造 AI 技術開發與課題規劃上展開深度合作。",
@@ -1349,6 +1411,21 @@
         "Unlimited SVG",
         "MoE",
         "SVG"
+      ],
+      "related": []
+    },
+    {
+      "title": "UniBody：單一解碼器即可實現 SAM 3D Body 的無標籤加速",
+      "summary": "全身 3D 人體網格重建管線（如 SAM 3D Body）為單張圖片的精確 3D 重建設定了高標準，而加速版本旨在維持準確度的同時提高速度。然而，現有架構仍有改進空間，此研究提出了 UniBody 來解決相關效率問題。",
+      "url": "https://huggingface.co/papers/2612.24195",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "UniBody",
+        "SAM 3D Body",
+        "3D reconstruction"
       ],
       "related": []
     },
@@ -11569,7 +11646,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 19,
+      "count": 16,
       "error": null
     },
     "hn": {
@@ -11577,7 +11654,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "nvidia_dev": {
@@ -11621,7 +11698,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
