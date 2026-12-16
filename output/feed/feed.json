@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-16T20:30:41.772415+08:00",
+  "updated_at": "2026-12-16T21:31:25.228238+08:00",
   "entries": [
+    {
+      "title": "四州聯合起訴頂尖AI巨頭，試圖阻止「極度危險」的AI模型開發",
+      "summary": "美國四個州已對OpenAI、Anthropic、Google、Meta和SpaceX等全球頂尖AI企業提起訴訟，要求暫停威力日益強大模型的開發。原告認為這些先進模型對公眾安全構成了嚴重威脅。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-16T08:13:06-05:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "法律訴訟"
+      ],
+      "related": []
+    },
+    {
+      "title": "為對抗美中AI壟斷，法國政府為Mistral AI提供基礎設施貸款保證",
+      "summary": "法國政府將為自家的Mistral AI在巴黎南部建立AI運算基礎設施提供貸款保證，金額達1.145億歐元。此舉旨在降低企業投資負擔，確保歐洲在美中主導的全球AI市場中擁有獨立的競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261216214101",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T22:00:02+09:00",
+      "keywords": [
+        "Mistral AI",
+        "法國政府",
+        "AI 基礎設施"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT的Skydive語音控制模式帶來創新的AI電腦未來願景",
+      "summary": "實際體驗ChatGPT的Skydive語音控制模式後，發現其反應快速且運作自然，扮演了稱職的無聲合作夥伴角色。這項功能徹底顛覆了以往對科技語音互動的抗拒與想像。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-16T08:00:00-05:00",
+      "keywords": [
+        "ChatGPT",
+        "Skydive",
+        "語音控制"
+      ],
+      "related": []
+    },
+    {
+      "title": "國際犯罪組織鎖定運輸卡車，盜竊AI與加密貨幣挖礦硬體設備",
+      "summary": "隨著全球AI需求飆升導致相關晶片與硬體價格高漲，國際犯罪組織開始鎖定運送中的貨車下手。外媒報導指出，這類針對AI晶片與加密貨幣硬體的竊盜活動正呈現日益活絡的趨勢。",
+      "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T22:00:00+09:00",
+      "keywords": [
+        "AI 晶片",
+        "硬體安全",
+        "犯罪組織"
+      ],
+      "related": []
+    },
+    {
+      "title": "在人工智慧時代將資料安全性轉化為企業競爭優勢",
+      "summary": "企業利用AI來加速分析並訓練更強大的模型以提取新價值，但同時也面臨後量子密碼學規範等安全挑戰。如何在AI時代妥善處理資料安全已成為企業的一大關鍵課題。",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-16T13:00:00+00:00",
+      "keywords": [
+        "人工智慧",
+        "資料安全",
+        "企業應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究顯示通用AI撰寫的CT綜合判讀門診仍存重大錯誤，放射科醫師培育存廢再受檢視",
+      "summary": "一項針對8款AI模型與356筆醫療影像的評估顯示，模型在特定異常如骨折的檢測率表現良好，但在複雜的胸腹部CT綜合判讀中仍有極高比例出現重大錯誤。這凸顯出當前AI在實際臨床綜合判讀能力上與專科醫師相比仍有顯著差距。",
+      "url": "https://news.hada.io/topic?id=39112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T21:33:56+09:00",
+      "keywords": [
+        "RadAIBench",
+        "GPT-6.3 Astra",
+        "醫療AI"
+      ],
+      "related": []
+    },
     {
       "title": "男子利用 ChatGPT 對抗 Airbnb 卻面臨制裁風險",
       "summary": "一名堪薩斯州男子在與 Airbnb 的糾紛中使用 ChatGPT 協助戰鬥，卻因其 AI 使用方式而面臨遭到制裁的風險。這凸顯了在法律或申訴程序中使用生成式 AI 所帶來的潛在爭議。",
@@ -47,6 +138,22 @@
       "related": []
     },
     {
+      "title": "Anthropic查獲組織利用Claude招募俄軍，封鎖至少52名涉案人員帳號",
+      "summary": "Anthropic發現一個偽裝成莫斯科軟體公司、試圖欺騙外國人加入俄羅斯軍隊的組織利用Claude進行作業，並已將其帳號封鎖。包含OpenAI與Meta在內的其他業者也紛紛在各自的服務中發現並停權了該組織的活動帳號。",
+      "url": "https://zdnet.co.kr/view/?no=20261216204737",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T20:47:37+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "OpenAI",
+        "Meta"
+      ],
+      "related": []
+    },
+    {
       "title": "Meta 的大型資料中心推進計畫開局不順",
       "summary": "內部文件顯示 Meta 將無法達成 2026 年的運算能力目標之一，且大量前 Amazon 高階主管的加入也讓部分員工感到不安。這反映出 Meta 在擴展 AI 資料中心基礎設施時面臨內部整合與執行挑戰。",
       "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
@@ -59,6 +166,21 @@
         "資料中心",
         "運算能力",
         "基礎設施"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT免費但政府為何仍要投入2500億韓元？南韓推動「大家的人工智慧」",
+      "summary": "南韓政府編列2500億韓元預算推動「大家的人工智慧」服務，旨在讓民眾能在電話、通訊軟體和電視等日常管道中自然地接觸AI。此舉的核心目標是降低初次接觸AI的使用門檻。",
+      "url": "https://zdnet.co.kr/view/?no=20261216094712",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T20:44:39+09:00",
+      "keywords": [
+        "ChatGPT",
+        "南韓政府",
+        "AI 政策"
       ],
       "related": []
     },
@@ -12366,22 +12488,6 @@
         "算力"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 公布針對全球 50 萬人進行的 AI 影響與期望調查結果",
-      "summary": "AI 企業 Anthropic 公布了一項針對 180 個國家、約 50 萬人進行的大規模調查，探討 AI 如何改變民眾生活以及大眾對 AI 開發企業的期望。這項名為「Your thoughts on AI」的調查有助於了解全球大眾對人工智慧發展的真實看法與需求。",
-      "url": "https://gigazine.net/news/20261213-anthropic-thoughts-ai/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-13T22:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Your thoughts on AI",
-        "AI 影響力",
-        "調查"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12414,11 +12520,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "theverge_ai": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "ithome_ai": {
@@ -12462,7 +12568,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "wired_ai": {
