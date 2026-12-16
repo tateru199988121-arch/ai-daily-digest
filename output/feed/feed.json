@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-16T18:31:14.566743+08:00",
+  "updated_at": "2026-12-16T19:30:54.813506+08:00",
   "entries": [
+    {
+      "title": "讓 AI Agent 入學線上大學，用戶在未學習的情況下成功取得副學士學位",
+      "summary": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
+      "url": "https://gigazine.net/news/20261216-ai-agent-graduated-college/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T20:00:00+09:00",
+      "keywords": [
+        "AI agent",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "「我沒有背叛任何人」：Mira Murati 談建立 OpenAI 競品與她的好萊塢形象",
+      "summary": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-16T11:00:00+00:00",
+      "keywords": [
+        "Mira Murati",
+        "OpenAI",
+        "Thinking Machines"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 提議為 AI 企業設立具備員工同等權限之獨立審查者機制的七項政策",
+      "summary": "Anthropic 針對最強大 AI 模型帶來的毀滅性風險，提議政府應強制要求對最先進模型進行獨立評估。該公司呼籲政策立案者制定法律，要求業界在 2027 年前全面實施外部嵌入式評估機制。這項政策有助於確保 AI 發展的安全性與透明度。",
+      "url": "https://gigazine.net/news/20261216-anthropic-policy-principles/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T19:55:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI",
+        "政策"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "這個名為 openclaw/openclaw 的 TypeScript 專案在 GitHub 上獲得高度關注，累積超過 39 萬顆星。它標榜為能在任何作業系統與平臺上真正執行任務的 AI 工具。",
@@ -12198,68 +12242,6 @@
         "Rust"
       ],
       "related": []
-    },
-    {
-      "title": "我試用了 Google 的 Nano Banana 3：AI 編輯時代正式來臨",
-      "summary": "Google 推出的最新影像模型允許使用者以極高精度調整光線、分離圖層與編輯文字。這使得將合成調整偽裝成真實照片變得比以往更加容易。",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-13T11:30:00+00:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "AI 編輯"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星電子傳將考慮對韓國 AI 晶片新創 Rebellions 投資 2 億美元股權",
-      "summary": "三星電子正在考慮向專門設計 NPU 的韓國 AI 半導體新創企業 Rebellions 投資約 2 億美元。加上其他海內外創投的計畫投資額，總募資規模預計可達 3 億美元。這項投資將有助於強化韓國本土的 AI 晶片生態系與產業競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261213201725",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T20:28:24+09:00",
-      "keywords": [
-        "三星電子",
-        "Rebellions",
-        "AI 晶片",
-        "NPU"
-      ],
-      "related": []
-    },
-    {
-      "title": "Tatum 於「2026 資訊保護產業人之夜」榮獲科學技術情報通信部長官獎等兩項大獎",
-      "summary": "南韓雲端與 AI 安全企業 Tatum Security 在「2026 資訊保護產業人之夜」活動中，獲得長官表彰與優秀資訊保護技術兩項大獎。該活動旨在肯定國內資訊保護產業的發展貢獻。",
-      "url": "https://zdnet.co.kr/view/?no=20261213195329",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T19:53:29+09:00",
-      "keywords": [
-        "Tatum Security",
-        "AI 安全",
-        "資訊保護",
-        "南韓"
-      ],
-      "related": []
-    },
-    {
-      "title": "安碁資訊擴大資安檢測布局，推出AI紅隊安全評估與AI輔助進階紅隊演練服務",
-      "summary": "安碁資訊將資安檢測範圍拓展至AI模型與應用，並將AI代理引入滲透測試與紅隊演練流程。透過AI與紅隊顧問的分工合作，兼顧了檢測效率與風險管理。",
-      "url": "https://www.ithome.com.tw/news/181251",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-13T18:46:00+08:00",
-      "keywords": [
-        "AI",
-        "紅隊演練",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12300,7 +12282,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 22,
+      "count": 21,
       "error": null
     },
     "hn": {
@@ -12344,7 +12326,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
