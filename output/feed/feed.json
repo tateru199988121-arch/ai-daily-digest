@@ -1,6 +1,115 @@
 {
-  "updated_at": "2026-12-16T14:30:57.971249+08:00",
+  "updated_at": "2026-12-16T15:00:59.546164+08:00",
   "entries": [
+    {
+      "title": "Anthropic發布AI經濟報告：指出AI尚未對失業率造成影響",
+      "summary": "開發Claude的Anthropic發布了2026年12月版的「Anthropic Economic Index」經濟報告。報告中評估了AI對勞動者失業率、時薪以及學生職涯規劃的影響，指出目前AI尚未對失業率產生顯著影響。",
+      "url": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T16:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI economic index"
+      ],
+      "related": []
+    },
+    {
+      "title": "因應企業AI代理規模化需求，Nutanix明年策略瞄準CIO三大挑戰",
+      "summary": "企業在大規模部署AI代理時將面臨使用情境定義、基礎架構快速部署及資料主權三大挑戰。Nutanix針對這些需求，公布了相應的企業策略來協助CIO因應。",
+      "url": "https://www.ithome.com.tw/news/181388",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T14:58:00+08:00",
+      "keywords": [
+        "Nutanix",
+        "AI agent",
+        "CIO"
+      ],
+      "related": []
+    },
+    {
+      "title": "Omdia預測：D램價格將自2028年起下跌，供給超越需求",
+      "summary": "市場研究機構Omdia預測，由於AI基礎設施投資增長趨緩且記憶體產量增加，通用D램價格將在2028年開始走跌。這與三星電子和SK海力士預期供給不足將長期持續的看法有所不同。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218518",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T15:47:34+09:00",
+      "keywords": [
+        "D램",
+        "Omdia",
+        "AI",
+        "記憶體"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟為Office檔案加入Copilot AI生成識別標記",
+      "summary": "為了符合歐盟AI法的透明度要求，微軟開始為Office檔案加入AI溯源標記。這能讓透過Microsoft 365 Copilot生成或修改的內容留下可供辨識的紀錄。",
+      "url": "https://www.ithome.com.tw/news/181386",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T14:39:00+08:00",
+      "keywords": [
+        "Microsoft",
+        "Copilot",
+        "Office",
+        "AI法"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI首款自研AI晶片「Jalapeño」投入AgentX基準測試，效能超越NVIDIA硬體",
+      "summary": "OpenAI的自訂推論晶片「Jalapeño」在代理型推論基準測試「AgentX」中登場。測試結果顯示，在執行Meta的「Muse Spark 1.3」時，其創下了超越NVIDIA硬體的每瓦效能表現。",
+      "url": "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T15:38:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Jalapeño",
+        "AgentX",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub推出Noodles協作工作空間，讓開發者與AI代理人共享開發脈絡",
+      "summary": "GitHub推出了名為Noodles的協作工作空間，供團隊記錄專案規畫與決策理由。開發者可以透過MCP將開發任務交給AI代理人，並追蹤程式碼的實作進度。",
+      "url": "https://www.ithome.com.tw/news/181370",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T14:33:00+08:00",
+      "keywords": [
+        "GitHub",
+        "Noodles",
+        "AI agent",
+        "MCP"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google發布音樂AI「Lyria 4」：先設計整首歌曲再進行部分修改",
+      "summary": "Google推出了能夠先規劃整體曲風結構再生成音樂的次世代AI模型「Lyria 4」。此模型允許用戶在不滿意時選擇性地修改特定區段的歌詞、樂器或編曲，並將陸續導入Flow Music與Gemini API等平台。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218517",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T15:32:41+09:00",
+      "keywords": [
+        "Lyria 4",
+        "Google",
+        "Gemini"
+      ],
+      "related": []
+    },
     {
       "title": "特斯拉「FSD」有望進軍歐盟 27 國，預計明年 1 月獲最終批准",
       "summary": "歐盟成員國投票贊成特斯拉在全歐盟範圍內引入先進駕駛輔助技術「監督型 FSD」。這為特斯拉在歐洲市場鋪平了道路，讓其能以 AI 驅動的駕駛軟體作為競爭優勢。",
@@ -1505,6 +1614,36 @@
       "related": []
     },
     {
+      "title": "從狀態到轉換：重新審視世界動作模型中的表徵對齊",
+      "summary": "這篇研究探討世界動作模型（WAMs）在機器人操作中的應用，指出像素級的未來預測會將動作引起的視覺變化與無關場景混淆。這使得控制在視覺分佈偏移下變得脆弱，需要更好的策略對齊方法來改善效能。",
+      "url": "https://huggingface.co/papers/2612.24271",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "World-Action Models",
+        "robot manipulation",
+        "representation alignment"
+      ],
+      "related": []
+    },
+    {
+      "title": "為人工智慧尋找科學機會",
+      "summary": "人工智慧主要透過解決預定義任務來推進科學，但識別AI能在何處進一步推進科學知識仍具挑戰性。研究團隊開發了AI Science Navigator，以協助在科學文獻中識別研究機會。",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "artificial intelligence",
+        "AI Science Navigator",
+        "scientific literature"
+      ],
+      "related": []
+    },
+    {
       "title": "串聯點滴：將影片集合轉化為圖文並茂的學習報告",
       "summary": "影片理解系統能回答關於個別影片的問題並跨集合檢索證據。從教育集合中學習需要連貫且圖文並茂的資源來連結分散的知識。",
       "url": "https://huggingface.co/papers/2612.21700",
@@ -1515,6 +1654,21 @@
       "keywords": [
         "Video Understanding",
         "Learning Report"
+      ],
+      "related": []
+    },
+    {
+      "title": "CutTex：透過可學習的切割與高度實現銳利熱核心紋理",
+      "summary": "熱核心紋理（HKTex）直接在網格表面上表示外觀，避免了UV接縫和參數化失真。然而，其近似的橢圓形足跡會導致顏色滲透到銳利邊緣，本研究旨在改善此問題。",
+      "url": "https://huggingface.co/papers/2612.07945",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "CutTex",
+        "Heat Kernel Textures",
+        "mesh appearance"
       ],
       "related": []
     },
@@ -11511,101 +11665,6 @@
         "幻覺減少"
       ],
       "related": []
-    },
-    {
-      "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
-      "summary": "鴻海在台灣數位健康論壇中揭露其醫療模型布局，目標將名醫的腦袋變成 AI。團隊並計畫在三年內完成系列取證工作。",
-      "url": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-13T07:00:43+00:00",
-      "keywords": [
-        "鴻海",
-        "AI",
-        "醫療模型",
-        "數位健康"
-      ],
-      "related": []
-    },
-    {
-      "title": "Midjourney 推出「V9」，圖像生成正式導入「推論模式」",
-      "summary": "Midjourney 推出搭載「推論模式」的最新圖像生成模型 V9，並將其設為預設模型。V9 能處理比前代長最多 4 倍的提示詞，大幅強化了處理複雜場景與精準實現使用者指令的能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218389",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T15:48:15+09:00",
-      "keywords": [
-        "Midjourney",
-        "V9",
-        "Thinking Mode",
-        "Image Generation"
-      ],
-      "related": []
-    },
-    {
-      "title": "現代汽車與起亞透過「Shucle」推出無人計程車，15 日於上網開跑",
-      "summary": "現代汽車與起亞將利用 AI 智慧移動平台「Shucle」，進軍無人自動駕駛計程車市場。這項 Level 4 自動駕駛計程車服務將於 15 日在首爾上岩洞正式向市民提供。",
-      "url": "https://zdnet.co.kr/view/?no=20261213154752",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T15:47:52+09:00",
-      "keywords": [
-        "Hyundai",
-        "Kia",
-        "Shucle",
-        "autonomous taxi"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓全民皆可使用的「大家的 AI」將於 15 日推出",
-      "summary": "南韓 ZDNet 報導指出，一項名為「大家的 AI」的全民人工智慧服務將於 15 日正式上線。該服務旨在讓全國民眾都能便捷地使用 AI 技術。",
-      "url": "https://zdnet.co.kr/view/?no=20261213154751",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T15:47:51+09:00",
-      "keywords": [
-        "AI",
-        "ZDNet",
-        "Korea"
-      ],
-      "related": []
-    },
-    {
-      "title": "Sakana AI 公布能用物理數據直接製作模擬器的 AI",
-      "summary": "Sakana AI 開源推出了名為「AutoSim」的 AI 系統，能利用物理數據自動構建模擬器。這項技術利用現有的編碼代理，自動化過去需要研究人員手動執行的物理模型設計與改善工作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218390",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T15:36:20+09:00",
-      "keywords": [
-        "Sakana AI",
-        "AutoSim",
-        "Open Source",
-        "Simulator"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN：No Slop UI - 針對 Claude Code 與 Codex 的免費 UI 設計技能",
-      "summary": "這是一個能讓 AI 代理讀取並重複使用的 UI 設計技能檔案，可減少重複的 UI 修改請求。它能以最小的變更改善介面，讓使用者更快找到所需資訊並凸顯重要內容。",
-      "url": "https://news.hada.io/topic?id=38895&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T15:32:29+09:00",
-      "keywords": [
-        "Claude Code",
-        "Codex",
-        "UI Design",
-        "Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11646,7 +11705,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 18,
       "error": null
     },
     "hn": {
@@ -11654,7 +11713,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 17,
+      "count": 20,
       "error": null
     },
     "nvidia_dev": {
@@ -11698,7 +11757,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
