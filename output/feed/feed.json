@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-17T06:00:46.917316+08:00",
+  "updated_at": "2026-12-17T06:30:41.245279+08:00",
   "entries": [
+    {
+      "title": "Google推出其首款專用前沿網路安全模型 Titanium",
+      "summary": "Google推出了首款專門針對網路安全的前沿模型 Titanium，具備強大的能力。該模型已被用於協助研究人員發現關鍵系統中的零日漏洞。",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-16T22:01:11+00:00",
+      "keywords": [
+        "Google",
+        "Titanium",
+        "cyber model"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼說12月16日「賈維斯」終於登場了？",
+      "summary": "隨著AI agent的成熟，電影《鋼鐵人》中的AI助理「JARVIS」所象徵的完整型代理功能正逐漸走入現實。這些AI能理解人類語言、分析視覺資訊並自動處理外部事務，實現了使用者長久以來的夢想。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218500",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "AI agent",
+        "JARVIS",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeNA「全押AI」之後的現況？職種藩籬消失，但仍存留的事物是什麼？",
+      "summary": "全面投入AI的DeNA在部分專案中由AI承擔95%的工作，促使營業、開發與設計的界線快速模糊。隨著自律型AI「Devin」的導入，企業正重新思考組織編組方式以及跨領域合作的運作模式。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "DeNA",
+        "Devin",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼三井不動産要在東京都內開設「半導體開發」設施？其背后的目標是什麼？",
+      "summary": "三井不動產與東北大學將在東京都內開設半導體開發設施，配備40多台半導體相關設備與無塵室。此舉旨在善用東京的地利優勢，推動半導體領域的產學合作與創新發展。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T07:00:00+09:00",
+      "keywords": [
+        "三井不動産",
+        "東北大学",
+        "半導体"
+      ],
+      "related": []
+    },
     {
       "title": "Google 發表專注於網路防禦的「Gemini Titanium」，48小時內發現百餘個未知漏洞",
       "summary": "Google 推出了專門針對網路防禦的 AI 模型「Gemini Titanium」，支援漏洞尋找、修補程式生成與惡意軟體分析。在先前的測試中，它在 48 小時內發現了超過 100 個零日漏洞。為了防止遭到惡意濫用，該模型的提供對象將受到嚴格審查。",
@@ -13751,51 +13811,6 @@
         "compiler"
       ],
       "related": []
-    },
-    {
-      "title": "AVEVA發表產業用AI願景，強化進軍汽車與資料中心等四大領域",
-      "summary": "AVEVAが産業用AIビジョンを発表、自動車やデータセンター4分野への参入強化",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news027.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T07:30:00+09:00",
-      "keywords": [
-        "AVEVA",
-        "產業用AI",
-        "CONNECT"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-6.3 Astra 在影片創作與 3D 模型製作上表現驚人 (社群轉發)",
-      "summary": "社群網路轉發關於 OpenAI 新模型 GPT-6.3 Astra 在影片創作與 3D 模型製作領域展現強大能力的報導與討論。這突顯出該模型在推出後迅速引發了技術社群的關注。",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lhao6ikk2z",
-      "category": "新模型",
-      "score": 8,
-      "source": "bluesky",
-      "published_at": "2026-12-13T22:18:16.426000+00:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "video creation"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-6.3 Astra 在影片創作與 3D 模型製作上表現驚人",
-      "summary": "OpenAI 推出的全新 GPT-6.3 Astra 在上市短短 48 小時內，便展現出其在 2D、3D 動畫與模型製作上的強大天賦。這顯示出新一代模型在多媒體生成領域的重大突破。",
-      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-13T22:16:51+00:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "3D modeling"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13828,7 +13843,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
@@ -13840,7 +13855,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
