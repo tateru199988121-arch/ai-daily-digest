@@ -1,6 +1,182 @@
 {
-  "updated_at": "2026-12-16T16:30:48.482889+08:00",
+  "updated_at": "2026-12-16T18:10:30.932109+08:00",
   "entries": [
+    {
+      "title": "開源自動駕駛系統 openpilot 歷經 10 年觀察 200 萬次駕駛後正式升級 1.0 版",
+      "summary": "由 comma.ai 開發的開源自動駕駛系統 openpilot，自首個 alpha 版本釋出以來歷經 10 年發展，累積觀察並學習 200 萬次駕駛行為後，終於正式公開 1.0 版本。這象徵其開源自動駕駛技術達到新的穩定與成熟里程碑。",
+      "url": "https://gigazine.net/news/20261216-openpilot-1-0/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T19:00:00+09:00",
+      "keywords": [
+        "comma.ai",
+        "openpilot",
+        "Autonomous Driving",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "數發部公布我國智慧政府五年計畫，擴大 AI 應用至申辦引導與主動服務",
+      "summary": "數位發展部將與 16 個部會共同推動 2026 至 2030 年的智慧政府計畫，將 AI 應用從資訊查詢延伸至申辦引導及主動提供個人化服務。不過，所有涉及民眾權益的最終決定仍將嚴格保留人工覆核。",
+      "url": "https://www.ithome.com.tw/news/181400",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T17:55:00+08:00",
+      "keywords": [
+        "數發部",
+        "智慧政府",
+        "AI Application",
+        "Government"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 建議為維持人類主體決策，應接受人工智慧發展速度放緩",
+      "summary": "繼山姆·奧特曼提出人類需決定高性能 AI 極限的言論後，OpenAI 對齊負責人凱·陳發表文章，探討超智慧時代中如何維持人類的理解能力。文中並提議為了讓人類在 AI 時代保有主體決策權，即使人工智慧的技術進步速度放緩也應該被接受。",
+      "url": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T18:45:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Superintelligence",
+        "Alignment",
+        "Human Agency"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 提議由政府與議會設立全新聯邦機構以加強 AI 規制",
+      "summary": "OpenAI 執行長山姆·奧特曼與董事會主席格雷格·布羅克曼正向政府與國會遊說，呼籲設立全新的聯邦監管機構，藉此對人工智慧進行適當限制，確保 AI 保持在人類的控制範圍之內。",
+      "url": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T18:30:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Sam Altman",
+        "AI Regulation",
+        "Government"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 推出多模態決策模型 Gemini Decision 2，強化任務分流與工具選擇",
+      "summary": "Google 發表新一代決策模型 Gemini Decision 2，可針對同一份多模態資料一次處理最多 1,000 道問題。這項更新顯著提升了 AI 代理人挑選合適工具及分流各項複雜任務的能力。",
+      "url": "https://www.ithome.com.tw/news/181393",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T17:20:00+08:00",
+      "keywords": [
+        "Google",
+        "Gemini Decision 2",
+        "Multimodal",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 代理「Dots」新增代表用戶與外部人員收發電子郵件功能",
+      "summary": "OpenAI 為個人 AI 代理「Dots」新增代客發信與回信功能，讓 AI 能代表使用者向外部廠商要求報價比較、或與活動參與者協調日程。這項功能反映了用戶需求，進一步拓展了 AI 代理在實際商務與日常溝通中的應用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T18:02:12+09:00",
+      "keywords": [
+        "OpenAI",
+        "Dots",
+        "AI Agent",
+        "Email"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google Mac 版 Gemini 電腦操控功能向包含韓國在內的用戶免費開放",
+      "summary": "Google 宣布將先前僅限付費訂閱者的 Gemini「Computer Use（電腦操控）」功能，開放給包括韓國、美國、日本、印度等地的滿 18 歲個人免費 Google 帳號使用。這讓使用者在處理其他事情時，AI 能夠直接代為操作檔案與程式。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T17:50:39+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Computer Use",
+        "Free"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 推出個人 AI 代理「Muse」Windows 應用程式，支援直接操控電腦",
+      "summary": "Meta 繼九月推出 Mac 版後，正式發布個人 AI 代理「Muse」的 Windows 應用程式，支援 x64 與 Arm64 架構 PC。隨著 OpenAI 與 Google 紛紛強化電腦操控功能，個人 AI 代理市場的競爭正日趨白熱化。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T17:44:06+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI Agent",
+        "Windows"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ditonic 的 AI 時空大數據高速運算技術獲選國家新技術（NET）",
+      "summary": "Ditonic 自主開發的「時空大數據高速運算時空搜尋、軌跡壓縮與衝突判定技術」獲得南韓產業通商資源部國家技術標準院的新技術（NET）指定。這項技術能減少不必要運算、快速處理大規模時空資料，是用於都市、物流與製造現場的 AI 基礎設施技術。",
+      "url": "https://zdnet.co.kr/view/?no=20261216173932",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T17:39:32+09:00",
+      "keywords": [
+        "Ditonic",
+        "Spatial-Temporal",
+        "Big Data",
+        "NET"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 攻擊工具利用技術債迅速找出組織安全漏洞",
+      "summary": "美國企業與政府機關頻傳資料外洩與服務中斷，主因是 AI 驅動的自律攻擊工具不再尋找新零日漏洞，而是快速鎖定組織長期放置不管的設定錯誤或已知弱點。這類工具透過串聯多個 AI 代理，能輕易突破防線並取得管理者權限。",
+      "url": "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T17:39:31+09:00",
+      "keywords": [
+        "AI Security",
+        "ARTEX",
+        "Vulnerability",
+        "Cyberattack"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA 推出可在 0.018 秒內做出決策的 AI 代理專用開源模型",
+      "summary": "NVIDIA 發布了 80 億參數的決策特化模型「Nemotron 3.5 Decision」，能在約 0.018 秒內處理 AI 代理的重複性決策。這有助於將簡單判斷從大型語言模型轉移至專用小模型，藉此加快代理作業速度並降低營運成本。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T17:34:40+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Nemotron 3.5 Decision",
+        "AI Agent",
+        "Open Model"
+      ],
+      "related": []
+    },
     {
       "title": "瑞士 ERP 大廠及州政府 IT 服務商接連遭 AI 輔助網攻",
       "summary": "瑞士大型 ERP 軟體商 Abacus 與州政府 IT 服務商 Bedag 近期接連遭遇 AI 輔助的網路攻擊。事件造成部分資料外洩與政府行政系統被迫暫時下線，導致資訊服務中斷。",
@@ -28,6 +204,52 @@
         "OpenAI",
         "GPT-6 Cyber",
         "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國國家 AI 戰略委員會副委員長夏政우強調「大家的 AI」為國民與產業的全國性挑戰",
+      "summary": "國家 AI 戰略委員會副委員長夏政우透過社群發文指出，「大家的 AI」不只是單純的 AI 服務，更是保障國民 AI 接近權、建立國內 AI 產業良性循環的國家級挑戰。其目的在於營造國民能安心使用的具代理能力的 AI（Agentic AI）環境。",
+      "url": "https://zdnet.co.kr/view/?no=20261216170624",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T17:13:46+09:00",
+      "keywords": [
+        "Agentic AI",
+        "Korea AI",
+        "Government"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓電 KDN 與地區暖氣公社攜手合作擴大再生能源與 AI 發電量預測",
+      "summary": "韓國能源 ICT 公共企業韓電 KDN 與韓國地區暖氣公社簽署再生能源合作備忘錄，雙方將共同開發太陽能等再生能源專案。並計畫導入人工智慧（AI）技術，建立數位化發電設備管理與發電量預測體系。",
+      "url": "https://zdnet.co.kr/view/?no=20261216171228",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T17:12:28+09:00",
+      "keywords": [
+        "KDN",
+        "Renewable Energy",
+        "AI",
+        "Smart Grid"
+      ],
+      "related": []
+    },
+    {
+      "title": "整合日常服務的 Naver AI 代理人「Bud」正式推出",
+      "summary": "Naver 推出的全新 AI 代理人「Bud」正式上線，讓經常使用 Naver 郵件、日曆與購物等服務的用戶，能在單一對話視窗中跨服務處理日常繁瑣工作。這展現了 Naver 生態系在 AI 代理人領域的整合競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261216154611",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T17:12:20+09:00",
+      "keywords": [
+        "Naver",
+        "Bud",
+        "AI Agent"
       ],
       "related": []
     },
@@ -77,6 +299,36 @@
       "related": []
     },
     {
+      "title": "WebareSoft 將於明年推出企業內部部署型 AI 閘道器",
+      "summary": "韓國軟體企業 WebareSoft 宣布將於明年推出可在企業與機構內部網路安裝運作的建置型 AI 閘道器「APINEX AI Gateway」。此產品旨在協助企業更安全、便利地管理多個大型語言模型。",
+      "url": "https://zdnet.co.kr/view/?no=20261216114611",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T17:03:16+09:00",
+      "keywords": [
+        "WebareSoft",
+        "AI Gateway",
+        "APINEX"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026 韓國 AI 算命服務趨勢報告：20 歲重戀愛、30 歲重命運、40 歲重財物",
+      "summary": "Cybernetics 公布旗下 AI 算命服務「Tight Saju」的使用數據洞察報告。分析顯示主力用戶為 2030 世代，且依年齡層對戀愛、命運、財物等主題展現出不同的季節性關注差異。",
+      "url": "https://zdnet.co.kr/view/?no=20261216170308",
+      "category": "應用",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T17:03:08+09:00",
+      "keywords": [
+        "AI Saju",
+        "Tight Saju",
+        "Trend Report"
+      ],
+      "related": []
+    },
+    {
       "title": "Google「Flow Agent」自動化 60 秒影片企劃至最終剪輯",
       "summary": "Google 在 AI 影片製作工具 Flow 中導入多場景 60 秒影片自動製作的代理功能。使用者可透過單一對話窗，以自然語言完成從故事線規劃、場景生成到音效與最終編輯。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218526",
@@ -88,6 +340,22 @@
         "Google",
         "Flow",
         "AI video"
+      ],
+      "related": []
+    },
+    {
+      "title": "Oracle 修補長達 24 年的資料庫重大漏洞 Oracle24Shell",
+      "summary": "資安公司揭露 Oracle 資料庫存在影響自 24 年前至今所有版本的遠端程式碼執行漏洞 Oracle24Shell（CVE-2026-127507）。攻擊者可藉由傳送特製請求，在資料庫主機以作業系統帳號執行命令，Oracle 已針對此重大漏洞進行修補。",
+      "url": "https://www.ithome.com.tw/news/181391",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T15:51:00+08:00",
+      "keywords": [
+        "Oracle",
+        "CVE-2026-127507",
+        "Oracle24Shell",
+        "Vulnerability"
       ],
       "related": []
     },
@@ -1989,6 +2257,52 @@
       "related": []
     },
     {
+      "title": "Fish Audio 發布語音代理自動輪轉檢測技術報告",
+      "summary": "Fish Audio 推出開源多語言串流自動輪轉檢測技術（ATD），旨在透過語意、語調與對話上下文，讓語音代理自然地決定何時發言、等待與交出話語權。這項技術有助於改善語音代理人機互動的自然流暢度。",
+      "url": "https://huggingface.co/papers/2612.21921",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Fish Audio",
+        "voice agent",
+        "ATD",
+        "speech recognition"
+      ],
+      "related": []
+    },
+    {
+      "title": "無需額外引擎支援：將任意 PyTorch 模型轉為高速 LLM 推理",
+      "summary": "研究提出新方法將任意 PyTorch 模型轉為高效的大型語言模型推理，擺脫對特定模型推理引擎的依賴。這解決了現有引擎難以跟上快速演進模型架構的問題，提升部署效率。",
+      "url": "https://huggingface.co/papers/2612.18018",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "PyTorch",
+        "LLM",
+        "Inference"
+      ],
+      "related": []
+    },
+    {
+      "title": "AGX Cave：適用於自動化重機械與移動機器人的物理基礎學習框架",
+      "summary": "為了解決複雜物理環境中機器人學習需要模擬耦合動力學、接觸與材料變形的問題，推出了 AGX Cave 框架。這有助於降低將物理模型整合至機器人學習環境的專業門檻。",
+      "url": "https://huggingface.co/papers/2612.15111",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Robot Learning",
+        "AGX Cave",
+        "Simulation"
+      ],
+      "related": []
+    },
+    {
       "title": "串聯點滴：將影片集合轉化為圖文並茂的學習報告",
       "summary": "影片理解系統能回答關於個別影片的問題並跨集合檢索證據。從教育集合中學習需要連貫且圖文並茂的資源來連結分散的知識。",
       "url": "https://huggingface.co/papers/2612.21700",
@@ -2014,6 +2328,51 @@
         "CutTex",
         "Heat Kernel Textures",
         "mesh appearance"
+      ],
+      "related": []
+    },
+    {
+      "title": "基礎模型中的視覺推理：統一決策理論框架與研究路線圖",
+      "summary": "研究探討基礎模型在面對視覺推理任務時，如何在圖像高解析度檢查與花費更多時間推理之間做權衡。這有助於理解模型如何保留並使用視覺證據來解決圖表誤讀等問題。",
+      "url": "https://huggingface.co/papers/2612.20089",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Visual Reasoning",
+        "Foundation Models",
+        "active perception"
+      ],
+      "related": []
+    },
+    {
+      "title": "EgoShift：自我中心空間更新中動作唯一捷徑的邊界限制",
+      "summary": "針對機器人與擴增實境系統在相機移動時追蹤物件的需求，探討視覺語言模型在相機轉向後容易將正確命名的物件置於錯誤方向的問題。這項研究旨在建立基準與防範猜測，提升模型對空間更新的準確度。",
+      "url": "https://huggingface.co/papers/2612.20218",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Vision-Language Models",
+        "EgoShift",
+        "Spatial Updating"
+      ],
+      "related": []
+    },
+    {
+      "title": "地球觀測基礎模型語意分割策略的反思",
+      "summary": "探討在地球觀測的密集預測任務（如分割）中，常透過附加大型分級解碼器來進行下游適應的方法。這項研究重新思考並檢視了基礎模型作為預訓練骨幹網路的策略。",
+      "url": "https://huggingface.co/papers/2612.24482",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Foundation Models",
+        "Earth Observation",
+        "Semantic Segmentation"
       ],
       "related": []
     },
@@ -11855,114 +12214,6 @@
         "SW工程"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 據傳營收成長顯著放緩",
-      "summary": "OpenAI 在 11 月時，從消費者訂閱到企業銷售等幾乎所有業務部門的第四季營收目標皆未達標。其中最新推出的 GPT-6.2 Astra 迴響冷淡，導致其積極的成長計畫受挫，企業用產品營收更是比內部目標低了 42%。",
-      "url": "https://news.hada.io/topic?id=38902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T18:32:53+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.2 Astra",
-        "營收"
-      ],
-      "related": []
-    },
-    {
-      "title": "「12小時內製作3D遊戲」：GPT-6.3 Astra 獲得廣泛好評",
-      "summary": "OpenAI 最新推出的 GPT-6.3 Astra 在短時間內獲得開發者熱烈反響，展現出製作 3D 遊戲、設計電子電路及分析影音等強大能力。這標誌著 AI 能自主處理的複雜任務範圍正在大幅擴展。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218392",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T18:20:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "AI game development"
-      ],
-      "related": []
-    },
-    {
-      "title": "紐森卸任前強化 AI 規制：推動 RSI 限制與強制申報 AI 解雇",
-      "summary": "美國加州州長紐森簽署新的 AI 行政命令，內容包含限制 AI 的遞歸自我改進（RSI）、授權緊急停用危險模型，並將自明年起強制申報由 AI 引起的群體解雇。此舉展現出加州持續加速推進嚴格 AI 監管的決心。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218395",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T18:15:00+09:00",
-      "keywords": [
-        "Gavin Newsom",
-        "AI regulation",
-        "RSI"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發布 GPT-6.3 Astra，緊追 Anthropic 搶攻自主 AI 市場",
-      "summary": "OpenAI 發布了旗艦模型 GPT-6.3 Astra 新版本，標榜能自主運作超過一天。此舉旨在緊追競爭對手 Anthropic 並搶攻自主 AI 市場。",
-      "url": "https://technews.tw/2026/12/13/openai-gpt-6-3-astra-model/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-13T09:13:41+00:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "Anthropic",
-        "自主 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "SKT 超個人化 AI 推薦技術連續獲 NeurIPS 與 CIKM 採納",
-      "summary": "SK電訊以克服顧客利用紀錄不足等痛點的 AI 推薦技術，分別在 NeurIPS 2026 與 CIKM 2026 獲得論文採納。這證明其在超個人化 AI 推薦領域的研究獲得國際學會肯定。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218393",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T18:05:00+09:00",
-      "keywords": [
-        "SKT",
-        "NeurIPS",
-        "CIKM",
-        "CURE"
-      ],
-      "related": []
-    },
-    {
-      "title": "軟銀賣掉曾獲黃仁勳推薦的資料中心企業",
-      "summary": "軟銀因故將剛透過黃仁勳推薦收購的資料中心新創 SkyVault 又賣回給原所有人。這顯示輝達 AI 晶片相關風波已開始對全球 AI 基礎設施投資造成影響。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T18:03:37+09:00",
-      "keywords": [
-        "SoftBank",
-        "NVIDIA",
-        "SkyVault"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
-      "summary": "這是一個在 GitHub 上獲得高達 39.6 萬顆星標、使用 TypeScript 開發的 AI 專案。它主打能夠在任何作業系統與平台上真正執行任務的 AI 代理工具。這項專案備受開發者關注，展現了跨平台 AI 執行的強大潛力。",
-      "url": "https://github.com/openclaw/openclaw",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-13T09:00:48+00:00",
-      "keywords": [
-        "GitHub",
-        "TypeScript",
-        "AI agent",
-        "openclaw"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11971,7 +12222,7 @@
       "error": null
     },
     "deepmind": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "google_ai": {
@@ -12003,7 +12254,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "hn": {
@@ -12011,7 +12262,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 23,
+      "count": 29,
       "error": null
     },
     "nvidia_dev": {
@@ -12047,7 +12298,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "arstechnica_ai": {
@@ -12055,7 +12306,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
