@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-17T05:30:54.479020+08:00",
+  "updated_at": "2026-12-17T06:00:46.917316+08:00",
   "entries": [
+    {
+      "title": "Google 發表專注於網路防禦的「Gemini Titanium」，48小時內發現百餘個未知漏洞",
+      "summary": "Google 推出了專門針對網路防禦的 AI 模型「Gemini Titanium」，支援漏洞尋找、修補程式生成與惡意軟體分析。在先前的測試中，它在 48 小時內發現了超過 100 個零日漏洞。為了防止遭到惡意濫用，該模型的提供對象將受到嚴格審查。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T06:44:56+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Titanium",
+        "零日漏洞",
+        "網路防禦"
+      ],
+      "related": []
+    },
     {
       "title": "可在 NVIDIA GeForce 與 AMD Radeon 之間直接共享 VRAM 的「VRAMShare」",
       "summary": "VRAMShare 是一款允許在 NVIDIA 與 AMD GPU 之間直接共享 VRAM 的軟體，能在不支援 CUDA P2P 的環境下強化不同硬卡的協同運作。它與 llama.cpp、PyTorch 和 vLLM 等主要 AI 框架相容，提供比系統 RAM 更快速的資料傳輸。",
@@ -14,6 +30,38 @@
         "GPU",
         "Nvidia",
         "AMD"
+      ],
+      "related": []
+    },
+    {
+      "title": "刪除權重微調 LLM：透過抹除部分權重來優化模型",
+      "summary": "刪除調整（Deletion Tuning）是一種僅將 LLM 部分閘門權重歸零就能微調模型的新技術。實驗顯示，僅刪除不到 0.05% 的權重即可比傳統微調更好地保留基礎模型能力。這為開發者提供了一種更輕量且高效的模型微調新方法。",
+      "url": "https://news.hada.io/topic?id=39137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T05:54:03+09:00",
+      "keywords": [
+        "Deletion Tuning",
+        "LLM",
+        "微調",
+        "LFM3-1.7B"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用兩張 RTX 4090 顯示卡加熱淋浴用水並運行 AI 的 799 美元月租溫水器",
+      "summary": "Superheat 公布了一款利用 GPU 廢熱來加熱家庭用水的 I2C 溫水器試驗產品。透過兩張 RTX 4090 產生的熱能，水箱溫度可達 60°C，使用者還能同時執行本地 AI 模型或參與 GPU 租賃。這項創新結合了硬體運算與日常能源利用，開闢了全新的永續 AI 應用方向。",
+      "url": "https://news.hada.io/topic?id=39136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T05:51:03+09:00",
+      "keywords": [
+        "RTX 4090",
+        "GPU 廢熱",
+        "Superheat",
+        "溫水器"
       ],
       "related": []
     },
@@ -44,6 +92,22 @@
         "Google",
         "Cybersecurity",
         "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "新型 DeepSeek Flash 在編碼基準測試中與頂級模型並列，成本效益更佳",
+      "summary": "DeepSeek V4.1 Flash 1214 在 Go 後端程式碼測試中與 Claude Sonnet 5.5 及 GPT-6 Astra 並列第四。其每個任務成本僅 0.13 美元，是前十名模型中最便宜且性價比極高的選擇。這展現了新型 AI 模型在維持高效能的同時大幅降低運營成本的潛力。",
+      "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T05:48:03+09:00",
+      "keywords": [
+        "DeepSeek V4.1 Flash",
+        "Claude Sonnet 5.5",
+        "GPT-6 Astra",
+        "編碼基準"
       ],
       "related": []
     },
@@ -13732,81 +13796,6 @@
         "3D modeling"
       ],
       "related": []
-    },
-    {
-      "title": "12月第2週 AI 新聞總結：Gemini agent 展開法人部署等實務更新",
-      "summary": "Google Cloud 的「Gemini agent」開始展開法人部署，能跨多個工具代行業務，同時也推出了支援團隊協作的 Cursor 雲端代理。這些實務導向的更新為 IT 與企業管理人員提供了重要的參考。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/14/2000003958/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T07:00:00+09:00",
-      "keywords": [
-        "Gemini agent",
-        "Cursor",
-        "Google Cloud"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本經產省探討決定未來 5 到 10 年日本 AI 競爭力的關鍵",
-      "summary": "日本經濟產業省的官員探討了在 AI 時代中，如何提升並拉開未來 5 到 10 年國家競爭力的關鍵因素。這反映出日本政府正積極布局 AI 政策以應對全球科技競爭。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/14/news017.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T07:00:00+09:00",
-      "keywords": [
-        "日本經產省",
-        "AI",
-        "競爭力"
-      ],
-      "related": []
-    },
-    {
-      "title": "蘋果明年可能推出智慧眼鏡與多款 iPhone",
-      "summary": "蘋果將為 iPhone 推出 20 週年紀念，並計畫發表一系列新產品。這項動態象徵蘋果將進一步擴展硬體生態系，備受市場關注。",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-13T21:51:05+00:00",
-      "keywords": [
-        "Apple",
-        "iPhone",
-        "smart glasses"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理從 303 個螢幕型號的韌體中提取金鑰，解開 HDMI 的 HDCP 2.x 加密",
-      "summary": "研究員利用 AI 代理分析大量公開的螢幕韌體，成功提取出 HDCP 2.x 的個人金鑰與共用密鑰。這展示了 AI 代理在自動化資安分析與漏洞挖掘上的強大能力。",
-      "url": "https://news.hada.io/topic?id=38931&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T06:43:16+09:00",
-      "keywords": [
-        "AI agent",
-        "HDCP 2.x",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 每 15 天產生的文字量相當於整個公開網際網路的總量",
-      "summary": "預估 2026 年全年 LLM 生成的輸出 Token 將達到約 1 經 4,650 兆個，超越人類至今累積的數位文字總量。這顯示出 AI 生成內容的規模正以極快的速度增長，對數位生態產生重大影響。",
-      "url": "https://news.hada.io/topic?id=38930&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T06:40:16+09:00",
-      "keywords": [
-        "LLM",
-        "Token",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13839,11 +13828,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "ithome_ai": {
@@ -13851,7 +13840,7 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
