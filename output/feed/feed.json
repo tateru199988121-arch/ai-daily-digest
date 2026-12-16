@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T06:30:41.245279+08:00",
+  "updated_at": "2026-12-17T07:01:43.917537+08:00",
   "entries": [
+    {
+      "title": "大企業面臨「AI疲勞」困境：生成AI雖節省時間，卻有約四成使用者感到負擔增加",
+      "summary": "根據一項關於「AI疲勞」的調查顯示，雖然約有七成大手企業員工感受到生成AI縮短了工作時間，但也有約四成人員表示工作負擔反而增加。這反映出企業在導入生成AI時，伴隨著繁瑣與泥濘的實際運作挑戰。記取此現象，顯示技術效率與實際工作負擔之間仍存在落差。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news024.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T07:45:00+09:00",
+      "keywords": [
+        "AI疲勞",
+        "生成AI",
+        "企業"
+      ],
+      "related": []
+    },
     {
       "title": "Google推出其首款專用前沿網路安全模型 Titanium",
       "summary": "Google推出了首款專門針對網路安全的前沿模型 Titanium，具備強大的能力。該模型已被用於協助研究人員發現關鍵系統中的零日漏洞。",
@@ -13766,51 +13781,6 @@
         "IP"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic透過AI訪問49萬名Claude用戶，最多訴求為「更安全的AI」",
-      "summary": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
-      "url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T07:52:31+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI調查"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN: CodeVibe 2.0 - 多個 AI 程式碼代理協同開發與審查工具",
-      "summary": "CodeVibe 2.0 是一個允許多個 AI 程式碼代理共同開發並相互審查程式碼的工具。開發者分享了在 AI 達到使用量限制時，讓不同代理自動接手工作的實測經驗。",
-      "url": "https://news.hada.io/topic?id=38936&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T07:47:46+09:00",
-      "keywords": [
-        "CodeVibe 2.0",
-        "AI coding agent",
-        "Claude Code"
-      ],
-      "related": []
-    },
-    {
-      "title": "Rust 需要去中心化以改善決策效率",
-      "summary": "文章指出 Rust 語言面臨決策過度集中與提案審理緩慢的問題，建議透過工具鏈分叉來鼓勵新功能實驗。隨著 LLM 降低了重新實現編譯器的成本，開發者對建構速度的不滿也日益浮現。",
-      "url": "https://news.hada.io/topic?id=38935&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T07:42:14+09:00",
-      "keywords": [
-        "Rust",
-        "LLM",
-        "compiler"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13887,8 +13857,8 @@
       "error": null
     },
     "simon_willison": {
-      "count": 3,
-      "error": null
+      "count": 0,
+      "error": "ReadTimeout: The read operation timed out"
     },
     "mit_tr_ai": {
       "count": 3,
@@ -13903,7 +13873,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 34,
+      "count": 32,
       "error": null
     },
     "inside_tw": {
