@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-16T19:30:54.813506+08:00",
+  "updated_at": "2026-12-16T19:56:49.434363+08:00",
   "entries": [
+    {
+      "title": "Meta 的大型資料中心推進計畫開局不順",
+      "summary": "內部文件顯示 Meta 將無法達成 2026 年的運算能力目標之一，且大量前 Amazon 高階主管的加入也讓部分員工感到不安。這反映出 Meta 在擴展 AI 資料中心基礎設施時面臨內部整合與執行挑戰。",
+      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-16T11:45:00+00:00",
+      "keywords": [
+        "Meta",
+        "資料中心",
+        "運算能力",
+        "基礎設施"
+      ],
+      "related": []
+    },
+    {
+      "title": "在「停止培訓放射科醫師」十年後，AI 在完整 CT 報告的準確率仍不足",
+      "summary": "在喊出停止培訓放射科醫師口號的十年後，AI 在處理完整的 CT 斷層掃描報告時，失敗率依然高達 81% 至 93%。這顯示醫療 AI 在應對複雜且全面的真實醫療報告時，仍有極大的技術瓶頸。",
+      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T11:02:32+00:00",
+      "keywords": [
+        "AI 醫療",
+        "放射科",
+        "CT 報告",
+        "研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "Vieworks Technology 將於 CES 2027 公開認知 AI 開發管線「AI Foundry」",
+      "summary": "Vieworks Technology 將在 CES 2027 展出「AI Foundry」，串聯從現場資料收集到認知 AI 模型開發與部署的全過程。這項整合工具能自動化車輛與機器人開發商所需的資料獲取與模型學習流程。",
+      "url": "https://zdnet.co.kr/view/?no=20261216174350",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T20:00:03+09:00",
+      "keywords": [
+        "Vieworks",
+        "CES 2027",
+        "AI Foundry",
+        "自駕車"
+      ],
+      "related": []
+    },
     {
       "title": "讓 AI Agent 入學線上大學，用戶在未學習的情況下成功取得副學士學位",
       "summary": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
@@ -46,6 +94,22 @@
       "related": []
     },
     {
+      "title": "Vooy 提出社交代理人時代：讓個人 AI 互相幫忙約定",
+      "summary": "Vooy 推出全新社交平台，讓使用者、AI 甚至 AI 代理人之間能夠互相溝通與協作。該服務旨在透過理解個人日常與人際關係的 AI 代理人，引領人們溝通與關係建立方式的變革。",
+      "url": "https://zdnet.co.kr/view/?no=20261216194125",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T19:41:40+09:00",
+      "keywords": [
+        "Vooy",
+        "AI agent",
+        "社交平台",
+        "協作"
+      ],
+      "related": []
+    },
+    {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "這個名為 openclaw/openclaw 的 TypeScript 專案在 GitHub 上獲得高度關注，累積超過 39 萬顆星。它標榜為能在任何作業系統與平臺上真正執行任務的 AI 工具。",
       "url": "https://github.com/openclaw/openclaw",
@@ -72,6 +136,22 @@
         "AI代理人",
         "歐盟",
         "身分驗證"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國總理警告：AI 駭客攻擊可能導致銀行無法提款",
+      "summary": "英國總理在 G20 峰會中警告，AI 應用的網路攻擊可能導致民眾無法從銀行提款，使金融系統陷入癱瘓。該國上個月的 AI 攻擊通報量已超過前半年總和，突顯金融資安面臨嚴重威脅。",
+      "url": "https://zdnet.co.kr/view/?no=20261216191653",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T19:16:53+09:00",
+      "keywords": [
+        "AI 攻擊",
+        "資安",
+        "金融系統",
+        "G20"
       ],
       "related": []
     },
@@ -104,6 +184,22 @@
         "智慧政府",
         "AI Application",
         "Government"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tatum 與韓진資訊通信舉辦合作夥伴 CNAPP 實作教育",
+      "summary": "雲端與 AI 安全企業 Tatum Security 與總經銷商韓진資訊通信共同舉辦實作教育，針對雲端原生應用程式保護平台（CNAPP）展開訓練。合作夥伴技術人員親自實作產品安裝、營運與首次技術支援等流程。",
+      "url": "https://zdnet.co.kr/view/?no=20261216183950",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T18:46:10+09:00",
+      "keywords": [
+        "Tatum",
+        "CNAPP",
+        "雲端安全",
+        "AI 安全"
       ],
       "related": []
     },
@@ -152,6 +248,22 @@
         "Gemini Decision 2",
         "Multimodal",
         "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Crinity 獲 KOSA 2026 年會員獎同盟成長部門協會長獎",
+      "summary": "AI-SaaS 郵件協作與郵件安全專門企業 Crinity 在韓國人工智慧軟體產業協會主辦的活動中，獲得「2026 今年會員獎」同盟成長部門協會長獎。此獎項肯定了企業在推動產業發展與相互合作上的重要貢獻。",
+      "url": "https://zdnet.co.kr/view/?no=20261216181122",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T18:11:22+09:00",
+      "keywords": [
+        "Crinity",
+        "KOSA",
+        "AI-SaaS",
+        "資安"
       ],
       "related": []
     },
@@ -12226,22 +12338,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "具備舊世代作業系統風格 GUI 卻支援 AI agent 的 Linux 桌面環境「Olo Desktop」",
-      "summary": "Olo Desktop 是一款作為 1990 年代 BeOS 精神後繼系統開發的 Linux 桌面環境。它在維持舊世代外觀的同時，具備了以 Rust 寫成以及預設支援 AI agent 操作的先進特色。",
-      "url": "https://gigazine.net/news/20261213-olo-desktop/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-13T20:50:00+09:00",
-      "keywords": [
-        "Olo Desktop",
-        "Linux",
-        "AI agent",
-        "Rust"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12278,15 +12374,15 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "ithome_ai": {
-      "count": 21,
+      "count": 19,
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -12326,7 +12422,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
