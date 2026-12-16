@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-16T08:31:12.379313+08:00",
+  "updated_at": "2026-12-16T09:01:13.236746+08:00",
   "entries": [
+    {
+      "title": "Google 發表判斷特化型 AI「Gemini Decision 2」",
+      "summary": "Google 推出支援文字、圖片與影片的判斷特化型 AI 模型 Gemini Decision 2。在維持價格不變的情況下，精確度提升且處理時間縮短約 40%。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T09:53:02+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Decision 2",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 決定不推行完全的 RSI：「若無法跟上人類理解則中止」",
+      "summary": "OpenAI 宣布放棄推行無需人類介入的「完全遞歸自我改進（Full RSI）」。此舉旨在確保超智慧時代中，人類對 AI 的理解與驗證能力不被拋在後頭。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218495",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T09:40:16+09:00",
+      "keywords": [
+        "OpenAI",
+        "RSI",
+        "superintelligence"
+      ],
+      "related": []
+    },
     {
       "title": "[AI領袖書櫃] 即使被突破也不被掠奪的公司",
       "summary": "作者基於30年網路安全經驗，針對無法做到完美防禦的現實，提出企業應採取的經營層面安全策略。書中探討從具備安全走向實際運作的安全，涵蓋AI駭客時代企業的生存策略，並指出漏洞公開到出現攻擊代碼的時間已大幅縮短。",
@@ -13,6 +43,21 @@
         "網路安全",
         "AI",
         "企業生存策略"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 Fly Sprites 作為 Datasette Agent 的沙盒程式碼執行環境",
+      "summary": "Fly.io 發布了 Sprites 2.0，並展示如何將其用作 Datasette Agent 的沙盒執行環境。這提供了一個安全且隔離的程式碼執行方案。",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-15T23:54:07+00:00",
+      "keywords": [
+        "Fly.io",
+        "Datasette",
+        "sandbox"
       ],
       "related": []
     },
@@ -143,6 +188,36 @@
       "related": []
     },
     {
+      "title": "datasette-agent-sandbox-sprites 0.1a0 發布",
+      "summary": "推出 Datasette Agent 的全新插件，讓代理程式會話能夠結合更多功能。這有助於擴充 Datasette Agent 的應用場景。",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-15T22:58:14+00:00",
+      "keywords": [
+        "Datasette",
+        "plugin",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "datasette-agent-sandbox 0.1a0 發布",
+      "summary": "Simon Willison 發布了 datasette-agent-sandbox 0.1a0 的底層抽象層。這項工具為 Datasette Agent 提供基礎支援。",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-15T22:50:58+00:00",
+      "keywords": [
+        "Datasette",
+        "agent",
+        "sandbox"
+      ],
+      "related": []
+    },
+    {
       "title": "俄羅斯組織惡用AI假徵才誘騙至烏克蘭戰場，Anthropic、OpenAI與Meta聯手應對",
       "summary": "Anthropic指出有俄羅斯組織利用Claude等AI工具進行假徵才，透過社群廣告偽裝成非戰鬥職缺來招募外國人並安裝監控應用程式。OpenAI與Meta也隨即調查並停止相關活動，其中Meta刪除了約1,400個帳號。這起事件凸顯了大型AI模型遭惡意利用於網路作戰與欺詐招募的資安風險。",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
@@ -229,6 +304,21 @@
         "OpenAI",
         "AI政策",
         "風險管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI曾經很便宜，直到我們無法離開它",
+      "summary": "探討人工智慧在成本與工作依賴之間的轉變。這反映出AI技術普及後，對各產業與日常運作產生的深遠影響。",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-15T21:57:34+00:00",
+      "keywords": [
+        "AI",
+        "成本",
+        "產業"
       ],
       "related": []
     },
@@ -10157,84 +10247,6 @@
         "AI 安全性"
       ],
       "related": []
-    },
-    {
-      "title": "允許失敗才能帶來創新：政府推動、民間奔跑的 AI 生態系",
-      "summary": "針對政府推動的全民 AI 服務「모두의 AI」，雖然面臨效能不足的批評，但報導認為韓國不應一直當追趕者。透過承受初期的不完全並進行開創性投資，才能確保技術主權與未來競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261210171307",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T10:00:35+09:00",
-      "keywords": [
-        "AI",
-        "모두의 AI",
-        "韓國政府",
-        "產業創新"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：n8n-io/n8n",
-      "summary": "GitHub 熱門 AI 專案：n8n-io/n8n",
-      "url": "https://github.com/n8n-io/n8n",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-13T01:00:23+00:00",
-      "keywords": [
-        "n8n",
-        "TypeScript",
-        "workflow automation"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星電子將於 CES 公開國內最大容量廚房嵌合式冰箱",
-      "summary": "三星電子宣布將在美國拉斯維加斯舉行的 CES 2027 開幕前夕，公開實現韓國國內最大容量 702L 的 2027 年型 Bespoke AI 廚房嵌合式冰箱。該新製品在完美契合廚房家具的同時，利用 Space Max 技術大幅增加了內部容量。",
-      "url": "https://zdnet.co.kr/view/?no=20261213082911",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T10:00:03+09:00",
-      "keywords": [
-        "三星電子",
-        "CES",
-        "Bespoke AI",
-        "Space Max"
-      ],
-      "related": []
-    },
-    {
-      "title": "即使利用紀錄少也能精準推薦：SKT 將購買轉換率提升 50%",
-      "summary": "SK텔레콤將AI技術應用於社內行銷系統，根據用戶在其他服務中展現的喜好進行推薦。這項技術使推薦商品的點擊率與實際購買轉換率皆提高超過50%，相關研究論文也獲NeurIPS與CIKM採納。",
-      "url": "https://zdnet.co.kr/view/?no=20261213095737",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T09:57:37+09:00",
-      "keywords": [
-        "SKT",
-        "AI",
-        "NeurIPS",
-        "CIKM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 視「生物學研究為最優先」，相關職缺增加 6 倍",
-      "summary": "Anthropic 雖然在數學難題研究上接連取得成果，但其科學領域的最優先研究課題仍是生物學與醫學。隨著該公司持續強調治療癌症等難治之病的可能性，其生命科學領域的職缺在 9 個月內也暴增了 6 倍以上。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218382",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T09:35:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "生物學",
-        "醫學研究"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10267,7 +10279,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "theverge_ai": {
@@ -10311,7 +10323,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 3,
       "error": null
     },
     "mit_tr_ai": {
@@ -10367,7 +10379,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 5,
+      "count": 4,
       "error": null
     }
   }
