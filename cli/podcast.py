@@ -376,7 +376,7 @@ def _is_follow_up(title: str, prev: dict[str, Any] | None) -> bool:
 
 
 def _phrase_fits_lang(phrase: str, lang: str) -> bool:
-        """備援標題片語的語言檢查：避免中文原文標題漏進英/日/韓標題。
+    """備援標題片語的語言檢查：避免中文原文標題漏進英/日/韓標題。
     
     picked 的來源標題多為中文新聞標題；AI 標題缺失或被跨日避重擋下時，
     備援組標題必須先過語言檢查，不合格的片語直接丟棄，改用關鍵字或預設模板。
