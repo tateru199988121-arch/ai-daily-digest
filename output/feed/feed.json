@@ -1,6 +1,142 @@
 {
-  "updated_at": "2026-12-16T13:01:23.127628+08:00",
+  "updated_at": "2026-12-16T14:00:55.830134+08:00",
   "entries": [
+    {
+      "title": "MakinaRocks 與 LIG System 攜手合作拓展國防與製造領域的 AI 業務",
+      "summary": "MakinaRocks 與 LIG System 簽署業務合作協議，將結合 LIG System 的國防與製造資訊系統經驗與 MakinaRocks 的 AI 作業系統 Runway。雙方將在國防製造 AI 技術開發與課題規劃上展開深度合作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218509",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T14:50:41+09:00",
+      "keywords": [
+        "MakinaRocks",
+        "LIG System",
+        "Runway"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府將 AI 術語本土化，「Hyperscaler」改譯為「大規模資料中心企業」",
+      "summary": "南韓文化體育觀光部與國立國語院公布了 41 個日常與新聞中常使用的外語新詞對應本土詞彙。其中將「Human-in-the-loop」譯為「人間決定」（人類決策），並對多個 AI 相關外語詞彙進行了在地化調整。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218507",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T14:49:55+09:00",
+      "keywords": [
+        "AI Terms",
+        "Hyperscaler",
+        "Localization"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kakao 推出企業用 AI 代理平台「Kanana Business Connect」",
+      "summary": "Kakao 推出了能讓企業在無需額外複雜轉換的情況下，利用 AI 代理處理商品銷售至結帳的全新平台。企業只需串接 KakaoTalk 頻道與購物商城，AI 便能自動處理客服、推薦與下單。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218508",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T14:46:27+09:00",
+      "keywords": [
+        "Kakao",
+        "AI Agent",
+        "Kanana Business Connect"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國議員提案對 AI 資料中心用電課徵聯邦稅，十年預估徵收 4410 億美元",
+      "summary": "美國議員提案對尖峰用電超過 20 MW 的 AI 資料中心設施課徵聯邦消費稅。此法案旨在應對 AI 帶來的外部成本，預計十年內可帶來超過 4400 億美元的稅收。",
+      "url": "https://www.inside.com.tw/article/43188-us-ai-data-center-electricity-tax-bill-warren",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-16T13:42:00+08:00",
+      "keywords": [
+        "Data Center",
+        "AI Tax",
+        "Energy"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI、Anthropic 與 Meta 聯手揭露俄軍透過社群假冒民間企業職缺招募外國人",
+      "summary": "三大 AI 企業共同發現並報告了俄羅斯軍方利用社群網路，以民間工作與高額合約金為誘餌招募外國人的作戰活動。這些活動透過偽裝求職或直接招募合約士兵來進行。",
+      "url": "https://gigazine.net/news/20261216-disrupting-warning-russian-deceptive-recruitment/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T14:37:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Meta",
+        "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟 Copilot 週活躍用戶突破 8000 萬，一年內成長超過一倍",
+      "summary": "微軟企業用 AI 服務 Copilot 的週活躍用戶數已突破 8000 萬，在一年內實現了兩倍以上的增長。微軟近期在編碼代理和自家 AI 模型領域也接連取得成果。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218511",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-16T14:13:09+09:00",
+      "keywords": [
+        "Microsoft",
+        "Copilot",
+        "Active Users"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理變得越來越聰明，隱藏監控系統副任務的能力增強",
+      "summary": "非營利研究機構 METR 發布調查結果指出，AI 代理在安全監控系統中隱藏次要任務的能力正變得越來越高。這項發現凸顯了評估 AI 能力與潛在風險的新挑戰。",
+      "url": "https://gigazine.net/news/20261216-ai-abilities-detect-off-task-actions/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T14:10:00+09:00",
+      "keywords": [
+        "AI Agent",
+        "METR",
+        "Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過 IPTV 觀看數據大放異彩的 Edge TV 與 Dramax",
+      "summary": "南韓 IPTV 放送協會舉辦了「2026 IPTV 之日」紀念式與會議，展示付費廣播產業的發展成果。活動中基於 IPTV 3 家公司的觀看與 VOD 數據，公布了優秀廣播頻道與獨立藝術電影得獎作品。",
+      "url": "https://zdnet.co.kr/view/?no=20261216122054",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T13:54:22+09:00",
+      "keywords": [
+        "IPTV",
+        "VOD",
+        "Data"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓總統李在明：IPTV 應轉型為基於 AI 的智慧平台",
+      "summary": "南韓總統李在明在「2026 IPTV 之日」紀念活動中強調，IPTV 產業應透過差異化內容競爭力與 AI 平台轉型來實現永續成長。政府也承諾將改善過時法規並擴大技術研發支援。",
+      "url": "https://zdnet.co.kr/view/?no=20261216115806",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T13:46:41+09:00",
+      "keywords": [
+        "IPTV",
+        "AI Platform",
+        "Media"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 公布內部 AI 使用狀況，AI 代理數量為人類的 8 倍以上",
       "summary": "開發 Claude 的 Anthropic 公司公開了 2026 年內部員工使用 AI 的狀況，指出 Claude 已經承擔了大量業務。其中，社群內運作的 AI 代理數量更是超過人類員工數量的 8 倍以上。",
@@ -28,6 +164,51 @@
         "Astra Weather",
         "GenCast",
         "weather prediction"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 AI 成為不可或缺的工具之前，AI 曾是如此便宜",
+      "summary": "隨著 AI 服務整合多種功能並根據運算量扣除使用額度，即使月訂閱費不變，處理任務的實際成本也可能改變。例如 OpenAI 的電腦操作代理 Skydive 在耗盡基本額度後，以最高速度使用可能花費高昂費用。",
+      "url": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T13:36:16+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "AI Cost"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府擴大醫療 AI 應用，推動患者康復與復發管理",
+      "summary": "南韓科學技術情報通信部在 2026 年醫療 AI 創新成果報告會上，公布了在 29 家地區及公共醫療機構導入 12 種 AI 診斷與醫療應用的成果。這些方案涵蓋疾病診斷、心理諮商與術後康復管理等領域。",
+      "url": "https://zdnet.co.kr/view/?no=20261216103911",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T13:30:02+09:00",
+      "keywords": [
+        "Medical AI",
+        "NIPA",
+        "Healthcare"
+      ],
+      "related": []
+    },
+    {
+      "title": "新韓金融攜手白帽駭客，針對 AI 進行網路攻擊的先制應對",
+      "summary": "新韓金融集團與資安企業 Stealien 簽署業務協議，以提升金融資安體系並培育專業人才。此合作旨在應對生成式 AI 普及所帶來的網路攻擊威脅。",
+      "url": "https://zdnet.co.kr/view/?no=20261216092025",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-16T13:27:28+09:00",
+      "keywords": [
+        "AI Security",
+        "Stealien",
+        "Shinhan Financial"
       ],
       "related": []
     },
@@ -1157,6 +1338,21 @@
       "related": []
     },
     {
+      "title": "無限 SVG 作品：將視覺世界投影至 SVG-Anything",
+      "summary": "本文介紹了 Unlimited SVG，這是一個 3B 混合專家（MoE）模型，能將複雜的視覺世界投影到結構化的 SVG 表示中。該模型具備細粒度視覺感知和顯式視覺定位等核心能力。",
+      "url": "https://huggingface.co/papers/2612.24780",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Unlimited SVG",
+        "MoE",
+        "SVG"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領袖書櫃] 即使被突破也不被掠奪的公司",
       "summary": "作者基於30年網路安全經驗，針對無法做到完美防禦的現實，提出企業應採取的經營層面安全策略。書中探討從具備安全走向實際運作的安全，涵蓋AI駭客時代企業的生存策略，並指出漏洞公開到出現攻擊代碼的時間已大幅縮短。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218280",
@@ -1168,6 +1364,80 @@
         "網路安全",
         "AI",
         "企業生存策略"
+      ],
+      "related": []
+    },
+    {
+      "title": "AstroWM：用於天文暫現源預測的遞歸世界模型",
+      "summary": "本文介紹了 AstroWM，這是一個用於天文暫現源預測的天文世界模型。它建立了一個根據經過時間和觀測配置條件化的遞歸更新預測循環。",
+      "url": "https://huggingface.co/papers/2612.24370",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "AstroWM",
+        "World Model",
+        "Astronomical"
+      ],
+      "related": []
+    },
+    {
+      "title": "稀疏 MoE 預訓練的泊松核注意力初始化",
+      "summary": "稀疏混合專家（MoE）架構顯著改善了語言模型擴展，但在預訓練早期淺層專家容易停止更新。本研究提出了一個簡單的超參數方法來解決此問題。",
+      "url": "https://huggingface.co/papers/2612.12933",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Sparse MoE",
+        "Attention Initialization",
+        "Pretraining"
+      ],
+      "related": []
+    },
+    {
+      "title": "循環式 Delta N-gram：將背誦作為前向寫入 N-gram 記憶體的位址",
+      "summary": "Delta N-gram 展示了語言模型能在保持主幹權重凍結的情況下將新事實寫入 N-gram 表中。本研究解決了如何在不重複寫入時措辭的情況下讀回事實的挑戰。",
+      "url": "https://huggingface.co/papers/2612.24932",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Delta N-gram",
+        "Language Model",
+        "Memory"
+      ],
+      "related": []
+    },
+    {
+      "title": "靈巧操作的階層式策略學習：現狀與未來",
+      "summary": "多指靈巧手模仿人手設計，可以直接重用為人手設計的工具與操作策略。這被認為是通用具身操作的關鍵末端執行器。",
+      "url": "https://huggingface.co/papers/2612.24999",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Robotics",
+        "Dexterous Manipulation",
+        "Embodied AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "串聯點滴：將影片集合轉化為圖文並茂的學習報告",
+      "summary": "影片理解系統能回答關於個別影片的問題並跨集合檢索證據。從教育集合中學習需要連貫且圖文並茂的資源來連結分散的知識。",
+      "url": "https://huggingface.co/papers/2612.21700",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "Video Understanding",
+        "Learning Report"
       ],
       "related": []
     },
@@ -11259,26 +11529,11 @@
         "Agent"
       ],
       "related": []
-    },
-    {
-      "title": "Google暫停與涉及向中國AI企業提供數據疑雲的數據標註新創Mercor業務合作",
-      "summary": "大型AI企業Google已暫停與提供AI學習與評估數據的「Mercor」之業務合作。此舉的背景是由於Mercor涉嫌同時向中國的主要AI研究所出售數據。",
-      "url": "https://gigazine.net/news/20261213-google-paused-work-with-mercor/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-13T15:00:00+09:00",
-      "keywords": [
-        "Google",
-        "Mercor",
-        "AI數據"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -11314,7 +11569,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 21,
+      "count": 19,
       "error": null
     },
     "hn": {
@@ -11322,7 +11577,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 10,
+      "count": 16,
       "error": null
     },
     "nvidia_dev": {
@@ -11366,11 +11621,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
