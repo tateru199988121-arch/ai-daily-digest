@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-16T11:30:41.913094+08:00",
+  "updated_at": "2026-12-16T12:01:10.917468+08:00",
   "entries": [
+    {
+      "title": "美國總統川普在 G20 表態拒絕建立對 AI 進行限制或過度規制的體制",
+      "summary": "美國總統川普在 G20 首腦會談中，明確拒絕建立限制超知能（AI）或過度規制的國際主義體制，反對中歐所提倡的國際安全對策。不過，他也透露將與中國國家主席習近平討論 AI 開發的「ガードレール」（護欄）必要性。這反映出各國在 AI 監管立場上的歧異與角力。",
+      "url": "https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T12:50:00+09:00",
+      "keywords": [
+        "川普",
+        "G20",
+        "AI 規制"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 提議設立聯邦 AI 監管機構，要求頂尖模型通過安全檢查點",
+      "summary": "OpenAI 提案成立美國專責 AI 機構，為頂尖系統設立能力上限與安全檢查點，並倡議建立國際組織制定共同標準。此舉旨在確保 AI 的發展由民主機構而非單一開發公司掌控。這對全球 AI 政策與產業規範有深遠影響。",
+      "url": "https://www.inside.com.tw/article/43186-openai-federal-ai-agency-international-body-proposal",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-16T11:46:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "AI 監管",
+        "安全檢查點"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟強化裝置端 AI 影像處理技術，VSR API 首度支援 GPU 改善遊戲串流與手震影片",
+      "summary": "微軟擴充了 Windows 裝置端的 AI 影像處理技術，不僅能改善視訊通話與遊戲串流畫質，還新增了相機文字清晰度強化與防手震功能，且 VSR API 也首度支援 GPU。這有助於大幅提升終端用戶在多媒體與遊戲上的視覺體驗。",
+      "url": "https://www.ithome.com.tw/news/181368",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T11:42:00+08:00",
+      "keywords": [
+        "微軟",
+        "Windows",
+        "VSR API",
+        "GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 揭露內部 AI 代理人數量已達員工人數 8 倍",
+      "summary": "Anthropic 公布其內部 AI 代理人的數量已膨脹至員工人數的 8 倍之多。該研究探討了員工如何指揮龐大的 AI 代理人團隊，以及多代理人協作是否能有效加速 AI 研發、軟體開發與科學研究的進度。這展現了未來組織運作與研發效率的新模式。",
+      "url": "https://www.ithome.com.tw/news/181366",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-16T11:33:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "AI agent",
+        "軟體開發"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT Plus 的 AI 代理人「dot」開放透過電子郵件指派工作，並改善朗讀語音",
+      "summary": "OpenAI 宣佈將 ChatGPT 的 AI 代理人「dot」郵件功能逐步擴展至 ChatGPT Plus 用戶，支援透過專用信箱指派與代發郵件。同時，官方也改善了回答的朗讀語音，並預告將於 2027 年 1 月 5 日終止舊語音。這讓用戶能更便利地透過日常工具委派 AI 任務。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T12:29:50+09:00",
+      "keywords": [
+        "ChatGPT Plus",
+        "dot",
+        "OpenAI",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "使用AI的科學家回報平均每週節省8小時",
       "summary": "調查顯示，使用AI的科學家平均每週可節省8小時的工作時間，且有三分之二的人表示AI讓他們得以探討過去無法實踐的研究問題。然而，也有觀點指出AI反而促使科學家轉向較安全的非冒險性研究。",
@@ -757,6 +834,51 @@
         "MNT Research",
         "開源",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "InnovatorVL-v2：用於科學發現與產業的多模態大型語言模型",
+      "summary": "研究團隊推出了 InnovatorVL-v2，這是一個基於 Qwen3.5-9B-Base 建立的 9B 參數密集型多模態模型。透過系統化策劃公共多模態語料庫的訓練管線，它強化了一般與科學理解能力。這對於推動科學研究與產業應用的 AI 發展具有重要價值。",
+      "url": "https://huggingface.co/papers/2612.21257",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "InnovatorVL-v2",
+        "multimodal",
+        "Qwen3.5-9B-Base"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anneal：從單一世界模型中獲取第一人稱影片的手部姿勢、相機軌跡與動作語言",
+      "summary": "這項研究旨在從人類的第一人稱視角 RGB 影片中，將原始記錄轉換為對齊的監督資料，包含雙手與頭部相機的 3D 姿勢以及動作語言。這能解決現有多模型管線在處理機器人靈巧操作監督時的不足，提升資料處理效率。",
+      "url": "https://huggingface.co/papers/2612.24835",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "world model",
+        "egocentric video",
+        "robot manipulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "AV-DuplexBench：評估全雙工視聽對話中的互動動態",
+      "summary": "現實中的人機互動本質上是視聽且全雙工的，助理必須持續整合音訊與視覺串流來決定行為。此研究推出了 AV-DuplexBench，用於評估模型在這種複雜互動動態下的表現。這對於提升自然語言助理的即時反應能力非常重要。",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "keywords": [
+        "AV-DuplexBench",
+        "full-duplex",
+        "audio-visual"
       ],
       "related": []
     },
@@ -10941,7 +11063,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 3,
       "error": null
     },
     "nvidia_dev": {
@@ -10985,11 +11107,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
