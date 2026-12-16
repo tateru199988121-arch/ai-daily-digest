@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-16T21:31:25.228238+08:00",
+  "updated_at": "2026-12-16T22:00:59.957808+08:00",
   "entries": [
+    {
+      "title": "為 AI 現代化企業基礎設施",
+      "summary": "過去 15 年來，雲端優先一直是企業 IT 的主流策略，假設新工作負載都應該放在雲端。然而，今日的 IT 領導者正在重新評估這項策略，許多人正尋求將關鍵業務系統保留在地端或其他架構。這項轉變反映了企業在導入 AI 時代下，對基礎設施靈活性與成本效益的新思考。",
+      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-16T13:30:00+00:00",
+      "keywords": [
+        "enterprise IT",
+        "cloud-first",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "四州聯合起訴頂尖AI巨頭，試圖阻止「極度危險」的AI模型開發",
       "summary": "美國四個州已對OpenAI、Anthropic、Google、Meta和SpaceX等全球頂尖AI企業提起訴訟，要求暫停威力日益強大模型的開發。原告認為這些先進模型對公眾安全構成了嚴重威脅。",
@@ -12500,7 +12515,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "microsoft_ai": {
@@ -12520,7 +12535,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
@@ -12568,7 +12583,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "wired_ai": {
