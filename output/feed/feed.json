@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-16T10:01:19.519186+08:00",
+  "updated_at": "2026-12-16T10:31:13.401050+08:00",
   "entries": [
+    {
+      "title": "運用Fly.io的Sprites 2.0沙箱平臺為Datasette Agent新增沙箱程式碼執行功能",
+      "summary": "開發者利用Fly.io的新沙箱平臺Sprites 2.0，成功為Datasette Agent整合安全執行的程式碼沙箱功能。並透過影片展示了實際應用的雛形與操作過程。這有助於提升AI代理執行外部程式碼時的安全性。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
+      "category": "開發工具",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-16T02:28:45.850000+00:00",
+      "keywords": [
+        "Fly.io",
+        "Sprites 2.0",
+        "Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google發布決策模型「Gemini Decision 2」，支援多模態輸入並獲世界最高基準測試性能",
+      "summary": "Google於2026年12月15日推出決策模型Gemini Decision 2，支援文字、圖像、語音及PDF輸入。該模型在第三者基準測試中創下世界最高性能紀錄。這展現了Google在多模態決策推論上的最新突破。",
+      "url": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T11:28:00+09:00",
+      "keywords": [
+        "Gemini Decision 2",
+        "Google",
+        "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google在日本免費推出Mac版Gemini電腦操作自動化功能「computer use」",
+      "summary": "Google為桌面版Gemini應用程式推出多項更新，其中Mac版的「computer use」功能已開放給日本的免費版用戶使用。同時也為Windows版新增了快捷呼叫與視窗共享等功能。這讓桌面端的AI自動化操作更加普及。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-16T11:22:44+09:00",
+      "keywords": [
+        "Gemini",
+        "computer use",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google發表音樂生成AI「Lyria 4」",
+      "summary": "Google正式發表全新的音樂生成AI模型「Lyria 4」，其核心特色是支援對生成的音樂進行持續修正。該模型已從2026年12月15日起陸續推出。這為音樂創作者提供了更具互動性與調整彈性的AI創作工具。",
+      "url": "https://gigazine.net/news/20261216-google-lyria-4/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-16T11:20:00+09:00",
+      "keywords": [
+        "Google",
+        "Lyria 4",
+        "音樂生成AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：以Rust重構的Chromium專案",
+      "summary": "開發者推出移除冗餘後台追蹤與AI功能的Chromium輕量化分支版本。此版本透過縮減內存配置與啟用Rust功能來優化資源使用。這為追求瀏覽器效能與隱私的用戶提供新選擇。",
+      "url": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T11:02:18+09:00",
+      "keywords": [
+        "Chromium",
+        "Rust",
+        "開源專案"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI、Anthropic 與 Meta 聯手揭露俄羅斯利用 AI 誘騙外籍人士參戰",
       "summary": "OpenAI、Anthropic 與 Meta 共同揭發了一起源自俄羅斯的欺騙性軍事招募行動。該組織利用多種 AI 模型與社群平台，以海外高薪工作為誘餌誘騙外籍人士加入俄軍，凸顯大型 AI 業者合力打擊濫用行為的重要趨勢。",
@@ -18,6 +93,21 @@
       "related": []
     },
     {
+      "title": "美國國會公開信與請願：促請保護開源與開權重AI",
+      "summary": "各界專家向美國國會發出公開信，強烈呼籲保護開源與開權重AI並反對TRACE法案。該法案要求記錄外國開源AI模型下載者的用戶身分，引發侵害原始碼與匿名表達保護的爭議。這攸關全球開源AI技術的發展與隱私權益。",
+      "url": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T10:41:18+09:00",
+      "keywords": [
+        "開源AI",
+        "TRACE Act",
+        "開權重"
+      ],
+      "related": []
+    },
+    {
       "title": "《紐約時報》與 Google 達成 AI 內容合約，將提供文章供 AI 產品使用",
       "summary": "《紐約時報》與 Google 擴大合作並簽署 AI 內容合約，將授權文章提供給 Google 的 AI 產品與服務使用。據悉此為允許多年期文章授權、即時摘要與模型訓練的合作協議。",
       "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
@@ -29,6 +119,21 @@
         "The New York Times",
         "Google",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Decision 2：能更快速且準確評估多模態輸入與長文本的決策模型",
+      "summary": "Google推出能直接處理文字、影音與PDF等多模態輸入的新決策模型Gemini Decision 2。它能針對單一輸入同時評估數百個問題並返回選擇題概率分數，已於Google AI Studio上線。這大幅強化了AI在複雜情境下的決策分析能力。",
+      "url": "https://news.hada.io/topic?id=39091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T10:38:18+09:00",
+      "keywords": [
+        "Gemini Decision 2",
+        "Google",
+        "多模態"
       ],
       "related": []
     },
@@ -78,6 +183,21 @@
       "related": []
     },
     {
+      "title": "Naver推出AI代理服務「Bird」",
+      "summary": "韓國網路巨頭Naver正式推出並公開其自行開發的AI代理服務「Bird」。目前採取大排長龍與邀請碼註冊機制，正逐步開放用戶使用。這擴展了Naver在對話式AI代理市場的佈局。",
+      "url": "https://news.hada.io/topic?id=39090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T10:34:28+09:00",
+      "keywords": [
+        "Naver",
+        "AI 에이전트",
+        "Bird"
+      ],
+      "related": []
+    },
+    {
       "title": "Google推出音樂生成模型Lyria 4，支援精準分軌及段落編輯",
       "summary": "Google 推出了新一代 AI 音樂生成模型 Lyria 4，讓使用者能夠依據創作需求反覆修改歌曲的各個段落，而不必每次都重新生成整首作品。這項功能大幅提升了 AI 音樂創作的靈活性與實用性。",
       "url": "https://www.ithome.com.tw/news/181352",
@@ -89,6 +209,21 @@
         "Google",
         "Lyria 4",
         "音樂生成"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI代理時代，垂直AI的真正護城河是什麼？",
+      "summary": "隨著AI代理縮短產品開發與數據移轉時間，傳統的軟體功能與平台優勢正逐漸減弱。實際案例顯示，導入代理技術能將客戶轉換時間從數月大幅縮短至數天。這促使業界重新思考垂直AI領域的核心競爭力。",
+      "url": "https://news.hada.io/topic?id=39088&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T10:30:02+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "Vertical AI",
+        "Podium"
       ],
       "related": []
     },
@@ -2726,6 +2861,21 @@
       "related": []
     },
     {
+      "title": "法院函文流程自動化：以代理式AI處理法院函文，跨部門作業從5天縮至1天",
+      "summary": "國泰人壽將每月數千件法院函文交給地端AI代理並行處理，達成97%的自動化率。最終回函前仍由主管進行覆核，跨部門作業時間大幅縮短。這展現了代理式AI處理複雜公文的實戰能力。",
+      "url": "https://www.ithome.com.tw/news/181330",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T14:09:00+08:00",
+      "keywords": [
+        "代理式AI",
+        "自動化",
+        "法院函文"
+      ],
+      "related": []
+    },
+    {
       "title": "全民免費 AI 服務「大家的 AI」推出 - 也可透過電話、簡訊、KakaoTalk、電視使用",
       "summary": "南韓科學技術情報通訊部與各大電信及科技巨頭合作，於 12 月 15 日同步推出 3 款全民免費 AI 服務。讓民眾不需額外安裝 App 或註冊，就能透過電話、簡訊或 KakaoTalk 使用各項便利功能。",
       "url": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -2738,6 +2888,21 @@
         "南韓",
         "SKT",
         "Kakao"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI Coach口袋教練：為逾2萬名業務員打造隨身教練",
+      "summary": "國泰人壽運用多代理架構打造AI教練，透過虛擬客戶模擬與評核機制提供演練回饋。目前已建立約70個虛擬角色，成功將新人輔導時間縮短。這創新了業務員的培訓與教育模式。",
+      "url": "https://www.ithome.com.tw/news/181328",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T14:01:00+08:00",
+      "keywords": [
+        "Multi-Agent",
+        "AI Coach",
+        "業務培訓"
       ],
       "related": []
     },
@@ -2833,6 +2998,21 @@
       "related": []
     },
     {
+      "title": "員工知識管理助理：從找規章到直接提問，整合分散的內部知識",
+      "summary": "國泰人壽整合內外勤規章與培訓內容建立知識庫，透過自然語言問答協助員工快速取得資訊。預計2026年第四季上線，可顯著減少溝通與找尋資料的時間。這讓企業內部知識管理更加集中與高效。",
+      "url": "https://www.ithome.com.tw/news/181327",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T13:39:00+08:00",
+      "keywords": [
+        "知識管理",
+        "內部助理",
+        "RAG"
+      ],
+      "related": []
+    },
+    {
       "title": "保羅・葛瑞格：當 AI 開始閱讀人文與社會科學論文時會發生什麼事",
       "summary": "知名創投保羅・葛瑞格指出，過去保護人文與社會科學論文免受嚴格檢視的原因只是因為沒人讀，而 AI 將開始改變這點。AI 不僅能理解這些論文，還能精準指出哪些段落缺乏實質內容。",
       "url": "https://news.hada.io/topic?id=39031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -2859,6 +3039,21 @@
         "Anthropic",
         "Dario Amodei",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "商品AI助理：條款查詢時間從15分鐘縮至15秒",
+      "summary": "國泰人壽運用檢索增強生成技術打造商品AI助理，讓員工能用日常語言快速查找保險條款。預計於2026年第四季正式上線，能大幅縮短查詢時間。這有效提升了理賠與客服人員的工作效率。",
+      "url": "https://www.ithome.com.tw/news/181324",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T13:29:00+08:00",
+      "keywords": [
+        "RAG",
+        "商品AI助理",
+        "保險條款"
       ],
       "related": []
     },
@@ -3123,6 +3318,21 @@
       "related": []
     },
     {
+      "title": "AI語音機器人：國泰人壽的AI語音機器人，不只要聽得懂中文，更要聽懂意圖",
+      "summary": "國泰人壽結合語音辨識與大型語言模型，突破固定選單限制來理解客戶意圖。目前主要應用於主動外撥場景，目標分擔兩成外撥人力。這提升了客服互動的靈活性與效率。",
+      "url": "https://www.ithome.com.tw/news/181317",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T12:26:00+08:00",
+      "keywords": [
+        "AI Voice Agent",
+        "語音機器人",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
       "title": "支援連續對話的全新「Geminiエージェント」登場，Gemini Live同步推出即時處理任務的更新",
       "summary": "Google宣佈免費全球推出透過與Gemini持續對話來完成任務的「Geminiエージェント」。同時，支援語音交談的Gemini Live也迎來能即時處理任務的更新。",
       "url": "https://gigazine.net/news/20261215-gemini-agent/",
@@ -3155,6 +3365,21 @@
       "related": []
     },
     {
+      "title": "行政文件處理AI：每年面對數百萬件單據，國泰人壽如何用AI將登打時間縮短67％",
+      "summary": "國泰人壽串接OCR與地端語言模型，由AI解析單據後再由人工複核。此舉使文件解析正確率達88%，登打時間縮短67%，每月大幅節省工時。這大幅提升了繁重行政作業的效率。",
+      "url": "https://www.ithome.com.tw/news/181314",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T12:21:00+08:00",
+      "keywords": [
+        "OCR",
+        "行政文件",
+        "自動化"
+      ],
+      "related": []
+    },
+    {
       "title": "南加大、史丹佛與耶魯研究：以增益單元記憶體取代 SRAM，LLM 推論能耗減半",
       "summary": "美國南加州大學、史丹佛大學與耶魯大學在 arXiv 發表研究，提出名為「Let2Gain」的架構。該架構以增益單元記憶體取代 SRAM，成功讓大型語言模型推論能耗減少一半。",
       "url": "https://technews.tw/2026/12/15/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures/",
@@ -3166,6 +3391,21 @@
         "LLM",
         "SRAM",
         "Let2Gain"
+      ],
+      "related": []
+    },
+    {
+      "title": "國泰人壽六大AI應用案例，從業務痛點出發重新設計工作流程",
+      "summary": "國泰人壽針對行政處理、語音客服、知識查詢及法院函文等痛點開發AI工具。並規畫出可依任務組合的AI代理架構，全面優化內部工作流程。展現了生成式AI在大型企業的多樣化落地場景。",
+      "url": "https://www.ithome.com.tw/news/181312",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T12:04:00+08:00",
+      "keywords": [
+        "應用案例",
+        "工作流程",
+        "AI代理"
       ],
       "related": []
     },
@@ -3185,6 +3425,21 @@
       "related": []
     },
     {
+      "title": "國泰人壽如何打造企業AI能力？從系統工程、品質驗證到可控Agent",
+      "summary": "國泰人壽透過提示詞工程、上下文工程與架構工程的整合，結合資訊系統與權限管理。這讓AI系統不只回答問題，更能進一步執行實際業務任務。確保了系統在企業應用中的準確性與安全性。",
+      "url": "https://www.ithome.com.tw/news/181311",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T11:56:00+08:00",
+      "keywords": [
+        "Agent",
+        "系統工程",
+        "品質驗證"
+      ],
+      "related": []
+    },
+    {
       "title": "韓國「全民 AI」免費服務今日上線，SKT、KT、Kakao 推本土替代方案對抗ChatGPT",
       "summary": "韓國政府公布由 SK 電訊、KT 與 Kakao 開發的免費 AI 服務細節，並編列 2027 年預算。此舉旨在推出本土替代方案，以正面對抗 ChatGPT。",
       "url": "https://technews.tw/2026/12/15/south-korea-touts-homegrown-ai-ahead-of-launch/",
@@ -3196,6 +3451,21 @@
         "韓國",
         "ChatGPT",
         "SKT"
+      ],
+      "related": []
+    },
+    {
+      "title": "國泰人壽的企業級AI轉型之路：從數位轉型走向企業級AI，國泰人壽如何讓知識成為新的生產力",
+      "summary": "國泰人壽歷經十年數位與大數據基礎，將生成式AI應用於知識搜尋、文件處理及業務流程中。此轉型不僅推廣個人工具，更著手建置企業級AI系統以調整組織治理。這有助於提升整體生產力，並為金融業導入AI樹立指標案例。",
+      "url": "https://www.ithome.com.tw/news/181309",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-15T11:48:00+08:00",
+      "keywords": [
+        "國泰人壽",
+        "企業級AI",
+        "數位轉型"
       ],
       "related": []
     },
@@ -10347,38 +10617,6 @@
         "黎曼猜想"
       ],
       "related": []
-    },
-    {
-      "title": "職業高中將學習 AI Agent 與雲端：KOSA 支援課程改革",
-      "summary": "因應生成式 AI 與 AI Agent 的普及，韓國人工智慧軟體產業協會（KOSA）支援職業高中的課程改革。此舉旨在將企業實際需求的職務能力納入教學，縮小學校教育與產業現場的人力供需落差。",
-      "url": "https://zdnet.co.kr/view/?no=20261213112319",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T11:23:19+09:00",
-      "keywords": [
-        "KOSA",
-        "AI Agent",
-        "雲端",
-        "教育改革"
-      ],
-      "related": []
-    },
-    {
-      "title": "RaonMeta 與動物保健師協會共同開發 AI 虛擬實習內容",
-      "summary": "RaonMeta 與韓國動物保健師協會合作，利用 AI 與 XR 虛擬實習平台「Metademy」共同開發動物臨床實習教育內容。此平台透過虛擬實境重現動物醫院現場，並提供 AI 實習分析與回饋功能以優化教育。",
-      "url": "https://zdnet.co.kr/view/?no=20261213111815",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-13T11:20:57+09:00",
-      "keywords": [
-        "RaonMeta",
-        "Metademy",
-        "XR",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10419,7 +10657,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 24,
       "error": null
     },
     "hn": {
@@ -10471,7 +10709,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 37,
+      "count": 33,
       "error": null
     },
     "inside_tw": {
