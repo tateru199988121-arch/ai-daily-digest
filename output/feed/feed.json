@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-16T07:31:38.223648+08:00",
+  "updated_at": "2026-12-16T08:00:33.161602+08:00",
   "entries": [
+    {
+      "title": "保險巨頭 Allstate 坦承大規模技術故障是由 AI 驅動的網路攻擊所引起",
+      "summary": "保險巨頭 Allstate 證實其遭遇的大規模技術中斷是由 AI 驅動的網路攻擊所導致。公司目前仍在調查事件的範圍與影響程度，但堅稱預期不會造成重大的財務衝擊。這顯示出企業正面臨越來越多利用人工智慧發動的高級網路安全威脅。",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T23:48:41+00:00",
+      "keywords": [
+        "Allstate",
+        "網路攻擊",
+        "資安",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "社群討論：Hacker News 是否變得越來越慢？",
+      "summary": "許多使用者在 Hacker News 上感受到頁面跳轉的明顯延遲。快速的頁面切換向來是該網站的特色，目前尚不清楚延遲的主因是個人網路環境、網站本身的問題，或是受 AI 時代資訊收集與自動化腳本的影響。這反映了網站效能與現代網路爬蟲負載之間的討論。",
+      "url": "https://news.hada.io/topic?id=39075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 3,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T08:35:04+09:00",
+      "keywords": [
+        "Hacker News",
+        "網頁效能",
+        "AI時代"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 安全審計員 Goodfire 獲得 2 億美元融資，估值達 21 億美元",
+      "summary": "於 2024 年創立的 Goodfire 獲得了 2 億美元融資，估值達到 21 億美元。該公司是少數被 OpenAI 聘用來協助理解與控制強大 AI 模型的安全審計機構之一。這顯示出業界對 AI 模型安全與可解釋性研究的重視與資金投入不斷增長。",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-15T23:35:00+00:00",
+      "keywords": [
+        "Goodfire",
+        "OpenAI",
+        "融資",
+        "AI安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "CVS 強制使用的處方籤 App 利用使用者健康資訊訓練 AI 並販售廣告",
+      "summary": "Health100 的個人健康記錄（PHR）服務管理使用者的醫療紀錄，其對外溝通的 AI 服務與聊天機器人可能由外部廠商提供，並將使用者輸入的資料用於模型訓練。在使用者同意的情況下，敏感的健康資訊更可能被用於客製化廣告。這引發了外界對於醫療隱私與 AI 資料收集的擔憂。",
+      "url": "https://news.hada.io/topic?id=39074&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T08:23:35+09:00",
+      "keywords": [
+        "PHR",
+        "AI",
+        "CVS",
+        "隱私"
+      ],
+      "related": []
+    },
     {
       "title": "Google 發表音樂生成 AI「Lyria 4」，支援哼唱生成與局部編輯",
       "summary": "Google 發布了音樂生成 AI「Lyria 4」，能夠透過哼唱或歌聲生成長達 5 分鐘的高音質音樂，並支援歌詞、樂器等局部修改及翻譯。該技術預計將透過 Gemini API、Google Flow Music 以及 Gemini 與 YouTube 應用程式逐步推出。",
@@ -14,6 +77,38 @@
         "Lyria 4",
         "Gemini API",
         "AI 音樂"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 整合 Chat 與 Work，並與 Codex 共用使用量限制",
+      "summary": "ChatGPT 移除了 Chat 與 Work 的分頁區隔，讓使用者能在單一對話中處理簡單提問到複雜專案。同時，ChatGPT 與 Codex 現在共用使用量限制，即便額度用盡也能無限期使用 Instant 文字聊天。這項更新讓日常對話與複雜工作的切換更加流暢。",
+      "url": "https://news.hada.io/topic?id=39073&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T08:20:34+09:00",
+      "keywords": [
+        "ChatGPT",
+        "Codex",
+        "Chat",
+        "Work"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 與 OpenAI SDK 導致 Go 語言二進位檔暴增 75MB",
+      "summary": "一個小型 Go 專案僅呼叫基本的 LLM API，編譯後的二進位檔卻超過 100MB，其中 75MB 來自 Anthropic 與 OpenAI 兩大 SDK。主因是 Go 標準庫的執行期反射阻礙了未用程式碼的移除，導致未呼叫的方法也被打包進去。這凸顯了目前 AI 開發工具在打包瘦身與相依性管理上面臨的挑戰。",
+      "url": "https://news.hada.io/topic?id=39072&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-16T08:17:34+09:00",
+      "keywords": [
+        "Go",
+        "Anthropic",
+        "OpenAI",
+        "SDK"
       ],
       "related": []
     },
@@ -10216,36 +10311,6 @@
         "Hardware"
       ],
       "related": []
-    },
-    {
-      "title": "阿茲海默症論文中發現重複使用的圖片",
-      "summary": "研究人員透過自動化比對，發現在阿茲海默症領域的高引用研究群組中存在圖像重複使用的情況，部分甚至將同一張圖片標示為不同的實驗條件。這凸顯了科學界在維護論文數據真實性上面臨的挑戰。",
-      "url": "https://news.hada.io/topic?id=38878&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-13T08:44:12+09:00",
-      "keywords": [
-        "Alzheimer",
-        "GPU",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 企業用產品營收目標未達 42%，並推進明年上半年 IPO",
-      "summary": "OpenAI 近期在多項業務中面臨實績不振，其中企業用產品營收目標較預期少了 42%。為了挽回前作的劣勢，該公司推出了最新模型「GPT-6.3 Astra」，同時正積極推進預計在明年上半年的首次公開募股（IPO）。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218381",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-13T08:38:47+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "IPO"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10270,7 +10335,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "mistral": {
@@ -10278,23 +10343,23 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
-      "count": 10,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "hn": {
-      "count": 11,
-      "error": null
+      "count": 0,
+      "error": "ReadTimeout: The read operation timed out"
     },
     "hf_papers": {
-      "count": 47,
+      "count": 0,
       "error": null
     },
     "nvidia_dev": {
