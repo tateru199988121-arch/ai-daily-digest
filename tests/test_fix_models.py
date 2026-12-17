@@ -461,3 +461,12 @@ def test_update_digest_failure_does_not_block_build(tmp_path):
     )
     assert rc == 1
     assert calls == [("feed", now), ("digest", date(2026, 12, 17)), ("build",)]
+
+
+def test_workflow_checks_out_latest_main():
+    """依據：2026-12-11 與 12-17 兩次執行排隊時，後一次用觸發當下的舊 commit，重做節目且推送被拒。"""
+    root = Path(__file__).resolve().parent.parent
+    for name in (".github/workflows/auto-update.yml", "docs/auto-update.workflow.yml"):
+        text = (root / name).read_text(encoding="utf-8")
+        checkout = text.split("uses: actions/checkout@v4", 1)[1].split("- name:", 1)[0]
+        assert "ref: main" in checkout, name

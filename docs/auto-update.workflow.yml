@@ -28,6 +28,8 @@ jobs:
       - name: Checkout main branch
         uses: actions/checkout@v4
         with:
+          # 兩次執行排隊時，後一次要從最新的 main 開始，否則會重做節目且推送被拒
+          ref: main
           fetch-depth: 0
 
       - name: Set up Python 3.12
