@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-17T13:01:09.804269+08:00",
+  "updated_at": "2026-12-17T13:30:54.196684+08:00",
   "entries": [
+    {
+      "title": "傳 Anthropic 融資 170 億美元購買 NVIDIA 晶片，正與高盛、Apollo、黑石洽談安排",
+      "summary": "傳出 Anthropic 正與高盛、Apollo 及黑石等機構洽談約 170 億美元的融資計畫，用於採購 NVIDIA 晶片。這項融資預期將成為 NVIDIA 高達 5,000 億美元融資平台的首筆重大交易。",
+      "url": "https://www.inside.com.tw/article/43196-anthropic-17-billion-nvidia-chip-debt-financing",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-17T13:22:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "NVIDIA",
+        "融資",
+        "晶片"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理開發延遲的原因不是「建構困難」？Anthropic 指出的「真正元凶」",
+      "summary": "當企業的 AI 代理開發進度落後時，通常主因並非代理本身建構起來很困難。Anthropic 支援客戶導入的工程團隊中，有多數人點出了同一個關鍵問題所在。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/17/news011.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T14:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "AIエージェント",
+        "開發",
+        "企業導入"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理的身分識別管理達到極限：IDC 預測三分之一的大企業將導入區塊鏈",
+      "summary": "IDC 預測，到 2030 年將有三分之一的大型企業 CISO 使用區塊鏈帳本來管理 AI 代理等非人類身分（Non-human ID）。隨著 2029 年全球預計將有超過 10 億個 AI 代理運行，現有產品在身分管理上面臨不足。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news096.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T14:00:00+09:00",
+      "keywords": [
+        "IDC",
+        "AIエージェント",
+        "ID管理",
+        "ブロックチェーン"
+      ],
+      "related": []
+    },
     {
       "title": "AI 訓練爬蟲請求量逼近搜尋爬蟲，Claude 躍居 AI 代理人之首",
       "summary": "根據 Cloudflare 統計，網路上的搜尋爬蟲與 AI 訓練爬蟲請求佔比僅差 1 個百分點。其中 Claude 佔了 AI 代理人網頁請求量的 50.2%，大約是 ChatGPT 的 2.3 倍。",
@@ -13,6 +61,22 @@
         "Cloudflare",
         "Claude",
         "ChatGPT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Naver Cloud 以 AI 實體工廠為核心重組組織，預計明年正式推動獲利",
+      "summary": "Naver Cloud 為了迎接明年 AI 實體工廠的啟用而進行了組織重組。公司將建立支援大規模 AI 運算基礎設施供應，以及企業客製化 AI 開發、建置與營運的業務體系，全面展開獲利模式。",
+      "url": "https://zdnet.co.kr/view/?no=20261217135151",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T13:53:24+09:00",
+      "keywords": [
+        "Naver Cloud",
+        "AI 팩토리",
+        "組織重組",
+        "雲端"
       ],
       "related": []
     },
@@ -168,6 +232,22 @@
       "related": []
     },
     {
+      "title": "友利銀行傳遭 AI 駭客攻擊，1 萬 4 千筆個人資訊外泄",
+      "summary": "友利銀行的外部製휴服務申請系統遭到外部駭客攻擊，導致包含員工與申請人在內的 1 萬 4175 筆個人資訊外泄。外泄資料包含姓名、使用者 ID、電話號碼與電子郵件，但未包含身分證字號或金融資訊。",
+      "url": "https://zdnet.co.kr/view/?no=20261217132124",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T13:28:20+09:00",
+      "keywords": [
+        "友利銀行",
+        "駭客攻擊",
+        "個人資訊外泄",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "「AI變便宜了，企業成本為何反而增加？」Notata發布《2027推理經濟報告》",
       "summary": "AI模型單價雖然下降，但企業營運成本卻因AI代理人頻繁呼叫模型與消耗大量Token而增加。報告指出，代理人在處理單一任務時會反覆讀取對話與結果，導致整體成本上升。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218552",
@@ -210,6 +290,22 @@
         "AI agent",
         "Sierra",
         "Meta"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過自然語言製作 3D 場景... Epic Games 推出 Twinmotion 2027.1",
+      "summary": "Epic Games 推出了即時 3D 渲染視覺化工具 Twinmotion 2027.1，並導入 Unreal MCP 伺服器外掛程式。使用者可透過自然語言請求，讓 AI 代理自動執行從載入模型、場景編輯到輸出圖片的完整作業。",
+      "url": "https://zdnet.co.kr/view/?no=20261217115940",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T13:16:01+09:00",
+      "keywords": [
+        "Epic Games",
+        "Twinmotion",
+        "AI agent",
+        "Unreal MCP"
       ],
       "related": []
     },
@@ -1180,6 +1276,54 @@
       "related": []
     },
     {
+      "title": "Cosmos-Latent-Policy：視讯基礎模型作為潛在空間中的動作策略學習者",
+      "summary": "這篇研究探討世界動作模型如何將未來預測與機器人控制相結合，並提出關鍵見解：條件化視訊世界生成器的潛在狀態可以作為策略學習者。這項技術有助於降低高昂的訓練成本並提升推論速度。",
+      "url": "https://huggingface.co/papers/2612.23913",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Video Foundation Model",
+        "action policy",
+        "latent space",
+        "robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "AuraWorld：用於自進化程式碼到世界轉換的 Agent Harness",
+      "summary": "在程式碼驅動的世界模型中，編碼 Agent 會將世界編寫為可執行程式，並透過粗略的代理視訊引導視訊擴散模型產生真實的觀察結果。身為這個世界的創造者，Agent 必須負責觀察、修改並持續改進它。",
+      "url": "https://huggingface.co/papers/2612.26709",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "world models",
+        "coding agents",
+        "video diffusion",
+        "AuraWorld"
+      ],
+      "related": []
+    },
+    {
+      "title": "JevAgent：將決策模型引入 Agent 系統",
+      "summary": "現有的 Agent 系統通常以類似系統 2 的方式進行決策，依賴大型語言模型在預測下一個動作之前生成思維鏈。然而，序列標記生成的延遲限制了它們在需要快速反應任務中的應用性。",
+      "url": "https://huggingface.co/papers/2612.26255",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "JevAgent",
+        "agent systems",
+        "decision models",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
       "title": "循環真的算是推理步驟嗎？探討預訓練循環語言模型中遞歸的本質",
       "summary": "循環語言模型透過重複應用共享的 Transformer 層塊來擴展測試時計算。研究檢視了開源權重模型在每次循環後的下一個詞預測與隱藏狀態，藉此釐清循環在預訓練模型中究竟計算了什麼。",
       "url": "https://huggingface.co/papers/2612.25599",
@@ -1296,6 +1440,22 @@
         "LLM agents",
         "Recursive Self-Improvement",
         "Agent Harnesses"
+      ],
+      "related": []
+    },
+    {
+      "title": "基於因果平行解碼蒸餾的少步自迴歸視訊生成",
+      "summary": "自迴歸且少步的視訊擴散模型透過基於先前影格的 KV 快取，以逐塊生成的方式實現低延遲串流。然而，這種因果生成方式在長時間運作時，可能會遭遇視覺漂移與龐大的上下文需求等問題。",
+      "url": "https://huggingface.co/papers/2612.27215",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "video generation",
+        "autoregressive",
+        "KV cache",
+        "diffusion model"
       ],
       "related": []
     },
@@ -12950,81 +13110,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "柯達為防範AI網路攻擊，重啟百年歷史的「微縮膠片」生產",
-      "summary": "美國菲林製造商柯達面對AI時代的網路攻擊與數據偽造威脅，決定重啟微縮膠片的生產。這項原本因數位技術發展而沒落的傳統記錄技術，在AI時代重新成為保護長期重要數據的安全手段。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218425",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T14:28:13+09:00",
-      "keywords": [
-        "AI",
-        "Cyber Security",
-        "Microfilm"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 執行長 Amodei 談決策習慣：面臨重大決定時會找愛馬對話、釐清思緒",
-      "summary": "Anthropic 執行長 Dario Amodei 近日透露其獨特的決策習慣，表示自己在面臨重大決定時，會選擇與愛馬對話來釐清思緒。",
-      "url": "https://ccc.technews.tw/2026/12/14/anthropic-ceo-amodei-consults-horse-major-decisions/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T05:20:31+00:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "決策"
-      ],
-      "related": []
-    },
-    {
-      "title": "埃森哲稱AI代理的權限越界為「全新經營風險」，企業該如何進行統制？",
-      "summary": "在多供應商環境下使用AI代理時，充分的治理機制已成為基本前提。埃森哲的AI事業負責人探討瞭如何防止權限越界、資訊外洩以及超出預算等新型經營風險。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/14/news058.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T14:20:00+09:00",
-      "keywords": [
-        "AI Agent",
-        "Governance",
-        "Accenture"
-      ],
-      "related": []
-    },
-    {
-      "title": "不希望 AI 觸碰哪三個領域？Anthropic 調查揭 49 萬名用戶真實需求",
-      "summary": "Anthropic 的研究機構公布了一項橫跨 180 個國家、針對 49 萬名用戶的調查報告。內容揭露了使用者對於限制 AI 涉足特定領域的真實需求與看法。",
-      "url": "https://technews.tw/2026/12/14/what-half-a-million-people-want-from-ai/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T05:04:16+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI 倫理",
-        "用戶調查"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta發表Brain Perception Decoder，透過AI掃描人腦還原影片、聲音與對白",
-      "summary": "Meta研究團隊發表了Brain Perception Decoder，利用志願者觀看影集時的fMRI腦部掃描數據，成功還原出長達30秒的影片、聲音與對白大意。不過該研究目前仍限於實驗室階段，尚未經過同儕審查且程式碼尚未公開。",
-      "url": "https://www.inside.com.tw/article/43153-meta-brain-perception-decoder-fmri-video-audio-dialogue-reconstruction-four-volunteers",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-14T13:04:00+08:00",
-      "keywords": [
-        "Meta",
-        "Brain Perception Decoder",
-        "fMRI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13073,7 +13158,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 16,
       "error": null
     },
     "nvidia_dev": {
@@ -13117,11 +13202,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -13141,7 +13226,7 @@
       "error": null
     },
     "kr_zdnet": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "kr_geeknews": {
