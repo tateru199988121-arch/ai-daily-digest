@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T21:31:40.426513+08:00",
+  "updated_at": "2026-12-17T22:01:33.849925+08:00",
   "entries": [
+    {
+      "title": "Orca：專為開發者設計的平行 AI Agent 開發環境",
+      "summary": "Orca 是一款開源的 AI Agent 開發環境，旨在讓開發者透過 git worktree 並行執行 Claude Code 等工具。它支援從 PC、遠端伺服器到手機的跨裝置開發，強調開發者對 AI 工具的掌控力。",
+      "url": "https://gigazine.net/news/20261217-orca/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T23:00:00+09:00",
+      "keywords": [
+        "Orca",
+        "AI Agent",
+        "Git"
+      ],
+      "related": []
+    },
     {
       "title": "當 AI agent 動用你的錢時誰該負責？目前沒人確定",
       "summary": "隨著使用者開始授權 AI agent 存取銀行帳戶，Citibank、Bank of America 與 JPMorgan Chase 等金融機構紛紛警告客戶若因此蒙受損失將自行負責。這凸顯了當前在 AI agent 財務應用上的責任歸屬仍處於模糊地帶。的重要性在於點出了自動化代理普及所帶來的法律與金融風險。",
@@ -2540,6 +2555,21 @@
       "related": []
     },
     {
+      "title": "WebSearchActions：利用網站搜尋端點提升 AI Agent 的搜尋能力",
+      "summary": "研究提出 WebSearchActions 框架，讓 AI Agent 能直接利用特定網站的搜尋端點，而非僅依賴通用搜尋引擎。此方法能有效存取通用引擎可能遺漏的深層網頁內容，提升 Agent 的搜尋效率。",
+      "url": "https://huggingface.co/papers/2612.26861",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Agentic Search",
+        "WebSearchActions"
+      ],
+      "related": []
+    },
+    {
       "title": "循環真的算是推理步驟嗎？探討預訓練循環語言模型中遞歸的本質",
       "summary": "循環語言模型透過重複應用共享的 Transformer 層塊來擴展測試時計算。研究檢視了開源權重模型在每次循環後的下一個詞預測與隱藏狀態，藉此釐清循環在預訓練模型中究竟計算了什麼。",
       "url": "https://huggingface.co/papers/2612.25599",
@@ -3143,6 +3173,20 @@
         "Listen Labs",
         "AI Agents",
         "MCP"
+      ],
+      "related": []
+    },
+    {
+      "title": "善用 AI 需要具備「不隨和」的特質",
+      "summary": "文章探討了在使用 AI 時，使用者需要具備批判性與不隨和的態度，才能更有效地駕馭 AI 工具。這對於提升 AI 互動品質與產出結果的精確度至關重要。",
+      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
+      "category": "應用",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-16T20:28:57+00:00",
+      "keywords": [
+        "AI",
+        "Critical Thinking"
       ],
       "related": []
     },
@@ -12903,38 +12947,6 @@
         "AI anxiety"
       ],
       "related": []
-    },
-    {
-      "title": "無需 Bot 即可錄製遠端會議並在本地進行語音轉文字與摘要的免費應用程式「Yogurt」",
-      "summary": "「Yogurt」是一款支援 Windows、macOS 與 Linux 的開源應用程式，主打不需讓機器人加入會議，也能直接錄製麥克風與通話語音。它能在本地端完整處理語音轉文字、摘要及問答，保障了隱私並解決了會議紀錄的痛點。",
-      "url": "https://gigazine.net/news/20261214-yogurt/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T23:00:00+09:00",
-      "keywords": [
-        "Yogurt",
-        "開源",
-        "語音轉文字",
-        "本地端"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214：強化自主電腦操作能力，並以工具並行調用縮短作業時間",
-      "summary": "DeepSeek 推出新模型 DeepSeek-V4.1-Flash-1214，結合 NVIDIA GPU 與 Ascend 950DT 進行訓練並應用於多平台。它透過工具並行調用大幅減少等待時間，並在 Terminal Bench 等評測中取得優異表現。這有助於提升 AI 處理複雜自主電腦操作任務的效率。",
-      "url": "https://news.hada.io/topic?id=38984&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T22:35:17+09:00",
-      "keywords": [
-        "DeepSeek",
-        "NVIDIA",
-        "GPU",
-        "API"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12967,7 +12979,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
@@ -12979,11 +12991,11 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
-      "count": 32,
+      "count": 33,
       "error": null
     },
     "nvidia_dev": {
@@ -13015,7 +13027,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "wired_ai": {
