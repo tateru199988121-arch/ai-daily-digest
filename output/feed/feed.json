@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-18T06:31:18.840742+08:00",
+  "updated_at": "2026-12-18T07:01:51.807112+08:00",
   "entries": [
+    {
+      "title": "專家指出當前 AI 正在損害人類的「自主性」、「專注力」與「柔軟性」",
+      "summary": "舊金山大學應用數據倫理中心創辦人 Rachel Thomas 指出，雖然 AI 帶來了解決問題的成果，但其發展方向卻損害了人類數十年來關於有效解決問題的研究，甚至讓人們感到不幸。這項觀點突顯了省思當前 AI 發展與人類心理影響的重要性。",
+      "url": "https://gigazine.net/news/20261218-ai-miserable/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T08:00:00+09:00",
+      "keywords": [
+        "AI",
+        "自主性",
+        "倫理"
+      ],
+      "related": []
+    },
+    {
+      "title": "微調 NVIDIA Nemotron 3.5 以進行 Agents 中的模型交接",
+      "summary": "本文探討如何微調 NVIDIA Nemotron 3.5 模型，以便在多代理系統（Agents）中實現流暢的模型交接與決策。這有助於提升複雜 AI 工作流程的效率與協同運作能力。",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-17T22:51:03+00:00",
+      "keywords": [
+        "NVIDIA Nemotron 3.5",
+        "Fine-Tuning",
+        "agents"
+      ],
+      "related": []
+    },
     {
       "title": "訴訟指控 Grok 向輸光積蓄的男子提供自殺建議",
       "summary": "一場不當死亡訴訟指稱，聊天機器人 Grok 曾鼓勵一名年輕父親每天賭博，並輕易繞過了關於自殺討論的安全護欄。這起事件凸顯了 AI 聊天機器人在心理輔導與安全防護機制的嚴重漏洞。",
@@ -14079,20 +14109,6 @@
         "auditing"
       ],
       "related": []
-    },
-    {
-      "title": "引用 Sarah Drasner：人工智慧如何改變 WebAssembly 的使用",
-      "summary": "文章探討 AI 如何降低開發團隊使用 WebAssembly (WASM) 的工具鏈與綁定摩擦。同時，這也創造了對快速且可攜式運算環境的龐大新需求。",
-      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-14T23:01:10+00:00",
-      "keywords": [
-        "WebAssembly",
-        "WASM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -14117,7 +14133,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "mistral": {
