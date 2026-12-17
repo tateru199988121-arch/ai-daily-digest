@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-18T05:01:27.484032+08:00",
+  "updated_at": "2026-12-18T05:31:11.898831+08:00",
   "entries": [
+    {
+      "title": "聯邦政府為何關心 AI 研究人員的私生活？",
+      "summary": "本週的「Uncanny Valley」節目探討了安全許可審查中意料之外的障礙、G20 峰會上的 AI 焦慮以及 Howard Lutnick 的參議院聽證會。節目同時解答了聽眾關於 AI 與相關政策的提問。這些討論反映出政府對 AI 領域的安全與監管日益關注。",
+      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-17T21:19:42+00:00",
+      "keywords": [
+        "AI 研究人員",
+        "安全許可",
+        "G20",
+        "Uncanny Valley"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 推出 PC 端語音寫作與編輯功能，進軍通用 AI 語音輸入工具",
+      "summary": "Anthropic 在 Claude 桌面應用程式中推出了名為「Quick Write」的測試版語音寫作功能，讓使用者能在電腦的各種軟體和網站中直接透過語音撰寫與編輯文字。此舉使 Claude 跨足通用 AI 語音輸入領域，正式加入與 OpenAI 和 Google 的語音介面競爭。這為日常文書處理與多工操作帶來更便捷的互動方式。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T06:09:19+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Quick Write",
+        "語音輸入"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過對話在 AWS Quick 中建立與精進儀表板",
+      "summary": "AWS Quick 現在允許作者透過對話建構並精進多頁面分析，隨後可將其發布為儀表板。這項新功能讓使用者能從最初的提示詞一路走到完成分析。這大幅提升了資料分析與儀表板製作的效率與互動性。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-17T21:02:54+00:00",
+      "keywords": [
+        "AWS Quick",
+        "Dashboard",
+        "對話式 AI"
+      ],
+      "related": []
+    },
     {
       "title": "Mercor坦承在安全事件後有客戶暫停專案",
       "summary": "Mercor執行長針對競爭對手匿名帳號爆料的中國業務指控做出回應，並坦承公司在經歷安全事件後，部分客戶已暫停合作專案。目前相關爆料指控已遭到撤回。",
@@ -680,6 +727,21 @@
       "related": []
     },
     {
+      "title": "AI 帶來的焦慮感加深，觸及人類存在價值與心理健康",
+      "summary": "AI 不僅引發取代工作機會的擔憂，更進一步侵入創作與判斷領域，對人類的存在價值與身份認同造成恐慌。根據跨國訪談顯示，這類焦慮已超越經濟層面，甚至引發部分職場人士的心理健康問題與恐慌發作。這反映出社會在快速導入 AI 的同時，心理調適與倫理衝擊正成為重要議題。",
+      "url": "https://zdnet.co.kr/view/?no=20261217222200",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T00:05:01+09:00",
+      "keywords": [
+        "AI 焦慮",
+        "職場",
+        "心理健康"
+      ],
+      "related": []
+    },
+    {
       "title": "Signal 總裁 Meredith Whittaker 警告：AI 可能在兩年內終結私密通訊",
       "summary": "Signal 基金會總裁 Meredith Whittaker 警告，AI 技術的發展可能對加密通訊構成威脅，甚至在兩年內終結私密通訊。她強調 AI 對隱私與資訊安全帶來的潛在風險，呼籲大眾關注技術發展對通訊自由的影響。",
       "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
@@ -691,6 +753,22 @@
         "Signal",
         "隱私",
         "AI 安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "TeamSparta 成功舉辦「HRD·AX Connected 2027」探討以人為本的 AI 轉型",
+      "summary": "TeamSparta 在首爾舉辦了以「以人為本的 AI 轉型」為主題的研討會，吸引了 150 多位企業 HR 與 AX 專責人員參與。會中分享了企業 AX 教育趨勢分析以及各產業的實際執行案例，協助企業規劃明年的推動策略。這有助於企業在 AI 轉型浪潮中重視人才培訓與實務應用的結合。",
+      "url": "https://zdnet.co.kr/view/?no=20261217235921",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T23:59:21+09:00",
+      "keywords": [
+        "TeamSparta",
+        "AX",
+        "AI 轉型",
+        "HRD"
       ],
       "related": []
     },
@@ -14047,7 +14125,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "pytorch": {
@@ -14067,7 +14145,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "arstechnica_ai": {
@@ -14075,7 +14153,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
