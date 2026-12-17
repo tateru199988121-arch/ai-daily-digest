@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T20:31:00.166490+08:00",
+  "updated_at": "2026-12-17T21:01:28.071713+08:00",
   "entries": [
     {
       "title": "PyTorch基金會大使社群2026年12月亮點回顧",
@@ -2506,6 +2506,21 @@
         "Implicit Neural Tokenizers",
         "language model",
         "tokenizer"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeFormer：基於潛在空間的音樂源分離技術，超越傳統四軌限制",
+      "summary": "音樂源分離旨在將立體聲錄音分解為多個獨立的音軌，以隔離特定的樂器或樂器群組。目前多數系統僅遵循鼓、貝斯、人聲等四軌慣例，而此研究突破了這項限制。這項技術對於進階音樂製作與音訊處理具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.27220",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "DeFormer",
+        "Music Source Separation",
+        "Audio"
       ],
       "related": []
     },
@@ -12956,7 +12971,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -12968,7 +12983,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 31,
+      "count": 32,
       "error": null
     },
     "nvidia_dev": {
@@ -13000,7 +13015,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "wired_ai": {
