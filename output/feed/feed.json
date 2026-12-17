@@ -1,6 +1,132 @@
 {
-  "updated_at": "2026-12-18T01:31:26.714997+08:00",
+  "updated_at": "2026-12-18T02:01:14.379547+08:00",
   "entries": [
+    {
+      "title": "Meta 的 Muse 成為你應用程式的聲音",
+      "summary": "Meta 推出了驅動 Muse 語音互動的相同模型，並正式提供給開發者使用。這讓第三方應用程式也能輕鬆整合高品質的語音互動功能。",
+      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T18:00:31+00:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "語音互動",
+        "開發者工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 現在支援以語音觸發任務、撰寫電子郵件與即時翻譯",
+      "summary": "Anthropic 的 Claude 推出新功能，允許使用者透過語音觸發任務、撰寫電子郵件，甚至能與其他人進行即時對話翻譯。這些更新大幅提升了日常辦公與跨語言溝通的便利性。",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T18:00:08+00:00",
+      "keywords": [
+        "Claude",
+        "語音助理",
+        "即時翻譯",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 PyTorch 微調 NVIDIA Nemotron 3.5 Decision",
+      "summary": "NVIDIA 開發者部落格介紹了如何使用 PyTorch 來微調 Nemotron 3.5 Decision 模型。這讓開發者能更容易地將該模型應用於決策相關的任務中。",
+      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-17T18:00:00+00:00",
+      "keywords": [
+        "Nvidia",
+        "Nemotron",
+        "PyTorch",
+        "模型微調"
+      ],
+      "related": []
+    },
+    {
+      "title": "Granite Switch 4.1.2：以 Granite Switch 擴充前沿模型",
+      "summary": "Hugging Face 釋出了關於 Granite Switch 4.1.2 的更新，探討如何利用 Granite Switch 來擴充前沿模型的能力。這為模型架構與組合提供了新的可能性。",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-17T17:52:43+00:00",
+      "keywords": [
+        "Granite Switch",
+        "Hugging Face",
+        "模型擴充"
+      ],
+      "related": []
+    },
+    {
+      "title": "PyTorch 2.16 發布日誌",
+      "summary": "PyTorch 官方正式發布了 PyTorch 2.16 版本。本次更新包含在 torch.distributed._transport 中支援 Mooncake 備用後端以連接分散式系統。",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-17T17:45:48+00:00",
+      "keywords": [
+        "PyTorch",
+        "PyTorch 2.16",
+        "Mooncake",
+        "分散式訓練"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia 董事會被要求明年就晶片走私案出庭作證",
+      "summary": "美國國會議員對 Nvidia 在涉嫌將 AI 晶片走私至中國的事件中所扮演的角色感到不滿，要求其董事會明年公開作證以尋求更多答案。此事件涉及嚴格的晶片出口管制與地緣政治議題。",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T17:42:57+00:00",
+      "keywords": [
+        "Nvidia",
+        "晶片走私",
+        "美國國會",
+        "出口管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "CCCL 中的彈性浮點數精度與分析",
+      "summary": "NVIDIA 發布了關於 CCCL 中彈性浮點數精度與分析的技術更新。這有助於開發者在高效能運算中更靈活地處理數值精度問題。",
+      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-17T17:39:15+00:00",
+      "keywords": [
+        "NVIDIA",
+        "CCCL",
+        "浮點數精度",
+        "高效能運算"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 猜想",
+      "summary": "討論關於 Claude 模型相關的猜想與觀點。這篇文章探討了大型語言模型在推理與行為上的各種推論。",
+      "url": "https://www.anthropic.com/conjectures",
+      "category": "研究",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-17T17:05:34+00:00",
+      "keywords": [
+        "Claude",
+        "AI 推理",
+        "研究"
+      ],
+      "related": []
+    },
     {
       "title": "進入 Omniverse：開發者如何利用前端 AI Agent 將想法轉化為模擬",
       "summary": "將模擬想法轉化為可運作的應用程式，需要組合資產、連接物理與渲染並檢查場景。開發者正結合前端 AI 模型與 NVIDIA Omniverse 庫來協助執行這些工作。",
@@ -64,6 +190,22 @@
       "related": []
     },
     {
+      "title": "推出用於生物醫學的 EmbeddingGemma",
+      "summary": "Google 推出了針對生物醫學領域設計的 EmbeddingGemma 模型。此模型有助於推動醫療與生物科學領域的文字與資料嵌入分析。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "keywords": [
+        "EmbeddingGemma",
+        "生物醫學",
+        "Google",
+        "嵌入模型"
+      ],
+      "related": []
+    },
+    {
       "title": "全球選舉後報告",
       "summary": "OpenAI 回顧了 ChatGPT 如何在 2026 年協助選民找到可靠資訊。該報告涵蓋了遏制 AI 濫用和保護選舉系統的努力。",
       "url": "https://openai.com/index/global-post-election-report",
@@ -90,6 +232,22 @@
         "Google Finance",
         "iOS",
         "AI insights"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 因疑似違反 Gemini 條款而暫停了我們的整個 GCP 專案",
+      "summary": "有開發者回報其整個 Google Cloud Platform 專案因疑似違反 Gemini 相關條款遭到 Google 暫停。這凸顯了雲端服務在 AI 條款審查與執行上的嚴格性與潛在風險。",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-17T16:45:43+00:00",
+      "keywords": [
+        "Google",
+        "GCP",
+        "Gemini",
+        "帳號停權"
       ],
       "related": []
     },
@@ -3294,6 +3452,22 @@
         "LLM",
         "SLM",
         "Model Collaboration"
+      ],
+      "related": []
+    },
+    {
+      "title": "Apriel Agent Preview：企業級 Agent 的高效後訓練模型",
+      "summary": "介紹基於 google/gemma4-26B-A4B-it 後訓練的開源權重企業級 Agent 模型 Apriel Agent Preview。此模型在有限的運算資源下強化了企業應用效能，同時保留了基礎模型的廣泛能力。",
+      "url": "https://huggingface.co/papers/2612.25636",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Apriel Agent",
+        "gemma4",
+        "後訓練",
+        "企業應用"
       ],
       "related": []
     },
@@ -13654,52 +13828,6 @@
         "economy"
       ],
       "related": []
-    },
-    {
-      "title": "見證 Skydive",
-      "summary": "Skydive 讓 ChatGPT 能夠即時看到並操作你的 Mac 電腦。使用者可以透過打字或語音給予指令，並在它工作時引導它。",
-      "url": "https://openai.com/index/meet-skydive",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:openai",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "keywords": [
-        "ChatGPT",
-        "Skydive",
-        "Mac"
-      ],
-      "related": []
-    },
-    {
-      "title": "保險是解答嗎？",
-      "summary": "Dean Ball 探討保險公司如何透過獨立評估來定價前沿 AI agent 在研究實驗室中失控的風險。這為 AI 安全與風險管理提供了全新的商業保險視角。",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:openai",
-      "published_at": "2026-12-14T18:00:00+00:00",
-      "keywords": [
-        "AI agents",
-        "Insurance",
-        "Risk Management"
-      ],
-      "related": []
-    },
-    {
-      "title": "Apple 執行長 John Ternus 表示他每天多次使用 AI，不只限於 Siri",
-      "summary": "Apple 高層表示公司在 AI 上並非被動，而是避免為了科技而推出技術。面對先前 AI 功能推進較慢的批評，Apple 正持續調整步調。這反映出 Apple 對於 AI 應用的審慎策略。",
-      "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-14T12:37:01-05:00",
-      "keywords": [
-        "Apple",
-        "John Ternus",
-        "Siri",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13712,7 +13840,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "microsoft_ai": {
@@ -13724,7 +13852,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "mistral": {
@@ -13732,7 +13860,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "theverge_ai": {
@@ -13744,15 +13872,15 @@
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 35,
+      "count": 36,
       "error": null
     },
     "nvidia_dev": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "ms_research": {
@@ -13768,7 +13896,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "bair": {
@@ -13788,7 +13916,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
