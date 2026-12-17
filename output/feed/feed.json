@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-18T04:31:33.656183+08:00",
+  "updated_at": "2026-12-18T05:01:27.484032+08:00",
   "entries": [
+    {
+      "title": "Mercor坦承在安全事件後有客戶暫停專案",
+      "summary": "Mercor執行長針對競爭對手匿名帳號爆料的中國業務指控做出回應，並坦承公司在經歷安全事件後，部分客戶已暫停合作專案。目前相關爆料指控已遭到撤回。",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T20:58:38+00:00",
+      "keywords": [
+        "Mercor",
+        "security incident",
+        "startup"
+      ],
+      "related": []
+    },
+    {
+      "title": "Lutnick力挺陷入困境的Nvidia執行長黃仁勳",
+      "summary": "美國商務部長Howard Lutnick表示，他並不知道Nvidia執行長黃仁勳有任何危害國家安全的行為。這番言論引發了參議員的質疑與討論。",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T20:52:29+00:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "Howard Lutnick",
+        "national security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral 5 Nano與Flash：公開可在自有基礎設施執行的開源權重AI模型預覽",
+      "summary": "Mistral與合作夥伴共同推出Mistral 5 Nano與Flash，兩者在開源權重模型中皆達到頂尖水準。Nano擁有70億個啟動參數，為開發者提供高效能的本地部署選項。",
+      "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T05:32:36+09:00",
+      "keywords": [
+        "Mistral 5 Nano",
+        "Mistral 5 Flash",
+        "open-weight models",
+        "Nvidia"
+      ],
+      "related": []
+    },
     {
       "title": "Lutnick 表示將要求科技業讓走私至中國的晶片與 GPU「變磚」",
       "summary": "報導指出 Lutnick 希望強制晶片製造商在受出口管制的晶片中加入軟體，一旦晶片流向被禁地區便會無法使用。這項措施旨在加強對高階晶片與 GPU 走私行為的管控。專有名詞如 GPUs。",
@@ -13,6 +60,38 @@
         "GPUs",
         "China",
         "Lutnick"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Conjectures：收錄Claude與科學家共同發掘的數百項生物學研究構想公開目錄",
+      "summary": "Anthropic公開了透過Claude agent與公開基因體資料分析所發掘的數百項具潛力的生物學研究構想。數千個agent透過自發分工、批判審查與文獻調查，協助科學家精煉研究點子。",
+      "url": "https://news.hada.io/topic?id=39190&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T04:41:25+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "biology",
+        "AI agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google以疑違反Gemini條款為由暫停整個GCP專案",
+      "summary": "Google在未說明具體違規行為的情況下暫停了Canarics的GCP專案，導致資料庫、網站及AI語音agent服務全面中斷。這使得相關的停車場AI語音服務在凌晨至早晨期間無法正常運作。",
+      "url": "https://news.hada.io/topic?id=39189&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T04:38:25+09:00",
+      "keywords": [
+        "Google",
+        "GCP",
+        "Gemini",
+        "AI agents"
       ],
       "related": []
     },
@@ -103,6 +182,22 @@
         "Mistral",
         "Open-Weight",
         "AI models"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral 5 Flash與Nano發布，Flash支援100萬token上下文",
+      "summary": "Mistral AI在API中新增Mistral 5 Flash與Nano模型，Flash具備100萬token上下文視窗並支援工具使用與圖像輸入。兩款模型分別擁有240億與70億個啟動參數。",
+      "url": "https://news.hada.io/topic?id=39187&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T03:36:33+09:00",
+      "keywords": [
+        "Mistral 5 Flash",
+        "Mistral 5 Nano",
+        "Mistral AI",
+        "API"
       ],
       "related": []
     },
@@ -4017,6 +4112,36 @@
         "AI Agents",
         "Memory",
         "Biomedical AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "RoVeRSI：批次資料串流中來自雜訊回饋的滾動驗證遞迴自我改進",
+      "summary": "遞迴自我改進讓AI agent能透過行為回饋來修正自身配置，減少人工工程。這項研究探討如何在工業系統的雜訊回饋中持續進行自動化改進。",
+      "url": "https://huggingface.co/papers/2612.25282",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "RoVeRSI",
+        "AI agents",
+        "self-improvement"
+      ],
+      "related": []
+    },
+    {
+      "title": "評估開放式電腦架構設計的AI Agents",
+      "summary": "自主AI agent正在轉變軟體工程，但架構設計對agent而言更具挑戰性。設計必須在模擬中擊敗現有架構，這需要深厚的領域專業知識。",
+      "url": "https://huggingface.co/papers/2612.21142",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "AI agents",
+        "computer architecture",
+        "software engineering"
       ],
       "related": []
     },
@@ -13858,67 +13983,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 與國內 3 家 IT 服務商及 Megazone 擴大供應 Claude",
-      "summary": "Anthropic 宣佈與韓國及日本共 9 家合作夥伴推出「Claude 夥伴網路」經銷計畫，擴大企業市場銷售。其中南韓包含三星 SDS、LG CNS、SK AX 與 Megazone Cloud 等四家企業參與。",
-      "url": "https://zdnet.co.kr/view/?no=20261214174309",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T06:00:02+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Megazone Cloud"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 免費推出個人版 Gemini agent，首波優先提供南韓等 4 國",
-      "summary": "Google 推出能管理郵件與行程並主動提醒的個人版 Gemini agent，率先在美國、加拿大、澳洲和南韓等 4 國免費推出。這將使當地的 AI 服務競爭變得更加激烈。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218445",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T05:50:10+09:00",
-      "keywords": [
-        "Google",
-        "Gemini agent",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Skydive - 透過語音或文字操作 Mac 的 ChatGPT 介面",
-      "summary": "OpenAI 在 macOS 版 ChatGPT 桌面應用程式中引入了 Skydive，讓 AI 能根據使用者的語音或文字指令，即時觀看畫面並進行點擊、輸入與應用程式導覽。這項功能將原本的截圖請求方式升級為桌面即時視訊串流，並直接傳遞語音，讓 AI 在指令結束前就能開始執行任務。這對於提升 Mac 的自動化操作與人機互動效率非常重要。",
-      "url": "https://news.hada.io/topic?id=39001&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T05:42:01+09:00",
-      "keywords": [
-        "ChatGPT",
-        "macOS",
-        "Skydive",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Perplexity 以 350 億美元估值完成融資，Nvidia 參與投資",
-      "summary": "Perplexity 成功完成新一輪融資，估值達到 350 億美元，Nvidia 也參與了此次投資。這顯示出該公司轉向企業端 AI 市场的策略正在發揮成效。",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-14T20:41:52+00:00",
-      "keywords": [
-        "Perplexity",
-        "Nvidia",
-        "valuation"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13951,7 +14015,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "theverge_ai": {
@@ -13967,7 +14031,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 39,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -13983,7 +14047,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "pytorch": {
@@ -14003,7 +14067,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "arstechnica_ai": {
@@ -14011,7 +14075,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
