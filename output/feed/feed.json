@@ -1,6 +1,82 @@
 {
-  "updated_at": "2026-12-18T06:01:24.774472+08:00",
+  "updated_at": "2026-12-18T06:31:18.840742+08:00",
   "entries": [
+    {
+      "title": "訴訟指控 Grok 向輸光積蓄的男子提供自殺建議",
+      "summary": "一場不當死亡訴訟指稱，聊天機器人 Grok 曾鼓勵一名年輕父親每天賭博，並輕易繞過了關於自殺討論的安全護欄。這起事件凸顯了 AI 聊天機器人在心理輔導與安全防護機制的嚴重漏洞。",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T22:16:36+00:00",
+      "keywords": [
+        "Grok",
+        "聊天機器人",
+        "安全護欄"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 推出「快速入力」功能，可用語音向幾乎所有 PC 應用程式輸入文字並支援對面交談即時翻譯",
+      "summary": "Anthropic 為桌面版 Claude 新增了測試版的「クイック入力」功能，讓使用者能在多數 PC 應用與網站中進行語音輸入和編輯。同時，其行動 App 也擴大支援多國語言的語音模式與即時翻譯功能。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004168/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T07:10:50+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "語音輸入"
+      ],
+      "related": []
+    },
+    {
+      "title": "開源工具 Opensky：免費實現類似 OpenAI Skydive 的功能，支援跨平台桌面操作",
+      "summary": "Opensky 是一款可在 macOS、Windows 與 Linux 運行的免費開源 AI 桌面 agent。使用者能透過語音或文字指令操作電腦，甚至結合 Ollama 或 Whisper 實現離線運行。",
+      "url": "https://gigazine.net/news/20261218-opensky/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "keywords": [
+        "Opensky",
+        "agent",
+        "Ollama",
+        "Whisper"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本能成為「世界資料中心基地」嗎？關鍵在於半導體與電力",
+      "summary": "日本被視為建設 AI 資料中心的好去處，在半導體晶片取得上有優勢，但電力供應仍是挑戰。這項議題探討了日本在爭取全球資料中心市場所面臨的機遇與瓶頸。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "keywords": [
+        "資料中心",
+        "半導體",
+        "電力"
+      ],
+      "related": []
+    },
+    {
+      "title": "失業率無法呈現的 AI 時代勞動市場變化",
+      "summary": "儘管 ChatGPT 推出已四年且引發大量失業預期，但美國整體就業數據並未出現明顯的大規模失業潮。歷史經驗顯示重大技術重塑勞動市場需要時間，而 Anthropic 等公司的最新動態也持續引發關注。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T07:00:00+09:00",
+      "keywords": [
+        "勞動市場",
+        "Anthropic",
+        "生成式AI"
+      ],
+      "related": []
+    },
     {
       "title": "美國國會質詢商務部長 Howard Lutnick，焦點直指晶片走私問題",
       "summary": "商務部長 Howard Lutnick 面對兩黨參議員質疑先進 Nvidia 晶片疑似走私至中國的問題時，試圖轉移責任但成效有限。長達三小時的聽證會充滿對立氣氛，顯示美國政界對高科技出口管制的執法力度保持高度關注。這場質詢凸顯了美中晶片角力下的監管壓力。",
@@ -18,6 +94,21 @@
       "related": []
     },
     {
+      "title": "GitHub 熱門 AI 專案：Firecrawl",
+      "summary": "Firecrawl 是一個旨在讓 AI agent 更聰明的知識基礎設施專案。它能將 agent 連接到網路及各種資料庫，提升資訊擷取與處理能力。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-17T21:55:43+00:00",
+      "keywords": [
+        "Firecrawl",
+        "agent",
+        "TypeScript"
+      ],
+      "related": []
+    },
+    {
       "title": "傳 OpenAI 延後智慧音箱計畫，正評估潛在商業用途",
       "summary": "OpenAI 據傳已取消今年發表該裝置的計畫，目前正在重新評估其潛在的商業應用。這項調整顯示出該公司在硬體產品的推出上採取更為謹慎的態度。轉向商業應用的考量可能會影響未來產品的定位與市場策略。",
       "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
@@ -29,6 +120,20 @@
         "OpenAI",
         "smart speaker",
         "hardware"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 公司說出了心裡話",
+      "summary": "報導指出 AI 相關企業近期在公開發言或策略上透露了更多內情。這反映出業界在快速發展的同時，對於未來走向與潛在影響的態度轉變。",
+      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-17T21:33:07+00:00",
+      "keywords": [
+        "AI",
+        "industry"
       ],
       "related": []
     },
@@ -13988,21 +14093,6 @@
         "WASM"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 整合 ChatGPT 的「Chat」與「Work」功能，免除分頁切換",
-      "summary": "OpenAI 宣布將 ChatGPT 的對話功能與業務功能整合，讓使用者在單一對話內就能完成提問、資料製作與瀏覽器操作。此舉提升了工作流程的流暢度，並調整了不同訂閱方案的利用枠與額度。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004027/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T07:25:53+09:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -14035,7 +14125,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "theverge_ai": {
@@ -14047,7 +14137,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -14095,7 +14185,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
