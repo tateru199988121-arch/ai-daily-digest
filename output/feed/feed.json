@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-17T14:01:49.483047+08:00",
+  "updated_at": "2026-12-17T14:31:59.212484+08:00",
   "entries": [
+    {
+      "title": "「攻擊者使用AI武器、防禦者使用傳統工具...須防止第二起LG能源解決方案事件」",
+      "summary": "專家指出，為將類似LG能源解決方案系統癱瘓的事件傷害降到最低，必須將AI資安提升至CEO的經營議程，甚至擴大至國家層級的應對體系。這是在OpenAI舉辦的「防禦者時間」記者會座談會中所提出的核心觀點。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218560",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T15:28:48+09:00",
+      "keywords": [
+        "OpenAI",
+        "AI 資安",
+        "LG에너지솔루션"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車集團延攬三星SDS出身的AI專家新계영副社長擔任現代AutoEver首長",
+      "summary": "現代汽車集團進行2026年定期高階主管人事改組，網羅三星SDS出身的生成式AI專家新계영擔任現代AutoEver代表이사。此舉意在加速集團的AX轉型以及軟體定義車輛（SDV）的發展步伐。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218559",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T15:26:49+09:00",
+      "keywords": [
+        "現代汽車",
+        "現代AutoEver",
+        "生成式AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "UMOS ONE推出智慧倉儲管理解決方案「ItStock」",
+      "summary": "UMOS ONE發表了整合倉儲管理、貨物運輸、車輛管制與企業接駁車的物流與行動整合品牌「It」，並正式推出智慧倉儲管理解決方案「ItStock 1.0」。這是該公司整合後的首款代表性產品。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218567",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T15:22:34+09:00",
+      "keywords": [
+        "UMOS ONE",
+        "ItStock",
+        "智慧倉儲"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta曾將AI使用率納入人事考核，明年起改採「代幣預算制」",
+      "summary": "Meta宣佈從明年1月起，將依據不同職軍為員工分配每月AI代幣使用預算。這顯示Meta在推動AI普及一年後，開始轉向更加嚴格的內部成本控管。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218568",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T15:09:44+09:00",
+      "keywords": [
+        "Meta",
+        "AI tokens",
+        "Cost management"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google推出Gemini Titanium資安模型！48小時助研究員找出逾百個零時差漏洞",
+      "summary": "考量模型具備強大的攻擊與防禦能力，Google僅向通過額外資格及安全審查的機構開放Gemini Titanium的使用權限。該模型在48小時內協助研究員找出了超過一百個零時差漏洞。",
+      "url": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-17T14:09:00+08:00",
+      "keywords": [
+        "Gemini Titanium",
+        "資安",
+        "零時差漏洞"
+      ],
+      "related": []
+    },
+    {
+      "title": "[專欄] 已定等級，未定故事",
+      "summary": "自ChatGPT問世以來，社會各界積極討論如何在不損害AI創新與新技術發展的前提下，兼顧使用者權利與個人隱私保護。法務法人太平洋的AI團隊將透過專欄探討資訊社會中AI與隱私保護的平衡之道。",
+      "url": "https://zdnet.co.kr/view/?no=20261217135957",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T14:58:27+09:00",
+      "keywords": [
+        "ChatGPT",
+        "個人隱私",
+        "AI 規範"
+      ],
+      "related": []
+    },
     {
       "title": "馬斯克 SpaceX 傳攜手博通與台積電，推進自研 AI 晶片計畫",
       "summary": "SpaceX 計劃委託台積電代工生產自研 AI 晶片，並與博通合作設計。此舉顯示馬斯克在 AI 硬體供應鏈上的佈局，避開了自有晶圓廠的限制。",
@@ -34,6 +124,21 @@
       "related": []
     },
     {
+      "title": "打造更聰明的冰箱與電飯鍋：CrowdWorks建立AI家電資料集",
+      "summary": "CrowdWorks獲得產業通商資源部的AI應用產品快速商用化支援事業專案，著手建立「AI家電資料集與應用平台」。此舉旨在降低家電製造商獲取AI學習資料的負擔，並支援AI家電的快速商用化。",
+      "url": "https://zdnet.co.kr/view/?no=20261217144227",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T14:42:27+09:00",
+      "keywords": [
+        "CrowdWorks",
+        "AI家電",
+        "資料集"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 攜手 Arm 推進模型硬體標準 MHS，擴展 AI Agent 應用場景",
       "summary": "Anthropic 與 Arm 合作開發模型硬體標準（MHS），旨在讓 AI Agent 能直接操作機器人、感測器及工廠設備。此舉將 AI 的控制能力從軟體層面延伸至實體工業硬體。",
       "url": "https://www.inside.com.tw/article/43197-arm-anthropic-mhs-ai-agents-robots",
@@ -46,6 +151,21 @@
         "Arm",
         "MHS",
         "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Legola攜手栗村加快進攻韓國法律AI市場",
+      "summary": "韓國法律事務所栗村已將法律專家專用AI agent平台「Legola」全面導入全社。此次合作有助於加速Legola在韓國法律AI市場的佈局，並提升法律領域的資料審查與文件編寫效率。",
+      "url": "https://zdnet.co.kr/view/?no=20261217142819",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T14:28:19+09:00",
+      "keywords": [
+        "Legola",
+        "AI agent",
+        "法律AI"
       ],
       "related": []
     },
@@ -1309,6 +1429,21 @@
       "related": []
     },
     {
+      "title": "超越試誤：轉向可靠全模態影片生成的典範轉移",
+      "summary": "本文推出了PixVerse-Omni，據作者所知，這是全球首款能夠原生生成2K解析度、長達90秒影片的影片模型。單一骨幹網路支援從文字、圖片與多模態參考進行生成與編輯，無需進行任務或模態路由。",
+      "url": "https://huggingface.co/papers/2612.25958",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "PixVerse-Omni",
+        "video generation",
+        "multimodal"
+      ],
+      "related": []
+    },
+    {
       "title": "殘差有序動作標記化",
       "summary": "動作標記化是視覺-語言-動作（VLA）模型中自回歸策略的關鍵，作為機器人學習中連續控制與離散標記序列間的重要介面。現有的動作標記化器通常需要生成完整的序列，該研究探討了相關的改進與應用。",
       "url": "https://huggingface.co/papers/2612.00919",
@@ -1399,6 +1534,21 @@
         "VLM",
         "Robotics",
         "Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "數位世界模型：透過學習基礎設施物理特性提供雲端預測",
+      "summary": "本文介紹了數位世界模型（DWMs），這是一系列學習雲端物理特性的新型世界模型。雲端基礎設施停機每年造成數千億美元損失，而AI agent正以機器速度增加系統故障與安全漏洞。",
+      "url": "https://huggingface.co/papers/2612.26213",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Digital World Models",
+        "cloud infrastructure",
+        "AI agents"
       ],
       "related": []
     },
@@ -1565,6 +1715,21 @@
         "Streaming Video",
         "MLLM",
         "Self-Distillation"
+      ],
+      "related": []
+    },
+    {
+      "title": "噪聲潛在語義的重要性：推動多模態合成VAE的重建與擴散前沿",
+      "summary": "變分自編碼器（VAE）作為潛在擴散模型的核心組件，長期以來被認為存在重建與擴散困境。最新研究表明，將其乾淨的潛在空間與預訓練表徵對齊可以緩解這種張力。",
+      "url": "https://huggingface.co/papers/2612.27231",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "VAE",
+        "multimodal",
+        "latent diffusion"
       ],
       "related": []
     },
@@ -12931,188 +13096,6 @@
         "Fed"
       ],
       "related": []
-    },
-    {
-      "title": "Meta 與 NVIDIA 透過 Vera Rubin 將 8,160 億參數模型訓練效率提升 4 倍",
-      "summary": "Meta 與 NVIDIA 利用次世代 AI 運算平台 Vera Rubin NVL72，將 8,160 億參數規模模型的訓練效率提升至原本的最多 4 倍。這項成果結合了硬體效能改善與開源訓練軟體的最佳化。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218426",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T15:27:32+09:00",
-      "keywords": [
-        "Meta",
-        "NVIDIA",
-        "Vera Rubin",
-        "PyTorch"
-      ],
-      "related": []
-    },
-    {
-      "title": "背景勳副總理：「『大家的 AI』成長紅利，將回饋給全體國民」",
-      "summary": "南韓政府將向參與改善大眾 AI 服務「大家的 AI」的國民提供獎勵。科學技術情報通信部部長背景勳表示，將對在使用服務過程中提供實用技巧、錯誤回報及資料與回饋的國民給予各種優惠。",
-      "url": "https://zdnet.co.kr/view/?no=20261214150323",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T15:24:05+09:00",
-      "keywords": [
-        "大家的 AI",
-        "科學技術情報通信部",
-        "AI 服務"
-      ],
-      "related": []
-    },
-    {
-      "title": "個人化 Harness 套件：讓 AI 程式碼代理準時記住我的規則",
-      "summary": "一位擁有24年經驗的遊戲企劃人員公開了解決AI編碼代理因規則過長而被截斷問題的個人套件。透過在正確的時刻僅載入所需的規則，確保AI能有效遵循開發指令。",
-      "url": "https://news.hada.io/topic?id=38972&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T15:21:06+09:00",
-      "keywords": [
-        "AI coding",
-        "agent",
-        "developer tools"
-      ],
-      "related": []
-    },
-    {
-      "title": "哈佛「全球最難數學課」修課人數創新高，學生在 AI 顛覆數學界潮下求學",
-      "summary": "哈佛大學知名的極難數學課 Math 55 今年選課人數達到 70 人的歷史新高紀錄。在人工智慧迅速顛覆數學界的時代背景下，吸引了更多學生投入學習。",
-      "url": "https://technews.tw/2026/12/14/the-worlds-hardest-math-class-has-a-brutal-new-problem-and-ai-cant-solve-it/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T06:20:47+00:00",
-      "keywords": [
-        "AI",
-        "哈佛大學",
-        "Math 55"
-      ],
-      "related": []
-    },
-    {
-      "title": "Inticube 推出基於官方 IP 的 AI 角色對話服務「後츄」",
-      "summary": "Inticube 推出套用「機器人泰拳V」與多部網路漫畫登場人物的 AI 角色對話服務「後츄」（WhoChu）。使用者可與官方授權的漫畫角色及經典動畫人物進行符合其獨特性格與世界觀的對話。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218429",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T15:16:00+09:00",
-      "keywords": [
-        "Inticube",
-        "WhoChu",
-        "AI character"
-      ],
-      "related": []
-    },
-    {
-      "title": "海南郡建立各農田氣象災害與病蟲害預測管制系統，並引入 AI 諮詢",
-      "summary": "韓國海南郡針對露天稻米種植戶，推動建立整合氣象災害與病蟲害風險預測的管制系統。該系統將串聯農田數據與農촌진흥청的預測服務，並導入支援病蟲害診斷與農業諮詢的 AI 聊天機器人。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218399",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T15:13:21+09:00",
-      "keywords": [
-        "Haenam",
-        "AI chatbot",
-        "agriculture"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 KakaoTalk 預訂 KTX、接收稅務退稅通知：Kakao 公布「Talk Talk Doctor」",
-      "summary": "Kakao 推出無需額外安裝應用程式即可在 KakaoTalk 上使用的 AI 服務「Talk Talk Doctor」。該服務不僅能回答日常問題，還支援 KTX 車票預訂、電子證書發放以及公共設施預約等實際服務操作。",
-      "url": "https://zdnet.co.kr/view/?no=20261214150842",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T15:12:49+09:00",
-      "keywords": [
-        "KakaoTalk",
-        "Talk Talk Doctor",
-        "AI 服務"
-      ],
-      "related": []
-    },
-    {
-      "title": "GIST 推動結合氣象、路面與車輛數據的車電零件壽命預測 AI 開發",
-      "summary": "光州科學技術院（GIST）正推動開發一項 AI，結合實際車輛行駛數據與氣象、路面資訊，以分析車輛電子零件故障原因並預測其剩餘壽命。該專案已選定得標企業，旨在自動計算出適合內耐久性試驗的溫濕度與震動條件。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218398",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T15:12:00+09:00",
-      "keywords": [
-        "GIST",
-        "AI",
-        "automotive"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 支出飆、網路泡沫重演？美銀存疑：差異在獲利",
-      "summary": "美國科技巨擘持續大舉投資人工智慧，預估 2027 年資本支出將突破 1 兆美元。美國銀行對此存疑，並指出與過去網路泡沫的最大差異在於實際獲利表現。",
-      "url": "https://finance.technews.tw/2026/12/14/bofa-sees-real-earnings-supporting-ai-stocks/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T06:10:23+00:00",
-      "keywords": [
-        "AI",
-        "美銀",
-        "資本支出"
-      ],
-      "related": []
-    },
-    {
-      "title": "不公開數據也能安全進行 AI 學習：「Zkrypto」奪下南韓科技部 AI 冠軍賽首獎",
-      "summary": "隱私保護安全技術企業 Zkrypto 憑藉多機構聯合分析平台「zkCohort」，在南韓科學技術情報通信部主辦的「2026 AI Champion」國內 AI 賽道決賽中奪冠。該平台允許各機構在不洩漏敏感原始數據的情況下，將資訊結合併進行 AI 分析。",
-      "url": "https://zdnet.co.kr/view/?no=20261214150913",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T15:09:13+09:00",
-      "keywords": [
-        "Zkrypto",
-        "zkCohort",
-        "隱私保護"
-      ],
-      "related": []
-    },
-    {
-      "title": "[金基응的 AI 롱호라이즌] 短暫視野無法觸及的事物",
-      "summary": "國家 AI 研究據點中心主任兼 KAIST 教授金基응發表專欄，探討強化學習中的「長視野（long-horizon）」概念，即 AI 如何在漫長時間軸上進行決策。該系列將在未來一年內探討橫跨技術、市場、政策與人才的關鍵問題。",
-      "url": "https://zdnet.co.kr/view/?no=20261214140011",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T15:05:38+09:00",
-      "keywords": [
-        "強化學習",
-        "Long-Horizon",
-        "AI 決策"
-      ],
-      "related": []
-    },
-    {
-      "title": "普及型 AI 服務時代，「大家的 AI」於 15 日正式出擊",
-      "summary": "由政府與民間企業共同推動的「大家的 AI」大眾化服務於 15 日正式啟動。民眾可透過智慧型手機、PC 網頁、電話、文字訊息及 TV 等多種管道，使用 AI 進行資訊搜尋、預約及公共服務申請。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218421",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T15:03:14+09:00",
-      "keywords": [
-        "大家的 AI",
-        "public service",
-        "SKT",
-        "Kakao"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13161,7 +13144,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 20,
+      "count": 23,
       "error": null
     },
     "nvidia_dev": {
@@ -13205,11 +13188,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -13229,7 +13212,7 @@
       "error": null
     },
     "kr_zdnet": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "kr_geeknews": {
