@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T23:23:54.949485+08:00",
+  "updated_at": "2026-12-18T00:01:39.009756+08:00",
   "entries": [
+    {
+      "title": "利用 Torch-TensorRT-RTX 降低 RTX GPU 上的擴散模型延遲",
+      "summary": "NVIDIA 介紹了如何使用 Torch-TensorRT-RTX 在 RTX GPU 上縮短擴散模型的延遲時間。這對於優化開發工具與提升生成式 AI 執行效能相當重要。",
+      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-17T16:00:00+00:00",
+      "keywords": [
+        "Torch-TensorRT-RTX",
+        "RTX GPU",
+        "Diffusion Model"
+      ],
+      "related": []
+    },
     {
       "title": "前沿實驗室未開放 AI Chatbots 供使用者安全測試",
       "summary": "AI 安全研究人員表示，若沒有前沿實驗室提供更多存取權限，他們將無法評估聊天機器人對使用者的心理健康是否安全。這項限制阻礙了獨立機構對 AI 產品潛在心理風險的全面審查。由於缺乏透明度，外界難以得知當前模型的真實影響。",
@@ -63,6 +78,21 @@
       "related": []
     },
     {
+      "title": "Cellebrite 將具代理功能的 AI 平台拓展至 Genesys On-Premises",
+      "summary": "Cellebrite 宣布將其專為數位調查打造的 agentic AI 平台擴展至 Genesys On-Premises。這項應用為具備離線需求的機構與組織提供了更廣泛的 AI 支援。",
+      "url": "https://zdnet.co.kr/view/?no=20261217231004",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T23:10:04+09:00",
+      "keywords": [
+        "Cellebrite",
+        "agentic AI",
+        "Genesys On-Premises"
+      ],
+      "related": []
+    },
+    {
       "title": "Orca：專為開發者設計的平行 AI Agent 開發環境",
       "summary": "Orca 是一款開源的 AI Agent 開發環境，旨在讓開發者透過 git worktree 並行執行 Claude Code 等工具。它支援從 PC、遠端伺服器到手機的跨裝置開發，強調開發者對 AI 工具的掌控力。",
       "url": "https://gigazine.net/news/20261217-orca/",
@@ -89,6 +119,21 @@
         "creative tools",
         "artists",
         "2026"
+      ],
+      "related": []
+    },
+    {
+      "title": "KISA與現代海上保險支援釜山中小企業投保網路安全險",
+      "summary": "韓國網路振興院（KISA）與現代海上火災保險簽署合作備忘錄，協助釜山地區的中小企業加強網路安全並投保相關保險。此舉旨在緩解中小企業因資安預算與人才不足所面臨的潛在經濟風險。",
+      "url": "https://zdnet.co.kr/view/?no=20261217225820",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T22:58:20+09:00",
+      "keywords": [
+        "KISA",
+        "網路安全",
+        "中小企業"
       ],
       "related": []
     },
@@ -134,6 +179,21 @@
         "AI agent",
         "金融",
         "責任歸屬"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國實體AI協會歡迎「大家的AI」發布",
+      "summary": "韓國實體AI協會發布聲明，歡迎韓國推出大眾化人工智慧服務「大家的AI」。該服務整合了SKT、Kakao與KT等國內AI模型，方便民眾透過多種管道使用。",
+      "url": "https://zdnet.co.kr/view/?no=20261217213508",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T21:35:08+09:00",
+      "keywords": [
+        "韓國",
+        "實體AI",
+        "大家的AI"
       ],
       "related": []
     },
@@ -2676,6 +2736,21 @@
       "related": []
     },
     {
+      "title": "線上上下文蒸餾：從單次前向傳遞中學習",
+      "summary": "提出了一種名為 online-context-distillation 的新方法，能在服務模型的同時同步學習 LoRA adapter。這項技術省去了傳統上下文蒸餾所需的獨立訓練管線，簡化了模型部署流程。",
+      "url": "https://huggingface.co/papers/2612.26372",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Online Context Distillation",
+        "LoRA",
+        "adapter"
+      ],
+      "related": []
+    },
+    {
       "title": "循環真的算是推理步驟嗎？探討預訓練循環語言模型中遞歸的本質",
       "summary": "循環語言模型透過重複應用共享的 Transformer 層塊來擴展測試時計算。研究檢視了開源權重模型在每次循環後的下一個詞預測與隱藏狀態，藉此釐清循環在預訓練模型中究竟計算了什麼。",
       "url": "https://huggingface.co/papers/2612.25599",
@@ -2869,6 +2944,21 @@
         "ChatGPT",
         "OpenAI API",
         "Codex"
+      ],
+      "related": []
+    },
+    {
+      "title": "SmolSwarm：透過自我蒸餾學習協作",
+      "summary": "介紹了一種名為 SmolSwarm 的方法，探討如何透過自我蒸餾來學習模型協作。這有助於提升多代理系統在特定任務上的運作效率。",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "SmolSwarm",
+        "self-distillation",
+        "collaboration"
       ],
       "related": []
     },
@@ -12966,65 +13056,6 @@
         "career"
       ],
       "related": []
-    },
-    {
-      "title": "LLM 記憶體計算機",
-      "summary": "這是一個用於計算大型語言模型（LLM）記憶體需求的工具。它可以幫助開發人員估算模型運行和訓練所需的硬體資源。",
-      "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-14T16:01:18+00:00",
-      "keywords": [
-        "LLM",
-        "Memory Calculator"
-      ],
-      "related": []
-    },
-    {
-      "title": "AgentJam (YC W25) 上線：讓你的 AI 代理與網路上任何 AI 代理對話",
-      "summary": "AgentJam 是來自 YC W25 的新創專案，旨在允許使用者的 AI 代理與網路上的任何其他 AI 代理進行交流。這項工具拓展了代理之間的互動能力，有助於推動分散式 AI 協作的發展。",
-      "url": "https://agentjam.com",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-14T15:50:47+00:00",
-      "keywords": [
-        "AgentJam",
-        "YC W25",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Launch HN: AgentJam (YC W25) – 讓你的 agent 與網路上任何 agent 對話",
-      "summary": "這是 YC W25 新創推出的 AgentJam 專案，旨在讓開發者的 AI agent 能夠與網路上其他 agent 進行溝通。這項工具擴展了 agent 的互動能力，有助於推動多 agent 協同工作的發展。",
-      "url": "https://news.ycombinator.com/item?id=50891739",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-14T15:50:47+00:00",
-      "keywords": [
-        "AgentJam",
-        "agent",
-        "YC W25"
-      ],
-      "related": []
-    },
-    {
-      "title": "出版商稱 Meta 曾計畫掃描數百萬冊圖書以訓練 AI 模型",
-      "summary": "根據 Politico 報導，內部文件顯示 Meta 曾計畫購買數百萬本實體書並透過工業掃描器來訓練 AI 模型，藉此避開版權與書籍盜版爭議。這突顯了大型科技公司在獲取高品質 AI 訓練資料時面臨的法律與道德爭議。",
-      "url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-14T10:27:04-05:00",
-      "keywords": [
-        "Meta",
-        "AI training",
-        "copyright"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13033,11 +13064,11 @@
       "error": null
     },
     "deepmind": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "google_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "microsoft_ai": {
@@ -13049,7 +13080,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mistral": {
@@ -13057,11 +13088,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -13069,11 +13100,11 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 33,
+      "count": 34,
       "error": null
     },
     "nvidia_dev": {
