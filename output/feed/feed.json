@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-17T15:01:36.343889+08:00",
+  "updated_at": "2026-12-17T15:31:05.075866+08:00",
   "entries": [
+    {
+      "title": "商務部長人選拉特尼克聽證會前夕，幕後角力白熱化",
+      "summary": "隨著涉及輝達晶片非法流入中國等爭議，商務部長人選霍華德·拉特尼克將出席聽證會。這場聽證會引發了各方在檯面下的激烈角力與政治攻防。相關發展備受國際科技與貿易界關注。",
+      "url": "https://gigazine.net/news/20261217-lutnick-congressional-hearing-opposition-research/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T16:20:00+09:00",
+      "keywords": [
+        "Howard Lutnick",
+        "NVIDIA",
+        "US Commerce Department"
+      ],
+      "related": []
+    },
+    {
+      "title": "T머니모빌리티 表示內部 PG 系統遭駭，交通服務與金錢未受影響",
+      "summary": "Tmoney Mobility 的電子支付代理管理員系統遭到外部攻擊，導致結算與員工等相關資訊外洩。該公司在發現異常後已立即封鎖攻擊路徑並暫停系統運作。官方表示交通服務本身與金錢皆未受到實質損害。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218574",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T16:19:37+09:00",
+      "keywords": [
+        "Tmoney Mobility",
+        "Security Breach",
+        "PG"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-6.3 Astra 透過手部動作影片推測智慧型手機密碼",
+      "summary": "OpenAI 的模型「GPT-6.3 Astra」在智慧型手機畫面未露出的情況下，僅透過手部動作影片就成功推測出手機密碼。在相關實驗中，該模型在 5 次測試中有 4 次將正確答案包含在候選名單中。這項測試凸顯了影像分析模型在動態捕捉與資安推論上的潛在風險。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218573",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T16:18:21+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 與 Arm 合作開發 AI 硬體連接標準，擴展至機器人與工廠設備",
+      "summary": "Anthropic 與 Arm 正在合作開發「模型硬體標準 (MHS)」，將 AI 連結範圍從軟體擴展到機器人與工廠設備等物理硬體。這是繼 Anthropic 推出模型上下文協議 (MCP) 後，在硬體標準化上的進一步跨界嘗試。此舉有助於推動 AI 代理與實體設備的深度整合。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218571",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T16:02:27+09:00",
+      "keywords": [
+        "Anthropic",
+        "Arm",
+        "MCP",
+        "MHS"
+      ],
+      "related": []
+    },
     {
       "title": "Google公開判斷專用AI「Gemini Decision 2」，提升效能並維持價格",
       "summary": "Google推出多模態判斷專用模型「Gemini Decision 2」，不以生成語句為主，而是對特定問題回傳機率或分數等判斷結果。在累積判斷請求突破300億次後，此後續模型進一步提升了效能與速度。",
@@ -88,6 +149,21 @@
         "UMOS ONE",
         "ItStock",
         "智慧倉儲"
+      ],
+      "related": []
+    },
+    {
+      "title": "最苦澀的教訓",
+      "summary": "理查·瑟頓的「苦澀教訓」指出，利用大量運算資源的通用方法最終會勝過人類設計的複雜演算法。作者將其延伸為機器人學習的重要性排序，並舉例說明正確選擇任務與數據往往比複雜演算法更重要。這對機器學習領域的研究方針具有深遠的啟示。",
+      "url": "https://news.hada.io/topic?id=39157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T15:17:23+09:00",
+      "keywords": [
+        "The Bitterest Lesson",
+        "Machine Learning",
+        "Rich Sutton"
       ],
       "related": []
     },
@@ -1489,6 +1565,21 @@
       "related": []
     },
     {
+      "title": "接受、修復或重新開始：步級風險感知 SLM-LLM 協作",
+      "summary": "大型語言模型與小型語言模型的協作能有效平衡推理品質與計算效率。現有方法通常透過回應層級的信心來決定協作，而本文提出更細緻的步級風險感知合作機制。這有助於在維持準確度的同時，進一步降低 AI 運算成本。",
+      "url": "https://huggingface.co/papers/2612.07094",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "SLM",
+        "Model Collaboration"
+      ],
+      "related": []
+    },
+    {
       "title": "殘差有序動作標記化",
       "summary": "動作標記化是視覺-語言-動作（VLA）模型中自回歸策略的關鍵，作為機器人學習中連續控制與離散標記序列間的重要介面。現有的動作標記化器通常需要生成完整的序列，該研究探討了相關的改進與應用。",
       "url": "https://huggingface.co/papers/2612.00919",
@@ -1609,6 +1700,36 @@
         "BOXBOX",
         "agent",
         "optimization"
+      ],
+      "related": []
+    },
+    {
+      "title": "Lorikeet：用於全景攝影、感知與編輯的統一多模態模型",
+      "summary": "全景相機普及使全景捕捉更容易，但現有管線通常需要先拼接影像再傳給不同的下游模型。本文提出 Lorikeet 模型來解決這項需求，能統一處理全景相機的各種特性。這有助於簡化全景影像處理流程，提升多模態模型的運作效率。",
+      "url": "https://huggingface.co/papers/2612.26249",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Lorikeet",
+        "Multimodal Model",
+        "Panoramic Photography"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cardea：學習機器人策略應多大程度依賴想像力",
+      "summary": "聯合影音動作模型會在每個動作區塊生成想像中的未來，供動作參考。然而，完全依賴或完全不依賴想像力的策略在不同任務上各有優劣，因此本文提出了 Cardea 來尋求平衡。這項研究有助於優化機器人決策策略，提升多任務處理表現。",
+      "url": "https://huggingface.co/papers/2612.27229",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Cardea",
+        "Robot Policies",
+        "World Action Models"
       ],
       "related": []
     },
@@ -12914,186 +13035,6 @@
         "Gemini"
       ],
       "related": []
-    },
-    {
-      "title": "Ideogram 4.6 Dev 等 5 款 AI 模型新作發表",
-      "summary": "Ideogram 推出了 93 億參數規模的開源圖像生成與編輯模型 Ideogram 4.6 Dev。該模型支援文字生成圖像以及透過自然語言指令修改現有圖像，供開發者下載並應用於服務中。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218439",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T16:25:50+09:00",
-      "keywords": [
-        "Ideogram",
-        "open-weight",
-        "image generation"
-      ],
-      "related": []
-    },
-    {
-      "title": "SK電訊推出「A.dot All」讓長者也能用語音輕鬆使用AI",
-      "summary": "SK電訊代表在「眾人的AI」發表會上介紹新服務「A.dot All」，讓不熟悉應用程式操作的長者能直接透過通話詢問並獲取福利資訊。這展現了跨越數位落差、讓全民便利使用AI的願景。",
-      "url": "https://zdnet.co.kr/view/?no=20261214162352",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T16:25:48+09:00",
-      "keywords": [
-        "SK텔레콤",
-        "A.dot All",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國카카오推出全民AI助理「톡톡박사」推動大眾化",
-      "summary": "韓國카카오推出了結合5000萬用戶通訊軟體的AI助理「톡톡박사」，旨在處理日常繁瑣業務並推動AI大眾化。未來更計畫讓用戶與小商家的AI代理人相互溝通，直接完成預約等工作。",
-      "url": "https://zdnet.co.kr/view/?no=20261214161503",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T16:19:18+09:00",
-      "keywords": [
-        "카카오",
-        "톡톡박사",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "台股跌破 4 萬點何時止穩回升？統一投信董永寬：關鍵轉折看兩大訊號",
-      "summary": "台股跌破 4 萬點大關後陷入震盪修正，投資人對 AI 產業的投資放緩感到疑慮。統一投信總經理董永寬指出，後續須觀察兩大訊號來判斷市場何時能止穩回升。",
-      "url": "https://finance.technews.tw/2026/12/14/00428a/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T07:16:13+00:00",
-      "keywords": [
-        "台股",
-        "AI",
-        "統一投信"
-      ],
-      "related": []
-    },
-    {
-      "title": "專家指出：優先善用AI代理人的企業將能掌握商業契機",
-      "summary": "學者在「卡카오 業務展 2026」中指出，隨著進入代理式AI時代，企業應轉向說服AI代理人並善用其提升生產力。率先應用AI代理人的企業將能在市場中取得競爭優勢。",
-      "url": "https://zdnet.co.kr/view/?no=20261214160140",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T16:12:22+09:00",
-      "keywords": [
-        "AI agent",
-        "KAIST",
-        "生產力"
-      ],
-      "related": []
-    },
-    {
-      "title": "SAS利用AI與數據分析技術打擊保險詐欺",
-      "summary": "面對透過社群媒體組織化與生成式AI偽造證明資料的新型保險詐欺，SAS運用AI與數據分析來追蹤異常理賠。此技術有助於自動化調查流程並減少保險金流失。",
-      "url": "https://zdnet.co.kr/view/?no=20261214161009",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T16:11:56+09:00",
-      "keywords": [
-        "SAS",
-        "AI agent",
-        "保險詐欺"
-      ],
-      "related": []
-    },
-    {
-      "title": "與台積電競爭 17 年！中芯創辦人嘆「三大關鍵」難複製：張忠謀早已定調",
-      "summary": "中芯國際共同創辦人謝志峰在專訪中談到台積電最難被複製的核心，認為關鍵在於企業文化與張忠謀早已定調的營運模式。這些特質讓競爭對手在 17 年間難以輕易模仿。",
-      "url": "https://technews.tw/2026/12/14/smic-see-tsmc/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T07:10:34+00:00",
-      "keywords": [
-        "台積電",
-        "中芯國際",
-        "張忠謀"
-      ],
-      "related": []
-    },
-    {
-      "title": "彭博 2027 經濟八大風險台海入列，若開戰全球損失逾 165 兆",
-      "summary": "彭博社分析了明年的全球經濟八大風險，並將台海衝突列為重大威脅之一。報導指出，若戰事導致台灣半導體供應中斷，將對全球造成超過 165 兆的巨大損失。",
-      "url": "https://technews.tw/2026/12/14/bloomberg-2027-economic-risks-taiwan-strait-conflict-global-losses/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T07:10:00+00:00",
-      "keywords": [
-        "彭博",
-        "台海衝突",
-        "半導體"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓總統李재명表示「眾人的AI」需要大家共同灌溉成長",
-      "summary": "南韓總統李재명在「眾人的AI」服務發表會上發表視讯致詞，形容該自主模型如同需要眾人智慧共同培育的孩童。他呼吁國民運用經驗與智慧，打造最聰明、最便利的南韓專屬AI。",
-      "url": "https://zdnet.co.kr/view/?no=20261214160717",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T16:09:35+09:00",
-      "keywords": [
-        "眾人的AI",
-        "南韓",
-        "生成式AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "永林軟體舉辦「2026夥伴日」並表揚7家優秀夥伴",
-      "summary": "韓國軟體企業永林軟體於首爾舉辦「2026夥伴日」活動，展現今年業務成果並頒獎表揚7家優秀合作夥伴。這類活動凝聚了軟體與AI生態系中各企業的合作能量。",
-      "url": "https://zdnet.co.kr/view/?no=20261214093634",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T16:09:02+09:00",
-      "keywords": [
-        "永林軟體",
-        "夥伴日",
-        "SW"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓智慧財產處試辦基於AI的「仿冒商品確認服務」",
-      "summary": "南韓智慧財產處針對線上購買的疑似仿冒商品，推出免費的AI確認服務，消費者可提交照片與購買證明以獲得商標權人鑑定。此舉旨在應對日益增加的線上仿冒商品消費糾紛與 피해。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218434",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T16:05:00+09:00",
-      "keywords": [
-        "AI",
-        "智慧財產處",
-        "仿冒商品"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 26 個代理運營一人公司的 Claude Code 韓文指南",
-      "summary": "分享了利用 26 個 Claude Code 代理來自動化執行企劃、程式碼編寫與部署等任務的實戰經驗與教學。文章透過實際除錯案例，探討了權限模式、hooks 與次級代理在一人公司運作中的應用。",
-      "url": "https://news.hada.io/topic?id=38974&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T16:02:44+09:00",
-      "keywords": [
-        "Claude Code",
-        "agent",
-        "automation"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13142,7 +13083,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 24,
+      "count": 27,
       "error": null
     },
     "nvidia_dev": {
@@ -13186,7 +13127,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
