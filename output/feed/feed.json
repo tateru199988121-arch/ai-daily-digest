@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-17T18:01:05.184848+08:00",
+  "updated_at": "2026-12-17T18:30:52.091388+08:00",
   "entries": [
+    {
+      "title": "臺北榮總導入 16 張 B300 GPU 擴充算力，強化醫療 AI 研發",
+      "summary": "臺北榮總為因應 AI 算力需求，增設二號雲並導入 16 張 B300 GPU，與原有系統分工支援臨床應用與模型訓練。此舉將推動醫療 AI 全生命週期管理，並專注於多模態醫療 AI 的開發。",
+      "url": "https://www.ithome.com.tw/news/181456",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T18:14:00+08:00",
+      "keywords": [
+        "臺北榮總",
+        "醫療AI",
+        "B300"
+      ],
+      "related": []
+    },
+    {
+      "title": "心理諮商師開始運用 AI 協助解決伴侶關係衝突",
+      "summary": "越來越多心理健康從業者開始嘗試將 AI 引入伴侶諮商，協助處理關係衝突。儘管此議題仍具爭議，但 AI 在引導溝通方面的潛力正受到專業領域的關注。",
+      "url": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-17T10:00:00+00:00",
+      "keywords": [
+        "AI諮商",
+        "心理健康",
+        "伴侶關係"
+      ],
+      "related": []
+    },
     {
       "title": "這10張圖表展示了2026年AI的變化",
       "summary": "過去一年AI技術經歷巨大轉變，被應用於全球大規模網路攻擊、解決數學難題甚至自我改進。同時，AI熱潮也持續將權力集中在少數企業手中。",
@@ -78,6 +108,36 @@
       "related": []
     },
     {
+      "title": "KT Studio Genie 與 Google 合作，導入 AI 優化影視製作流程",
+      "summary": "KT Studio Genie 將與 Google 合作，將 AI 技術應用於電影與電視劇的企劃、視覺化及後製階段。此合作旨在結合影視製作經驗與 Google 的 AI 工具，探索創新的內容製作模式。",
+      "url": "https://zdnet.co.kr/view/?no=20261217172447",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T18:09:36+09:00",
+      "keywords": [
+        "KT Studio Genie",
+        "Google AI",
+        "影視製作"
+      ],
+      "related": []
+    },
+    {
+      "title": "Plus Zero 推出 AI 行銷工具「Campeng」，自動化分析與廣告製作",
+      "summary": "Plus Zero 推出「Campeng」服務，透過輸入產品 URL 即可自動分析用戶評論並生成廣告素材。該工具利用 AI Agent 簡化行銷流程，協助行銷人員快速產出符合消費者需求的內容。",
+      "url": "https://zdnet.co.kr/view/?no=20261217173836",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T18:09:17+09:00",
+      "keywords": [
+        "AI行銷",
+        "Campeng",
+        "自動化"
+      ],
+      "related": []
+    },
+    {
       "title": "Meta 同步推出圖像與影片生成模型，影片生成時間提升三倍",
       "summary": "Meta 在個人 AI 服務「Muse」中導入了全新的「Muse Image 2」圖像生成模型與「Muse Video 2」影片生成模型。其中影片生成時間拉長至最長 30 秒，並支援場景串接與精確編輯，大幅提升創作靈活性。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
@@ -136,6 +196,36 @@
         "Seed3D 3.0",
         "字節跳動",
         "影片生成"
+      ],
+      "related": []
+    },
+    {
+      "title": "CJ 集團會長李在賢：未來三年將擴大 AI 與 M&A 投資",
+      "summary": "CJ 集團宣布「2729 戰略」，將未來三年視為關鍵期，計畫擴大對 AI 技術與企業併購的投資。此舉旨在整合集團數據與業務能力，提升全球市場競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261217170831",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T17:38:57+09:00",
+      "keywords": [
+        "CJ集團",
+        "AI投資",
+        "策略"
+      ],
+      "related": []
+    },
+    {
+      "title": "Perplexity AI 企業估值達到 350 億美元",
+      "summary": "Perplexity 在最新一輪融資中獲得 350 億美元的企業估值，較去年 9 月的 200 億美元大幅成長 75%。這顯示市場對 AI 搜尋引擎與對話式 AI 平台的商業潛力持續看好。",
+      "url": "https://zdnet.co.kr/view/?no=20261217173607",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T17:36:07+09:00",
+      "keywords": [
+        "Perplexity",
+        "AI搜尋",
+        "融資"
       ],
       "related": []
     },
@@ -577,6 +667,21 @@
         "Gemini",
         "Gemini Decision 2",
         "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "【資安日報】法國財政部國庫總署遭駭，利用微軟漏洞入侵",
+      "summary": "法國財政部國庫總署遭攻擊者利用微軟重大漏洞入侵，目前已將部分資訊服務預防性下線以進行調查。此事件凸顯政府機關在面對軟體漏洞時的資安風險與應變挑戰。",
+      "url": "https://www.ithome.com.tw/news/181431",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T14:49:00+08:00",
+      "keywords": [
+        "資安",
+        "微軟",
+        "法國財政部"
       ],
       "related": []
     },
@@ -12921,37 +13026,6 @@
         "微軟"
       ],
       "related": []
-    },
-    {
-      "title": "Persona AI 推出「大家的 AI」代理服務，開啟全民 AI 時代",
-      "summary": "AI 專門企業 Persona AI 透過政府的大國民 AI 服務「大家的 AI」項目來推動 AI 代理的大眾化。該服務於 15 日正式上線，由韓國代表性企業利用國產 AI 模型，讓國民能無負擔地使用 AI。",
-      "url": "https://zdnet.co.kr/view/?no=20261214192935",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T19:29:35+09:00",
-      "keywords": [
-        "Persona AI",
-        "AI 에이전트",
-        "모두의 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "崔秀妍建議稅收優惠、精神雅呼籲整頓 AI 法規，平臺代表會見個資委員會長",
-      "summary": "Naver 代表崔秀妍在政策溝通座談會上建議對預防個資外洩的企業提供稅收優惠，Kakao 代表精神雅則指出 AI 代理的出現使得現行個資保護法體系受限並請求制度改善。個人情報保護委員會與主要平臺 CEO 共同探討了 AI 時代的個資保護與安全防範方案。",
-      "url": "https://zdnet.co.kr/view/?no=20261214184417",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T19:05:19+09:00",
-      "keywords": [
-        "네이버",
-        "카카오",
-        "AI 에이전트",
-        "개인정보보호"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12992,12 +13066,12 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 15,
+      "error": null
     },
     "hf_papers": {
       "count": 30,
@@ -13036,7 +13110,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "arstechnica_ai": {
