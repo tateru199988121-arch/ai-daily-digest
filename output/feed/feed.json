@@ -1,6 +1,156 @@
 {
-  "updated_at": "2026-12-17T12:31:28.536085+08:00",
+  "updated_at": "2026-12-17T13:01:09.804269+08:00",
   "entries": [
+    {
+      "title": "AI 訓練爬蟲請求量逼近搜尋爬蟲，Claude 躍居 AI 代理人之首",
+      "summary": "根據 Cloudflare 統計，網路上的搜尋爬蟲與 AI 訓練爬蟲請求佔比僅差 1 個百分點。其中 Claude 佔了 AI 代理人網頁請求量的 50.2%，大約是 ChatGPT 的 2.3 倍。",
+      "url": "https://www.ithome.com.tw/news/181418",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T12:57:00+08:00",
+      "keywords": [
+        "Cloudflare",
+        "Claude",
+        "ChatGPT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Higgsfield 如何圍繞 AI 影片打造快速成長的業務",
+      "summary": "Higgsfield 的共同創辦人在訪談中解釋了該 AI 影片新創公司實現快速成長的推動因素。同時他也分享了公司如何在競爭激烈的市場中保持領先地位的策略。",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T04:53:24+00:00",
+      "keywords": [
+        "Higgsfield",
+        "AI video",
+        "Startup"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 在 AI 眼鏡搭載代理人「Muse」，透過語音即可執行任務",
+      "summary": "Meta 在美國地區的智慧眼鏡推出個人 AI 代理人「Muse」的測試版。使用者透過語音指令即可叫醒 Muse，並在不拿手機的情況下處理行程管理與購物等任務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218553",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T13:48:28+09:00",
+      "keywords": [
+        "Meta",
+        "AI glasses",
+        "Muse"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 因兒童隱私問題達成 13.5 億美元和解，將賦予學校 AI 搜尋選擇權",
+      "summary": "Google 為解決美國聯邦貿易委員會（FTC）提出的兒童隱私保護法違規指控，同意支付 10 億美元達成和解。同時，全球中小學與家長將能選擇關閉學生帳號中的 Google 搜尋 AI 功能。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218542",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T13:40:58+09:00",
+      "keywords": [
+        "Google",
+        "FTC",
+        "COPPA"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用 AI 運算 GPU 排熱燒水還能賺錢的熱水器登場",
+      "summary": "新款熱水器「Superheat I2C」利用 AI 運算產生的 GPU 排熱來加熱水。該設備內建兩張 GeForce RTX 4090，可透過承接 AI 計算處理來賺取收益。",
+      "url": "https://gigazine.net/news/20261217-superheat-i2c/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T13:40:00+09:00",
+      "keywords": [
+        "GPU",
+        "Superheat I2C",
+        "GeForce RTX 4090"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA 公開用於找出與改善 AI 代理人失敗原因的工具「AutoFA」",
+      "summary": "NVIDIA 推出開源工具包「AutoFA」的研究預覽版，能自動分析 AI 模型與 AI 代理人在執行任務失敗時的根本原因。這有助於開發者針對錯誤進行系統性改善。",
+      "url": "https://gigazine.net/news/20261217-nvidia-autofa/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T13:37:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "AI agent",
+        "AutoFA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 發布首款全雙工模型 Gemini Live Duplex 1，可同步看、聽、講",
+      "summary": "Google 推出首款全雙工 AI 模型 Gemini Live Duplex 1，打破傳統語音對話必須輪流發言的限制。它能在說話的同時持續接收影像與聲音，並即時調整回應。",
+      "url": "https://www.ithome.com.tw/news/181422",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T12:36:00+08:00",
+      "keywords": [
+        "Gemini",
+        "Gemini Live Duplex 1",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "「軍方控制、民間營運」：Naver Cloud 以「閣世宗」作為國防 AI 基礎設施參考模型",
+      "summary": "Naver Cloud 向國家人工智慧戰略委員會介紹其資料中心「閣世宗」，並將其定位為民、軍合作 AI 資料中心（AIDC）的參考模型。委員會成員實地考察了該中心的 GPU 叢集與相關冷卻設施。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218556",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T13:34:39+09:00",
+      "keywords": [
+        "Naver Cloud",
+        "AIDC",
+        "GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳SpaceX打破僅用輝達晶片方針，著手自行開發 AI 晶片",
+      "summary": "消息指出 SpaceX 正與博通合作共同開發專屬 AI 晶片，目標最快於 2028 年年中投入生產。此舉使 SpaceX 加入了科技巨頭自行研發 AI 晶片的行列。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218547",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T13:32:35+09:00",
+      "keywords": [
+        "SpaceX",
+        "Broadcom",
+        "AI chip"
+      ],
+      "related": []
+    },
+    {
+      "title": "能創造如遊戲般動態世界的 AI「HappyOyster 1.5」問世",
+      "summary": "全新生成的 AI 模型「HappyOyster 1.5」能夠建立讓角色即時活動的動態世界。與前一代相比，該模型在影像品質和動作自然度上都有顯著提升。",
+      "url": "https://gigazine.net/news/20261217-happyoyster-1-5/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T13:30:00+09:00",
+      "keywords": [
+        "HappyOyster 1.5",
+        "AI video",
+        "Generative AI"
+      ],
+      "related": []
+    },
     {
       "title": "Adobe新增設定，可一鍵停用Photoshop與Lightroom的生成式AI功能",
       "summary": "Adobe在Creative Cloud應用程式中導入了一項全新設定，讓使用者可以一次性關閉Lightroom與Photoshop等軟體中內建的所有AI生成功能。這項更新提供用戶更多掌控權，能選擇停用相關的AI工具。",
@@ -18,6 +168,21 @@
       "related": []
     },
     {
+      "title": "「AI變便宜了，企業成本為何反而增加？」Notata發布《2027推理經濟報告》",
+      "summary": "AI模型單價雖然下降，但企業營運成本卻因AI代理人頻繁呼叫模型與消耗大量Token而增加。報告指出，代理人在處理單一任務時會反覆讀取對話與結果，導致整體成本上升。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218552",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T13:24:38+09:00",
+      "keywords": [
+        "AI agent",
+        "Token",
+        "Notata"
+      ],
+      "related": []
+    },
+    {
       "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
       "summary": "美國四州檢察長聯合對OpenAI、Google、DeepSeek等美中主要AI業者提起訴訟，要求法院引進獨立的安全監督機制以降低高風險AI的研發風險。",
       "url": "https://www.ithome.com.tw/news/181421",
@@ -30,6 +195,21 @@
         "Google",
         "DeepSeek",
         "安全監督"
+      ],
+      "related": []
+    },
+    {
+      "title": "大韓航空、LGU+、卡考銀行等約20家企業加入 AI 代理人標準「PAP」",
+      "summary": "韓國多家金融、航空與通訊企業加入由 Sierra 與 Meta 主導的「個人代理人協議（PAP）」全球標準化集團。此舉旨在將個人 AI 代理人與企業內部系統進行標準化串接。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218554",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T13:21:28+09:00",
+      "keywords": [
+        "AI agent",
+        "Sierra",
+        "Meta"
       ],
       "related": []
     },
@@ -78,6 +258,21 @@
         "Gemini",
         "AI 聊天機器人",
         "訴訟"
+      ],
+      "related": []
+    },
+    {
+      "title": "BrowserDo·Embiody 0.9：專為 AI 代理人打造的瀏覽器",
+      "summary": "Embiody 是一個讓人類與 AI 代理人共同使用的預覽版瀏覽器，其エージェント開啟的標籤頁可在背景高速運轉。當需要登入或付款時，代理人會自動將標籤頁交還給使用者處理。",
+      "url": "https://news.hada.io/topic?id=39154&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T12:44:44+09:00",
+      "keywords": [
+        "AI agent",
+        "BrowserDo",
+        "Embiody"
       ],
       "related": []
     },
@@ -1131,6 +1326,21 @@
         "language model",
         "Concession Aversion",
         "Gemma-4-31B"
+      ],
+      "related": []
+    },
+    {
+      "title": "風險加權計算許可執行的聯合隱蔽性",
+      "summary": "計算閾值是新興AI監管的核心，但訓練計算量很大程度上是由開發者自行估算。本文探討了類似排放許可證的風險加權計算許可監管工具。",
+      "url": "https://huggingface.co/papers/2612.25838",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "AI regulations",
+        "Compute",
+        "Risk-weighted permits"
       ],
       "related": []
     },
@@ -12815,176 +13025,6 @@
         "fMRI"
       ],
       "related": []
-    },
-    {
-      "title": "Google 傳暫停與 AI 資料標註新創 Mercor 合作，消息人士稱與中國業務無關",
-      "summary": "外媒引述知情人士報導，Google 已暫停與 AI 資料標註新創 Mercor 的合作關係。知情人士同時澄清，此舉與中國業務並無關聯。",
-      "url": "https://technews.tw/2026/12/14/android-app-rules-2027-mandatory-foldable-support/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T05:00:33+00:00",
-      "keywords": [
-        "Google",
-        "Mercor",
-        "資料標註",
-        "新創"
-      ],
-      "related": []
-    },
-    {
-      "title": "「大家的AI」於15日正式推出，透過電話、KakaoTalk與電視使用國產AI",
-      "summary": "南韓科學技術情報通訊部與SK電訊、Kakao、KT合作推出「大家的AI」服務，讓國民能透過電話、簡訊、KakaoTalk與電視等熟悉管道使用本土AI。該服務不僅能回答問題，還能協助處理火車票預訂與證明書申領等日常生活業務。",
-      "url": "https://zdnet.co.kr/view/?no=20261214093006",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T14:00:03+09:00",
-      "keywords": [
-        "AI",
-        "SK Telecom",
-        "Kakao"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI在確認性能的同時修正CAD設計圖",
-      "summary": "FAI發表了專為結構設計打造的AI代理「Φ-DesignAgent」，能根據現有CAD數據與需求書自動進行設計變更與模擬。系統能反覆迭代以產出符合規範的多個設計方案，並輸出可編輯的CAD數據以及詳細的模擬報告。",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/14/news054.html",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T14:00:00+09:00",
-      "keywords": [
-        "AI Agent",
-        "CAD",
-        "Simulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓行政安全部選定64個機構進行公共數據品質認證，強化AI應用基礎",
-      "summary": "南韓政府為強化人工智慧應用基礎，持續推進公共數據品質管理。行政安全部舉辦了「2026年公共數據品質認證授獎儀式」，向64個展現優異數據管理水準的公共機構授證，以確保高品質量公開以利AI學習與服務開發。",
-      "url": "https://zdnet.co.kr/view/?no=20261214135908",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T13:59:32+09:00",
-      "keywords": [
-        "AI",
-        "Public Data",
-        "Data Quality"
-      ],
-      "related": []
-    },
-    {
-      "title": "資安院揭露 AI 漏洞挖掘成果：64次實測發現逾2千個嚴重及高風險漏洞",
-      "summary": "臺灣資安院運用 AI 主動挖掘資安漏洞，完成 64 次實測並發現超過 2,100 個高風險漏洞，平均每個漏洞處理成本僅約 1 千元。數位發展部預計自明年 1 月起，全面推動政府與關鍵基礎設施的原始碼漏洞挖掘。",
-      "url": "https://www.ithome.com.tw/news/181277",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T12:57:00+08:00",
-      "keywords": [
-        "資安院",
-        "AI",
-        "漏洞挖掘",
-        "數位發展部"
-      ],
-      "related": []
-    },
-    {
-      "title": "Instagram與Muse等傳出故障災情，用戶回報問題頻傳",
-      "summary": "美國Meta旗下的Instagram以及AI服務Muse等產品，在X平台上被大量用戶回報發生服務故障與異常。相關的不穩定狀況引起了社群使用者的廣泛關注。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000004002/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T13:56:28+09:00",
-      "keywords": [
-        "Meta",
-        "Instagram",
-        "Muse"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini 新增七項第三方應用總數破 70 款，預告支援 Apple Health 搶攻健康管理",
-      "summary": "Google 宣布旗下 AI 助理 Gemini 新增 7 款第三方連結應用程式，使總數突破 70 款。同時官方也預告未來將支援 Apple Health，積極搶攻健康管理市場。",
-      "url": "https://technews.tw/2026/12/14/gemini-adds-7-third-party-apps-apple-health-support/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T04:50:24+00:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "Apple Health",
-        "第三方應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "建築師只有2成時間在設計：AI讓畫圖變快，卡住整個產業的卻是「人」？",
-      "summary": "專家觀察指出，學生在使用生成式 AI 時常面臨獲得大量資訊卻不知核心知識的極限。此外，建築師大半時間花在協調上，這部分 AI 仍需逐步建立人類的信任。",
-      "url": "https://www.inside.com.tw/feature/side-chat/43151-cmu-architecture-ai-design-education-side-chat",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-14T12:45:00+08:00",
-      "keywords": [
-        "AI",
-        "建築設計",
-        "生成式AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "百度 GitHub 錯誤回報急刪反露餡，疑似動用逾 6,000 顆禁售輝達 B300 晶片訓練 AI",
-      "summary": "百度 PaddlePaddle 開發者在調查模型時的 GitHub 錯誤回報遭到急刪，因而露餡。外界懷疑百度疑似動用了超過 6,000 顆受美國禁令限制的輝達 B300 晶片來訓練 AI。",
-      "url": "https://technews.tw/2026/12/14/baidu-banned-nvidia-b300-chips-ai-training/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T04:40:03+00:00",
-      "keywords": [
-        "百度",
-        "PaddlePaddle",
-        "Nvidia",
-        "B300"
-      ],
-      "related": []
-    },
-    {
-      "title": "年輕觀眾對AI生成內容迅速失去興趣",
-      "summary": "美國阿爾法世代與Z世代在半年內的調查顯示，他們對電影與電視製作中使用AI的各項調查表現出日益增加的排斥感。對於AI參與劇本創作或音樂生成的內容，觀眾的觀看與聆聽意願均呈現顯著下降趨勢。",
-      "url": "https://news.hada.io/topic?id=38969&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T13:34:44+09:00",
-      "keywords": [
-        "AI",
-        "Content",
-        "Z세대"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發布論文稱其 AI 已證明「ABC猜想」、「沙努爾猜想」等數學難題",
-      "summary": "OpenAI 發表論文指出，其內部 AI 模型已成功證明 ABC 猜想與擴展黎曼猜想等數學難題。此研究應用了 OpenAI 在 2026 年 11 月解決矩陣乘法複雜度難題時所使用的數學理論。",
-      "url": "https://gigazine.net/news/20261214-openai-math-papers-abc-hypothesis/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T13:33:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "ABC猜想",
-        "擴展黎曼猜想",
-        "數學證明"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13017,7 +13057,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
@@ -13025,7 +13065,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "hn": {
@@ -13033,7 +13073,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "nvidia_dev": {
@@ -13077,7 +13117,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
