@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T19:31:06.648730+08:00",
+  "updated_at": "2026-12-17T20:00:39.904016+08:00",
   "entries": [
+    {
+      "title": "奈及利亞創作者利用 AI 散布名人假八卦以賺取點閱",
+      "summary": "部分創作者利用低品質的 AI 生成內容在網路上散布關於名人的病毒式謊言，藉此謀取流量與金錢。其中一位創作者坦言感到愧疚，另一位則認為民眾不自己查證是他們自己的問題。這顯示了 AI 生成的假新聞在社群平台上被用於追求點閱率的亂象。",
+      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-17T11:45:00+00:00",
+      "keywords": [
+        "AI",
+        "Fake News",
+        "Social Media"
+      ],
+      "related": []
+    },
     {
       "title": "臺北榮總導入 16 張 B300 GPU 擴充算力，強化醫療 AI 研發",
       "summary": "臺北榮總為因應 AI 算力需求，增設二號雲並導入 16 張 B300 GPU，與原有系統分工支援臨床應用與模型訓練。此舉將推動醫療 AI 全生命週期管理，並專注於多模態醫療 AI 的開發。",
@@ -12904,66 +12919,6 @@
         "Data"
       ],
       "related": []
-    },
-    {
-      "title": "在超級人工智慧時代保持人類理解",
-      "summary": "OpenAI 概述了確保 AI 研究持續受人類指導的計畫，並解釋為何不追求完全遞歸的自我改進。這對於維持 AI 安全與人類掌控權至關重要。",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:openai",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "superintelligence"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 BitTorrent 網路封存免費開源 AI 模型的專案「OpenFace」",
-      "summary": "許多 AI 開發企業會免費公開開源模型，但這些模型未來可能面臨被刪除的風險。「OpenFace」專案旨在利用 BitTorrent 網路來永久封存這些開放權重的 AI 模型。",
-      "url": "https://gigazine.net/news/20261214-openface-archive-ai/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T21:00:00+09:00",
-      "keywords": [
-        "OpenFace",
-        "BitTorrent",
-        "Open-weight",
-        "AI Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "爆紅的反川普 AI 垃圾內容帳號由反猶太商品店營運",
-      "summary": "一個極右翼服飾品牌營運著發布嘲諷 MAGA 信徒的 AI 影片帳號，這些內容同時被右翼與左翼分享。這顯示出 AI 產出的政治內容在社群平台上的複雜傳播現象。",
-      "url": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-14T12:00:00+00:00",
-      "keywords": [
-        "AI Slop",
-        "Social Media",
-        "Politics"
-      ],
-      "related": []
-    },
-    {
-      "title": "崇實大學李정현教授研究團隊以 AI 保安技術實現 6 億韓元技術轉移",
-      "summary": "韓國崇實大學 AI 軟體學部李정현教授團隊透過生成式 AI 基於惡性程式碼分析的研究，成功在美、歐、日申請專利並簽署總額 6.27 韓元的技術轉移合約。這顯示出生成式 AI 在資安分析與二進位檔漏洞檢測上的商業價值與實質突破。",
-      "url": "https://zdnet.co.kr/view/?no=20261214204022",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T20:40:22+09:00",
-      "keywords": [
-        "AI",
-        "malware analysis",
-        "patent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13000,7 +12955,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -13088,8 +13043,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-16&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
