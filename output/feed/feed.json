@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T22:01:33.849925+08:00",
+  "updated_at": "2026-12-17T22:31:08.229872+08:00",
   "entries": [
+    {
+      "title": "Lutnick 就 Megaspeed 延遲制裁案作證，參議員追問內情",
+      "summary": "商務部長 Howard Lutnick 針對 Nvidia 相關醜聞出席參議院銀行委員會作證。參議員質疑為何儘管有四個機構敦促行動，商務部仍延遲將 Megaspeed 列入黑名單。",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T14:30:22+00:00",
+      "keywords": [
+        "Howard Lutnick",
+        "Megaspeed",
+        "Nvidia"
+      ],
+      "related": []
+    },
     {
       "title": "Orca：專為開發者設計的平行 AI Agent 開發環境",
       "summary": "Orca 是一款開源的 AI Agent 開發環境，旨在讓開發者透過 git worktree 並行執行 Claude Code 等工具。它支援從 PC、遠端伺服器到手機的跨裝置開發，強調開發者對 AI 工具的掌控力。",
@@ -13,6 +28,21 @@
         "Orca",
         "AI Agent",
         "Git"
+      ],
+      "related": []
+    },
+    {
+      "title": "藝術家在 2026 年對創作工具的啟示",
+      "summary": "本文探討了藝術家在 2026 年透過各種拼貼與創作作品，為 AI 與數位創作工具帶來的反思與教訓。這有助於開發者理解未來創意工具的發展方向與使用者需求。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-17T14:00:00+00:00",
+      "keywords": [
+        "creative tools",
+        "artists",
+        "2026"
       ],
       "related": []
     },
@@ -12959,7 +12989,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "microsoft_ai": {
@@ -12979,7 +13009,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
