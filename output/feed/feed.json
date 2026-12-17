@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-17T22:31:08.229872+08:00",
+  "updated_at": "2026-12-17T23:00:49.597213+08:00",
   "entries": [
+    {
+      "title": "Signal 總裁 Meredith Whittaker 警告：AI 可能在兩年內終結私密通訊",
+      "summary": "Signal 基金會總裁 Meredith Whittaker 警告，AI 技術的發展可能對加密通訊構成威脅，甚至在兩年內終結私密通訊。她強調 AI 對隱私與資訊安全帶來的潛在風險，呼籲大眾關注技術發展對通訊自由的影響。",
+      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-17T10:00:00-05:00",
+      "keywords": [
+        "Signal",
+        "隱私",
+        "AI 安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "詢問 Huawei GPU 與本地模型時，Opus 5.5 的安全機制被觸發",
+      "summary": "有使用者在詢問如何利用 Huawei Atlas300i 運行本地模型時，觸發了 Opus 5.5 的安全防護機制，導致模型自動切換至 Opus 5。此事件顯示 AI 模型在處理特定硬體或敏感技術諮詢時，可能存在過度敏感的安全限制。",
+      "url": "https://news.hada.io/topic?id=39177&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T23:41:32+09:00",
+      "keywords": [
+        "Huawei",
+        "Opus 5.5",
+        "本地模型",
+        "VRAM"
+      ],
+      "related": []
+    },
     {
       "title": "Lutnick 就 Megaspeed 延遲制裁案作證，參議員追問內情",
       "summary": "商務部長 Howard Lutnick 針對 Nvidia 相關醜聞出席參議院銀行委員會作證。參議員質疑為何儘管有四個機構敦促行動，商務部仍延遲將 Megaspeed 列入黑名單。",
@@ -43,6 +74,36 @@
         "creative tools",
         "artists",
         "2026"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN：八旬長者利用 AI 打造「智慧遊樂場」",
+      "summary": "The Wisdom Table 是一個 AI 驅動的互動平台，讓使用者能與歷史上的哲學家、科學家及各行各業的普通人進行對話。該平台涵蓋了愛、生命目的與寬恕等八大主題，旨在透過 AI 探索人生重大問題。",
+      "url": "https://news.hada.io/topic?id=39174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T22:50:25+09:00",
+      "keywords": [
+        "The Wisdom Table",
+        "AI 應用",
+        "哲學"
+      ],
+      "related": []
+    },
+    {
+      "title": "網路好友：xkcd 描繪的線上友誼與信任變遷",
+      "summary": "xkcd 透過長篇漫畫回顧從數據機到生成式 AI 的網路歷史，強調網路的核心價值在於人與人之間的連結。隨著小型社群被大型平台取代及個人化演算法的興起，生成式 AI 的出現正進一步改變網路互動的本質。",
+      "url": "https://news.hada.io/topic?id=39169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T22:39:56+09:00",
+      "keywords": [
+        "xkcd",
+        "網路文化",
+        "生成式 AI"
       ],
       "related": []
     },
@@ -12949,34 +13010,6 @@
         "copyright"
       ],
       "related": []
-    },
-    {
-      "title": "Stack Overflow 執行長堅稱該平台沒有在消亡",
-      "summary": "Stack Overflow 執行長 Prashanth Chandrasekar 在專訪中談到 AI 時代與 agent 對平台的衝擊，並堅決否認該平台正在走向衰亡。這凸顯了傳統開發者社群在生成式 AI 崛起下面臨轉型與生存的挑戰。",
-      "url": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-14T10:00:00-05:00",
-      "keywords": [
-        "Stack Overflow",
-        "agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ask HN：你如何應對 AI 焦慮？",
-      "summary": "這是一則 Hacker News 的討論串，探討開發者與大眾如何面對人工智慧快速發展所帶來的焦慮感。反映了當前社會在 AI 浪潮下普遍存在的心理壓力和調適需求。",
-      "url": "https://news.ycombinator.com/item?id=50890747",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-14T14:50:12+00:00",
-      "keywords": [
-        "Ask HN",
-        "AI anxiety"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13013,7 +13046,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
