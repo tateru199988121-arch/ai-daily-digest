@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-17T09:30:45.216193+08:00",
+  "updated_at": "2026-12-17T09:47:07.809015+08:00",
   "entries": [
+    {
+      "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic與OpenAI",
+      "summary": "Google推出專為資訊安全打造的前沿AI模型Gemini Titanium，具備漏洞探索、滲透測試與漏洞修補等能力。該模型初期僅開放給經過審查的合作夥伴使用。",
+      "url": "https://www.ithome.com.tw/news/181406",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T09:44:00+08:00",
+      "keywords": [
+        "Google",
+        "Gemini Titanium",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "四州檢察長對Alphabet、Anthropic、Google等科技巨頭提起訴訟",
+      "summary": "美國跨黨派的州檢察長團體對包括Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX以及中國的Alibaba、DeepSeek、Moonshot AI、Z.ai在內的多家AI企業提起訴訟。他們主張，現有的法律已經足以用來規範最先進的AI技術。",
+      "url": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T10:33:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Google",
+        "Anthropic",
+        "DeepSeek"
+      ],
+      "related": []
+    },
+    {
+      "title": "UDM更名為「한컴UDM」，強化AI基礎行銷事業",
+      "summary": "한컴集團旗下的綜合行銷企業UDM宣佈將公司名稱更改為「한컴UDM」並公開新的企業識別（CI）。此舉旨在維持品牌資產的同時，提升身為한컴集團成員的歸屬感與對外品牌知名度。",
+      "url": "https://zdnet.co.kr/view/?no=20261217102827",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T10:28:37+09:00",
+      "keywords": [
+        "한컴유디엠",
+        "UDM",
+        "AI",
+        "마케팅"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車集團迎進三星出身AI與資安專家，實施232人高階主管人事異動",
+      "summary": "現代汽車集團擴大33%的副社長與專務晉升規模，並網羅三星SDS出身的AI與資安專家。此次人事異動總計232人，旨在兼顧經營穩定性與強化車輛技術競爭力及未來新事業。",
+      "url": "https://zdnet.co.kr/view/?no=20261217101501",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T10:24:28+09:00",
+      "keywords": [
+        "현대차그룹",
+        "AI",
+        "인사",
+        "삼성SDS"
+      ],
+      "related": []
+    },
+    {
+      "title": "오썸피아擴大在全國觀光景點供應XR望遠鏡",
+      "summary": "오썸피아正在擴大結合AI與XR技術的智慧望遠鏡「보라 (BORA)」之供應，最近已在京畿道楊州회암사지與釜山태종대設置。遊客可透過觸控螢幕將即時景觀放大100倍，並一併查詢歷史文化與景點資訊。",
+      "url": "https://zdnet.co.kr/view/?no=20261217102015",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T10:20:41+09:00",
+      "keywords": [
+        "XR",
+        "보라",
+        "오썸피아",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 發布「Muse Video 2」與「Muse Image 2」，支援長達 30 秒的帶音訊影片生成",
       "summary": "Meta 推出了「Muse Video 2」影片生成 AI 與「Muse Image 2」圖像生成 AI，並透過 Muse agent 與 API 提供服務。Video 2 支援生成 4 到 30 秒帶有音訊的影片，並具備維持人物與畫風一致性的長片製作能力。",
@@ -18,6 +98,22 @@
       "related": []
     },
     {
+      "title": "Pudu Robotics將於CES 2027在北美首次公開人形與半人形機器人",
+      "summary": "全球商用機器人企業Pudu Robotics宣布參加CES 2027，並將展示涵蓋人形機器人在內的6大產品線及具身AI技術。該公司期望實現「從室內到室外、以一個大腦驅動多種機器人」的願景。",
+      "url": "https://zdnet.co.kr/view/?no=20261217101013",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T10:10:13+09:00",
+      "keywords": [
+        "Pudu Robotics",
+        "CES",
+        "Embodied AI",
+        "휴머노이드"
+      ],
+      "related": []
+    },
+    {
       "title": "Meta 的 Muse 現在可以製作圖像和影片，迎接假期的 AI 內容浪潮",
       "summary": "Meta 的 Muse agent 用戶現在可以生成圖片和影片，並在該社群巨頭的各種應用程式中分享。這可能會帶來新一波的 AI 生成內容。",
       "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
@@ -30,6 +126,38 @@
         "Muse",
         "AI agent",
         "video generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "요기요與Kakao AI「Kanana」連動，實現透過Kakaotalk對話訂餐",
+      "summary": "요기요將與Kakao合作，整合進「Kanana Business Connect」夥伴計畫。消費者未來不需安裝獨立外送App，直接透過KakaoTalk對話就能搜尋與進行外送餐點的包裝訂購。雙方預計於明年1月正式推出這項整合服務。",
+      "url": "https://zdnet.co.kr/view/?no=20261217100223",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T10:06:31+09:00",
+      "keywords": [
+        "요기요",
+        "카카오",
+        "카나나",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "LG電子將在CES公開支援AI的3世代電競OLED顯示器",
+      "summary": "LG電子宣布將於1月美國CES展出45吋5K2K OLED 3世代電競螢幕「LG UltraGear Evo」。該產品搭載AI技術能掌握畫面狀況並提供攻略資訊。這款新機是全球首款橫向拓寬的45吋5K2K OLED螢幕。",
+      "url": "https://zdnet.co.kr/view/?no=20261217091613",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T10:00:19+09:00",
+      "keywords": [
+        "LG전자",
+        "OLED",
+        "CES",
+        "AI"
       ],
       "related": []
     },
@@ -12767,160 +12895,6 @@
         "C2PA"
       ],
       "related": []
-    },
-    {
-      "title": "TelePIX招募太空開拓者培訓計畫參與者",
-      "summary": "太空AI綜合解決方案企業TelePIX宣布招募第三期太空開拓者培訓計畫（Fellowship）參與者。本次招募涵蓋太空AI、物理AI與衛星系統工程三大領域，提供學員實際參與太空技術開發專案的機會。",
-      "url": "https://zdnet.co.kr/view/?no=20261214104348",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T10:43:48+09:00",
-      "keywords": [
-        "TelePIX",
-        "太空AI",
-        "物理AI",
-        "培訓計畫"
-      ],
-      "related": []
-    },
-    {
-      "title": "建國大學2027學年度招收1472名學生，首度開設人工智慧學系",
-      "summary": "韓國建國大學公布2027學年度正修入學招生計畫，因應學術結構改組，將首度開設人工智慧學系。本次總計招收1472名學生，調整部分學院與科系以強化未來科技人才培育。",
-      "url": "https://zdnet.co.kr/view/?no=20261214104306",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T10:43:06+09:00",
-      "keywords": [
-        "建國大學",
-        "人工智慧學系",
-        "招生"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國擴大先進半導體及量子運算出口管制，納入晶片背面供電技術",
-      "summary": "美國商務部擴大了科技出口管制範圍，除了量子電腦相關設備與設計軟體外，也正式將晶片背面供電技術納入管制。此舉旨在進一步控管關鍵半導體技術的流向。",
-      "url": "https://www.ithome.com.tw/news/181267",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T09:42:00+08:00",
-      "keywords": [
-        "半導體",
-        "出口管制",
-        "量子運算"
-      ],
-      "related": []
-    },
-    {
-      "title": "買股票、減子公司：過去3年Kakao有何改變",
-      "summary": "歷經快速擴張與經營爭議後，Kakao在過去3年間推動了經營階層薪酬與集團業務結構等全方位改革。公司透過高層自購股票、將薪酬與股東報酬掛鉤及精簡非核心子公司，積極強化責任經營與內需實力。",
-      "url": "https://zdnet.co.kr/view/?no=20261214100051",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T10:40:46+09:00",
-      "keywords": [
-        "Kakao",
-        "經營改革",
-        "公司治理"
-      ],
-      "related": []
-    },
-    {
-      "title": "數學奇才陶哲軒：人類不再是智識宇宙中心，AI 正掀起認知界的哥白尼革命",
-      "summary": "知名數學家陶哲軒近期接受訪問時表示，人類已不再是智識宇宙的中心，AI 正在掀起一場認知界的哥白尼革命。這番言論突顯了 AI 對人類智識地位的巨大衝擊。",
-      "url": "https://technews.tw/2026/12/14/terence-tao-ai-revolution/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T01:40:31+00:00",
-      "keywords": [
-        "Terence Tao",
-        "AI",
-        "認知革命",
-        "數學"
-      ],
-      "related": []
-    },
-    {
-      "title": "優秀的開發工具帶有製作者的獨特風格",
-      "summary": "像 Ghostty 與 Rex 這類優秀的開發工具，能在不干擾工作的前提下滿足使用者的工作方式，展現出製作者的獨到眼光。隨著 AI 專案增加，跨裝置追蹤未完成工作與介入終端機變得更加困難。",
-      "url": "https://news.hada.io/topic?id=38958&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T10:40:02+09:00",
-      "keywords": [
-        "Ghostty",
-        "開發工具",
-        "terminal"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 研究：若不放慢 AI 研發速度，2028 年底 AI 可能遠超頂尖人類專家",
-      "summary": "隨著越來越多研發工作交由 AI 處理，技術進步速度可能超乎預期。Anthropic 的最新研究模擬了多種情境，並分析延後讓新模型參與研發是否有助於放慢 AI 的進步速度。",
-      "url": "https://www.ithome.com.tw/news/181266",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T09:38:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "AI",
-        "研發"
-      ],
-      "related": []
-    },
-    {
-      "title": "年輕觀眾對 AI 製作內容的興趣正在減弱",
-      "summary": "近期觀察指出，年輕觀衆對於人工智慧生成的內容逐漸失去興趣。這反映出純 AI 產出內容在吸引特定受眾上可能面臨疲乏或瓶頸。",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-14T01:37:28+00:00",
-      "keywords": [
-        "AI-made content",
-        "Young viewers",
-        "Media"
-      ],
-      "related": []
-    },
-    {
-      "title": "LG電子工業用機器人AI獲得UL Solutions安全認證，宣稱「世界第一」",
-      "summary": "LG電子的視覺語言行動（VLA）技術獲得全球認證機構UL Solutions的安全認證（UL 3115），成為全球首個獲得該認證的機器人用物理AI技術。該技術利用美國工廠人形機器人的測試數據開發，能理解視覺與語言指令來生成物理動作。",
-      "url": "https://zdnet.co.kr/view/?no=20261214084352",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T10:31:53+09:00",
-      "keywords": [
-        "LG電子",
-        "VLA",
-        "UL Solutions",
-        "物理AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 與 ASIC 浪潮推升測試需求，高盛力挺精測將迎接強勁成長",
-      "summary": "高盛發布最新研究報告指出，在 AI 基礎設施與雲端超大型業者投資擴大下，測試需求大幅推升。該機構因此看好並力挺精測未來將迎來強勁成長。",
-      "url": "https://finance.technews.tw/2026/12/14/ai-is-exhibiting-neuro-language-communication-that-is-difficult-for-humans-to-understand/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T01:30:56+00:00",
-      "keywords": [
-        "AI",
-        "ASIC",
-        "精測",
-        "Goldman Sachs"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12961,11 +12935,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 20,
+      "count": 18,
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
@@ -13013,7 +12987,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 26,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
