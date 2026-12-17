@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-17T08:00:47.889316+08:00",
+  "updated_at": "2026-12-17T08:30:48.480852+08:00",
   "entries": [
+    {
+      "title": "前AI研究人員指控OpenAI與Anthropic為保持競爭力而妥協安全標準",
+      "summary": "OpenAI與Anthropic的前研究人員透過宣誓書指控，商業壓力、員工財務誘因以及激烈的市場競爭，已削弱了這些公司自我審查AI安全實踐的能力。這項指控引發外界對業界AI安全標準的質疑。",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T00:21:58+00:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "評論指出傳統隱私觀念已死，LLM加速普及全天候記錄與分析",
+      "summary": "評論指出，隨著無所不在的記錄普及以及LLM能夠從中萃取意義，傳統的隱私觀念已經失效。這包含聲音、影片甚至是線上足跡的全面解析，引發外界對隱私保護的擔憂。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t",
+      "category": "研究",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-17T00:19:19.975000+00:00",
+      "keywords": [
+        "LLM",
+        "隱私",
+        "GPT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google發表「Gemini Live Duplex 1」全雙工AI模型，支援即時語音與視覺互動",
+      "summary": "Google發表了即時語音與視訊對話模型「Gemini Live 1」以及首款全雙工模型「Gemini Live Duplex 1」。其中 Duplex 1 具備邊聽邊說並能辨識影像做出反應的能力，目前已於API Beta版推出。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T09:05:30+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Duplex 1",
+        "全雙工"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓投入990億韓元推動3年期企業主導型量子電腦開發",
+      "summary": "南韓科學技術情報통신부宣布將在三年內投入990億韓元，推動由企業主導的國產量子電腦開發計畫。官方於產業間談話會中說明量子與AI融合研究及量子集群建設等2027年政策方向。",
+      "url": "https://zdnet.co.kr/view/?no=20261216173018",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T09:00:01+09:00",
+      "keywords": [
+        "量子電腦",
+        "南韓",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "新書推薦：結合Claude Code探索AI時代的開發者基礎設施與部署",
+      "summary": "新書《AI時代的開發者應了解的基礎設施配置部署 with Claude Code》介紹如何透過Claude Code以自然語言進行雲端基礎設施的設計與部署。這本書旨在協助僅熟悉應用程式開發的工程師，也能輕鬆應對基礎設施維運工作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218282",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "keywords": [
+        "Claude Code",
+        "雲端基礎設施",
+        "AI開發"
+      ],
+      "related": []
+    },
+    {
+      "title": "Digiarty推出聖誕促銷活動，多款AI影音處理工具限時特價並可抽獎",
+      "summary": "Digiarty正舉辦聖誕促銷活動，提供包含Aiarty Video Enhancer、Aiarty Image Enhancer等AI工具的限時折扣。活動期間每日還能參與抽獎，有機會獲得Nintendo Switch 2。",
+      "url": "https://gigazine.net/news/20261217-digiarty-christmas-ai-aiarty-videoproc/",
+      "category": "應用",
+      "score": 3,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T09:00:00+09:00",
+      "keywords": [
+        "Digiarty",
+        "Aiarty",
+        "AI工具",
+        "限時特價"
+      ],
+      "related": []
+    },
     {
       "title": "我不需要你該死的 Claude 輸出",
       "summary": "作者表達了對 AI 生成內容（特別是 Claude 輸出）的反感與拒絕。這反映出部分開發者或大眾對於充斥網路的 AI 生成文本感到疲勞與厭煩。現象凸顯了在生成式 AI 普及後，人類對真實與原創內容的需求與反彈。",
@@ -12,6 +104,22 @@
       "keywords": [
         "Claude",
         "AI output"
+      ],
+      "related": []
+    },
+    {
+      "title": "美聯準會官員警告：AI資料庫投資狂潮恐成為金融系統隱患",
+      "summary": "美國聯邦準備理事會金融監督負責人米歇爾·鮑曼警告，AI資料庫投資背後的資金結構不明及AIサイバー攻撃，可能成為動搖金融穩定與貨幣政策的關鍵變數。這項議題凸顯了AI基礎設施急速擴張背後潛藏的經濟與安全風險。",
+      "url": "https://zdnet.co.kr/view/?no=20261217080906",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T08:18:56+09:00",
+      "keywords": [
+        "AI資料庫",
+        "Fed",
+        "金融穩定",
+        "Super Intelligence"
       ],
       "related": []
     },
@@ -12878,134 +12986,6 @@
         "機器人"
       ],
       "related": []
-    },
-    {
-      "title": "短劇的進化：從網小說廣告到AI製作，獲利的始終是平台",
-      "summary": "中國短劇在8年間迅速成長為千億規模的龐大產業，並發展出高頻率反轉與特定付費節點的敘事公式。龐大的營收多數重新投入於平台廣告投放中。",
-      "url": "https://news.hada.io/topic?id=38945&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T09:30:02+09:00",
-      "keywords": [
-        "숏드라마",
-        "웹소설",
-        "AI 제작",
-        "콘텐츠 산업"
-      ],
-      "related": []
-    },
-    {
-      "title": "PhoneBox：將閒置Android手機化身PC監控儀表板與觸控控制器",
-      "summary": "這是一款開源應用程式，可讓使用者將Android手機變成電腦效能監控畫面或實體串流控制台。透過瀏覽器編輯器能自由組合小工具，監控系統數據並執行巨集。",
-      "url": "https://news.hada.io/topic?id=38944&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T09:27:02+09:00",
-      "keywords": [
-        "PhoneBox",
-        "안드로이드",
-        "오픈소스",
-        "모니터링"
-      ],
-      "related": []
-    },
-    {
-      "title": "美五分之一購物者透過AI展開購物，消費金額更高",
-      "summary": "在年末促銷期間，有五分之一的美國消費者利用AI比價與尋找禮物推薦。數據顯示使用AI購水的消費者結度金額較一般消費者更高，促使零售商紛紛強化AI搜尋與聊天機器人。",
-      "url": "https://zdnet.co.kr/view/?no=20261214085803",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T09:23:59+09:00",
-      "keywords": [
-        "AI 쇼핑",
-        "블랙프라이데이",
-        "세일즈포스",
-        "유통"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 產品負責人建議「GPT-6.3 Astra」使用 low 或 medium 設定",
-      "summary": "OpenAI 產品負責人 Tibo 在 X 上建議使用者將「GPT-6.3 Astra」設定為 low 或 medium 模式來使用。這項建議同時搭配了第三者機構的性能評估結果供外界參考。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003988/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T09:21:51+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "Tibo",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Tomasz Tunguz公布2027年AI市場12大預測",
-      "summary": "Theory Ventures的Tomasz Tunguz公開了針對2027年的12項AI市場新預測。報告指出AI安全代幣支出將超越編碼代理，且企業AI主權將成為主流趨勢。",
-      "url": "https://news.hada.io/topic?id=38943&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T09:20:03+09:00",
-      "keywords": [
-        "Tomasz Tunguz",
-        "AI 시장",
-        "전망",
-        "AI 주권"
-      ],
-      "related": []
-    },
-    {
-      "title": "加溫晶片參與FuriosaAI第3代AI加速器開發，規模達296億韓元",
-      "summary": "半導體設計解決方案企業加溫晶片將加入FuriosaAI次世代資料中心AI加速器開發專案。雙方簽署委託設計合約，加溫晶片將負責設計與整合支援工作。",
-      "url": "https://zdnet.co.kr/view/?no=20261214084114",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T09:17:48+09:00",
-      "keywords": [
-        "가온칩스",
-        "퓨리오사AI",
-        "AI 가속기",
-        "반도체"
-      ],
-      "related": []
-    },
-    {
-      "title": "文體部等機構舉辦「AI時代，2027年未來展望」論壇",
-      "summary": "南韓文化體育觀光部將與經濟人文社會研究會及KDI國際政策大學院共同舉辦展望大會。活動將聚焦探討AI時代下的文化、經濟與未來趨勢發展。",
-      "url": "https://zdnet.co.kr/view/?no=20261214091540",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T09:15:48+09:00",
-      "keywords": [
-        "문체부",
-        "KDI",
-        "AI 시대",
-        "전망대회"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google「AI眼鏡」支援以語音使用KakaoTalk",
-      "summary": "Kakao與Google合作，讓使用者能在XR智慧眼鏡上透過語音回覆KakaoTalk訊息與接聽電話。這項功能方便使用者在行動中或不便拿出手機時直接操作通訊軟體。",
-      "url": "https://zdnet.co.kr/view/?no=20261214083709",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T09:05:53+09:00",
-      "keywords": [
-        "카카오",
-        "구글",
-        "인텔리전트 아이웨어",
-        "카카오톡"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13038,7 +13018,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
@@ -13098,7 +13078,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 28,
       "error": null
     },
     "inside_tw": {
@@ -13138,7 +13118,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
