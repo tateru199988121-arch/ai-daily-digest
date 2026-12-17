@@ -152,5 +152,5 @@ def test_gemini_summarizer_falls_back_to_backup_model_on_503():
     )
     analyses, _ = summarizer.analyze(_sample_items(1))
     assert len(urls_called) == 4
-    assert "gemini-2.5-flash-lite" in urls_called[-1]
+    assert "gemini-3.1-flash-lite" in urls_called[-1]
     assert analyses[0].entry.title == "備援成功標題"

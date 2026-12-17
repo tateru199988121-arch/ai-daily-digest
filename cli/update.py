@@ -1,6 +1,7 @@
 """每 30 分鐘排程主入口：更新快訊、必要時產日報、重建網站。"""
 
 import argparse
+import json
 import os
 from datetime import date, datetime
 from pathlib import Path
@@ -19,20 +20,34 @@ from sources.registry import build_all_sources, build_sources
 TAIPEI_TZ = ZoneInfo("Asia/Taipei")
 
 
-def _existing_digest_dates(output_dir: Path) -> set[date]:
+def _existing_digest_dates(output_dir: Path, *, summarizer: str = "agy") -> set[date]:
     if not output_dir.exists():
         return set()
     dates: set[date] = set()
     for json_path in output_dir.glob("*.json"):
         try:
-            dates.add(date.fromisoformat(json_path.stem))
+            d = date.fromisoformat(json_path.stem)
         except ValueError:
             continue
+        if summarizer != "fake":
+            try:
+                data = json.loads(json_path.read_text(encoding="utf-8"))
+                if isinstance(data, dict) and data.get("summarizer") == "fake":
+                    continue
+            except (OSError, ValueError):
+                pass
+        dates.add(d)
     return dates
 
 
 def run_update(
-    now: datetime, output_dir: Path, *, feed_fn, digest_fn, build_fn
+    now: datetime,
+    output_dir: Path,
+    *,
+    feed_fn,
+    digest_fn,
+    build_fn,
+    summarizer: str = "agy",
 ) -> int:
     """依序執行快訊、必要時的今日日報、重建網站；前兩步失敗時印出並繼續。"""
     if now.utcoffset() is None:
@@ -46,7 +61,7 @@ def run_update(
         print(f"快訊更新失敗：{type(exc).__name__}: {exc}")
         failed = True
 
-    due_date = daily_due(now, _existing_digest_dates(Path(output_dir)))
+    due_date = daily_due(now, _existing_digest_dates(Path(output_dir), summarizer=summarizer))
     if due_date is not None:
         try:
             digest_fn(due_date)
@@ -121,6 +136,7 @@ def main(argv: list[str] | None = None) -> int:
         feed_fn=_feed,
         digest_fn=_digest,
         build_fn=_build,
+        summarizer=args.summarizer,
     )
 
 

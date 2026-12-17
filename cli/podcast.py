@@ -15,11 +15,14 @@ import re
 import shutil
 import subprocess
 import tempfile
+import time
 from typing import Any
 import wave
 from zoneinfo import ZoneInfo
 
 import httpx
+
+from llm.gemini import FALLBACK_GEMINI_MODELS
 
 TAIPEI_TZ = ZoneInfo("Asia/Taipei")
 
@@ -788,20 +791,27 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
     return intro + "\n\nInput JSON:\n" + json.dumps(slim, ensure_ascii=False, indent=2)
 
 
-def _script_via_gemini(prompt: str, lang: str) -> str:
+def _script_via_gemini(
+    prompt: str,
+    lang: str,
+    *,
+    sleep_fn: Callable[[float], None] = time.sleep,
+) -> str:
     api_key = os.environ.get("GEMINI_API_KEY", "").strip()
     if not api_key:
         raise RuntimeError("缺少 GEMINI_API_KEY")
     primary = (os.environ.get("GEMINI_MODEL") or DEFAULT_GEMINI_SCRIPT_MODEL).strip()
     models = [primary]
-    for fb in ("gemini-2.5-flash-lite", "gemini-2.5-flash"):
+    for fb in FALLBACK_GEMINI_MODELS:
         if fb not in models:
             models.append(fb)
 
-    last_exc: Exception | None = None
-    for model in models:
+    model_errors: dict[str, str] = {}
+    for model_idx, model in enumerate(models):
         url = GEMINI_ENDPOINT.format(model=model)
-        for attempt in range(2):
+        retry_delays = (5, 20, 60) if model_idx == 0 else (5,)
+        max_attempts = len(retry_delays) + 1
+        for attempt in range(max_attempts):
             try:
                 resp = httpx.post(
                     url,
@@ -812,17 +822,37 @@ def _script_via_gemini(prompt: str, lang: str) -> str:
                     },
                     timeout=120.0,
                 )
-                if resp.status_code in {429, 500, 502, 503, 504}:
-                    last_exc = RuntimeError(f"HTTP {resp.status_code} ({model})")
-                    if attempt == 0:
-                        import time
+            except (httpx.TimeoutException, TimeoutError) as exc:
+                detail = _sanitize_error_detail(
+                    f"{type(exc).__name__}: {exc}", api_key=api_key, limit=160
+                )
+                model_errors[model] = detail
+                if attempt < len(retry_delays):
+                    sleep_fn(retry_delays[attempt])
+                    continue
+                break
+            except Exception as exc:
+                model_errors[model] = _sanitize_error_detail(
+                    f"{type(exc).__name__}: {exc}", api_key=api_key, limit=160
+                )
+                break
 
-                        time.sleep(5.0)
-                        continue
-                    break
-                if resp.status_code == 404:
-                    last_exc = RuntimeError(f"HTTP 404 ({model})")
-                    break
+            if resp.status_code in {429, 500, 502, 503, 504}:
+                snippet = _sanitize_error_detail(resp.text, api_key=api_key, limit=120)
+                model_errors[model] = (
+                    f"HTTP {resp.status_code}: {snippet}" if snippet else f"HTTP {resp.status_code}"
+                )
+                if attempt < len(retry_delays):
+                    sleep_fn(retry_delays[attempt])
+                    continue
+                break
+
+            if resp.status_code == 404:
+                snippet = _sanitize_error_detail(resp.text, api_key=api_key, limit=120)
+                model_errors[model] = f"HTTP 404: {snippet}" if snippet else "HTTP 404"
+                break
+
+            try:
                 resp.raise_for_status()
                 payload = resp.json()
                 parts = payload.get("candidates", [{}])[0].get("content", {}).get("parts", [])
@@ -835,9 +865,13 @@ def _script_via_gemini(prompt: str, lang: str) -> str:
                     return f"TITLE: {ai_title}\n{cleaned}"
                 return cleaned
             except Exception as exc:
-                last_exc = exc
+                model_errors[model] = _sanitize_error_detail(
+                    f"{type(exc).__name__}: {exc}", api_key=api_key, limit=160
+                )
                 break
-    raise RuntimeError(f"Gemini 腳本模型全數失敗：{last_exc}")
+
+    summary = "; ".join(f"{m} -> {model_errors.get(m, 'unknown error')}" for m in models)
+    raise RuntimeError(f"Gemini 腳本模型全數失敗：{summary}")
 
 
 def _script_via_agy(prompt: str, lang: str) -> str:
@@ -1534,12 +1568,25 @@ def generate_podcast_for_issue(
     mp3_path = podcast_dir / f"{stem}.mp3"
     meta_path = podcast_dir / f"{stem}.json"
     if mp3_path.is_file() and meta_path.is_file() and not force:
-        return mp3_path
+        existing_backend = None
+        try:
+            existing_meta = json.loads(meta_path.read_text(encoding="utf-8"))
+            if isinstance(existing_meta, dict):
+                existing_backend = existing_meta.get("backend")
+        except (OSError, ValueError):
+            existing_backend = None
+        if not (existing_backend == "template" and backend != "template"):
+            return mp3_path
 
     try:
         raw_script, used_backend = script_fn(issue, backend, lang)
     except TypeError:
         raw_script, used_backend = script_fn(issue, backend)
+
+    if backend != "template" and used_backend == "template":
+        raise RuntimeError(
+            f"{backend} ({lang}) 腳本生成降級為 template，拒絕上架罐頭稿"
+        )
 
     ai_title, script_body = extract_title_and_script(raw_script)
     script = script_body or raw_script

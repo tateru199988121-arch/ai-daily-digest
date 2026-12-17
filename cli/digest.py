@@ -1,8 +1,11 @@
 import argparse
+from collections.abc import Callable
 import json
 from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+TAIPEI_TZ = ZoneInfo("Asia/Taipei")
 
 from cli.collect import collect
 from core.caps import cap_per_source
@@ -77,7 +80,21 @@ def build_digest(
     return digest_from_items(issue_date, collected.items, summarizer, prev7_keywords)
 
 
-def main(argv: list[str] | None = None) -> int:
+def _has_existing_fake_digest(json_path: Path) -> bool:
+    if not json_path.is_file():
+        return False
+    try:
+        data = json.loads(json_path.read_text(encoding="utf-8"))
+        return isinstance(data, dict) and data.get("summarizer") == "fake"
+    except (OSError, ValueError):
+        return False
+
+
+def main(
+    argv: list[str] | None = None,
+    *,
+    now_fn: Callable[[], datetime] | None = None,
+) -> int:
     parser = argparse.ArgumentParser(description="產出 AI 每日日報")
     parser.add_argument(
         "--summarizer", choices=("agy", "gemini", "fake"), default="agy",
@@ -100,8 +117,14 @@ def main(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
+    raw_now = now_fn() if now_fn is not None else datetime.now(TAIPEI_TZ)
+    if raw_now.tzinfo is None:
+        raw_now = raw_now.replace(tzinfo=TAIPEI_TZ)
+    current_now = raw_now.astimezone(TAIPEI_TZ)
+    today = current_now.date()
+
     if args.date is None:
-        issue_date = datetime.now(ZoneInfo("Asia/Taipei")).date()
+        issue_date = today
     else:
         issue_date = date.fromisoformat(args.date)
 
@@ -122,34 +145,38 @@ def main(argv: list[str] | None = None) -> int:
     if sources and len(collected.errors) == len(sources):
         return 1
 
-    if args.summarizer == "agy":
+    out_dir = Path(args.out)
+    json_path = out_dir / f"{issue_date.isoformat()}.json"
+
+    if args.summarizer in ("agy", "gemini"):
         try:
-            result = _analyze_items(issue_date, collected.items, AgySummarizer(), {})
+            summarizer_obj = AgySummarizer() if args.summarizer == "agy" else GeminiSummarizer()
+            result = _analyze_items(issue_date, collected.items, summarizer_obj, {})
+            used_summarizer = args.summarizer
         except Exception as exc:
-            print(f"警告：agy 摘要失敗，改用 fake：{type(exc).__name__}: {exc}")
+            if (issue_date == today and current_now.hour < 12) or _has_existing_fake_digest(json_path):
+                print(f"警告：{args.summarizer} 摘要失敗，不寫入檔案：{type(exc).__name__}: {exc}")
+                return 1
+            print(f"警告：{args.summarizer} 摘要失敗，改用 fake：{type(exc).__name__}: {exc}")
             result = _analyze_items(issue_date, collected.items, FakeSummarizer(), {})
-    elif args.summarizer == "gemini":
-        try:
-            result = _analyze_items(issue_date, collected.items, GeminiSummarizer(), {})
-        except Exception as exc:
-            print(f"警告：gemini 摘要失敗，改用 fake：{type(exc).__name__}: {exc}")
-            result = _analyze_items(issue_date, collected.items, FakeSummarizer(), {})
+            used_summarizer = "fake"
     else:
         result = _analyze_items(issue_date, collected.items, FakeSummarizer(), {})
+        used_summarizer = "fake"
+
     content = _render_analysis(issue_date, *result)
     sources_status = {
         name: {"count": count, "error": collected.errors.get(name)}
         for name, count in collected.counts.items()
     }
     document = digest_to_dict(
-        issue_date, *result, sources_status, datetime.now(ZoneInfo("Asia/Taipei"))
+        issue_date, *result, sources_status, current_now
     )
-    out_dir = Path(args.out)
+    document["summarizer"] = used_summarizer
     out_dir.mkdir(parents=True, exist_ok=True)
     out_path = out_dir / f"{issue_date.isoformat()}.md"
     out_path.write_text(content, encoding="utf-8")
     print(out_path)
-    json_path = out_dir / f"{issue_date.isoformat()}.json"
     json_path.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json_path)
     return 0
