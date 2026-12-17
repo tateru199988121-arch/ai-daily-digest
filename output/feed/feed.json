@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T21:01:28.071713+08:00",
+  "updated_at": "2026-12-17T21:31:40.426513+08:00",
   "entries": [
+    {
+      "title": "當 AI agent 動用你的錢時誰該負責？目前沒人確定",
+      "summary": "隨著使用者開始授權 AI agent 存取銀行帳戶，Citibank、Bank of America 與 JPMorgan Chase 等金融機構紛紛警告客戶若因此蒙受損失將自行負責。這凸顯了當前在 AI agent 財務應用上的責任歸屬仍處於模糊地帶。的重要性在於點出了自動化代理普及所帶來的法律與金融風險。",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-17T08:30:00-05:00",
+      "keywords": [
+        "AI agent",
+        "金融",
+        "責任歸屬"
+      ],
+      "related": []
+    },
     {
       "title": "PyTorch基金會大使社群2026年12月亮點回顧",
       "summary": "PyTorch基金會大使持續凝聚全球社群，為開源AI生態系統創造學習、知識分享與貢獻的機會。官方藉此回顧並展示了近期社群推動的各項交流成果。",
@@ -12920,21 +12935,6 @@
         "API"
       ],
       "related": []
-    },
-    {
-      "title": "Show GN：showpiece - 在動手製作前先挑選 AI 生產級設計技能",
-      "summary": "作者在使用 AI 編碼代理時發現網頁產出過於同質化，且修改設計往往需要重構多次程式碼。因此開發了 showpiece 工具，讓使用者在實現前能先取得設計草案來挑選。這有助於解決 AI 產出網頁缺乏獨特商業質感的問題。",
-      "url": "https://news.hada.io/topic?id=38983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T22:14:29+09:00",
-      "keywords": [
-        "AI Coding",
-        "UI/UX",
-        "Show GN"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13015,7 +13015,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "wired_ai": {
