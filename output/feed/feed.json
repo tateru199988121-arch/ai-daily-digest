@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-17T17:31:13.968975+08:00",
+  "updated_at": "2026-12-17T18:01:05.184848+08:00",
   "entries": [
+    {
+      "title": "這10張圖表展示了2026年AI的變化",
+      "summary": "過去一年AI技術經歷巨大轉變，被應用於全球大規模網路攻擊、解決數學難題甚至自我改進。同時，AI熱潮也持續將權力集中在少數企業手中。",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-17T09:40:09+00:00",
+      "keywords": [
+        "AI trends",
+        "2026",
+        "AI boom"
+      ],
+      "related": []
+    },
+    {
+      "title": "MedTech醫療科技雙周報第54期：北榮結合Agentic AI與FHIR打造臨床AI助理，還用機器人串聯化療藥品調配與配送",
+      "summary": "各大醫院在醫療科技展中展示最新AI應用，如北榮結合Agentic AI與FHIR打造臨床助理，亞東與成大醫院則分別應用AI於護理調度和中風救治。這些技術展現了智慧醫療的落地成果，同時美國FDA也發布了非醫材軟體的風險報告。",
+      "url": "https://www.ithome.com.tw/news/181454",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T17:38:00+08:00",
+      "keywords": [
+        "Agentic AI",
+        "FHIR",
+        "醫療科技",
+        "FDA"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub Copilot桌面版支援MCP Apps，可在對話中操作外部工具",
+      "summary": "GitHub Copilot桌面版開放MCP Apps公開預覽，讓開發者能直接在AI對話中執行編輯合併請求與檢視圖表等操作。這項功能省去了切換應用程式的時間，有助於提升開發效率。",
+      "url": "https://www.ithome.com.tw/news/181447",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T17:36:00+08:00",
+      "keywords": [
+        "GitHub Copilot",
+        "MCP Apps",
+        "AI對話"
+      ],
+      "related": []
+    },
     {
       "title": "隨著使用越發成長的 AI エージェント「Hermes Agent」推出官方手機應用程式「Hermes Mobile」",
       "summary": "開發開源 AI 代理程式「Hermes Agent」的 Nous Research 推出了 iOS 與 Android 官方應用程式「Hermes Mobile」。使用者可以從手機向 AI 代理指派工作，或在外出時接續電腦上進行中的作業。",
@@ -12906,52 +12952,6 @@
         "개인정보보호"
       ],
       "related": []
-    },
-    {
-      "title": "醫師以每小時 500 美元的價格建立自己的 AI 分身",
-      "summary": "製藥公司每年花費巨資進行市場研究以了解醫師的開立處方習慣，而新創公司正透過支付費用來採訪醫師的 AI 分身以尋求更便宜且快速的替代方案。這顯示出醫療與生技領域正嘗試利用 AI 進行行為分析與市場調查。",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-14T10:00:00+00:00",
-      "keywords": [
-        "AI clones",
-        "healthcare",
-        "startups"
-      ],
-      "related": []
-    },
-    {
-      "title": "短影音恐影響孩子專注力，專家籲每日閱讀 1 小時",
-      "summary": "短影音的盛行導致新世代注意力碎片化，專家在 AI 快速普及的時代背景下呼籲，孩子更需要透過每日閱讀來累積知識、對抗注意力分散並建立大腦資料庫。",
-      "url": "https://technews.tw/2026/12/14/short-videos-affect-children-attention-experts-urge-daily-reading/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T09:50:29+00:00",
-      "keywords": [
-        "AI",
-        "短影音",
-        "專注力"
-      ],
-      "related": []
-    },
-    {
-      "title": "Check Point 連續 3 年獲選為 Gartner 郵件安全魔力象限領導者",
-      "summary": "全球網路安全企業 Check Point 宣布在 2026 年 Gartner 郵件安全魔力象限中連續三年獲選為領導者。此項殊榮肯定了其在 AI 助理普及、員工依賴自動化郵件處理的趨勢下所採取的預防優先策略。",
-      "url": "https://zdnet.co.kr/view/?no=20261214183614",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T18:36:14+09:00",
-      "keywords": [
-        "Check Point",
-        "Gartner",
-        "이메일 보안",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12992,12 +12992,12 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "hn": {
-      "count": 15,
-      "error": null
+      "count": 0,
+      "error": "ReadTimeout: The read operation timed out"
     },
     "hf_papers": {
       "count": 30,
@@ -13032,7 +13032,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "wired_ai": {
@@ -13044,7 +13044,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
