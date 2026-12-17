@@ -1,6 +1,116 @@
 {
-  "updated_at": "2026-12-17T09:01:07.349871+08:00",
+  "updated_at": "2026-12-17T09:30:45.216193+08:00",
   "entries": [
+    {
+      "title": "Meta 發布「Muse Video 2」與「Muse Image 2」，支援長達 30 秒的帶音訊影片生成",
+      "summary": "Meta 推出了「Muse Video 2」影片生成 AI 與「Muse Image 2」圖像生成 AI，並透過 Muse agent 與 API 提供服務。Video 2 支援生成 4 到 30 秒帶有音訊的影片，並具備維持人物與畫風一致性的長片製作能力。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-17T10:20:39+09:00",
+      "keywords": [
+        "Meta",
+        "Muse Video 2",
+        "Muse Image 2",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 的 Muse 現在可以製作圖像和影片，迎接假期的 AI 內容浪潮",
+      "summary": "Meta 的 Muse agent 用戶現在可以生成圖片和影片，並在該社群巨頭的各種應用程式中分享。這可能會帶來新一波的 AI 生成內容。",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T01:09:22+00:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent",
+        "video generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 時代現場部署工程師（FDE）職缺暴增 400% 的原因",
+      "summary": "現場部署工程師（FDE）需直接與客戶合作處理從產品設計到部署的問題，其職缺在一年內激增 400%。這主要是因為 AI 提升了開發速度，讓工程師能更即時地在客戶對話中產出原型。",
+      "url": "https://news.hada.io/topic?id=39150&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T10:00:03+09:00",
+      "keywords": [
+        "FDE",
+        "AI",
+        "Serval"
+      ],
+      "related": []
+    },
+    {
+      "title": "消除 Pull Request 並保留其核心優勢",
+      "summary": "開發 AI 協作工具 Delta 的團隊在數月內捨棄了傳統的 PR 流程，僅保留與同事討論及自動化檢查合併的核心步驟。他們直接透過 AI 對話串引入協作者，提高開發效率。",
+      "url": "https://news.hada.io/topic?id=39149&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T09:50:02+09:00",
+      "keywords": [
+        "Delta",
+        "GitHub",
+        "Pull Request",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "我們不想看你用 Claude 產出的那些粗糙垃圾",
+      "summary": "文章指出人們常透過 Claude 隨便下個指令就產生大量長文，造成他人負擔。強調如果自己無法理解內容，就不應該盲目將 AI 生成的文字發送給別人。",
+      "url": "https://news.hada.io/topic?id=39148&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T09:41:03+09:00",
+      "keywords": [
+        "Claude",
+        "AI",
+        "Prompt"
+      ],
+      "related": []
+    },
+    {
+      "title": "支援 AST diff 擴展與子代理的 Rust 終端機 AI 編碼 agent",
+      "summary": "這是一個用 Rust 開發的輕量快速 TUI AI 編碼 agent，適合用作程式碼審查、網頁研究的副手，或在主模型耗盡時替代使用。它支援 OpenAI-compatible 的多種 API，並允許自行設計工具。",
+      "url": "https://news.hada.io/topic?id=39146&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T09:34:59+09:00",
+      "keywords": [
+        "Rust",
+        "AI coding agent",
+        "TUI",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sculta：專為 AI agent 設計的 1.7MB 3D 建模引擎",
+      "summary": "這是一個以 Rust 從頭實作的開源引擎，能讓 AI agent 自動化生成、驗證與修改 3D 模型。它透過簡潔的宣告式語言取代了傳統需要繁複 Python 程式碼的 Blender 操作。",
+      "url": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T09:30:02+09:00",
+      "keywords": [
+        "Sculta",
+        "AI agent",
+        "3D modeling",
+        "Rust"
+      ],
+      "related": []
+    },
     {
       "title": "前AI研究人員指控OpenAI與Anthropic為保持競爭力而妥協安全標準",
       "summary": "OpenAI與Anthropic的前研究人員透過宣誓書指控，商業壓力、員工財務誘因以及激烈的市場競爭，已削弱了這些公司自我審查AI安全實踐的能力。這項指控引發外界對業界AI安全標準的質疑。",
@@ -12811,132 +12921,6 @@
         "Goldman Sachs"
       ],
       "related": []
-    },
-    {
-      "title": "AI 技術發展助長網攻風險，川普下令聯邦機關盤點資安漏洞",
-      "summary": "美國白宮公布備忘錄，總統川普要求各聯邦非軍事機關在 90 天內評估連網系統面臨的資安風險。此舉旨在應對 AI 技術發展所助長的網路攻擊威脅。",
-      "url": "https://infosecu.technews.tw/2026/12/14/ai-tech-fuels-cyber-attack-risks-trump-orders-federal-agencies-audit-vulnerabilities/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T01:30:27+00:00",
-      "keywords": [
-        "AI",
-        "資安",
-        "美國政府",
-        "網攻"
-      ],
-      "related": []
-    },
-    {
-      "title": "美加強管制輝達晶片，專家籲台灣 AI 供應鏈正視地緣政治風險",
-      "summary": "美國政府因應相關風波採取一系列出口管制措施，輝達也計畫限制中國取得其晶片。專家呼籲台灣 AI 供應鏈必須正視日益嚴峻的地緣政治風險。",
-      "url": "https://technews.tw/2026/12/14/us-tightens-nvidia-chip-controls-taiwan-ai-supply-chain-geopolitical-risks/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T01:30:08+00:00",
-      "keywords": [
-        "Nvidia",
-        "地緣政治",
-        "晶片管制",
-        "台灣供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "以資料撰寫測試：驗證 AI 生成程式碼是否如預期運作的方法",
-      "summary": "Thoughtworks 開發者訪談顯示，全員對現有測試的信賴度不足。當 AI 協助新增功能並修改程式碼與測試時，人工作業難以確保測試依然正確。這使得人工與 AI 之間的驗證測試變得至關重要。",
-      "url": "https://news.hada.io/topic?id=38955&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T10:30:02+09:00",
-      "keywords": [
-        "AI coding",
-        "test",
-        "Thoughtworks"
-      ],
-      "related": []
-    },
-    {
-      "title": "KAIST教授團隊運用AI技術重現巴미안大石佛",
-      "summary": "KAIST教授團隊利用AI技術重建了2001年遭塔利班炸毀的阿富汗6世紀巴미안大石佛。重建後的石佛目前正在香港故宮博物院的「絲路文化交流與佛教美術」特別展中展出。",
-      "url": "https://zdnet.co.kr/view/?no=20261214100216",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T10:30:02+09:00",
-      "keywords": [
-        "AI",
-        "KAIST",
-        "文化資產",
-        "巴미안大石佛"
-      ],
-      "related": []
-    },
-    {
-      "title": "EDB推出AI代理控制功能，在資料庫中管理權限與行為",
-      "summary": "EDB在其資料庫平台「EDB Postgres AI」中推出代理治理功能，讓企業能直接在資料庫內部管理AI代理的資料存取權限與業務執行歷史。隨著AI代理投入核心業務的案例增加，此舉旨在阻斷越權行為並強化企業的資料控制權。",
-      "url": "https://zdnet.co.kr/view/?no=20261214101432",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T10:14:51+09:00",
-      "keywords": [
-        "AI agent",
-        "EDB Postgres AI",
-        "資料庫",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA AI 伺服器 B300 受美國出口管制影響，中國黑市價格飆升破 4 億日圓",
-      "summary": "受美國對中國的晶片出口限制影響，NVIDIA 用於 AI 的 B300 伺服器取得難度大增。目前在中國黑市中，其價格已飆升至高達 270 萬美元（約 4 億 3500 萬日圓）。",
-      "url": "https://gigazine.net/news/20261214-nvidia-chip-prices-in-china-black-market/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T10:14:00+09:00",
-      "keywords": [
-        "NVIDIA",
-        "B300",
-        "AI 伺服器",
-        "晶片管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 上月營收幾乎全線落後目標，寄望新模型救火",
-      "summary": "報導指出 OpenAI 11 月多數業務部門的第四季營收皆未達標，顯示近期推出的模型表現平平。公司目前正寄望透過發表新模型來扭轉局勢。",
-      "url": "https://finance.technews.tw/2026/12/14/openai-revenue-misses-targets-hopes-new-model/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T01:10:50+00:00",
-      "keywords": [
-        "OpenAI",
-        "營收",
-        "新模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "所有 Agent Harness 缺少的東西——將一切皆為插件",
-      "summary": "文章探討將 Agent Harness 的所有組件設計成插件，以便在不影響現有功能的情況下獨立新增或替換新功能。這有助於應對 AI 模型快速發展所帶來的架構淘汰與重構問題。",
-      "url": "https://news.hada.io/topic?id=38952&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T10:10:02+09:00",
-      "keywords": [
-        "agent",
-        "Harness",
-        "plugin",
-        "runtime"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12969,7 +12953,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
@@ -12981,7 +12965,7 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
@@ -13033,7 +13017,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
