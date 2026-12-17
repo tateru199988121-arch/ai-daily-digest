@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-17T23:00:49.597213+08:00",
+  "updated_at": "2026-12-17T23:23:54.949485+08:00",
   "entries": [
+    {
+      "title": "前沿實驗室未開放 AI Chatbots 供使用者安全測試",
+      "summary": "AI 安全研究人員表示，若沒有前沿實驗室提供更多存取權限，他們將無法評估聊天機器人對使用者的心理健康是否安全。這項限制阻礙了獨立機構對 AI 產品潛在心理風險的全面審查。由於缺乏透明度，外界難以得知當前模型的真實影響。",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T15:21:16+00:00",
+      "keywords": [
+        "AI safety",
+        "chatbots",
+        "frontier labs"
+      ],
+      "related": []
+    },
     {
       "title": "Signal 總裁 Meredith Whittaker 警告：AI 可能在兩年內終結私密通訊",
       "summary": "Signal 基金會總裁 Meredith Whittaker 警告，AI 技術的發展可能對加密通訊構成威脅，甚至在兩年內終結私密通訊。她強調 AI 對隱私與資訊安全帶來的潛在風險，呼籲大眾關注技術發展對通訊自由的影響。",
@@ -13042,7 +13057,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "theverge_ai": {
@@ -13054,7 +13069,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
