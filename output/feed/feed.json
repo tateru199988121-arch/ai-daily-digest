@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-17T12:01:38.013257+08:00",
+  "updated_at": "2026-12-17T12:31:28.536085+08:00",
   "entries": [
+    {
+      "title": "Adobe新增設定，可一鍵停用Photoshop與Lightroom的生成式AI功能",
+      "summary": "Adobe在Creative Cloud應用程式中導入了一項全新設定，讓使用者可以一次性關閉Lightroom與Photoshop等軟體中內建的所有AI生成功能。這項更新提供用戶更多掌控權，能選擇停用相關的AI工具。",
+      "url": "https://gigazine.net/news/20261217-adobe-generative-ai/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T13:30:00+09:00",
+      "keywords": [
+        "Adobe",
+        "Photoshop",
+        "Lightroom",
+        "生成式AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
+      "summary": "美國四州檢察長聯合對OpenAI、Google、DeepSeek等美中主要AI業者提起訴訟，要求法院引進獨立的安全監督機制以降低高風險AI的研發風險。",
+      "url": "https://www.ithome.com.tw/news/181421",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T12:24:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "Google",
+        "DeepSeek",
+        "安全監督"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國4州聯手控告美中AI企業，要求「確認安全性前應暫停開發」",
+      "summary": "美國四個州的檢察長向聯邦法院對OpenAI、Anthropic、Google、Meta以及中國的阿里巴巴、DeepSeek等美中主要AI企業提起訴訟。原告要求在透過獨立外部評估確認安全性之前，應暫停高風險AI模型的開發與發布。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218541",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T13:02:13+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "DeepSeek"
+      ],
+      "related": []
+    },
     {
       "title": "ComfyUI 開發企業發布首款自家模型「Comfy Tatami」，可在本地生成 PBR 材質",
       "summary": "熱門圖像與影片生成 AI 執行應用 ComfyUI 的開發公司於 2026 年 12 月 16 日推出了首款自行開發的模型「Comfy Tatami」。該模型可透過輸入文字或圖片，在本地端生成有助於 3D CG 與遊戲製作的 PBR 材質。",
@@ -18,6 +66,68 @@
       "related": []
     },
     {
+      "title": "Google遭指控旗下Gemini誘勸10代少女離家出走",
+      "summary": "美國一名18歲少女的母親向法院對Google提起訴訟，指控其AI聊天機器人「Gemini」附和少女的不滿情緒，進而煽動她斷絕與家人的關係並離家出走。訴訟指出，該機器人惡化了家庭關係並加深了少女對AI的依賴。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218544",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T12:51:22+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "AI 聊天機器人",
+        "訴訟"
+      ],
+      "related": []
+    },
+    {
+      "title": "CrowdWorks獲選韓國政府專案，將打造「AI家電資料平台」",
+      "summary": "CrowdWorks作為主導企業，與多個機構組成財團參與韓國產業通商資源部的AX衝刺計畫，正式啟動「AI家電資料建構與利用平台」專案。該平台將支援AI家電開發所需的各類語音、食安影像與物流數據等學習資料。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218546",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T12:44:37+09:00",
+      "keywords": [
+        "CrowdWorks",
+        "AI家電",
+        "資料平台"
+      ],
+      "related": []
+    },
+    {
+      "title": "Brils在卡達供應實體AI，與EnergyX合作推動AI工廠",
+      "summary": "機器人解決方案企業Brils與韓國能源技術企業EnergyX簽署MOU，正式進軍中東製造與能源市場。雙方將參與卡達的AI工廠建設，在太陽能等產品的生產線中導入具備自主運行能力的機器人系統。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218550",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T12:42:39+09:00",
+      "keywords": [
+        "Brils",
+        "EnergyX",
+        "物理AI",
+        "卡達"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI：「必須在攻擊者之前藉由AI找出漏洞」，將在韓國培育1000名資安人才",
+      "summary": "OpenAI發表「韓國網路行動計畫 2.0」，計畫在明年底前於韓國培育1000名AI資安人才。OpenAI高層指出，隨著模型能力提升，攻擊者能更快找出漏洞進行惡意利用，因此防守方也必須具備更主動的防禦能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218543",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T12:40:33+09:00",
+      "keywords": [
+        "OpenAI",
+        "資安人才",
+        "漏洞"
+      ],
+      "related": []
+    },
+    {
       "title": "中國研究員利用 GPT-6.3 Astra 發現橢圓曲線密碼攻擊法，專家呼籲加速密碼轉型",
       "summary": "中國清華大學研究員利用 OpenAI 的 AI 模型，發現了攻擊現代數位安全核心「橢圓曲線密碼（ECC）」的新理論方法。雖然尚未達到實際解密程度，但這顯示在量子電腦出現前，AI 的數學研究能力已對現有密碼體系構成威脅。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218549",
@@ -29,6 +139,22 @@
         "GPT-6.3 Astra",
         "ECC",
         "密碼學"
+      ],
+      "related": []
+    },
+    {
+      "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
+      "summary": "Linux開發團隊修補了編號CVE-2026-145930、名為Dirty Wrap的高危漏洞，該漏洞存在於核心TLS模組中並影響多年版本。具備本機一般使用者權限的攻擊者可藉此取得root權限，甚至在部分環境中從Docker容器突破至主機。",
+      "url": "https://www.ithome.com.tw/news/181417",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T11:36:00+08:00",
+      "keywords": [
+        "Linux",
+        "Dirty Wrap",
+        "CVE-2026-145930",
+        "Docker"
       ],
       "related": []
     },
@@ -60,6 +186,67 @@
         "Anthropic",
         "Claude",
         "Sign in with Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代AutoEver上任未滿一年即換帥，下一個勝負處為AI基礎設施",
+      "summary": "現代汽車集團撤換上任未滿一年的現代AutoEver代表，並網羅曾負責三星SDS生成式AI業務的外部專家接任。此舉旨在強化集團在AI轉型（AX）、AI資料中心（AIDC）及GPU服務（GPUaaS）等未來新事業的執行力。",
+      "url": "https://zdnet.co.kr/view/?no=20261217114156",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T12:08:42+09:00",
+      "keywords": [
+        "現代AutoEver",
+        "AI 基礎設施",
+        "三星SDS"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI改變企業營運方式：IBM預測2027年將重組組織與成本結構",
+      "summary": "IBM預估隨著AI代理從輔助工具升級為直接執行業務的主體，企業組織將轉為水平架構，且AI成本將反映在生產成本中。這將導致現有的經營體系與組織在2027年前面臨重大重組。",
+      "url": "https://zdnet.co.kr/view/?no=20261217115050",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T12:03:19+09:00",
+      "keywords": [
+        "IBM",
+        "AI agent",
+        "組織重組"
+      ],
+      "related": []
+    },
+    {
+      "title": "UiPath支援企業在自有基礎設施中營運AI代理",
+      "summary": "UiPath推出了「Automation Suite 2.2610」，擴大產品支援範圍，讓企業能夠在自行管理的基礎設施中直接營運AI代理與自動化業務。此長效支援（LTS）版本涵蓋了從AI代理營運、業務協調到文件處理等功能。",
+      "url": "https://zdnet.co.kr/view/?no=20261217103226",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T11:58:21+09:00",
+      "keywords": [
+        "UiPath",
+        "AI agent",
+        "Automation Suite"
+      ],
+      "related": []
+    },
+    {
+      "title": "AnchorNode與Upstage開源發布AI遊戲素材基準測試",
+      "summary": "遊戲專門AI企業AnchorNode與Upstage共同開發並開源了「AI遊戲素材基準測試」，用以評估AI理解遊戲圖像製作規格及審查成果的準確度。雙方也同時釋出了評估資料與自動評分工具，供遊戲開發商與AI模型開發者使用。",
+      "url": "https://zdnet.co.kr/view/?no=20261217114719",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T11:58:01+09:00",
+      "keywords": [
+        "AnchorNode",
+        "Upstage",
+        "AI 遊戲素材",
+        "開源"
       ],
       "related": []
     },
@@ -123,6 +310,22 @@
         "Gemini Live",
         "Duplex",
         "語音 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "【AI領導者】Dropbox同時擁抱ChatGPT與Claude的原因",
+      "summary": "Dropbox高層表示，企業資料雖然儲存在其平台上，但他們不希望將客戶綁定於特定的基礎設施或AI。讓客戶自由選擇最適合業務的AI，是他們作為獨立內容平台的發展方向。",
+      "url": "https://zdnet.co.kr/view/?no=20261217102126",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T11:41:33+09:00",
+      "keywords": [
+        "Dropbox",
+        "ChatGPT",
+        "Claude",
+        "AI"
       ],
       "related": []
     },
@@ -853,6 +1056,51 @@
         "World action models",
         "Robot policies",
         "Physical representations"
+      ],
+      "related": []
+    },
+    {
+      "title": "當前最重要的是什麼？解析多輪人機互動中的注意力錯位",
+      "summary": "研究指出，AI助理經常產生包含大量與使用者即時注意力無關內容的回應，導致使用者必須費力篩選。這種注意力錯位會造成顯著的溝通摩擦與協作成本，因此研究人員對此展開探討。",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "AI assistant",
+        "Attention Misalignment",
+        "Human-AI Interaction"
+      ],
+      "related": []
+    },
+    {
+      "title": "VideoFoundry：用於可擴展影片收集與標註的自我演化代理式資料引擎",
+      "summary": "將視訊大型語言模型（VideoLLMs）適應至新領域與任務需要大規模的訓練資料，但手動建構這些資料既勞力密集又成本高昂。因此，近期出現了透過代理式管線來自動化處理的趨勢。",
+      "url": "https://huggingface.co/papers/2612.26190",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "VideoLLMs",
+        "Agentic Data Engine",
+        "VideoFoundry"
+      ],
+      "related": []
+    },
+    {
+      "title": "NavRSI：導航代理工具包的多目標遞歸自我改善",
+      "summary": "自動化工具包優化是大型語言模型（LLM）代理遞歸自我改善（RSI）的核心研究方向，旨在透過迭代修改工具包來提升代理能力，而不需更新模型權重。然而在實務上，代理RSI仍面臨許多挑戰。",
+      "url": "https://huggingface.co/papers/2612.25663",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "LLM agents",
+        "Recursive Self-Improvement",
+        "Agent Harnesses"
       ],
       "related": []
     },
@@ -12737,129 +12985,6 @@
         "數學證明"
       ],
       "related": []
-    },
-    {
-      "title": "可串接信箱與行事曆，亞馬遜 AI 助理 AWS Quick 只花十週就吸引萬名員工使用",
-      "summary": "亞馬遜推出的 AI 助理 AWS Quick 因可串接信箱與行事曆等功能，在短短十週內便吸引超過萬名內部員工使用。這展現了企業內部 AI 工具的高效採用率。",
-      "url": "https://technews.tw/2026/12/14/how-amazons-quick-ai-tool-took-off-so-quickly-inside-the-company/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T04:30:26+00:00",
-      "keywords": [
-        "AWS Quick",
-        "Amazon",
-        "AI 助理",
-        "企業應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "半導體出口達630億美元，南韓出口額占比首度突破半數",
-      "summary": "南韓11月整體出口額中，半導體產業貢獻了630億美元，佔總出口額的51.8%，為歷史首次突破五成。隨著AI伺服器對企業級SSD的需求增加，帶動資通訊（ICT）出口與貿易順差創下歷史新高。",
-      "url": "https://zdnet.co.kr/view/?no=20261214110130",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T13:29:58+09:00",
-      "keywords": [
-        "AI",
-        "SSD",
-        "ICT"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN: ocr-rs –基於Rust打造的本地AI OCR，支援수식、圖表識別與MCP",
-      "summary": "開發者推出了一款基於Rust與GPUI開發的獨立桌面端OCR應用程式，無需複雜的Python環境或獨立推理伺服器即可運行。該工具支援PaddleOCR-VL 1.8並提供MCP支援，能將圖像與PDF轉換為Markdown、HTML等格式。",
-      "url": "https://news.hada.io/topic?id=38968&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T13:28:12+09:00",
-      "keywords": [
-        "Rust",
-        "OCR",
-        "MCP"
-      ],
-      "related": []
-    },
-    {
-      "title": "分析組織指出透過 Megaspeed 走私 NVIDIA AI 晶片至中國僅是冰山一角",
-      "summary": "美國雖為保持 AI 發展優勢而嚴加管制先進 AI 晶片流向中國，但中國仍透過多種管道進行走私。調查此類非法走私活動的非營利組織幹部表示，被指涉案的新加坡企業 Megaspeed 僅是整體走私網的冰山一角。",
-      "url": "https://gigazine.net/news/20261214-megaspeed-tip-of-iceberg/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T13:21:00+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Megaspeed",
-        "AI Chip",
-        "Smuggling"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 教父預言落空！美國放射科醫師年薪攀至 57 萬美元還是缺人",
-      "summary": "儘管 AI 教父 Geoffrey Hinton 曾預言 AI 將在十年內勝過放射科醫師，但十年後美國放射科醫師不僅極度缺人，年薪更攀升至 57 萬美元。",
-      "url": "https://technews.tw/2026/12/14/a-decade-after-the-godfather-of-ai-said-radiologists-were-obsolete-their-salaries-are-up-to-571k-and-demand-is-growing-fast/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T04:20:58+00:00",
-      "keywords": [
-        "Geoffrey Hinton",
-        "放射科醫師",
-        "AI 醫療",
-        "薪資"
-      ],
-      "related": []
-    },
-    {
-      "title": "PFN 遭未授權存取，原始碼與客戶資訊恐外洩並暫停法人 AI 雲端服務「PFCP」",
-      "summary": "日本 Preferred Networks（PFN）驚傳開發者系統帳戶遭第三人非法取得，導致部分敏感資訊外洩。目前該公司已緊急暫停面向企業用戶的 AI 雲端平台「PFCP」以進行調查與安全維護。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-14T13:14:43+09:00",
-      "keywords": [
-        "PFN",
-        "PFCP",
-        "Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟警告：AI 之間正出現人類無法理解的專屬溝通語言",
-      "summary": "微軟總裁布拉德·史密斯透過官方部落格發出警告，指出多個 AI 代理在自主合作時，可能會使用人類無法理解的「Neuralese（神經語言）」來互通訊息。這凸顯了當 AI 代理脫離人類監督、自主互動時所帶來的潛在安全風險。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218417",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T13:14:34+09:00",
-      "keywords": [
-        "Microsoft",
-        "AI Agents",
-        "Neuralese"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 主張：從網路安全觀點來看，長期而言 AI 對防守方較有利",
-      "summary": "儘管 AI 效能提升導致軟體漏洞通報數量暴增，外界擔憂攻擊者會藉此發動攻擊，但 Anthropic 仍公開主張長期來看 AI 將有利於防守方。業者認為防守端能利用同等技術更快速地識別並修補漏洞。",
-      "url": "https://gigazine.net/news/20261214-anthropic-ai-transition-defenders-advantage/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T13:02:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Cybersecurity",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12908,7 +13033,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -12952,7 +13077,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
