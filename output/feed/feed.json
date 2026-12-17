@@ -1,6 +1,112 @@
 {
-  "updated_at": "2026-12-17T15:31:05.075866+08:00",
+  "updated_at": "2026-12-17T16:00:57.000646+08:00",
   "entries": [
+    {
+      "title": "搭載國產 NPU 的 AI CCTV 達 17,000 台... 守護全國山林、產業園區與道路",
+      "summary": "國產 AI 半導體已應用於 17,600 多台公共 CCTV 中，投入災害與事故監控。這是首次在公共影像監控現場大規模導入國產神經網路處理器（NPU）的案例。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218576",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T16:51:18+09:00",
+      "keywords": [
+        "NPU",
+        "AI CCTV",
+        "MSIT"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 解開數學難題... MIT 進行證明驗證、陶哲軒公開解說論文",
+      "summary": "針對 OpenAI 與 Anthropic 陸續公布解決數學難題的成果，數學家們開始進行正式驗證。麻省理工學院教授利用電腦獨立驗證了 AI 的證明，而菲爾茲獎得主陶哲軒則公開了解釋 AI 提出解法的 35 頁論文。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T16:35:53+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "MIT",
+        "Terence Tao"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 應用頻繁的產業生產力增加，對就業的影響尚不明確",
+      "summary": "一項報告顯示，人工智慧應用程度高的美國產業中，生產力快速增長，但部分產業的就業人數則有所減少。Anthropic 公布名為「Undercurrents」的報告，綜合自身 AI 服務的利用數據以及產業生產力、就業、薪資統計數據進行分析。",
+      "url": "https://zdnet.co.kr/view/?no=20261217162714",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:28:44+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Productivity"
+      ],
+      "related": []
+    },
+    {
+      "title": "由公務員與研究員親自策劃的「公共 AX 聯合會議」於 18 日共同舉辦",
+      "summary": "中央部門、地方自治團體、警察和研究機構的實務工作者親自策劃了這場活動，旨在分享將人工智慧導入業務過程中遭遇的試錯經驗並尋求制度改善方案。這場名為「2026 公共 AX 聯合會議」的活動將於 18 日舉行，規模約 120 人。",
+      "url": "https://zdnet.co.kr/view/?no=20261217162827",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:28:35+09:00",
+      "keywords": [
+        "AX",
+        "Public sector AI",
+        "Conference"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 單價下跌但企業成本為何增加？罪魁禍首是「代理」",
+      "summary": "分析指出，儘管人工智慧模型的單價降低，但由於 AI 代理的普及，企業負擔的整體 AI 營運成本反而可能增加。這是因為 AI 代理在執行任務時會多次呼叫模型，並重複讀取先前的對話與工作結果，導致權杖使用量增加。",
+      "url": "https://zdnet.co.kr/view/?no=20261217150821",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:25:41+09:00",
+      "keywords": [
+        "AI agents",
+        "Token",
+        "Nota"
+      ],
+      "related": []
+    },
+    {
+      "title": "Physical Intelligence 公布作業時間延長 10 倍的機器人 AI，並募得 2 兆韓元資金",
+      "summary": "機器人 AI 新創公司 Physical Intelligence 公布了作業持續時間比前一代延長 10 倍以上的機器人基礎模型「π1」。同時，該公司獲得 206 億美元的企業估值，並吸引了超過 15 億美元的投資。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218575",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T16:25:00+09:00",
+      "keywords": [
+        "Physical Intelligence",
+        "π1",
+        "robot AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "「推薦符合情緒的藝術作品」... youNEST 推出「MeM」服務",
+      "summary": "藝術科技新創公司 youNEST 推出了基於情緒的藝術記錄服務「MeM」，擴大了個人化藝術服務的領域。該公司利用自身的感性 AI 技術，提供從藝術作品推薦、情緒記錄到作品購買的多樣化藝術體驗。",
+      "url": "https://zdnet.co.kr/view/?no=20261217162349",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:23:49+09:00",
+      "keywords": [
+        "youNEST",
+        "MeM",
+        "Art-Tech"
+      ],
+      "related": []
+    },
     {
       "title": "商務部長人選拉特尼克聽證會前夕，幕後角力白熱化",
       "summary": "隨著涉及輝達晶片非法流入中國等爭議，商務部長人選霍華德·拉特尼克將出席聽證會。這場聽證會引發了各方在檯面下的激烈角力與政治攻防。相關發展備受國際科技與貿易界關注。",
@@ -43,6 +149,36 @@
         "GPT-6.3 Astra",
         "OpenAI",
         "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "카카오뱅크、한화손보 등 導入 Meta AI 代理出入認證「PAP」",
+      "summary": "企業用對話式AI平臺Sierra與Meta共同主導的「個人代理協定（Personal Agent Protocol，PAP）」宣布，包含Pickle在內共有20家韓國大企業作為設計夥伴加入。PAP是規定個人AI代理與企業連接及互動方式的開放式技術規格。",
+      "url": "https://zdnet.co.kr/view/?no=20261217153829",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:11:12+09:00",
+      "keywords": [
+        "Sierra",
+        "Meta",
+        "Personal Agent Protocol"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI助理「Pickle」擴大預約與訂單連動基礎，導入開放式標準",
+      "summary": "處理預約、訂單和電話的日常人工智慧助理服務Pickle導入了開放式標準，降低企業在代理識別上的負擔，並擴大了與航空、零售和金融服務連接的基礎。執行長朴彩根表示，所有服務和代理透過單一規則連接時，使用者的日常生活才能最快變得便利。",
+      "url": "https://zdnet.co.kr/view/?no=20261217155614",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:10:41+09:00",
+      "keywords": [
+        "Pickle",
+        "AI assistant",
+        "Personal Agent Protocol"
       ],
       "related": []
     },
@@ -1730,6 +1866,21 @@
         "Cardea",
         "Robot Policies",
         "World Action Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "PLAMI：用於長序列操作的高效機器人代理",
+      "summary": "視覺語言動作模型提供有效率的動作執行，但在長序列推理和失敗恢復方面仍有限制。一般用途代理程式提供互補的推理和適應能力，但直接控制機器人會產生大量的推論開銷。",
+      "url": "https://huggingface.co/papers/2612.19034",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "VLAs",
+        "robot agents",
+        "PLAMI"
       ],
       "related": []
     },
@@ -12840,201 +12991,6 @@
         "基盤模型"
       ],
       "related": []
-    },
-    {
-      "title": "羅塞塔神經元的規模定律：通用性、疊加與專門化",
-      "summary": "本文研究了神經元群體如何使用 Rosetta Neurons 進行規模擴展。這有助於理解神經網路中的通用性與專門化現象。",
-      "url": "https://bair.berkeley.edu/blog/2026/12/14/rosetta-neuron-scaling/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:bair",
-      "published_at": "2026-12-14T00:00:00-08:00",
-      "keywords": [
-        "Rosetta Neurons",
-        "Scaling Laws",
-        "Neural Networks"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星傳將砸3000億韓元投資AI晶片新創Rebellions",
-      "summary": "三星電子傳出計畫投資3000億韓元入股南韓AI推論晶片新創Rebellions，使其估值突破5兆韓元。該新創在台灣也設有據點，並與台灣廠商攜手開發新一代AI伺服器。",
-      "url": "https://www.inside.com.tw/article/43168-samsung-rebellions-ai-chip-investment",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-14T15:58:00+08:00",
-      "keywords": [
-        "三星",
-        "Rebellions",
-        "AI晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "SolsLux加入OpenAI與微軟等主導的「AI上下文標準合作體」",
-      "summary": "南韓AI企業SolsLux宣佈加入由OpenAI、微軟、輝達與Notion主導的全球AI標準化合作體「Interoperable Context」。這有助於用戶在切換AI工具時保留工作指引與知識。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218432",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T16:52:39+09:00",
-      "keywords": [
-        "SolsLux",
-        "Interoperable Context",
-        "MCP"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓政府將「眾人的AI」與半導體結合推向全球服務",
-      "summary": "南韓科學技術情報通信部發表「眾人的AI」發展願景，將其與AI半導體結合推進全球化服務。同時採取依據利用成效進行差異化支援的機制，藉此促進企業間的良性競爭。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218440",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T16:51:28+09:00",
-      "keywords": [
-        "眾人的AI",
-        "南韓",
-        "AI 풀스택"
-      ],
-      "related": []
-    },
-    {
-      "title": "美中科技交鋒加劇，中國學者：2027 年恐開打新一輪科技戰",
-      "summary": "隨著 G20 峰會期間的「川習會」登場，美中貿易領域雖趨於緩和，但科技領域的交鋒卻持續加劇。中國學者預期，雙方在 2027 年恐將爆發新一輪的科技戰。",
-      "url": "https://finance.technews.tw/2026/12/14/us-china-tech-clash-intensifies-chinese-scholar-warns-new-tech-war-2027/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T07:50:43+00:00",
-      "keywords": [
-        "美中科技戰",
-        "川習會",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Black Forest Labs推出「FLUX 3.1 Video」影音合成評比奪冠",
-      "summary": "以圖片生成聞名的Black Forest Labs推出全新影音合成模型「FLUX 3.1 Video」，在多重參照影片生成評估中奪下第一。該模型在維持人物與產品特徵的同時，也提升了生成速度並降低成本。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218438",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T16:40:00+09:00",
-      "keywords": [
-        "FLUX 3.1 Video",
-        "Black Forest Labs",
-        "影音生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "OECD調查顯示：僅6%成人在工作每日使用AI，市場期待落空",
-      "summary": "OECD針對62國的調查顯示，多數人雖會使用AI，但每日在工作使用的比例僅有6%。這反映出儘管AI產業投資龐大，其實際生產力提升效果仍未達市場預期。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218419",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T16:40:00+09:00",
-      "keywords": [
-        "OECD",
-        "AI",
-        "生產力"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic遭控遊說華府操控AI監管，恐打壓開源模型",
-      "summary": "美國AI監管辯論聚焦於「監管俘獲」疑慮，大型業者被指控遊說推動低算力門檻。此舉恐提高合規成本，進而打壓新創公司與開源模型發展。",
-      "url": "https://www.inside.com.tw/article/43165-anthropic-david-sacks-ai-regulation-compute-threshold-open-source",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-14T15:35:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "開源模型",
-        "AI監管"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺北市政府推動AI轉型，打造8萬人智慧城市新工作模式",
-      "summary": "面對公務人力短缺與過勞壓力，臺北市政府正透過建構全府AI共通能力與導入AI代理人協作。讓AI成為全體公務員日常工作的好幫手，全面展開智慧城市轉型之路。",
-      "url": "https://www.ithome.com.tw/article/181249",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T15:33:00+08:00",
-      "keywords": [
-        "臺北市政府",
-        "AI轉型",
-        "智慧城市"
-      ],
-      "related": []
-    },
-    {
-      "title": "健策部分資訊系統遭攻擊，駭客組織宣稱取得資料",
-      "summary": "散熱零組件廠健策精密部分資訊系統遭到攻擊，公司已採取隔離與復原措施。儘管駭客組織宣稱取得資料，但健策尚未說明是否發生資料外洩。",
-      "url": "https://www.ithome.com.tw/news/181285",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T15:33:00+08:00",
-      "keywords": [
-        "健策",
-        "資安",
-        "駭客"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺北市政府推動全府8萬人AI無門檻應用的擴散篇實踐",
-      "summary": "臺北市資訊局從共通需求出發，率先測試核銷、比對等4項AI Agent應用，力求在2027年底前實現全府人人都能用AI。透過TaipeiON整合與種子人員推展，逐步將AI導入各機關與學校。",
-      "url": "https://www.ithome.com.tw/news/179779",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T15:32:00+08:00",
-      "keywords": [
-        "AI Agent",
-        "臺北市政府",
-        "TaipeiON"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺北市政府治理AI Agent：從算力工序到資安防護",
-      "summary": "臺北市政府從技術、算力、資安及行政制度四個層面建立AI Agent治理機制，透過傳統程式與LLM分工降低GPU需求。並採取資料分流、沙盒隔離與人類審核等措施確保安全。",
-      "url": "https://www.ithome.com.tw/news/179732",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T15:32:00+08:00",
-      "keywords": [
-        "AI Agent",
-        "臺北市政府",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺北市政府從公務缺工到催生CiviClaw的起源篇",
-      "summary": "面對公務人力短缺，臺北市資訊局建立內部實驗團隊，以OpenClaw與Gemini打造公務代理人CiviClaw。透過自主新聞產製實驗，驗證了AI Agent執行多步驟任務的能力，為後續導入奠定基礎。",
-      "url": "https://www.ithome.com.tw/news/179690",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T15:32:00+08:00",
-      "keywords": [
-        "AI Agent",
-        "CiviClaw",
-        "Gemini"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13075,7 +13031,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hn": {
@@ -13083,7 +13039,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 27,
+      "count": 28,
       "error": null
     },
     "nvidia_dev": {
@@ -13127,11 +13083,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "jp_itmedia_ai": {
