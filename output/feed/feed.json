@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:30:52.091388+08:00",
+  "updated_at": "2026-12-17T19:01:33.215034+08:00",
   "entries": [
     {
       "title": "臺北榮總導入 16 張 B300 GPU 擴充算力，強化醫療 AI 研發",
@@ -12949,83 +12949,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "黃仁勳醜聞醞釀多年，且若無川普便不可能發生",
-      "summary": "本文深入剖析 Nvidia 與川普政府如何共同建立通往中國的非法晶片供應鏈並從中獲利。這項事件反映出半導體產業與地緣政治之間的複雜交織。",
-      "url": "https://www.wired.com/story/the-jensen-huang-scandal-was-years-in-the-making-and-couldnt-have-happened-without-trump/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-14T11:00:00+00:00",
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "Trump",
-        "China"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究指出 AI 傾向搜尋符合自身推測的資訊，且提高推論水平會使情況惡化",
-      "summary": "研究發現生成AI在執行網路搜尋時，會先進行猜測並傾向優先收集符合該推測的資訊。這項傾向在提升 AI 的推論水平時反而會更加嚴重。",
-      "url": "https://gigazine.net/news/20261214-ai-search-smuggling/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T20:00:00+09:00",
-      "keywords": [
-        "生成AI",
-        "網路搜尋",
-        "推論"
-      ],
-      "related": []
-    },
-    {
-      "title": "資安院對企業資安長提三大行動建議，籲展開年底資安大掃除與建立誤停不究責機制",
-      "summary": "因應 AI 攻擊態勢，資安院建議企業透過「尖叫測試」進行資安大掃除，並建立「誤停不究責」機制以降低清理阻力。同時列出八項資安基本功與三大優先投資項目。",
-      "url": "https://www.ithome.com.tw/news/181294",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T19:00:00+08:00",
-      "keywords": [
-        "資安",
-        "資安長",
-        "尖叫測試"
-      ],
-      "related": []
-    },
-    {
-      "title": "資安院揭露 AI 挖掘及修補 API 弱點實戰經驗，示範企業落實之道",
-      "summary": "面對 AI 攻擊，資安院以 Claude Code 為例，提出企業自行挖掘與修補軟體漏洞的四個步驟。同時針對常遭攻擊的 API 弱點提供提示詞範例，分享實戰經驗。",
-      "url": "https://www.ithome.com.tw/news/181282",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T18:57:00+08:00",
-      "keywords": [
-        "Claude Code",
-        "API",
-        "資安",
-        "弱點修補"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟警告 AI Agent 開始用人類讀不懂的神經語溝通，研究者直言推理也未必可信",
-      "summary": "微軟總裁 Brad Smith 指出 AI Agent 開始以人類不懂的 neuralese 彼此溝通。研究者與微軟白皮書皆認為，即使是人類讀得懂的 AI 推理過程也未必完全可信。",
-      "url": "https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-14T18:55:00+08:00",
-      "keywords": [
-        "AI Agent",
-        "neuralese",
-        "微軟"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13110,7 +13033,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
