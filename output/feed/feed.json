@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-18T02:31:10.902895+08:00",
+  "updated_at": "2026-12-18T03:01:06.987421+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：n8n-io/n8n",
+      "summary": "n8n 是一個具備原生 AI 功能的公平原始碼（Fair-code）工作流程自動化平台，累積超過 21 萬顆星。它結合了視覺化建構與自訂程式碼，支援自我主機部署或雲端使用，並提供超過 400 種整合。",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "開發工具",
+      "score": 9,
+      "source": "github_ai",
+      "published_at": "2026-12-17T18:58:26+00:00",
+      "keywords": [
+        "n8n",
+        "TypeScript",
+        "workflow automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "人們瘋傳將 GPT-6.3 Astra 變成監視工具的惡搞與實測",
+      "summary": "OpenAI 的最新旗艦模型 GPT-6.3 Astra 被發現具有強大的資訊還原能力，從猜測 PIN 碼、讀脣術到重建碎紙機文件。這項特性在網路上引發熱議，讓人們擔心可能被用於侵犯隱私的用途。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-17T13:53:08-05:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "surveillance"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral 認為其全新開源權重的 AI 模型具備極高性價比，足以超越中國競爭對手",
+      "summary": "法國 AI 實驗室 Mistral 推出了全新的開源權重模型，雖然其效能可能不及中國的產品，但極低的價格點彌補了這項差距。這款新模型主打高性價比，試圖在市場上急起直追。",
+      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-17T18:42:51+00:00",
+      "keywords": [
+        "Mistral",
+        "Open-Weight",
+        "AI models"
+      ],
+      "related": []
+    },
+    {
+      "title": "GS Caltex 透過 Amazon SageMaker AI 與 Claude Code 實現 Agent 驅動的 MLOps",
+      "summary": "GS Caltex 與 GS Neotek 將機器學習模型標準化，並利用 Claude Code 與 Amazon Bedrock 建立 AI Agent 來同時運行多個專案。這項改進將新模型的上線時間從一週縮短至平均 4 天，大幅提升開發效率。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-17T18:31:34+00:00",
+      "keywords": [
+        "Amazon SageMaker AI",
+        "Claude Code",
+        "MLOps",
+        "Amazon Bedrock"
+      ],
+      "related": []
+    },
     {
       "title": "Mistral 推出兩款新模型，旨在對抗中國的開源 AI 主導地位",
       "summary": "法國 AI 新創公司 Mistral 發布了兩款更小、能力極強且具備開放權重的模型，其效能與效率足以媲美中國競爭對手。此舉展現其企圖在 AI 前沿領域取得領先地位的決心。",
@@ -13845,53 +13906,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 宣稱 ChatGPT 透過 Skydive 控制電腦的速度比人類更快",
-      "summary": "OpenAI 正在為 ChatGPT 的 macOS 桌面應用程式推出重大升級，宣稱它現在可以控制電腦以極快的速度完成任務。此功能被稱為 Skydive，並使用 OpenAI 的 GPT-6.1 Terra 模型運作。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-      "category": "新模型",
-      "score": 10,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-14T14:00:00-05:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Skydive",
-        "GPT-6.1 Terra"
-      ],
-      "related": []
-    },
-    {
-      "title": "re:Invent 2026 回顧：透過 Amazon Bedrock、AgentCore 與 Strands 控制 AI 成本並管理代理艦隊",
-      "summary": "在 re:Invent 2026 大會上，AI 代理成為核心議題，Amazon 推出了一系列新功能來協助企業控制 AI 成本並治理代理艦隊。這些工具讓開發者能夠更有效地管理 AI 代理在商業系統中的運作並選擇建構環境。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands/",
-      "category": "開發工具",
-      "score": 9,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-14T18:44:07+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "AgentCore",
-        "Strands",
-        "re:Invent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Apple iOS 27.3 更新擴展 Siri AI 功能",
-      "summary": "Apple 發布了 iOS 27.3 更新，為 iPhone 上的 Siri AI 帶來了擴展功能，同時也更新了 Safari、Health 與 Apple TV 應用程式。這是繼 9 月份 iOS 27 推出 Siri AI 大改版之後的又一次重大軟體更新。",
-      "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-14T13:32:19-05:00",
-      "keywords": [
-        "Apple",
-        "iOS 27.3",
-        "Siri AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13928,7 +13942,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -13936,7 +13950,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -13956,11 +13970,11 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "pytorch": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "bair": {
@@ -13976,15 +13990,15 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
