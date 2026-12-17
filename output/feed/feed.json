@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T04:02:11.337057+08:00",
+  "updated_at": "2026-12-18T04:31:33.656183+08:00",
   "entries": [
     {
       "title": "Lutnick 表示將要求科技業讓走私至中國的晶片與 GPU「變磚」",
@@ -13919,22 +13919,6 @@
         "valuation"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 公布「Skydive」：電腦控制速度提升高達 26 倍",
-      "summary": "OpenAI 推出了基於 GPT-6.1 Terra 的即時電腦控制技術「Skydive」，能根據語音指令即時操作滑鼠與鍵盤。該技術將反應速度提升高達 26 倍，讓使用者能與 AI 在同一個畫面上進行即時協作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218444",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T05:13:36+09:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "GPT-6.1 Terra",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13943,7 +13927,7 @@
       "error": null
     },
     "deepmind": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "google_ai": {
@@ -13979,7 +13963,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
