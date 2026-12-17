@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-17T11:11:57.001050+08:00",
+  "updated_at": "2026-12-17T11:30:22.892176+08:00",
   "entries": [
+    {
+      "title": "Adobe 推出一鍵停用生成式 AI 功能，率先支援 Photoshop 及 Lightroom",
+      "summary": "Adobe 宣布在 Creative Cloud 旗下創作軟體新增一鍵停用生成式 AI 功能的選項。此功能將率先支援 Photoshop 及 Lightroom，提供使用者更多控制權。",
+      "url": "https://www.ithome.com.tw/news/181415",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T11:17:00+08:00",
+      "keywords": [
+        "Adobe",
+        "Photoshop",
+        "Lightroom",
+        "Generative AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 推出「使用 Claude 登入」功能，支援外部服務帳戶連結",
+      "summary": "Anthropic 官方宣布推出「Sign in with Claude」beta 功能，允許用戶透過 Claude 帳戶登入外部應用程式與網站。使用者能在對話中免去繁雜註冊程序，直接利用 Claude 帳戶或連接現有服務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218548",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T12:13:02+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Sign in with Claude"
+      ],
+      "related": []
+    },
     {
       "title": "Google Vids 限時開放免費用戶生成最多 25 支影片至明年 1 月底",
       "summary": "即日起至 2027 年 1 月 31 日止，Google 個人帳戶及 Google Workspace 用戶皆可透過 Google Vids 免費生成最多 25 支 AI 影片。這項限時優惠讓一般使用者能更容易體驗 AI 影片生成的便利性。",
@@ -705,6 +736,21 @@
       "related": []
     },
     {
+      "title": "玩具挑戰：視覺代理掌握了多少基礎動作能力？",
+      "summary": "頂尖 AI 代理雖然擅長數學、編碼與靜態視覺推理，但在人類幼兒時期掌握的最簡單物理互動上仍然掙扎。現有基準測試大多測試被動感知或缺乏足夠的實際操作評估。",
+      "url": "https://huggingface.co/papers/2612.26079",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "AI agents",
+        "Visual reasoning",
+        "Physical interactions"
+      ],
+      "related": []
+    },
+    {
       "title": "循環真的算是推理步驟嗎？探討預訓練循環語言模型中遞歸的本質",
       "summary": "循環語言模型透過重複應用共享的 Transformer 層塊來擴展測試時計算。研究檢視了開源權重模型在每次循環後的下一個詞預測與隱藏狀態，藉此釐清循環在預訓練模型中究竟計算了什麼。",
       "url": "https://huggingface.co/papers/2612.25599",
@@ -731,6 +777,51 @@
         "VLA",
         "robot policy",
         "vision-language-action"
+      ],
+      "related": []
+    },
+    {
+      "title": "PoseSpecGS：具備頻譜響應渲染的姿勢對齊多模態高斯潑濺",
+      "summary": "多模態新視角合成旨在從不同感測器圖像重建統一場景，但模態外觀與相機姿勢不準確妨礙了學習。此研究提出 PoseSpecGS 來解決此問題，以實現更緊湊且可重複使用的場景表示。",
+      "url": "https://huggingface.co/papers/2612.22300",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Gaussian Splatting",
+        "Multimodal",
+        "Novel-view synthesis"
+      ],
+      "related": []
+    },
+    {
+      "title": "Embodied-SafeWorld：具身 AI 中以人為本安全性的綜合基準",
+      "summary": "隨著具身 AI 在感知與控制方面的進步，實地部署前的安全性評估變得日益重要。現有安全評估主要強調機器中心的安全，而此基準則專注於以人為本的人本安全性。",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Embodied AI",
+        "Safety evaluation",
+        "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "在物理表示中扎根靈巧世界動作模型",
+      "summary": "世界動作模型透過影片生成器的物理先驗來學習機器人政策，但通常讓兩者之間的對應關係隱式學習。這對平行夾爪足夠，但對於靈巧操作則需要更明確的物理表示。",
+      "url": "https://huggingface.co/papers/2612.24998",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "World action models",
+        "Robot policies",
+        "Physical representations"
       ],
       "related": []
     },
@@ -12862,84 +12953,6 @@
         "優惠"
       ],
       "related": []
-    },
-    {
-      "title": "Google 發表用於電網效率化的 AI 模型「CANOS-PST」與「CANOS-Switch」",
-      "summary": "Google DeepMind 推出了名為 CANOS-PST 和 CANOS-Switch 的 AI 模型，旨在解決電力網中電力分配與切換的高成本問題。這有助於大幅提升送配電網調度的運作效率。",
-      "url": "https://gigazine.net/news/20261214-google-canos-pst-switch/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T12:30:00+09:00",
-      "keywords": [
-        "Google DeepMind",
-        "CANOS-PST",
-        "CANOS-Switch",
-        "Power Grid"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 暫停與 AI 數據企業 Mercor 合作，涉中國供應爭議",
-      "summary": "據悉 Google 已暫停與 AI 學習數據供應商 Mercor 的合作關係。隨著向美國 AI 企業供應高階學習數據涉及中國銷售的爭議擴大，該數據商也決定終止與中國客戶的交易。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218405",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T12:28:33+09:00",
-      "keywords": [
-        "Google",
-        "Mercor",
-        "AI Data"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 發表衡量 AI 日常任務幫助程度的基準「PSIVal」，可評估數年長周期任務表現",
-      "summary": "Meta 推出了名為「PSIVal」的新基準測試，專門用來評估 AI 智能體執行需要數月甚至數年長期規劃任務的能力。測試情境包含購屋、照顧父母及轉換職涯等複雜的生活決策。",
-      "url": "https://gigazine.net/news/20261214-meta-psival/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-14T12:25:00+09:00",
-      "keywords": [
-        "Meta",
-        "PSIVal",
-        "AI Agent",
-        "Benchmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 公布 AI 生成 abc 猜想證明，Lean 驗證過關仍待數學界審查",
-      "summary": "OpenAI 在 GitHub 公開 12 份由未發表模型生成的數學論文手稿。雖然已透過 Lean 系統驗證過關，但仍須等待數學界進一步審查。",
-      "url": "https://technews.tw/2026/12/14/openai-claims-an-ai-proof-of-the-abc-conjecture-what-is-verified/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T03:20:29+00:00",
-      "keywords": [
-        "OpenAI",
-        "abc 猜想",
-        "Lean",
-        "數學證明"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 生成答案是否具備驗證能力，將列入考試測驗範圍",
-      "summary": "韓國資訊通信振興協會（KAIT）將於明年 1 月首次舉辦國家認證數位資訊應用能力（DIAT）的「資訊通信 AI 常識」科目考試。此舉旨在因應生成式 AI 的普及，全面評估使用者運用 AI 以及驗證其結果的能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261214121436",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T12:14:36+09:00",
-      "keywords": [
-        "DIAT",
-        "KAIT",
-        "Generative AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12980,15 +12993,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 21,
+      "count": 20,
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
-      "count": 4,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
@@ -13032,7 +13045,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 19,
+      "count": 17,
       "error": null
     },
     "inside_tw": {
@@ -13072,7 +13085,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 2,
       "error": null
     }
   }
