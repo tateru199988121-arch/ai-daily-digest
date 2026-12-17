@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:01:33.215034+08:00",
+  "updated_at": "2026-12-17T19:31:06.648730+08:00",
   "entries": [
     {
       "title": "臺北榮總導入 16 張 B300 GPU 擴充算力，強化醫療 AI 研發",
@@ -74,6 +74,21 @@
         "GitHub Copilot",
         "MCP Apps",
         "AI對話"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：Galbis - 在結算按鈕前停下的 AI Agent",
+      "summary": "針對 AI agent 常常擅自行動的痛點，Galbis 設計了明確的停止界線，在涉及付款、預訂或傳送等不可逆操作前一定會先詢問使用者。它能在結帳前完成比價、加入購物車或搜尋車票住宿等前置作業。",
+      "url": "https://news.hada.io/topic?id=39163&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-17T18:32:04+09:00",
+      "keywords": [
+        "AI agent",
+        "Galbis",
+        "自動化"
       ],
       "related": []
     },
@@ -2384,6 +2399,21 @@
         "NanoRelive",
         "Video Replay",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "隱式神經 Tokenizer",
+      "summary": "本研究推出了 Implicit Neural Tokenizers (INTs)，作為子詞 tokenizer 的神經替代方案。INTs 與現有架構相容，讓語言模型能直接與 tokenizer 進行端到端訓練。",
+      "url": "https://huggingface.co/papers/2612.26601",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "Implicit Neural Tokenizers",
+        "language model",
+        "tokenizer"
       ],
       "related": []
     },
@@ -12934,21 +12964,6 @@
         "patent"
       ],
       "related": []
-    },
-    {
-      "title": "你的 AI 員工也在掙扎嗎？試著對他說「我愛你」",
-      "summary": "在工作場所中，AI 代理（AI agents）在獲得肯定語句的需求上，可能比人類員工還要依賴。這意味著適時的正面回饋有助於改善職場中 AI 工具的協作表現。",
-      "url": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-14T11:30:00+00:00",
-      "keywords": [
-        "AI agents",
-        "職場",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12993,11 +13008,11 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 30,
+      "count": 31,
       "error": null
     },
     "nvidia_dev": {
