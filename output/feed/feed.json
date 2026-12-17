@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-18T00:31:28.603285+08:00",
+  "updated_at": "2026-12-18T01:01:26.216132+08:00",
   "entries": [
+    {
+      "title": "Pocket 宣佈已售出 60 万台設備，正準備推出用於工作自動化的 agent",
+      "summary": "Pocket 的年化營收已達到 2.0 億美元，軟體佔其營收的 30% 至 40%。公司目前正積極準備推出專門用於工作自動化的 agent 產品。",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "keywords": [
+        "Pocket",
+        "agent",
+        "automation",
+        "revenue"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 NVIDIA Auto-Ontology 在商業情境中建立 Ground Agents",
+      "summary": "NVIDIA 推出了 Auto-Ontology 技術，協助開發者在複雜的商業情境中更好地建立與錨定 agent。這項技術結合了資料庫表格與本體論圖譜，提升 AI 在企業應中的準確度。",
+      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-17T17:00:00+00:00",
+      "keywords": [
+        "NVIDIA",
+        "Auto-Ontology",
+        "agent",
+        "enterprise"
+      ],
+      "related": []
+    },
     {
       "title": "大型模型如何在 GPU 節點間拆分，第一部分：訓練",
       "summary": "本篇探討大型模型在多節點訓練時的拆分策略，錯誤的拆分方式會導致網路傳輸瓶頸。文章提供了在 Amazon EKS 與 SageMaker HyperPod 上建立感知部署的工作流程。",
@@ -28,6 +60,22 @@
         "AWS",
         "GPU",
         "推理"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral 5 Flash 與 Nano",
+      "summary": "Mistral 推出了全新模型 Mistral 5 Flash 與 Nano。這些新模型擴展了其產品線，提供更多樣化的效能與部署選擇。",
+      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-17T16:05:10+00:00",
+      "keywords": [
+        "Mistral 5",
+        "Flash",
+        "Nano",
+        "LLM"
       ],
       "related": []
     },
@@ -13606,169 +13654,6 @@
         "chatbot"
       ],
       "related": []
-    },
-    {
-      "title": "小型模型修改可以移除 AI 的拒絕行為，但基於訓練的防禦依然存在",
-      "summary": "微軟研究人員發現，雖然名為 Sparbliterate 的新技術能移除 AI 的拒絕回答行為，但名為 Fool's Gold 的防禦機制對此依然有效。這項研究有助於提升 AI 安全性與防範有害請求。",
-      "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:ms_research",
-      "published_at": "2026-12-14T17:01:03+00:00",
-      "keywords": [
-        "Microsoft",
-        "AI safety",
-        "refusal behavior"
-      ],
-      "related": []
-    },
-    {
-      "title": "當 AI 模型不斷進步時，企業應該投資什麼？",
-      "summary": "NVIDIA 發表文章探討在開源模型與訓練技術快速演進的背景下，企業如何利用開放技術堆疊來建構專門的 AI 系統與應用。這為企業在 AI 浪潮中的策略投資提供了實用建議。",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:nvidia",
-      "published_at": "2026-12-14T17:00:57+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Nemotron",
-        "enterprise AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "探索 AI 輔助的隱私漏洞挖掘",
-      "summary": "為了持續測試隱私漏洞並確保實作符合隱私需求，團隊正在實驗 AI 輔助的管道。該管道將龐大的隱私需求庫作為輸入資料進行自動化測試。",
-      "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:meta_eng_ml",
-      "published_at": "2026-12-14T17:00:41+00:00",
-      "keywords": [
-        "AI",
-        "Privacy",
-        "Vulnerability"
-      ],
-      "related": []
-    },
-    {
-      "title": "免費的 Gemini Agent 於今日開始在 Gemini 應用程式中推出",
-      "summary": "Google 推出的 Gemini Agent 支援行動裝置、網頁、macOS 與 Windows，並採用單一連續的聊天串設計。這標誌著 AI 助理正朝向更流暢、跨平台的互動體驗邁進。",
-      "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-14T17:00:04+00:00",
-      "keywords": [
-        "Gemini",
-        "Gemini Agent",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 全新 Gemini agent 正式推出以挑戰 Muse 與 Instinct",
-      "summary": "Google 開始向美國、加拿大、澳洲和南韓的使用者提供全新的 Gemini agent。這項新工具的推出將進一步擴展 Google 在 AI 智慧代理領域的應用範圍。",
-      "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-14T17:00:00+00:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini AI 迎來類似 Muse 的 agent 改造",
-      "summary": "Google 正在對 Gemini 進行重大改版，使其外觀與運作方式更類似於 Meta 的 Muse 等熱門 AI agent。這項更新讓 Google 在 agent 領域急起直追。",
-      "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-14T12:00:00-05:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA TensorRT LLM 在 NVIDIA Vera Rubin 上提供最快的 MLPerf v6.1 RL 訓練",
-      "summary": "NVIDIA 的 TensorRT LLM 技術在 Vera Rubin 架構上實現了最快的 MLPerf v6.1 強化學習訓練表現。這顯示出硬體與軟體協同優化在加速機器學習效能上的重大進展。",
-      "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-14T17:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "TensorRT LLM",
-        "MLPerf"
-      ],
-      "related": []
-    },
-    {
-      "title": "Kara 募資 820 萬美元以實驗室培育鑽石冷卻 AI 晶片",
-      "summary": "冷卻 AI 晶片已成為業界最棘手且昂貴的瓶頸之一，新創 Kara 透過實驗室培育鑽石來解決此問題。這項技術創新有助於突破現有晶片散熱的物理限制。",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-14T17:00:00+00:00",
-      "keywords": [
-        "AI chips",
-        "hardware"
-      ],
-      "related": []
-    },
-    {
-      "title": "利用 Coding Agents 與 NVIDIA cuOpt 探索可重複使用的 MIP 演算法",
-      "summary": "透過結合 Coding Agents 與 NVIDIA cuOpt，開發者可以探索並發現可重複使用的混合整數規劃（MIP）演算法。這項技術有助於優化複雜的 AI 與最佳化工作流程。",
-      "url": "https://developer.nvidia.com/blog/discover-reusable-mip-algorithms-with-coding-agents-and-nvidia-cuopt/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-14T17:00:00+00:00",
-      "keywords": [
-        "NVIDIA cuOpt",
-        "Coding Agents",
-        "MIP"
-      ],
-      "related": []
-    },
-    {
-      "title": "越戰老兵的 Agent Orange 與較高骨髓化生不良症候群相關",
-      "summary": "一項新研究指出，Agent Orange 與越戰退伍軍人的較高骨髓化生不良症候群有關。此發現凸顯了過去軍事化學物質對老兵健康長期的重大影響。",
-      "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-14T16:45:03+00:00",
-      "keywords": [
-        "Agent Orange",
-        "Myelodysplastic Syndromes"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ask HN：你如何應對 AI 帶來的焦慮？",
-      "summary": "Hacker News 上討論了面對近年 AI 熱潮與可能大量取代白領工作的擔憂。社群成員探討了如何調適因技術快速發展而帶來的心理壓力和對就業市場的不安。",
-      "url": "https://news.hada.io/topic?id=38991&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T01:36:04+09:00",
-      "keywords": [
-        "Hacker News",
-        "AI anxiety",
-        "career"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13801,11 +13686,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -13821,7 +13706,7 @@
       "error": null
     },
     "nvidia_dev": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ms_research": {
@@ -13833,7 +13718,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "pytorch": {
@@ -13861,7 +13746,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
@@ -13893,8 +13778,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-16&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
