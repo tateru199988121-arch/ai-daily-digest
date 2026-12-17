@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-18T07:01:51.807112+08:00",
+  "updated_at": "2026-12-18T07:31:52.452817+08:00",
   "entries": [
+    {
+      "title": "威爾斯的 Brecon Beacons 是否能放入亞利桑那州的 Grand Canyon",
+      "summary": "透過 GPT-6.3 Astra 進行 vibe coding 的協助，作者解答了威爾斯的 Brecon Beacons 是否能完整放入亞利桑那州 Grand Canyon 的疑問。相關工具與成果已發布於線上供人參考。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
+      "category": "應用",
+      "score": 4,
+      "source": "bluesky",
+      "published_at": "2026-12-17T23:14:53.500000+00:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "vibe coding",
+        "Grand Canyon"
+      ],
+      "related": []
+    },
     {
       "title": "專家指出當前 AI 正在損害人類的「自主性」、「專注力」與「柔軟性」",
       "summary": "舊金山大學應用數據倫理中心創辦人 Rachel Thomas 指出，雖然 AI 帶來了解決問題的成果，但其發展方向卻損害了人類數十年來關於有效解決問題的研究，甚至讓人們感到不幸。這項觀點突顯了省思當前 AI 發展與人類心理影響的重要性。",
@@ -17,6 +32,36 @@
       "related": []
     },
     {
+      "title": "三菱電機為什麼要取得 AI 管理國際標準「ISO/IEC 42001」認證",
+      "summary": "三菱電機於 2026 年 10 月針對支撐集團 AI 應用的「AI agent 基盤」取得 AI 管理系統國際標準「ISO/IEC 42001」認證。本文探討了三菱電機為何在製造業中率先致力於取得此認證的目標與其工夫。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T08:00:00+09:00",
+      "keywords": [
+        "ISO/IEC 42001",
+        "AI agent",
+        "三菱電機"
+      ],
+      "related": []
+    },
+    {
+      "title": "邁向人人皆使用 agent 的時代：回顧今年的「AI 趨勢」",
+      "summary": "AI 話題進入主流媒體四年後，今年 AI 已深入職場、改變日文輸入、協助影片編輯甚至進入眼鏡中。個人專屬的 AI agent 開始在「夢境」中分析使用者的性格，本文藉由作者親自嘗試的工具回顧 2026 年的 AI 發展。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T08:00:00+09:00",
+      "keywords": [
+        "AI trend",
+        "agent",
+        "ATOK"
+      ],
+      "related": []
+    },
+    {
       "title": "微調 NVIDIA Nemotron 3.5 以進行 Agents 中的模型交接",
       "summary": "本文探討如何微調 NVIDIA Nemotron 3.5 模型，以便在多代理系統（Agents）中實現流暢的模型交接與決策。這有助於提升複雜 AI 工作流程的效率與協同運作能力。",
       "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
@@ -28,6 +73,21 @@
         "NVIDIA Nemotron 3.5",
         "Fine-Tuning",
         "agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "還原愛 Epstein 檔案中的碎紙文件",
+      "summary": "FBI 使用 GPT-6.3 Astra 重新組合從傑佛里·愛 Epstein 個人島嶼收集的 109 頁碎紙掃描件，成功配置了 89.7% 的紙張碎片。先前 FBI 嘗試使用 Matchmaker 軟體進行還原時，成功配置的比例僅有 24.7%。",
+      "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T07:35:33+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "FBI",
+        "Matchmaker"
       ],
       "related": []
     },
@@ -14153,7 +14213,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -14241,7 +14301,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
