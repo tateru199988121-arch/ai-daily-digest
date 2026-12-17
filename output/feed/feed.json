@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-17T14:31:59.212484+08:00",
+  "updated_at": "2026-12-17T15:01:36.343889+08:00",
   "entries": [
+    {
+      "title": "Google公開判斷專用AI「Gemini Decision 2」，提升效能並維持價格",
+      "summary": "Google推出多模態判斷專用模型「Gemini Decision 2」，不以生成語句為主，而是對特定問題回傳機率或分數等判斷結果。在累積判斷請求突破300億次後，此後續模型進一步提升了效能與速度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218570",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T15:57:28+09:00",
+      "keywords": [
+        "Gemini",
+        "Gemini Decision 2",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google支付逾1600億日圓與聯邦貿易委員會達成和解，學校與家長可選擇退出AI功能",
+      "summary": "針對Gemini未經家長同意預設對13歲以下兒童啟用且缺乏保護策的指控，Google與FTC達成和解。Google將支付10億美元和解金，並規定學校與保護者可選擇退出AI功能。",
+      "url": "https://gigazine.net/news/20261217-google-ftc-settlement-to-pay-1-billion-usd/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T15:42:00+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "FTC"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic開放Claude帳號登入第三方應用程式，首批支援22款外掛",
+      "summary": "使用者可透過Claude帳號註冊或登入第三方服務，無須另外設定密碼。首批支援Vercel、Supabase及Zapier等22款外掛程式。",
+      "url": "https://www.ithome.com.tw/news/181426",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T14:37:00+08:00",
+      "keywords": [
+        "Claude",
+        "Vercel",
+        "Zapier"
+      ],
+      "related": []
+    },
     {
       "title": "「攻擊者使用AI武器、防禦者使用傳統工具...須防止第二起LG能源解決方案事件」",
       "summary": "專家指出，為將類似LG能源解決方案系統癱瘓的事件傷害降到最低，必須將AI資安提升至CEO的經營議程，甚至擴大至國家層級的應對體系。這是在OpenAI舉辦的「防禦者時間」記者會座談會中所提出的核心觀點。",
@@ -1549,6 +1594,21 @@
         "Digital World Models",
         "cloud infrastructure",
         "AI agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "BOXBOX：用於長時間運行效能最佳化的遞迴框架自我改善",
+      "summary": "自動化框架最佳化透過從執行軌跡與任務回饋中學習來改善 agent。現有離線方法使用參考答案來最佳化框架以便在保留任務上重複使用，但許多真實任務具有開放式特質且長時間運行會暴露新困難。",
+      "url": "https://huggingface.co/papers/2611.09218",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "BOXBOX",
+        "agent",
+        "optimization"
       ],
       "related": []
     },
@@ -13034,68 +13094,6 @@
         "automation"
       ],
       "related": []
-    },
-    {
-      "title": "AI 的「傑文斯悖論」動搖了嗎？權杖消耗增加 89%，但支出持平",
-      "summary": "分析指出，雖然企業的 AI 權杖（token）使用量大幅飆升，但由於權杖價格下降，企業的整體 AI 支出並未顯著增加。這顯示 AI 成本降低帶來的需求暴增，並未直接轉化為 AI 企業營收的同比例增長。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218435",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T15:59:20+09:00",
-      "keywords": [
-        "AI cost",
-        "Jevons paradox",
-        "tokens"
-      ],
-      "related": []
-    },
-    {
-      "title": "【資安日報】中國駭客於北美和歐洲從事網路間諜活動，在NetScaler植入惡意開機啟動工具",
-      "summary": "Google威脅情報團隊與Mandiant揭露中國駭客組織Plume Castle（UNC6851）的網路間諜活動。駭客在Citrix NetScaler設備植入FlashHill Bootkit以建立持續存取管道，並利用ColdStart框架在Windows伺服器進行橫向移動。此事件凸顯了關鍵基礎設施與網路設備面臨的高級持續性威脅。",
-      "url": "https://www.ithome.com.tw/news/181281",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-14T14:56:00+08:00",
-      "keywords": [
-        "Citrix NetScaler",
-        "FlashHill",
-        "ColdStart",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "WSJ：AI 如何影響哈佛大學的 Math 55",
-      "summary": "華爾街日報報導了人工智慧對哈佛大學以難度聞名的數學課程 Math 55 所帶來的影響與衝擊。這反映出頂尖學術機構在面對 AI 工具普及時，教學與評量方式正經歷轉變。",
-      "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-14T06:52:28+00:00",
-      "keywords": [
-        "WSJ",
-        "Math 55",
-        "Harvard",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 股賣壓加重 美股基金單週慘失血 209 億美元",
-      "summary": "由於市場對 AI 產業的估值產生疑慮，加上美國聯準會釋出進一步升息訊號，導致全球股市的 AI 熱潮降溫。美股基金單週遭遇 209 億美元的沉重賣壓與資金失血。",
-      "url": "https://finance.technews.tw/2026/12/14/us-equity-funds-suffer-20-9-billion-weekly-outflow/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T06:40:25+00:00",
-      "keywords": [
-        "AI",
-        "美股",
-        "Fed"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13136,7 +13134,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 20,
+      "count": 17,
       "error": null
     },
     "hn": {
@@ -13144,7 +13142,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "nvidia_dev": {
