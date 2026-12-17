@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-17T20:00:39.904016+08:00",
+  "updated_at": "2026-12-17T20:31:00.166490+08:00",
   "entries": [
+    {
+      "title": "PyTorch基金會大使社群2026年12月亮點回顧",
+      "summary": "PyTorch基金會大使持續凝聚全球社群，為開源AI生態系統創造學習、知識分享與貢獻的機會。官方藉此回顧並展示了近期社群推動的各項交流成果。",
+      "url": "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026/",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-17T12:27:20+00:00",
+      "keywords": [
+        "PyTorch",
+        "open source",
+        "community"
+      ],
+      "related": []
+    },
+    {
+      "title": "開放模型今年迎來高光時刻：你需要知道的重點",
+      "summary": "專家們在文中解釋了為什麼開放模型（open models）的運作方式與傳統開源軟體並不完全相同。這有助於外界更深入理解當前開源AI生態系統的特性與發展。",
+      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-17T12:00:05+00:00",
+      "keywords": [
+        "open models",
+        "open source",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "奈及利亞創作者利用 AI 散布名人假八卦以賺取點閱",
       "summary": "部分創作者利用低品質的 AI 生成內容在網路上散布關於名人的病毒式謊言，藉此謀取流量與金錢。其中一位創作者坦言感到愧疚，另一位則認為民眾不自己查證是他們自己的問題。這顯示了 AI 生成的假新聞在社群平台上被用於追求點閱率的亂象。",
@@ -17,6 +47,37 @@
       "related": []
     },
     {
+      "title": "AI數據中心生產誘發效益之87%留存於地方，年達6.8兆韓元",
+      "summary": "一項研究指出，當1GW規模的AI數據中心（AIDC）運作時，生產誘發效益的87%左右將留在當地。分析顯示，在營運階段對地區帶來的經濟效益比建設階段更為顯著。",
+      "url": "https://zdnet.co.kr/view/?no=20261217194518",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T19:45:18+09:00",
+      "keywords": [
+        "AIDC",
+        "AI data center",
+        "economic impact"
+      ],
+      "related": []
+    },
+    {
+      "title": "MLCC極端供應短缺：日本村田製作所考慮追加投資",
+      "summary": "受AI產業驅動，高效能積層陶瓷電容（MLCC）持續面臨供應短缺。業界龍頭日本村田製作所執行長表示，若需求遠超供給且能透過AI提升製造效率，將考慮上調原有的1兆日圓投資計畫。",
+      "url": "https://zdnet.co.kr/view/?no=20261217170832",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T19:43:01+09:00",
+      "keywords": [
+        "MLCC",
+        "Murata",
+        "AI",
+        "semiconductor"
+      ],
+      "related": []
+    },
+    {
       "title": "臺北榮總導入 16 張 B300 GPU 擴充算力，強化醫療 AI 研發",
       "summary": "臺北榮總為因應 AI 算力需求，增設二號雲並導入 16 張 B300 GPU，與原有系統分工支援臨床應用與模型訓練。此舉將推動醫療 AI 全生命週期管理，並專注於多模態醫療 AI 的開發。",
       "url": "https://www.ithome.com.tw/news/181456",
@@ -28,6 +89,22 @@
         "臺北榮總",
         "醫療AI",
         "B300"
+      ],
+      "related": []
+    },
+    {
+      "title": "KT擴大代理型與實體AI安全性評估",
+      "summary": "韓國電信公司KT發布2026年負責任的AI報告，將AI安全性和信賴性評估範圍擴大至代理型AI與實體AI。此舉旨在透過技術開發與實踐活動，確保AI在自主行動與物理環境運作時的安全性。",
+      "url": "https://zdnet.co.kr/view/?no=20261217170750",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T19:12:59+09:00",
+      "keywords": [
+        "KT",
+        "agentic AI",
+        "physical AI",
+        "AI safety"
       ],
       "related": []
     },
@@ -12843,82 +12920,6 @@
         "Show GN"
       ],
       "related": []
-    },
-    {
-      "title": "AhnLab 李명수 팀장，因 AI 威脅分析功績獲頒 KISA 院長獎",
-      "summary": "AI 網路安全平臺企業 AhnLab 的 ASEC A-FIRST 團隊長李명수在「SecureKorea 2026」會議上榮獲「韓國網際網路振興院長表揚」。該獎項肯定其帶領團隊分析國家級駭客攻擊、勒索軟體與提供 AI 新型威脅應變資訊的貢獻。這突顯了 AI 在現代資安威脅防禦中的核心地位。",
-      "url": "https://zdnet.co.kr/view/?no=20261214212739",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T21:27:39+09:00",
-      "keywords": [
-        "AhnLab",
-        "KISA",
-        "threat analysis"
-      ],
-      "related": []
-    },
-    {
-      "title": "Radio ga ga 用類比旋鈕與電子紙顯示器取代螢幕以提供 AI 音訊",
-      "summary": "這是一項結合 AI 音訊與復古硬體設計的創新嘗試，以類比旋鈕與 e-ink 顯示器取代傳統螢幕。為 AI 互動裝置提供了跳脫傳統介面的新思路。",
-      "url": "https://www.designboom.com/technology/radio-ga-ga-smartphone-screens-analog-dials-e-ink-display-ai-audio/",
-      "category": "應用",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-14T12:20:10+00:00",
-      "keywords": [
-        "AI audio",
-        "e-ink",
-        "hardware"
-      ],
-      "related": []
-    },
-    {
-      "title": "Sparrow 參加「GITEX GLOBAL 2026」：加速拓展中東與非洲業務",
-      "summary": "應用程式安全專門企業 Sparrow 參加了於杜拜舉行的「GITEX GLOBAL 2026」展會。會中 Sparrow 推廣了軟體供應鏈安全解決方案，並積極開拓中東與非洲地區的政府及金融機構客戶。這有助於提升其在國際資安市場的影響力。",
-      "url": "https://zdnet.co.kr/view/?no=20261214211858",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T21:18:58+09:00",
-      "keywords": [
-        "Sparrow",
-        "GITEX GLOBAL 2026",
-        "cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "音訊功率放大器架構的突破：Goodix 公布新世代中功率數位音訊功率放大器",
-      "summary": "隨著 AI 裝置與智慧音訊產品持續演進，Goodix 於 2026 年 12 月 14 日發表新世代中功率數位音訊功率放大器產品系列。該系列在大幅提升系統電源效率與降低成本的同時，仍能實現高解析度音質。這對優化智慧硬體音效架構有著關鍵助益。",
-      "url": "https://zdnet.co.kr/view/?no=20261214211002",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T21:10:02+09:00",
-      "keywords": [
-        "Goodix",
-        "audio power amplifier",
-        "AI devices"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 禿鷹吞噬破產公司的殘餘資產並大肆搜刮員工數據",
-      "summary": "隨著 Google 準備收購 Spirit 的數據，FTC 被敦促阻止可疑的破產拍賣。這反映出企業破產時，AI 相關資料與員工數據成為被收購和掠奪的目標。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-14T12:00:59+00:00",
-      "keywords": [
-        "FTC",
-        "Google",
-        "Bankruptcy",
-        "Data"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12943,7 +12944,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "mistral": {
@@ -12959,7 +12960,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "hn": {
@@ -12987,7 +12988,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "bair": {
@@ -13043,8 +13044,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-16&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
