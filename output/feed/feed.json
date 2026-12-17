@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:30:48.480852+08:00",
+  "updated_at": "2026-12-17T09:01:07.349871+08:00",
   "entries": [
     {
       "title": "前AI研究人員指控OpenAI與Anthropic為保持競爭力而妥協安全標準",
@@ -120,6 +120,21 @@
         "Fed",
         "金融穩定",
         "Super Intelligence"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN：我 80 歲了，用 AI 建立了一個智慧遊樂場",
+      "summary": "一位 80 歲的開發者展示了他利用 AI 技術所建立的智慧遊樂場網站。這項專案展現了高齡族群也能透過 AI 工具進行創作與開發，對推廣 AI 普及化具有鼓舞意義。",
+      "url": "https://wisdomtable.ai/",
+      "category": "應用",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-16T23:02:25+00:00",
+      "keywords": [
+        "Show HN",
+        "AI",
+        "wisdom playground"
       ],
       "related": []
     },
@@ -12922,70 +12937,6 @@
         "runtime"
       ],
       "related": []
-    },
-    {
-      "title": "介紹用於製作網頁應用程式影片展示的CLI工具「shot-scraper video」",
-      "summary": "作者介紹了一款名為「shot-scraper video」的命令列工具，能根據 storyboard.yml 檔案自動生成網頁應用的影片展示。該格式便於AI代理編寫，以協助產出工作展示影片。",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4lprwibis2c",
-      "category": "開發工具",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-14T00:51:05.495000+00:00",
-      "keywords": [
-        "shot-scraper",
-        "CLI",
-        "video",
-        "datasette"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nscale 停工燒向戴爾、租金回收添憂 PC 出貨恐縮",
-      "summary": "獲輝達投資的新興 AI 雲端服務商 Nscale 因融資問題傳出停工，波及戴爾等供應商並引發租金回收疑慮。市場擔憂這可能進一步影響整體 PC 出貨表現。",
-      "url": "https://finance.technews.tw/2026/12/14/nscale-shutdown-dell-rental-recovery-pc-shipments-drop/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T00:40:46+00:00",
-      "keywords": [
-        "Nscale",
-        "Dell",
-        "AI 雲端",
-        "PC"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Magenta RealTime 3：能聆聽人類演奏並即時伴奏的 AI",
-      "summary": "這是 Google DeepMind 公開的 23 億參數音樂生成模型，能根據人類的即時演奏或哼唱進行即興伴奏。當演奏的節拍或和弦改變時，AI 也會即時調整，為音樂創作與互動帶來全新的即時體驗。",
-      "url": "https://news.hada.io/topic?id=38946&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T09:37:02+09:00",
-      "keywords": [
-        "Google DeepMind",
-        "Magenta RealTime 3",
-        "AI",
-        "音樂生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "新創 World Mechanics 獲 a16z 領投 3,000 萬美元，專攻機器人 AI 可解釋性",
-      "summary": "專注研究實體 AI 可解釋性的新創 World Mechanics 宣布成立，並獲得知名創投 a16z 領投 3,000 萬美元資金。該公司將致力於提升機器人 AI 的透明度與理解能力。",
-      "url": "https://finance.technews.tw/2026/12/14/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T00:35:18+00:00",
-      "keywords": [
-        "World Mechanics",
-        "Physical AI",
-        "a16z",
-        "機器人"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13030,7 +12981,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
@@ -13078,7 +13029,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 28,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
