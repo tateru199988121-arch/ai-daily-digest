@@ -18,7 +18,7 @@ class FakeSummarizer:
             summary=item.title,
             url=item.url,
             category="產業",
-            score=item.engagement,
+            score=0,
         )
 
     def extract_keywords(self, item: Item) -> list[str]:

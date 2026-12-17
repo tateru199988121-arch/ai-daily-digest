@@ -22,6 +22,7 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
+from core.score import importance
 from llm.gemini import FALLBACK_GEMINI_MODELS
 
 TAIPEI_TZ = ZoneInfo("Asia/Taipei")
@@ -178,15 +179,7 @@ def select_podcast_entries(
     other_local_sources = ALL_REGIONAL_LOCAL_SOURCES - local_sources
 
     def _score(entry: dict[str, Any]) -> int:
-        val = entry.get("score")
-        if isinstance(val, bool):
-            return 0
-        if isinstance(val, (int, float)):
-            return int(val)
-        try:
-            return int(str(val).strip())
-        except ValueError:
-            return 0
+        return importance(entry.get("score"))
 
     def _rel_count(entry: dict[str, Any]) -> int:
         rel = entry.get("related")
@@ -227,6 +220,9 @@ def select_podcast_entries(
         ),
         reverse=True,
     )
+
+    if all(_score(e) == 0 for e in entries):
+        return ranked[: min(9, len(ranked))]
 
     high = [e for e in ranked if _effective_score(e) >= 8]
     if len(high) >= 4:
@@ -341,11 +337,11 @@ def load_previous_topics(
             prev_entries = [
                 e for e in prev_issue.get("entries", []) if isinstance(e, dict)
             ]
-            def _s(e: dict[str, Any]) -> float:
-                v = e.get("score")
-                return float(v) if isinstance(v, (int, float)) and not isinstance(v, bool) else 0.0
-
-            prev_picked = sorted(prev_entries, key=_s, reverse=True)
+            prev_picked = sorted(
+                prev_entries,
+                key=lambda e: importance(e.get("score")),
+                reverse=True,
+            )
         for entry in prev_picked[:top_n]:
             title = str(entry.get("title") or "")
             e_tokens, b_tokens = _topic_tokens(title)
@@ -698,7 +694,7 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
                 "summary": e.get("summary"),
                 "category": e.get("category"),
                 "source": e.get("source"),
-                "score": e.get("score"),
+                "score": importance(e.get("score")),
                 "follow_up_of_yesterday": bool(e.get("_follow_up")),
             }
             for e in picked
@@ -963,7 +959,7 @@ def _build_expand_prompt(
                 "summary": e.get("summary"),
                 "category": e.get("category"),
                 "source": e.get("source"),
-                "score": e.get("score"),
+                "score": importance(e.get("score")),
             }
             for e in picked
         ],

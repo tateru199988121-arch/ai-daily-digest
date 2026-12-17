@@ -81,7 +81,7 @@ def test_main_agy_failure_falls_back_and_writes_both(monkeypatch, tmp_path, caps
     data = json.loads((tmp_path / "2026-12-09.json").read_text())
     assert "English a" in markdown
     assert data["entries"][0]["title"] == "English a"
-    assert data["entries"][0]["score"] == 7
+    assert data["entries"][0]["score"] == 0
     assert data["entries"][0]["keywords"] == []
     assert data["sources"] == {"hn": {"count": 1, "error": None},
                                "bad": {"count": 0, "error": "RuntimeError: HTTP down"}}

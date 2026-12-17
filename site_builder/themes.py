@@ -10,6 +10,8 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
 
+from core.score import importance
+
 TAIPEI_TZ = timezone(timedelta(hours=8))
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 
@@ -171,31 +173,49 @@ def _load_preview_data(output_dir: Path) -> tuple[dict[str, Any], list[dict[str,
             feed_entries = loaded_feed["entries"][:14]
 
     if not feed_entries and isinstance(issue_data.get("entries"), list):
-        feed_entries = issue_data["entries"][:12]
+        feed_entries = sorted(
+            (e for e in issue_data["entries"] if isinstance(e, dict)),
+            key=lambda e: importance(e.get("score")),
+            reverse=True,
+        )[:12]
 
     return issue_data, feed_entries
 
 
 def _pick_top_entries(issue_data: dict[str, Any], fallback_entries: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    entries = issue_data.get("entries") if isinstance(issue_data.get("entries"), list) else []
+    raw_entries = issue_data.get("entries") if isinstance(issue_data.get("entries"), list) else []
+    entries = sorted(
+        (e for e in raw_entries if isinstance(e, dict)),
+        key=lambda e: importance(e.get("score")),
+        reverse=True,
+    )
+    fallback_sorted = sorted(
+        (e for e in fallback_entries if isinstance(e, dict)),
+        key=lambda e: importance(e.get("score")),
+        reverse=True,
+    )
+    has_scored = any(importance(e.get("score")) > 0 for e in entries + fallback_sorted)
     top_urls = issue_data.get("top_urls") if isinstance(issue_data.get("top_urls"), list) else []
     picked: list[dict[str, Any]] = []
     seen: set[str] = set()
     for url in top_urls:
         for e in entries:
             if str(e.get("url") or "") == str(url) and str(url) not in seen:
+                if has_scored and importance(e.get("score")) == 0:
+                    break
                 picked.append(e)
                 seen.add(str(url))
                 break
         if len(picked) >= 3:
             break
-    for e in entries + fallback_entries:
+    for e in entries + fallback_sorted:
         u = str(e.get("url") or "")
         if u not in seen:
             picked.append(e)
             seen.add(u)
         if len(picked) >= 3:
             break
+    picked.sort(key=lambda e: importance(e.get("score")), reverse=True)
     return picked[:3]
 
 
@@ -243,7 +263,8 @@ def build_theme_showcase(output_dir: str = "output", public_dir: str = "public")
     top_cards_html: list[str] = []
     for idx, entry in enumerate(top_entries, start=1):
         href = _safe_href(entry.get("url"))
-        score = entry.get("score") or 8
+        score = importance(entry.get("score"))
+        score_html = f'            <span class="p-score">{score}/10</span>\n' if score > 0 else ""
         cat = str(entry.get("category") or "重點")
         src = str(entry.get("source") or "").replace("rss:", "")
         top_cards_html.append(
@@ -251,7 +272,7 @@ def build_theme_showcase(output_dir: str = "output", public_dir: str = "public")
             '          <div class="p-card-meta">\n'
             f'            <span class="p-rank">0{idx}</span>\n'
             f'            <span class="p-badge">{_esc(cat)}</span>\n'
-            f'            <span class="p-score">{_esc(score)}/10</span>\n'
+            f"{score_html}"
             "          </div>\n"
             f'          <h3 class="p-card-title"><a href="{href}" target="_blank" rel="noopener">{_esc(entry.get("title"))}</a></h3>\n'
             f'          <p class="p-card-summary">{_esc(entry.get("summary"))}</p>\n'
@@ -265,7 +286,7 @@ def build_theme_showcase(output_dir: str = "output", public_dir: str = "public")
     stream_items_html: list[str] = []
     for entry in feed_entries[:12]:
         href = _safe_href(entry.get("url"))
-        score = int(entry.get("score") or 0) if isinstance(entry.get("score"), (int, float)) else 0
+        score = importance(entry.get("score"))
         hot_cls = " is-hot" if score >= 8 else ""
         cat = str(entry.get("category") or "產業")
         src = str(entry.get("source") or "").replace("rss:", "")

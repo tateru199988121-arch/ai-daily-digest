@@ -14,6 +14,8 @@ from typing import Any
 from urllib.parse import urljoin, urlparse
 from xml.sax.saxutils import escape as xml_escape
 
+from core.score import importance
+
 TAIPEI_TZ = timezone(timedelta(hours=8))
 STATIC_DIR = Path(__file__).resolve().parent / "static"
 
@@ -93,11 +95,17 @@ def _load_issues(output_dir: Path) -> list[dict[str, Any]]:
         if not isinstance(data, dict):
             continue
         issue_date = str(data.get("date") or json_path.stem).strip()
+        raw_entries = data.get("entries") if isinstance(data.get("entries"), list) else []
+        entries = sorted(
+            (e for e in raw_entries if isinstance(e, dict)),
+            key=lambda e: importance(e.get("score")),
+            reverse=True,
+        )
         issues.append(
             {
                 "date": issue_date,
                 "generated_at": str(data.get("generated_at") or "").strip(),
-                "entries": data.get("entries") if isinstance(data.get("entries"), list) else [],
+                "entries": entries,
                 "top_urls": data.get("top_urls") if isinstance(data.get("top_urls"), list) else [],
                 "keywords": data.get("keywords") if isinstance(data.get("keywords"), list) else [],
                 "learn": data.get("learn") if isinstance(data.get("learn"), dict) else None,
@@ -139,7 +147,7 @@ def _collect_feed_entries(
         raw_entries,
         key=lambda entry: (
             (_parse_iso(entry.get("published_at")) or min_dt).astimezone(timezone.utc),
-            int(entry.get("score") or 0) if isinstance(entry.get("score"), (int, float)) else 0,
+            importance(entry.get("score")),
         ),
         reverse=True,
     )
@@ -186,14 +194,14 @@ def _render_stream_rss(
         summary = str(entry.get("summary") or "")
         category = str(entry.get("category") or "產業")
         source = str(entry.get("source") or "")
-        score = entry.get("score")
+        score = importance(entry.get("score"))
         pub_date = _rfc2822(entry.get("published_at"), now_utc)
 
         meta = f"[{category}]"
         if source:
             meta += f" 來源：{source}"
-        if isinstance(score, (int, float)) and score > 0:
-            meta += f" · 重要度 {int(score)}/10"
+        if score > 0:
+            meta += f" · 重要度 {score}/10"
         desc = f"{meta}\n\n{summary}" if summary else meta
 
         items_xml.append(
@@ -226,10 +234,19 @@ def _render_daily_rss(issues: list[dict[str, Any]], site_url: str) -> str:
         issue_url = urljoin(site_url, f"daily/{issue_date}.html")
         guid_url = urljoin(guid_base_url, f"daily/{issue_date}.html")
         entries = issue["entries"]
+        has_scored = any(importance(e.get("score")) > 0 for e in entries)
         top_urls = set(issue["top_urls"][:3])
-        top_entries = [e for e in entries if str(e.get("url") or "") in top_urls]
+        top_entries = [
+            e
+            for e in entries
+            if str(e.get("url") or "") in top_urls
+            and (not has_scored or importance(e.get("score")) > 0)
+        ]
         if not top_entries:
             top_entries = entries[:3]
+        top_entries = sorted(
+            top_entries, key=lambda e: importance(e.get("score")), reverse=True
+        )
 
         parts: list[str] = [f"<p>本期共收錄 {len(entries)} 則精選 AI 消息。</p>"]
         if top_entries:
@@ -299,9 +316,7 @@ def _render_json_feed(
                 "tags": tags,
                 "_ai_daily": {
                     "category": category,
-                    "score": int(entry.get("score") or 0)
-                    if isinstance(entry.get("score"), (int, float))
-                    else 0,
+                    "score": importance(entry.get("score")),
                     "source": str(entry.get("source") or ""),
                     "keywords": [str(k) for k in keywords],
                     "related": entry.get("related")
@@ -479,7 +494,7 @@ def _build_podcast_episode_notes(
                 ranked = sorted(
                     valid,
                     key=lambda e: (
-                        int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
+                        importance(e.get("score")),
                         len(e.get("related")) if isinstance(e.get("related"), list) else 0,
                     ),
                     reverse=True,
@@ -675,7 +690,7 @@ def _render_social_json(
         if not selected:
             selected = sorted(
                 [e for e in entries if isinstance(e, dict) and e.get("title")],
-                key=lambda e: int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
+                key=lambda e: importance(e.get("score")),
                 reverse=True,
             )[:3]
 
@@ -685,7 +700,7 @@ def _render_social_json(
                 "summary": str(e.get("summary") or ""),
                 "url": str(e.get("url") or ""),
                 "source": str(e.get("source") or ""),
-                "score": int(e.get("score") or 0) if isinstance(e.get("score"), (int, float)) else 0,
+                "score": importance(e.get("score")),
             }
             for e in selected[:3]
         ]

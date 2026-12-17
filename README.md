@@ -25,6 +25,11 @@ cli/     (30 分鐘增量快訊 + 07:00 每日日報 + tempfile/os.replace 原�
 site_builder/ (純讀取 JSON 產出靜態 HTML/CSS/JS -> GitHub Pages)
 ```
 
+## 線上自動化保護機制
+
+- **測試失敗自動回退**：`.github/workflows/auto-update.yml` 執行前會透過 `.github/scripts/use_good_code.sh` 跑單元測試；若最新程式未通過，會自動改用前一個通過測試的正常版本產出節目與日報（不動 `output/`、`.github/` 與 git index），同時 `.github/workflows/code-check.yml` 會在推送程式到 `main` 時立即檢查並通知。
+- **每日 08:00 節目健康檢查**：每天台灣時間 08:00–08:59（或 08:00 後的排程執行），`daily-check` job 會透過 `cli/health_check.py`（純標準庫）檢查四國 Podcast feed、音檔大小、長度與標題語言，以及當日日報 JSON 與網頁分數；異常時以失敗結束並寄出告警通知（亦可在 `workflow_dispatch` 勾選 `test_alert=true` 測試通知）。
+
 ## 本機開發與測試
 
 ```bash

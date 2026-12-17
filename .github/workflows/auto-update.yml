@@ -1,4 +1,4 @@
-name: Auto Update AI Daily Digest
+name: Podcast 自動更新與每日檢查
 
 on:
   schedule:
@@ -16,9 +16,10 @@ on:
         description: "要產出的語言（預設 zh-TW,ja,ko,en）"
         required: false
         default: "zh-TW,ja,ko,en"
-
-permissions:
-  contents: write
+      test_alert:
+        description: "測試失敗通知（略過更新，直接讓每日檢查失敗）"
+        required: false
+        default: "false"
 
 concurrency:
   group: "ai-daily-auto-update"
@@ -26,7 +27,13 @@ concurrency:
 
 jobs:
   update-and-publish:
+    if: ${{ inputs.test_alert != 'true' }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      code: ${{ steps.code-guard.outputs.code }}
+      good_commit: ${{ steps.code-guard.outputs.good_commit }}
     steps:
       - name: Checkout main branch
         uses: actions/checkout@v4
@@ -47,7 +54,8 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run unit tests guard
-        run: pytest -q
+        id: code-guard
+        run: bash .github/scripts/use_good_code.sh
 
       - name: Fetch AI sources (incl. optional X/Grok), summarize, build multi-lang Podcasts & site
         env:
@@ -104,3 +112,39 @@ jobs:
           git commit -m "deploy: $(date -u '+%Y-%m-%d %H:%M UTC')"
           git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
           git push --force origin gh-pages
+
+  daily-check:
+    name: 每日節目檢查
+    needs: update-and-publish
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Test alert notification
+        if: ${{ inputs.test_alert == 'true' }}
+        run: |
+          echo "這是測試通知，節目沒有問題"
+          echo "這是測試通知，節目沒有問題" >> "$GITHUB_STEP_SUMMARY"
+          echo "::error title=每日節目檢查::這是測試通知，節目沒有問題"
+          exit 1
+
+      - name: Checkout main branch
+        if: ${{ inputs.test_alert != 'true' }}
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3.12
+        if: ${{ inputs.test_alert != 'true' }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run daily health check
+        if: ${{ inputs.test_alert != 'true' }}
+        env:
+          UPDATE_RESULT: ${{ needs.update-and-publish.result }}
+          CODE_STATUS: ${{ needs.update-and-publish.outputs.code }}
+          GOOD_COMMIT: ${{ needs.update-and-publish.outputs.good_commit }}
+        run: python -m cli.health_check --wait-seconds 90

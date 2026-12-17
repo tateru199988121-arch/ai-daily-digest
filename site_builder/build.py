@@ -11,6 +11,8 @@ import shutil
 from typing import Any
 from urllib.parse import quote, urlsplit
 
+from core.score import importance
+
 CATEGORIES: tuple[str, ...] = ("新模型", "開發工具", "研究", "產業", "應用")
 
 CATEGORY_BADGE_CLASS: dict[str, str] = {
@@ -158,11 +160,17 @@ def _load_issues(output_dir: Path) -> list[dict[str, Any]]:
         if not isinstance(data, dict):
             continue
         issue_date = str(data.get("date") or json_path.stem).strip()
+        raw_entries = data.get("entries") if isinstance(data.get("entries"), list) else []
+        entries = sorted(
+            (e for e in raw_entries if isinstance(e, dict)),
+            key=lambda e: importance(e.get("score")),
+            reverse=True,
+        )
         issue = {
             "date": issue_date,
             "slug": _safe_date_slug(issue_date),
             "generated_at": str(data.get("generated_at") or "").strip(),
-            "entries": data.get("entries") if isinstance(data.get("entries"), list) else [],
+            "entries": entries,
             "top_urls": data.get("top_urls") if isinstance(data.get("top_urls"), list) else [],
             "keywords": data.get("keywords") if isinstance(data.get("keywords"), list) else [],
             "learn": data.get("learn") if isinstance(data.get("learn"), dict) else None,
@@ -446,24 +454,36 @@ def _split_top_and_other(
         return [], []
     top_entries: list[dict[str, Any]] = []
     used_indices: set[int] = set()
+    has_scored = any(importance(e.get("score")) > 0 for e in entries)
+    target_top = min(3, len(top_urls)) if top_urls else 3
 
     if top_urls:
         for url in top_urls:
-            if len(top_entries) >= 3:
+            if len(top_entries) >= target_top:
                 break
             for idx, entry in enumerate(entries):
                 if idx in used_indices:
                     continue
                 if str(entry.get("url") or "") == str(url):
+                    if has_scored and importance(entry.get("score")) == 0:
+                        continue
                     top_entries.append(entry)
                     used_indices.add(idx)
                     break
 
-    if not top_entries:
-        for idx, entry in enumerate(entries[:3]):
-            top_entries.append(entry)
+    if len(top_entries) < target_top:
+        ranked_indices = sorted(
+            (idx for idx in range(len(entries)) if idx not in used_indices),
+            key=lambda idx: importance(entries[idx].get("score")),
+            reverse=True,
+        )
+        for idx in ranked_indices:
+            if len(top_entries) >= target_top:
+                break
+            top_entries.append(entries[idx])
             used_indices.add(idx)
 
+    top_entries.sort(key=lambda e: importance(e.get("score")), reverse=True)
     other_entries = [
         entry for idx, entry in enumerate(entries) if idx not in used_indices
     ]
@@ -696,7 +716,7 @@ def _render_top_cards(entries: list[dict[str, Any]]) -> str:
         category = str(entry.get("category") or "產業")
         cat_cls = _category_badge_class(category)
         source_label = _esc(_format_source_label(entry.get("source")))
-        score = _parse_score(entry.get("score"))
+        score = importance(entry.get("score"))
         score_cls = "score-pill is-high" if score >= 8 else "score-pill"
         score_html = f'<span class="{score_cls}">重要度 {score}/10</span>' if score > 0 else ""
         related_html = _render_related_links(entry)
@@ -750,7 +770,7 @@ def _render_other_categories(entries: list[dict[str, Any]]) -> str:
                     f'data-published-at="{_esc(published_raw)}" '
                     f'title="{_esc(published_label)}">{_esc(published_label)}</time>'
                 )
-            score = _parse_score(entry.get("score"))
+            score = importance(entry.get("score"))
             score_html = f'<span class="score-pill">{score}/10</span>' if score > 0 else ""
             entry_kws = entry.get("keywords") if isinstance(entry.get("keywords"), list) else []
             kws_html = _render_keywords_chips(entry_kws, feed_href="", mini=True)
@@ -859,7 +879,7 @@ def _render_daily_issue(
     else:
         learn_body = '<p class="learn-summary">今天沒有推薦。</p>'
 
-    high_score_count = sum(1 for e in entries if _parse_score(e.get("score")) >= 8)
+    high_score_count = sum(1 for e in entries if importance(e.get("score")) >= 8)
     ok_sources_count = sum(
         1
         for info in issue["sources"].values()
@@ -969,7 +989,7 @@ def _render_home_page(
     daily_href = f'daily/{issue["slug"]}.html'
 
     generated_label = _format_taipei_datetime(issue["generated_at"])
-    high_score_count = sum(1 for e in entries if _parse_score(e.get("score")) >= 8)
+    high_score_count = sum(1 for e in entries if importance(e.get("score")) >= 8)
     ok_sources_count = sum(
         1
         for info in issue["sources"].values()
@@ -988,7 +1008,7 @@ def _render_home_page(
         t_title = _esc(entry.get("title") or "（無標題）")
         t_href = _safe_href(entry.get("url"))
         t_src = _esc(_format_source_label(entry.get("source")))
-        t_score = _parse_score(entry.get("score"))
+        t_score = importance(entry.get("score"))
         t_score_txt = f'<span class="ticker-score">{t_score}/10</span>' if t_score > 0 else ""
         ticker_items.append(
             f'<a class="ticker-item" href="{t_href}" target="_blank" rel="noopener">'
@@ -1020,7 +1040,7 @@ def _render_home_page(
         lead_cat = str(lead.get("category") or "重點")
         lead_cat_cls = _category_badge_class(lead_cat)
         lead_src = _esc(_format_source_label(lead.get("source")))
-        lead_score = _parse_score(lead.get("score"))
+        lead_score = importance(lead.get("score"))
         score_ring = (
             f'<div class="radar-score"><strong>{lead_score}</strong><span>/10</span></div>'
             if lead_score > 0
@@ -1255,7 +1275,7 @@ def _render_feed_page(
                 continue
             parsed_dt = _parse_iso_datetime(entry.get("published_at"))
             sort_dt = parsed_dt.astimezone(timezone.utc) if parsed_dt else min_dt
-            score = _parse_score(entry.get("score"))
+            score = importance(entry.get("score"))
             feed_records.append((sort_dt, score, -seq, fallback_day, entry))
             seq += 1
     else:
@@ -1264,7 +1284,7 @@ def _render_feed_page(
             for entry in issue["entries"]:
                 parsed_dt = _parse_iso_datetime(entry.get("published_at"))
                 sort_dt = parsed_dt.astimezone(timezone.utc) if parsed_dt else min_dt
-                score = _parse_score(entry.get("score"))
+                score = importance(entry.get("score"))
                 feed_records.append((sort_dt, score, -seq, issue_date, entry))
                 seq += 1
 
@@ -1279,7 +1299,7 @@ def _render_feed_page(
             cat_counts[cat] += 1
         src_label = _format_source_label(entry.get("source"))
         source_counts[src_label] = source_counts.get(src_label, 0) + 1
-        if _parse_score(entry.get("score")) >= 8:
+        if importance(entry.get("score")) >= 8:
             important_count += 1
 
     filter_buttons = [
@@ -1322,7 +1342,7 @@ def _render_feed_page(
             published_raw = str(entry.get("published_at") or "").strip()
             taipei_full = _format_taipei_datetime(published_raw)
             taipei_clock = _format_taipei_clock(published_raw)
-            score = _parse_score(entry.get("score"))
+            score = importance(entry.get("score"))
             is_important = score >= 8
             item_cls = "feed-item is-important" if is_important else "feed-item"
             entry_kws = entry.get("keywords") if isinstance(entry.get("keywords"), list) else []
