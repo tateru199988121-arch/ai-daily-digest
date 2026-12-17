@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-18T03:31:07.350008+08:00",
+  "updated_at": "2026-12-18T03:59:26.786763+08:00",
   "entries": [
+    {
+      "title": "Lutnick 表示將要求科技業讓走私至中國的晶片與 GPU「變磚」",
+      "summary": "報導指出 Lutnick 希望強制晶片製造商在受出口管制的晶片中加入軟體，一旦晶片流向被禁地區便會無法使用。這項措施旨在加強對高階晶片與 GPU 走私行為的管控。專有名詞如 GPUs。",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-17T19:55:41+00:00",
+      "keywords": [
+        "GPUs",
+        "China",
+        "Lutnick"
+      ],
+      "related": []
+    },
     {
       "title": "小管線可以成為大生意—如果 Autofac 能將其自動化",
       "summary": "創投界正逐步深入工業硬體的細節與基石尋找新機會，Autofac 正試圖將小型管線的製造與相關流程自動化。這顯示出 AI 與自動化技術正逐漸滲透到傳統的工業硬體製造領域。",
@@ -3991,6 +4006,21 @@
       "related": []
     },
     {
+      "title": "記憶機制實現生醫 AI Agent 的持續改進",
+      "summary": "這篇研究指出目前的 AI 科學 Agent 多半從零開始且缺乏持續累積能力，並提出透過記憶機制來讓生醫 AI 實現持續改進。這對於累積科學研究的方法學知識與提升 AI 探索能力至關重要。專有名詞如 AI Agents。",
+      "url": "https://huggingface.co/papers/2612.24873",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "Memory",
+        "Biomedical AI"
+      ],
+      "related": []
+    },
+    {
       "title": "循環真的算是推理步驟嗎？探討預訓練循環語言模型中遞歸的本質",
       "summary": "循環語言模型透過重複應用共享的 Transformer 層塊來擴展測試時計算。研究檢視了開源權重模型在每次循環後的下一個詞預測與隱藏狀態，藉此釐清循環在預訓練模型中究竟計算了什麼。",
       "url": "https://huggingface.co/papers/2612.25599",
@@ -4199,6 +4229,21 @@
         "SmolSwarm",
         "self-distillation",
         "collaboration"
+      ],
+      "related": []
+    },
+    {
+      "title": "幅度保持鑑別器實現高效 GAN",
+      "summary": "這篇研究探討了如何透過穩定 GAN 訓練中的鑑別器激活成長問題，來解決在 ImageNet-256 等多樣化資料集上 FID 指標停滯的現象。這項改進有助於提升生成對抗網路訓練的效率與圖像生成品質。專有名詞如 GANs 和 ImageNet-256。",
+      "url": "https://huggingface.co/papers/2612.25388",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "GANs",
+        "ImageNet-256",
+        "Discriminators"
       ],
       "related": []
     },
@@ -13921,66 +13966,6 @@
         "Holiday Workshop"
       ],
       "related": []
-    },
-    {
-      "title": "Gemini Agent - 在單一對話中交付多項任務並接收所需通知的 AI 助手",
-      "summary": "Google 推出的新 Gemini Agent 允許使用者在單一對話中持續進行問答與規劃，並在背景同時處理多項任務。它支援行動裝置語音互動、螢幕共享，並能在通話結束後繼續執行背景任務。",
-      "url": "https://news.hada.io/topic?id=38998&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T04:41:33+09:00",
-      "keywords": [
-        "Gemini Agent",
-        "Google",
-        "AI Assistant"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳達給美國國會：反對開源 AI 模型使用者身分驗證",
-      "summary": "美國眾議院提出了 TRACE Act 法案，擬強制要求下載特定開源 AI 模型的使用者進行個人身分與個資註冊。這項擬議中的法案引發了業界對於開源 AI 模型管制與隱私權的討論。",
-      "url": "https://news.hada.io/topic?id=38997&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T04:38:33+09:00",
-      "keywords": [
-        "TRACE Act",
-        "Open Source AI",
-        "Regulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 的 Skydive 提供高速語音控制電腦功能",
-      "summary": "Skydive 允許使用者透過對 OpenAI 的模型說話來控制電腦。這項功能實現了高速且基於語音的電腦操作體驗。",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-14T19:38:11+00:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "Voice Control"
-      ],
-      "related": []
-    },
-    {
-      "title": "蘋果表示 Siri Recap 與 Live Rewind 將不會隨最新軟體更新推出",
-      "summary": "蘋果宣布暫不隨最新軟體更新推出 Siri Recap 與 Live Rewind 功能。此舉顯示蘋果在持續將新的 Siri AI 工具推向應用與裝置的同時，仍在精進其音訊智慧功能。",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-14T19:32:28+00:00",
-      "keywords": [
-        "Apple",
-        "Siri",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -14013,7 +13998,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "theverge_ai": {
@@ -14029,7 +14014,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 37,
+      "count": 39,
       "error": null
     },
     "nvidia_dev": {
@@ -14045,7 +14030,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "pytorch": {
