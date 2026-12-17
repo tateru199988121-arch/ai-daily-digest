@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T11:01:51.833919+08:00",
+  "updated_at": "2026-12-17T11:11:57.001050+08:00",
   "entries": [
     {
       "title": "Google Vids 限時開放免費用戶生成最多 25 支影片至明年 1 月底",
@@ -686,6 +686,21 @@
         "量子電腦",
         "南韓",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "殘差有序動作標記化",
+      "summary": "動作標記化是視覺-語言-動作（VLA）模型中自回歸策略的關鍵，作為機器人學習中連續控制與離散標記序列間的重要介面。現有的動作標記化器通常需要生成完整的序列，該研究探討了相關的改進與應用。",
+      "url": "https://huggingface.co/papers/2612.00919",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-17T00:00:00+00:00",
+      "keywords": [
+        "VLA",
+        "Action tokenization",
+        "robotic learning"
       ],
       "related": []
     },
@@ -12925,69 +12940,6 @@
         "Generative AI"
       ],
       "related": []
-    },
-    {
-      "title": "那指 100 換股 Anthropic 入列、CoreWeave 出局",
-      "summary": "那斯達克 100 指數公布年度換股名單，將於 12 月 21 日美股開盤前生效。其中 AI 新創 Anthropic 成功入列，而 CoreWeave 則遭到剔除。",
-      "url": "https://finance.technews.tw/2026/12/14/nasdaq-100-rebalance-adds-anthropic-and-drops-coreweave/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T03:10:17+00:00",
-      "keywords": [
-        "Nasdaq 100",
-        "Anthropic",
-        "CoreWeave",
-        "換股"
-      ],
-      "related": []
-    },
-    {
-      "title": "不需更換設備即可使用 AI-RAN！愛立信在 6 萬處商用 5G 基地台啟用",
-      "summary": "愛立信透過在現有 5G 無線設備上啟用軟體的方式，已在全球超過 6 萬個商用網路站點運作 AI 無線接取網路（AI-RAN）功能。實地測試顯示，此技術能在幾乎不增加能源消耗的情況下，顯著提升下載傳輸量與頻譜效率。",
-      "url": "https://zdnet.co.kr/view/?no=20261214120905",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-14T12:09:05+09:00",
-      "keywords": [
-        "AI-RAN",
-        "Ericsson",
-        "5G"
-      ],
-      "related": []
-    },
-    {
-      "title": "WithHuman：在執行前驗證編碼智能體 Tool Call 的開源安全引擎",
-      "summary": "WithHuman 是一個開源安全引擎，用於檢查 Claude Code 或 Cursor 等編碼智能體的 Tool Call 是否在授權範圍內。它能在執行前攔截越權操作，並提供線上測試與透過 Homebrew 安裝的方式。",
-      "url": "https://news.hada.io/topic?id=38964&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-14T12:04:16+09:00",
-      "keywords": [
-        "WithHuman",
-        "Coding Agent",
-        "Tool Call",
-        "Security Engine"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳百度疑使用 6144 枚受美國出口禁令限制的 NVIDIA B300 晶片",
-      "summary": "有外媒報導指出，百度被指使用超過 6000 枚遭美國出口管制的 NVIDIA 最新 AI 晶片 B300 來進行 AI 模型訓練。相關資訊短暫出現在 GitHub 上的 PaddlePaddle 相關貼文隨後便遭到刪除，再度引發外界對美國 AI 晶片出口管制實效性的質疑。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218403",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T12:04:07+09:00",
-      "keywords": [
-        "B300",
-        "NVIDIA",
-        "Baidu",
-        "PaddlePaddle"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13036,7 +12988,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "nvidia_dev": {
@@ -13080,7 +13032,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 19,
       "error": null
     },
     "inside_tw": {
