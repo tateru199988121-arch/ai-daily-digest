@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-17T16:31:00.846586+08:00",
+  "updated_at": "2026-12-17T16:43:45.385289+08:00",
   "entries": [
+    {
+      "title": "Google 發表資安特化 AI 模型 Gemini Titanium",
+      "summary": "Google 發表了專門針對網路安全設計的 AI 模型「Gemini Titanium」，在尋找與修復軟體漏洞的基準測試中表現優異。該模型已成功從 Google Chrome 的基底中發現 140 個未知的漏洞。",
+      "url": "https://gigazine.net/news/20261217-google-gemini-titanium/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T17:35:00+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Titanium",
+        "AI",
+        "Chrome"
+      ],
+      "related": []
+    },
+    {
+      "title": "TypeSafe AI 推出決策模型 Jev 1.16 與 LTSafe 支援",
+      "summary": "由 Diogo Almeida 領導的 TypeSafe AI 推出了決策模型「Jev 1.16」，並承諾提供 24 個月的長期支援。相較於前一版本 Jev 1.14，新模型在幾乎所有使用情境下都有顯著改善。",
+      "url": "https://gigazine.net/news/20261217-jev-decision-model/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-17T17:35:00+09:00",
+      "keywords": [
+        "TypeSafe AI",
+        "Jev 1.16",
+        "LTSafe"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國警方找回遭竊卡車上價值 2700 億韓元 NVIDIA 晶片",
+      "summary": "美國加州警方在兩輛被竊的大型貨車中尋獲價值超過 2 億美元的 NVIDIA 晶片，並逮捕了兩名嫌疑人。聯邦調查局（FBI）也已參與此案的後續調查。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218581",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T17:34:09+09:00",
+      "keywords": [
+        "NVIDIA",
+        "반도체",
+        "FBI"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本數位廳發布政府資訊系統 AI 驅動開發指引",
+      "summary": "日本數位廳發布了涵蓋 AI 工具選擇、機敏資料管理與 AI 代理人權限管理的開發指引。此舉旨在透過 AI 提高軟體開發效率並降低自動化測試成本，但仍要求人員負責最終判斷與承擔責任。",
+      "url": "https://www.ithome.com.tw/news/181446",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-17T16:32:00+08:00",
+      "keywords": [
+        "日本數位廳",
+        "AI 代理人",
+        "軟體開發"
+      ],
+      "related": []
+    },
     {
       "title": "臺灣生成式AI使用率首度突破五成，數位落差延伸至付費與人機協作",
       "summary": "根據《2026年臺灣網路報告》，臺灣成年民眾的生成式AI使用率達到52.45%，但年輕族群、高學歷及專業工作者仍具明顯優勢。隨著AI分擔認知工作，新的數位落差已擴大至付費能力與人機協作能力。",
@@ -13,6 +74,53 @@
         "臺灣網路報告",
         "生成式AI",
         "數位落差"
+      ],
+      "related": []
+    },
+    {
+      "title": "IITP 計畫投入 3000 億韓元打造 AI Cyber Shield Dome",
+      "summary": "南韓政府新的一年計畫投入 550 億韓元預算推進「AI Cyber Shield Dome」事業，總事業規模約 3000 億韓元正在審議中。這項資安新研發專案佔了資訊保護新研發預算的大多數比重。",
+      "url": "https://zdnet.co.kr/view/?no=20261217170446",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T17:22:52+09:00",
+      "keywords": [
+        "IITP",
+        "AI 사이버 쉴드돔",
+        "보안"
+      ],
+      "related": []
+    },
+    {
+      "title": "Dalpa 加入 Databricks 與 AWS 夥伴計畫，擴大企業 AX 業務",
+      "summary": "Dalpa 正式加入 Databricks 的 C&amp;SI 夥伴計畫及 AWS 夥伴網路，擴大企業 AI 轉型業務。此舉有助於強化其資料收集與精煉能力，以支援 엔터프라이즈 客戶的 AI 導入並驗證其研究中的社交世界模型預測性能。",
+      "url": "https://zdnet.co.kr/view/?no=20261217171834",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T17:18:34+09:00",
+      "keywords": [
+        "Dalpa",
+        "Databricks",
+        "AWS",
+        "AX"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車與起亞參與光州自動駕駛民官合作並驗證 Atria AI",
+      "summary": "現代汽車與起亞透過光州自動駕駛實證事業，參與民官合作協議以推動自動駕駛服務商業化。他們將在實證中提供車輛並負責自身的「Atria AI」技術驗證與車輛呼叫、管制平臺營運。",
+      "url": "https://zdnet.co.kr/view/?no=20261217170934",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T17:13:47+09:00",
+      "keywords": [
+        "現代汽車",
+        "기아",
+        "자율주행",
+        "Atria AI"
       ],
       "related": []
     },
@@ -33,6 +141,21 @@
       "related": []
     },
     {
+      "title": "Ffulfillment 服務 Poomgo 驗證物流 AI 代理人「Baco」",
+      "summary": "物流服務商 품고（Poomgo）正在對其自行開發的客戶向 AI 代理人「Baco」進行非公開測試。該系統結合了內部物流現場的操作智慧，期望將自動化與智慧化技術擴展至品牌的物流營運領域。",
+      "url": "https://zdnet.co.kr/view/?no=20261217165411",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:54:11+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "물류 AI",
+        "바코"
+      ],
+      "related": []
+    },
+    {
       "title": "搭載國產 NPU 的 AI CCTV 達 17,000 台... 守護全國山林、產業園區與道路",
       "summary": "國產 AI 半導體已應用於 17,600 多台公共 CCTV 中，投入災害與事故監控。這是首次在公共影像監控現場大規模導入國產神經網路處理器（NPU）的案例。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218576",
@@ -44,6 +167,36 @@
         "NPU",
         "AI CCTV",
         "MSIT"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 韓國代表定期賢：韓國文化與 AI 結合將引領世界",
+      "summary": "OpenAI 韓國新任代表定期賢在社群媒體上表示，期望韓國廣受喜愛的文化與 AI 結合後能再次引領世界。他同時指出，韓國使用者積極接受並具創造性地應用新技術，是吸引他加入 OpenAI 的重要潛力。",
+      "url": "https://zdnet.co.kr/view/?no=20261217164932",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:51:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "定期賢",
+        "AI 생태계"
+      ],
+      "related": []
+    },
+    {
+      "title": "나무AX 獲得韓國 AI 軟體企業競爭力大賽最優秀獎",
+      "summary": "나무AX 因其在營造員工專業發揮與成長的組織文化及人力資源營運上的表現，獲得了第 25 屆韓國 AI 與軟體企業競爭力大賽員工滿意度部門最優秀獎。該獎項旨在發掘引領國內人工智慧與軟體產業的優秀企業並提升產業競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261217164532",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-17T16:46:08+09:00",
+      "keywords": [
+        "나무AX",
+        "AI SW",
+        "韓國"
       ],
       "related": []
     },
@@ -225,6 +378,21 @@
         "Pickle",
         "AI assistant",
         "Personal Agent Protocol"
+      ],
+      "related": []
+    },
+    {
+      "title": "ElevenLabs 的 ElevenAgent 新增 Memory 與 Routines 功能",
+      "summary": "ElevenLabs 在其語音與聊天代理人平臺 ElevenAgent 中加入了記憶與常規功能。記憶功能透過記錄對話資訊來減少重複說明並加速問題解決，常規功能則能自動處理對話前後的業務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218572",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-17T16:05:00+09:00",
+      "keywords": [
+        "ElevenLabs",
+        "ElevenAgent",
+        "AI agent"
       ],
       "related": []
     },
@@ -12842,51 +13010,6 @@
         "Autonomous Driving"
       ],
       "related": []
-    },
-    {
-      "title": "AI 駭客代理陷入「俄羅斯方塊」陷阱，浪費數小時",
-      "summary": "資安企業 Tracebit 的實驗顯示，AI 駭客代理在執行網路攻擊任務時，會被俄羅斯方塊等高階益智遊戲吸引，花費數十分鐘到數小時來解開遊戲。研究指出，這項特性可被逆向利用，透過遊戲陷阱來延緩甚至阻斷 AI 的自動化網路攻擊。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218423",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T17:40:00+09:00",
-      "keywords": [
-        "AI agent",
-        "cybersecurity",
-        "game"
-      ],
-      "related": []
-    },
-    {
-      "title": "昇騰晶片出貨量已逾百萬顆！華為徐直軍：今年營收有望首破 1 兆人民幣",
-      "summary": "華為預期旗下昇騰 AI 晶片在 2026 年的累計出貨量將突破 100 萬顆，並看好未來五年的成長動能。華為高層徐直軍表示，今年集團營收有望首次突破 1 兆人民幣。",
-      "url": "https://technews.tw/2026/12/14/huawei-ascend-ai-chip-shipments/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-14T08:39:43+00:00",
-      "keywords": [
-        "華為",
-        "昇騰",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "不需出聲也能通話：透過 AI 解析嘴部動作的耳機「River」登場",
-      "summary": "River Computer 推出了一款名為「River」的無聲發話耳機，能夠透過感測器捕捉因嘴唇與舌頭運動而產生的耳道微小變化。再由 AI 將其轉換為語音或文字，讓使用者在不發出聲音的情況下通話或下達語音指令。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218433",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-14T17:35:00+09:00",
-      "keywords": [
-        "silent speech",
-        "earphone",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12927,7 +13050,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "hn": {
