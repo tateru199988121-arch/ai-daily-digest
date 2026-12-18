@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:30:58.109663+08:00",
+  "updated_at": "2026-12-19T04:32:51.240193+08:00",
   "entries": [
     {
       "title": "Hacker News 社群討論：是否應建立專屬的 /meet 交流頁面？",
@@ -3283,6 +3283,21 @@
         "Fluid Intelligence",
         "Flint",
         "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "Surround：透過持續 3D 條件設定從稀疏視角生成相機可控的 360° 影片",
+      "summary": "這項研究探討如何從少數透視圖像中生成可由相機控制的 360° 影片，以實現對真實世界場景的沉浸式探索。現有的新視角合成方法常結合 3D 重建與影片擴散先驗，但生成的透視影片視野較窄。該技術旨在突破此限制，提升 3D 場景生成的應用潛力。",
+      "url": "https://huggingface.co/papers/2612.22924",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "3D Video Generation",
+        "NVS",
+        "Video Diffusion"
       ],
       "related": []
     },
@@ -13391,7 +13406,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 56,
+      "count": 57,
       "error": null
     },
     "nvidia_dev": {
