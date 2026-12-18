@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-18T14:01:37.191939+08:00",
+  "updated_at": "2026-12-18T14:31:49.929371+08:00",
   "entries": [
+    {
+      "title": "讓 Claude 和 GPT 等 AI 在具備不同現實物理法則的虛擬宇宙中研究的結果",
+      "summary": "研究團隊準備了 22 種具備不同物理法則的虛擬宇宙，並讓 Claude、GPT 等 16 種 AI 透過實驗解開未知的物理法則。此研究旨在驗證大型語言模型在觀測數據中導出未知法則的科學發現能力。",
+      "url": "https://gigazine.net/news/20261218-ai-discover-physics-fake-universes/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T15:27:00+09:00",
+      "keywords": [
+        "Claude",
+        "GPT",
+        "LLM",
+        "physics"
+      ],
+      "related": []
+    },
+    {
+      "title": "貸款與招聘使用 AI 須進行告知，AI 基本法制度改善案公開",
+      "summary": "南韓科學技術情報通訊部舉辦公會公開 AI 基本法制度改善案，未來銀行審查貸款或企業招聘若使用 AI，必須向民眾與求職者進行事先告知。此為歷經多月討論後推動的制度規範，旨在增加 AI 應用透明度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218615",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:21:47+09:00",
+      "keywords": [
+        "AI기본법",
+        "과기정통부",
+        "인공지능"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 兩個月內發掘數萬個生物學假說，將支援最高 1340 韓元進行驗證",
+      "summary": "Anthropic 的 Claude 在兩個月內透過數千個 AI 代理分析基因體與蛋白質結構數據，發掘出數萬個生物學研究假說。Anthropic 決定公開其中有潛力的數百個假說，並向驗證這些假說的科學家提供最高 1 億美元的資金支援。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218611",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:15:35+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Claude Conjectures"
+      ],
+      "related": []
+    },
+    {
+      "title": "Wise-iTEC 獲頒科學技術情報通訊部長官獎，表彰其對公共數據高質化之貢獻",
+      "summary": "Wise-iTEC 在公共數據入口網站重組及跨政府數據基礎設施營運上有所貢獻，因此在「2026 AI·數據人之夜」獲得科學技術情報通訊部長官表彰。該公司長期協助政府與公共機構穩定管理並應用數據。",
+      "url": "https://zdnet.co.kr/view/?no=20261218145546",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T14:56:16+09:00",
+      "keywords": [
+        "위세아이텍",
+        "공공데이터",
+        "과기정통부"
+      ],
+      "related": []
+    },
     {
       "title": "傳Meta計畫明年上半年推出企業版「Muse」，與OpenAI及微軟展開競爭",
       "summary": "Meta計畫於明年上半年推出企業用AI代理「Muse for Enterprise」，正式進軍企業級AI市場。此舉意味著Meta將與OpenAI、Anthropic、Google與微軟等對手在企業領域展開正面競爭。",
@@ -93,6 +154,36 @@
       "related": []
     },
     {
+      "title": "背景勳副總理：「Agentic AI，現在是黃金時刻」",
+      "summary": "南韓科學技術情報通訊部部長背景勳指出，Agentic AI 是引領南韓 AI 產業的關鍵勝負處，若現在不進入與準備將錯失黃金時刻。面對全球巨頭進攻，國內企業應將技術力轉化為服務競爭力與營收。",
+      "url": "https://zdnet.co.kr/view/?no=20261218140509",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T14:27:39+09:00",
+      "keywords": [
+        "에이전틱 AI",
+        "과기정통부",
+        "배경훈"
+      ],
+      "related": []
+    },
+    {
+      "title": "政府與產業界擴大推動 Agentic AI 市場，目標明年流通 1000 個以上",
+      "summary": "南韓政府與產業界計畫於明年推出並流通 1000 個以上的 AI 代理與工具，藉此擴大 Agentic AI 市場。此舉將結合 R&D 專案進行技術開發，並實證 AI 代理自動執行商品搜尋與購買的服務。",
+      "url": "https://zdnet.co.kr/view/?no=20261218141604",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T14:26:27+09:00",
+      "keywords": [
+        "Agentic AI",
+        "NIA",
+        "과학기술정보통신부"
+      ],
+      "related": []
+    },
+    {
       "title": "微軟 Copilot 用戶數倍增，但付費訂閱成長趨勢放緩",
       "summary": "微軟企業級AI服務 Copilot 的用戶在一年內成長超過一倍，但付費訂閱的成長速度卻明顯放緩。截至9月底，MS 365 Copilot 的付費授權達到約3800萬席，季增幅度較前一季顯著下滑。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218613",
@@ -109,6 +200,37 @@
       "related": []
     },
     {
+      "title": "在招聘市場萎縮之中，僅有 AI 人才身價上漲",
+      "summary": "全球招聘市場與流動率雖見萎縮，但 AI 專門人才的需求依然強勁。根據 Deel 與 Carta 發布的報告，多國薪資增長溫和，凸顯出 AI 人才的稀缺與高價值。",
+      "url": "https://zdnet.co.kr/view/?no=20261218141359",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T14:13:59+09:00",
+      "keywords": [
+        "Deel",
+        "AI",
+        "보상 보고서"
+      ],
+      "related": []
+    },
+    {
+      "title": "分析錄音診療並自動生成記錄草案：Actimedi 與明知醫院展開 AI 醫療合作",
+      "summary": "Actimedi 與明知醫院簽署 MOU，旨在利用 AI 實現診療自動化並活用臨床數據。雙方將透過數位技術提高診療效率，並推動共同研究與患者復原支援。",
+      "url": "https://zdnet.co.kr/view/?no=20261218140225",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T14:02:25+09:00",
+      "keywords": [
+        "액티메디",
+        "명지병원",
+        "AI",
+        "MOU"
+      ],
+      "related": []
+    },
+    {
       "title": "使用 NVIDIA Nemotron 3.5 Transcribe 進行阿拉伯語 ASR：為什麼提示詞語言很重要",
       "summary": "探討在使用 NVIDIA Nemotron 3.5 Transcribe 進行阿拉伯語自動語音識別（ASR）時，提示詞語言所扮演的重要角色與影響。這有助於開發者在處理多語言語音辨識任務時提升準確度。",
       "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -120,6 +242,21 @@
         "NVIDIA Nemotron",
         "ASR",
         "Arabic"
+      ],
+      "related": []
+    },
+    {
+      "title": "LG電子舉行擴大經營會議，由柳載철 CEO 主持審視業務",
+      "summary": "LG電子於18日舉行全公司擴大經營會議，由CEO柳載철主持並檢查整體經營現況與中長期策略方向。會中預計討論家電、TV、車用、空調等主力業務以及機器人和AI轉型等成長業務的競爭力強化方案。",
+      "url": "https://zdnet.co.kr/view/?no=20261218135659",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T13:56:59+09:00",
+      "keywords": [
+        "LG전자",
+        "류재철",
+        "AX"
       ],
       "related": []
     },
@@ -977,6 +1114,51 @@
         "RoboForcing",
         "world models",
         "embodied AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "DirectAct：行動專家無需去雜訊即可直接預測行動塊",
+      "summary": "世界行動模型與視覺語言行動模型中的流匹配行動專家通常透過反覆去雜訊來生成行動塊。本文介紹了 DirectAct，探討直接預測是否能在保持控制效能的同時減少計算量。",
+      "url": "https://huggingface.co/papers/2612.29037",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "DirectAct",
+        "VLA",
+        "world action models"
+      ],
+      "related": []
+    },
+    {
+      "title": "演化程式碼狀態的生成式驗證用於早期回饋與強化學習獎勵",
+      "summary": "競賽程式設計與儲存庫級工程中的程式碼生成涉及程式碼狀態決策序列。具備可驗證獎勵的強化學習能透過這些狀態改善決策表現。",
+      "url": "https://huggingface.co/papers/2612.29253",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "code generation",
+        "reinforcement learning",
+        "verifiable rewards"
+      ],
+      "related": []
+    },
+    {
+      "title": "Pelican-Sim 2.0：用於開源具身互動的統一世界模型模擬器",
+      "summary": "擴展具身智慧需要與實體世界進行廣泛互動，但收集機器人經驗成本高昂。生成式世界模型為可擴展互動提供了互補途徑。",
+      "url": "https://huggingface.co/papers/2612.28983",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Pelican-Sim 2.0",
+        "world model",
+        "embodied intelligence"
       ],
       "related": []
     },
@@ -12681,144 +12863,6 @@
         "AI data center"
       ],
       "related": []
-    },
-    {
-      "title": "Sakana AI 推出程式開發代理「Sakana Code」，整合核心模型 Fugu 擴大代理型 AI 布局",
-      "summary": "日本 AI 新創 Sakana AI 推出專為軟體開發設計的代理工具「Sakana Code」，並整合了核心模型 Fugu。此舉旨在擴大其在代理型 AI 市場的佈局。",
-      "url": "https://technews.tw/2026/12/15/sakana-ai-launches-coding-agent-fugu/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T06:30:05+00:00",
-      "keywords": [
-        "Sakana AI",
-        "Sakana Code",
-        "Fugu"
-      ],
-      "related": []
-    },
-    {
-      "title": "專欄：實體 AI，簡單好用才能大賣",
-      "summary": "創投與產業專家探討實體 AI（Physical AI）機器人何時能迎來大量導入與商業爆發。文章指出，降低使用門檻與提供完整的解決方案是產品能否普及的關鍵條件。",
-      "url": "https://zdnet.co.kr/view/?no=20261215145414",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T15:29:36+09:00",
-      "keywords": [
-        "Physical AI",
-        "robotics",
-        "VC"
-      ],
-      "related": []
-    },
-    {
-      "title": "GenesisNest 推出企業專屬 AI 知識解決方案「AnsPick」",
-      "summary": "GenesisNest 推出旨在解決企業痛點的 AI 知識解決方案「AnsPick」。該方案能針對不同企業的產品、規定與工作方式提供精準解答，同時兼顧企業內部資料的安全需求。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218472",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T15:26:41+09:00",
-      "keywords": [
-        "GenesisNest",
-        "AnsPick",
-        "AI knowledge solution"
-      ],
-      "related": []
-    },
-    {
-      "title": "騰訊與阿里模型出現「Blackwell」使用痕跡，中國AI企業增至6家",
-      "summary": "獨立研究機構報告指出，騰訊與阿里的AI模型中發現了美國出口管制對象 Nvidia Blackwell GPU 的運算痕跡。這顯示中國已有6家AI企業被發現可能透過偽裝或其他方式使用受管制的晶片。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218471",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T15:26:02+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Blackwell",
-        "Tencent",
-        "Alibaba"
-      ],
-      "related": []
-    },
-    {
-      "title": "Rebellions 朴成鉉：將韓國打造成「NPU的故鄉」，大型商業化僅剩一步之遙",
-      "summary": "南韓AI半導體企業 Rebellions 舉辦公部門AI轉型（AX）會議，積極推動國產神經網路處理器（NPU）的應用。此舉旨在擴大國產AI半導體在公共領域的普及與商業化進程。",
-      "url": "https://zdnet.co.kr/view/?no=20261215151251",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T15:22:19+09:00",
-      "keywords": [
-        "Rebellions",
-        "NPU",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
-      "summary": "面對日益嚴峻的 AI 攻擊態勢，資安院呼籲企業建立「誤停不究責」機制，以解決無主資產持續曝險的問題。透過尖叫測試與責任反轉，協助企業加速清理舊系統並縮減攻擊面。",
-      "url": "https://www.ithome.com.tw/news/181306",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T14:20:00+08:00",
-      "keywords": [
-        "資安院",
-        "資安危機",
-        "無主資產"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 能用說的操控 Mac 了！OpenAI 推出 Skydive，速度達現有電腦操作功能 10 倍以上",
-      "summary": "OpenAI 推出全新電腦操作功能 Skydive，首波開放 Pro 與 Business Premium 方案的 Mac 用戶使用。用戶現在可以透過語音直接指揮 ChatGPT 進行點擊、打字與切換 App，速度號稱比現有電腦操作快上 10 倍以上。",
-      "url": "https://www.inside.com.tw/article/43177-openai-skydive-chatgpt-voice-control-mac",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-15T14:16:00+08:00",
-      "keywords": [
-        "ChatGPT",
-        "Skydive",
-        "OpenAI",
-        "Mac"
-      ],
-      "related": []
-    },
-    {
-      "title": "法院函文流程自動化：以代理式AI處理法院函文，跨部門作業從5天縮至1天",
-      "summary": "國泰人壽將每月數千件法院函文交給地端AI代理並行處理，達成97%的自動化率。最終回函前仍由主管進行覆核，跨部門作業時間大幅縮短。這展現了代理式AI處理複雜公文的實戰能力。",
-      "url": "https://www.ithome.com.tw/news/181330",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T14:09:00+08:00",
-      "keywords": [
-        "代理式AI",
-        "自動化",
-        "法院函文"
-      ],
-      "related": []
-    },
-    {
-      "title": "全民免費 AI 服務「大家的 AI」推出 - 也可透過電話、簡訊、KakaoTalk、電視使用",
-      "summary": "南韓科學技術情報通訊部與各大電信及科技巨頭合作，於 12 月 15 日同步推出 3 款全民免費 AI 服務。讓民眾不需額外安裝 App 或註冊，就能透過電話、簡訊或 KakaoTalk 使用各項便利功能。",
-      "url": "https://news.hada.io/topic?id=39035&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T15:06:02+09:00",
-      "keywords": [
-        "AI 服務",
-        "南韓",
-        "SKT",
-        "Kakao"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12867,7 +12911,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 19,
+      "count": 22,
       "error": null
     },
     "nvidia_dev": {
@@ -12915,7 +12959,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
