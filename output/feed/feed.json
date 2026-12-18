@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T23:31:22.726355+08:00",
+  "updated_at": "2026-12-18T23:58:15.740876+08:00",
   "entries": [
     {
       "title": "謊言、彌天大謊，以及 AI benchmark",
@@ -2622,6 +2622,36 @@
         "OctoPhys",
         "Video Generation",
         "Disentanglement"
+      ],
+      "related": []
+    },
+    {
+      "title": "A^2-JEPA：從延續到結果，在 JEPA 世界模型中學習動作動態",
+      "summary": "聯合嵌入預測架構（JEPA）世界模型在潛在空間中的目標條件規劃被證明是有效的，但它們通常在專家示範上進行訓練，限制了其泛化能力。本研究探討了如何在此類模型中學習動作動態以超越專家軌跡。",
+      "url": "https://huggingface.co/papers/2612.28528",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "JEPA",
+        "world models",
+        "action dynamics"
+      ],
+      "related": []
+    },
+    {
+      "title": "DECIDE 基準測試：通話中的決策評估",
+      "summary": "語音 AI 通話系統正迅速從腳本式互動選單轉變為能進行類人對話的更智慧系統，並廣泛應用於銀行、金融與醫療等客戶端場景。本基準測試旨在評估這類語音 AI 系統在通話中的決策能力。",
+      "url": "https://huggingface.co/papers/2612.28106",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Voice AI",
+        "DECIDE Benchmark",
+        "evaluation"
       ],
       "related": []
     },
@@ -13170,86 +13200,6 @@
         "決策模型"
       ],
       "related": []
-    },
-    {
-      "title": "在 AI 聚焦的領域中，生產力提升可能極為巨大",
-      "summary": "Anthropic 的最新報告指出，在善用 AI 代理（Agents）進行自身 AI 研究的領域中，原本需要一個月才能完成的工作現在僅需一個下午。這顯示出特定知識工作在 AI 賦能下的極端生產力躍升。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4psqqgnos2f",
-      "category": "研究",
-      "score": 8,
-      "source": "bluesky",
-      "published_at": "2026-12-15T15:54:45.775000+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI agents",
-        "生產力",
-        "研究報告"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ash 從 8 GB Jetson 驅動真實機器手臂，並透過模擬習得技能",
-      "summary": "Ash 展示了僅透過 8 GB 的 Jetson 裝置，便能流暢驅動真實機器手臂進行操作。這些機器人技能完全是透過模擬環境（Simulation）預先訓練習得的。",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-15T15:47:52+00:00",
-      "keywords": [
-        "Jetson",
-        "機器手臂",
-        "模擬訓練",
-        "Hugging Face"
-      ],
-      "related": []
-    },
-    {
-      "title": "HarnessKG：LLM 上下文工程的演進超圖記憶體",
-      "summary": "這是一篇關於 HarnessKG 的技術報導，探討如何透過演進超圖記憶體來改善 LLM 的上下文工程。這對於提升大型語言模型在複雜資訊處理上的表現具有潛在的研究價值。",
-      "url": "https://arxiv.org/abs/2612.19018",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-15T15:44:26+00:00",
-      "keywords": [
-        "HarnessKG",
-        "LLM",
-        "Memory",
-        "Context Engineering"
-      ],
-      "related": []
-    },
-    {
-      "title": "重新審視 WebAssembly 的應用方式",
-      "summary": "AI 降低了 WebAssembly 開發中工具鏈設定與 FFI 綁定的負擔，同時推升了對高效沙箱的需求。Google 等企業已將其應用於試算表運算引擎等多平台框架中，展現出高度的可移植性與極短的冷啟動優勢。",
-      "url": "https://news.hada.io/topic?id=39060&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T00:41:12+09:00",
-      "keywords": [
-        "WebAssembly",
-        "AI 開發",
-        "Google",
-        "沙箱"
-      ],
-      "related": []
-    },
-    {
-      "title": "暴露於枯葉劑 Agent Orange 與越戰老兵骨髓化生不良症候群發病率增加的關聯",
-      "summary": "針對 30 萬名以上越戰老兵的研究顯示，曾暴露於枯葉劑 Agent Orange 的老兵，罹患骨髓化生不良症候群（MDS）的風險顯著高出約 30%。這項基於百萬老兵計畫的研究在校正多項變數後，依然維持高度相關性。",
-      "url": "https://news.hada.io/topic?id=39059&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T00:38:12+09:00",
-      "keywords": [
-        "Agent Orange",
-        "越戰老兵",
-        "醫學研究",
-        "MDS"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13298,7 +13248,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 49,
+      "count": 51,
       "error": null
     },
     "nvidia_dev": {
