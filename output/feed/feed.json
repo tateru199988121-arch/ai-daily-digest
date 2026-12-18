@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-18T13:31:33.662795+08:00",
+  "updated_at": "2026-12-18T14:01:37.191939+08:00",
   "entries": [
+    {
+      "title": "傳Meta計畫明年上半年推出企業版「Muse」，與OpenAI及微軟展開競爭",
+      "summary": "Meta計畫於明年上半年推出企業用AI代理「Muse for Enterprise」，正式進軍企業級AI市場。此舉意味著Meta將與OpenAI、Anthropic、Google與微軟等對手在企業領域展開正面競爭。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T14:55:41+09:00",
+      "keywords": [
+        "Meta",
+        "Muse for Enterprise",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "政府以「AI防盾」應對AI駭客攻擊，轉為「常態預防」體系",
+      "summary": "為應對利用AI發動的網路攻擊與個資外洩事件激增，南韓政府將國家保護體系從事後懲處轉為常態預防與主動防禦。相關部門已聯合發表綜合計畫，以提升整體資安防護與個人資料保護能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218601",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T14:49:35+09:00",
+      "keywords": [
+        "AI security",
+        "cyber defense",
+        "privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI訂閱費也納入「消費者物價指數」，國家數據處時隔5年進行改版",
+      "summary": "隨著生成式AI的普及與家庭數位支出增加，南韓國家數據處將ChatGPT、Claude、Gemini等AI服務軟體訂閱費納入消費者物價指數。這是時隔5年的全面改版，旨在更真實反映現代消費者的數位支出結構。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218612",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T14:47:30+09:00",
+      "keywords": [
+        "CPI",
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "related": []
+    },
+    {
+      "title": "KAIST教授朴진호利用K-AI修復消失的「巴米亞大石佛」並於香港展出",
+      "summary": "2001年被塔利班摧毀的阿富汗巴米亞大石佛，近期透過南韓的AI技術成功修復並在香港故宮博物院展出。這項跨國文化與科技結合的展覽展現了AI在歷史文物重現上的應用價值。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218608",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T14:46:34+09:00",
+      "keywords": [
+        "KAIST",
+        "AI restoration",
+        "Bamiyan Buddhas"
+      ],
+      "related": []
+    },
+    {
+      "title": "LS ELECTRIC的AIDC用「半導體變壓器」獲美國專利，直指北美直流市場",
+      "summary": "LS ELECTRIC獲得了AI資料中心直流（DC）電網核心零件半導體變壓器（SST）的美國專利。此舉旨在搶佔北美次世代配電市場，鞏固其在電力電子技術領域的地位。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218607",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T14:43:38+09:00",
+      "keywords": [
+        "LS ELECTRIC",
+        "SST",
+        "DC power grid"
+      ],
+      "related": []
+    },
+    {
+      "title": "即使面臨招聘寒冬，AI工程師身價仍持續上漲，美國中位年薪突破20萬美元",
+      "summary": "在整體就業市場冷凍、多數開發者薪資持平的情況下，AI工程師的薪資持續上升，特別是在AI硬體與AI原生企業中表現明顯。根據全球薪資報告顯示，多國薪資微幅成長的同時，AI相關人才的高薪趨勢依舊強勁。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218605",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T14:43:13+09:00",
+      "keywords": [
+        "AI engineer",
+        "salary",
+        "global reward report"
+      ],
+      "related": []
+    },
     {
       "title": "微軟 Copilot 用戶數倍增，但付費訂閱成長趨勢放緩",
       "summary": "微軟企業級AI服務 Copilot 的用戶在一年內成長超過一倍，但付費訂閱的成長速度卻明顯放緩。截至9月底，MS 365 Copilot 的付費授權達到約3800萬席，季增幅度較前一季顯著下滑。",
@@ -845,6 +936,51 @@
       "related": []
     },
     {
+      "title": "相關非一致：重新思考作為機器人政策評估的世界模型",
+      "summary": "動作條件式世界模型常用於在沒有實際執行的情況下評估機器人政策，但近期系統回報的模擬與實際成功率之間存在落差。這篇研究探討了現有評估方法在影片真實度與閉環執行上的盲點與改進空間。",
+      "url": "https://huggingface.co/papers/2612.26425",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "world models",
+        "robot policy",
+        "embodied AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "WorldAtlas：邁向世界智慧的統一大規模世界生成基準",
+      "summary": "世界生成旨在合成跨視角與時間、符合物理動態且能響應相機與動作控制的持久世界。這篇研究推出了WorldAtlas，作為一個統一的大規模基準來推進世界智慧的發展。",
+      "url": "https://huggingface.co/papers/2612.29238",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "WorldAtlas",
+        "world generation",
+        "benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "RoboForcing：跨具身的串流動作條件式世界模型",
+      "summary": "動作條件式影片世界模型為模擬具身AI的物理互動提供了一種有前途的方法。為了支援政策學習、評估與規劃，這些模型需要從多樣的物理互動來源中學習。",
+      "url": "https://huggingface.co/papers/2612.28590",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "RoboForcing",
+        "world models",
+        "embodied AI"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -870,6 +1006,36 @@
       "keywords": [
         "LLM Agents",
         "Deviation Disclosure"
+      ],
+      "related": []
+    },
+    {
+      "title": "Weir：在品質感知服務水準目標下的測試時搜尋彈性服務",
+      "summary": "測試時搜尋透過運行多個單元來生成、判斷並聚合候選步驟以提升LLM的回答答案。Weir探討瞭如何在符合品質導向的服務水準目標（SLO）下，動態配置搜尋預算與處理時間。",
+      "url": "https://huggingface.co/papers/2612.28028",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "test-time search",
+        "elastic serving"
+      ],
+      "related": []
+    },
+    {
+      "title": "SCILINEAGE：用於調查時機稽核、空白預測與動態領域譜系的結構化框架",
+      "summary": "面對每年產生的數萬篇預印本，AI領域的研究速度已超越靜態調查所能捕捉的速度。此研究提出了SCILINEAGE框架，旨在解決大型學術領域中的時機稽核與空白預測問題。",
+      "url": "https://huggingface.co/papers/2612.24627",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "SCILINEAGE",
+        "AI research",
+        "framework"
       ],
       "related": []
     },
@@ -12653,142 +12819,6 @@
         "Kakao"
       ],
       "related": []
-    },
-    {
-      "title": "AI Coach口袋教練：為逾2萬名業務員打造隨身教練",
-      "summary": "國泰人壽運用多代理架構打造AI教練，透過虛擬客戶模擬與評核機制提供演練回饋。目前已建立約70個虛擬角色，成功將新人輔導時間縮短。這創新了業務員的培訓與教育模式。",
-      "url": "https://www.ithome.com.tw/news/181328",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T14:01:00+08:00",
-      "keywords": [
-        "Multi-Agent",
-        "AI Coach",
-        "業務培訓"
-      ],
-      "related": []
-    },
-    {
-      "title": "輝達晶片流向中國惹議，盧特尼克參院聽證會將面臨五大拷問",
-      "summary": "美國商務部長盧特尼克將在參議院聽證會上面臨嚴厲質詢，焦點在於商務部對中國取得部分輝達晶片的管控漏洞。這場聽證會預期將引發高度關注。",
-      "url": "https://finance.technews.tw/2026/12/15/nvidia-china-chips-controversy-lutnick-senate-hearing-five-questions/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T06:00:10+00:00",
-      "keywords": [
-        "輝達",
-        "美國商務部",
-        "聽證會"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 執行長 Dario Amodei 接受採訪，談論 AI 在未來 10 年內滅絕全人類的機率",
-      "summary": "Anthropic 執行長 Dario Amodei 出席 CBS News 節目《60 Minutes》接受採訪。他在訪談中探討了未來 10 年內 AI 滅絕全人類的機率是否超過 10%，並澄清了傳統科技業對 AI 的誤解。",
-      "url": "https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T15:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "企業 AI 使用率激增，企業間差距擴大",
-      "summary": "企業級 AI 的使用在 2026 年實現倍數成長，智慧代理（agents）也在各產業迅速普及。報告指出前沿企業正積極調整，以迎合 2027 年的代理化企業趨勢。",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:openai",
-      "published_at": "2026-12-15T06:00:00+00:00",
-      "keywords": [
-        "Enterprise AI",
-        "agent",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek 推出強化電腦操作能力的 V4.1 Flash，採用華為晶片",
-      "summary": "DeepSeek 發布了「DeepSeek-V4.1-Flash-1214」開源模型，能透過理解畫面來直接操作滑鼠與鍵盤執行任務。該模型採用了 NVIDIA 與華為的 AI 晶片進行訓練，並以 MIT 授權條款在 Hugging Face 上發布。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218453",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T14:56:07+09:00",
-      "keywords": [
-        "DeepSeek",
-        "V4.1 Flash",
-        "NVIDIA",
-        "華為"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 工具 ARTEX 流竄逾千變體，駭客靠「自然語言」低門檻發動規模化網攻",
-      "summary": "最新資安研究發現，AI 滲透測試工具 ARTEX 的衍生變體已超過 1,000 個。駭客藉此利用自然語言降低技術門檻，發動大規模的網路攻擊。",
-      "url": "https://infosecu.technews.tw/2026/12/15/ai-penetration-tool-artex-variants-exceed-1000/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T05:50:40+00:00",
-      "keywords": [
-        "ARTEX",
-        "資安",
-        "網攻"
-      ],
-      "related": []
-    },
-    {
-      "title": "美中 AI 戰火延燒至訓練資料，獨角獸 Surge AI 逐步縮減對中業務",
-      "summary": "美國 AI 訓練公司 Surge AI 宣布逐步縮減對中國公司的銷售業務。此舉反映出美中之間的科技戰火已進一步延燒至 AI 訓練資料領域。",
-      "url": "https://finance.technews.tw/2026/12/15/surge-ai-exits-chinese-market/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T05:40:38+00:00",
-      "keywords": [
-        "Surge AI",
-        "美中貿易",
-        "訓練資料"
-      ],
-      "related": []
-    },
-    {
-      "title": "員工知識管理助理：從找規章到直接提問，整合分散的內部知識",
-      "summary": "國泰人壽整合內外勤規章與培訓內容建立知識庫，透過自然語言問答協助員工快速取得資訊。預計2026年第四季上線，可顯著減少溝通與找尋資料的時間。這讓企業內部知識管理更加集中與高效。",
-      "url": "https://www.ithome.com.tw/news/181327",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T13:39:00+08:00",
-      "keywords": [
-        "知識管理",
-        "內部助理",
-        "RAG"
-      ],
-      "related": []
-    },
-    {
-      "title": "保羅・葛瑞格：當 AI 開始閱讀人文與社會科學論文時會發生什麼事",
-      "summary": "知名創投保羅・葛瑞格指出，過去保護人文與社會科學論文免受嚴格檢視的原因只是因為沒人讀，而 AI 將開始改變這點。AI 不僅能理解這些論文，還能精準指出哪些段落缺乏實質內容。",
-      "url": "https://news.hada.io/topic?id=39031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T14:33:51+09:00",
-      "keywords": [
-        "AI",
-        "人文與社會科學",
-        "論文"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12837,7 +12867,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 14,
+      "count": 19,
       "error": null
     },
     "nvidia_dev": {
@@ -12881,11 +12911,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
