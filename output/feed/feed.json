@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-18T17:31:23.514166+08:00",
+  "updated_at": "2026-12-18T17:34:31.952227+08:00",
   "entries": [
+    {
+      "title": "繼 Claude 與 Codex 之後，Apple Xcode 正式整合 GitHub Copilot",
+      "summary": "Apple Xcode 27.3 版本正式將 GitHub Copilot 納入內建的程式開發助理中。開發者無需額外安裝擴充套件，即可透過自然語言交辦 AI 代理人跨檔案修改程式碼。",
+      "url": "https://www.ithome.com.tw/news/181478",
+      "category": "開發工具",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T17:32:00+08:00",
+      "keywords": [
+        "Xcode",
+        "GitHub Copilot",
+        "Apple"
+      ],
+      "related": []
+    },
     {
       "title": "【資安週報】微軟 IIS 重大漏洞攻擊波及多國政府，臺灣運用先進 AI 找出逾 2 千個風險漏洞",
       "summary": "微軟 IIS 重大漏洞 NemesIIS 導致全球多國政府及企業遭駭，自主 AI 代理攻擊規模持續擴大。臺灣已運用先進 AI 模型找出逾兩千個嚴重及高風險漏洞，並積極調整資安防禦策略。",
@@ -14,6 +29,22 @@
         "NemesIIS",
         "AI",
         "微軟IIS"
+      ],
+      "related": []
+    },
+    {
+      "title": "CIELAB 加入直流電力 AI 資料中心協議會，負責 GPU 供應",
+      "summary": "AI 基礎設施軟體公司 CIELAB 參與南韓電力技術控股推動的直流電力 AI 資料中心協議會，將負責 GPU 基礎設施領域。直流配電能減少電力轉換步驟，被視為提升 AI 資料中心效率的重要方案。",
+      "url": "https://zdnet.co.kr/view/?no=20261218181443",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T18:14:43+09:00",
+      "keywords": [
+        "CIELAB",
+        "AI",
+        "GPU",
+        "資料中心"
       ],
       "related": []
     },
@@ -49,6 +80,21 @@
       "related": []
     },
     {
+      "title": "調查顯示十成中有七成上班族計畫在新年學習 AI 應用技巧",
+      "summary": "一項針對 950 名上班族的調查指出，受訪者計畫在明年投入預算進行自我提升與管理。其中，學習領域成為熱門選項，顯示職場人士對掌握 AI 應用方法的強烈需求。",
+      "url": "https://zdnet.co.kr/view/?no=20261218174953",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T17:49:53+09:00",
+      "keywords": [
+        "上班族",
+        "自我提升",
+        "AI 應用"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登場，手腕上直接語音呼叫 Dots",
       "summary": "OpenAI 宣布推出首款專為 Apple Watch 設計的 ChatGPT 應用程式。使用者可以直接在手腕上透過語音呼叫互動。",
       "url": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
@@ -60,6 +106,21 @@
         "OpenAI",
         "ChatGPT",
         "Apple Watch"
+      ],
+      "related": []
+    },
+    {
+      "title": "SK海力士與企劃預算處簽署 MΟΥ，攜手推動碳移除產業",
+      "summary": "SK海力士與南韓企劃預算處簽署合作備忘錄，旨在扶持基於 AI 的氣候科技企業並提升自願性碳市場信賴度。雙方將透過環境성과크레딧(EPC)等機制，推動國家碳中和與綠色成長。",
+      "url": "https://zdnet.co.kr/view/?no=20261218134655",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T17:22:07+09:00",
+      "keywords": [
+        "SK하이닉스",
+        "AI",
+        "碳中和"
       ],
       "related": []
     },
@@ -79,6 +140,21 @@
       "related": []
     },
     {
+      "title": "AI 基本法修法引發產業與公民社會爭論，監管範圍成焦點",
+      "summary": "南韓科學技術情報資訊部舉辦 AI 基本法制度改善公聽會，產業界擔憂過度法規會壓抑新創發展，公民社會則主張應強化基本權益保護。雙方在高效能 AI 安全管理與高影響 AI 規範範圍上存在明顯歧見。",
+      "url": "https://zdnet.co.kr/view/?no=20261218171729",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T17:20:06+09:00",
+      "keywords": [
+        "AI 기본법",
+        "人工智慧",
+        "監管"
+      ],
+      "related": []
+    },
+    {
       "title": "說話取代打字，Claude 桌面版新增「快速撰寫」功能",
       "summary": "Claude 桌面版在 Windows 與 macOS 推出全新的「快速撰寫」（quick write）測試功能。這項功能讓使用者能透過語說話取代打字，提升文字輸入的便利性。",
       "url": "https://technews.tw/2026/12/18/talk-instead-of-type-with-claude-in-more-apps-and-languages/",
@@ -90,6 +166,21 @@
         "Claude",
         "桌面版",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 模仿人類創作過程，藝術界引發信任爭議",
+      "summary": "近期公開的示範影片顯示，ChatGPT Astra-6.3 不僅能生成最終圖像，還能模仿藝術家的繪製過程來產出數位插畫。這引發了外界對於數位藝術作品在 AI 時代下真偽性與信任度的激烈討論。",
+      "url": "https://zdnet.co.kr/view/?no=20261218152555",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T17:06:14+09:00",
+      "keywords": [
+        "ChatGPT",
+        "AI",
+        "數位藝術"
       ],
       "related": []
     },
@@ -13324,7 +13415,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hn": {
@@ -13376,7 +13467,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
