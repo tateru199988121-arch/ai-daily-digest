@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-19T03:31:28.830815+08:00",
+  "updated_at": "2026-12-19T04:02:03.504212+08:00",
   "entries": [
+    {
+      "title": "Hacker News 社群討論：是否應建立專屬的 /meet 交流頁面？",
+      "summary": "Hacker News 社群正討論是否應建立 /meet 頁面以促進成員間的交流。在 AI 浪潮下，社群認為透過人際互動激發創意對於尋找優質點子至關重要。",
+      "url": "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 4,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T04:45:52+09:00",
+      "keywords": [
+        "Hacker News",
+        "Community",
+        "Networking"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：morluto/rea",
       "summary": "GitHub 熱門 AI 專案：morluto/rea",
@@ -383,6 +398,22 @@
         "命令列",
         "RSS",
         "Gemini"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 2026 年度回顧：代理時代的研究突破",
+      "summary": "Google 回顧了 2026 年在 AI 代理領域的研究成果，展示了包括 Gemini Neon 與 Gemma 4 在內的新技術。這些進展標誌著 AI 正從單純的生成式模型轉向具備實際操作能力的代理時代。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "keywords": [
+        "Google",
+        "Gemini Neon",
+        "Gemma 4",
+        "Agentic Era"
       ],
       "related": []
     },
@@ -2618,6 +2649,21 @@
       "related": []
     },
     {
+      "title": "能力前沿訓練：透過策略引導任務合成實現自我改進的搜尋代理",
+      "summary": "該研究探討如何透過後訓練提升 AI 代理的搜尋能力，使其能跨網頁整合證據並判斷答案的可靠性。這對於開發具備自主推理與工具使用能力的 AI 代理至關重要。",
+      "url": "https://huggingface.co/papers/2612.28290",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "Search",
+        "Post-training"
+      ],
+      "related": []
+    },
+    {
       "title": "Markdown 檔案成為 AI 時代的負債？Google 提出「知識標準化」的一手棋",
       "summary": "Google Cloud 公布了名為「Open Knowledge Format」的開源格式，旨在將 AI agent 使用的知識以 Markdown 進行標準化。這能讓不同的 agent 跨廠商直接共用知識，提升互通性。",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
@@ -3459,6 +3505,21 @@
         "SubtleLens",
         "Behavioral Perception",
         "Agentic AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "BSM Atlas：標準模型之外的力與物質",
+      "summary": "BSM Atlas 是一個整理標準模型擴展理論的資料庫，詳細記錄了各理論的規範代數與物質場表示。此資源為物理學界提供了一個系統化的分類框架，有助於研究人員探索超越標準模型的新物理。",
+      "url": "https://huggingface.co/papers/2612.27739",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "BSM Atlas",
+        "Standard Model",
+        "Physics"
       ],
       "related": []
     },
@@ -13250,67 +13311,6 @@
         "Tuesday Labs"
       ],
       "related": []
-    },
-    {
-      "title": "用 Python 學習資料分析：以貝 Bayesian 統計進行二元配置變異數分析",
-      "summary": "本文介紹如何透過 Python 以貝氏統計進行傳統的二元配置變異數分析。文章以實驗為例，探討サクラ（暗樁）的意見與參與者事前知識如何影響判斷結果。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/16/news016.html",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T05:00:00+09:00",
-      "keywords": [
-        "Python",
-        "Bayesian",
-        "Data Analysis"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI agents 正面臨繁重雜務的問題",
-      "summary": "雖然 AI agent 團隊已經完成了許多不可思議的任務，但目前很難評估它們實際上完成了多少實質工作。這顯示出 agent 在實際應用中遭遇了效率與產出衡量的瓶頸。",
-      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T19:48:51+00:00",
-      "keywords": [
-        "AI agents",
-        "產業觀察",
-        "效率"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon Bedrock Guardrails 針對 AgentCore Policy 引入新效果支援",
-      "summary": "Amazon Bedrock Guardrails 現在在 AgentCore Policy 中支援四種新效果，包含輸入與輸出遮蔽、抑制輸出以及中斷輸出。開發者可以透過自然語言表達這些控制，並將其轉換為處理工具輸出和模型輸入的政策。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-support-for-new-effects-with-amazon-bedrock-guardrails-in-amazon-bedrock-agentcore-policy-authoring/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-15T19:38:01+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "Guardrails",
-        "AI agents",
-        "Policy"
-      ],
-      "related": []
-    },
-    {
-      "title": "LLM 時代的 Go 專案貢獻規範",
-      "summary": "隨著 LLM 讓程式碼編寫變得容易，Go 專案提交的變更數量大增但合併率卻降至 30%。專案要求貢獻者在提交前必須親自審查並完全理解內容，強調「為什麼需要此變更」的重要性高過於如何實現。",
-      "url": "https://news.hada.io/topic?id=39065&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T04:36:50+09:00",
-      "keywords": [
-        "Go",
-        "LLM",
-        "Open Source"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13323,7 +13323,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "microsoft_ai": {
@@ -13343,7 +13343,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "theverge_ai": {
@@ -13359,7 +13359,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 54,
+      "count": 56,
       "error": null
     },
     "nvidia_dev": {
@@ -13403,7 +13403,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
