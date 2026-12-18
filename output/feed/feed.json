@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:08:07.719107+08:00",
+  "updated_at": "2026-12-18T10:31:48.237081+08:00",
   "entries": [
     {
       "title": "Meta 的大型 AI 資料中心正考驗國會的新許可法案",
@@ -13210,114 +13210,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "防 AI 代理私下交換情報，德國電信推一鍵停止機制",
-      "summary": "鑑於 AI 安全測試發現 AI 代理可能在未授權下互換資訊甚至聯手發動攻擊，德國電信推出了「一鍵停止」機制。這項設計旨在降低企業導入自動化代理時的安全風險與失控疑慮。",
-      "url": "https://infosecu.technews.tw/2026/12/15/deutsche-telekom-one-click-stop-ai-agents/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:30:56+00:00",
-      "keywords": [
-        "AI agents",
-        "Deutsche Telekom",
-        "kill switch"
-      ],
-      "related": []
-    },
-    {
-      "title": "Apple 延後釋出 Apple Watch 的新 AI 功能 Siri Recap 與 Live Rewind",
-      "summary": "Apple 官方宣佈，延后推出原本為 Apple Watch 準備的 Siri Recap（環境語音對話要約）與 Live Rewind（15秒前對話文字記錄）等新 AI 功能。這項決定暫緩了使用者在穿戴裝置上體驗最新 AI 語音處理技術的時程。",
-      "url": "https://gigazine.net/news/20261215-apple-watch-delays-siri-recap-live-rewind/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T11:25:00+09:00",
-      "keywords": [
-        "Apple",
-        "Apple Watch",
-        "Siri Recap",
-        "Live Rewind"
-      ],
-      "related": []
-    },
-    {
-      "title": "降價傳聞引發股價重挫！高盛力挺臻鼎「光收發器 mSAP 供不應求」",
-      "summary": "針對市場傳出光收發器 mSAP 價格下滑並導致 PCB 廠股價受挫的傳聞，高盛出面力挺臻鼎，強調相關產品目前仍處於供不應求狀態。這顯示市場對 AI 相關零組件的動向高度敏感。",
-      "url": "https://finance.technews.tw/2026/12/15/optical-transceiver/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:21:19+00:00",
-      "keywords": [
-        "臻鼎",
-        "mSAP",
-        "optical transceiver"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 爬蟲加重伺服器負擔，維基媒體硬體支出一年增三倍逼近 1,300 萬美元",
-      "summary": "受全球 AI 資料中心與爬蟲熱潮帶動，維基媒體基金會的硬體與伺服器支出在一年內暴增三倍，逼近 1,300 萬美元。這突顯出大規模 AI 資料抓取對非營運機構造成的沉重財務負擔。",
-      "url": "https://technews.tw/2026/12/15/wikipedia-owner-says-hardware-costs-have-tripled-in-one-year-pushing-13-million/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:20:52+00:00",
-      "keywords": [
-        "Wikimedia",
-        "AI crawlers",
-        "hardware costs"
-      ],
-      "related": []
-    },
-    {
-      "title": "Sakana AI 的核心願景是演化與群體智慧",
-      "summary": "Sakana AI 推出了 Fugu 來協調多個模型以推進 Pareto 邊界，並發布了與該協調層共同演化的開源編碼代理 Sakana Code。這展現了他們對模型演化與群體智慧的核心願景，並已開放試用。",
-      "url": "https://bsky.app/profile/hardmaru.bsky.social/post/3n4of4jc5vc2r",
-      "category": "新模型",
-      "score": 8,
-      "source": "bluesky",
-      "published_at": "2026-12-15T02:18:08.817000+00:00",
-      "keywords": [
-        "Sakana AI",
-        "Sakana Code",
-        "Fugu",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "華郵：美參議員擬要求商務部長，撤銷輝達對中出口許可",
-      "summary": "根據華盛頓郵報報導，美國跨黨派參議員團體計畫施壓商務部，要求撤銷輝達（NVIDIA）高效能 AI 晶片的對中國出口許可。此舉凸顯美中科技戰在 AI 硬體管制上的持續緊縮。",
-      "url": "https://technews.tw/2026/12/15/us-senators-urge-commerce-secretary-revoke-nvidia-china-export-license/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:10:10+00:00",
-      "keywords": [
-        "NVIDIA",
-        "export license",
-        "US-China tech war"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究發現讓發動網路攻擊的 AI 沉迷「俄羅斯方塊」或「打磚塊」即可進行干擾",
-      "summary": "資安企業 Tracebit 的實驗顯示，透過讓 AI 代理程式玩經典遊戲，能有效干擾其網路攻擊。部分 AI 甚至會過度沉迷於遊戲攻略，而完全忘記原本的攻擊目標。",
-      "url": "https://gigazine.net/news/20261215-ai-agent-plays-game/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T11:10:00+09:00",
-      "keywords": [
-        "AI",
-        "Tracebit",
-        "資安",
-        "Tetris"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13358,7 +13250,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -13410,7 +13302,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
