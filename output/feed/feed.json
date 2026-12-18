@@ -1,6 +1,99 @@
 {
-  "updated_at": "2026-12-18T11:31:16.441411+08:00",
+  "updated_at": "2026-12-18T12:01:53.197693+08:00",
   "entries": [
+    {
+      "title": "Meta 發布語音對話 AI「Muse Realtime Voice」",
+      "summary": "Meta 正式發表語音對話 AI 模型「Muse Realtime Voice」，該模型已作為 AI Agent「Muse」的語音功能基礎。未來 Meta 也將透過 Meta Model API 提供給開發者使用。",
+      "url": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T12:55:00+09:00",
+      "keywords": [
+        "Meta",
+        "Muse Realtime Voice",
+        "AI agent",
+        "audio AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "NC 預計於 2027 年轉為「金澤辰單獨代表體制」",
+      "summary": "NC 結束三年的共同代表體制，計畫在 2027 年初透過董事會與股東會等程序正式轉為創辦人金澤辰的單獨代表體制。此舉旨在遊戲產業的劇變中，能更迅速地做出決策以加速變革。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218600",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T12:53:06+09:00",
+      "keywords": [
+        "NC",
+        "game industry",
+        "management"
+      ],
+      "related": []
+    },
+    {
+      "title": "購物特化 AI 助理「Keyring」推出一個月，註冊人數突破 10 萬",
+      "summary": "專注於購物、旅遊和預約等消費場景的個人 AI Agent「Keyring」在推出一個月內，累積註冊人數突破 10 萬。該服務針對重複搜尋的消費模式提升了回應速度與準確度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218590",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T12:52:50+09:00",
+      "keywords": [
+        "AI agent",
+        "Keyring",
+        "shopping"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 能讀懂盤勢、下注並賺錢嗎？透過 Claude 試玩 MMORPG EVE 了解 Agent 的極限",
+      "summary": "Anthropic 在官方部落格公布讓 Claude 試玩 MMORPG 的結果，包含在模擬市場交易及團隊遊玩生存科幻遊戲。這項測試有助於外界了解現階段 AI Agent 在複雜遊戲環境中的能力與極限。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T12:45:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "MMORPG",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 強化 Claude 語音功能，支援跨 App 寫作及以語音交付任務",
+      "summary": "Anthropic 為 Claude 語音模式新增任務執行能力，使用者可直接交辦資料蒐集與簡報製作等工作。這讓使用者能透過語音更方便地操作跨 App 的寫作與任務處理。",
+      "url": "https://www.ithome.com.tw/news/181466",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T11:39:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "voice mode"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 對外部 AI Agent 收費並限制長期記憶，加強資料管控",
+      "summary": "Google 宣佈對外部 AI Agent 存取 Workspace 資料收費，並將自製資訊的保留期限制在最多 30 天內。此舉在擴大自家 Gemini 業務的同時，也強化了對外部 Agent 資料利用的控制權。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218589",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T12:37:45+09:00",
+      "keywords": [
+        "Google",
+        "AI agent",
+        "Workspace",
+        "Gemini"
+      ],
+      "related": []
+    },
     {
       "title": "GPT-6.3 Astra 強大能力引發資安疑慮：還原碎紙與遮蔽密碼",
       "summary": "GPT-6.3 Astra 展示了驚人的影音理解能力，能還原碎紙文件並推斷遮蔽資訊。這項技術對現有的實體與數位安全防護標準構成了嚴峻挑戰。",
@@ -535,6 +628,66 @@
         "DashWorld",
         "Visual World Modeling",
         "Dashboards"
+      ],
+      "related": []
+    },
+    {
+      "title": "UE-Edit：用於指令式影片編輯的引擎渲染高一致性配對",
+      "summary": "基於訓練的指令引導影片編輯依賴配對監督來學習轉換，同時保留無關內容。然而現有生成模型資料管道可能引入非預期變更，此研究提出新方法以解決此問題。",
+      "url": "https://huggingface.co/papers/2612.21694",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "video editing",
+        "generative models",
+        "instruction-based"
+      ],
+      "related": []
+    },
+    {
+      "title": "REINFORCE-K：以 KL 正規化重要性取樣實現穩定非同步強化學習",
+      "summary": "非同步強化學習允許語言模型在生成 rollout 時持續學習，但會面臨 rollout 引擎與學習器為相同 token 分配不同機率的不匹配問題。本研究提出 KL 正規化重要性取樣方法來解決此穩定性挑戰。",
+      "url": "https://huggingface.co/papers/2612.27713",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "reinforcement learning",
+        "language model",
+        "asynchronous RL"
+      ],
+      "related": []
+    },
+    {
+      "title": "ARISE：透過自我演化階段結構化技能樹進行機器人動作預演",
+      "summary": "高階具身智慧系統結合預訓練機器人策略與 VLM 進行高階規劃和失敗恢復，但執行常受限於不精確的動作提案。ARISE 透過自我演化技能樹來改善機器人動作的預演與執行。",
+      "url": "https://huggingface.co/papers/2612.24235",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "robotics",
+        "VLMs",
+        "agentic manipulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "COOK-E：超越單人任務，邁向長期廚房任務中的人機協作",
+      "summary": "可靠的人機協作需要評估機器人的操作、規劃、通訊和延遲，但現有基準通常在無人環境中評估這些能力。COOK-E 旨在推進具身策略以應對真實人類的長期廚房協作。",
+      "url": "https://huggingface.co/papers/2612.27404",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "human-robot collaboration",
+        "embodied policies",
+        "kitchen tasks"
       ],
       "related": []
     },
@@ -12851,128 +13004,6 @@
         "AI代理"
       ],
       "related": []
-    },
-    {
-      "title": "利用AI將累積的2D圖面轉化為3D模型",
-      "summary": "丸紅資訊系統公司宣佈推出AI自動3D數據轉換服務「theia」的訂閱銷售。該服務能自動識別2D圖面的投影圖與尺寸，最快在1小時內生成可用於製造的3D模型，並支援多種參數化3D CAD格式。",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news020.html",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T13:00:00+09:00",
-      "keywords": [
-        "theia",
-        "3D CAD",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "國泰人壽如何打造企業AI能力？從系統工程、品質驗證到可控Agent",
-      "summary": "國泰人壽透過提示詞工程、上下文工程與架構工程的整合，結合資訊系統與權限管理。這讓AI系統不只回答問題，更能進一步執行實際業務任務。確保了系統在企業應用中的準確性與安全性。",
-      "url": "https://www.ithome.com.tw/news/181311",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T11:56:00+08:00",
-      "keywords": [
-        "Agent",
-        "系統工程",
-        "品質驗證"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國「全民 AI」免費服務今日上線，SKT、KT、Kakao 推本土替代方案對抗ChatGPT",
-      "summary": "韓國政府公布由 SK 電訊、KT 與 Kakao 開發的免費 AI 服務細節，並編列 2027 年預算。此舉旨在推出本土替代方案，以正面對抗 ChatGPT。",
-      "url": "https://technews.tw/2026/12/15/south-korea-touts-homegrown-ai-ahead-of-launch/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T03:50:16+00:00",
-      "keywords": [
-        "韓國",
-        "ChatGPT",
-        "SKT"
-      ],
-      "related": []
-    },
-    {
-      "title": "國泰人壽的企業級AI轉型之路：從數位轉型走向企業級AI，國泰人壽如何讓知識成為新的生產力",
-      "summary": "國泰人壽歷經十年數位與大數據基礎，將生成式AI應用於知識搜尋、文件處理及業務流程中。此轉型不僅推廣個人工具，更著手建置企業級AI系統以調整組織治理。這有助於提升整體生產力，並為金融業導入AI樹立指標案例。",
-      "url": "https://www.ithome.com.tw/news/181309",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T11:48:00+08:00",
-      "keywords": [
-        "國泰人壽",
-        "企業級AI",
-        "數位轉型"
-      ],
-      "related": []
-    },
-    {
-      "title": "即使是「沒有 API 的現有系統」AI 也能操作——不同於 RPA 與 CUA 的新方法",
-      "summary": "Techtouch 推出了「Techtouch UI Agent」，讓 AI 代理透過業務畫面直接操作系統。即使是沒有 API 的 Web 系統，也能在不修改系統的情況下自動執行從輸入到附件上傳的流程。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/15/news031.html",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T12:45:00+09:00",
-      "keywords": [
-        "AI agent",
-        "Techtouch UI Agent",
-        "RPA",
-        "CUA"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 能力大躍進，Skydive 新功能操控電腦快 17 倍",
-      "summary": "OpenAI 在 ChatGPT 桌面版推出全新的 Skydive 功能，並運用自家的 GPT-6.1 Terra 模型。這項功能大幅提升了操控電腦的效率與速度。",
-      "url": "https://technews.tw/2026/12/15/using-skydive-in-the-chatgpt-desktop-app/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T03:44:11+00:00",
-      "keywords": [
-        "ChatGPT",
-        "OpenAI",
-        "Skydive"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 改機韌體網上瘋傳，富士軟片示警：刷入非官方軟體恐致相機「變磚」且喪失保固",
-      "summary": "非官方相機修改韌體在網路論壇上頻繁流傳，涵蓋多款高價位機種。富士軟片對此發出警告，表示刷入非官方軟體可能導致相機無法開機變磚並失去原廠保固。",
-      "url": "https://technews.tw/2026/12/15/fujifilm-warns-ai-modification/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T03:40:03+00:00",
-      "keywords": [
-        "富士軟片",
-        "韌體",
-        "相機"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 免費 AI 助理 Gemini Agent 推出，可代勞信件、購物與通話",
-      "summary": "Google 在 Gemini app 推出全新 Gemini Agent 分頁，提供連續對話並能主動整理信件與行事曆。它還能替使用者登入網站、比價、結帳與打電話，目前已在特定國家免費推出。",
-      "url": "https://www.inside.com.tw/article/43174-google-gemini-agent-tab-proactive-chat-free-us-canada-australia-south-korea",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-15T11:37:00+08:00",
-      "keywords": [
-        "Gemini Agent",
-        "Google",
-        "AI 助理",
-        "App"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13021,7 +13052,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 4,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
@@ -13065,7 +13096,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 26,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
