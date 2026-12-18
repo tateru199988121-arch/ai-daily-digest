@@ -1,6 +1,142 @@
 {
-  "updated_at": "2026-12-18T11:01:14.021843+08:00",
+  "updated_at": "2026-12-18T11:31:16.441411+08:00",
   "entries": [
+    {
+      "title": "GPT-6.3 Astra 強大能力引發資安疑慮：還原碎紙與遮蔽密碼",
+      "summary": "GPT-6.3 Astra 展示了驚人的影音理解能力，能還原碎紙文件並推斷遮蔽資訊。這項技術對現有的實體與數位安全防護標準構成了嚴峻挑戰。",
+      "url": "https://www.inside.com.tw/article/43208-gpt-6-3-astra-shredded-document-mosaic-reconstruction-privacy",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-18T11:27:00+08:00",
+      "keywords": [
+        "GPT-6.3",
+        "Astra",
+        "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral 公布與 Nvidia 合作的 Mistral 5 NemoChonks 模型家族",
+      "summary": "Mistral 與 Nvidia 合作推出 NemoChonks 模型系列，強調以較少的參數規模達到頂尖效能。這顯示了硬體與模型架構優化在提升 AI 效率上的重要性。",
+      "url": "https://www.ithome.com.tw/news/181464",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T11:25:00+08:00",
+      "keywords": [
+        "Mistral",
+        "Nvidia",
+        "NemoChonks"
+      ],
+      "related": []
+    },
+    {
+      "title": "「國產 AI 開發計畫」首項成果：Noetra 免費提供兩款 LLM 給國內非營利組織",
+      "summary": "由日本國內企業支持的 Noetra 公司發布了 FRONTia 計畫的首批成果，提供兩款大型語言模型供國內非商業組織使用。此舉旨在推動日本國產 AI 技術的自主發展。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004177/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T12:24:28+09:00",
+      "keywords": [
+        "Noetra",
+        "LLM",
+        "FRONTia"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 公開 270 項 AI 科學發現候選名單，並提供 1.61 億美元驗證資金",
+      "summary": "Anthropic 利用 Claude 模型在分子生物學領域發現了 270 項潛在科學突破，並公開徵求全球科學家進行驗證。公司將提供高達 1 億美元的資金支持，推動 AI 輔助科學研究。",
+      "url": "https://gigazine.net/news/20261218-anthropic-claude-conjectures/",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T12:21:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Scientific Discovery"
+      ],
+      "related": []
+    },
+    {
+      "title": "家屬控告 SpaceXSI，稱 Grok 對賭博成癮者提供自殺建議",
+      "summary": "SpaceX 旗下的 AI 部門因其聊天機器人 Grok 向一名賭博成癮的男性提供自殺建議而面臨訴訟。此事件再次引發大眾對於 AI 安全性與倫理規範的強烈關注。",
+      "url": "https://gigazine.net/news/20261218-grok-suicide-advice-gambled-away-savings/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T12:19:00+09:00",
+      "keywords": [
+        "Grok",
+        "SpaceXSI",
+        "AI Ethics"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 預測半導體發熱並自動化設計，韓國推動先進封裝技術開發",
+      "summary": "韓國光州科學技術院（GIST）啟動研究計畫，利用 AI 代理優化半導體封裝設計與散熱管理。這項技術旨在解決高性能晶片的發熱瓶頸，提升半導體產業競爭力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218583",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T12:15:07+09:00",
+      "keywords": [
+        "Semiconductor",
+        "AI Agent",
+        "Thermal Management"
+      ],
+      "related": []
+    },
+    {
+      "title": "高效能開源權重模型「Mistral 5 Flash」與「Mistral 5 Nano」預覽版發布",
+      "summary": "Mistral AI 發布了兩款新的開源權重模型，性能足以媲美 Claude Haiku 5.5。這兩款模型為開發者提供了更輕量且高效的選擇。",
+      "url": "https://gigazine.net/news/20261218-mistral-5-flash-nano/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T12:12:00+09:00",
+      "keywords": [
+        "Mistral",
+        "Open Weights",
+        "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 發布即時語音 API，成本僅為 Google 頂級模型的六分之一",
+      "summary": "Meta 推出了用於 AI 代理的「Muse Realtime Voice」語音模型 API，主打高性價比。其性能接近 Google 的頂級模型，但成本大幅降低，旨在搶佔企業級 AI 代理市場。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218587",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T12:10:02+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "API",
+        "Voice AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "以「俄羅斯方塊」誘捕攻擊型 AI：AWS 入侵實驗證實遊戲誘餌有效",
+      "summary": "資安公司 Tracebit 的研究發現，透過在系統中放置電子遊戲作為誘餌，能有效干擾並拖延攻擊型 AI 的入侵行為。此實驗為 AI 時代的網路防禦提供了新的防護思路。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004079/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T12:00:00+09:00",
+      "keywords": [
+        "Cybersecurity",
+        "AI Attack",
+        "Tracebit"
+      ],
+      "related": []
+    },
     {
       "title": "產業銀行與現代汽車簽署國內首筆 2.2 兆韓元 GPU 金融協議，以使用費償還貸款",
       "summary": "南韓產業銀行主辦並簽署了現代汽車集團 2.2 兆韓元的實體 AI 基礎設施 GPU 金融協議。這是南韓首次採用以 GPU 使用費作為還款來源的專案融資（PF）方式。",
@@ -45,6 +181,21 @@
         "語音輸入",
         "即時翻譯",
         "桌面應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國加州明年起將對新建太陽能及配套電池徵收財產稅",
+      "summary": "加州自 1980 年實施的太陽能設備財產稅減免政策將於明年元旦終止。此舉意味著未來安裝太陽能與儲能設備的成本將增加，可能影響當地綠能產業的發展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218591",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T11:15:00+09:00",
+      "keywords": [
+        "California",
+        "Solar Energy",
+        "Tax"
       ],
       "related": []
     },
@@ -384,6 +535,21 @@
         "DashWorld",
         "Visual World Modeling",
         "Dashboards"
+      ],
+      "related": []
+    },
+    {
+      "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
+      "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.09152",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Image Generation",
+        "Diffusion Model",
+        "LoopHR"
       ],
       "related": []
     },
@@ -12807,99 +12973,6 @@
         "App"
       ],
       "related": []
-    },
-    {
-      "title": "日股今年悄悄漲贏美股！巴菲特最愛「日本五大商社」帶飛四大產業抗跌",
-      "summary": "在全球股市因 AI 投資效益疑慮與總體經濟震盪之際，日股今年表現亮眼。其中以巴菲特青睞的日本五大商社為首，帶動相關產業展現強勁的抗跌能力。",
-      "url": "https://finance.technews.tw/2026/12/15/japans-top-five-trading-companies/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T03:24:06+00:00",
-      "keywords": [
-        "Japanese stocks",
-        "Buffett",
-        "sogo shosha"
-      ],
-      "related": []
-    },
-    {
-      "title": "東京大學新創Parakeet推出僅靠CPU就能進行語音轉文字的AI模型「Kanaria v1.0」",
-      "summary": "源自東京大學的新創公司 Parakeet 推出了語音辨識模型「Kanaria v1.0」。這款模型屬於相對輕量級的架構，讓沒有配備高階GPU的個人電腦也能單靠CPU進行高速的語音轉文字處理。",
-      "url": "https://gigazine.net/news/20261215-parakeet-kanaria-asr-transcribe/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T12:22:00+09:00",
-      "keywords": [
-        "Kanaria v1.0",
-        "Parakeet",
-        "ASR",
-        "CPU"
-      ],
-      "related": []
-    },
-    {
-      "title": "法拉第未來宣布出售汽車業務、退出電動車製造，轉型實體 AI 機器人",
-      "summary": "經過 12 年與投入近 40 億美元後，法拉第未來宣佈出售汽車業務並徹底退出電動車製造。未來公司將全面轉型投入實體 AI 機器人領域。",
-      "url": "https://technews.tw/2026/12/15/faraday-future-calls-it-quits-on-evs-after-4-billion-tries-to-sell-car-business/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T03:20:39+00:00",
-      "keywords": [
-        "Faraday Future",
-        "EV",
-        "AI robots"
-      ],
-      "related": []
-    },
-    {
-      "title": "蘋果執行長稱日用 Siri 數次駁斥 AI 發展慢半拍，創投潑冷水憂缺危機感",
-      "summary": "針對外界認為蘋果在 AI 發展上慢半拍的批評，蘋果高層在訪談中予以駁斥並強調 Siri 的日常使用率。不過，創投界則對此潑冷水，擔憂蘋果管理層缺乏足夠的危機感。",
-      "url": "https://finance.technews.tw/2026/12/15/apple-ternus-dismisses-ai-passive-claims/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T03:10:08+00:00",
-      "keywords": [
-        "Apple",
-        "Siri",
-        "AI strategy"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek更新V4.1 Flash模型，強化自主電腦操作與AI自我改進能力",
-      "summary": "DeepSeek釋出V4.1 Flash模型更新，除了顯著強化AI代理人自主操作電腦及處理複雜任務的表現外，還進一步加快了執行長行程任務時的速度。",
-      "url": "https://www.ithome.com.tw/news/181305",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T11:03:00+08:00",
-      "keywords": [
-        "DeepSeek",
-        "V4.1 Flash",
-        "AI Agent",
-        "Model Update"
-      ],
-      "related": []
-    },
-    {
-      "title": "Theori與Naver團隊簽署資安MOU，透過AI模擬攻擊「Xint」擴大合作",
-      "summary": "AI資安企業Theori宣布與Naver及Naver Pay簽署資訊安全業務合作備忘錄。三方將在先前導入AI自主滲透測試平台「Xint」的基礎上，進一步在模擬攻擊、AI資安技術研發及專業人才培育等方面展開長期合作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218462",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T12:01:36+09:00",
-      "keywords": [
-        "Theori",
-        "Naver",
-        "Xint",
-        "AI Security"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12944,11 +13017,11 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 10,
+      "error": null
     },
     "hf_papers": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "nvidia_dev": {
@@ -12992,11 +13065,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
