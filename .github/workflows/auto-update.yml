@@ -129,22 +129,48 @@ jobs:
           echo "::error title=每日節目檢查::這是測試通知，節目沒有問題"
           exit 1
 
-      - name: Checkout main branch
+      - name: Get Taipei date
+        id: taipei-date
         if: ${{ inputs.test_alert != 'true' }}
+        run: echo "date=$(TZ=Asia/Taipei date +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Look up today's daily check
+        id: daily-check-cache
+        if: ${{ inputs.test_alert != 'true' }}
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/daily-check.marker
+          key: daily-check-${{ steps.taipei-date.outputs.date }}
+          lookup-only: true
+
+      - name: Checkout main branch
+        if: ${{ inputs.test_alert != 'true' && steps.daily-check-cache.outputs.cache-hit != 'true' }}
         uses: actions/checkout@v4
         with:
           ref: main
 
       - name: Set up Python 3.12
-        if: ${{ inputs.test_alert != 'true' }}
+        if: ${{ inputs.test_alert != 'true' && steps.daily-check-cache.outputs.cache-hit != 'true' }}
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
       - name: Run daily health check
-        if: ${{ inputs.test_alert != 'true' }}
+        id: health-check
+        if: ${{ inputs.test_alert != 'true' && steps.daily-check-cache.outputs.cache-hit != 'true' }}
         env:
           UPDATE_RESULT: ${{ needs.update-and-publish.result }}
           CODE_STATUS: ${{ needs.update-and-publish.outputs.code }}
           GOOD_COMMIT: ${{ needs.update-and-publish.outputs.good_commit }}
         run: python -m cli.health_check --wait-seconds 90
+
+      - name: Mark today's daily check
+        if: ${{ always() && steps.health-check.outputs.checked == 'true' }}
+        run: touch "$RUNNER_TEMP/daily-check.marker"
+
+      - name: Save today's daily check
+        if: ${{ always() && steps.health-check.outputs.checked == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/daily-check.marker
+          key: daily-check-${{ steps.taipei-date.outputs.date }}

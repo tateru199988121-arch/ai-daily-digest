@@ -18,6 +18,7 @@ from core.health import (
     check_daily_json,
     check_html_scores,
     check_podcast_episode,
+    check_script_language,
     check_update_job,
     format_report,
     parse_latest_episode,
@@ -123,6 +124,11 @@ def run_health_check(
     if wait_seconds > 0:
         sleep_fn(wait_seconds)
 
+    github_output = os.environ.get("GITHUB_OUTPUT")
+    if github_output:
+        with open(github_output, "a", encoding="utf-8") as fh:
+            fh.write("checked=true\n")
+
     today_date = tw_now.date()
     today_str = today_date.isoformat()
     root_url = base_url.rstrip("/")
@@ -133,8 +139,20 @@ def run_health_check(
     # 1. 更新 job 狀態與回退檢查
     issues.extend(check_update_job(update_result, code_status, good_commit))
 
-    # 2. 四種語言 Podcast feed 與音檔檢查
+    # 2. Podcast 腳本、feed 與音檔檢查
     for spec in PODCAST_FEEDS:
+        if spec.lang != "zh-TW":
+            script_path = output_dir / "podcast" / f"{today_str}{spec.audio_suffix}.json"
+            try:
+                metadata = json.loads(script_path.read_text(encoding="utf-8"))
+            except (OSError, ValueError):
+                metadata = None
+            script = metadata.get("script") if isinstance(metadata, dict) else None
+            if isinstance(script, str):
+                script_issue = check_script_language(spec.lang, script)
+                if script_issue:
+                    issues.append(script_issue)
+
         feed_url = f"{root_url}/{spec.feed_path}"
         status, _, body, error = fetch_with_retry(
             feed_url, method="GET", fetcher=fetcher, sleep_fn=sleep_fn

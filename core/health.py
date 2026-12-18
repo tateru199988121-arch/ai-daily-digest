@@ -1,4 +1,4 @@
-"""每日節目與日報健康檢查純邏輯模組（僅使用標準庫，無外部 I/O）。"""
+"""每日節目與日報健康檢查純邏輯模組（無外部 I/O）。"""
 
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
@@ -7,6 +7,8 @@ import re
 from typing import Any
 from urllib.parse import urlparse
 import xml.etree.ElementTree as ET
+
+from . import lang_check
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
 MIN_DURATION_SEC = 300
@@ -49,10 +51,6 @@ class HeadResult:
     error: str | None = None
 
 
-_HAN_RE = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff]")
-# 只算 U+3041–U+3096（平假名）與 U+30A1–U+30FA（片假名），中點「・」和長音「ー」不算
-_KANA_RE = re.compile(r"[\u3041-\u3096\u30a1-\u30fa]")
-_HANGUL_RE = re.compile(r"[\u1100-\u11ff\u3130-\u318f\uac00-\ud7a3]")
 _SCRIPT_STYLE_RE = re.compile(
     r"<(script|style)\b[^>]*>.*?</\1>", re.IGNORECASE | re.DOTALL
 )
@@ -136,37 +134,29 @@ def parse_latest_episode(feed_xml: str) -> EpisodeInfo | None:
     )
 
 
-def has_han(text: str) -> bool:
-    return bool(_HAN_RE.search(text))
-
-
-def has_kana(text: str) -> bool:
-    return bool(_KANA_RE.search(text))
-
-
-def has_hangul(text: str) -> bool:
-    return bool(_HANGUL_RE.search(text))
-
-
 def check_title_language(lang: str, title: str) -> str | None:
     """檢查標題在「｜」以前的部分是否符合目標語言字元規範。"""
-    spec = PODCAST_SPECS_BY_LANG.get(lang)
-    label = spec.label if spec else lang
     prefix = title.split("｜", 1)[0]
+    if lang_check.title_prefix_ok(lang, prefix):
+        return None
 
-    if lang == "zh-TW":
-        if not has_han(prefix):
-            return f"{label} Podcast 標題缺少漢字（{title}）"
-    elif lang == "ja":
-        if not has_kana(prefix):
-            return f"{label} Podcast 標題缺少日文假名（{title}）"
-    elif lang == "ko":
-        if not has_hangul(prefix):
-            return f"{label} Podcast 標題缺少韓文字母（{title}）"
-    elif lang == "en":
-        if has_han(prefix) or has_kana(prefix) or has_hangul(prefix):
-            return f"{label} Podcast 標題含有非英文（漢字／假名／韓文）字元（{title}）"
-    return None
+    label = PODCAST_SPECS_BY_LANG[lang].label
+    reason = {
+        "zh-TW": "標題缺少漢字",
+        "ja": "標題缺少日文假名",
+        "ko": "標題缺少韓文字母",
+        "en": "標題含有非英文（漢字／假名／韓文）字元",
+    }[lang]
+    return f"{label} Podcast {reason}（{title}）"
+
+
+def check_script_language(lang: str, script: str) -> str | None:
+    """回報腳本混入的非目標語言句子。"""
+    found = lang_check.foreign_sentences(script, lang)
+    if not found:
+        return None
+    label = PODCAST_SPECS_BY_LANG[lang].label
+    return f"{label} Podcast 腳本混入非{label}句子 {len(found)} 句（例：{found[0][:30]}…）"
 
 
 def check_podcast_episode(
@@ -241,7 +231,8 @@ def check_daily_json(data: dict[str, Any] | None, today_str: str) -> list[str]:
         zh_count = sum(
             1
             for entry in entries
-            if isinstance(entry, dict) and has_han(str(entry.get("title") or ""))
+            if isinstance(entry, dict)
+            and lang_check.title_prefix_ok("zh-TW", str(entry.get("title") or ""))
         )
         if zh_count * 10 < total * 9:
             pct = int(zh_count * 100 / total)

@@ -17,11 +17,14 @@ import subprocess
 import tempfile
 import time
 from typing import Any
+import unicodedata
 import wave
 from zoneinfo import ZoneInfo
 
 import httpx
 
+from core.lang_check import foreign_sentences, strip_foreign_sentences, title_prefix_ok
+from core.lang_check import phrase_fits_lang as _phrase_fits_lang
 from core.score import importance
 from llm.gemini import FALLBACK_GEMINI_MODELS
 
@@ -444,35 +447,30 @@ def _is_follow_up(title: str, prev: dict[str, Any] | None) -> bool:
     return False
 
 
-def _phrase_fits_lang(phrase: str, lang: str) -> bool:
-    """備援標題片語的語言檢查：避免中文原文標題漏進英/日/韓標題。
-    
-    picked 的來源標題多為中文新聞標題；AI 標題缺失或被跨日避重擋下時，
-    備援組標題必須先過語言檢查，不合格的片語直接丟棄，改用關鍵字或預設模板。
-    """
-    if lang == "zh-TW":
-        return True
-    text = (phrase or "").strip()
-    if not text:
-        return False
-    cjk = sum(1 for ch in text if "\u4e00" <= ch <= "\u9fff")
-    kana = sum(1 for ch in text if "\u3040" <= ch <= "\u30ff")
-    hangul = sum(1 for ch in text if "\uac00" <= ch <= "\ud7a3")
-    latin = sum(1 for ch in text if ch.isascii() and ch.isalpha())
-    if lang == "en":
-        # 英文標題不得含中文/日文/韓文字元，且必須有英文字母
-        return latin > 0 and cjk == 0 and kana == 0 and hangul == 0
-    if lang == "ko":
-        # 韓文標題：含韓文字元，或純拉丁實體名（如 GPT-6.3 Astra）；含漢字又無韓文視為中文漏入
-        if hangul > 0:
-            return True
-        return latin > 0 and cjk == 0 and kana == 0
-    if lang == "ja":
-        # 日文標題：含假名，或純拉丁實體名；只有漢字沒有假名視為中文漏入
-        if kana > 0:
-            return True
-        return latin > 0 and cjk == 0 and hangul == 0
-    return True
+def _shorten_title_prefix(text: str, limit: int = 60) -> str:
+    if len(text) <= limit:
+        return text
+    head = text[:limit]
+    cut = max((i for i in range(20, len(head)) if head[i] in "，、；：,;:・"), default=-1)
+    if cut < 0:
+        cut = max((i for i in range(20, len(head)) if head[i].isspace()), default=limit)
+    head = head[:cut]
+    start, end = 0, len(head)
+    while start < end and (head[start].isspace() or unicodedata.category(head[start]).startswith("P")):
+        start += 1
+    while start < end and (head[end - 1].isspace() or unicodedata.category(head[end - 1]).startswith("P")):
+        end -= 1
+    return head[start:end]
+
+
+def _episode_title_prefix(text: str, lang: str) -> str:
+    prefix = _shorten_title_prefix(text.split("｜", 1)[0].strip())
+    if not prefix or title_prefix_ok(lang, prefix):
+        return prefix
+    suffix = {"ja": "の最新動向", "ko": " 최신 동향"}.get(lang)
+    if suffix and title_prefix_ok("en", prefix):
+        return _shorten_title_prefix(prefix, limit=60 - len(suffix)) + suffix
+    return ""
 
 
 def build_seo_episode_title(
@@ -492,13 +490,17 @@ def build_seo_episode_title(
     # 語言檢查：AI 標題若不是目標語言（例如英文集數拿到中文標題），視同缺失走備援
     if cleaned_ai and not _phrase_fits_lang(cleaned_ai, lang):
         cleaned_ai = ""
-        # 跨日避重：AI 標題若與昨日頭條主題高度重疊，改用今日重點組標題
+    # 跨日避重：AI 標題若與昨日頭條主題高度重疊，改用今日重點組標題
     if cleaned_ai and prev_topics and _is_follow_up(cleaned_ai, prev_topics):
         cleaned_ai = ""
     if cleaned_ai and len(cleaned_ai) >= 8:
-        if short_date not in cleaned_ai and issue_date not in cleaned_ai:
-            return f"{cleaned_ai[:60]}｜{brand} {short_date}"
-        return cleaned_ai[:78]
+        hook = _episode_title_prefix(cleaned_ai, lang)
+        if hook:
+            _, separator, ending = cleaned_ai.partition("｜")
+            dated_title = f"{hook}{separator}{ending}"
+            if short_date in dated_title or issue_date in dated_title:
+                return dated_title
+            return f"{hook}｜{brand} {short_date}"
 
     sep = "、" if lang == "zh-TW" else ("・" if lang in ("ja", "ko") else ", ")
     phrases: list[str] = []
@@ -520,9 +522,9 @@ def build_seo_episode_title(
                 seen_lower.add(k.lower())
             if len(phrases) >= 3:
                 break
-    if not phrases:
+    hook = _episode_title_prefix(sep.join(phrases[:3]), lang)
+    if not hook:
         return cfg["title_tpl"].format(date=issue_date)
-    hook = sep.join(phrases[:3])
     return f"{hook}｜{brand} {short_date}"
 
 
@@ -625,7 +627,7 @@ def build_template_script(issue: dict[str, Any], lang: str = "zh-TW") -> str:
                 lines.append(f"{spk_b}：Another major headline today: {t}. {s}")
                 lines.append(f"{spk_a}：Definitely one to watch closely as the ecosystem moves fast.")
         lines.append(f"{spk_a}：All original links are on our website. Have a great commute, and see you tomorrow!")
-        return "\n".join(lines)
+        return strip_foreign_sentences("\n".join(lines), lang)
 
     if lang == "ja":
         lines = [
@@ -638,7 +640,7 @@ def build_template_script(issue: dict[str, Any], lang: str = "zh-TW") -> str:
             spk = spk_a if idx % 2 == 0 else spk_b
             lines.append(f"{spk}：続いての注目ニュースです。{t}。{s}")
         lines.append(f"{spk_a}：詳しい原文リンクはサイトにまとめてあります。今日も良い一日を！")
-        return "\n".join(lines)
+        return strip_foreign_sentences("\n".join(lines), lang)
 
     if lang == "ko":
         lines = [
@@ -651,7 +653,7 @@ def build_template_script(issue: dict[str, Any], lang: str = "zh-TW") -> str:
             spk = spk_a if idx % 2 == 0 else spk_b
             lines.append(f"{spk}：다음 주요 소식입니다. {t}. {s}")
         lines.append(f"{spk_a}：모든 원문 링크는 웹사이트에서 확인하실 수 있습니다. 좋은 하루 보내세요!")
-        return "\n".join(lines)
+        return strip_foreign_sentences("\n".join(lines), lang)
 
     lines = [
         f"{spk_a}：哈囉大家早安，歡迎收聽由 AI 語音為您播報的 {issue_date} AI 每日日報通勤早報，我是小晴。",
@@ -777,6 +779,10 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
         if prev_openings:
             joined = "; ".join(f'"{o}"' for o in prev_openings[:3])
             seo_rule += f" Recent episodes opened with: {joined}. Today's opening must not reuse their wording, phrasing, or structure."
+        seo_rule += (
+            " The input highlights are in Chinese; the hook fact and every line must be written "
+            "in the target language. Never copy Chinese sentences."
+        )
     if lang == "zh-TW":
         template = (
             Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
@@ -1081,18 +1087,39 @@ def generate_script(
     issue: dict[str, Any], backend: str = "gemini", lang: str = "zh-TW"
 ) -> tuple[str, str]:
     """依指定語言與後端產出雙人對談播報腳本；失敗時自動降級至保底口語模板。"""
-    if backend == "template":
+    generate = {"gemini": _script_via_gemini, "agy": _script_via_agy}.get(backend)
+    if generate is None:
         return build_template_script(issue, lang=lang), "template"
     prompt = _prompt_payload(issue, lang=lang)
     try:
-        if backend == "gemini":
-            script = _script_via_gemini(prompt, lang=lang)
-            script = _expand_script_if_short(script, issue, backend="gemini", lang=lang)
-            return script, "gemini"
-        if backend == "agy":
-            script = _script_via_agy(prompt, lang=lang)
-            script = _expand_script_if_short(script, issue, backend="agy", lang=lang)
-            return script, "agy"
+        script = generate(prompt, lang=lang)
+        script = _expand_script_if_short(script, issue, backend=backend, lang=lang)
+        if lang not in {"ja", "ko", "en"}:
+            return script, backend
+        found = foreign_sentences(script, lang)
+        if not found:
+            return script, backend
+
+        print(f"警告：{backend} ({lang}) Podcast 腳本混入非目標語言 {len(found)} 句，重新生成")
+        prompt += (
+            f"\n\nSTRICT LANGUAGE RULE: The previous draft contained Chinese text such as «{found[0][:40]}». "
+            "The input highlights are written in Chinese: translate every fact into the target language. "
+            "Never copy Chinese text. Every line must be in the target language."
+        )
+        script = generate(prompt, lang=lang)
+        script = _expand_script_if_short(script, issue, backend=backend, lang=lang)
+        found = foreign_sentences(script, lang)
+        if not found:
+            return script, backend
+
+        stripped = strip_foreign_sentences(script, lang)
+        if (
+            _has_valid_dialogue_format(stripped, lang=lang)
+            and _script_char_count(stripped) * 100 >= _script_char_count(script) * 85
+        ):
+            print(f"警告：{backend} ({lang}) Podcast 腳本重新生成後仍混入非目標語言，已刪除 {len(found)} 句")
+            return stripped, backend
+        print(f"警告：{backend} ({lang}) Podcast 腳本刪句後格式或字數不足，改用保底口語模板")
     except Exception as exc:
         print(f"警告：{backend} ({lang}) Podcast 腳本生成失敗，改用保底口語模板（{type(exc).__name__}: {exc}）")
     return build_template_script(issue, lang=lang), "template"
