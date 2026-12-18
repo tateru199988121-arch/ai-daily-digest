@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-18T15:31:53.512830+08:00",
+  "updated_at": "2026-12-18T16:00:55.776613+08:00",
   "entries": [
+    {
+      "title": "Claude挖掘出433年前莎士比亞訴訟記錄，刷新現有歷史記載",
+      "summary": "歷史學家利用Anthropic的Claude Claude Fable 5.2在1593年的英國法律文件中找到了未曾曝光的威廉·莎士比亞訴訟記錄。這項發現重塑了莎士比亞早期活動的歷史認識，展現AI在歷史研究中的應用價值。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T16:56:50+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Shakespeare"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral晉升全球開源模型第3名，與DeepSeek僅差1分",
+      "summary": "Mistral AI在中國以外地區開發的開源權重AI模型中獲得最高智慧指數，並推出支援100萬token上下文的「Mistral 5 Flash」與「Mistral 5 Nano」預覽版。其優秀表現使其雙雙擠入全球前五大模型之列。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T16:47:10+09:00",
+      "keywords": [
+        "Mistral AI",
+        "Mistral 5 Flash",
+        "Mistral 5 Nano"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google AI成功預測18個伊波ラ爆發地區中的15個，將數週分析縮短至數分鐘",
+      "summary": "Google利用「Google Earth AI」技術進行「Outbreak Resilience」計畫，在剛果民主共和國成功將18個新發病高風險區中的15個事前分類。這將世界衛生組織（WHO）原本需要數週的分析時間縮短至數分鐘。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T16:38:31+09:00",
+      "keywords": [
+        "Google Earth AI",
+        "Outbreak Resilience",
+        "Ebola"
+      ],
+      "related": []
+    },
+    {
+      "title": "「GPT-6.3 Astra」現已登陸Microsoft Copilot並採計量付費",
+      "summary": "微軟宣佈在Word、Excel、PowerPoint的Copilot、Copilot Cowork及Copilot Studio中，現在可以選擇使用「GPT-6.3 Astra」模型。此功能將透過計量付費方式提供給用戶。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T16:33:20+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "Microsoft Copilot",
+        "Copilot Studio"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：Liquid Glass Design – 設計案例與實現資料庫",
+      "summary": "為設計師與開發者收集了213個Liquid Glass設計案例及實現方法的資料庫。多數案例附帶AI圖像生成提示詞，並整理了CSS、SVG與WebGL的實作方式。",
+      "url": "https://news.hada.io/topic?id=39217&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T16:31:50+09:00",
+      "keywords": [
+        "Liquid Glass Design",
+        "UI/UX",
+        "CSS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Thinking Machines公開「Inkling Interaction」AI，支援對話同時處理多項任務",
+      "summary": "由Mira Murati領導的Thinking Machines公開了「Inkling Interaction」模型，能與用戶即時對話並同時執行網路搜尋或工具呼叫等多項任務。該模型還能自主判斷何時插話或等待。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T16:31:32+09:00",
+      "keywords": [
+        "Thinking Machines",
+        "Inkling Interaction",
+        "Mira Murati"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 首款 AI 揚聲器發布延期至明年 3-4 月，並將推進企業功能",
       "summary": "OpenAI 的首款 AI 硬體設備發布時間由原定的明年 2 月延遲至 3 到 4 月，延期原因可能與供應鏈有關。此外，該團隊決定為原本針對個人設計的產品加入企業客戶功能。",
@@ -13,6 +103,21 @@
         "OpenAI",
         "AI Speaker",
         "Hardware"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：Luvis – 為AI代理提供公開地址的服務",
+      "summary": "Luvis讓用戶能為自己的AI代理創建公開首頁與連結，方便其他使用者或代理直接聯繫。訪客無需註冊即可向AI經理詢問或洽詢專案。",
+      "url": "https://news.hada.io/topic?id=39214&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T16:09:09+09:00",
+      "keywords": [
+        "AI agent",
+        "Luvis",
+        "API"
       ],
       "related": []
     },
@@ -255,6 +360,21 @@
         "AI engineer",
         "salary",
         "global reward report"
+      ],
+      "related": []
+    },
+    {
+      "title": "開源且約30MB的Go語言替代OpenAI Skydive工具",
+      "summary": "推出了一款體積僅約30MB、使用Go語言開發的開源替代方案，用以取代OpenAI Skydive。這提供了輕量級且高效的網路拓撲與分析工具。",
+      "url": "https://github.com/web-casa/divemakeup",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-18T05:30:04+00:00",
+      "keywords": [
+        "Go",
+        "Open-source",
+        "Skydive"
       ],
       "related": []
     },
@@ -1298,6 +1418,36 @@
       "related": []
     },
     {
+      "title": "SceneCompiler：透過視訊進行Token效率空間推理",
+      "summary": "解答單眼視訊的空間問題需要從部分2D視圖序列中推斷3D關係。模型必須跨時間與視點識別相關觀察並在共同參考系中關聯它們，以提升空間推理效率。",
+      "url": "https://huggingface.co/papers/2612.26210",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "SceneCompiler",
+        "spatial reasoning",
+        "video"
+      ],
+      "related": []
+    },
+    {
+      "title": "潛在空間中推理邏輯的幾何分解",
+      "summary": "潛在思維鏈（CoT）推理方法訓練LLM使用連續潛在狀態進行推理，將語言CoTtoken縮減至小額固定預算。然而許多方法主要依賴結果獎勵目標來監督潛在過程。",
+      "url": "https://huggingface.co/papers/2612.28819",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "latent CoT",
+        "reasoning logic",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -1443,6 +1593,21 @@
         "WoodCrafter",
         "Multimodal LLMs",
         "Physical Reasoning"
+      ],
+      "related": []
+    },
+    {
+      "title": "受到壓制而非移除：觸發詞的乾淨提及提高了中毒閾值但保留了後門",
+      "summary": "大約250篇帶有後門的文件會影響語言模型，且觸發詞從不乾淨文本中出現。研究透過調整反證文本來觀察模型預訓練從70M到1B參數的影響。",
+      "url": "https://huggingface.co/papers/2612.29300",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "backdoor",
+        "language models",
+        "pretraining"
       ],
       "related": []
     },
@@ -12668,226 +12833,6 @@
         "華為 GPU"
       ],
       "related": []
-    },
-    {
-      "title": "NEC 將推出「全員 AI 部門」對外銷售，超過 200 名 AI 員工如何改變業務？",
-      "summary": "日本 NEC 宣布其內部「全員 AI 部門」運作的 AI 員工已超過 200 名，並開發了監督 AI 員工工作表現的機制。NEC 計畫將這些在社內累積的技術與經驗打包，向外部市場進行銷售。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T17:00:00+09:00",
-      "keywords": [
-        "NEC",
-        "AI 員工",
-        "企業自動化",
-        "外販"
-      ],
-      "related": []
-    },
-    {
-      "title": "Kakao分享小商戶AI成長戰略等簡訊",
-      "summary": "Kakao於首爾舉辦「Kakao Business Fair 2026」，吸引約4000名小商戶與小型品牌參與。會中介紹了「AI Business Manager」與「Kanana 상담매니저」等服務，展現如何利用AI推動業務成長。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218458",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T17:00:00+09:00",
-      "keywords": [
-        "Kakao",
-        "AI Business Manager",
-        "小商戶"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meesho 如何利用 AI 自動審查低風險 Pull Requests",
-      "summary": "Meesho 透過 GPT-6.1 Sol 與 Codex SDK 打造程式碼審查系統。該系統能自動檢查已知錯誤，並將高風險變更交由人工複查。",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:openai",
-      "published_at": "2026-12-15T08:00:00+00:00",
-      "keywords": [
-        "Meesho",
-        "Codex SDK",
-        "GPT-6.1 Sol"
-      ],
-      "related": []
-    },
-    {
-      "title": "今年全球半導體設備營收上看 244 兆韓元，刷新歷史最高紀錄",
-      "summary": "根據國際半導體產業協會（SEMI）預測，今年全球半導體製造設備營收將年增 35.1% 達到約 1820 億美元（約 244 兆韓元）。由於 AI 運算需求的增長，帶動了晶圓加工、測試與封裝等整體製程設備投資擴大，預計未來幾年將連續創下新高。",
-      "url": "https://zdnet.co.kr/view/?no=20261215163052",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T16:59:10+09:00",
-      "keywords": [
-        "SEMI",
-        "半導體設備",
-        "AI 運算",
-        "營收預測"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 企業版 Claude 導入「模型路由器」，自動依工作任務選擇最佳模型",
-      "summary": "Anthropic 在企業版 Claude 中推出了「模型路由器」（Model Router）測試功能，能根據對話與任務難度自動選擇最合適的 AI 模型與推理水準。這項功能有助於企業在控制成本的同時，讓員工在適當的業務上使用高效能模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T16:57:46+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Model Router",
-        "Enterprise"
-      ],
-      "related": []
-    },
-    {
-      "title": "Com2usN 於防衛產業展推出 AI 心靈照護品牌「Mua」以管理軍人壓力",
-      "summary": "Com2usN 參與韓國國際地軍방위산업전展出其 AI 心靈照護品牌「Mua」，並積極評估與智慧眼鏡等輕量化裝置的整合。此舉旨在順應穿戴裝置輕量化趨勢，並將服務擴展至國防等國內外市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261215165717",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T16:57:17+09:00",
-      "keywords": [
-        "Com2usN",
-        "Mua",
-        "AI 心靈照護",
-        "國防應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "Perplexity 以 47 兆韓元估值完成新一輪融資，輝達參與投資",
-      "summary": "Perplexity 成功完成新一輪融資，其企業估值較前次暴增 75% 達到 350 億美元（約 47 兆韓元），輝達也參與了這筆重大投資。隨著企業用 AI 代理業務的成長，其企業客戶營收已佔總營收的一半。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218484",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T16:53:46+09:00",
-      "keywords": [
-        "Perplexity",
-        "Nvidia",
-        "AI agent",
-        "funding"
-      ],
-      "related": []
-    },
-    {
-      "title": "Wihome 建議將「大家的 AI」正名為純韓語「韓슬 (Hansl)」",
-      "summary": "韓國企業 Wihome 提出將大眾使用的 AI 命名為純韓語「韓슬 (Hansl)」並將人工智慧通稱為「슬기샘 (Seulgisaem)」的倡議。他們計劃收集國民意見與支持後，正式向政府提出命名建議。",
-      "url": "https://zdnet.co.kr/view/?no=20261215164403",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T16:44:03+09:00",
-      "keywords": [
-        "Wihome",
-        "韓슬",
-        "AI 命名",
-        "韓國"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國對 Meta 發布臨時命令：禁止封鎖 WhatsApp 內的競爭對手 AI 代理",
-      "summary": "英國競爭市場管理局（CMA）對 Meta 發布臨時命令，要求其在調查期間不得封鎖其他競爭對手的 AI 代理使用 WhatsApp。此舉旨在防止 Meta 利用通訊軟體市場的支配地位，為自身的 AI 代理「Muse」營造不公平的競爭環境。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218474",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T16:40:44+09:00",
-      "keywords": [
-        "Meta",
-        "WhatsApp",
-        "CMA",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 攜手中國廣告代理商，複製 Meta 與 Google 獲利模式衝刺 IPO 前營收",
-      "summary": "據外媒報導，OpenAI 開始與中國廣告代理商合作以衝刺首次公開發行前的營收。這項策略旨在複製 Meta 與 Google 的主流獲利模式。",
-      "url": "https://finance.technews.tw/2026/12/15/openai-partners-chinese-advertisers/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T07:40:11+00:00",
-      "keywords": [
-        "OpenAI",
-        "IPO",
-        "廣告"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星電子運用 AI 通信網實證機器人應用：仁川執行安全檢測、靈岩進行精密焊接",
-      "summary": "三星電子攜手韓國電信商，在工業現場利用 AI 5G 獨立組網（SA）通信技術實證物理 AI 服務。其中包含在仁川石化廠透過巡邏機器人即時分析影像來偵測火災與異常，以及在靈岩造船廠測試四足步行機器人進行精密焊接。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218446",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T16:38:02+09:00",
-      "keywords": [
-        "Samsung",
-        "AI-RAN",
-        "robotics",
-        "5G SA"
-      ],
-      "related": []
-    },
-    {
-      "title": "降低病患風險警報漏報率：全南大學等團隊驗證 AI 早期預警系統效能",
-      "summary": "國際聯合研究團隊開發了一款可預測患者病情惡化的 AI 系統，並成功驗證其早期預警效能。結果顯示，導入 AI 系統後，主要風險警報的漏報率從原本的 26% 至 29% 顯著降低至 9% 至 15%。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218448",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T16:36:32+09:00",
-      "keywords": [
-        "AI healthcare",
-        "early warning",
-        "patient safety",
-        "medical AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 加速資安攻防，Fortinet 點台製造業三大風險",
-      "summary": "資安業者 Fortinet 發布報告指出，AI 加速了數位轉型也降低了攻擊門檻。報告特別點出製造業面臨的三大資安風險，呼籲企業加強防範。",
-      "url": "https://infosecu.technews.tw/2026/12/15/fortinet-ai-security/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T07:34:09+00:00",
-      "keywords": [
-        "Fortinet",
-        "資安",
-        "製造業"
-      ],
-      "related": []
-    },
-    {
-      "title": "引領公教體系擁抱 AI 浪潮！宏庭科技取得 Google Cloud 公部門與教育專業認證",
-      "summary": "宏庭科技宣佈取得 Google Cloud 的公部門與教育機構專業認證，證明其在協助政府機關與大專院校推動數位轉型上具備深厚實力。此認證突顯了其在雲端與 AI 應用中兼顧資安合規與服務品質的專業表現。",
-      "url": "https://www.inside.com.tw/article/43181-Microfusion%20Technology",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-15T15:32:00+08:00",
-      "keywords": [
-        "Microfusion",
-        "Google Cloud",
-        "public sector",
-        "digital transformation"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12932,11 +12877,11 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 31,
+      "count": 34,
       "error": null
     },
     "nvidia_dev": {
@@ -13008,7 +12953,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "github_ai": {
