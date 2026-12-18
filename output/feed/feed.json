@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T23:58:15.740876+08:00",
+  "updated_at": "2026-12-19T00:01:34.627019+08:00",
   "entries": [
+    {
+      "title": "OpenAI 為 ChatGPT 增加即時視訊聊天功能",
+      "summary": "OpenAI 在 ChatGPT 中推出了全新的即時視訊聊天功能，此功能由名為 GPT-Live-1.2 的新模型驅動。這項更新讓使用者能夠透過視訊與 AI 進行更自然、即時的互動。",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-Live-1.2",
+        "視訊聊天"
+      ],
+      "related": []
+    },
     {
       "title": "謊言、彌天大謊，以及 AI benchmark",
       "summary": "公開的 AI benchmark 雖有助於初步評估模型，但在選擇實際產品模型時卻有明顯限制。透過檢視 5 個 benchmark 的エージェント執行記錄，研究發現了評分機制不清或覆蓋任務等重大缺陷。這提醒開發者在挑選模型時不能僅依賴表面跑分。",
@@ -13184,22 +13200,6 @@
         "金融科技"
       ],
       "related": []
-    },
-    {
-      "title": "NVIDIA Nemotron 3.5 Decision 為 AI 代理帶來快速且準確的決策能力",
-      "summary": "Nvidia 發布 Nemotron 3.5 Decision 模型，旨在為 AI 代理提供更為快速且準確的決策機制。這有助於提升自動化多代理系統在複雜環境下的執行效率。",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-15T16:00:00+00:00",
-      "keywords": [
-        "Nvidia",
-        "Nemotron",
-        "AI agents",
-        "決策模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13232,7 +13232,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "theverge_ai": {
@@ -13252,7 +13252,7 @@
       "error": null
     },
     "nvidia_dev": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "ms_research": {
