@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:01:22.671013+08:00",
+  "updated_at": "2026-12-18T21:31:36.215358+08:00",
   "entries": [
     {
       "title": "Anthropic 邀請科學家驗證 Claude 在生物學領域的數萬項發現",
@@ -2081,6 +2081,21 @@
       "related": []
     },
     {
+      "title": "最佳 Qwen4 訓練適配器：用於各推理層級高效率 Agentic 編碼的單一 LoRA 適配器",
+      "summary": "本報導介紹了針對 Qwen4 的全新 LoRA 適配器，能在各種推理層級下實現高效率的 Agentic 編碼。這項技術對於提升代碼生成與智能體推理能力有重要幫助。",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Qwen4",
+        "LoRA",
+        "agentic coding"
+      ],
+      "related": []
+    },
+    {
       "title": "Markdown 檔案成為 AI 時代的負債？Google 提出「知識標準化」的一手棋",
       "summary": "Google Cloud 公布了名為「Open Knowledge Format」的開源格式，旨在將 AI agent 使用的知識以 Markdown 進行標準化。這能讓不同的 agent 跨廠商直接共用知識，提升互通性。",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
@@ -2531,6 +2546,21 @@
         "Diffusion",
         "Language Models",
         "Discrete Diffusion"
+      ],
+      "related": []
+    },
+    {
+      "title": "ARC-AGI-3D：在模擬 3D 環境中透過抽象目標進行任務執行的基準測試",
+      "summary": "本文推出了 ARC-AGI-3D 基準測試，旨在評估智能體在 3D 環境中透過視覺互動執行抽象目標任務的能力。該測試涵蓋多個場景與領域，有助於推動具身智能與通用人工智慧的研究。",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "ARC-AGI-3D",
+        "benchmark",
+        "3D environment"
       ],
       "related": []
     },
@@ -13337,7 +13367,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "mistral": {
@@ -13349,7 +13379,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -13361,7 +13391,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 46,
+      "count": 47,
       "error": null
     },
     "nvidia_dev": {
