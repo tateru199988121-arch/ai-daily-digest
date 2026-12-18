@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-18T10:45:16.829817+08:00",
+  "updated_at": "2026-12-18T11:01:14.021843+08:00",
   "entries": [
+    {
+      "title": "產業銀行與現代汽車簽署國內首筆 2.2 兆韓元 GPU 金融協議，以使用費償還貸款",
+      "summary": "南韓產業銀行主辦並簽署了現代汽車集團 2.2 兆韓元的實體 AI 基礎設施 GPU 金融協議。這是南韓首次採用以 GPU 使用費作為還款來源的專案融資（PF）方式。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218586",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T11:56:52+09:00",
+      "keywords": [
+        "GPU",
+        "現代汽車",
+        "產業銀行",
+        "AI Infrastructure"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google搜尋顯示第4頁及之後的內容需先登入",
+      "summary": "使用者在未登入狀態下，將無法瀏覽 Google 搜尋結果的第 4 頁及之後內容。這項變更被認為是用來防範 AI 進行大量網頁爬蟲的對策。",
+      "url": "https://gigazine.net/news/20261218-google-search-need-log-in/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T11:50:00+09:00",
+      "keywords": [
+        "Google",
+        "Search",
+        "Scraping"
+      ],
+      "related": []
+    },
     {
       "title": "Claude推出「クイックライト」功能，讓所有App的文字輸入支援語音輸入並可即時翻譯",
       "summary": "Claude的桌面應用程式新增了「クイックライト」功能，讓使用者能在其他應用程式中直接使用Claude進行語音輸入。同時，官方也為智慧型手機版本新增了即時語音翻譯功能。",
@@ -338,6 +369,21 @@
         "World Action Models",
         "robotic manipulation",
         "vision-language"
+      ],
+      "related": []
+    },
+    {
+      "title": "DashWorld：儀表板視覺世界建模的基準測試",
+      "summary": "為了在醫療與商業等領域有效協作，AI模型必須能預測互動帶來的視覺後果。這項研究提出了 DashWorld 基準測試，專門評估 AI 在儀表板上的視覺世界建模能力。",
+      "url": "https://huggingface.co/papers/2612.17885",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "DashWorld",
+        "Visual World Modeling",
+        "Dashboards"
       ],
       "related": []
     },
@@ -12854,194 +12900,6 @@
         "AI Security"
       ],
       "related": []
-    },
-    {
-      "title": "NASA與能源部等約80個美國政府機構暴露於大規模AI駭客攻擊中",
-      "summary": "資安業者分析資料顯示，美國NASA、能源部及專利商標局等約80個聯邦與地方政府機構，遭受了利用AI發動的大規模駭客攻擊。此次攻擊在微軟發布網頁伺服器軟體安全修補程式後短短數小時內便展開。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218449",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T12:00:48+09:00",
-      "keywords": [
-        "NASA",
-        "Cyberattack",
-        "AI",
-        "Microsoft"
-      ],
-      "related": []
-    },
-    {
-      "title": "將熟練工人的大腦知識轉化為 AI：SKAI 繪製未來工廠藍圖",
-      "summary": "SKAI 利用國產圖形數據庫（DB）原創技術，致力於降低製造現場的 AI 運營成本並實現數據資產化。該策略旨在將分散在各生產線和熟練工人中的製造訣竅轉化為 AI 可重用的知識，從而提高實體 AI 的導入效果。這有助於推動智慧製造與產業數位轉型。",
-      "url": "https://zdnet.co.kr/view/?no=20261215113620",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T12:00:07+09:00",
-      "keywords": [
-        "SKAI",
-        "圖形數據庫",
-        "製造 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "倒閉潮達歷史新高水準，AI將如何改變「街頭房仲業」？",
-      "summary": "傳統且高度依賴人工的房仲產業正面臨AI提升生產力的浪費與變革浪潮。由於產業本身具備濃厚的人工色彩，導入高科技工具預期將為整體生產力帶來飛躍性的提升與轉型機會。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004034/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T12:00:00+09:00",
-      "keywords": [
-        "Real Estate",
-        "AI",
-        "Productivity",
-        "Digital Transformation"
-      ],
-      "related": []
-    },
-    {
-      "title": "裴俊錫GameDex執行長：「將成為遊戲企業迎向全球成功的基石」",
-      "summary": "隨著AI技術發展降低了遊戲開發門檻，市場上的作品數量激增，如何將完成的作品順利推向全球市場變得至關重要。GameDex執行長裴俊錫分享了AI帶來的產業變化，並期許公司能成為遊戲商成功出海的幕後推手。",
-      "url": "https://zdnet.co.kr/view/?no=20261215114959",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T11:59:04+09:00",
-      "keywords": [
-        "GameDex",
-        "AI",
-        "Global",
-        "Game Development"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta被爆為訓練AI曾大量買斷全球掃描器來掃描書籍",
-      "summary": "內部記錄顯示，Meta為了進行AI模型的訓練，曾大規模搶購掃描器來掃描實體書籍。這類行為反映出AI企業在獲取訓練資料時，因使用圖書內容而面臨的版權爭議與批評。",
-      "url": "https://gigazine.net/news/20261215-meta-book-scanning/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T11:57:00+09:00",
-      "keywords": [
-        "Meta",
-        "AI training",
-        "book scanning"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 執行長：AI 滅絕人類風險遠低於 10%，仍籲政府加強監管",
-      "summary": "Anthropic 執行長 Dario Amodei 下修了 AI 導致人類滅絕的機率評估至 10% 以下。儘管如此，他仍呼籲政府部門應加強對先進人工智慧的監管與防範。",
-      "url": "https://technews.tw/2026/12/15/anthropic-ceo-dario-amodei-says-the-risk-of-human/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:53:57+00:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "AI regulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta與微軟接連發生服務中斷，影響AI、企業業務與航班運作",
-      "summary": "Meta與微軟的主要服務相繼發生異常，導致多國的社群媒體、AI代理人、企業雲端系統以及航班運作受到影響。其中Instagram回報的障礙次數一度超過18萬起，顯示大型科技服務故障對全球日常運作的衝擊。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218450",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T11:52:05+09:00",
-      "keywords": [
-        "Meta",
-        "Microsoft",
-        "Outage",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google重新打造Gemini個人AI代理人，迎戰Meta Muse與OpenAI Dots",
-      "summary": "Google全面重塑Gemini個人AI代理人，並同步擴充Gemini Live的任務執行功能。此舉旨在迎戰來自Meta Muse及OpenAI Dots等競爭對手的挑戰。",
-      "url": "https://www.ithome.com.tw/news/181302",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T10:52:00+08:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Gemini Live"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta「Project Vellum」曝光：擬購入最多 2 千萬本書拆書掃描訓練 AI 模型",
-      "summary": "在法院認定以盜版書訓練 AI 可能違法後，Meta 被爆出代號「Project Vellum」的計畫，打算大量購入實體書並切除書脊進行掃描來訓練 AI。此舉顯示科技巨頭在尋求合法 AI 訓練資料來源時的極端作法。",
-      "url": "https://technews.tw/2026/12/15/project-vellum-was-metas-plan-to-buy-and-destroy-20-million-books-report-says/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:50:43+00:00",
-      "keywords": [
-        "Meta",
-        "Project Vellum",
-        "AI training",
-        "books"
-      ],
-      "related": []
-    },
-    {
-      "title": "Fortinet公開保護AI代理人的資安新功能",
-      "summary": "資安大廠Fortinet在AWS re:Invent 2026大會上，公開了三項針對AI與雲端安全的全新功能。其中包括服務型FortiAIGate等工具，讓企業無需自行建置基礎設施便能直接保護AI應用程式與代理人。",
-      "url": "https://zdnet.co.kr/view/?no=20261215114924",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T11:50:26+09:00",
-      "keywords": [
-        "Fortinet",
-        "FortiAIGate",
-        "AI Agent",
-        "Cloud Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "受困於「非接觸」框架的網路銀行，在「AI代理人」時代門檻前遭遇法規高牆",
-      "summary": "南韓網路銀行迎來開辦10週年之際，在導入AI代理人時面臨了現行法規與結構性衝突的挑戰。專家指出，以自動化交易為核心設計的現行法規，正制約著具備自主性與人工監督機制的AI金融服務發展。",
-      "url": "https://zdnet.co.kr/view/?no=20261215111234",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T11:46:06+09:00",
-      "keywords": [
-        "AI Agent",
-        "Internet Bank",
-        "Regulation",
-        "Digital Bank"
-      ],
-      "related": []
-    },
-    {
-      "title": "網紅與社群媒體搜尋折扣資訊成主流，伴隨詐騙被害風險警報",
-      "summary": "調查顯示，Z世代網購族群中有48%透過網紅與社群媒體尋找折扣資訊，而此趨勢也遭到不法分子利用。資安企業卡斯퍼스키（Kaspersky）指出，利用AI與深度偽造（Deepfake）的詐騙手法隨之增加，呼籲大眾提高警覺。",
-      "url": "https://zdnet.co.kr/view/?no=20261215114403",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T11:45:26+09:00",
-      "keywords": [
-        "Z세대",
-        "Kaspersky",
-        "Deepfake",
-        "AI Scam"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13082,15 +12940,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hn": {
-      "count": 10,
-      "error": null
+      "count": 0,
+      "error": "ReadTimeout: The read operation timed out"
     },
     "hf_papers": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "nvidia_dev": {
@@ -13134,7 +12992,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 28,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
