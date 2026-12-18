@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:00:52.654368+08:00",
+  "updated_at": "2026-12-18T19:31:32.188502+08:00",
   "entries": [
     {
       "title": "利用 AI Agent 成功發現莎士比亞因債務被起訴的未知法庭記錄",
@@ -17,6 +17,38 @@
       "related": []
     },
     {
+      "title": "WIRED 編輯精選 20 本關於科技、AI 與科幻的最佳書籍",
+      "summary": "WIRED 編輯團隊精選了 20 本探討科技、AI 與科幻的小說和書籍。這些作品促使讀者正視現實世界的權力衝突並尋找解決方案。",
+      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "category": "應用",
+      "score": 3,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-18T11:00:00+00:00",
+      "keywords": [
+        "WIRED",
+        "AI",
+        "科技書籍",
+        "科幻"
+      ],
+      "related": []
+    },
+    {
+      "title": "TeamT5 解析 2026 亞太資安威脅：AI 加快攻擊，IT 與電信供應鏈成跳板",
+      "summary": "臺灣資安情資公司 TeamT5 指出攻擊者正借用供應商權限觸及客戶，並利用雲端服務傳送惡意程式，臺灣在追蹤樣本中最常遭鎖定。企業因此必須一併盤點外部連線、內部帳號權限與事件應變流程。",
+      "url": "https://www.ithome.com.tw/news/181485",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T18:55:00+08:00",
+      "keywords": [
+        "TeamT5",
+        "資安威脅",
+        "供應鏈攻擊",
+        "AI"
+      ],
+      "related": []
+    },
+    {
       "title": "創泓科技攜手奧義維度搶攻低空安全市場，推出 DDaaS 無人機偵測服務",
       "summary": "創泓科技與奧義維度合作，整合 AI 指揮管制平臺與無人機偵測技術，推出「無人機偵測即服務」（DDaaS）。此服務旨在透過訂閱模式，為關鍵基礎設施與高科技園區提供低空安全防護。",
       "url": "https://www.ithome.com.tw/news/181481",
@@ -28,6 +60,21 @@
         "DDaaS",
         "Drone Detection",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Pangram 公布 AI 文字偵測器誤判懸賞得主",
+      "summary": "匿名參與者因找出 Pangram 將成人催眠劇本誤判為 AI 產生的案例而獲得 2,500 美元懸賞。該案例是一篇 2021 年前公開、超過 750 字的人工撰寫文章，卻被 Pangram 判定具有 75% 以上的 AI 撰寫或輔助分數。",
+      "url": "https://news.hada.io/topic?id=39224&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T19:38:15+09:00",
+      "keywords": [
+        "Pangram",
+        "AI 偵測",
+        "誤判"
       ],
       "related": []
     },
@@ -13282,36 +13329,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "Fujifilm 發出警告：vibe-coded 韌體在網路上病毒式傳播",
-      "summary": "隨著容易取得的 AI 編碼工具普及，自定義相機韌體變得極為流行，但 Fujifilm 呼吁攝影師不要盲目跟風。Fujifilm 在週一發布的聲明中警告，使用者若修改規格或安裝官方以外的軟體可能會造成相機損壞或其他風險。",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T06:30:59-05:00",
-      "keywords": [
-        "Fujifilm",
-        "firmware",
-        "AI coding tools"
-      ],
-      "related": []
-    },
-    {
-      "title": "쿤텍發表 AI 網路攻防演練核心技術研發成果",
-      "summary": "南韓資安企業쿤텍正推動政府研發專案，開發基於自主進化 AI 的網路攻防核心技術，並推進虛擬網路戰場生成與管理技術的實地應用。這項技術旨在自動化網路攻防過程，以因應各種複雜的資安威脅。",
-      "url": "https://zdnet.co.kr/view/?no=20261215200725",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T20:07:25+09:00",
-      "keywords": [
-        "AI",
-        "網路安全",
-        "쿤텍"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13352,7 +13369,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hn": {
@@ -13396,7 +13413,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "arstechnica_ai": {
@@ -13432,7 +13449,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "github_ai": {
