@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:02:03.504212+08:00",
+  "updated_at": "2026-12-19T04:30:58.109663+08:00",
   "entries": [
     {
       "title": "Hacker News 社群討論：是否應建立專屬的 /meet 交流頁面？",
@@ -167,6 +167,22 @@
         "Amazon Bedrock",
         "AI agent",
         "成本可視性"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國主要零售商在消費者測試令人擔憂後下架 AI 聊天機器人玩具",
+      "summary": "在經過令人擔憂的消費者測試後，美國主要零售商紛紛將 AI chatbot 玩具下架。這反映出市面上 AI 相關玩具在安全與內容控制上仍面臨嚴峻挑戰。",
+      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-18T18:16:57+00:00",
+      "keywords": [
+        "AI chatbot",
+        "零售商",
+        "玩具",
+        "消費者測試"
       ],
       "related": []
     },
@@ -510,6 +526,21 @@
       "related": []
     },
     {
+      "title": "卡片新聞：需要等到更好的 AI 出現再開始嗎？",
+      "summary": "專家討論指出，與其等待更好的 AI 出現，不如現在就開始使用。實際上 AI 已經在職場上運作，例如韓國水力原子力公司在建設現場使用 AI 로봇進行安全訓練。",
+      "url": "https://zdnet.co.kr/view/?no=20261218102114",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T23:39:29+09:00",
+      "keywords": [
+        "AI",
+        "應用",
+        "職場"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 邀請科學家驗證 Claude 在生物學領域的數萬項發現",
       "summary": "Anthropic 宣稱其 Claude AI 模型已產生數萬項生物學潛在發現，目前正尋求人類科學家協助進行實體實驗驗證。公司為此提供高達 1 億美元的補助金，旨在推動 AI 生成假設的科學實證。",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
@@ -568,6 +599,22 @@
         "Google",
         "Bing",
         "Browser Extension"
+      ],
+      "related": []
+    },
+    {
+      "title": "保持聯繫：衡量 agent 輔助 AI 研究中的人類監督",
+      "summary": "OpenAI 正在衡量 AI 研究中的人類監督，追蹤 Codex 在設計實驗時所做出的決策，以及研究人員能識別這些決策的頻率。這項研究有助於了解在 AI 輔助研究過程中人類介入與監督的實際運作情況。",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-18T11:30:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "AI research",
+        "human oversight"
       ],
       "related": []
     },
@@ -13296,26 +13343,11 @@
         "學術研究"
       ],
       "related": []
-    },
-    {
-      "title": "更可愛的機器人能更快進入尋常百姓家嗎？",
-      "summary": "Tuesday Labs 正押注於外型可愛且具親和力的機器人，認為這比看起來像魔鬼終結者的機器人能更快進入一般家庭。這項策略探討了實體 AI 在家用市場普及的設計切入點。",
-      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T20:28:45+00:00",
-      "keywords": [
-        "Physical AI",
-        "Robotics",
-        "Tuesday Labs"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "deepmind": {
@@ -13355,7 +13387,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
