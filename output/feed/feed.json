@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T01:01:33.193879+08:00",
+  "updated_at": "2026-12-19T01:31:33.818903+08:00",
   "entries": [
+    {
+      "title": "Gemini Helium 模型在影片理解測試中表現優異",
+      "summary": "早期測試顯示 Gemini Helium 小型模型在處理影片內容時表現驚人，能精準識別並解析影片細節。這證明了輕量化模型在多模態任務上的顯著進步。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4xizh5p5s2t",
+      "category": "新模型",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-18T17:21:58.524000+00:00",
+      "keywords": [
+        "Gemini",
+        "Gemini Helium",
+        "Multimodal"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 投入 1 億美元資助科學家驗證 Claude 的生物學假設",
+      "summary": "Anthropic 啟動一項高達 1 億美元的計畫，邀請科學家協助驗證由 Claude 模型生成的生物學假設。此舉展現了 AI 在推動科學發現與解決生物學難題上的潛力。",
+      "url": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-18T17:00:22+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Biology"
+      ],
+      "related": []
+    },
     {
       "title": "透過模組化 Dynamo 在獨立容器中運行推論引擎",
       "summary": "NVIDIA 介紹了 vLLM 中 Dynamo 的優化方案，允許開發者在獨立容器中運行推論引擎。此舉提升了 AI 推論部署的靈活性與模組化程度。",
@@ -639,6 +669,21 @@
         "GPT-Live-1.2",
         "OpenAI",
         "ChatGPT"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 分享 ChatGPT 智慧化 UI 的建構技術",
+      "summary": "OpenAI 公開了 ChatGPT 智慧化 UI 的技術架構，包含全新的回應格式、伺服器端編譯器與原生渲染器。此技術揭示了如何提升 AI 互動介面的響應速度與使用者體驗。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "keywords": [
+        "ChatGPT",
+        "UI",
+        "OpenAI"
       ],
       "related": []
     },
@@ -2840,6 +2885,21 @@
       "related": []
     },
     {
+      "title": "ChatGPT 推出行銷外掛，協助自動化行銷內容產出",
+      "summary": "OpenAI 推出 ChatGPT 行銷外掛，讓使用者能將客戶研究轉化為行銷簡報、電子郵件、廣告與影片腳本。此工具旨在簡化行銷流程，提升內容產出的效率與品牌一致性。",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "ChatGPT",
+        "Marketing",
+        "Automation"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -3060,6 +3120,21 @@
         "UAV",
         "Thermal geo-localization",
         "RotSTHN"
+      ],
+      "related": []
+    },
+    {
+      "title": "FEAL：首個針對實驗室 AI 代理的評測基準",
+      "summary": "研究人員提出 FEAL 評測基準，旨在評估 AI 代理在科學實驗室中的自主操作能力。這對於確保 AI 能正確執行實驗設備操作與數據判讀至關重要。",
+      "url": "https://huggingface.co/papers/2612.25628",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "FEAL",
+        "Scientific Discovery"
       ],
       "related": []
     },
@@ -13213,25 +13288,11 @@
         "生產力"
       ],
       "related": []
-    },
-    {
-      "title": "Gemini 4 如何幫助科學家加速研究",
-      "summary": "本文介紹 Gemini 4 如何協助科學家加速研究進展。透過先進的能力為科研領域帶來新突破。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-15T17:30:00+00:00",
-      "keywords": [
-        "Gemini 4",
-        "科學研究"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -13271,11 +13332,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 52,
+      "count": 53,
       "error": null
     },
     "nvidia_dev": {
@@ -13315,7 +13376,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "technews_ai": {
@@ -13359,7 +13420,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
