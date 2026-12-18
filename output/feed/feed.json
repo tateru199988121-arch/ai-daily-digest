@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:31:33.818903+08:00",
+  "updated_at": "2026-12-19T02:00:51.521499+08:00",
   "entries": [
     {
       "title": "Gemini Helium 模型在影片理解測試中表現優異",
@@ -2896,6 +2896,22 @@
         "ChatGPT",
         "Marketing",
         "Automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "具身流動智力基準測試",
+      "summary": "本研究探討了具身流動智力，這是一種從第一人稱視角在沉浸式三維環境中高效推斷與利用陌生環境可行動結構的能力。研究團隊推出了 Flint，這是一個包含 283 個物理謎題的基準測試，旨在評估相關能力。此基準測試有助於推動具體化人工智慧在複雜動態環境中的理解與應用。",
+      "url": "https://huggingface.co/papers/2612.29393",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Embodied",
+        "Fluid Intelligence",
+        "Flint",
+        "Benchmark"
       ],
       "related": []
     },
@@ -13184,110 +13200,6 @@
         "表格資料"
       ],
       "related": []
-    },
-    {
-      "title": "Google 宣布推出具備更多「創意控制」的 Lyria 4 音樂 AI",
-      "summary": "DeepMind 團隊推出了 Lyria 4 音樂生成 AI，旨在成為創作者表達個人風格的重要元素。新版本賦予使用者更高的創意掌控度。",
-      "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-15T18:00:31+00:00",
-      "keywords": [
-        "Lyria 4",
-        "Google",
-        "音樂 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "動態怪異機器編程",
-      "summary": "OpenAI 使用 GPT-6 Cyber 與動態怪異機器編程來評估 NGINX HTTP/2 的漏洞。這顯示某些安全缺陷可能比以往想像的更容易被利用。",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:openai",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "keywords": [
-        "GPT-6 Cyber",
-        "NGINX",
-        "漏洞評估"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Flow 中更實用的創意 Agent",
-      "summary": "Google 發布了一段影片，展示 Google Flow 中的全新功能與發表影片。這款更實用的創意 Agent 旨在提升創作體驗。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "keywords": [
-        "Google Flow",
-        "創意 Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "遊戲開發者新訊：DirectX Shader Model 6.10 與 RTX Mega Geometry",
-      "summary": "NVIDIA 發布了面向遊戲開發者的最新技術更新，包含 DirectX Shader Model 6.10 與 RTX Mega Geometry。這些工具將為次世代遊戲畫面與效能帶來顯著提升。",
-      "url": "https://developer.nvidia.com/blog/whats-new-for-game-developers-directx-shader-model-6-10-and-rtx-mega-geometry/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "DirectX Shader Model 6.10",
-        "RTX Mega Geometry"
-      ],
-      "related": []
-    },
-    {
-      "title": "判斷氣泡",
-      "summary": "Hemanth Asirvatham 與 Elliott Mokski 探討了為什麼即使在擁有超級智慧 AI 的時代，獲取建議的成本依然保留了人類進行判斷的空間。文章分析了人類智慧與自動化建議之間的平衡。",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:openai",
-      "published_at": "2026-12-15T18:00:00+00:00",
-      "keywords": [
-        "超級智慧 AI",
-        "人類判斷",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini 4：如何協助科學家加速研究",
-      "summary": "DeepMind 團隊展示了 Gemini 4 如何實際應用於科學界，幫助研究人員加速研究流程。這項技術正成為科學探索的重要助力。",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-15T17:53:30+00:00",
-      "keywords": [
-        "Gemini 4",
-        "DeepMind",
-        "科學研究"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hacker News 請益：如何防止自己變得越來越笨？",
-      "summary": "有軟體工程師指出，雖然 AI 技術提升了開發者的生產力，但也容易讓人只是隨便掃過 AI 日誌，導致新知識無法留在腦海中。這引發了關於開發者如何避免淪為 AI 代理簡單中介者的深刻思考。",
-      "url": "https://news.hada.io/topic?id=39063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T02:35:50+09:00",
-      "keywords": [
-        "AI 產出",
-        "開發者",
-        "生產力"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13312,7 +13224,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "mistral": {
@@ -13320,7 +13232,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 13,
+      "count": 10,
       "error": null
     },
     "theverge_ai": {
@@ -13332,15 +13244,15 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
-      "count": 53,
+      "count": 54,
       "error": null
     },
     "nvidia_dev": {
-      "count": 3,
+      "count": 1,
       "error": null
     },
     "ms_research": {
@@ -13356,7 +13268,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "bair": {
