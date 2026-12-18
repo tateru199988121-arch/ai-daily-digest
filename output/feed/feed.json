@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:31:36.215358+08:00",
+  "updated_at": "2026-12-18T22:01:37.668329+08:00",
   "entries": [
     {
       "title": "Anthropic 邀請科學家驗證 Claude 在生物學領域的數萬項發現",
@@ -2561,6 +2561,22 @@
         "ARC-AGI-3D",
         "benchmark",
         "3D environment"
+      ],
+      "related": []
+    },
+    {
+      "title": "FaithProfile-Bench：評估 LLM 生成自然語言使用者畫像在推薦系統中真實性的基準",
+      "summary": "LLM 推薦系統中常用自然語言使用者畫像來總結互動歷史，但過去品質多透過下游效用間接評估。此研究提出了 FaithProfile-Bench，用於驗證畫像中的宣告是否有使用者歷史支援並準確捕捉其特徵。這項基準有助於提升推薦系統中使用者畫像的真實性與準確度。",
+      "url": "https://huggingface.co/papers/2612.28814",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "FaithProfile-Bench",
+        "LLM",
+        "recommender systems",
+        "NLP"
       ],
       "related": []
     },
@@ -13312,37 +13328,6 @@
         "驗證"
       ],
       "related": []
-    },
-    {
-      "title": "從 6000 萬次 AI 互動中學到的 3 件事",
-      "summary": "Google 透過分析高達 6000 萬次的 AI 互動數據，整理出關於 AI 經濟與應用的重要洞察。這些發現有助於外界更了解真實世界中人們如何使用人工智慧。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-15T14:00:00+00:00",
-      "keywords": [
-        "Google",
-        "AI 互動",
-        "ATLAS"
-      ],
-      "related": []
-    },
-    {
-      "title": "Freebuff 獲 1500 萬美元融資，押注廣告能為免費 AI 工具買單",
-      "summary": "獲得 Y Combinator 支持的新創公司 Freebuff 宣佈融資 1500 萬美元，目前擁有 1 百萬用戶與 750 萬美元的年度營收。該公司正嘗試以廣告模式來支撐免費 AI 工具的營運。",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T14:00:00+00:00",
-      "keywords": [
-        "Freebuff",
-        "Y Combinator",
-        "AI 工具",
-        "融資"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13355,7 +13340,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "microsoft_ai": {
@@ -13387,11 +13372,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
-      "count": 47,
+      "count": 48,
       "error": null
     },
     "nvidia_dev": {
