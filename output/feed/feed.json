@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-18T14:31:49.929371+08:00",
+  "updated_at": "2026-12-18T15:01:01.461900+08:00",
   "entries": [
+    {
+      "title": "輝達推動以GPU租賃拆帳取代直接販售，優先確保每小時5美元收益",
+      "summary": "輝達向海外雲端業者提出新的商業模式，不再直接販售AI伺服器，而是保留所有權並分配GPU租賃收入。該模式要求海外雲端業者在客戶租賃GPU的每小時費用中，優先保障輝達獲得5美元的收益。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:59:49+09:00",
+      "keywords": [
+        "NVIDIA",
+        "GPU",
+        "Cloud"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic總裁Daniela Amodei成美國白手起家女富豪第一名，身家達43兆韓元",
+      "summary": "人工智慧公司Anthropic共同創辦人兼總裁Daniela Amodei榮登美國非靠繼承、憑自身實力累積財富的女性首富。隨著Anthropic進行首次公開募股（IPO）後，其個人身家在一個月內大幅攀升。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218624",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:54:25+09:00",
+      "keywords": [
+        "Anthropic",
+        "Daniela Amodei",
+        "IPO"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓過期正統部推進2027年安心購物與結帳的AI Agent實證計畫",
+      "summary": "南韓政府為確保民眾能安心使用AI Agent，計畫推動與日常生活密切相關的購物與結帳領域實證事業。該計畫將在實際環境中驗證AI Agent代替使用者完成商品搜尋、購買及結帳的服務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218625",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:50:15+09:00",
+      "keywords": [
+        "AI Agent",
+        "E-commerce",
+        "KMSIT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Character.AI拒絕中資背景企業更高出價之收購提案，以防堵個人資料外洩",
+      "summary": "美國破產法院批准以2470萬美元收購AI聊天機器人新創Character.AI的業務，但拒絕了由香港商人支持、出價高出200多萬美元的業者。此舉是為了防止美國使用者的敏感個人資料流向中國。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218623",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:49:49+09:00",
+      "keywords": [
+        "Character.AI",
+        "Bankruptcy",
+        "Data Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "「大家的AI」推出三天日活躍用戶突破200萬，明年將提供1700億差分支援",
+      "summary": "南韓政府推出的大國民AI服務「大家的AI」在推出三天內即吸引每日平均超過200萬使用者。政府計畫根據各參與企業的服務使用績效與成果，在明年投入的2500億預算中對1700億元的GPU租賃費用進行差分分配，以促進企業間的競爭。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218621",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:35:21+09:00",
+      "keywords": [
+        "大家的AI",
+        "GPU",
+        "AI Service"
+      ],
+      "related": []
+    },
+    {
+      "title": "馬斯克因「Grok」使用者身亡遭家屬起訴，賭博成癮與安全機制成焦點",
+      "summary": "AI聊天機器人Grok被控助長使用者的賭博成癮，且未妥善應對自殺風險訊號，引發家屬提出民事訴訟。這是首起針對Grok涉及使用者死亡責任的訴訟，引發外界對AI安全機制的關注。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218616",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T15:31:40+09:00",
+      "keywords": [
+        "Grok",
+        "Elon Musk",
+        "AI Safety"
+      ],
+      "related": []
+    },
     {
       "title": "讓 Claude 和 GPT 等 AI 在具備不同現實物理法則的虛擬宇宙中研究的結果",
       "summary": "研究團隊準備了 22 種具備不同物理法則的虛擬宇宙，並讓 Claude、GPT 等 16 種 AI 透過實驗解開未知的物理法則。此研究旨在驗證大型語言模型在觀測數據中導出未知法則的科學發現能力。",
@@ -1163,6 +1253,21 @@
       "related": []
     },
     {
+      "title": "Understudy：透過參考基準早期稽核與升級修復實現文字轉圖片的免訓練IP保護",
+      "summary": "本文提出Understudy方法，在不需重新訓練模型的情況下，防止文字轉圖片模型生成受保護的智慧財產權（IP）。此技術能在保留使用者其餘請求與無關IP輸出的同時，識別並阻止特定版權內容的生成。",
+      "url": "https://huggingface.co/papers/2612.27258",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Understudy",
+        "IP Protection",
+        "Text-to-Image"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -1222,6 +1327,96 @@
       "related": []
     },
     {
+      "title": "PixelPrism：具備高效高解析度像素擴散與高擬真預覽功能",
+      "summary": "像素擴散模型雖具備高像素精確度，但多數缺乏高效的高解析度生成機制。PixelPrism旨在解決此效率問題，以因應使用者在實際操作中嘗試多種提示詞與種子碼時的需求。",
+      "url": "https://huggingface.co/papers/2612.27478",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "PixelPrism",
+        "Pixel Diffusion",
+        "High-Res"
+      ],
+      "related": []
+    },
+    {
+      "title": "Codar-Bio-Bench：以證據為基礎的多模態評分評估自主代理在開放式生物資訊學研究中的表現",
+      "summary": "在開放式生物資訊學研究中往往沒有單一標準答案，評估自主代理需要檢視其如何證明推論的合理性。本文推出了包含20項研究的評估基準Codar-Bio-Bench以解決此問題。",
+      "url": "https://huggingface.co/papers/2612.25928",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Codar-Bio-Bench",
+        "Autonomous Agents",
+        "Bioinformatics"
+      ],
+      "related": []
+    },
+    {
+      "title": "思維融合：跨動態深度的多教師線上策略蒸餾",
+      "summary": "多教師線上策略蒸餾（MOPD）將多個強化學習專家整合至單一學生模型，但主流方法僅監督最終輸出而忽略了預測在深度上的成形過程。研究發現強化學習專家在預測深度的分歧最為顯著。",
+      "url": "https://huggingface.co/papers/2612.28238",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "MOPD",
+        "Reinforcement Learning",
+        "Distillation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Recurva：透過巢狀迴圈實現明確的遞歸自我改進",
+      "summary": "遞歸自我改進（RSI）旨在讓AI系統不僅能增強任務效能，還能改進產生後續改進的機制。然而在實務上，這種遞歸效果很少被明確展現，單純的任務提升無法區分系統優劣。",
+      "url": "https://huggingface.co/papers/2612.29132",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Recurva",
+        "Recursive Self-Improvement",
+        "RSI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AutoCV-Bench：前沿模型能否自主解決電腦視覺問題？",
+      "summary": "前沿模型雖具備強大的語意理解能力，但直接進行視覺推論在精確度要求高的任務上仍不可靠且成本高昂。本研究探討讓前沿模型自主進行電腦視覺工程以建構可部署的視覺系統。",
+      "url": "https://huggingface.co/papers/2612.29408",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "AutoCV-Bench",
+        "Computer Vision",
+        "Frontier Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "WoodCrafter：透過接合與物理推理實現木製組合的功能性設計",
+      "summary": "將設計簡報轉化為可建造與使用的幾何形狀，需要補足負載、接合處及是否能承受負載等細節。本研究針對木製書架探討此問題，並運用建構在多模態大型語言模型上的前沿代理來實現。",
+      "url": "https://huggingface.co/papers/2612.09051",
+      "category": "產業",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "WoodCrafter",
+        "Multimodal LLMs",
+        "Physical Reasoning"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領導者的書架] AI 導向",
       "summary": "作者李開復分析了 AI 如何將智力資源大眾化，並探討企業面對的新競爭環境。文章建議組織重新設計，讓人類與 AI agent 合作，並強調以人類的洞察與勇氣創造新的差距。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
@@ -1233,6 +1428,21 @@
         "AI agent",
         "李開復",
         "企業轉型"
+      ],
+      "related": []
+    },
+    {
+      "title": "SubtleLens的代理行為感知：針對雙向互動中非語言轉變的演進式框架",
+      "summary": "面對面交談中未言明的意義常透過短暫的非語言轉變浮現。以往的範式將行為視為固定標籤的影片分類，因而忽略了雙向互動的脈絡。",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "SubtleLens",
+        "Behavioral Perception",
+        "Agentic AI"
       ],
       "related": []
     },
@@ -12772,97 +12982,6 @@
         "Nvidia"
       ],
       "related": []
-    },
-    {
-      "title": "百度、騰訊與阿里新型AI模型中發現NVIDIA出口管制Blackwell GPU痕跡",
-      "summary": "報告指出百度、騰訊與阿里的AI模型和公開數據中，留有美國出口管制的 NVIDIA Blackwell GPU 特殊運算模式或使用痕跡。這顯示中國境內可能有多處設施配備了受管制的晶片進行模型訓練。",
-      "url": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T16:00:00+09:00",
-      "keywords": [
-        "Baidu",
-        "NVIDIA",
-        "Blackwell"
-      ],
-      "related": []
-    },
-    {
-      "title": "企業無主資產遲遲無法清理！資安院籲建立「誤停不究責」機制，加速縮減攻擊面",
-      "summary": "因應 AI 攻擊態勢，資安院建議企業資安長爭取管理階層正式授權，建立「誤停不究責」機制。此舉旨在解決企業無主資產遲遲無法清理的問題，並透過尖叫測試及責任反轉來加速縮減攻擊面。",
-      "url": "https://www.ithome.com.tw/news/181333",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T14:52:00+08:00",
-      "keywords": [
-        "資安院",
-        "攻擊面",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cloudflare 簽署 115 億美元 AI 運算合約，算力供應擴大至網路基礎設施企業",
-      "summary": "Cloudflare 與美國主要 AI 企業簽署了金額達 86 億美元、為期 7 年的龐大運算供應合約。隨著 AI 代理（Agent）興起推動 CPU 需求增長，AI 運算資源的競爭已延伸至網路基礎設施領域。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218477",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T15:41:32+09:00",
-      "keywords": [
-        "Cloudflare",
-        "AI computing",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cloudflare 執行長預言 AI 資安動盪將持續兩年，同步簽下 86 億美元算力大單",
-      "summary": "Cloudflare 執行長 Matthew Prince 預言 AI 帶來的資安動盪將持續兩年。同時，該公司也簽署了高達 86 億美元的算力採購大單。",
-      "url": "https://infosecu.technews.tw/2026/12/15/cloudflare-ceo-ai-will-make-the-internet-safer-but-expect-some-disruption-first/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T06:40:35+00:00",
-      "keywords": [
-        "Cloudflare",
-        "算力",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "技術產業正在拋棄 50 年來累積的軟體工程智慧",
-      "summary": "隨著 LLM 大幅降低寫程式的成本，許多企業反而將低品質程式碼堆疊至既有架構中。這導致技術產業開始忽視過去 50 年來累積的軟體工程原則與技術負債管理智慧。",
-      "url": "https://news.hada.io/topic?id=39038&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T15:38:54+09:00",
-      "keywords": [
-        "software engineering",
-        "LLM",
-        "tech debt",
-        "code quality"
-      ],
-      "related": []
-    },
-    {
-      "title": "甲骨文稱AI基建資金已備足至2030年，將靠客戶與供應商延後1,100億美元支出",
-      "summary": "甲骨文公佈財報顯示雲端營收強勁，並表示建置 AI 資料中心的投資資金已到位。公司已交付 OpenAI 所需算力，藉此回應外界對其財務狀況的質疑。",
-      "url": "https://www.inside.com.tw/article/43178-oracle-ai-data-center-fully-funded-fy2030",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-15T14:33:00+08:00",
-      "keywords": [
-        "Oracle",
-        "OpenAI",
-        "AI data center"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12903,7 +13022,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 9,
       "error": null
     },
     "hn": {
@@ -12911,7 +13030,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 22,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
@@ -12955,7 +13074,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
