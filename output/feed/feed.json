@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-19T05:33:02.856283+08:00",
+  "updated_at": "2026-12-19T06:01:43.763086+08:00",
   "entries": [
+    {
+      "title": "在運行中的語音服務內部以 CUDA Graph 捕捉 Diffusion Trajectory",
+      "summary": "本文探討在獨立基準測試之外，將 torch.cuda.graph 實際應用於有多執行緒運作的語音服務中所學到的經驗與挑戰。這對優化模型推理效能、特別是涉及 Diffusion 模型與 CUDA 整合的開發者而言具備重要參考價值。透過捕捉執行軌跡，能有效降低運行開銷。",
+      "url": "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-18T21:55:35+00:00",
+      "keywords": [
+        "PyTorch",
+        "CUDA Graph",
+        "Diffusion"
+      ],
+      "related": []
+    },
     {
       "title": "Google 推出「Gemini Helium」：效能與 Opus 5.5 相當但成本僅三分之一",
       "summary": "Google 推出專為大型工作處理、程式碼編寫與 AI 代理執行的最新中級模型 Gemini Helium。其綜合評測與 Anthropic 的 Claude Opus 5.5 同級，但成本大幅降低，並已被採用為 Gemini Agent 的基礎模型。",
@@ -13238,97 +13253,6 @@
         "框架"
       ],
       "related": []
-    },
-    {
-      "title": "DeNA 設計負責人談 AI 時代若手雇用減少與生存條件",
-      "summary": "DeNA 導入了內部指標來推進 AI 應用，但也面臨若手員工實戰學習機會減少的挑戰。設計部門負責人分享了解決方案，強調透過提升「思考量」與重視實際體驗來在 AI 時代建立差異化。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/16/news060.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T07:00:00+09:00",
-      "keywords": [
-        "DeNA",
-        "AI應用",
-        "人才培育"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 開發理應便宜又快速，為什麼報價卻「和去年一樣」？",
-      "summary": "文章探討了儘管 AI 理論上能加速系統開發，但企業收到的報價與納期卻未見改善的現象。這凸顯出傳統外包模式面臨失效，並探討在 AI 時代下企業各部門該如何調整心態。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/09/news006.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T07:00:00+09:00",
-      "keywords": [
-        "AI開發",
-        "IT系統",
-        "企業轉型"
-      ],
-      "related": []
-    },
-    {
-      "title": "誰來阻止 AI 開發？保險公司成新解方",
-      "summary": "面對如何為 AI 開發踩煞車的難題，OpenAI 的策略研究負責人提出了利用保險公司來進行調節的獨特見解。這項提議為技術政策與風險管控帶來了新的討論方向。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218456",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T07:00:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "AI政策",
-        "風險管理"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI曾經很便宜，直到我們無法離開它",
-      "summary": "探討人工智慧在成本與工作依賴之間的轉變。這反映出AI技術普及後，對各產業與日常運作產生的深遠影響。",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-15T21:57:34+00:00",
-      "keywords": [
-        "AI",
-        "成本",
-        "產業"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini 的電腦使用功能現在在 Mac 上免費提供",
-      "summary": "Google 宣布 macOS 版 Gemini App 現已免費提供電腦使用（computer use）功能。用戶可以透過聊天介面觀看即時預覽，讓 AI 在背景處理繁瑣的桌面重複任務。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T16:45:14-05:00",
-      "keywords": [
-        "Gemini",
-        "macOS",
-        "computer use",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 推出首款開源權重決策模型挑戰市場",
-      "summary": "Nvidia 員工持續推進產品開發，推出了其首款開源權重的決策模型。這項舉動展現了 Nvidia 在 AI 決策領域的最新佈局與企圖心。",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T21:34:10+00:00",
-      "keywords": [
-        "Nvidia",
-        "open weight",
-        "decision model"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13365,7 +13289,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "ithome_ai": {
@@ -13373,7 +13297,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -13397,7 +13321,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "bair": {
@@ -13417,7 +13341,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "technews_ai": {
