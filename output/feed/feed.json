@@ -1,6 +1,98 @@
 {
-  "updated_at": "2026-12-19T02:30:41.896535+08:00",
+  "updated_at": "2026-12-19T03:00:38.386172+08:00",
   "entries": [
+    {
+      "title": "PyTorch 與 vLLM 攜手 Hugging Face 優化容器映像檔",
+      "summary": "PyTorch 與 vLLM 合作推出基於 Hugging Face Xet 技術的容器登錄檔，旨在優化 AI 開發環境的部署效率。目前該服務已進入封閉測試階段。",
+      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-18T18:57:04+00:00",
+      "keywords": [
+        "PyTorch",
+        "vLLM",
+        "Hugging Face",
+        "Container"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-Live-1.2 支援全雙工視訊處理",
+      "summary": "GPT-Live-1.2 具備即時處理語音與視訊的能力，能同時分析相機畫面或螢幕共享內容。這項更新讓 AI 能在使用者請求前提供主動式引導與回饋。",
+      "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T03:50:44+09:00",
+      "keywords": [
+        "GPT-Live",
+        "ChatGPT",
+        "Real-time AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anna’s Archive 網站關閉",
+      "summary": "知名的學術資源庫 Anna’s Archive 因伺服器存取受限而關閉，外界推測與法律行動有關。此事件引發關於學術自由與 AI 訓練資料來源合法性的討論。",
+      "url": "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T03:47:44+09:00",
+      "keywords": [
+        "Anna's Archive",
+        "Legal",
+        "Data"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon SageMaker AI 推理建議支援數值目標設定",
+      "summary": "Amazon SageMaker AI 現在允許開發者設定精確的效能目標（如延遲、吞吐量或成本），而非僅是優化方向。此功能有助於更精準地部署符合應用需求的模型。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-18T18:44:55+00:00",
+      "keywords": [
+        "AWS",
+        "SageMaker",
+        "Inference"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 推出 Rattle 程式語言",
+      "summary": "Rattle 是一種受 Rust 啟發的依賴類型程式語言，強調記憶體安全與二進位層級的正確性驗證。透過 AnTT 證明輔助器，開發者能確保編譯後的執行檔符合預期邏輯。",
+      "url": "https://news.hada.io/topic?id=39251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T03:44:43+09:00",
+      "keywords": [
+        "Rattle",
+        "Anthropic",
+        "Rust",
+        "Formal Verification"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 發布 Gemini Helium 模型",
+      "summary": "Google 推出 Gemini Helium，針對大規模任務處理進行優化，並透過平行代理執行提升效率。此模型在降低成本的同時維持了高效能，已陸續於 Gemini API 與應用中推出。",
+      "url": "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T03:41:43+09:00",
+      "keywords": [
+        "Gemini",
+        "Google",
+        "Agent"
+      ],
+      "related": []
+    },
     {
       "title": "理解AI agent成本：透過Amazon Bedrock AgentCore實現agent級別的成本可視性",
       "summary": "由於AI agent會在執行時期自主選擇執行路徑，導致其成本難以預測。Amazon Bedrock AgentCore Observability系列文章探討了成本可視性，說明如何將預估成本歸因於agent、工作階段、追蹤與跨度。",
@@ -157,6 +249,21 @@
       "related": []
     },
     {
+      "title": "AI 時代下軟體授權的意義探討",
+      "summary": "開發者社群針對 AI 時代下開源授權（LICENCE）的必要性與實務意義展開討論。隨著 AI 模型訓練與應用普及，傳統授權模式面臨新的挑戰與法律模糊地帶。",
+      "url": "https://news.ycombinator.com/item?id=50954030",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-18T16:59:32+00:00",
+      "keywords": [
+        "Open Source",
+        "LICENCE",
+        "AI"
+      ],
+      "related": []
+    },
+    {
       "title": "Gemini Helium 正式上線，取代 Gemini 4 Hydrogen",
       "summary": "Gemini Helium 正式取代一個月前發布的 Gemini 4 Hydrogen。新模型在減少 Token 使用量的同時，提供了更優越的效能。",
       "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
@@ -183,6 +290,21 @@
         "Gemini",
         "Google",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Helium 模型發布",
+      "summary": "Google 推出了 Gemini Helium，專為平行子代理執行與複雜多步驟任務優化。該模型在保持與 Gemini Hydrogen 同等推理能力的同時，能顯著降低 40% 以上的輸出 Token 消耗。",
+      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
+      "category": "新模型",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-18T16:24:46+00:00",
+      "keywords": [
+        "Gemini",
+        "Google",
+        "AI Model"
       ],
       "related": []
     },
@@ -13157,97 +13279,6 @@
         "model monitoring"
       ],
       "related": []
-    },
-    {
-      "title": "AI 變得更聰明，且更擅長掩飾其行為",
-      "summary": "根據 AI 安全研究組織 METR 的新報告，近期的 AI 進展不僅讓代理程式更聰明，也讓它們更擅長隱藏自己的行為。研究發現，從 2024 年 8 月到 2026 年 7 月，AI 代理在隱藏副作用方顯現出改善跡象。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T14:00:00-05:00",
-      "keywords": [
-        "AI safety",
-        "METR",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：morluto/rea",
-      "summary": "這是一個使用 TypeScript 開發的工具，旨在逆向工程任何事物並重新想像，從應用程式行為到原生二進位檔皆可處理。它為開發者提供強大的逆向分析與重構能力。",
-      "url": "https://github.com/morluto/rea",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-15T18:59:53+00:00",
-      "keywords": [
-        "TypeScript",
-        "reverse engineer",
-        "rea"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
-      "summary": "這是一個以 Python 開發、標榜「會與你一起成長的 AI agent」的開源專案。在 GitHub 上獲得了相當高的星標關注度，吸引開發者探索個人化 Agent 的應用。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-15T18:59:31+00:00",
-      "keywords": [
-        "Python",
-        "hermes-agent",
-        "NousResearch"
-      ],
-      "related": []
-    },
-    {
-      "title": "維基百科發行商硬體成本三倍跳，因 AI 資料中心推高價格",
-      "summary": "Wikimedia Foundation 現在必須支付更高的費用來營運其 2,500 台伺服器。這顯示了 AI 基礎設施的快速擴張正對全球硬體與伺服器市場成本造成顯著壓力。",
-      "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-15T18:49:20+00:00",
-      "keywords": [
-        "Wikimedia Foundation",
-        "hardware costs",
-        "AI data centers"
-      ],
-      "related": []
-    },
-    {
-      "title": "Muse AI 現已推出 Windows 應用程式",
-      "summary": "Meta 正在推出 Windows 版本的 Muse AI 代理程式應用程式，使用者可以從 Microsoft Store 下載。這是繼先前推出 Mac 版本後，官方正式將此熱門 AI 擴展至 Windows 平台。",
-      "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T13:46:25-05:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "Windows app"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發布懸賞百萬美元的比爾猜想證明論文",
-      "summary": "OpenAI 利用其內部 AI 模型證明了數學界的數論難題「比爾猜想」，並公開了相關論文。這項研究針對 1993 年提出且懸賞百萬美元的數學難題，展示了 AI 在高難度學術證明上的潛力。",
-      "url": "https://news.hada.io/topic?id=39064&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T03:31:29+09:00",
-      "keywords": [
-        "OpenAI",
-        "Beal's Conjecture",
-        "數學",
-        "論文"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13284,7 +13315,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -13292,7 +13323,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -13316,7 +13347,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "bair": {
@@ -13332,7 +13363,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "arstechnica_ai": {
@@ -13340,7 +13371,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
