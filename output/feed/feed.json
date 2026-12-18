@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T16:00:55.776613+08:00",
+  "updated_at": "2026-12-18T16:31:01.233443+08:00",
   "entries": [
+    {
+      "title": "Mistral 5 開放權重模型登場，422B Flash 宣稱追平 DeepSeek 最新模型",
+      "summary": "Mistral 於 12 月 17 日推出 Mistral 5 Nano 與 Flash 兩款開放權重模型。其中總參數達 422B 的 Flash 宣稱效能追平 DeepSeek 最新模型，而 Nano 則僅需單張 NVIDIA Hopper GPU 即可運行。",
+      "url": "https://www.inside.com.tw/article/43214-mistral-5-nano-flash-open-weight-deepseek",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-18T16:02:00+08:00",
+      "keywords": [
+        "Mistral 5",
+        "Nano",
+        "Flash",
+        "DeepSeek"
+      ],
+      "related": []
+    },
     {
       "title": "Claude挖掘出433年前莎士比亞訴訟記錄，刷新現有歷史記載",
       "summary": "歷史學家利用Anthropic的Claude Claude Fable 5.2在1593年的英國法律文件中找到了未曾曝光的威廉·莎士比亞訴訟記錄。這項發現重塑了莎士比亞早期活動的歷史認識，展現AI在歷史研究中的應用價值。",
@@ -17,6 +33,54 @@
       "related": []
     },
     {
+      "title": "國產 AI 代理深入日常生活：從檢視工廠設備到關心用戶問候",
+      "summary": "韓國企業在「Agentic AI Connect 2026」活動中展示了 AI 代理的最新應用成果。這些系統不僅能在半導體工廠夜間分析數億筆記錄以預防故障，還能主動關心並建議用戶散步。",
+      "url": "https://zdnet.co.kr/view/?no=20261218162929",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T16:55:52+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "Agentic AI",
+        "카카오",
+        "솔트웨어"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tatum AI 負責人姜基웅指出：日益擴大的資安漏洞需靠「點擊」與「FinOps」阻斷",
+      "summary": "企業在全面導入 AI 轉型時，工作人員使用的 AI 工具可能因一次更新便成為駭客入侵的通道。資安專家指出，在技術發展與企業安全接收速度的落差下，必須採取適當機制防範風險。",
+      "url": "https://zdnet.co.kr/view/?no=20261218002732",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T16:54:04+09:00",
+      "keywords": [
+        "Tatum",
+        "AX",
+        "資安",
+        "AI 轉型"
+      ],
+      "related": []
+    },
+    {
+      "title": "SK Networks 以 1280 億韓元收購 FSK L&S，擴大 AI 物流業務",
+      "summary": "SK Networks 決定以 1280 億韓元全資收購綜合物流企業 FSK L&S，以因應半導體廠擴建及 AI 基礎設施帶動的龐大運輸需求。收購對象涵蓋 SK Square 與鴻海旗下子公司的持股，預計年底前完成簽約。",
+      "url": "https://zdnet.co.kr/view/?no=20261218164910",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T16:49:10+09:00",
+      "keywords": [
+        "SK Networks",
+        "FSK L&S",
+        "AI 物流",
+        "JUSDA"
+      ],
+      "related": []
+    },
+    {
       "title": "Mistral晉升全球開源模型第3名，與DeepSeek僅差1分",
       "summary": "Mistral AI在中國以外地區開發的開源權重AI模型中獲得最高智慧指數，並推出支援100萬token上下文的「Mistral 5 Flash」與「Mistral 5 Nano」預覽版。其優秀表現使其雙雙擠入全球前五大模型之列。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
@@ -28,6 +92,22 @@
         "Mistral AI",
         "Mistral 5 Flash",
         "Mistral 5 Nano"
+      ],
+      "related": []
+    },
+    {
+      "title": "個人情報保護委員會：不禁止智慧眼鏡技術，但將提高資訊銷毀與透明度",
+      "summary": "針對結合生成式 AI 與相機的智慧眼鏡引發的隱私疑慮，韓國個人情報保護委員會公開了首部全週期保護指南。官方強調不會禁止技術發展，但會嚴格規範拍攝與錄音的透明度。",
+      "url": "https://zdnet.co.kr/view/?no=20261218164033",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T16:46:58+09:00",
+      "keywords": [
+        "智慧眼鏡",
+        "生成式 AI",
+        "個人情報保護委員會",
+        "隱私"
       ],
       "related": []
     },
@@ -92,6 +172,21 @@
       "related": []
     },
     {
+      "title": "MarkAny 榮獲「第3屆 AI·SW 企業 ESG 經營大賞」最優秀獎",
+      "summary": "資訊安全與 AI 企業 MarkAny 在由韓國人工智慧與軟體產業協會主辦的評選中，獲得最優秀獎肯定。該獎項旨在發掘並推廣 AI 與軟體產業中表現優異的 ESG 經營典範。",
+      "url": "https://zdnet.co.kr/view/?no=20261218162616",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T16:26:16+09:00",
+      "keywords": [
+        "MarkAny",
+        "ESG",
+        "KOSA"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 首款 AI 揚聲器發布延期至明年 3-4 月，並將推進企業功能",
       "summary": "OpenAI 的首款 AI 硬體設備發布時間由原定的明年 2 月延遲至 3 到 4 月，延期原因可能與供應鏈有關。此外，該團隊決定為原本針對個人設計的產品加入企業客戶功能。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
@@ -103,6 +198,37 @@
         "OpenAI",
         "AI Speaker",
         "Hardware"
+      ],
+      "related": []
+    },
+    {
+      "title": "以音樂將小說中美麗宮殿的感動與好奇化為現實",
+      "summary": "AI音樂教育內容企業에듀클라우드닷컴發布了新曲《貝爾尼에 宮殿》，融合了伯克利音樂學院出身的音樂人及專業團隊共同製作。這首歌曲描繪了主角首次親眼見證書中夢幻宮殿時的驚嘆與純真悸動。",
+      "url": "https://zdnet.co.kr/view/?no=20261218161854",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T16:18:54+09:00",
+      "keywords": [
+        "AI音樂",
+        "에듀클라우드닷컴",
+        "베르니에 궁전"
+      ],
+      "related": []
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1 發布",
+      "summary": "Simon Willison 發布了 llm-openai-via-codex 0.1a1 外掛更新，修復了與最新 LLM 版本的相容性問題。它能利用現有的 OpenAI Codex 或 ChatGPT 工作階段來提供服務。",
+      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-18T07:10:13+00:00",
+      "keywords": [
+        "llm-openai-via-codex",
+        "OpenAI",
+        "ChatGPT",
+        "LLM"
       ],
       "related": []
     },
@@ -1448,6 +1574,22 @@
       "related": []
     },
     {
+      "title": "大型多模態模型的接地學習課程：信任與學習之道",
+      "summary": "本文探討大型多模態模型自我演化範式中，Proposer 與 Solver 如何透過視覺輸入自動生成問題並進行閉環訓練。這種方法利用多數決產生的答案作為自我定義的黃金標籤，提升模型自主學習能力。",
+      "url": "https://huggingface.co/papers/2612.29446",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Large Multimodal Models",
+        "Self-Evolving",
+        "Proposer",
+        "Solver"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -1608,6 +1750,21 @@
         "backdoor",
         "language models",
         "pretraining"
+      ],
+      "related": []
+    },
+    {
+      "title": "內文學習作為深度剪枝復原的排演",
+      "summary": "深度剪枝會移除整個 Transformer 區塊並嘗試修復模型。現有方法雖能評估移除造成的損害，但難以預測修復機制能否完全抵銷特定區塊的損失。這項研究探讨了內文學習在其中的復原角色。",
+      "url": "https://huggingface.co/papers/2612.29360",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Depth Pruning",
+        "Transformer",
+        "In-Context Learning"
       ],
       "related": []
     },
@@ -12739,100 +12896,6 @@
         "KISA"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 與 Anthropic 加密漏洞簡報因美國政府審查而延遲 6 周",
-      "summary": "由於美國政府介入進行國家安全評估與應對準備，導致 OpenAI 和 Anthropic 關於先進 AI 模型加密漏洞的業界簡報延遲了約 6 周。這凸顯出當頂尖 AI 企業發現具備國安影響力的科學成果時，政府介入審查的程序正變得日益複雜。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218488",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T17:29:11+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "加密漏洞",
-        "美國政府"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI教導機器人思考，現在它們需要學會移動",
-      "summary": "現今的機器人在規劃方面表現出色，但仍無法可靠且快速地執行這些計劃。僅靠語義理解、網路資料或人類影片無法解決此問題，每項工作都必須在機器人實際環境中反覆練習。",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-15T08:24:23+00:00",
-      "keywords": [
-        "機器人",
-        "AI",
-        "硬體"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟揭露駭客鎖定 IIS 伺服器發動攻擊，NemesIIS 之外另有零時差漏洞遭利用",
-      "summary": "微軟警告駭客除了利用 NemesIIS 漏洞入侵 IIS 伺服器外，另一個重大零時差漏洞 CVE-2026-105519 也遭到利用。駭客藉此獲得存取權限並企圖搜刮憑證、竊取金鑰與部署後門。這對企業資安防護帶來了迫切的威脅。",
-      "url": "https://www.ithome.com.tw/news/181338",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T16:21:00+08:00",
-      "keywords": [
-        "微軟",
-        "IIS",
-        "零時差漏洞",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "紐約市立法禁止 AI 個人化定價  新法明年底生效",
-      "summary": "隨著零售業興起 AI 個人化定價趨勢，美國紐約市正式立法予以禁止，新法預計在明年底生效。此舉主要是為了保障消費者權益。",
-      "url": "https://finance.technews.tw/2026/12/15/new-york-city-bans-ai-personalized-pricing/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T08:10:06+00:00",
-      "keywords": [
-        "紐約市",
-        "個人化定價",
-        "法律"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 被爆計畫掃描多達 2000 萬本書籍，遭質疑規避 AI 訓練版權費",
-      "summary": "根據法庭文件揭露，Meta 曾推進名為「專案貝倫 (Project Vellum)」的大規模計畫，購買多達 2000 萬本實體書進行數位化以用於 AI 訓練。雖然此舉意在降低非法複製書籍的法律風險，但作者與出版商批評這是刻意規避支付 AI 訓練版權費的手段。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218485",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T17:04:36+09:00",
-      "keywords": [
-        "Meta",
-        "Project Vellum",
-        "AI 版權",
-        "書籍掃描"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek 推出新版本「DeepSeek-V4.1-Flash」，並採用華為 GPU 進行訓練",
-      "summary": "DeepSeek 公開了其 AI 模型新版本「DeepSeek-V4.1-Flash-1214」的權重，並採用了商用合規的 MIT 授權條款釋出。該版本在訓練過程中同時搭配使用了華為 GPU，並針對「RSI」相關能力進行了提升。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T17:04:30+09:00",
-      "keywords": [
-        "DeepSeek",
-        "DeepSeek-V4.1-Flash",
-        "MIT授權",
-        "華為 GPU"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12873,7 +12936,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hn": {
@@ -12881,7 +12944,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 34,
+      "count": 36,
       "error": null
     },
     "nvidia_dev": {
@@ -12909,7 +12972,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "mit_tr_ai": {
@@ -12925,11 +12988,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
