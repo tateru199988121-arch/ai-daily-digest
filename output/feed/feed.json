@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T08:31:28.467579+08:00",
+  "updated_at": "2026-12-18T09:00:49.629221+08:00",
   "entries": [
     {
       "title": "引用 Gilad Edelman 的觀點",
@@ -13290,66 +13290,6 @@
       "keywords": [
         "employment",
         "AI impact"
-      ],
-      "related": []
-    },
-    {
-      "title": "Baidu Unlimited-SVG：將圖片轉換為可編輯 SVG 程式碼的 AI 模型",
-      "summary": "這是一款能將一般圖片分析並重新繪製成結構化向量圖形（SVG）的多模態模型。它改善了以往大模型在轉換複雜圖片時的速度與成本問題，適合用於圖标、標誌與插圖的編輯。",
-      "url": "https://news.hada.io/topic?id=39015&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T09:50:02+09:00",
-      "keywords": [
-        "DeepSeek-OCR",
-        "SVG",
-        "multimodal"
-      ],
-      "related": []
-    },
-    {
-      "title": "Oracle 駁斥 AI 唱衰論，稱其 AI 基礎設施擴建資金已全面到位直到 2030 年",
-      "summary": "Oracle 強調其至 2030 年為止的 AI 基礎設施建設計畫皆已獲得充分資金支援，藉此反擊市場的擔憂。這顯示出該公司對於未來 AI 資料中心擴建的強烈企圖心與財務信心。",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T00:46:47+00:00",
-      "keywords": [
-        "Oracle",
-        "AI",
-        "資料中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "all-uncensored-ai：尋找並安裝適合你電腦的無檢索 AI 模型的工具",
-      "summary": "這是一個能透過單一指令分析電腦 GPU、VRAM 與儲存空間，並自動推薦並安裝本地無檢審 AI 模型的工具。它收錄了大量無檢審與原始模型，協助用戶輕鬆在本地端運行合適的 AI。",
-      "url": "https://news.hada.io/topic?id=39014&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T09:40:02+09:00",
-      "keywords": [
-        "Ollama",
-        "AI model",
-        "local LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "iPhone 使用者批評 Siri 在 LLM 時代的表現依然軟弱",
-      "summary": "有長期 iPhone 用戶在社群平台發文抱怨，Siri 在處理大型語言模型應有的基礎任務時表現依然不佳。使用者強烈希望蘋果未來能允許將 Siri 替換為其他優秀的 AI agent。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4o7b7t2hk2m",
-      "category": "應用",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-15T00:33:24.207000+00:00",
-      "keywords": [
-        "Siri",
-        "iPhone",
-        "LLM"
       ],
       "related": []
     }
