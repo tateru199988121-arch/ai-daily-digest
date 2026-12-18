@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-19T03:00:38.386172+08:00",
+  "updated_at": "2026-12-19T03:31:28.830815+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：morluto/rea",
+      "summary": "GitHub 熱門 AI 專案：morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "category": "開發工具",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-18T19:31:10+00:00",
+      "keywords": [
+        "morluto/rea",
+        "TypeScript",
+        "Reverse engineer"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "summary": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "開發工具",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-18T19:30:35+00:00",
+      "keywords": [
+        "NousResearch",
+        "hermes-agent",
+        "Python",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 Amazon Bedrock 上推出 GLM 5.4",
+      "summary": "Z.ai 的最新旗艦模型 GLM 5.4 現已在 Amazon Bedrock 上架。本文展示如何在 Bedrock 主控台上試用、透過 Python API 呼叫，並將其連接至 OpenCode 進行 AI 輔助編程。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-18T19:10:24+00:00",
+      "keywords": [
+        "GLM 5.4",
+        "Amazon Bedrock",
+        "OpenCode",
+        "Python"
+      ],
+      "related": []
+    },
     {
       "title": "PyTorch 與 vLLM 攜手 Hugging Face 優化容器映像檔",
       "summary": "PyTorch 與 vLLM 合作推出基於 Hugging Face Xet 技術的容器登錄檔，旨在優化 AI 開發環境的部署效率。目前該服務已進入封閉測試階段。",
@@ -13264,21 +13311,6 @@
         "Open Source"
       ],
       "related": []
-    },
-    {
-      "title": "使用 SageMaker AI 最佳化工具中的線上模型監控來監控、比較和改進模型",
-      "summary": "Amazon SageMaker AI 線上模型監控每幾分鐘就會根據品質標準對模型的即時回答進行評分，且無需真實標籤。我們透過 SageMaker AI 最佳化工具進行端到端設定，以捕捉檢索退化、對較便宜的模型進行影子測試並進行微調。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-compare-and-improve-models-with-generative-ai-online-model-monitoring-in-sagemaker-ai-optimizer/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-15T19:22:56+00:00",
-      "keywords": [
-        "Amazon",
-        "SageMaker AI",
-        "model monitoring"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13303,7 +13335,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "mistral": {
@@ -13311,7 +13343,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "theverge_ai": {
@@ -13343,7 +13375,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "pytorch": {
@@ -13367,11 +13399,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 31,
       "error": null
     },
     "inside_tw": {
