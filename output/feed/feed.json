@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T06:30:46.356260+08:00",
+  "updated_at": "2026-12-19T07:00:42.999503+08:00",
   "entries": [
+    {
+      "title": "Mathocalypse Tracker - 追蹤 100 個數學難題解決現況與 AI 貢獻度的服務",
+      "summary": "根據統計，在 2026 年 1 月受關注的 100 個數學難題中，有 41 個已記錄證明公開日且其中 40 個有 AI 參與。這顯示出 AI 對於解決複雜數學難題的貢獻正逐漸增加。",
+      "url": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T07:40:22+09:00",
+      "keywords": [
+        "Mathocalypse Tracker",
+        "AI",
+        "math"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 發表「Gemini Helium」，以高速低成本處理複雜任務並提供給免費使用者",
+      "summary": "Google 推出了強調處理速度與成本效益的新 AI 模型「Gemini Helium」，可加速複雜任務與並行 agent 處理。該模型維持價格不變，並將開放免費版 Gemini 應用程式使用。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-19T07:33:36+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Helium",
+        "AI model"
+      ],
+      "related": []
+    },
     {
       "title": "EFF呼籲Google允許所有用戶關閉搜尋中的AI，並推出移除擴充功能",
       "summary": "數位權利組織EFF呼籲Google讓用戶自由關閉搜尋結果中的AI功能，並同步推出了一款能自動移除Google與Bing搜尋中AI生成摘要的免費瀏覽器擴充功能。此舉反映出外界對於強行植入搜尋的AI內容的反彈與對自主選擇權的重視。",
@@ -61,6 +91,21 @@
         "PyTorch",
         "CUDA Graph",
         "Diffusion"
+      ],
+      "related": []
+    },
+    {
+      "title": "JPEG 函式庫 libjpeg-turbo的未來",
+      "summary": "由於 AI 導致bug報告暴增10倍且維護成本難以負荷，libjpeg-turbo 宣佈至少到 2028 年凍結新功能開發。這反映出開源專案在面對自動化工具帶來的龐大維護壓力時面臨的困境。",
+      "url": "https://news.hada.io/topic?id=39259&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T06:48:42+09:00",
+      "keywords": [
+        "libjpeg-turbo",
+        "open source",
+        "AI bugs"
       ],
       "related": []
     },
@@ -324,6 +369,21 @@
         "無人機",
         "Greyshark",
         "軍事通訊"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：obra/superpowers",
+      "summary": "這是一個結合 agentic 技能框架與軟體開發方法的熱門專案。它能協助開發者在軟體開發過程中更有效率地運用 AI 代理。",
+      "url": "https://github.com/obra/superpowers",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-18T17:52:18+00:00",
+      "keywords": [
+        "GitHub",
+        "agent",
+        "framework"
       ],
       "related": []
     },
@@ -3439,6 +3499,21 @@
         "3D Video Generation",
         "NVS",
         "Video Diffusion"
+      ],
+      "related": []
+    },
+    {
+      "title": "從更好的模型到透過 Etched 實現更快的推論",
+      "summary": "OpenAI 模型在 Etched 晶片上加速了推論速度。團隊在 28 小時內建置並優化了 Kimi-K3 核心，達到了預估效能上限的 97%。",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "Etched",
+        "inference"
       ],
       "related": []
     },
@@ -13196,87 +13271,11 @@
         "智慧醫療"
       ],
       "related": []
-    },
-    {
-      "title": "美國空軍參謀長親自上陣，F-15EX 首度指揮無人僚機試射 AIM-120",
-      "summary": "美國空軍參謀長威爾斯巴赫上將親自參與，由 F-15EX 戰機首度指揮無人僚機試射 AIM-120 飛彈。這項測試展現了軍事航空在無人系統協同作戰上的重大進展。",
-      "url": "https://technews.tw/2026/12/16/usafs-f15-ex-command-cca-to-fire-aim-120-for-the-first-time/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T23:00:14+00:00",
-      "keywords": [
-        "F-15EX",
-        "AIM-120",
-        "無人僚機"
-      ],
-      "related": []
-    },
-    {
-      "title": "埃森哲指出「現有業務 AI 化」的極限，應如何「重新打造」業務？",
-      "summary": "埃森哲指出，僅僅導入 AI 但維持原有業務流程將難以見效，企業必須從根本上「重新打造」業務流程。這點出了企業在 AI 轉型深水區時所必須面對的關鍵課題。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/15/news073.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T08:00:00+09:00",
-      "keywords": [
-        "アクセンチュア",
-        "AI 導入",
-        "業務改革"
-      ],
-      "related": []
-    },
-    {
-      "title": "datasette-agent-sandbox-sprites 0.1a0 發布",
-      "summary": "推出 Datasette Agent 的全新插件，讓代理程式會話能夠結合更多功能。這有助於擴充 Datasette Agent 的應用場景。",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-15T22:58:14+00:00",
-      "keywords": [
-        "Datasette",
-        "plugin",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0 發布",
-      "summary": "Simon Willison 發布了 datasette-agent-sandbox 0.1a0 的底層抽象層。這項工具為 Datasette Agent 提供基礎支援。",
-      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-15T22:50:58+00:00",
-      "keywords": [
-        "Datasette",
-        "agent",
-        "sandbox"
-      ],
-      "related": []
-    },
-    {
-      "title": "俄羅斯組織惡用AI假徵才誘騙至烏克蘭戰場，Anthropic、OpenAI與Meta聯手應對",
-      "summary": "Anthropic指出有俄羅斯組織利用Claude等AI工具進行假徵才，透過社群廣告偽裝成非戰鬥職缺來招募外國人並安裝監控應用程式。OpenAI與Meta也隨即調查並停止相關活動，其中Meta刪除了約1,400個帳號。這起事件凸顯了大型AI模型遭惡意利用於網路作戰與欺詐招募的資安風險。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004062/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T07:37:30+09:00",
-      "keywords": [
-        "Anthropic",
-        "OpenAI",
-        "Meta",
-        "Claude"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "deepmind": {
@@ -13364,7 +13363,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 31,
       "error": null
     },
     "inside_tw": {
