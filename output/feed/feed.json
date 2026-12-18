@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-18T08:01:01.465865+08:00",
+  "updated_at": "2026-12-18T08:31:28.467579+08:00",
   "entries": [
+    {
+      "title": "引用 Gilad Edelman 的觀點",
+      "summary": "本文引用了 Gilad Edelman 的言論，探討不作弊、堅持以傳統且痛苦的情感代價親自動手寫作的作家們所面臨的困境。",
+      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-18T00:27:27+00:00",
+      "keywords": [
+        "Gilad Edelman",
+        "寫作",
+        "文學"
+      ],
+      "related": []
+    },
+    {
+      "title": "NIST發布新版 AI 風險管理框架草案，強調持續風險評估與 AI 代理權限控管",
+      "summary": "因應生成式 AI 與代理式 AI 的發展，NIST 提出 AI 風險管理框架改版草案。此舉強調企業應從開發到營運持續進行測試與評估，並加強人工監督及 AI 代理的權限控管。",
+      "url": "https://www.ithome.com.tw/news/181372",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T08:00:00+08:00",
+      "keywords": [
+        "NIST",
+        "AI風險管理",
+        "AI agent",
+        "生成式AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Markdown 檔案成為 AI 時代的負債？Google 提出「知識標準化」的一手棋",
+      "summary": "Google Cloud 公布了名為「Open Knowledge Format」的開源格式，旨在將 AI agent 使用的知識以 Markdown 進行標準化。這能讓不同的 agent 跨廠商直接共用知識，提升互通性。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "keywords": [
+        "Google Cloud",
+        "AI agent",
+        "Markdown",
+        "Open Knowledge Format"
+      ],
+      "related": []
+    },
+    {
+      "title": "[AI領導者的書架] AI 導向",
+      "summary": "作者李開復分析了 AI 如何將智力資源大眾化，並探討企業面對的新競爭環境。文章建議組織重新設計，讓人類與 AI agent 合作，並強調以人類的洞察與勇氣創造新的差距。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218284",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T09:00:00+09:00",
+      "keywords": [
+        "AI agent",
+        "李開復",
+        "企業轉型"
+      ],
+      "related": []
+    },
     {
       "title": "ITDA Semiconductor：AI 程式碼僅是 80 分初稿，透過設計自動化大幅縮短晶片開發時間",
       "summary": "雖然 AI 能協助編寫程式碼，但在半導體設計現場中，要將生成內容轉化為實際產品仍需面對龐大的驗證與整合挑戰。ITDA Semiconductor 執行長指出，關鍵在於透過設計基礎設施來減少重複作業與累積專業知識，才能真正提升晶片開發效率。",
@@ -13290,126 +13352,6 @@
         "LLM"
       ],
       "related": []
-    },
-    {
-      "title": "「動口即可讓 AI 點擊」：OpenAI 推出全新電腦操作方式",
-      "summary": "OpenAI 推出了名為「Skydive」的全新電腦操作 AI 服務，使用者可以直接透過語音或文字指令來操控桌面應用程式。這項功能讓人們不需學習複雜軟體操作，即可直接用自然語言完成繁瑣的電腦任務。",
-      "url": "https://zdnet.co.kr/view/?no=20261215072651",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T09:24:42+09:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "面臨融資困境的英國 Enscale 考慮進行反向併購上市",
-      "summary": "英國 AI 雲端公司 Enscale 因資金籌措困難，正考慮透過與美國資料中心合作夥伴合併來實現上市與融資。由於遭遇多重挑戰，該公司的業務擴張腳步目前已受到牽制。",
-      "url": "https://zdnet.co.kr/view/?no=20261215084037",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T09:24:24+09:00",
-      "keywords": [
-        "Enscale",
-        "AI",
-        "資料中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 執行長對 AI 滅亡論踩煞車，但呼籲開發競爭應設速度限制",
-      "summary": "Anthropic 執行長 Dario Amodei 在採訪中反駁了 AI 將在十年內導致人類滅絕的極端機率，但仍重申需要透過法規來限制 AI 的開發速度。這反映了產業界對安全監管與發展速度之間的平衡考量。",
-      "url": "https://zdnet.co.kr/view/?no=20261215085518",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T09:24:10+09:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Oracle 雲端基礎設施營收暴增 146%，AI 投資效益全面顯現",
-      "summary": "受惠於大規模 AI 資料中心投資，Oracle 公布了優於市場預期的亮眼財報。其中雲端基礎設施營收大幅成長，推動整體營收顯著增加，不過龐大的資本支出也帶來了相應的財務負擔。",
-      "url": "https://zdnet.co.kr/view/?no=20261215090924",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T09:23:47+09:00",
-      "keywords": [
-        "Oracle",
-        "AI",
-        "雲端"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hanwha Vision 在韓國推出次世代影像監控解決方案 BLAZE",
-      "summary": "Hanwha Vision 於 판교 R&D 中心舉辦夥伴日，正式在韓國推出次世代影像監控解決方案 BLAZE。該產品結合了 AI 攝影機核心 SoC，旨在與國內合作夥伴擴大端到端解決方案的合作。",
-      "url": "https://zdnet.co.kr/view/?no=20261215090803",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T09:19:10+09:00",
-      "keywords": [
-        "Hanwha Vision",
-        "BLAZE",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "CodePreso 推動益山市製造業 AI 擴散與 AI 人才培育",
-      "summary": "韓國 AI 培訓企業 CodePreso 與益山市簽署投資協議後，公布了後續業務計畫。該計畫旨在協助當地製造企業導入 AI 以實現自動化，並推動實務 AI 教育。",
-      "url": "https://zdnet.co.kr/view/?no=20261215091003",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T09:10:03+09:00",
-      "keywords": [
-        "CodePreso",
-        "AI",
-        "製造業"
-      ],
-      "related": []
-    },
-    {
-      "title": "像 1995 年一樣來寫程式",
-      "summary": "文章探討不依賴複雜框架或 AI，僅透過文字編輯器與 HTML 來直接建立和管理網站。這種文字中心的網站檔案極小且載入快速，且無追蹤功能也能降低安全風險。",
-      "url": "https://news.hada.io/topic?id=39010&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T09:06:50+09:00",
-      "keywords": [
-        "HTML",
-        "文字編輯器",
-        "網頁開發"
-      ],
-      "related": []
-    },
-    {
-      "title": "Alpöge–Anonymous–Claude Lean 證明的驗證",
-      "summary": "本文探討了針對 Alpöge–Anonymous–Claude 的 Lean 形式化證明的驗證工作。這對於確保自動生成或輔助生成的數學與邏輯證明之正確性具有重要意義。",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
-      "category": "研究",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-15T00:05:28+00:00",
-      "keywords": [
-        "Lean",
-        "proof verification",
-        "Claude"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13442,7 +13384,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "theverge_ai": {
@@ -13450,7 +13392,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hn": {
@@ -13486,7 +13428,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -13502,7 +13444,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 37,
       "error": null
     },
     "inside_tw": {
@@ -13542,7 +13484,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 2,
       "error": null
     }
   }
