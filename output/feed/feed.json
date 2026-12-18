@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T13:01:00.308349+08:00",
+  "updated_at": "2026-12-18T13:31:33.662795+08:00",
   "entries": [
+    {
+      "title": "微軟 Copilot 用戶數倍增，但付費訂閱成長趨勢放緩",
+      "summary": "微軟企業級AI服務 Copilot 的用戶在一年內成長超過一倍，但付費訂閱的成長速度卻明顯放緩。截至9月底，MS 365 Copilot 的付費授權達到約3800萬席，季增幅度較前一季顯著下滑。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218613",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T14:18:07+09:00",
+      "keywords": [
+        "MS",
+        "Copilot",
+        "付費訂閱",
+        "AI 服務"
+      ],
+      "related": []
+    },
     {
       "title": "使用 NVIDIA Nemotron 3.5 Transcribe 進行阿拉伯語 ASR：為什麼提示詞語言很重要",
       "summary": "探討在使用 NVIDIA Nemotron 3.5 Transcribe 進行阿拉伯語自動語音識別（ASR）時，提示詞語言所扮演的重要角色與影響。這有助於開發者在處理多語言語音辨識任務時提升準確度。",
@@ -13,6 +29,22 @@
         "NVIDIA Nemotron",
         "ASR",
         "Arabic"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國商務部長：推動強制實施遠端切斷中國走私 AI 晶片的「殺戮開關」",
+      "summary": "美國政府計畫強制要求對中國走私的AI半導體引入能遠端終止運作的「殺戮開關」。針對輝達半導體的走私問題，美國商務部長在參議院聽證會上表示，計畫強制半導體製造商在軟體中加入類似GPS的位置追蹤功能。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218610",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T13:37:21+09:00",
+      "keywords": [
+        "AI 芯片",
+        "Kill Switch",
+        "商務部長",
+        "NVIDIA"
       ],
       "related": []
     },
@@ -616,6 +648,21 @@
       "related": []
     },
     {
+      "title": "記憶不代表正確：長視界 Agent 雖持有狀態卻不會進行檢查",
+      "summary": "語言 Agent 現在被指派執行遠超過單一上下文視窗的工作，這些工作依賴於狀態的累積與管理。然而研究發現，儘管 Agent 系統會壓縮上下文並讓模型寫入檔案來維持狀態，但這些狀態是否保持正確仍有疑問。",
+      "url": "https://huggingface.co/papers/2612.11030",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Language agents",
+        "Long-Horizon Agents",
+        "Context Window"
+      ],
+      "related": []
+    },
+    {
       "title": "Markdown 檔案成為 AI 時代的負債？Google 提出「知識標準化」的一手棋",
       "summary": "Google Cloud 公布了名為「Open Knowledge Format」的開源格式，旨在將 AI agent 使用的知識以 Markdown 進行標準化。這能讓不同的 agent 跨廠商直接共用知識，提升互通性。",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news055.html",
@@ -779,6 +826,21 @@
         "EMCoP",
         "cooperative perception",
         "multi-task"
+      ],
+      "related": []
+    },
+    {
+      "title": "ESPA：由消費者裝置上兆級參數模型驅動的高效且安全個人助理",
+      "summary": "個人AI助理能提升生產力，但雲端推論引發了隱私疑慮，而在消費級筆電與手機上執行前沿模型依然充滿挑戰。該研究的核心見解在於，透過特定技術可大幅提升本機裝置的有效推論能力。",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "ESPA",
+        "Personal AI assistants",
+        "Trillion-Parameter Models"
       ],
       "related": []
     },
@@ -12727,157 +12789,6 @@
         "論文"
       ],
       "related": []
-    },
-    {
-      "title": "加密本就不安全？阿莫戴：中國 AI 一年內掌握漏洞",
-      "summary": "Anthropic 執行長 Dario Amodei 指出，保護全球網路的密碼系統面臨威脅。他預警中國的 AI 技術將在一年內全面掌握現有的加密漏洞。",
-      "url": "https://infosecu.technews.tw/2026/12/15/encryption-never-secure-amodei-china-master-vulnerabilities-year/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T05:30:05+00:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "商品AI助理：條款查詢時間從15分鐘縮至15秒",
-      "summary": "國泰人壽運用檢索增強生成技術打造商品AI助理，讓員工能用日常語言快速查找保險條款。預計於2026年第四季正式上線，能大幅縮短查詢時間。這有效提升了理賠與客服人員的工作效率。",
-      "url": "https://www.ithome.com.tw/news/181324",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T13:29:00+08:00",
-      "keywords": [
-        "RAG",
-        "商品AI助理",
-        "保險條款"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓大眾 AI 服務「 모두의 AI」克服首日連線錯誤恢復正常，用戶評價兩極",
-      "summary": "南韓政府推出的大眾 AI 服務「모두의 AI」於 15 日正式上線，雖然上線初期因湧入大量流量導致連線故障，但隨後已修復。民眾對透過電話與 KakaoTalk 輕鬆存取的便利性反應不一，部分用戶則認為其實用性不及付費 AI。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218468",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T14:23:53+09:00",
-      "keywords": [
-        "모두의 AI",
-        "SK텔레콤",
-        "KT",
-        "카카오"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 熱潮後繼無力、似次貸危機？美銀示警硬著陸",
-      "summary": "美國銀行策略師針對近期科技股遭到拋售發出警告，指出 AI 熱潮帶來的財富激增情景類似次貸危機爆發前夕。市場需要防範經濟硬著陸的風險。",
-      "url": "https://finance.technews.tw/2026/12/15/bofa-warns-of-hard-landing/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T05:20:20+00:00",
-      "keywords": [
-        "美銀",
-        "次貸危機",
-        "硬著陸"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 狂熱降溫進入「冷靜期」？專家解析台股有實質獲利不易重演腰斬",
-      "summary": "AI 狂熱降溫引發科技股估值擔憂，投信法人分析指出，現階段產業具備實質獲利支撐，與過去的系統性危機不同。台股因此較不易重演全面腰斬的情況。",
-      "url": "https://finance.technews.tw/2026/12/15/risk-first/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T05:16:26+00:00",
-      "keywords": [
-        "AI 狂熱",
-        "台股",
-        "投信"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國參議員推動全面禁止支援中國 AI 開發，被稱「最強晶片禁令」",
-      "summary": "美國共和黨參議員喬伊·霍利提出「中國 AI 칩 금지법」，全面禁止美國對中國進行 AI 相關的技術、資本與聯合研究支援。此法案加強了對先進半導體、AI 晶片及智慧財產權轉移的管制。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218466",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T14:16:15+09:00",
-      "keywords": [
-        "AI 晶片",
-        "美國國會",
-        "中國"
-      ],
-      "related": []
-    },
-    {
-      "title": "專家籲輝達主動下修財測：有助費半築底反彈",
-      "summary": "近期 AI 概念股面臨集體修正，市場關注何時能止跌。投資機構 Klay Group 專家建議輝達主動下修財測，認為此舉有助於費城半導體指數築底反彈。",
-      "url": "https://finance.technews.tw/2026/12/15/nvidia-forecast-cut-could-help-philadelphia-semiconductor-index-bottom-out-and-rebound/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T05:10:39+00:00",
-      "keywords": [
-        "輝達",
-        "Nvidia",
-        "財測"
-      ],
-      "related": []
-    },
-    {
-      "title": "聯合國科學小組指出 AI 對兒童的 10 項風險與危害",
-      "summary": "聯合國的「AI 關於獨立國際科學パネル」發布了關於 AI 對兒童權利與安全影響的報告。研究人員在報告中警告，AI 可能對兒童造成性剝削、虐待及情感依賴等風險。",
-      "url": "https://gigazine.net/news/20261215-un-ai-harming-childrens-rights-safety/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T14:10:00+09:00",
-      "keywords": [
-        "聯合國",
-        "AI風險",
-        "兒童安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "紅帽修復超過1000個未公開的安全性漏洞，強化AI威脅應對",
-      "summary": "紅帽透過「Lightwell」工具尋找並修復了傳統安全工具難以偵測的軟體漏洞，涵蓋超過1000個新發現的漏洞。此舉旨在加強對AI基礎設施與企業Java環境的安全威脅應對能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261215140315",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T14:03:29+09:00",
-      "keywords": [
-        "Red Hat",
-        "Lightwell",
-        "security vulnerabilities"
-      ],
-      "related": []
-    },
-    {
-      "title": "用影片生成 AI「Kling 4.5 Preview」製作的「日本風動畫」令人驚艷",
-      "summary": "Kling 4.5 Preview 展現了動態的カメラワーク（鏡頭運鏡）與日本風戰鬥動畫的節奏感，角色崩壞少且表現力備受關注。這項成果讓許多人驚嘆 AI 動畫的發展速度。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004038/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T14:02:52+09:00",
-      "keywords": [
-        "Kling 4.5 Preview",
-        "影片生成AI",
-        "AI動畫"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12926,7 +12837,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 14,
       "error": null
     },
     "nvidia_dev": {
@@ -12974,7 +12885,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
