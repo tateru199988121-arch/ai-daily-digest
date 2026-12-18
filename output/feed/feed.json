@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T07:00:42.999503+08:00",
+  "updated_at": "2026-12-19T07:31:30.284546+08:00",
   "entries": [
+    {
+      "title": "ChatGPT 的 Skydive 語音控制功能現已登陸 Windows",
+      "summary": "OpenAI 繼本週稍早在 macOS 推出電腦端 Skydive 語音控制模式後，今日宣布該功能也正式支援 Windows 的 ChatGPT 桌面應用程式。同時，OpenAI 也暫時向更多平價的 ChatGPT 方案開放 Skydive 的存取權限。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-18T18:04:08-05:00",
+      "keywords": [
+        "ChatGPT",
+        "OpenAI",
+        "Windows",
+        "Skydive"
+      ],
+      "related": []
+    },
     {
       "title": "Mathocalypse Tracker - 追蹤 100 個數學難題解決現況與 AI 貢獻度的服務",
       "summary": "根據統計，在 2026 年 1 月受關注的 100 個數學難題中，有 41 個已記錄證明公開日且其中 40 個有 AI 參與。這顯示出 AI 對於解決複雜數學難題的貢獻正逐漸增加。",
@@ -13,6 +29,22 @@
         "Mathocalypse Tracker",
         "AI",
         "math"
+      ],
+      "related": []
+    },
+    {
+      "title": "FTC 與 DOJ 宣告反向併購須接受反壟斷審查",
+      "summary": "美國聯邦貿易委員會（FTC）與司法部（DOJ）針對科技巨頭透過「反向併購」吸收新創公司人才與技術的現象發布政策聲明。這項新規旨在加強審查大型企業在 AI 等領域的壟斷與人才收購行為。",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-18T17:37:33-05:00",
+      "keywords": [
+        "FTC",
+        "DOJ",
+        "AI",
+        "反壟斷"
       ],
       "related": []
     },
@@ -604,6 +636,22 @@
       "related": []
     },
     {
+      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
+      "summary": "根據美國西北大學醫學團隊的研究顯示，市面上十款 AI 皮膚癌檢測 App 在實測中沒有一款能同時通過準確度門檻。這突顯出醫療類 AI 應用在實際臨床與消費市場上的準確度仍有待加強。",
+      "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-18T16:00:59+00:00",
+      "keywords": [
+        "AI",
+        "醫療",
+        "App",
+        "皮膚癌"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 2026 年度回顧：代理時代的研究突破",
       "summary": "Google 回顧了 2026 年在 AI 代理領域的研究成果，展示了包括 Gemini Neon 與 Gemma 4 在內的新技術。這些進展標誌著 AI 正從單純的生成式模型轉向具備實際操作能力的代理時代。",
       "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -926,6 +974,22 @@
       "related": []
     },
     {
+      "title": "瞄準模型合併與效能退化診斷，Appier 三篇論文獲學術會議 ICLR 肯定",
+      "summary": "Appier 研究團隊針對模型合併與效能退化診斷提出的三篇論文，成功獲得頂級 AI 學術會議 ICLR 的肯定。這顯示台灣團隊在機器學習與模型優化領域的研究實力受到國際重視。",
+      "url": "https://technews.tw/2026/12/18/three-appier-papers-accepted-to-iclr/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-18T10:24:20+00:00",
+      "keywords": [
+        "Appier",
+        "ICLR",
+        "AI",
+        "論文"
+      ],
+      "related": []
+    },
+    {
       "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
       "summary": "Sustainable AI Group公布了新的AI用水足跡衡量方法，將晶片製造、資料中心冷卻及發電過程中的耗水全數納入計算。研究顯示，典型AI聊天任務中，發電環節的耗水量高達73%，且新方法也將地區水資源短缺程度納入考量。這項發現對於評估AI技術對環境的真實衝擊具有重要意義。",
       "url": "https://www.ithome.com.tw/news/181483",
@@ -998,6 +1062,22 @@
         "Xcode",
         "GitHub Copilot",
         "Apple"
+      ],
+      "related": []
+    },
+    {
+      "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
+      "summary": "台灣央行指出美國資料中心建置雖趨緩但不會停擺，並點出 AI 風險透過三個管道牽動國際股市。這反映出市場對 AI 基礎設施發展與地緣政治因素的敏感度正在升高。",
+      "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-18T09:20:37+00:00",
+      "keywords": [
+        "AI",
+        "Nvidia",
+        "資料中心",
+        "股市"
       ],
       "related": []
     },
@@ -13162,115 +13242,6 @@
         "AI安全"
       ],
       "related": []
-    },
-    {
-      "title": "研究員利用 AI 代理取得金鑰，成功破解 HDCP 保護的 HDMI 影片",
-      "summary": "研究員透過 AI 代理成功取得金鑰，破解了原本受 HDCP 保護的 HDMI 影片加密機制。這項突破突顯了 AI 代理在複雜資安與破解任務中的強大潛力。",
-      "url": "https://ccc.technews.tw/2026/12/16/ai-agents-crack-hdcp-protected-hdmi-video/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T23:30:34+00:00",
-      "keywords": [
-        "AI 代理",
-        "HDCP",
-        "HDMI"
-      ],
-      "related": []
-    },
-    {
-      "title": "CVS 強制使用的處方籤 App 利用使用者健康資訊訓練 AI 並販售廣告",
-      "summary": "Health100 的個人健康記錄（PHR）服務管理使用者的醫療紀錄，其對外溝通的 AI 服務與聊天機器人可能由外部廠商提供，並將使用者輸入的資料用於模型訓練。在使用者同意的情況下，敏感的健康資訊更可能被用於客製化廣告。這引發了外界對於醫療隱私與 AI 資料收集的擔憂。",
-      "url": "https://news.hada.io/topic?id=39074&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T08:23:35+09:00",
-      "keywords": [
-        "PHR",
-        "AI",
-        "CVS",
-        "隱私"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發表音樂生成 AI「Lyria 4」，支援哼唱生成與局部編輯",
-      "summary": "Google 發布了音樂生成 AI「Lyria 4」，能夠透過哼唱或歌聲生成長達 5 分鐘的高音質音樂，並支援歌詞、樂器等局部修改及翻譯。該技術預計將透過 Gemini API、Google Flow Music 以及 Gemini 與 YouTube 應用程式逐步推出。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004064/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T08:22:48+09:00",
-      "keywords": [
-        "Google",
-        "Lyria 4",
-        "Gemini API",
-        "AI 音樂"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 整合 Chat 與 Work，並與 Codex 共用使用量限制",
-      "summary": "ChatGPT 移除了 Chat 與 Work 的分頁區隔，讓使用者能在單一對話中處理簡單提問到複雜專案。同時，ChatGPT 與 Codex 現在共用使用量限制，即便額度用盡也能無限期使用 Instant 文字聊天。這項更新讓日常對話與複雜工作的切換更加流暢。",
-      "url": "https://news.hada.io/topic?id=39073&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T08:20:34+09:00",
-      "keywords": [
-        "ChatGPT",
-        "Codex",
-        "Chat",
-        "Work"
-      ],
-      "related": []
-    },
-    {
-      "title": "23 歲行銷工程師用 Claude Code 打造 AI 代理人團隊，坦言憂心勞動市場",
-      "summary": "舊金山新創公司 Lindy 的 23 歲行銷工程師利用 Claude Code 成功打造 AI 代理人團隊。這反映出 AI 工具正大幅加速工作流程，但也引發對勞動市場結構改變的擔憂。",
-      "url": "https://technews.tw/2026/12/16/23yo-marketing-engineer-builds-ai-agent-team-claude-code-labor-market-concerns/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T23:20:15+00:00",
-      "keywords": [
-        "Claude Code",
-        "AI 代理人",
-        "Lindy"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 與 OpenAI SDK 導致 Go 語言二進位檔暴增 75MB",
-      "summary": "一個小型 Go 專案僅呼叫基本的 LLM API，編譯後的二進位檔卻超過 100MB，其中 75MB 來自 Anthropic 與 OpenAI 兩大 SDK。主因是 Go 標準庫的執行期反射阻礙了未用程式碼的移除，導致未呼叫的方法也被打包進去。這凸顯了目前 AI 開發工具在打包瘦身與相依性管理上面臨的挑戰。",
-      "url": "https://news.hada.io/topic?id=39072&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T08:17:34+09:00",
-      "keywords": [
-        "Go",
-        "Anthropic",
-        "OpenAI",
-        "SDK"
-      ],
-      "related": []
-    },
-    {
-      "title": "Healthcare+ Expo Taiwan 2026：次世代醫療 AI 落地與生態系跨域整合",
-      "summary": "台灣醫療科技展展現次世代醫療 AI 的落地成果，顯示未來智慧醫療已不再侷限於演算法精確度。這代表產業正加速跨域整合，推動 AI 實際應用於醫療生態系。",
-      "url": "https://technews.tw/2026/12/16/healthcare-expo-taiwan-2026/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T23:00:58+00:00",
-      "keywords": [
-        "Healthcare+ Expo Taiwan",
-        "醫療 AI",
-        "智慧醫療"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13307,7 +13278,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 2,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -13363,7 +13334,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 33,
       "error": null
     },
     "inside_tw": {
@@ -13403,7 +13374,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
