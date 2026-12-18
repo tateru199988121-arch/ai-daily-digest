@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-18T10:01:26.582330+08:00",
+  "updated_at": "2026-12-18T10:08:07.719107+08:00",
   "entries": [
+    {
+      "title": "Meta 的大型 AI 資料中心正考驗國會的新許可法案",
+      "summary": "為了滿足 Meta 在路易斯安那州規劃中的 AI 資料中心龐大電力需求，當地公用事業計畫建造七座新天然氣發電廠。這突顯了耗能巨大的 AI 設施可能在公用事業轉嫁成本時，導致當地居民面臨更高電費的爭議。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-17T21:01:55-05:00",
+      "keywords": [
+        "Meta",
+        "AI 資料中心",
+        "發電廠",
+        "能源"
+      ],
+      "related": []
+    },
+    {
+      "title": "One 取得 One Store 100% 股權，由張賢局代表兼任",
+      "summary": "One 公司透過概括性股份交換完成收購，將 One Store 納為完全子公司。張賢局代表將同時擔任兩家公司領導人，推動應用程式商店結合 AI 與區塊鏈遊戲平台的發展。",
+      "url": "https://zdnet.co.kr/view/?no=20261218105355",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T10:53:55+09:00",
+      "keywords": [
+        "One Store",
+        "張賢局",
+        "AI",
+        "區塊鏈"
+      ],
+      "related": []
+    },
     {
       "title": "數學家發起連署抗議，批 Anthropic 對 ABC 猜想等證明程式碼進行難読化是「反科學」",
       "summary": "美國康乃狄克大學數學家洛薩諾＝ロブレド發表公開書簡，嚴厲批評 Anthropic 研究人員公開數學研究成果的方法「反科學」。他呼籲數學界停止與該研究團隊合作，並已開始募集抗議署名。",
@@ -32,6 +64,38 @@
       "related": []
     },
     {
+      "title": "KT 針對國家有功人員長者舉辦預防電信詐騙與 AI 教育",
+      "summary": "KT 為了提升高齡族群的數位能力並預防金融詐騙，在大邱舉辦針對 30 名國家有功老人的專屬培訓。課程內容涵蓋防範電信詐騙技巧以及 AI 服務的實際應用。",
+      "url": "https://zdnet.co.kr/view/?no=20261218104811",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T10:49:59+09:00",
+      "keywords": [
+        "KT",
+        "AI 教育",
+        "防詐騙",
+        "高齡族群"
+      ],
+      "related": []
+    },
+    {
+      "title": "Purple Net 提供中小企業與小商戶免費網路安全檢測服務",
+      "summary": "針對缺乏資安專業人才與預算的企業，Purple Net 推動 AI 驅動的網路安全支援計畫。透過「Security Lynx」平台免費檢測網站漏洞與個人資安風險，並提供改善報告以協助防範。",
+      "url": "https://zdnet.co.kr/view/?no=20261218104713",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T10:47:21+09:00",
+      "keywords": [
+        "Purple Net",
+        "網路安全",
+        "AI 檢測",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "Muse 在日本推出可進行「視訊通話」的語音模式，提供 21 種聲音選擇",
       "summary": "Muse 應用程式在日本推出了全新的語音模式，用戶點擊畫面右上角的電話圖示即可與 Muse 進行即時語音對話，對話過程中 Muse 的表情也會隨之變化。服務提供包含「清爽的單車」等 21 種不同的聲音供用戶選擇。",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
@@ -47,6 +111,22 @@
       "related": []
     },
     {
+      "title": "現在不使用 AI，真的會被時代遠遠拋在後面嗎？",
+      "summary": "面對日新月異的 AI 技術，許多人質疑現在學習是否為時過早或只是浪費時間。本文探討了在 GPT、Gemini、Claude 等工具輩出的時代下，持續使用與學習 AI 的根本意義與重要性。",
+      "url": "https://zdnet.co.kr/view/?no=20261218101759",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T10:37:10+09:00",
+      "keywords": [
+        "GPT",
+        "Gemini",
+        "Claude",
+        "AI 趨勢"
+      ],
+      "related": []
+    },
+    {
       "title": "GitHub 公布「Pull request artifacts」公開預覽，支援附加圖片、圖表等內容",
       "summary": "GitHub 推出了全新「Pull request artifacts」功能並展開公開預覽，允許開發者在プルリクエスト中附加圖片、圖表和圖像。這能有效幫助團隊成員更好地理解程式碼變更與設計意圖。",
       "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
@@ -58,6 +138,22 @@
         "GitHub",
         "Pull request artifacts",
         "パブリックプレビュー"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車集團砸 10 兆韓元投資新萬金 AI 資料中心，預計明年 3 月動工",
+      "summary": "現代汽車集團將新萬金 AI 資料中心的投資規模從原先的 5 兆 8000 億韓元調高至 10 兆韓元。此設施將作為內化自動駕駛與機器人等 Physical AI 技術的核心據點，預計於明年 3 月動工並在 2029 年投入運作。",
+      "url": "https://zdnet.co.kr/view/?no=20261218094027",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T10:35:01+09:00",
+      "keywords": [
+        "現代汽車集團",
+        "AI 資料中心",
+        "Physical AI",
+        "新萬金"
       ],
       "related": []
     },
@@ -88,6 +184,21 @@
         "Thinking Machines",
         "Murati",
         "AI model"
+      ],
+      "related": []
+    },
+    {
+      "title": "KTis，KT Plaza 5家分店支援 AI 口譯與換匯服務",
+      "summary": "KTis 宣佈在 5 家 KT Plaza 門市試行外國人專屬服務，將通訊服務擴展至金融與生活領域。現場結合 AI 口譯、外國人專用資費方案及換匯等生活密着型服務，提升外國旅客便利性。",
+      "url": "https://zdnet.co.kr/view/?no=20261218095607",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T10:30:58+09:00",
+      "keywords": [
+        "KTis",
+        "AI 口譯",
+        "KT Plaza"
       ],
       "related": []
     },
@@ -13207,22 +13318,6 @@
         "Tetris"
       ],
       "related": []
-    },
-    {
-      "title": "展示GN：免安裝、在瀏覽器直接執行的12款單一HTML5迷妳遊戲（包含Orbital Slingshot）",
-      "summary": "本文整理並開源了12款不需要額外組建或安裝引擎、僅靠單一HTML5檔案即可在瀏覽器運行的迷妳遊戲。其中包含方便直接操作體驗、程式碼僅103行的重力場拼圖遊戲 Orbital Slingshot。",
-      "url": "https://news.hada.io/topic?id=39022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T11:06:25+09:00",
-      "keywords": [
-        "HTML5",
-        "Orbital Slingshot",
-        "Open Source",
-        "Mini Game"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13259,7 +13354,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
