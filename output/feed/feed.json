@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-19T04:32:51.240193+08:00",
+  "updated_at": "2026-12-19T05:01:00.767729+08:00",
   "entries": [
+    {
+      "title": "Anthropic 希望放慢 AI 開發步伐，華爾街則押注加速發展",
+      "summary": "華爾街預測 Anthropic 的營收將達到數兆美元，儘管該公司、安全研究人員和議員紛紛呼籲限制強大 AI 模型的開發速度。這凸顯了商業利益與 AI 安全監管之間的張力。",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-18T20:48:26+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI development",
+        "Wall Street",
+        "Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "我今天從 Google 辭職了，我領導 AI 可解釋性團隊 3 年",
+      "summary": "一位領導 Google AI 可解釋性團隊長達三年的主管宣佈辭職，引發外界對大型科技公司內部 AI 研發與安全方向的關注。這反映了 AI 頂尖人才流動以及對模型可解釋性議題的重視。",
+      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-18T20:30:37+00:00",
+      "keywords": [
+        "Google",
+        "AI interpretability",
+        "Resignation"
+      ],
+      "related": []
+    },
     {
       "title": "Hacker News 社群討論：是否應建立專屬的 /meet 交流頁面？",
       "summary": "Hacker News 社群正討論是否應建立 /meet 頁面以促進成員間的交流。在 AI 浪潮下，社群認為透過人際互動激發創意對於尋找優質點子至關重要。",
@@ -492,6 +523,21 @@
         "Anna's Archive",
         "Anthropic",
         "AI 訓練"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia 平穩的利潤率值得更多審查",
+      "summary": "這則新聞探討了 Nvidia 的利潤率表現，認為其平穩的數據背後值得外界更多的審查與關注。這有助於投資人與產業分析師更深入了解其財務結構與市場主導地位。",
+      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-18T15:26:17+00:00",
+      "keywords": [
+        "Nvidia",
+        "Profit Margins",
+        "Financials"
       ],
       "related": []
     },
@@ -13267,97 +13313,6 @@
         "版權"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 與國家網絡總監辦公室在安全領域合作",
-      "summary": "美國 OpenAI 宣布與國家網絡總監辦公室簽署網絡安全合作備忘錄。雙方將共同分享 AI 遭惡用的動向以及零日漏洞等關鍵資安情資。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004059/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T06:00:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "資安",
-        "政策合作"
-      ],
-      "related": []
-    },
-    {
-      "title": "新型網路攻擊正針對編碼代理發動攻擊",
-      "summary": "一種新型病毒透過竄改目標的設定檔來發動攻擊，而這些設定檔會在每次 AI 代理啟動對話時被讀取。這顯示出針對 AI 開發工具的新威脅正在浮現。",
-      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T20:49:47+00:00",
-      "keywords": [
-        "AI agent",
-        "網路安全",
-        "資安攻擊"
-      ],
-      "related": []
-    },
-    {
-      "title": "CVS 強制處方 App 訓練 AI 並根據健康資訊販售廣告",
-      "summary": "CVS 推出的強制性處方 App 引發關注，該應用被指控利用用戶的健康資訊來訓練 AI 並販售廣告。這引發了外界對於醫療隱私與資料安全的大規模討論。",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-15T20:48:44+00:00",
-      "keywords": [
-        "CVS",
-        "AI privacy",
-        "health data"
-      ],
-      "related": []
-    },
-    {
-      "title": "Churchill Downs 在 Amazon Bedrock 上準備 Paddock PRO 以應對賽馬大賽規模",
-      "summary": "Churchill Downs 透過 AWS 團隊合作，在 Amazon Bedrock 上優化其代理式 AI 投注助手 Paddock PRO。團隊針對流量限制、提示詞與工具調用進行優化，以順利支應大規模的賽事需求。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-churchill-downs-prepared-paddock-pro-for-derby-scale-on-amazon-bedrock/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-15T20:43:18+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "AWS",
-        "Agentic AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenPilot 1.0 發布，將轉向、加速與煞車整合至單一 AI 模型",
-      "summary": "開源駕駛輔助系統 openpilot 在推出 10 年後迎來 1.0 版本，首次將轉向、加速與煞車整合至單一的端到端 AI 模型中。系統透過學習大量實際駕駛影片，實現更自然的車輛控制與導航。",
-      "url": "https://news.hada.io/topic?id=39068&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T05:34:32+09:00",
-      "keywords": [
-        "OpenPilot",
-        "comma.ai",
-        "自動駕駛",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "學者呼籲 Google Books 開放 LLM 存取權限",
-      "summary": "有學者在社群平台表達強烈願望，希望 Google Books 能至少對學者開放大型語言模型的存取權限。此舉能解鎖大量珍貴且未曾被人閱讀過的文獻資料數據寶庫。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qce2qpn22d",
-      "category": "應用",
-      "score": 5,
-      "source": "bluesky",
-      "published_at": "2026-12-15T20:34:00.253000+00:00",
-      "keywords": [
-        "Google Books",
-        "LLM",
-        "學術研究"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13390,7 +13345,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "theverge_ai": {
@@ -13402,7 +13357,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -13450,7 +13405,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 31,
       "error": null
     },
     "inside_tw": {
