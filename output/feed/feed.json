@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T05:01:00.767729+08:00",
+  "updated_at": "2026-12-19T05:33:02.856283+08:00",
   "entries": [
+    {
+      "title": "Google 推出「Gemini Helium」：效能與 Opus 5.5 相當但成本僅三分之一",
+      "summary": "Google 推出專為大型工作處理、程式碼編寫與 AI 代理執行的最新中級模型 Gemini Helium。其綜合評測與 Anthropic 的 Claude Opus 5.5 同級，但成本大幅降低，並已被採用為 Gemini Agent 的基礎模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T06:07:52+09:00",
+      "keywords": [
+        "Google",
+        "Gemini Helium",
+        "Claude Opus 5.5",
+        "Gemini Agent"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 希望放慢 AI 開發步伐，華爾街則押注加速發展",
       "summary": "華爾街預測 Anthropic 的營收將達到數兆美元，儘管該公司、安全研究人員和議員紛紛呼籲限制強大 AI 模型的開發速度。這凸顯了商業利益與 AI 安全監管之間的張力。",
@@ -29,6 +45,22 @@
         "Google",
         "AI interpretability",
         "Resignation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN：使用單張 RTX 3090 執行 Mistral 5 Nano (95B) 達到每秒 107.9 個 token (chonk.cpp)",
+      "summary": "開發者分享了使用 chonk.cpp 工具，在單張 RTX 3090 顯示卡上運行 Mistral 5 Nano (95B) 模型的高效能表現。這項技術大幅提升了大模型的本地執行速度，對於硬體資源有限的開發者而言是一大突破。",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-18T19:57:18+00:00",
+      "keywords": [
+        "RTX 3090",
+        "Mistral 5 Nano",
+        "chonk.cpp",
+        "LLM"
       ],
       "related": []
     },
@@ -13297,22 +13329,6 @@
         "decision model"
       ],
       "related": []
-    },
-    {
-      "title": "紐約時報與 Google 達成 AI 內容授權協議",
-      "summary": "《紐約時報》宣布與 Google 達成多年的 AI 內容授權協議。根據協議，Google 可以利用該報文章來訓練 AI 模型，並在其 AI 產品中呈現文章摘要與節錄。",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T16:09:49-05:00",
-      "keywords": [
-        "Google",
-        "The New York Times",
-        "AI 授權",
-        "版權"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13357,7 +13373,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
@@ -13377,7 +13393,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "pytorch": {
@@ -13397,7 +13413,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "arstechnica_ai": {
@@ -13405,7 +13421,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
