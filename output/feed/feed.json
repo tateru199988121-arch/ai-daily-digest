@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-19T07:31:30.284546+08:00",
+  "updated_at": "2026-12-19T07:54:50.584190+08:00",
   "entries": [
+    {
+      "title": "a16z 明星合伙人 Martin Casado 談為何我們不該害怕 AI 資安末日",
+      "summary": "知名創投 Andreessen Horowitz 的 AI 投資人 Martin Casado 表示，在眾多讓他擔憂的 AI 議題中，網路安全反而是他最不害怕的一項。這為當前的 AI 資安恐慌提供了不同的產業視角。",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-18T23:43:27+00:00",
+      "keywords": [
+        "a16z",
+        "Martin Casado",
+        "cybersecurity",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "在機器碼層級對 Signal 的安全性進行形式化驗證",
+      "summary": "Google DeepMind 的 AlphaProof Code 成功證明了 Signal 協定參考實作 libsignal 的編譯機器碼符合主要的安全與正確性需求。驗證範圍包含順방향 비밀성、訊息機密性以及抵禦未來量子攻擊的能力。",
+      "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T08:33:21+09:00",
+      "keywords": [
+        "AlphaProof Code",
+        "Signal",
+        "Google DeepMind",
+        "security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Intel 次世代筆電 CPU「Nova Lake」輪廓曝光，搭載 70 TOPS NPU",
+      "summary": "HP 在美國的「Amplify 2026」活動中，提前揭露了搭載 Intel 次世代處理器 Core Ultra 系列 4（Nova Lake）的企業用筆電規格。資料顯示該處理器將具備最高 70 TOPS 的 NPU AI 處理效能。",
+      "url": "https://zdnet.co.kr/view/?no=20261218170458",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T08:21:27+09:00",
+      "keywords": [
+        "Intel",
+        "Nova Lake",
+        "NPU",
+        "HP"
+      ],
+      "related": []
+    },
     {
       "title": "ChatGPT 的 Skydive 語音控制功能現已登陸 Windows",
       "summary": "OpenAI 繼本週稍早在 macOS 推出電腦端 Skydive 語音控制模式後，今日宣布該功能也正式支援 Windows 的 ChatGPT 桌面應用程式。同時，OpenAI 也暫時向更多平價的 ChatGPT 方案開放 Skydive 的存取權限。",
@@ -2988,6 +3036,22 @@
         "AI Agents",
         "Search",
         "Post-training"
+      ],
+      "related": []
+    },
+    {
+      "title": "Qodo 進行程式碼審查速度提升 1.5 倍且減少 50% Token 消耗",
+      "summary": "GPT-5.6 相較於 GPT-5.5 加快了審查速度並減少 Token 使用量，而 GPT-6 則使使用者採納的臭蟲修復比例提高了 20%。這項改進有助於開發者更有效率地進行程式碼品質控管。",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:openai",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "GPT-5.6",
+        "GPT-6",
+        "Qodo",
+        "code review"
       ],
       "related": []
     },
@@ -13164,89 +13228,11 @@
         "Semantic Segmentation"
       ],
       "related": []
-    },
-    {
-      "title": "使用 Fly Sprites 作為 Datasette Agent 的沙盒程式碼執行環境",
-      "summary": "Fly.io 發布了 Sprites 2.0，並展示如何將其用作 Datasette Agent 的沙盒執行環境。這提供了一個安全且隔離的程式碼執行方案。",
-      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-15T23:54:07+00:00",
-      "keywords": [
-        "Fly.io",
-        "Datasette",
-        "sandbox"
-      ],
-      "related": []
-    },
-    {
-      "title": "保險巨頭 Allstate 坦承大規模技術故障是由 AI 驅動的網路攻擊所引起",
-      "summary": "保險巨頭 Allstate 證實其遭遇的大規模技術中斷是由 AI 驅動的網路攻擊所導致。公司目前仍在調查事件的範圍與影響程度，但堅稱預期不會造成重大的財務衝擊。這顯示出企業正面臨越來越多利用人工智慧發動的高級網路安全威脅。",
-      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T23:48:41+00:00",
-      "keywords": [
-        "Allstate",
-        "網路攻擊",
-        "資安",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "實測 Gemini、ChatGPT 與 Claude 單次耗電：文字提問很省電，推理與代理模型才是吃電關鍵",
-      "summary": "Google 在技術論文中詳細估算各大 AI 模型的耗電量，指出簡單文字提問相對省電，而推理與代理模型才是耗電的關鍵。這有助於外界評估未來 AI 資料中心的能源需求。",
-      "url": "https://technews.tw/2026/12/16/ai-model-power-consumption-truth/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T23:40:55+00:00",
-      "keywords": [
-        "Gemini",
-        "ChatGPT",
-        "Claude",
-        "耗電量"
-      ],
-      "related": []
-    },
-    {
-      "title": "社群討論：Hacker News 是否變得越來越慢？",
-      "summary": "許多使用者在 Hacker News 上感受到頁面跳轉的明顯延遲。快速的頁面切換向來是該網站的特色，目前尚不清楚延遲的主因是個人網路環境、網站本身的問題，或是受 AI 時代資訊收集與自動化腳本的影響。這反映了網站效能與現代網路爬蟲負載之間的討論。",
-      "url": "https://news.hada.io/topic?id=39075&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T08:35:04+09:00",
-      "keywords": [
-        "Hacker News",
-        "網頁效能",
-        "AI時代"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 安全審計員 Goodfire 獲得 2 億美元融資，估值達 21 億美元",
-      "summary": "於 2024 年創立的 Goodfire 獲得了 2 億美元融資，估值達到 21 億美元。該公司是少數被 OpenAI 聘用來協助理解與控制強大 AI 模型的安全審計機構之一。這顯示出業界對 AI 模型安全與可解釋性研究的重視與資金投入不斷增長。",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T23:35:00+00:00",
-      "keywords": [
-        "Goodfire",
-        "OpenAI",
-        "融資",
-        "AI安全"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "deepmind": {
@@ -13274,7 +13260,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "theverge_ai": {
@@ -13334,7 +13320,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 33,
+      "count": 32,
       "error": null
     },
     "inside_tw": {
