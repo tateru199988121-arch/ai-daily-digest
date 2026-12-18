@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-18T09:30:40.548600+08:00",
+  "updated_at": "2026-12-18T10:01:26.582330+08:00",
   "entries": [
+    {
+      "title": "數學家發起連署抗議，批 Anthropic 對 ABC 猜想等證明程式碼進行難読化是「反科學」",
+      "summary": "美國康乃狄克大學數學家洛薩諾＝ロブレド發表公開書簡，嚴厲批評 Anthropic 研究人員公開數學研究成果的方法「反科學」。他呼籲數學界停止與該研究團隊合作，並已開始募集抗議署名。",
+      "url": "https://gigazine.net/news/20261218-anthropic-math-proof-petition/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T10:53:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "ABC予想",
+        "数学者"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 新增主畫面小工具功能，用說的就能製作倒數、行程與計分板",
+      "summary": "Anthropic 本週為 Claude 推出主畫面小工具 beta 版，訂閱用戶只要在對話中描述需求，就能讓 Claude 自動生成倒數、行程提醒或計分板等小工具並放置於手機主畫面。這項功能讓 AI 互動更貼近日常應用，但每個小工具僅能連接一個 App 且有使用次數限制。",
+      "url": "https://www.inside.com.tw/article/43189-claude-home-screen-widgets-ios-android-beta-pro-max-ultra-connected-app-usage-limits",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-18T09:50:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "小工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "Muse 在日本推出可進行「視訊通話」的語音模式，提供 21 種聲音選擇",
+      "summary": "Muse 應用程式在日本推出了全新的語音模式，用戶點擊畫面右上角的電話圖示即可與 Muse 進行即時語音對話，對話過程中 Muse 的表情也會隨之變化。服務提供包含「清爽的單車」等 21 種不同的聲音供用戶選擇。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004175/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T10:45:13+09:00",
+      "keywords": [
+        "Muse",
+        "ボイスモード",
+        "リアルタイム"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 公布「Pull request artifacts」公開預覽，支援附加圖片、圖表等內容",
+      "summary": "GitHub 推出了全新「Pull request artifacts」功能並展開公開預覽，允許開發者在プルリクエスト中附加圖片、圖表和圖像。這能有效幫助團隊成員更好地理解程式碼變更與設計意圖。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004172/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T10:36:44+09:00",
+      "keywords": [
+        "GitHub",
+        "Pull request artifacts",
+        "パブリックプレビュー"
+      ],
+      "related": []
+    },
+    {
+      "title": "11 月大規模障礙的真正原因？五成 IT 責任者選擇「倉促修補」",
+      "summary": "針對 2026 年 11 月發生的連串大規模 IT 障礙，一項針對美國企業的調查顯示，有高達 48% 的 IT 責任者將原因歸咎於對新發現缺陷進行了「倉促的修補」。這凸顯出企業在應對資安與系統問題時的壓力與風險管控挑戰。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news049.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-18T10:35:00+09:00",
+      "keywords": [
+        "IT 障害",
+        "パッチ",
+        "IT 責任者"
+      ],
+      "related": []
+    },
+    {
+      "title": "Thinking Machines 在預告七個月後推出即時 AI 模型有限預覽",
+      "summary": "經歷動盪的一年後，Murati 旗下的 Thinking Machines 終於推出了承諾已久的即時 AI 模型有限預覽。這項小型但真實的進展，展現了該團隊在產品落地上的實力。",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-18T01:32:25+00:00",
+      "keywords": [
+        "Thinking Machines",
+        "Murati",
+        "AI model"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
       "summary": "Anthropic推出了Claude Conjectures，公開由AI代理人與人類共同提出的數百項生物學猜想，並提供總額高達1億美元的研究補助。此舉旨在鼓勵全球科學家驗證這些猜想，推動AI在生物學領域的研究發展。",
@@ -13133,96 +13223,6 @@
         "Mini Game"
       ],
       "related": []
-    },
-    {
-      "title": "台積電揭 AI 記憶體頻寬藍圖：2029 年 3D 堆疊 SRAM 頻寬較 2024 年增 830 倍",
-      "summary": "台積電在歐洲 OIP 生態系研討會上公佈了最新的 AI 記憶體頻寬藍圖，預期 2029 年的 3D 堆疊 SRAM 頻寬將較 2024 年大幅增加。這顯示先進封裝與記憶體整合技術將持續支撐未來 AI 算力需求。",
-      "url": "https://technews.tw/2026/12/15/tsmc-targets-830x-ai-memory-bandwidth-leap-by-2029-with-3d-stacked-sram/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:00:17+00:00",
-      "keywords": [
-        "台積電",
-        "SRAM",
-        "CoWoS",
-        "HBM"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 用電成長考驗電網韌性，台電推動供需有效配置",
-      "summary": "隨著 AI 與半導體產業快速發展，其帶來的高用電量與高用電密度特性正嚴峻考驗電網韌性。台電為此積極推動電力供需的有效配置，確保產業命脈的穩定供電。",
-      "url": "https://technews.tw/2026/12/15/taipower-power-grid-ai-data-center/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:00:01+00:00",
-      "keywords": [
-        "台電",
-        "AI power consumption",
-        "grid resilience"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash-1214 免費開源，效能足以媲美 GPT-6.2 Sol 與 Claude Opus 5.5 並支援 3D 模型建立",
-      "summary": "中國企業 DeepSeek 無償公開了開源權重的 AI 模型「DeepSeek-V4.1-Flash-1214」。該模型在效能上可與多款頂尖模型匹敵，甚至具備建立 3D 模型的能力。",
-      "url": "https://gigazine.net/news/20261215-deepseek-v4-1-flash-1214/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T10:44:00+09:00",
-      "keywords": [
-        "DeepSeek",
-        "open-weight",
-        "AI model"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 竊聽疑慮難消 Apple Watch 兩大新功能延後上線",
-      "summary": "由於 AI 穿戴裝置引發的隱私與竊聽疑慮持續發酵，蘋果公司證實旗下 Apple Watch 的兩項新功能將延後上線。這反映出科技大廠在推動 AI 功能時，正面臨越來越高的隱私合規壓力。",
-      "url": "https://technews.tw/2026/12/15/ai-eavesdropping-concerns-apple-watch-delays-new-features/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T01:40:38+00:00",
-      "keywords": [
-        "Apple Watch",
-        "privacy",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Oxide 的技術審查方式",
-      "summary": "Oxide 將技術審查視為團隊共享責任以及確保程式碼易於維護的重要過程。其中特別強調工程師必須親自閱讀並審查包含透過 LLM 產生的程式碼，才能提交給同事進行進一步審查。",
-      "url": "https://news.hada.io/topic?id=39021&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T10:39:36+09:00",
-      "keywords": [
-        "code review",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 免費公開對抗 Muse 的「Gemini Agent」，日本尚未推出，與現有 Tasks 有何不同",
-      "summary": "Google 重新整合現有的代理功能，並透過與 Gmail、Google Calendar 等龐大自社服務的深度整合來應對市場競爭。目前該功能正在陸續推出，但各地區開放時程有所不同。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004031/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T10:35:41+09:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "AI agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13255,7 +13255,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "theverge_ai": {
@@ -13263,7 +13263,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 19,
+      "count": 16,
       "error": null
     },
     "hn": {
@@ -13315,11 +13315,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 36,
+      "count": 31,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
