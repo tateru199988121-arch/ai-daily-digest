@@ -1,6 +1,100 @@
 {
-  "updated_at": "2026-12-19T02:00:51.521499+08:00",
+  "updated_at": "2026-12-19T02:30:41.896535+08:00",
   "entries": [
+    {
+      "title": "理解AI agent成本：透過Amazon Bedrock AgentCore實現agent級別的成本可視性",
+      "summary": "由於AI agent會在執行時期自主選擇執行路徑，導致其成本難以預測。Amazon Bedrock AgentCore Observability系列文章探討了成本可視性，說明如何將預估成本歸因於agent、工作階段、追蹤與跨度。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-18T18:17:12+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "AI agent",
+        "成本可視性"
+      ],
+      "related": []
+    },
+    {
+      "title": "無人機群像海豚般通訊，在獵殺潛艇時隱藏軍事通訊",
+      "summary": "歐洲正購買Greyshark無人機來保護海底網際網路電纜並繪製海軍水雷地圖。這些無人機透過模仿海豚的通訊方式，在獵殺潛艇的任務中隱藏軍事通訊。",
+      "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-18T17:59:32+00:00",
+      "keywords": [
+        "無人機",
+        "Greyshark",
+        "軍事通訊"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI Skydive的Go語言開源替代方案，記憶體使用量約30MB",
+      "summary": "Dive Makeup是一款能在桌面上即時繪製註解、以語音引導操作並在獲得授權後直接操作電腦的AI助理。該工具採用純Go與MyGo原生GPU實作，不需Electron或WebView，常駐記憶體僅約30MB，支援多種作業系統。",
+      "url": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T02:47:27+09:00",
+      "keywords": [
+        "Dive Makeup",
+        "Go",
+        "開源",
+        "AI 助理"
+      ],
+      "related": []
+    },
+    {
+      "title": "在深圳與AI合作，15天內打造首款硬體空氣品質測量儀 Piaf",
+      "summary": "一名初次接觸PCB設計與CAD的開發者，在中國深圳透過Gemini協助，在15天內成功打造出空氣質測量儀Piaf。藉由讓AI處理電路設計與審查，並讓所有agent參考Git管理的同一個設計檔，大幅加速了硬體開發流程。",
+      "url": "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T02:44:27+09:00",
+      "keywords": [
+        "Gemini",
+        "硬體開發",
+        "Piaf",
+        "PCB"
+      ],
+      "related": []
+    },
+    {
+      "title": "設計師在AI評估中應用的以人為本方法",
+      "summary": "即使AI通過所有技術評估，使用者仍可能感到不便或盲目信任錯誤答案，因此設計師應從制定AI品質標準階段就參與其中。Figma在評估AI工具Make時，讓設計師和產品經理從結果運作、視覺完成度與使用意願進行雙重評分。",
+      "url": "https://news.hada.io/topic?id=39243&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T02:23:56+09:00",
+      "keywords": [
+        "Figma",
+        "Make",
+        "AI 評估",
+        "以人為本"
+      ],
+      "related": []
+    },
+    {
+      "title": "聊天介面不會消失",
+      "summary": "從要求ChatGPT用海賊王口吻報天氣，到請Claude證明黎曼猜想，人們請求AI協助的主要地方依然是聊天視窗。儘管設計師指出聊天速度較慢且不便，但在表達想法、情感與意圖時，自然語言依然是最佳手段。",
+      "url": "https://news.hada.io/topic?id=39242&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T02:22:01+09:00",
+      "keywords": [
+        "ChatGPT",
+        "Claude",
+        "聊天視窗",
+        "自然語言"
+      ],
+      "related": []
+    },
     {
       "title": "Gemini Helium 模型在影片理解測試中表現優異",
       "summary": "早期測試顯示 Gemini Helium 小型模型在處理影片內容時表現驚人，能精準識別並解析影片細節。這證明了輕量化模型在多模態任務上的顯著進步。",
@@ -13,6 +107,21 @@
         "Gemini",
         "Gemini Helium",
         "Multimodal"
+      ],
+      "related": []
+    },
+    {
+      "title": "常識不再的時代的思辨設計",
+      "summary": "隨著AI agent能力、成本與速度急劇變化，基於現有技術設計的有效期限變短，產品設計需持續探索未來可能性。思辨設計能收集微弱信號並追蹤連鎖效應，透過文章與原型具體化假設，以討論與驗證可能的未來。",
+      "url": "https://news.hada.io/topic?id=39241&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T02:20:42+09:00",
+      "keywords": [
+        "AI agent",
+        "思辨設計",
+        "產品設計"
       ],
       "related": []
     },
@@ -13139,67 +13248,6 @@
         "論文"
       ],
       "related": []
-    },
-    {
-      "title": "史丹佛調查顯示多數美國聊天機器人使用者獲得實質幫助",
-      "summary": "根據一項針對 1,853 名美國聊天機器人使用者的史丹佛調查，高達 79% 的受訪者表示 AI 替他們節省了時間，44% 節省了金錢。整體而言，高達 83% 的人認為 AI 對他們的生活產生了正面影響。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4q3cz5l4c2d",
-      "category": "產業",
-      "score": 7,
-      "source": "bluesky",
-      "published_at": "2026-12-15T18:28:08.829000+00:00",
-      "keywords": [
-        "史丹佛調查",
-        "聊天機器人",
-        "使用者效益"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 的 Lyria 4 在生成歌曲前先規劃好歌曲結構",
-      "summary": "Google 最新音樂創作 AI「Lyria 4」在生成歌曲前，會先規劃包含前奏、主歌、副歌、橋段、BPM、樂器編排與歌詞等時間標記的大綱。這讓使用者能更精準地掌控音樂產出。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T13:12:17-05:00",
-      "keywords": [
-        "Lyria 4",
-        "Google",
-        "音樂結構"
-      ],
-      "related": []
-    },
-    {
-      "title": "Lyria 4：將音樂生成演進為共同製作",
-      "summary": "DeepMind 深入介紹 Lyria 4 如何將傳統的音樂生成過程，轉化為人機共同製作的全新體驗。這項工具讓音樂創作更具互動性與深度。",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-15T18:01:30+00:00",
-      "keywords": [
-        "Lyria 4",
-        "DeepMind",
-        "音樂生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA Kumo-Labs 表格語言預測模型為 LLM 帶來表格情境學習",
-      "summary": "NVIDIA 與 Kumo-Labs 合作推出了全新的表格語言預測模型，將表格資料的情境學習（In-Context Learning）能力引入大型語言模型中。",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-15T18:00:53+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Kumo-Labs",
-        "LLM",
-        "表格資料"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13232,11 +13280,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -13284,15 +13332,15 @@
       "error": null
     },
     "wired_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 31,
       "error": null
     },
     "inside_tw": {
