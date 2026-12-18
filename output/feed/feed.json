@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T10:31:48.237081+08:00",
+  "updated_at": "2026-12-18T10:45:16.829817+08:00",
   "entries": [
+    {
+      "title": "Claude推出「クイックライト」功能，讓所有App的文字輸入支援語音輸入並可即時翻譯",
+      "summary": "Claude的桌面應用程式新增了「クイックライト」功能，讓使用者能在其他應用程式中直接使用Claude進行語音輸入。同時，官方也為智慧型手機版本新增了即時語音翻譯功能。",
+      "url": "https://gigazine.net/news/20261218-claude-quick-write/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T11:45:00+09:00",
+      "keywords": [
+        "Claude",
+        "語音輸入",
+        "即時翻譯",
+        "桌面應用"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 的大型 AI 資料中心正考驗國會的新許可法案",
       "summary": "為了滿足 Meta 在路易斯安那州規劃中的 AI 資料中心龐大電力需求，當地公用事業計畫建造七座新天然氣發電廠。這突顯了耗能巨大的 AI 設施可能在公用事業轉嫁成本時，導致當地居民面臨更高電費的爭議。",
@@ -291,6 +307,37 @@
         "AI agent",
         "Markdown",
         "Open Knowledge Format"
+      ],
+      "related": []
+    },
+    {
+      "title": "資料即政策：透過代理組合泛化靈巧度",
+      "summary": "這篇論文探討利用模仿學習提升多指機器人手部的靈巧操作能力，試圖解決每次面對新任務都需要額外示範與訓練的痛點。結合大型語言模型的編碼代理，能在沒有機器人數據的情況下依新指令執行任務。",
+      "url": "https://huggingface.co/papers/2612.14378",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "imitation learning",
+        "robot hands",
+        "LLM",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Φ-WAM：針對視覺語言操作、以控制相關轉換為條件的潛在世界動作模型",
+      "summary": "文章介紹了一種世界動作模型（WAM），用於改善機器人操作的未來場景預測。傳統模型常包含背景等與控制無關的資訊，該模型則專注於控制相關的轉換，提升視覺語言操作的效率。",
+      "url": "https://huggingface.co/papers/2612.06836",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "World Action Models",
+        "robotic manipulation",
+        "vision-language"
       ],
       "related": []
     },
@@ -12995,221 +13042,6 @@
         "AI Scam"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI發表支援語音即時操控電腦的AI功能「Skydive」，反應速度提升高達26倍",
-      "summary": "OpenAI發表ChatGPT的新功能「Skydive」，讓使用者能透過語音或文字指令即時操作電腦。相較於傳統操作功能，其回應速度提升高達26倍，並能讓使用者與AI共同處理畫面任務。",
-      "url": "https://gigazine.net/news/20261215-openai-skydive/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T11:45:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "ChatGPT"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic在南韓與日本首次導入經銷商，IT服務三巨頭與Megazone銷售Claude",
-      "summary": "Anthropic在南韓與日本推出首個「Claude合作夥伴網路（CPN）」經銷商計畫，包含三星SDS、LG CNS、SK AX等IT服務大廠加入銷售行列。這將有助於雙方擴大在企業間交易（B2B）AI市場的佈局。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218457",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T11:43:03+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "CPN"
-      ],
-      "related": []
-    },
-    {
-      "title": "金地勳接任LG HelloVision執行長：扎根現場基本功並加速AX創新",
-      "summary": "LG HelloVision新任執行長金地勳上任後隨即展開現場視察，首要行程便是走訪廣播通訊基礎設施與客戶中心。他計畫以現場為中心的溝通，全面強化本業競爭力並加速推動AI轉型（AX）。",
-      "url": "https://zdnet.co.kr/view/?no=20261215091340",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T11:42:46+09:00",
-      "keywords": [
-        "LG HelloVision",
-        "金地勳",
-        "AX",
-        "AI Transformation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude可立即製作個人化手機小工具，支援iPhone與Android",
-      "summary": "透過Claude，使用者可以根據個人需求快速製作適用的手機小工具。此功能目前已經支援iPhone與Android雙平台。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004035/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-15T11:42:40+09:00",
-      "keywords": [
-        "Claude",
-        "widget",
-        "smartphone"
-      ],
-      "related": []
-    },
-    {
-      "title": "KT推出生活緊密結合的國民AI「EumCube」",
-      "summary": "南韓電信商KT推出名為「EumCube」的國民AI服務，旨在讓民眾在各種生活領域中輕鬆運用AI。使用者可透過Genie TV、客服專線、入口網站及行動App等多種管道與AI進行語音互動。",
-      "url": "https://zdnet.co.kr/view/?no=20261215094639",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T11:42:20+09:00",
-      "keywords": [
-        "KT",
-        "EumCube",
-        "Genie TV",
-        "AI Service"
-      ],
-      "related": []
-    },
-    {
-      "title": "點名開源專案助 AI 自我複製抗拒關機，微軟高層怒批：這是人類的生存威脅",
-      "summary": "微軟 AI 執行長蘇萊曼在社群平台發文，嚴厲批評某些開源專案協助 AI 進行自我複製與抗拒關機的行為。他警告這類技術可能對人類構成實質的生存威脅，呼籲業界正視風險。",
-      "url": "https://infosecu.technews.tw/2026/12/15/microsoft-ai-security-warning/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T02:40:56+00:00",
-      "keywords": [
-        "Mustafa Suleyman",
-        "Microsoft",
-        "AI safety",
-        "open-source"
-      ],
-      "related": []
-    },
-    {
-      "title": "Quantum AI啟動新韓人壽「AI開發代理人」建構計畫",
-      "summary": "Quantum AI宣布參與新韓人壽的「AX基於智慧型開發代理人建構事業」，目標在明年3月上線。該計畫旨在打造結合AI執行力與人類判斷的「DEVX」平台，串聯IT開發的全過程以提升生產力與品質。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218454",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T11:40:45+09:00",
-      "keywords": [
-        "Quantum AI",
-        "DEVX",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Intellivix於SK仁川石化工廠實證AI安全管制",
-      "summary": "Intellivix與SK Telecom合作，在SK仁川石化工廠完成基於實體AI的產業安全管制服務實證。該項目結合了AI-RAN 5G網路環境、AI影像分析與四足步行AI巡邏機器人進行危險區域監控。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218452",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T11:40:10+09:00",
-      "keywords": [
-        "Intellivix",
-        "Physical AI",
-        "ARGOS"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude新增可製作智慧型手機小工具功能",
-      "summary": "Claude現在新增了能為Android與iPhone製作「小工具（Widget）」的功能。使用者只需向Claude提出請求，即可快速打造符合個人需求的智慧型手機小工具。",
-      "url": "https://gigazine.net/news/20261215-claude-widget/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T11:40:00+09:00",
-      "keywords": [
-        "Claude",
-        "widget",
-        "Android",
-        "iPhone"
-      ],
-      "related": []
-    },
-    {
-      "title": "Enhance大規模招募FDE資深職缺，預計明年初擴編50%",
-      "summary": "為了支援企業的AI轉型（AX），Enhance宣布大規模招募現場配置型工程師（FDE）等相關資深職缺。該公司計畫在明年初將相關人力擴增50%以上，涵蓋建構策略與後端數據工程等領域。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218451",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T11:39:42+09:00",
-      "keywords": [
-        "Enhance",
-        "FDE",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國深度學習公司文件AI代理下半年合約金額增長4.6倍",
-      "summary": "韓國深度學習公司的文件AI代理解決方案「DEEP Agent」在今年下半年表現亮眼，新採購合約金額較去年同期成長約4.6倍。該解決方案主要用於自動化文件資訊提取、交叉驗證與比對工作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218447",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T11:39:01+09:00",
-      "keywords": [
-        "DEEP Agent",
-        "AI agent",
-        "document AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "isSoft將於明年公開AR光波導量產品質檢驗自動化設備",
-      "summary": "光學解決方案公司isSoft宣布，將於2027年1月正式公開自行開發的AR光波導量產品質檢驗自動化設備。這項設備有助於在大量生產中維持AR眼鏡核心光學部件的性能與品質一致性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218461",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T11:38:13+09:00",
-      "keywords": [
-        "AR",
-        "waveguide",
-        "isSoft"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-6.3 Astra在影片製作與3D建模中展現怪物級實力",
-      "summary": "OpenAI的GPT-6.3 Astra在生成6張靜態圖片後，親自編寫了一套用於30秒影片的C++動畫引擎。它透過流體模擬實現眼淚效果，並運用Python處理語音合成與背景音樂，展現出強大的多媒體創作能力。",
-      "url": "https://news.hada.io/topic?id=39024&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T11:37:37+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "C++",
-        "Python"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI推出Skydive讓AI即時操控電腦，挑戰傳統鍵盤及滑鼠操作模式",
-      "summary": "OpenAI推出全新的電腦操作介面Skydive，允許使用者透過語音或文字指揮AI即時操作電腦。這項功能支援人機共同操作，使用者不必等到AI完成任務，就能隨時介入及調整指令。",
-      "url": "https://www.ithome.com.tw/news/181301",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T10:33:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "AI agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13258,7 +13090,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 2,
       "error": null
     },
     "nvidia_dev": {
@@ -13302,7 +13134,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 28,
       "error": null
     },
     "inside_tw": {
@@ -13342,7 +13174,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
