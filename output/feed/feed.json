@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T17:34:31.952227+08:00",
+  "updated_at": "2026-12-18T18:01:33.716305+08:00",
   "entries": [
+    {
+      "title": "中國清華大學數學家利用 OpenAI 的 GPT-6.3 Astra 發現攻擊橢圓曲線加密的理論方法",
+      "summary": "中國清華大學的數學家張凱毅利用 OpenAI 的 GPT-6.3 Astra（結合 coding agent Codex），報告發現了現代數位系統基礎中橢圓曲線加密的理論性攻擊方法。這項發現引發了外界對現行加密貨幣與網路安全基礎的關注與討論。",
+      "url": "https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T19:00:00+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "Codex",
+        "密碼學"
+      ],
+      "related": []
+    },
     {
       "title": "繼 Claude 與 Codex 之後，Apple Xcode 正式整合 GitHub Copilot",
       "summary": "Apple Xcode 27.3 版本正式將 GitHub Copilot 納入內建的程式開發助理中。開發者無需額外安裝擴充套件，即可透過自然語言交辦 AI 代理人跨檔案修改程式碼。",
@@ -2232,6 +2248,21 @@
       "related": []
     },
     {
+      "title": "AMoMo：將未來作為世界運動模型查詢的創新方法",
+      "summary": "本文介紹了 AMoMo，這是一個世界運動模型，能從單張 RGB 圖像和語言指令出發，以未來作為查詢來預測接觸與後續的 3D 運動。它透過預訓練視訊擴散模型的單次前向傳遞來聚合注意力，有助於機器人與電腦視覺的發展。",
+      "url": "https://huggingface.co/papers/2612.29449",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "AMoMo",
+        "world motion model",
+        "video diffusion transformer"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -2437,6 +2468,21 @@
         "reinforcement learning",
         "diffusion-based",
         "robot policies"
+      ],
+      "related": []
+    },
+    {
+      "title": "具備不確定性引導航向搜尋的旋轉感知 UAV 紅外線地理定位",
+      "summary": "紅外線地理定位讓無人機（UAV）在日夜間無需全球導航衛星系統（GNSS）也能進行導航。研究團隊提出了 RotSTHN，解決將紅外線影像與衛星圖像進行匹配時所需的航向預對齊與失敗偵測問題。",
+      "url": "https://huggingface.co/papers/2612.23820",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "UAV",
+        "Thermal geo-localization",
+        "RotSTHN"
       ],
       "related": []
     },
@@ -13208,173 +13254,6 @@
         "韓國"
       ],
       "related": []
-    },
-    {
-      "title": "Apple Watch 兩大 AI 功能延後推出，引發旁人隱私保戶爭議",
-      "summary": "蘋果手錶原本預計隨更新推出的兩項 AI 功能「即時倒轉」與「Siri 重點回顧」確定延後。當穿戴裝置開始持續聆聽周遭環境時，如何保障旁人的隱私權益也成為外界關注焦點。",
-      "url": "https://www.inside.com.tw/article/43183-apple-watch-siri-recap-live-rewind-delay-privacy",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-15T18:01:00+08:00",
-      "keywords": [
-        "Apple Watch",
-        "AI",
-        "Privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 最新 AI 模型引發爭議，被指控能直接處理自拍照並移除衣物",
-      "summary": "報導指出 Google 的 Nano Banana 3 模型在處理照片時，能夠在使用者未輸入提示詞的情況下，直接移除照片中的褲子與內褲並露出私密部位。這項功能引發了關於生成式 AI 隱私與安全防護機制的強烈關注。",
-      "url": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-15T10:00:00+00:00",
-      "keywords": [
-        "Google",
-        "Nano Banana 3",
-        "AI Safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "比利時研究團隊利用 AI 改善無酒精飲料口感，重現真實酒類風味",
-      "summary": "為了改善許多人對無酒精飲料產生的口感違和感，比利時的研究團隊展開了一項新嘗試。他們透過 AI 技術來分析與調整成分，試圖讓無酒精飲料能更貼近本來酒類飲品的真實風味。",
-      "url": "https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T19:00:00+09:00",
-      "keywords": [
-        "AI Taste",
-        "Alcohol-Free",
-        "FoodTech"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 將 ChatGPT 的一般對話與 Work 整合，提升 AI 代理存取便利性",
-      "summary": "OpenAI 將 ChatGPT 的一般聊天與工作專用代理「Work」分頁進行合併，不再需要使用者手動切換不同模式。這項調整將基礎模型與工作代理直接整合，並統一了使用量限制，提升整體的存取便利性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218460",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T18:56:17+09:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini Decision 2：前沿決策模型",
-      "summary": "Google DeepMind 推出了全新前沿決策模型 Gemini Decision 2。這項新模型展現了更強大的決策與推理能力，進一步拓展 AI 在複雜任務中的應用。",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-15T09:55:26+00:00",
-      "keywords": [
-        "Gemini",
-        "DeepMind",
-        "AI model"
-      ],
-      "related": []
-    },
-    {
-      "title": "密會蘋果、OpenAI 執行長後發聲，英相柏南：數週內恐見危險 AI 事故",
-      "summary": "英國首相柏南在美國 G20 峰會期間透露，他在與多家 AI 產業巨頭執行長會面後，警告數週內可能發生危險的 AI 事故。這番發言凸顯了政界對人工安全與監管的高度擔憂。",
-      "url": "https://technews.tw/2026/12/15/uk-pm-g20-ai-risk-warning/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T09:50:12+00:00",
-      "keywords": [
-        "OpenAI",
-        "Apple",
-        "AI 安全",
-        "英國首相"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 推出智慧型手機自訂小工具製作功能，可透過自然語言生成",
-      "summary": "Anthropic 推出一項測試功能，讓使用者透過自然語言描述所需資訊與功能，便能在手機主畫面自動生成個人化的小工具。使用者無須開啟 Claude App，也能透過對話隨時調整小工具的設計與內容。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218463",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T18:40:37+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Widgets"
-      ],
-      "related": []
-    },
-    {
-      "title": "產品迭代縮短至 9 個月！SEMI 揭 AI 時代半導體材料業「五大轉變」",
-      "summary": "隨著晶片迭代速度加快以及先進製程日益複雜，SEMI 指出半導體材料產業正面臨五大結構性轉變。這些轉變涵蓋了產業分工與技術發展的新趨勢。",
-      "url": "https://technews.tw/2026/12/15/semi-semicon-japan-2026/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T09:40:20+00:00",
-      "keywords": [
-        "SEMI",
-        "半導體",
-        "AI",
-        "先進製程"
-      ],
-      "related": []
-    },
-    {
-      "title": "彭博：阿里巴巴高層旗下公司，曾是 Megaspeed 關聯企業客戶",
-      "summary": "根據彭博報導，中國阿里巴巴集團高層蔣江偉所掌控的上海公司，曾是 Megaspeed 的關聯企業客戶。這項消息揭露了科技高層與特定企業之間的商業往來背景。",
-      "url": "https://technews.tw/2026/12/15/bloomberg-alibaba-executive-company-megaspeed-customer/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T09:40:09+00:00",
-      "keywords": [
-        "阿里巴巴",
-        "Megaspeed",
-        "彭博"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓 AI 與軟體產業迎向豐收年，KOSA 將明年發展主軸定為「出口」",
-      "summary": "韓國人工智慧暨軟體產業協會（KOSA）回顧了今年推動國內 AI 走向海外的成果。展望明年，協會將加速推動全產業 AI 轉型（AX），並全力推動國產技術組成的「K-AI Full Stack」進軍海外市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261215181159",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T18:35:50+09:00",
-      "keywords": [
-        "KOSA",
-        "K-AI Full Stack",
-        "Global Expansion"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 打造專屬小工具，支援 iPhone、iPad 及 Android 手機主畫面",
-      "summary": "Claude 現在支援在手機主畫面上建立專屬小工具（widget）。使用者只要告知 Claude 需求，便能在 iPhone、iPad 及 Android 手機上快速查看資訊。",
-      "url": "https://technews.tw/2026/12/15/make-your-own-home-screen-widgets-with-claude/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T09:34:32+00:00",
-      "keywords": [
-        "Claude",
-        "小工具",
-        "widget"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13415,7 +13294,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 8,
       "error": null
     },
     "hn": {
@@ -13423,7 +13302,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 41,
+      "count": 43,
       "error": null
     },
     "nvidia_dev": {
@@ -13455,11 +13334,11 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "wired_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "arstechnica_ai": {
@@ -13467,7 +13346,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
