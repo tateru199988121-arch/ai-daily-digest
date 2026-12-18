@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T00:01:34.627019+08:00",
+  "updated_at": "2026-12-19T00:31:23.837727+08:00",
   "entries": [
+    {
+      "title": "Offpunk - 離線優先的命令列瀏覽器",
+      "summary": "Offpunk 是一款讓使用者不必離開終端機就能瀏覽網頁、Gemini 與 Gopher 的工具，並支援離線閱讀與內容同步。它同時具備管理書籤、凍結清單以及訂閱 RSS 頻道的強大功能。",
+      "url": "https://news.hada.io/topic?id=39234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T01:01:09+09:00",
+      "keywords": [
+        "Offpunk",
+        "命令列",
+        "RSS",
+        "Gemini"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 為 ChatGPT 增加即時視訊聊天功能",
       "summary": "OpenAI 在 ChatGPT 中推出了全新的即時視訊聊天功能，此功能由名為 GPT-Live-1.2 的新模型驅動。這項更新讓使用者能夠透過視訊與 AI 進行更自然、即時的互動。",
@@ -14,6 +30,52 @@
         "ChatGPT",
         "GPT-Live-1.2",
         "視訊聊天"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 晶片的終止開關是資安惡夢",
+      "summary": "美國政府正在考慮一項強制規定，若 AI 晶片進入遭黑名单禁運的地區，將使其失效如同磚塊（brick）。資安專家與 Nvidia 皆強烈反對這項構想。",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-18T16:00:00+00:00",
+      "keywords": [
+        "AI 晶片",
+        "Nvidia",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: Onttle - 透過說明讓 AI 建立管理者與 REST API 的無頭 CMS",
+      "summary": "Onttle 是一個無頭 CMS，只要定義好資料表，就會自動產生內容輸入發布畫面與 REST API。使用者不需要額外建置 Supabase 或設計 API，就能省去繁瑣的後端與管理畫面開發流程。",
+      "url": "https://news.hada.io/topic?id=39233&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T00:34:33+09:00",
+      "keywords": [
+        "Onttle",
+        "CMS",
+        "REST API",
+        "Supabase"
+      ],
+      "related": []
+    },
+    {
+      "title": "線上圖書館 Anna's Archive 無期限停止營運",
+      "summary": "由於打擊盜版行動導致營運團隊無法存取伺服器，Anna's Archive 宣佈無期限停止營運。文章並批評相關法規限制大眾取得圖書，卻對 AI 企業大規模用於訓練的行為過於寬容。",
+      "url": "https://news.hada.io/topic?id=39232&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T00:32:26+09:00",
+      "keywords": [
+        "Anna's Archive",
+        "Anthropic",
+        "AI 訓練"
       ],
       "related": []
     },
@@ -486,6 +548,21 @@
         "TRPG",
         "G.A.T.E",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "推出具備全雙工視訊功能的 GPT-Live-1.2",
+      "summary": "OpenAI 推出 GPT-Live-1.2，為 ChatGPT 與 OpenAI API 帶來全雙工視訊支援。它能夠在聆聽並即時回應你的同時，看見你所分享的畫面。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:openai",
+      "published_at": "2026-12-18T08:00:00+00:00",
+      "keywords": [
+        "GPT-Live-1.2",
+        "OpenAI",
+        "ChatGPT"
       ],
       "related": []
     },
@@ -13136,75 +13213,11 @@
         "工作流程"
       ],
       "related": []
-    },
-    {
-      "title": "ChatGPT 的 Chat、Work 與 Codex 功能現在開始共用使用額度",
-      "summary": "OpenAI 調整了 ChatGPT 的使用限制政策，宣佈 Chat、Work 與 Codex 等不同功能現在將開始共同計算使用額度。這項更動將影響重度使用多種 AI 功能的訂閱用戶。",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-15T16:30:49+00:00",
-      "keywords": [
-        "ChatGPT",
-        "OpenAI",
-        "Codex",
-        "使用額度"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟前高層 Joe Belfiore 攜手推出全新 AI 應用 Galileo",
-      "summary": "微軟前高層 Joe Belfiore 與其子 Alexander 開發了一款名為 Galileo 的實驗性 AI 聊天應用。該應用不打算取代現有主流模型，而是旨在串聯散落於各大平台的聊天記錄。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056001/joe-belfiore-galileo-ai-chat-launch",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T11:30:00-05:00",
-      "keywords": [
-        "Joe Belfiore",
-        "Galileo",
-        "AI 聊天應用",
-        "微軟"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 與 OpenAI SDK 讓 Go 語言編譯檔暴增 75 MB",
-      "summary": "開發者討論指出，引入 Anthropic 和 OpenAI 的軟體開發套件（SDK）導致 Go 語言編譯出來的二進位檔案大小暴增了 75 MB。這突顯出在建構 AI 應用時，依賴套件對專案體積帶來的顯著影響。",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-15T16:19:24+00:00",
-      "keywords": [
-        "Anthropic",
-        "OpenAI",
-        "Go",
-        "SDK"
-      ],
-      "related": []
-    },
-    {
-      "title": "Public 推出圍繞 AI 建構的新交易平台 Public Pro",
-      "summary": "數位經紀商 Public 正在為全新交易平台 Public Pro 募集候補名單。該平台內建 AI 功能，允許交易員透過語音助理查詢股票、檢視趨勢指標並自訂交易工具。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056406/public-pro-ai-native-trading-platform",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T11:03:16-05:00",
-      "keywords": [
-        "Public Pro",
-        "AI 助理",
-        "交易平台",
-        "金融科技"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "deepmind": {
@@ -13264,7 +13277,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 3,
       "error": null
     },
     "pytorch": {
@@ -13284,7 +13297,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "arstechnica_ai": {
