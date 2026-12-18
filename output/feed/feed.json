@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:31:31.794309+08:00",
+  "updated_at": "2026-12-18T23:01:50.003242+08:00",
   "entries": [
     {
       "title": "Anthropic 邀請科學家驗證 Claude 在生物學領域的數萬項發現",
@@ -13266,68 +13266,6 @@
         "出口管制"
       ],
       "related": []
-    },
-    {
-      "title": "針對 NIST P-256 金鑰的立方根攻擊傳聞與現實",
-      "summary": "有傳聞指出 AI 找出了以特定運算破解 NIST P-256 金鑰的設備設計，但經證實該設計源自 2012 年論文。由於實際建置所需的運算與時間成本過高，該方法無法應用於現實攻擊。",
-      "url": "https://news.hada.io/topic?id=39057&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T00:01:43+09:00",
-      "keywords": [
-        "NIST P-256",
-        "資安",
-        "密碼學",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "科學家實際如何使用 AI：Google 最新數據揭曉",
-      "summary": "Google 發布全新數據報告，深入探討科學家在實際研究工作中如何運用 AI 技術。這項研究提供了 AI 在科學領域早期應用的關鍵洞察。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-15T15:00:00+00:00",
-      "keywords": [
-        "Google",
-        "AI in Science",
-        "研究"
-      ],
-      "related": []
-    },
-    {
-      "title": "LLM 時代的 Go 語言貢獻",
-      "summary": "探討在大型語言模型（LLM）普及的時代背景下，開發者對 Go 語言的各項貢獻與生態變化。這反映出程式語言社群在 AI 工具崛起後面臨的新協作型態。",
-      "url": "https://go.dev/blog/llm-era",
-      "category": "開發工具",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-15T14:53:47+00:00",
-      "keywords": [
-        "Go",
-        "LLM",
-        "程式開發"
-      ],
-      "related": []
-    },
-    {
-      "title": "Alpöge、Anonymous 與 Claude 對 Lean 證明的驗證",
-      "summary": "獨立驗證 15 個 Lean 專案的結果顯示，Lean 核心成功批准了 41 個公開明細的證明。此驗證涵蓋了超過 10 萬個模組與 1400 萬行 Lean 程式碼。",
-      "url": "https://news.hada.io/topic?id=39054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T23:47:13+09:00",
-      "keywords": [
-        "Claude",
-        "Lean",
-        "數學證明",
-        "驗證"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13364,7 +13302,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
