@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-18T18:31:37.787959+08:00",
+  "updated_at": "2026-12-18T19:00:52.654368+08:00",
   "entries": [
+    {
+      "title": "利用 AI Agent 成功發現莎士比亞因債務被起訴的未知法庭記錄",
+      "summary": "歷史學家 Benjamin Breen 利用 Claude Code 與 Codex 等 AI Agent，成功從大量資料中挖掘出莎士比亞過去未知的債務訴訟記錄。此案例展示了 AI Agent 在歷史研究與資料分析中的強大潛力。",
+      "url": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T20:00:00+09:00",
+      "keywords": [
+        "AI Agent",
+        "Claude Code",
+        "Shakespeare"
+      ],
+      "related": []
+    },
+    {
+      "title": "創泓科技攜手奧義維度搶攻低空安全市場，推出 DDaaS 無人機偵測服務",
+      "summary": "創泓科技與奧義維度合作，整合 AI 指揮管制平臺與無人機偵測技術，推出「無人機偵測即服務」（DDaaS）。此服務旨在透過訂閱模式，為關鍵基礎設施與高科技園區提供低空安全防護。",
+      "url": "https://www.ithome.com.tw/news/181481",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T18:51:00+08:00",
+      "keywords": [
+        "DDaaS",
+        "Drone Detection",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "專家表示：你可以成為擁有最高機密許可的多重伴侶 AI 研究員",
+      "summary": "報導指出，只要在背景調查中保持誠實，個人的私生活狀態（如多重伴侶關係）並不會影響獲得政府最高機密安全許可。這反映了 AI 研究領域在人才審查與個人隱私間的平衡。",
+      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-18T10:30:00+00:00",
+      "keywords": [
+        "AI Researcher",
+        "Security Clearance"
+      ],
+      "related": []
+    },
     {
       "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
       "summary": "Sustainable AI Group公布了新的AI用水足跡衡量方法，將晶片製造、資料中心冷卻及發電過程中的耗水全數納入計算。研究顯示，典型AI聊天任務中，發電環節的耗水量高達73%，且新方法也將地區水資源短缺程度納入考量。這項發現對於評估AI技術對環境的真實衝擊具有重要意義。",
@@ -122,6 +166,20 @@
         "上班族",
         "自我提升",
         "AI 應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "謊言、該死的謊言與 AI 基準測試",
+      "summary": "本文探討了 AI 基準測試（Benchmarks）中存在的數據偏差與誤導性，強調了評估指標在衡量 AI 真實能力時的局限性。這對於開發者理解模型效能的真實含義具有警示意義。",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-18T08:44:07+00:00",
+      "keywords": [
+        "AI Benchmarks",
+        "Evaluation"
       ],
       "related": []
     },
@@ -2289,6 +2347,21 @@
         "ULoC",
         "Foundation Model",
         "Causation"
+      ],
+      "related": []
+    },
+    {
+      "title": "PhyState：從 RGB 到物理基礎的 4D 潛在世界模型",
+      "summary": "PhyState 是一種能從 RGB 影像預測物理基礎 4D 未來狀態的世界模型。它不直接預測像素，而是預測物體在 3D 空間的位置、速度及碰撞時間，對於提升 AI 對物理世界的理解至關重要。",
+      "url": "https://huggingface.co/papers/2612.28870",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "PhyState",
+        "World Models",
+        "4D"
       ],
       "related": []
     },
@@ -13239,36 +13312,6 @@
         "쿤텍"
       ],
       "related": []
-    },
-    {
-      "title": "勞動部發布職場 AI 應用指引，錄取、考核與解僱等人事決策仍應由人工判斷",
-      "summary": "台灣勞動部發布了職場 AI 應用指引，針對企業導入 AI 提出風險評估與人工覆核等建議。指引明確指出，涉及錄取、考核、陞遷或解僱等重要人事決策，最終仍應由人員進行判斷，落實 AI 風險治理。",
-      "url": "https://www.ithome.com.tw/news/181348",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T18:39:00+08:00",
-      "keywords": [
-        "勞動部",
-        "AI 治理",
-        "職場應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：모두다AI - 可同時向多個韓國 AI 服務提問的 Chrome 擴充功能",
-      "summary": "這是一個能將相同問題同時發送給 KT 이음큐브、SKT 에이닷올與카카오 톡톡박사等三個 AI 服務，並在畫面上並排比較答案的 Chrome 擴充功能。使用者只需在 Chrome 中登入這三個服務即可直接使用，不需要額外註冊或 API 金鑰。",
-      "url": "https://news.hada.io/topic?id=39049&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T19:32:47+09:00",
-      "keywords": [
-        "Chrome extension",
-        "AI",
-        "GitHub"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13309,15 +13352,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
-      "count": 44,
+      "count": 45,
       "error": null
     },
     "nvidia_dev": {
@@ -13353,7 +13396,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "arstechnica_ai": {
