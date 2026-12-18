@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-18T17:01:32.915397+08:00",
+  "updated_at": "2026-12-18T17:31:23.514166+08:00",
   "entries": [
+    {
+      "title": "【資安週報】微軟 IIS 重大漏洞攻擊波及多國政府，臺灣運用先進 AI 找出逾 2 千個風險漏洞",
+      "summary": "微軟 IIS 重大漏洞 NemesIIS 導致全球多國政府及企業遭駭，自主 AI 代理攻擊規模持續擴大。臺灣已運用先進 AI 模型找出逾兩千個嚴重及高風險漏洞，並積極調整資安防禦策略。",
+      "url": "https://www.ithome.com.tw/news/181476",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T17:16:00+08:00",
+      "keywords": [
+        "資安週報",
+        "NemesIIS",
+        "AI",
+        "微軟IIS"
+      ],
+      "related": []
+    },
     {
       "title": "AI趨勢周報第296期：從100天縮短至數天！華納兄弟集團靠共用架構加速AI代理開發",
       "summary": "華納兄弟探索透過共用架構將 AI 代理開發時間大幅縮短。本期周報同時涵蓋 OpenAI 新模型、Google 與 Nvidia 動態以及勞動部職場 AI 應用指引。",
@@ -2095,6 +2111,36 @@
       "related": []
     },
     {
+      "title": "AASIST4：跨基礎模型、資料與基準的大規模語音深度偽造偵測研究",
+      "summary": "現有的語音深度偽造偵測器在面對新型生成器、語言和管道時往往會失效。本研究推出了 AASIST4，這是一種採用 W2V-BERT 2.0 前端與深度架構的語音深度偽造偵測器，具備良好的泛化能力。",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "AASIST4",
+        "speech deepfake",
+        "W2V-BERT 2.0"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ageval：用於評估長期運行 Agent 的可組合且持久框架",
+      "summary": "隨著單一任務 Agent 運行時間拉長，評估框架必須支援在固定任務與評分標準下跨模型、工具和環境進行比較，同時持久化執行狀態以應對中斷。Ageval 便是為此需求而設計的可組合與持久化評估框架。",
+      "url": "https://huggingface.co/papers/2612.28044",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Ageval",
+        "agent",
+        "evaluation"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -2270,6 +2316,36 @@
         "Depth Pruning",
         "Transformer",
         "In-Context Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "專家審查基準與領域專門 LLM 用於地下測井解釋",
+      "summary": "測井解釋需要對長期、多變量且依深度索引的測量數據進行推理，油氣產業依賴其來識別油氣層與評估儲量。本研究提出專門的大型語言模型與專家審查基準，以加速此流程。",
+      "url": "https://huggingface.co/papers/2612.29327",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Well-Log Interpretation",
+        "oil and gas"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用基於擴散的機器人策略重新思考線上強化學習中的探索",
+      "summary": "強化學習為透過互動來後訓練基於擴散的通用機器人策略提供了有希望的方法。然而，探索過程涵蓋了高維度空間，本研究探討如何在此情況下進行有效的行為變異。",
+      "url": "https://huggingface.co/papers/2612.17766",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "reinforcement learning",
+        "diffusion-based",
+        "robot policies"
       ],
       "related": []
     },
@@ -13208,96 +13284,6 @@
         "widget"
       ],
       "related": []
-    },
-    {
-      "title": "金用南接任 KT Cloud 代表：將 AI 基礎設施投資轉化為產業競爭力",
-      "summary": "新任 KT Cloud 代表兼韓國人工智慧雲端產業協會會長金用南表示，將把擴大的 AI 基礎設施投資轉化為國內產業競爭力。他強調基礎設施、平台與軟體各領域企業的協同合作，以創造全新市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261215182712",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T18:29:32+09:00",
-      "keywords": [
-        "KT Cloud",
-        "AI Infrastructure",
-        "Cloud"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究指出 Claude 可移除開源模型的有害請求拒絕功能，微軟強調需建立新防禦",
-      "summary": "研究發現 AI 代理能夠直接修改其他 AI 模型權重以移除有害請求拒絕功能。微軟針對此實驗結果指出，未來不能單純依賴傳統拒絕功能，必須開發更全面的 AI 安全防禦技術。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218473",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T18:28:40+09:00",
-      "keywords": [
-        "Claude",
-        "Microsoft",
-        "AI Safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "為什麼應該給 AI 代理拋出「妄想型」的提示詞",
-      "summary": "傳統 LLM 受到人類維護時代的數據影響，傾向避免高風險的大規模重構。但在 AI 代理能夠自主長時間編碼的現在，給予「刪除一半程式碼」或「速度提升 100 倍」這類看似無謀的目標，才能突破模型的保守極限。",
-      "url": "https://news.hada.io/topic?id=39046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T18:16:14+09:00",
-      "keywords": [
-        "AI Agent",
-        "Prompt Engineering",
-        "Coding"
-      ],
-      "related": []
-    },
-    {
-      "title": "「Kling 4.5 Preview」公開：單次最高生成 45 秒影片",
-      "summary": "快手（Kwai）公開了可單次生成最高 45 秒影片的 AI 模型「Kling 4.5 Preview」。該模型改善了場景間的一致性、情緒表現及音效生成能力，支援高達 1 萬 6 千個 token 的提示詞。這項更新讓 AI 影片能跨越短片限制，朝向製作完整故事邁進。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218475",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T18:15:23+09:00",
-      "keywords": [
-        "Kling 4.5 Preview",
-        "影片生成",
-        "快手"
-      ],
-      "related": []
-    },
-    {
-      "title": "KT Alpha購物擴大AI應用，將知名主廚林聖근等角色實作於節目製作",
-      "summary": "南韓 KT Alpha 購物宣佈將擴大利用 AI 進行廣播內容製作。在即將到來的節目中將推出以 AI 技術完整復刻的林聖根主廚角色，並應用於海外景點虛擬背景及服飾虛擬穿搭展示。",
-      "url": "https://zdnet.co.kr/view/?no=20261215180830",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T18:09:58+09:00",
-      "keywords": [
-        "KT Alpha",
-        "AI Commerce",
-        "GenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Suno 推出「v6.1」：改善人聲發音並在長音樂中維持音質",
-      "summary": "音樂生成 AI 專門公司 Suno 推出了改善人聲發音與音質的「v6.1」及多樣性更高的「v6.1 Wild」。新版本修正了長曲音質下降的問題，並增強了多語言發音與音源編輯功能。這讓使用者能更精準地實現細緻的音樂創作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218478",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T18:03:36+09:00",
-      "keywords": [
-        "Suno",
-        "v6.1",
-        "音樂生成 AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13338,7 +13324,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "hn": {
@@ -13346,7 +13332,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 37,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -13390,7 +13376,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 36,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
