@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-19T00:31:23.837727+08:00",
+  "updated_at": "2026-12-19T01:01:33.193879+08:00",
   "entries": [
+    {
+      "title": "透過模組化 Dynamo 在獨立容器中運行推論引擎",
+      "summary": "NVIDIA 介紹了 vLLM 中 Dynamo 的優化方案，允許開發者在獨立容器中運行推論引擎。此舉提升了 AI 推論部署的靈活性與模組化程度。",
+      "url": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:nvidia_dev",
+      "published_at": "2026-12-18T17:00:00+00:00",
+      "keywords": [
+        "NVIDIA",
+        "vLLM",
+        "Dynamo",
+        "Inference"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Helium 正式上線，取代 Gemini 4 Hydrogen",
+      "summary": "Gemini Helium 正式取代一個月前發布的 Gemini 4 Hydrogen。新模型在減少 Token 使用量的同時，提供了更優越的效能。",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-18T16:33:45+00:00",
+      "keywords": [
+        "Gemini",
+        "Gemini Helium",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Helium 發布",
+      "summary": "Google 推出了全新的 Gemini Helium 模型。該模型旨在提供更高效的效能表現。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-18T16:33:12+00:00",
+      "keywords": [
+        "Gemini",
+        "Google",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 的 Rattle 語言",
+      "summary": "Anthropic 推出了名為 Rattle 的程式語言。此工具旨在優化 AI 模型的開發與互動流程。",
+      "url": "https://github.com/anthropics/rattle",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-18T16:15:01+00:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "Programming Language"
+      ],
+      "related": []
+    },
     {
       "title": "Offpunk - 離線優先的命令列瀏覽器",
       "summary": "Offpunk 是一款讓使用者不必離開終端機就能瀏覽網頁、Gemini 與 Gopher 的工具，並支援離線閱讀與內容同步。它同時具備管理書籤、凍結清單以及訂閱 RSS 頻道的強大功能。",
@@ -320,6 +381,21 @@
         "OpenAI",
         "Codex",
         "密碼學"
+      ],
+      "related": []
+    },
+    {
+      "title": "美軍部署 AI 後平民傷亡人數上升",
+      "summary": "報導指出美軍在軍事行動中導入 AI 技術後，平民傷亡數據呈現上升趨勢。此議題引發了關於軍事 AI 倫理與決策透明度的廣泛討論。",
+      "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+      "category": "產業",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-18T09:50:47+00:00",
+      "keywords": [
+        "AI Ethics",
+        "Military",
+        "Human Rights"
       ],
       "related": []
     },
@@ -2745,6 +2821,21 @@
         "Voice AI",
         "DECIDE Benchmark",
         "evaluation"
+      ],
+      "related": []
+    },
+    {
+      "title": "DangerWorld：用於自動駕駛安全策略的關鍵世界模型",
+      "summary": "DangerWorld 旨在解決現有自動駕駛世界模型因過度依賴安全駕駛數據而產生的偏差。該研究對於提升自動駕駛系統在極端或危險情境下的決策安全性至關重要。",
+      "url": "https://huggingface.co/papers/2612.29367",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Autonomous Driving",
+        "World Models",
+        "Safety"
       ],
       "related": []
     },
@@ -13136,88 +13227,11 @@
         "科學研究"
       ],
       "related": []
-    },
-    {
-      "title": "Wikimedia 表示其硬體成本「增加了兩倍」，AI 機器人流量也無濟於事",
-      "summary": "託管維基百科的非營利組織 Wikimedia Foundation 表示，RAM 及其他零組件持續短缺導致價格飆漲，使其過去一年的硬體成本增加了三倍。其每年硬體採購費用從原本的 4 至 5 百萬美元飆升至 1,300 萬美元。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-15T11:46:04-05:00",
-      "keywords": [
-        "Wikimedia",
-        "硬體成本",
-        "AI bot"
-      ],
-      "related": []
-    },
-    {
-      "title": "「這對她很好」：Ro 執行長表示 Mindy Kaling 談論 GLP-1 應該獲得報酬",
-      "summary": "這位演員因最近與遠距醫療公司的廣告合作而引發反彈，此前她曾將自己的體重減輕歸功於飲食和運動。執行長 Zach Reitano 則認為她的行為十分勇敢。",
-      "url": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-15T16:42:22+00:00",
-      "keywords": [
-        "Mindy Kaling",
-        "GLP-1",
-        "Ro"
-      ],
-      "related": []
-    },
-    {
-      "title": "當回答不再足夠：在 AWS Quick 中從問答轉向聊天 Agent",
-      "summary": "多數團隊最初會建立連接知識庫的問答對話框，直到使用者開始要求系統採取實際行動。本文探討如何從知識庫問答轉向 AWS Quick 聊天 Agent，分析架構轉變與工程心力花費。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/when-answering-isnt-enough-moving-from-qa-to-chat-agents-in-aws-quick/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-15T16:39:10+00:00",
-      "keywords": [
-        "AWS Quick",
-        "chat agents",
-        "知識庫"
-      ],
-      "related": []
-    },
-    {
-      "title": "實務上的 Harness 工程：將 Deep Insight 從開發推進至生產環境",
-      "summary": "文章探討將 AI 代理從原型推向生產環境時所面臨的實務難題，包括程式碼執行沙箱位置、跨元件狀態維持及保護敏感數據。開發團隊分享了 Deep Insight 如何透過 AWS Fargate 上的程式碼執行來解答這些問題。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/harness-engineering-in-practice-moving-deep-insight-from-development-to-production/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-15T16:34:45+00:00",
-      "keywords": [
-        "AI Agent",
-        "AWS Fargate",
-        "生產環境",
-        "Deep Insight"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 Amazon Bedrock AgentCore 上建構具備人工介入的多代理工作流程",
-      "summary": "Amazon 財務技術團隊使用 Amazon Bedrock AgentCore 建構了具備人工介入（Human-in-the-loop）的多代理工作流程，用以管理企業銀行帳戶生命週期。文章詳細介紹了解決方案的架構與協調五個專門代理的事件驅動對帳循環。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-human-in-the-loop-multi-agent-workflows-with-amazon-bedrock-agentcore/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-15T16:32:34+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "Multi-agent",
-        "AgentCore",
-        "工作流程"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "deepmind": {
@@ -13225,7 +13239,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "microsoft_ai": {
@@ -13233,7 +13247,7 @@
       "error": null
     },
     "nvidia": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "huggingface": {
@@ -13245,7 +13259,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "theverge_ai": {
@@ -13257,11 +13271,11 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 51,
+      "count": 52,
       "error": null
     },
     "nvidia_dev": {
@@ -13297,11 +13311,11 @@
       "error": null
     },
     "wired_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "technews_ai": {
