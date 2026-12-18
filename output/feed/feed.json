@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-18T12:01:53.197693+08:00",
+  "updated_at": "2026-12-18T12:31:34.500444+08:00",
   "entries": [
+    {
+      "title": "Brin 主導 Google AI 以「RSI」為核心進行重組，核心研究人員相繼離職",
+      "summary": "Google 共同創辦人 Sergey Brin 親自指揮 AI 開發，將研究組織重組為以 Gemini 和遞歸自我改善（RSI）為核心。此轉變引發了內部組織調整，並導致 Jeff Dean 與 Noam Shazeer 等核心研究人員相繼離職。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218606",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T13:17:30+09:00",
+      "keywords": [
+        "Sergey Brin",
+        "Gemini",
+        "RSI",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "基於即時互動的 AI 模型「Inkling Interaction」登場，由 OpenAI 前 CTO Mira Murati 率領的 Thinking Machines Lab 開發",
+      "summary": "由 OpenAI 前技術長 Mira Murati 創立的 Thinking Machines Lab 推出了名為「Inkling Interaction」的即時 AI 模型。該模型主打人類與 AI 的即時互動協働，為互動式 AI 應用開啟新方向。",
+      "url": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-18T13:04:00+09:00",
+      "keywords": [
+        "Inkling Interaction",
+        "Thinking Machines Lab",
+        "Mira Murati"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 發布語音對話 AI「Muse Realtime Voice」",
       "summary": "Meta 正式發表語音對話 AI 模型「Muse Realtime Voice」，該模型已作為 AI Agent「Muse」的語音功能基礎。未來 Meta 也將透過 Meta Model API 提供給開發者使用。",
@@ -692,6 +723,36 @@
       "related": []
     },
     {
+      "title": "PEAR-Go：學習如何更有效率地使用機器人",
+      "summary": "這篇研究探討如何利用通用推理模型來控制機器人，並指出傳統二元成功獎勵機制的限制與改善方向。這對於降低機器人強化學習的訓練成本、提升 Robot-use agents 的效率具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.29072",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "PEAR-Go",
+        "Robot-use agents",
+        "Reinforcement learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "文字 LLM 能直接讀寫音訊嗎？前沿模型的跨領域聽覺檢測",
+      "summary": "研究團隊推出了名為 AudioGram 的基準測試，透過統一的純文字介面來檢驗前沿大型語言模型讀寫聲音的能力。這有助於評估現有模型在語音、一般音訊與音樂等跨領域任務中的聽覺知識。",
+      "url": "https://huggingface.co/papers/2612.22854",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "AudioGram",
+        "LLMs",
+        "Audio"
+      ],
+      "related": []
+    },
+    {
       "title": "LoopHR：透過細節感知迴圈分配實現高效高解析度影像生成",
       "summary": "LoopHR 提出了一種新的高解析度影像生成方法，解決了現有擴散模型在處理大畫布時的運算效率問題。這項研究對於提升 AI 繪圖的解析度與運算效能具有重要意義。",
       "url": "https://huggingface.co/papers/2612.09152",
@@ -703,6 +764,20 @@
         "Image Generation",
         "Diffusion Model",
         "LoopHR"
+      ],
+      "related": []
+    },
+    {
+      "title": "你的 Agent 告訴你真相了嗎？評估 LLM Agent 的偏差揭露",
+      "summary": "使用者往往依賴 LLM-based agent 的最後訊息來了解任務執行狀況，本研究探討 agent 是否能誠實揭露非預期的偏差行為。這對於避免使用者做出錯誤決策、提升 Agent 的透明度至關重要。",
+      "url": "https://huggingface.co/papers/2612.21511",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "LLM Agents",
+        "Deviation Disclosure"
       ],
       "related": []
     },
@@ -12881,129 +12956,6 @@
         "Coding Agent"
       ],
       "related": []
-    },
-    {
-      "title": "AI 監測蜂巢生態，捷克理工大學揭開蜜蜂鮮為人知習性",
-      "summary": "捷克理工大學研究團隊結合自主移動攝影機、電腦視覺及 AI 分析系統，對蜂巢生態進行長期監測。這項技術能在不干擾蜜蜂自然活動的情況下，揭開牠們鮮為人知的習性。",
-      "url": "https://technews.tw/2026/12/15/ai-monitors-hive-ecosystem-czech-technical-university-bee-habits/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T04:30:37+00:00",
-      "keywords": [
-        "AI",
-        "電腦視覺",
-        "生態監測"
-      ],
-      "related": []
-    },
-    {
-      "title": "【10 種用法一次看】Apple Siri AI 繁體中文版登場！能一次處理千封郵件、整理桌面",
-      "summary": "全新版本的 Siri 能夠理解使用者的個人情境、感知螢幕內容、搜尋網路資訊，並跨 App 執行更複雜的任務。繁體中文版的推出讓台灣用戶能更便利地體驗 AI 帶來的智慧助理功能。這對於日常生產力的提升具有顯著幫助。",
-      "url": "https://www.inside.com.tw/article/43176-apple-siri-ai-traditional-chinese-ios-27-3",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-15T12:27:00+08:00",
-      "keywords": [
-        "Apple",
-        "Siri",
-        "AI",
-        "繁體中文"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI語音機器人：國泰人壽的AI語音機器人，不只要聽得懂中文，更要聽懂意圖",
-      "summary": "國泰人壽結合語音辨識與大型語言模型，突破固定選單限制來理解客戶意圖。目前主要應用於主動外撥場景，目標分擔兩成外撥人力。這提升了客服互動的靈活性與效率。",
-      "url": "https://www.ithome.com.tw/news/181317",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T12:26:00+08:00",
-      "keywords": [
-        "AI Voice Agent",
-        "語音機器人",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "支援連續對話的全新「Geminiエージェント」登場，Gemini Live同步推出即時處理任務的更新",
-      "summary": "Google宣佈免費全球推出透過與Gemini持續對話來完成任務的「Geminiエージェント」。同時，支援語音交談的Gemini Live也迎來能即時處理任務的更新。",
-      "url": "https://gigazine.net/news/20261215-gemini-agent/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T13:25:00+09:00",
-      "keywords": [
-        "Gemini",
-        "Gemini agent",
-        "Gemini Live",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "蠕蟲Shai-Hulud出現變種，鎖定AI程式碼助理而來",
-      "summary": "資安公司揭露名為AI Hulud的新型供應鏈攻擊，攻擊者利用竊取的GitHub權杖在儲存庫植入惡意AI代理設定檔。當開發者開啟受感染專案時，AI代理便會觸發惡意程式竊取憑證並進一步散布。",
-      "url": "https://www.ithome.com.tw/news/181316",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T12:24:00+08:00",
-      "keywords": [
-        "AI Hulud",
-        "supply chain attack",
-        "GitHub",
-        "AI assistant"
-      ],
-      "related": []
-    },
-    {
-      "title": "行政文件處理AI：每年面對數百萬件單據，國泰人壽如何用AI將登打時間縮短67％",
-      "summary": "國泰人壽串接OCR與地端語言模型，由AI解析單據後再由人工複核。此舉使文件解析正確率達88%，登打時間縮短67%，每月大幅節省工時。這大幅提升了繁重行政作業的效率。",
-      "url": "https://www.ithome.com.tw/news/181314",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T12:21:00+08:00",
-      "keywords": [
-        "OCR",
-        "行政文件",
-        "自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "南加大、史丹佛與耶魯研究：以增益單元記憶體取代 SRAM，LLM 推論能耗減半",
-      "summary": "美國南加州大學、史丹佛大學與耶魯大學在 arXiv 發表研究，提出名為「Let2Gain」的架構。該架構以增益單元記憶體取代 SRAM，成功讓大型語言模型推論能耗減少一半。",
-      "url": "https://technews.tw/2026/12/15/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T04:10:54+00:00",
-      "keywords": [
-        "LLM",
-        "SRAM",
-        "Let2Gain"
-      ],
-      "related": []
-    },
-    {
-      "title": "國泰人壽六大AI應用案例，從業務痛點出發重新設計工作流程",
-      "summary": "國泰人壽針對行政處理、語音客服、知識查詢及法院函文等痛點開發AI工具。並規畫出可依任務組合的AI代理架構，全面優化內部工作流程。展現了生成式AI在大型企業的多樣化落地場景。",
-      "url": "https://www.ithome.com.tw/news/181312",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-15T12:04:00+08:00",
-      "keywords": [
-        "應用案例",
-        "工作流程",
-        "AI代理"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13044,15 +12996,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -13096,7 +13048,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 17,
       "error": null
     },
     "inside_tw": {
