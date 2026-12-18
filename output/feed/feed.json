@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-18T15:01:01.461900+08:00",
+  "updated_at": "2026-12-18T15:31:53.512830+08:00",
   "entries": [
+    {
+      "title": "OpenAI 首款 AI 揚聲器發布延期至明年 3-4 月，並將推進企業功能",
+      "summary": "OpenAI 的首款 AI 硬體設備發布時間由原定的明年 2 月延遲至 3 到 4 月，延期原因可能與供應鏈有關。此外，該團隊決定為原本針對個人設計的產品加入企業客戶功能。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-18T16:22:43+09:00",
+      "keywords": [
+        "OpenAI",
+        "AI Speaker",
+        "Hardware"
+      ],
+      "related": []
+    },
     {
       "title": "輝達推動以GPU租賃拆帳取代直接販售，優先確保每小時5美元收益",
       "summary": "輝達向海外雲端業者提出新的商業模式，不再直接販售AI伺服器，而是保留所有權並分配GPU租賃收入。該模式要求海外雲端業者在客戶租賃GPU的每小時費用中，優先保障輝達獲得5美元的收益。",
@@ -1264,6 +1279,21 @@
         "Understudy",
         "IP Protection",
         "Text-to-Image"
+      ],
+      "related": []
+    },
+    {
+      "title": "StereoGraft：透過立體分支實現免訓練的文字轉立體影片生成",
+      "summary": "研究人員提出 StereoGraft 方法，能將凍結的文字轉影片模型轉化為可控的立體影片生成器。該方法不需要額外訓練，即可生成符合雙眼視角且表面一致的立體影片。",
+      "url": "https://huggingface.co/papers/2612.29130",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "StereoGraft",
+        "Video Generation",
+        "AI"
       ],
       "related": []
     },
@@ -12858,130 +12888,6 @@
         "digital transformation"
       ],
       "related": []
-    },
-    {
-      "title": "Cafe24 於「第 33 屆企業創新大賞」榮獲產業通商資源部長官獎",
-      "summary": "Cafe24 因將 AI 技術結合商務與 IT 業務、改善線上商業環境的成就，在企業創新大賞中獲頒產業通商資源部長官獎。該獎項肯定了企業透過導入尖端技術在經營創新與 ESG 實踐上的貢獻。",
-      "url": "https://zdnet.co.kr/view/?no=20261215161459",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T16:30:57+09:00",
-      "keywords": [
-        "Cafe24",
-        "企業創新大賞",
-        "AI 結合商務",
-        "ESG"
-      ],
-      "related": []
-    },
-    {
-      "title": "上班族 AI 學習從「學」轉為「習」：休넷發布 AI 學習趨勢報告",
-      "summary": "韓國企業教育機構休넷發布的報告指出，職場上的 AI 學習已從單純學習工具用法，轉為在實際業務中應用 AI。這項趨勢反映在近年來相關課程需求的大幅成長上。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218479",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T16:30:08+09:00",
-      "keywords": [
-        "Hunet",
-        "AI learning",
-        "L&D",
-        "workplace"
-      ],
-      "related": []
-    },
-    {
-      "title": "合約管理疏忽釀禍：86% 企業負責人曾遭遇問題",
-      "summary": "AI 合約平台 Modusign 發布調查報告指出，多數企業雖導入數位系統，但合約管理仍依賴手工作業。這導致許多企業因未能發現不利條款或錯過自動續約期，而蒙受金錢損失與合約糾紛。",
-      "url": "https://zdnet.co.kr/view/?no=20261215162731",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T16:28:46+09:00",
-      "keywords": [
-        "Modusign",
-        "合約管理",
-        "AI 平台",
-        "實態調查"
-      ],
-      "related": []
-    },
-    {
-      "title": "Xenon 承接韓國瓦斯公社 23 億韓元規模 AI 高效升級專案",
-      "summary": "韓國 Xenon 獲得韓國瓦斯公社約 23 億韓元的「エージェンティック AI 基礎建立及生成式 AI 高效升級專案」。該公司將自本月起正式投入此項業務，以強化企業的 AI 應用能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261215100426",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T16:28:26+09:00",
-      "keywords": [
-        "Xenon",
-        "韓國瓦斯公社",
-        "生成式 AI",
-        "AI 升級"
-      ],
-      "related": []
-    },
-    {
-      "title": "任天堂更新官方 eShop 指南以排除劣質 AI 遊戲",
-      "summary": "為了清理線上商店中充斥的劣質 AI 遊戲與未加工的資產搬運遊戲，任天堂更新並實施了更嚴格的指南。此舉旨在維持官方平台的遊戲品質，打擊濫用自動化工具產生的抄襲作品。",
-      "url": "https://gigazine.net/news/20261215-nintendo-update-eshop-guidelines-ban-copycat/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T16:20:00+09:00",
-      "keywords": [
-        "Nintendo",
-        "eShop",
-        "AI 遊戲"
-      ],
-      "related": []
-    },
-    {
-      "title": "人類能正常閱讀但 AI 讀不懂的字型「Sans AI」問世",
-      "summary": "澳洲 RMIT 大學開發出名為「Sans AI」的新字型，人類可以輕鬆閱讀，但會干擾 AI 的自動文字收集。這項技術旨在防止著作物在未經授權的情況下被用於 AI 訓練，可應用於網站與 PDF 中。",
-      "url": "https://gigazine.net/news/20261215-sans-ai/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-15T16:18:00+09:00",
-      "keywords": [
-        "Sans AI",
-        "RMIT大學",
-        "字型防護"
-      ],
-      "related": []
-    },
-    {
-      "title": "Xenon 再次贏得韓國瓦斯公社「Agentic AI」升級專案合約",
-      "summary": "韓國企業 Xenon 獲得韓國瓦斯公社約 23 億韓元的「Agentic AI 基礎建設與生成式 AI 升級專案」合約。此專案延續去年的合作，將原本以搜尋和問答為主的 AI 系統，進一步升級為能實際執行業務的 Agent 系統。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218476",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-15T16:17:12+09:00",
-      "keywords": [
-        "Agentic AI",
-        "Xenon",
-        "GenOS"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳醜聞與調查雙重夾擊，輝達恐分心防守、對手趁勢搶攻 AI 晶片市場",
-      "summary": "輝達執行長黃仁勳近期捲入醜聞並面臨多項調查，外界擔憂這會使公司分心。競爭對手正試圖趁此機會搶攻 AI 晶片市場佔有率。",
-      "url": "https://finance.technews.tw/2026/12/15/nvidia-executives-scandals-competitors-ai-chip-market/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T07:10:15+00:00",
-      "keywords": [
-        "黃仁勳",
-        "輝達",
-        "Nvidia"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13030,7 +12936,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 30,
+      "count": 31,
       "error": null
     },
     "nvidia_dev": {
@@ -13074,7 +12980,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
