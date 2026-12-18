@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-18T09:00:49.629221+08:00",
+  "updated_at": "2026-12-18T09:30:40.548600+08:00",
   "entries": [
+    {
+      "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
+      "summary": "Anthropic推出了Claude Conjectures，公開由AI代理人與人類共同提出的數百項生物學猜想，並提供總額高達1億美元的研究補助。此舉旨在鼓勵全球科學家驗證這些猜想，推動AI在生物學領域的研究發展。",
+      "url": "https://www.ithome.com.tw/news/181458",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-18T09:17:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Conjectures",
+        "Biology"
+      ],
+      "related": []
+    },
+    {
+      "title": "印度深科技雄心與創投風險胃納發生碰撞",
+      "summary": "隨著印度深科技新創在2026年獲得首次投資的數量下降了53%，反映出當地創投對於高風險科技項目的投資態度趨於保守。這凸顯了資金環境對深科技發展的重要限制。",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-18T01:02:00+00:00",
+      "keywords": [
+        "India",
+        "Deep Tech",
+        "VC"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon Chronos-3：能用自然語言預測未來事件的時間序列AI模型",
+      "summary": "Amazon推出Chronos-3時間序列基礎模型，支援免訓練預測未來數據。新版本更允許使用者透過自然語言描述未來事件或預期變化來提升預測準確度。",
+      "url": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-18T09:40:02+09:00",
+      "keywords": [
+        "Amazon",
+        "Chronos-3",
+        "Time Series"
+      ],
+      "related": []
+    },
     {
       "title": "引用 Gilad Edelman 的觀點",
       "summary": "本文引用了 Gilad Edelman 的言論，探討不作弊、堅持以傳統且痛苦的情感代價親自動手寫作的作家們所面臨的困境。",
@@ -797,6 +842,20 @@
         "Claude",
         "AI 推理",
         "研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "推論優勢的半衰期正在縮短",
+      "summary": "這篇文章探討了AI推論優勢在技術快速發展下持續縮短的現象。這對於評估AI硬體與演算法的長期競爭力具有重要指標意義。",
+      "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-17T17:02:18+00:00",
+      "keywords": [
+        "Inference",
+        "AI Hardware"
       ],
       "related": []
     },
@@ -13164,134 +13223,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "AI 助理也出現貧富差距：AI 大眾化面臨考驗",
-      "summary": "隨著 AI 助理的普及，基於經濟能力產生的 AI 使用落差成為新的不平等因素。各大科技公司紛紛針對個人 AI 代理推出不同的訂閱方案，高級訂閱者享有比免費版高出許多的使用額度與更強大的模型。",
-      "url": "https://zdnet.co.kr/view/?no=20261215091246",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T10:26:35+09:00",
-      "keywords": [
-        "AI agent",
-        "subscription"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gmission 入選國家 K-Testbed，展開 AI 安全監控解決方案實證",
-      "summary": "Gmission 的 AI 影片分析安全監控解決方案入選南韓水資源公社營運的國家 K-Testbed 計畫。這項合作將推動該解決方案在公共場域的實際驗證與創新採購應用。",
-      "url": "https://zdnet.co.kr/view/?no=20261215102448",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T10:25:04+09:00",
-      "keywords": [
-        "K-Testbed",
-        "AI security"
-      ],
-      "related": []
-    },
-    {
-      "title": "巴西 Nubank 將為 AI agents 提供 MCP server",
-      "summary": "巴西金融科技公司 Nubank 宣佈將為 AI agents 提供模型上下文協議（MCP）伺服器。這項舉措有助於 AI agents 與其系統進行更緊密的整合與互動。這顯示出金融產業正逐步開放基礎設施以支援 agent 應用。",
-      "url": "https://nu-mcp.nubank.com.br/?lang=en",
-      "category": "應用",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-15T01:24:02+00:00",
-      "keywords": [
-        "Nubank",
-        "MCP server",
-        "AI agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 時代中，新創公司招募的兩種人才類型與逐漸消失的中間層",
-      "summary": "早期新創公司的創辦人目前正集中招募具備強烈主動性的 AI 原生人才，以及能為其設計基礎設施的領域專家。相對地，對 AI 缺乏深度應用的中間層則容易因依賴過去經驗而面臨淘汰風險。",
-      "url": "https://news.hada.io/topic?id=39018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T10:20:02+09:00",
-      "keywords": [
-        "AI startup",
-        "employment"
-      ],
-      "related": []
-    },
-    {
-      "title": "Innogrid 與 Bespin Global 攜手進攻公共 AI 代理市場",
-      "summary": "Innogrid 與 Bespin Global 決定將既有的雲端合作擴大至公共人工智慧（AI）代理業務。雙方將結合雲端基礎設施與 AI 平台技術，共同開發與推廣符合公共機構資料與業務特性的 AI 代理服務。",
-      "url": "https://zdnet.co.kr/view/?no=20261215101839",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T10:18:59+09:00",
-      "keywords": [
-        "AI agent",
-        "cloud"
-      ],
-      "related": []
-    },
-    {
-      "title": "SNAP-STT：可在無 GPU 的 PC、智慧型手機與小型裝置上運行的輕量韓國語語音辨識引擎",
-      "summary": "這是開發者推出的一款韓國語專用原生語音辨識引擎，能在不依賴外接 GPU 的情況下，於一般電腦或樹莓派等小型裝置上運行。開發者同時分享了即時網頁試用與 Android 離線應用程式供大眾測試。",
-      "url": "https://news.hada.io/topic?id=39017&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-15T10:16:13+09:00",
-      "keywords": [
-        "STT",
-        "speech recognition",
-        "edge AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "用對話尋找適合的車：車봇推出「AI Car Finder」",
-      "summary": "車봇移動公司推出了對話式新車探索與報價服務「AI Car Finder」，作為 App 改版的核心功能。用戶可以透過單一對話完成車輛推薦、報價、財務條件比較及購買諮詢。",
-      "url": "https://zdnet.co.kr/view/?no=20261215101543",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T10:15:43+09:00",
-      "keywords": [
-        "AI concierge",
-        "automotive"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星電子將於 2027 年電視搭載「AI 運動模式」",
-      "summary": "三星電子宣佈將在 2027 年的 AI 電視中推出「AI 運動模式」，支援的賽事種類從原本的足球擴大至 8 項。該功能可即時辨識賽事轉播，並依據不同運動特性提供最佳化的畫質與音效。",
-      "url": "https://zdnet.co.kr/view/?no=20261215092322",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T10:13:55+09:00",
-      "keywords": [
-        "Samsung",
-        "AI TV"
-      ],
-      "related": []
-    },
-    {
-      "title": "連續 51 個月停滯的青年就業時鐘：AI 開始剝奪工作機會了嗎？",
-      "summary": "南韓 29 歲以下青年層的就業保險 51 個月持續減少，創下歷史最長紀錄。這顯示出就業市場的嚴峻，並引發外界對於人工智慧（AI）是否正逐漸取代人類工作的擔憂。",
-      "url": "https://zdnet.co.kr/view/?no=20261215093447",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T10:04:53+09:00",
-      "keywords": [
-        "employment",
-        "AI impact"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13332,11 +13263,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 18,
+      "count": 19,
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -13384,7 +13315,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 37,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
