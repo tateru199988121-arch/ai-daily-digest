@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T20:01:01.294265+08:00",
+  "updated_at": "2026-12-18T20:30:46.039742+08:00",
   "entries": [
     {
       "title": "Duolingo 全面轉向 AI 優先，部分核心用戶氣憤退用",
@@ -440,6 +440,21 @@
         "Agentic AI",
         "카카오",
         "솔트웨어"
+      ],
+      "related": []
+    },
+    {
+      "title": "機器學習的學生現在還應該學習什麼？",
+      "summary": "這是一篇關於機器學習教育與核心能力的討論議題，探討在快速變遷的 AI 時代中，學生應該掌握哪些基礎知識。文章引發了對機器學習課程規劃與未來技能需求的省思。",
+      "url": "https://arxiv.org/abs/2612.28743",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-18T07:55:04+00:00",
+      "keywords": [
+        "Machine Learning",
+        "Education",
+        "Students"
       ],
       "related": []
     },
@@ -2470,6 +2485,21 @@
         "PhyState",
         "World Models",
         "4D"
+      ],
+      "related": []
+    },
+    {
+      "title": "聯合離散擴散模型",
+      "summary": "離散擴散語言模型可以平行生成多個 token，但在低步數下品質會大幅下降，因此需要對聯合 token 分布進行易處理的模型建構。本研究引入了聯合離散擴散機制來改善此問題。",
+      "url": "https://huggingface.co/papers/2612.29437",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-18T00:00:00+00:00",
+      "keywords": [
+        "Diffusion",
+        "Language Models",
+        "Discrete Diffusion"
       ],
       "related": []
     },
@@ -13283,53 +13313,6 @@
         "GPU 記憶體"
       ],
       "related": []
-    },
-    {
-      "title": "Claude 現在允許在 iOS 和 Android 上建立小工具",
-      "summary": "Claude 推出了新功能，讓使用者能在 iOS 與 Android 裝置上自訂專屬的小工具（Widgets）。這些小工具本質上是無需提交至應用程式商店就能在裝置上執行的微型應用程式。",
-      "url": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-15T12:24:20+00:00",
-      "keywords": [
-        "Claude",
-        "Widgets",
-        "iOS",
-        "Android"
-      ],
-      "related": []
-    },
-    {
-      "title": "美律與致伸股份交換策略結盟，開拓智慧音訊及新世代人機介面市場",
-      "summary": "美律與致伸科技於董事會決議透過股份交換建立策略合作夥伴關係。雙方將攜手搶攻邊緣 AI 與智慧音訊及新世代人機介面市場。",
-      "url": "https://finance.technews.tw/2026/12/15/merry-electronics-and-primax-electronics-form-strategic-alliance-via-share-swap/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-15T12:15:29+00:00",
-      "keywords": [
-        "美律",
-        "致伸",
-        "Edge AI",
-        "人機介面"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓青年高層保險加入人數連續 51 個月下降",
-      "summary": "南韓青年高層保險加入人數出現連續 51 個月的下降紀錄，主要受影響年齡層為 29 歲以下。這反映出青年初入職場正面臨嚴峻挑戰，儘管整體失業率相對穩定。",
-      "url": "https://zdnet.co.kr/view/?no=20261215093809",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-15T21:14:35+09:00",
-      "keywords": [
-        "青年就業",
-        "南韓",
-        "高層保險"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13374,11 +13357,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 45,
+      "count": 46,
       "error": null
     },
     "nvidia_dev": {
@@ -13398,7 +13381,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "bair": {
