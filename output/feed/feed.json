@@ -1,6 +1,65 @@
 {
-  "updated_at": "2026-12-19T19:01:04.364077+08:00",
+  "updated_at": "2026-12-19T19:31:35.174424+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
+      "summary": "這是一個在 GitHub 上獲得近 40 萬顆星、以 TypeScript 開發的熱門 AI 專案。它主打能在各種作業系統與平台上執行、真正能處理實際任務的 AI 工具。",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-19T11:31:02+00:00",
+      "keywords": [
+        "GitHub",
+        "TypeScript",
+        "openclaw"
+      ],
+      "related": []
+    },
+    {
+      "title": "因應 AI 威脅，微軟將抗量子密碼轉換時程提前兩年",
+      "summary": "由於 AI 不斷發現現有密碼體系的漏洞，微軟將核心產品與服務轉向抗量子密碼（PQC）的時間點提前兩年。微軟宣佈將在 2027 年底前套用結合傳統與量子內性密碼的混合體系，凸顯大型科技公司正加速調整資安防護。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T20:22:01+09:00",
+      "keywords": [
+        "Microsoft",
+        "PQC",
+        "Azure"
+      ],
+      "related": []
+    },
+    {
+      "title": "馬斯克引入「Looped Transformer」，預告下個月將推出 Grok 4.9",
+      "summary": "馬斯克的 xAI 在次世代 AI 模型中採用了與 OpenAI 類似的「Looped Transformer」技術。透過重複使用相同神經網路來提升推論能力，預計在推出 Grok 4.8 的 3 到 4 週後發布參數達 1.8 兆的 Grok 4.9。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T20:05:35+09:00",
+      "keywords": [
+        "Looped Transformer",
+        "Grok",
+        "xAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "《沙丘》宇宙排斥 AI 武器，21 世紀的人類也該如此",
+      "summary": "法蘭克·赫伯特的《沙丘》小說系列設定在一個全面禁止「思考機器」的宇宙中。本文藉此探討當前 21 世紀人類對於 AI 發展與武器化應該保持的警惕與反思。",
+      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-19T11:00:00+00:00",
+      "keywords": [
+        "Dune",
+        "AI weapons"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA 要求確認「客戶的客戶」，美國將 MegaSpeed 相關企業列入制裁",
       "summary": "NVIDIA 要求 AI 雲端業者必須確認使用其晶片之「客戶的客戶」，以防止中國透過轉租管道繞過 AI 晶片限制。同時，美國政府也將 MegaSpeed 相關企業新增至出口管制名單中。",
@@ -14,6 +73,21 @@
         "出口管制",
         "AI 晶片",
         "雲端"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 與 Anthropic 前研究員指控：安全驗證僅為模型上市的過場程序",
+      "summary": "美國 4 個州的法務長官提起訴訟，要求暫停高風險 AI 開發並實施獨立安全驗證。公開的內部證言指出，OpenAI 與 Anthropic 為避免在競爭中落後，放寬了安全標準並包裝驗證結果。這顯示安全驗證在這些企業中已淪為確保模型能順利推出的制式流程。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T19:20:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI safety"
       ],
       "related": []
     },
@@ -11030,27 +11104,11 @@
         "AI 政策"
       ],
       "related": []
-    },
-    {
-      "title": "在「停止培訓放射科醫師」十年後，AI 在完整 CT 報告的準確率仍不足",
-      "summary": "在喊出停止培訓放射科醫師口號的十年後，AI 在處理完整的 CT 斷層掃描報告時，失敗率依然高達 81% 至 93%。這顯示醫療 AI 在應對複雜且全面的真實醫療報告時，仍有極大的技術瓶頸。",
-      "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-16T11:02:32+00:00",
-      "keywords": [
-        "AI 醫療",
-        "放射科",
-        "CT 報告",
-        "研究"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "deepmind": {
@@ -11130,7 +11188,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
@@ -11138,7 +11196,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 16,
       "error": null
     },
     "inside_tw": {
