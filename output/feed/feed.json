@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:31:35.174424+08:00",
+  "updated_at": "2026-12-19T20:00:58.238112+08:00",
   "entries": [
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
@@ -11042,68 +11042,6 @@
         "AI 代理框架"
       ],
       "related": []
-    },
-    {
-      "title": "AI 購物雖狀況百出但商機無限",
-      "summary": "本文探討了人工智慧在購物領域的應用現狀，指出雖然技術目前仍顯雜亂且充滿瑕疵，但對商業發展可能帶來巨大潛力。這顯示出零售業正迎來類似當年自助購物般的創新變革。",
-      "url": "https://www.theverge.com/report/1054844/agentic-shopping-bots-blockers-capitalism",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-16T07:00:00-05:00",
-      "keywords": [
-        "AI shopping",
-        "零售業",
-        "商業應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic查獲組織利用Claude招募俄軍，封鎖至少52名涉案人員帳號",
-      "summary": "Anthropic發現一個偽裝成莫斯科軟體公司、試圖欺騙外國人加入俄羅斯軍隊的組織利用Claude進行作業，並已將其帳號封鎖。包含OpenAI與Meta在內的其他業者也紛紛在各自的服務中發現並停權了該組織的活動帳號。",
-      "url": "https://zdnet.co.kr/view/?no=20261216204737",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T20:47:37+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "OpenAI",
-        "Meta"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 的大型資料中心推進計畫開局不順",
-      "summary": "內部文件顯示 Meta 將無法達成 2026 年的運算能力目標之一，且大量前 Amazon 高階主管的加入也讓部分員工感到不安。這反映出 Meta 在擴展 AI 資料中心基礎設施時面臨內部整合與執行挑戰。",
-      "url": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-16T11:45:00+00:00",
-      "keywords": [
-        "Meta",
-        "資料中心",
-        "運算能力",
-        "基礎設施"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT免費但政府為何仍要投入2500億韓元？南韓推動「大家的人工智慧」",
-      "summary": "南韓政府編列2500億韓元預算推動「大家的人工智慧」服務，旨在讓民眾能在電話、通訊軟體和電視等日常管道中自然地接觸AI。此舉的核心目標是降低初次接觸AI的使用門檻。",
-      "url": "https://zdnet.co.kr/view/?no=20261216094712",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T20:44:39+09:00",
-      "keywords": [
-        "ChatGPT",
-        "南韓政府",
-        "AI 政策"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11188,7 +11126,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
@@ -11196,7 +11134,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 16,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
@@ -11212,7 +11150,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "kr_aitimes": {
