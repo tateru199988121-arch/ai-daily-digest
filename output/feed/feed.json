@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:00:46.769579+08:00",
+  "updated_at": "2026-12-19T23:31:33.599084+08:00",
   "entries": [
     {
       "title": "AI技術進步顯著與隨之加劇的反彈之年",
@@ -17,6 +17,20 @@
       "related": []
     },
     {
+      "title": "Anthropic 正在成為科學自由的最大威脅之一",
+      "summary": "評論指出 Anthropic 的某些做法可能對科學自由構成威脅。這突顯了 AI 企業的政策與限制對學術與科學研究領域帶來的潛在負面影響。",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-19T14:06:24+00:00",
+      "keywords": [
+        "Anthropic",
+        "scientific freedom"
+      ],
+      "related": []
+    },
+    {
       "title": "當然，AI 無法製作 GTA VI",
       "summary": "今年最具影響力的文化作品之一《GTA VI》之所以引人注目，主要是因為它是由人類精心打造的技術成就。這突顯出目前大型遊戲仍高度依賴人類的精心創作，而非完全由 AI 生成。",
       "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
@@ -28,6 +42,21 @@
         "GTA VI",
         "AI",
         "遊戲開發"
+      ],
+      "related": []
+    },
+    {
+      "title": "Reid Hoffman：AI 將如何擴散至整體經濟",
+      "summary": "Reid Hoffman 認為 AI 將先改變能透過軟體處理的業務，且不同產業的擴散速度差異顯著。目前多數企業的 AI エージェント（Agent）應用仍停留在個人層級，尚未全面普及至團隊。",
+      "url": "https://news.hada.io/topic?id=39306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T22:52:17+09:00",
+      "keywords": [
+        "Reid Hoffman",
+        "agent",
+        "AI adoption"
       ],
       "related": []
     },
@@ -60,6 +89,21 @@
         "Agentic AI",
         "Autonomous SOC",
         "AiR works"
+      ],
+      "related": []
+    },
+    {
+      "title": "前員工稱 OpenAI 與 Anthropic 優先考慮獲勝而非安全",
+      "summary": "報導指出前員工認為 OpenAI 和 Anthropic 在發展過程中，將贏得競爭置於安全考量之上。這反映出頂尖 AI 實驗室在追求技術領先時面臨的內部治理與倫理爭議。",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-19T13:39:22+00:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI safety"
       ],
       "related": []
     },
@@ -10908,21 +10952,6 @@
         "青少年安全"
       ],
       "related": []
-    },
-    {
-      "title": "Opensky：OpenAI Skydive 的開源替代方案",
-      "summary": "社群開發者推出了 Opensky，作為 OpenAI 旗下電腦操作代理 Skydive 的開源替代方案。這為希望使用類似功能但尋求開源選項的使用者提供了新的選擇。",
-      "url": "https://github.com/saadkamal/opensky",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-16T15:19:06+00:00",
-      "keywords": [
-        "Opensky",
-        "OpenAI Skydive",
-        "開源"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10967,7 +10996,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -11015,7 +11044,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 16,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
