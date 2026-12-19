@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-20T01:31:17.786640+08:00",
+  "updated_at": "2026-12-20T02:00:46.631760+08:00",
   "entries": [
+    {
+      "title": "前員工指稱：OpenAI與Anthropic將贏得競爭置於安全之上",
+      "summary": "在美國四州法務長對AI企業的訴訟中，前員工透過宣誓書揭露管理階層放寬安全承諾的過程。證詞指出Anthropic在模型上市前刪除了防範高階攻擊者的標準，OpenAI前安全研究員也指出安全團隊受到排擠。",
+      "url": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T02:37:56+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI安全",
+        "法律訴訟"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mitnc：除了Anthropic之外所有人的MIT風格授權條款",
+      "summary": "MITNC-1.0允許以類似MIT的條件複製、修改與銷售軟體和研究資料，但明確排除授予Anthropic任何權利。這是為了反制Anthropic限制一般使用者的大型語言模型預訓練研究、卻對自身內部模型網開一面的作法。",
+      "url": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T02:34:56+09:00",
+      "keywords": [
+        "MITNC-1.0",
+        "Anthropic",
+        "開源授權",
+        "LLM"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 正在成為科學研究自由的最大威脅之一",
       "summary": "批評指出 Anthropic 基於多年公開 AI 研究成長，卻刻意限制大眾模型的強大功能以阻止他人創新。同時，他們將遞歸自我改進視為生存威脅，卻在自家內部研究模型中豁免這些限制。這引發了外界對於大型 AI 公司雙重標準與阻礙科學開放性的擔憂。",
@@ -89,6 +121,22 @@
         "GTA VI",
         "AI",
         "遊戲開發"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI親手製作的App如同SNS貼文般分享的時代",
+      "summary": "中國螞蟻集團推出「靈光圈」，讓使用者能透過AI助理直接用口語打造迷你App，並像社群貼文一樣發布、分享與執行。這改變了過去分享測驗或遊戲分數的習慣，讓任何人都能輕鬆創作並與他人共同修改應用程式。",
+      "url": "https://news.hada.io/topic?id=39307&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T22:53:51+09:00",
+      "keywords": [
+        "螞蟻集團",
+        "靈光圈",
+        "AI助理",
+        "App"
       ],
       "related": []
     },
@@ -10649,83 +10697,6 @@
         "education"
       ],
       "related": []
-    },
-    {
-      "title": "AI 程式碼代理 Devin 的開發商 Cognition 收購 Zellic",
-      "summary": "開發 AI 程式碼代理 Devin 的新創公司 Cognition 進行了數月內的第二起資安領域收購案，買下了安全新創 Zellic。這顯示該公司正積極擴展其在網路安全與漏洞防護產品線上的能力。",
-      "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T18:00:00+00:00",
-      "keywords": [
-        "Cognition",
-        "Zellic",
-        "Devin",
-        "acquisition"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 在校園 AI 搜尋上的強硬立場讓它付出了 10 億美元的代價",
-      "summary": "面對家長與監管單體的強烈不滿，Google 最終在校園 AI 搜尋功能上向外界壓力低頭。這場抗衡不僅改變了其教育產品政策，也為 Google 帶來了高達 10 億美元的鉅額和解罰款。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-16T17:49:10+00:00",
-      "keywords": [
-        "Google",
-        "FTC",
-        "AI search"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 與 FTC 達成 10 億美元和解，授權學校關閉搜尋 AI 模式",
-      "summary": "Google 因在未獲父母同意的情況下向 13 歲以下兒童提供 Gemini 並違反兒童隱私法，與美國 FTC 達成 10 億美元和解。全球各地的 K-12 學校與家長未來將能透過 Family Link 等工具，選擇無 AI 摘要的乾淨搜尋版本。",
-      "url": "https://news.hada.io/topic?id=39126&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T02:41:54+09:00",
-      "keywords": [
-        "Google",
-        "FTC",
-        "Gemini",
-        "privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 10 億美元 FTC 和解後，Google 將允許學校在搜尋中關閉 AI",
-      "summary": "Google 此前堅稱 AI 與搜尋功能結合過深，無法在不影響搜尋服務的情況下讓學校關閉 AI。但在面臨聯邦貿易委員會（FTC）的 10 億美元和解壓力後，Google 終於妥協並將允許學校關閉 AI 功能。",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T17:39:53+00:00",
-      "keywords": [
-        "Google",
-        "FTC",
-        "Search AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini Titanium：Google 專為漏洞偵測、修補與滲透測試打造的網路安全 AI 模型",
-      "summary": "Google 推出了專為高難度資安任務設計的 Gemini Titanium 模型，並已部署至內部團隊與授權夥伴。該模型支援漏洞偵測、滲透測試、逆向工程及 AI 紅隊測試等七大安全領域。",
-      "url": "https://news.hada.io/topic?id=39125&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T02:38:54+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Titanium",
-        "cybersecurity"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10814,11 +10785,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
