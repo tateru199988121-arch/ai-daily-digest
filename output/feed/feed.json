@@ -1,6 +1,34 @@
 {
-  "updated_at": "2026-12-20T05:31:24.750128+08:00",
+  "updated_at": "2026-12-20T06:01:10.810380+08:00",
   "entries": [
+    {
+      "title": "引用 Maciej Cegłowski 的 AI 程式碼助理觀點",
+      "summary": "文章引用了 Maciej Cegłowski 的觀點，指出實際使用 AI 程式碼助理寫程式或處理資料的人，與僅透過文字互動的人之間存在明顯的分歧。這突顯了親自動手實作 AI 工具對於理解其能力的重要性。",
+      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-19T21:53:24+00:00",
+      "keywords": [
+        "Maciej Cegłowski",
+        "AI coding assistants"
+      ],
+      "related": []
+    },
+    {
+      "title": "取消訂閱 Claude 並保持 AI 研究開放",
+      "summary": "這是一篇關於呼籲取消訂閱 Claude 並維持人工智慧研究保持開放的討論。此議題反映了開發者與研究社群對於 AI 工具封閉性與開放研究權衡的關注。",
+      "url": "https://dumpclaude.com/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-19T21:29:21+00:00",
+      "keywords": [
+        "Claude",
+        "AI Research"
+      ],
+      "related": []
+    },
     {
       "title": "FAA 吹哨者指出 AI 導入使航管人員感到困惑與挫折",
       "summary": "聯邦航空總署的一名航管人員表示，匆忙整合名為 SMART 系統的 AI 工具，讓他的同事們感到困惑與挫折。這反映出在關鍵基礎設施中導入 AI 時，若缺乏完善的過渡與訓練可能會帶來負面影響。",
@@ -10363,67 +10391,6 @@
         "cyber model"
       ],
       "related": []
-    },
-    {
-      "title": "為什麼說12月16日「賈維斯」終於登場了？",
-      "summary": "隨著AI agent的成熟，電影《鋼鐵人》中的AI助理「JARVIS」所象徵的完整型代理功能正逐漸走入現實。這些AI能理解人類語言、分析視覺資訊並自動處理外部事務，實現了使用者長久以來的夢想。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218500",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T07:00:00+09:00",
-      "keywords": [
-        "AI agent",
-        "JARVIS",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeNA「全押AI」之後的現況？職種藩籬消失，但仍存留的事物是什麼？",
-      "summary": "全面投入AI的DeNA在部分專案中由AI承擔95%的工作，促使營業、開發與設計的界線快速模糊。隨著自律型AI「Devin」的導入，企業正重新思考組織編組方式以及跨領域合作的運作模式。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news009.html",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T07:00:00+09:00",
-      "keywords": [
-        "DeNA",
-        "Devin",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "為什麼三井不動産要在東京都內開設「半導體開發」設施？其背后的目標是什麼？",
-      "summary": "三井不動產與東北大學將在東京都內開設半導體開發設施，配備40多台半導體相關設備與無塵室。此舉旨在善用東京的地利優勢，推動半導體領域的產學合作與創新發展。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/17/news044.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T07:00:00+09:00",
-      "keywords": [
-        "三井不動産",
-        "東北大学",
-        "半導体"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發表專注於網路防禦的「Gemini Titanium」，48小時內發現百餘個未知漏洞",
-      "summary": "Google 推出了專門針對網路防禦的 AI 模型「Gemini Titanium」，支援漏洞尋找、修補程式生成與惡意軟體分析。在先前的測試中，它在 48 小時內發現了超過 100 個零日漏洞。為了防止遭到惡意濫用，該模型的提供對象將受到嚴格審查。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004100/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T06:44:56+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Titanium",
-        "零日漏洞",
-        "網路防禦"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10492,7 +10459,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "bair": {
@@ -10500,7 +10467,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -10512,7 +10479,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "technews_ai": {
