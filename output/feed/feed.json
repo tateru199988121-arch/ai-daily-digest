@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T11:01:15.431249+08:00",
+  "updated_at": "2026-12-19T11:31:05.700518+08:00",
   "entries": [
+    {
+      "title": "Meta 開源發布 Muse Glimmer 1.5，筆電端效能超越兆級參數 AI",
+      "summary": "Meta 推出了具備 30 億參數的開源多模態 AI 模型 Muse Glimmer 1.5，可在個人電腦上離線運行且允許商業使用。該模型在維持相同尺寸下大幅提升了編程與 AI agent 能力，效能甚至超越部分參數多出 30 倍以上的模型。這項發展讓開發者能在本地端更高效地執行複雜的代理任務與長時間編程。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T12:10:06+09:00",
+      "keywords": [
+        "Meta",
+        "Muse Glimmer 1.5",
+        "AI agent",
+        "Open Weight"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 也推出能看、聽、說的 AI：與 Google 展開「即時 AI 助理」競爭",
       "summary": "OpenAI 推出了支援即時視訊與畫面共享的語音模型「GPT-Live-1.2」。該模型具備同時聽與說的「全雙工」技術並擴展至視訊，顯示雙方在即時 AI 助理領域的競爭白熱化。這將使使用者能獲得更即時且主動的 AI 協助。",
@@ -11934,145 +11950,6 @@
         "Pix"
       ],
       "related": []
-    },
-    {
-      "title": "報告：52% 台灣民眾使用生成式 AI，學歷落差擴大",
-      "summary": "TWNIC 發布 2026 年度台灣網路報告，顯示 52.45% 的台灣民眾在最近三個月曾使用生成式 AI，但使用率的學歷落差有擴大趨勢。這反映了 AI 普及化過程中的社會數位落差現象。",
-      "url": "https://technews.tw/2026/12/16/52-percent-of-taiwanese-use-generative-ai/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T03:30:15+00:00",
-      "keywords": [
-        "生成式 AI",
-        "TWNIC",
-        "台灣網路報告"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT Plus 的 AI 代理人「dot」開放透過電子郵件指派工作，並改善朗讀語音",
-      "summary": "OpenAI 宣佈將 ChatGPT 的 AI 代理人「dot」郵件功能逐步擴展至 ChatGPT Plus 用戶，支援透過專用信箱指派與代發郵件。同時，官方也改善了回答的朗讀語音，並預告將於 2027 年 1 月 5 日終止舊語音。這讓用戶能更便利地透過日常工具委派 AI 任務。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T12:29:50+09:00",
-      "keywords": [
-        "ChatGPT Plus",
-        "dot",
-        "OpenAI",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 攻擊工具正對技術債發起追繳保證金",
-      "summary": "這篇文章探討了隨著 AI 攻擊工具的普及與發展，過去累積的軟體技術債正在以安全漏洞和遭受攻擊的形式向科技界發動「追繳保證金」。這凸顯了現代資安防護與程式碼品質維護的迫切性。",
-      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-16T03:26:39+00:00",
-      "keywords": [
-        "AI attack tools",
-        "tech debt",
-        "security"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用AI的科學家回報平均每週節省8小時",
-      "summary": "調查顯示，使用AI的科學家平均每週可節省8小時的工作時間，且有三分之二的人表示AI讓他們得以探討過去無法實踐的研究問題。然而，也有觀點指出AI反而促使科學家轉向較安全的非冒險性研究。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4qzf6pktc2d",
-      "category": "研究",
-      "score": 7,
-      "source": "bluesky",
-      "published_at": "2026-12-16T03:26:14.025000+00:00",
-      "keywords": [
-        "科學研究",
-        "AI效率",
-        "自動化研究"
-      ],
-      "related": []
-    },
-    {
-      "title": "FBI揭自動化網攻的應變與防禦措施，Countershift倡議率先發布兩份指引",
-      "summary": "FBI透過Countershift資安倡議率先發布兩份實務指引，建議企業預先明訂可自動執行的防禦措施以應對自動化網攻。這些指引協助企業在資安人員介入前減緩攻擊，並提供具體測試方法驗證防護成效。",
-      "url": "https://www.ithome.com.tw/news/181356",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T11:26:00+08:00",
-      "keywords": [
-        "FBI",
-        "Countershift",
-        "自動化網攻",
-        "資安指引"
-      ],
-      "related": []
-    },
-    {
-      "title": "AMD 進軍腦機介面攜手矽谷新創 Sabi 研發腦波感測帽，明年 CES 2027 首秀",
-      "summary": "超微半導體（AMD）宣布與矽谷新創 Sabi 合作研發腦波感測帽，正式跨足腦機介面領域。雙方的合作成果預計於明年的 CES 2027 首次亮相。",
-      "url": "https://technews.tw/2026/12/16/amd-sabi-brain-computer-interface-beanie/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T03:20:58+00:00",
-      "keywords": [
-        "AMD",
-        "腦機介面",
-        "Sabi",
-        "CES 2027"
-      ],
-      "related": []
-    },
-    {
-      "title": "FBI推出Countershift資安倡議，揭六大防禦策略因應新興網攻威脅",
-      "summary": "面對AI自動化攻擊等新興資安威脅，美國FBI提出六大防禦策略，旨在強化企業的防護與事件應變能力。FBI也計畫在90天內陸續發布相關實務指引，協助企業在受攻擊時維持必要服務運作。",
-      "url": "https://www.ithome.com.tw/news/181359",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T11:20:00+08:00",
-      "keywords": [
-        "FBI",
-        "Countershift",
-        "資安防禦",
-        "AI攻擊"
-      ],
-      "related": []
-    },
-    {
-      "title": "紐約時報與Google簽署AI內容授權協議",
-      "summary": "紐約時報宣佈與Google簽署多 年AI內容使用合約，將提供內容用於文章摘要與AI模型訓練。這顯示出該媒體在對未授權使用採取法律訴訟的同時，也積極擴大與付費合作企業的夥伴關係。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218502",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T12:16:46+09:00",
-      "keywords": [
-        "紐約時報",
-        "Google",
-        "AI 授權"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳將以特別嘉賓身分出席 CES 2027，並現身川普海湖莊園晚宴",
-      "summary": "輝達執行長黃仁勳預定以特別嘉賓身分出席 CES 2027，並將出席川普的海湖莊園晚宴。此行程凸顯了科技巨頭領袖在政治與產業上的高度影響力。",
-      "url": "https://technews.tw/2026/12/16/nvidia-ceo-jensen-to-attend-ces-2027-as-featured-guest-to-address-business-technology-ventures-moving-forward/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T03:10:42+00:00",
-      "keywords": [
-        "黃仁勳",
-        "NVIDIA",
-        "CES 2027"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12113,7 +11990,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hn": {
@@ -12165,11 +12042,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "jp_itmedia_ai": {
