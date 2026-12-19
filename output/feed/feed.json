@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T07:03:14.362194+08:00",
+  "updated_at": "2026-12-20T07:31:25.120940+08:00",
   "entries": [
+    {
+      "title": "Google DeepMind AI 安全性研究負責人離職，警告「AI 版車諾比」並呼籲放慢開發速度",
+      "summary": "Google DeepMind 負責 AI 內部動作解明團隊的 Neven Nanda 宣布離職，並指出安全研究跟不上 AI 高度化的腳步。他呼籲業界放慢開發速度以防止「AI 版車諾比」，未來將加入非營利組織 METR 參與 AI 風險評估。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-20T08:17:45+09:00",
+      "keywords": [
+        "Google DeepMind",
+        "Neven Nanda",
+        "METR",
+        "AI safety"
+      ],
+      "related": []
+    },
     {
       "title": "美國 FAA 推動 AI 負責航空管制，內部擔憂恐增客機碰撞風險",
       "summary": "美國聯邦航空管理局（FAA）正推動由 AI 負責部分航空交通管制業務，僅在例外情況下由人類介入。然而內部傳出吹哨者警告，現有 AI 系統曾推薦錯誤航路，恐危及乘客安全並導致空中碰撞。",
@@ -75,6 +91,21 @@
         "Claude",
         "LLM",
         "Elon Musk"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：AutoGPT",
+      "summary": "AutoGPT 提供一組 AI 專家團隊來協助研究、內容、銷售與營運等工作。使用者可以選擇使用受管理的平台，或是透過自己的基礎設施與模型存取權限來自行架設。",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-19T22:07:44+00:00",
+      "keywords": [
+        "AutoGPT",
+        "Python",
+        "AI agent"
       ],
       "related": []
     },
@@ -10364,36 +10395,6 @@
         "限時特價"
       ],
       "related": []
-    },
-    {
-      "title": "我不需要你該死的 Claude 輸出",
-      "summary": "作者表達了對 AI 生成內容（特別是 Claude 輸出）的反感與拒絕。這反映出部分開發者或大眾對於充斥網路的 AI 生成文本感到疲勞與厭煩。現象凸顯了在生成式 AI 普及後，人類對真實與原創內容的需求與反彈。",
-      "url": "https://news.ycombinator.com/item?id=50927814",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-16T23:28:40+00:00",
-      "keywords": [
-        "Claude",
-        "AI output"
-      ],
-      "related": []
-    },
-    {
-      "title": "美聯準會官員警告：AI資料庫投資狂潮恐成為金融系統隱患",
-      "summary": "美國聯邦準備理事會金融監督負責人米歇爾·鮑曼警告，AI資料庫投資背後的資金結構不明及AIサイバー攻撃，可能成為動搖金融穩定與貨幣政策的關鍵變數。這項議題凸顯了AI基礎設施急速擴張背後潛藏的經濟與安全風險。",
-      "url": "https://zdnet.co.kr/view/?no=20261217080906",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T08:18:56+09:00",
-      "keywords": [
-        "AI資料庫",
-        "Fed",
-        "金融穩定",
-        "Super Intelligence"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10430,7 +10431,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -10438,7 +10439,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -10494,7 +10495,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "jp_publickey": {
