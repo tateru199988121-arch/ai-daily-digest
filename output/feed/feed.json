@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-19T22:31:54.204542+08:00",
+  "updated_at": "2026-12-19T23:00:46.769579+08:00",
   "entries": [
+    {
+      "title": "AI技術進步顯著與隨之加劇的反彈之年",
+      "summary": "本篇文章回顧了過去一年中AI從聊天機器人演進為agent的重大轉變，模型能力大幅提升。同時，社會大眾對AI的反彈聲浪也隨之加劇，引發了廣泛的討論。",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-19T10:00:00-05:00",
+      "keywords": [
+        "AI",
+        "agent",
+        "chatbots"
+      ],
+      "related": []
+    },
     {
       "title": "當然，AI 無法製作 GTA VI",
       "summary": "今年最具影響力的文化作品之一《GTA VI》之所以引人注目，主要是因為它是由人類精心打造的技術成就。這突顯出目前大型遊戲仍高度依賴人類的精心創作，而非完全由 AI 生成。",
@@ -10908,21 +10923,6 @@
         "開源"
       ],
       "related": []
-    },
-    {
-      "title": "利用 LLM 實現更快速的無損壓縮",
-      "summary": "Voyage AI 開源推出了結合小型語言 model 與壓縮引擎的無損文本壓縮套件 ilogs。其在基準測試中展現出比傳統高壓縮率工具更快的速度與更高壓縮率，為處理龐大文字與日誌提供新解方。",
-      "url": "https://news.hada.io/topic?id=39121&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T23:50:31+09:00",
-      "keywords": [
-        "Voyage AI",
-        "ilogs",
-        "無損壓縮"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10959,7 +10959,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -11015,7 +11015,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 16,
       "error": null
     },
     "inside_tw": {
