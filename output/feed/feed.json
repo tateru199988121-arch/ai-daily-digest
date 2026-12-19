@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T23:54:43.949721+08:00",
+  "updated_at": "2026-12-20T00:01:54.970646+08:00",
   "entries": [
     {
       "title": "AI技術進步顯著與隨之加劇的反彈之年",
@@ -10843,83 +10843,6 @@
         "cybersecurity"
       ],
       "related": []
-    },
-    {
-      "title": "透過 Gemini Titanium 推進前沿網路防禦",
-      "summary": "DeepMind 推出的 Gemini Titanium 旨在透過前沿技術革新網路防禦能力。此發表凸顯了 AI 在保護數位基礎設施安全方面的重要突破。",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-16T16:00:35+00:00",
-      "keywords": [
-        "Gemini Titanium",
-        "DeepMind",
-        "網路防禦"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 Gemini Titanium 推進前沿網路防禦",
-      "summary": "Google 與 DeepMind 發表了 Gemini Titanium，旨在透過先進的 AI 技術來推進前沿的網路安全防禦。這項新工具展示了 AI 在應對複雜資安威脅上的強大潛力。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "keywords": [
-        "Gemini Titanium",
-        "Google",
-        "DeepMind",
-        "資安防禦"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 NVIDIA Jetson 上使用開源模型建構您的下一個 AI 專案",
-      "summary": "Nvidia 發布開發者指南，教導使用者如何在 NVIDIA Jetson 邊緣運算平台上運用開源模型來建構 AI 專案。這項教學協助開發者將普通相機轉化為具備智慧助理功能的設備。",
-      "url": "https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-16T16:00:00+00:00",
-      "keywords": [
-        "Nvidia",
-        "Jetson",
-        "開源模型",
-        "AI 專案"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 將支付 10 億美元並在 FTC 和解協議中允許學校退出 AI 模式",
-      "summary": "Google 達成了一項 FTC 和解協議，同意支付 10 億美元並允許學校選擇退出 AI 模式。這反映出監管機構對於教育環境中強制推行 AI 應用的嚴格審查與反彈。",
-      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-16T15:54:59+00:00",
-      "keywords": [
-        "Google",
-        "FTC",
-        "AI 模式"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ramp 進行 30 億美元融資，估值在 6 個月內近乎翻倍達 780 億美元",
-      "summary": "金融營運平台 Ramp 進行了高達 3 億美元的融資，使其估值達到 780 億美元並在短短六個月內近乎翻倍。這是該公司今年第三次募資，資金將用於擴展其財務營運平台與日益增長的 AI 工具套件。",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T15:54:58+00:00",
-      "keywords": [
-        "Ramp",
-        "融資",
-        "AI 工具"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10932,7 +10855,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "microsoft_ai": {
@@ -10952,7 +10875,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -11004,7 +10927,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
@@ -11012,7 +10935,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 16,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
