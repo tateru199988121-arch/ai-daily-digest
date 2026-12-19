@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T17:01:35.394842+08:00",
+  "updated_at": "2026-12-19T17:31:26.295990+08:00",
   "entries": [
+    {
+      "title": "OpenAI 發表 GPT-Live-1.2，支援影音同步處理並應用於 dot 通話",
+      "summary": "OpenAI 發表全二重語音 AI 模型 GPT-Live-1.2，能同時處理聽覺、發話與即時影像辨識。該功能已陸續向付費訂閱用戶推出，並整合至 iOS、Android 及 dot 語音通話中。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-19T18:13:57+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "即時影像",
+        "語音模型"
+      ],
+      "related": []
+    },
     {
       "title": "Google 發布 Model Specializer，透過對話即可完成 AI 微調",
       "summary": "Google 推出名為 Model Specializer 的自動化代理，讓非技術背景的專業人士僅需透過幾次對話，即可完成數據分析、模型選擇與微調。此工具大幅降低了開發門檻，平均能在 90 分鐘內完成特定領域的 AI 模型客製化。",
@@ -50,6 +66,38 @@
       "related": []
     },
     {
+      "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
+      "summary": "最新研究指出，越來越多消費者在購物時利用 AI 進行比價與當購物助手，這使 AI 成為影響零售商顧客黏著度的關鍵變數。零售業者正面臨前所未有的顧客跳槽危機。",
+      "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T08:30:31+00:00",
+      "keywords": [
+        "AI 購物",
+        "比價",
+        "零售商",
+        "消費者行為"
+      ],
+      "related": []
+    },
+    {
+      "title": "인세리브로, 퀀티뉴엄과 신약 분야 응용 연구 MOU",
+      "summary": "南韓物聯網與量子 AI 新創 Insehibro 與量子運算巨頭 Quantinuum 簽署 MOU，將合作把量子運算應用於新藥開發。雙方計劃利用 Quantinuum 的 Nexus 平台與 H2 量子電腦進行相關研究。",
+      "url": "https://zdnet.co.kr/view/?no=20261219161105",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T17:23:20+09:00",
+      "keywords": [
+        "Quantinuum",
+        "量子運算",
+        "新藥開發",
+        "MOU"
+      ],
+      "related": []
+    },
+    {
       "title": "FT選出Anthropic創辦人阿莫데이兄妹為「年度人物」",
       "summary": "Anthropic共同創辦人Dario Amodei與Daniela Amodei兄妹獲選為英國《金融時報》（FT）的「年度人物」。FT指出他們在決定我們時代最重要的技術發展方向上發揮了主導作用。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218641",
@@ -78,6 +126,38 @@
         "Jensen Huang",
         "CEO",
         "川普"
+      ],
+      "related": []
+    },
+    {
+      "title": "同問題換個語言問 AI，耗電量可能差上百倍",
+      "summary": "美國密西根大學的研究發現，當使用者以不同的語言向同一個 AI 模型詢問相同問題時，其背後的運算與耗電量竟然可能相差上百倍。這為 AI 的永續與效率議題帶來新的省思。",
+      "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T07:55:48+00:00",
+      "keywords": [
+        "AI 耗電",
+        "語言差異",
+        "密西根大學",
+        "永續"
+      ],
+      "related": []
+    },
+    {
+      "title": "叫 AI 一次做完常後悔？OpenAI 工程師分享五步驟心法：先做原型再分段實作",
+      "summary": "OpenAI 工程師分享了他使用 AI 代理開發複雜專案的實務經驗，指出一次叫 AI 做完容易翻車。他建議採取「先做原型再分段實作」等五步驟心法來提高開發效率。",
+      "url": "https://technews.tw/2026/12/19/ai-development-practical-insights/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T07:30:23+00:00",
+      "keywords": [
+        "OpenAI",
+        "AI agent",
+        "開發心法",
+        "工程師"
       ],
       "related": []
     },
@@ -220,6 +300,22 @@
       "related": []
     },
     {
+      "title": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
+      "summary": "Google 在一年內密集推出四款第八代 TPU，並在架構上改採全新封裝與記憶體升級。這波硬體迭代迅速牽動了台灣相關半導體與伺服器供應鏈的神經。",
+      "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T06:00:28+00:00",
+      "keywords": [
+        "Google",
+        "TPU",
+        "半導體",
+        "供應鏈"
+      ],
+      "related": []
+    },
+    {
       "title": "南韓個保委組成政府創新 TF 並營運國民提案窗口",
       "summary": "個人情報保護委員會為推動人民有感的政府創新，組成了以實務人員為核心的政府創新專責小組（TF）。此團隊將檢視公部門服務中的不合理制度，並利用AI與數位技術來改善行政作業流程與習慣。",
       "url": "https://zdnet.co.kr/view/?no=20261219145807",
@@ -267,6 +363,38 @@
       "related": []
     },
     {
+      "title": "AI 4 秒可追平 500 萬字著作，知名作家喬普拉：未來價值將從內容轉向可信度",
+      "summary": "暢銷作家迪帕克·喬普拉指出，生成式 AI 產文速度極快，能在數秒內追平巨量著作。他認為在內容氾濫的未來，人類創作的價值將從單純的內容產出轉移至「可信度」。",
+      "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T05:30:17+00:00",
+      "keywords": [
+        "生成式 AI",
+        "內容創作",
+        "可信度",
+        "作家"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
+      "summary": "美國國家安全局（NSA）要求國安系統加速轉換至後量子密碼學（PQC）。然而 EE Times 指出，隨著 AI 揭露密碼學弱點，晶片硬體信任根可能成為遷移過程中的一大瓶頸。",
+      "url": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T04:30:48+00:00",
+      "keywords": [
+        "NSA",
+        "後量子密碼學",
+        "AI",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "AI時代所需的「截圖力」：透過具備橫向滾動功能的「FMV Mouse X」重新審視滑鼠角色",
       "summary": "在AI時代中，使用者面對錯誤畫面時，越來越常直接將畫面提供給AI查看。重量約70g的「FMV Mouse X」滑鼠不僅配備橫向滾動側輪，其按鍵配置更能有效支援與AI協作時的操作需求。這顯示出硬體設備的快速截圖與操作設計對於提升AI工作效率的重要性。",
       "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
@@ -278,6 +406,38 @@
         "FMV Mouse X",
         "AI協作",
         "截圖力"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
+      "summary": "人工智慧公司 Anthropic 的股價近日大漲 12%，推動市值首次突破 2 兆美元大關。隨著被納入那斯達克 100 指數，預期將為其未來發展帶來更多成長動能。",
+      "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T03:45:47+00:00",
+      "keywords": [
+        "Anthropic",
+        "市值",
+        "那斯達克 100",
+        "股價"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
+      "summary": "OpenAI 宣布其語音操控電腦模式 Skydive 正式登陸 Windows 桌面應用程式。Plus 用戶現在每週可以免費試用一小時這項創新功能。",
+      "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T03:15:07+00:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "Windows",
+        "語音操控"
       ],
       "related": []
     },
@@ -313,6 +473,53 @@
       "related": []
     },
     {
+      "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
+      "summary": "OpenAI 更新了 ChatGPT 的語音功能，推出 GPT-Live-1.2。該模型支援全二重語音，能在聆聽與說話的同時處理即時相機畫面或螢幕分享，帶來更流暢的互動體驗。",
+      "url": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T02:38:54+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "ChatGPT",
+        "語音互動"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
+      "summary": "AI 代理能在數秒內完成例行工作，但卻可能把耗時且棘手的案件留給人類處理。專家呼籲企業應重新審視並設計留給專業人員的工作任務，以適應 AI 時代的工作流程。",
+      "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T02:30:04+00:00",
+      "keywords": [
+        "AI agent",
+        "工作流程",
+        "企業轉型"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
+      "summary": "Google 發表了名為 Gemini Helium 的新模型，專門鎖定除錯與多步驟辦公任務等繁重工作。官方聲稱此模型能將程式開發的回合速度提升，並有效降低 20% 至 30% 的相關成本。",
+      "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T02:27:24+00:00",
+      "keywords": [
+        "Google",
+        "Gemini Helium",
+        "程式開發",
+        "AI 模型"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 也因 AI 安全問題接連辭職潮：警告如同「AI 版車諾比」",
       "summary": "Google DeepMind 的核心研究員為了專注於放慢 AI 開發速度而宣布辭職。繼 OpenAI 和 Anthropic 之後，Google 也出現因警告 AI 競爭風險而離職的案例。這凸顯了業界對 AI 發展過快的安全隱憂。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
@@ -339,6 +546,38 @@
         "Claude",
         "MCP",
         "Naver"
+      ],
+      "related": []
+    },
+    {
+      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
+      "summary": "技嘉旗下專攻 AI 伺服器的技鋼科技啟用了位於土城的 AI 算力中心，由子公司「技算力」負責營運。董事長葉培城對轉運風波正面回應，並指出 GB300 新機台與商用算力需求強勁、目前處於滿載狀態。",
+      "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T02:00:54+00:00",
+      "keywords": [
+        "技嘉",
+        "AI 算力中心",
+        "GB300",
+        "伺服器"
+      ],
+      "related": []
+    },
+    {
+      "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
+      "summary": "受到美國出口管制與輝達合規晶片影響，華為 AI 晶片擴產面臨高頻寬記憶體（HBM）短缺的嚴重瓶頸。為了維持生產，華為已開始要求客戶自行準備記憶體來配合晶片出貨。這顯示出供應鏈在地緣政治壓力下的應變與挑戰。",
+      "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-19T02:00:19+00:00",
+      "keywords": [
+        "華為",
+        "HBM",
+        "AI 晶片",
+        "供應鏈"
       ],
       "related": []
     },
@@ -10929,132 +11168,6 @@
         "Human Agency"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 提議由政府與議會設立全新聯邦機構以加強 AI 規制",
-      "summary": "OpenAI 執行長山姆·奧特曼與董事會主席格雷格·布羅克曼正向政府與國會遊說，呼籲設立全新的聯邦監管機構，藉此對人工智慧進行適當限制，確保 AI 保持在人類的控制範圍之內。",
-      "url": "https://gigazine.net/news/20261216-openai-try-to-shape-ai-regulation-agencies/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T18:30:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Sam Altman",
-        "AI Regulation",
-        "Government"
-      ],
-      "related": []
-    },
-    {
-      "title": "推敲筆跡、重建碎紙圖像，GPT-6.3 Astra 模型展現強大視覺處理能力",
-      "summary": "OpenAI 推出最新旗艦模型 GPT-6.3 Astra，在程式碼編寫、視覺設計及專業工作等領域開創新的境界。該模型展現了推敲筆跡與重建碎紙圖像等強大的視覺處理能力，為多模態 AI 應用樹立了新標竿。",
-      "url": "https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T09:24:37+00:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.3 Astra",
-        "視覺處理"
-      ],
-      "related": []
-    },
-    {
-      "title": "光進銅退劍指輝達供應鏈！台鋼組「光通訊五虎將」拚 2028 年放量",
-      "summary": "台鋼集團宣布結合工研院產研合作，跨足 AI 光通訊市場並整合旗下多家科技公司組成「光通訊五虎將」。此舉旨在推動「光進銅退」技術並積極切入輝達供應鏈，力拚 2028 年達成量產目標。",
-      "url": "https://finance.technews.tw/2026/12/16/end-to-end-ai-optical-communication-ecosystem/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T09:21:50+00:00",
-      "keywords": [
-        "輝達",
-        "光通訊",
-        "台鋼集團",
-        "工研院"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出多模態決策模型 Gemini Decision 2，強化任務分流與工具選擇",
-      "summary": "Google 發表新一代決策模型 Gemini Decision 2，可針對同一份多模態資料一次處理最多 1,000 道問題。這項更新顯著提升了 AI 代理人挑選合適工具及分流各項複雜任務的能力。",
-      "url": "https://www.ithome.com.tw/news/181393",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T17:20:00+08:00",
-      "keywords": [
-        "Google",
-        "Gemini Decision 2",
-        "Multimodal",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "New DeepSeek Flash 在 Artificial Analysis Coding Agent Index 上提升 12 分",
-      "summary": "New DeepSeek Flash 在 Artificial Analysis Coding Agent Index 評測中顯著進步，分數提升了 12 分。這項表現顯示其在程式碼編寫與 Agent 相關任務的能力有所增強，備受開發者關注。",
-      "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
-      "category": "新模型",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-16T09:15:56+00:00",
-      "keywords": [
-        "DeepSeek Flash",
-        "Coding Agent",
-        "Artificial Analysis"
-      ],
-      "related": []
-    },
-    {
-      "title": "Crinity 獲 KOSA 2026 年會員獎同盟成長部門協會長獎",
-      "summary": "AI-SaaS 郵件協作與郵件安全專門企業 Crinity 在韓國人工智慧軟體產業協會主辦的活動中，獲得「2026 今年會員獎」同盟成長部門協會長獎。此獎項肯定了企業在推動產業發展與相互合作上的重要貢獻。",
-      "url": "https://zdnet.co.kr/view/?no=20261216181122",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T18:11:22+09:00",
-      "keywords": [
-        "Crinity",
-        "KOSA",
-        "AI-SaaS",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "字節跳動 11 月底大模型業務 ARR 已逾 500 億人幣",
-      "summary": "字節跳動旗下雲端運算與 AI 雲平台「火山引擎」總裁於 16 日透露，公司 11 月底的大模型業務年度經常性收入（ARR）已突破 500 億人民幣。這顯示出中國大型科技企業在大模型商業化與雲端服務市場的強勁成長動能。",
-      "url": "https://finance.technews.tw/2026/12/16/bytedances-llm-business-arr-exceeds-50-billion-yuan-by-late-november/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T09:10:41+00:00",
-      "keywords": [
-        "字節跳動",
-        "ByteDance",
-        "火山引擎",
-        "大模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 代理「Dots」新增代表用戶與外部人員收發電子郵件功能",
-      "summary": "OpenAI 為個人 AI 代理「Dots」新增代客發信與回信功能，讓 AI 能代表使用者向外部廠商要求報價比較、或與活動參與者協調日程。這項功能反映了用戶需求，進一步拓展了 AI 代理在實際商務與日常溝通中的應用。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218503",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T18:02:12+09:00",
-      "keywords": [
-        "OpenAI",
-        "Dots",
-        "AI Agent",
-        "Email"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11095,7 +11208,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "hn": {
@@ -11147,7 +11260,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 17,
       "error": null
     },
     "inside_tw": {
@@ -11155,7 +11268,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
