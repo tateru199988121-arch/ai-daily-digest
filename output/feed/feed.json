@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:50:23.930731+08:00",
+  "updated_at": "2026-12-20T04:01:29.232588+08:00",
   "entries": [
     {
       "title": "前員工指稱：OpenAI與Anthropic將贏得競爭置於安全之上",
@@ -10542,36 +10542,6 @@
         "Google"
       ],
       "related": []
-    },
-    {
-      "title": "Sevii 如何使用 Amazon Bedrock 打造自主網路防禦 Agent",
-      "summary": "Sevii 在 AWS 上建立自主防禦與修復平台，利用 Amazon Bedrock 驅動自主 Cyber Warrior agents。這讓系統能以機器速度進行威脅的追捕、調查與修復。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-16T19:53:32+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "agent",
-        "cyber defense"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 違背了解決有效問題數十年研究的結果",
-      "summary": "超過五十年的研究顯示，多數問題最困難的階段在於尋找與定義問題，但目前的 AI 模型僅被訓練來解決已明確定義的問題。在藝術與分子生物學研究中，重新建構問題或探索假設的參與者能獲得更好的成果，顯示複雜任務中問題與解法空間需要共同演化。",
-      "url": "https://news.hada.io/topic?id=39132&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T04:51:56+09:00",
-      "keywords": [
-        "AI",
-        "problem solving",
-        "research"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10616,7 +10586,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
