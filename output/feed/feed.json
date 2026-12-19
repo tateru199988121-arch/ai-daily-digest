@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-19T10:01:32.060890+08:00",
+  "updated_at": "2026-12-19T10:31:02.954215+08:00",
   "entries": [
+    {
+      "title": "Show GN：naver-mcp - 在 Claude 中使用 Naver 郵件、行事曆與地圖的 MCP 服務器",
+      "summary": "這是一個能讓 Claude 讀取 Naver 郵件、查詢與登記行事曆，並計算出行程出發時間的 MCP 服務器。Claude 桌面版用戶可透過安裝檔直接設定，其他客戶端則能使用指令快速完成安裝。",
+      "url": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T11:06:23+09:00",
+      "keywords": [
+        "Claude",
+        "MCP",
+        "Naver"
+      ],
+      "related": []
+    },
     {
       "title": "日本發表首個自主AI開發成果 性能超越OpenAI「GPT-OSS」與阿里巴巴「Qwen 3」",
       "summary": "日本政府與企業推動的「FRONTia」專案發表了首批兩款大型語言模型，參數規模分別為1100億與2260億。根據其綜合評估，這兩款模型在開發5個月後已超越OpenAI的GPT-OSS與阿里巴巴的Qwen 3。",
@@ -14,6 +29,67 @@
         "OpenAI",
         "Qwen",
         "日本"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN：單張 RTX 3090 在 Mistral 5 Nano (95B) 上實現每秒 107.9 個 Token 生成",
+      "summary": "chonk.cpp 透過修改 llama.cpp，將大型模型的大部分專家權重放在系統記憶體、並在 GPU 快取所需專家來進行高效推論。在特定測試條件下，解碼速度達到了每秒 107.92 個 Token。",
+      "url": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T10:50:38+09:00",
+      "keywords": [
+        "chonk.cpp",
+        "RTX 3090",
+        "Mistral",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 基準測試分數只是冰山一角，該讓模型處理什麼工作？",
+      "summary": "講者在 NeurIPS 2026 建議評估 AI 時應關注任務的穩定成功率與人工檢查成本，而不僅是平均跑分。數據顯示，平均成功率較高的模型，在全數 20 次測試皆成功的穩定任務數量上可能反而落後。",
+      "url": "https://news.hada.io/topic?id=39282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T10:50:02+09:00",
+      "keywords": [
+        "AI 評測",
+        "GPT",
+        "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "CockroachDB 自新版本起將原始碼轉為不公開",
+      "summary": "Cockroach Labs 將 CockroachDB 與儲存引擎 Pebble 的開發轉至私有儲存庫，並停止公開新版本的原始碼。此舉是由於擔憂 AI 加速了公開程式碼漏洞的挖掘與軟體功能的複製。",
+      "url": "https://news.hada.io/topic?id=39281&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T10:47:38+09:00",
+      "keywords": [
+        "CockroachDB",
+        "Pebble",
+        "開源"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 形式驗證 Rattle 解析器的 3 個錯誤",
+      "summary": "Anthropic 的 Rattle 語言雖然驗證了解析器與語法規格的一致性，但規格本身與設計意圖不符，導致會拒絕三種類型的程式。透過分析發現，特定語法與合約子句會造成不正確的條件判斷與拒絕。",
+      "url": "https://news.hada.io/topic?id=39280&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T10:44:38+09:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "Rust"
       ],
       "related": []
     },
@@ -12197,126 +12273,6 @@
         "多代理架構"
       ],
       "related": []
-    },
-    {
-      "title": "運用Fly.io的Sprites 2.0沙箱平臺為Datasette Agent新增沙箱程式碼執行功能",
-      "summary": "開發者利用Fly.io的新沙箱平臺Sprites 2.0，成功為Datasette Agent整合安全執行的程式碼沙箱功能。並透過影片展示了實際應用的雛形與操作過程。這有助於提升AI代理執行外部程式碼時的安全性。",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4qw6gbmgk2j",
-      "category": "開發工具",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-16T02:28:45.850000+00:00",
-      "keywords": [
-        "Fly.io",
-        "Sprites 2.0",
-        "Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google發布決策模型「Gemini Decision 2」，支援多模態輸入並獲世界最高基準測試性能",
-      "summary": "Google於2026年12月15日推出決策模型Gemini Decision 2，支援文字、圖像、語音及PDF輸入。該模型在第三者基準測試中創下世界最高性能紀錄。這展現了Google在多模態決策推論上的最新突破。",
-      "url": "https://gigazine.net/news/20261216-google-gemini-decision-2/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T11:28:00+09:00",
-      "keywords": [
-        "Gemini Decision 2",
-        "Google",
-        "Benchmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google在日本免費推出Mac版Gemini電腦操作自動化功能「computer use」",
-      "summary": "Google為桌面版Gemini應用程式推出多項更新，其中Mac版的「computer use」功能已開放給日本的免費版用戶使用。同時也為Windows版新增了快捷呼叫與視窗共享等功能。這讓桌面端的AI自動化操作更加普及。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004070/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T11:22:44+09:00",
-      "keywords": [
-        "Gemini",
-        "computer use",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國 12/17 公布十年計畫，重點推動可信賴 AI",
-      "summary": "英國首相府宣布將於 17 日公布國家發展 10 年計畫，重點之一為推動可信賴的 AI 發展。這延續了英國政府自今年 7 月上任以來對科技發展的戰略規畫。",
-      "url": "https://finance.technews.tw/2026/12/16/uk-10-year-plan-trustworthy-ai/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T02:20:19+00:00",
-      "keywords": [
-        "英國",
-        "可信賴 AI",
-        "10年計畫"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google發表音樂生成AI「Lyria 4」",
-      "summary": "Google正式發表全新的音樂生成AI模型「Lyria 4」，其核心特色是支援對生成的音樂進行持續修正。該模型已從2026年12月15日起陸續推出。這為音樂創作者提供了更具互動性與調整彈性的AI創作工具。",
-      "url": "https://gigazine.net/news/20261216-google-lyria-4/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T11:20:00+09:00",
-      "keywords": [
-        "Google",
-        "Lyria 4",
-        "音樂生成AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "利率看升經濟成長卻看跌，比特幣跌破 4.4 萬美元",
-      "summary": "受到利率看漲、經濟成長預估放緩及數位資產市場壓力影響，比特幣價格跌破 4 萬 4 千美元關卡。宏觀經濟環境正對加密貨幣市場造成實質賣壓。",
-      "url": "https://finance.technews.tw/2026/12/16/rates-rise-growth-decline-bitcoin-below-44k/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T02:10:02+00:00",
-      "keywords": [
-        "比特幣",
-        "利率",
-        "加密貨幣"
-      ],
-      "related": []
-    },
-    {
-      "title": "高通執行長將擔任CES 2027 Foundry基調演說嘉賓",
-      "summary": "美國消費技術協會宣布，高通執行長克里斯蒂亞諾·阿蒙將於明年1月舉辦的「CES 2027 Foundry」中發表基調演說。該活動聚焦於AI、量子技術及區塊鏈等領域。",
-      "url": "https://zdnet.co.kr/view/?no=20261216110442",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T11:05:00+09:00",
-      "keywords": [
-        "Qualcomm",
-        "CES 2027",
-        "基調演說"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：以Rust重構的Chromium專案",
-      "summary": "開發者推出移除冗餘後台追蹤與AI功能的Chromium輕量化分支版本。此版本透過縮減內存配置與啟用Rust功能來優化資源使用。這為追求瀏覽器效能與隱私的用戶提供新選擇。",
-      "url": "https://news.hada.io/topic?id=39093&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T11:02:18+09:00",
-      "keywords": [
-        "Chromium",
-        "Rust",
-        "開源專案"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12353,7 +12309,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
