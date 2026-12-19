@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:31:05.356310+08:00",
+  "updated_at": "2026-12-19T15:01:20.164567+08:00",
   "entries": [
     {
       "title": "安碁資訊分析 AI 如何改變資安檢測能力",
@@ -58,6 +58,38 @@
         "Microsoft",
         "AI",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓個保委組成政府創新 TF 並營運國民提案窗口",
+      "summary": "個人情報保護委員會為推動人民有感的政府創新，組成了以實務人員為核心的政府創新專責小組（TF）。此團隊將檢視公部門服務中的不合理制度，並利用AI與數位技術來改善行政作業流程與習慣。",
+      "url": "https://zdnet.co.kr/view/?no=20261219145807",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T14:58:07+09:00",
+      "keywords": [
+        "個人情報保護委員會",
+        "政府創新",
+        "TF",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓個保委發布「智慧眼鏡個人情報保護指南」",
+      "summary": "個人情報保護委員會於18日發表智慧眼鏡個人情報保護指南，並舉辦現場座談會向大眾公開。智慧眼鏡結合了相機、麥克風與AI技術，能提供實時翻譯與導航等便利功能，但也因外型類似普通眼鏡而難以察覺拍攝與錄音狀態引發隱私關注。",
+      "url": "https://zdnet.co.kr/view/?no=20261219144744",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T14:47:44+09:00",
+      "keywords": [
+        "智慧眼鏡",
+        "個人情報保護委員會",
+        "AI",
+        "隱私"
       ],
       "related": []
     },
@@ -11353,161 +11385,6 @@
         "韓國"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic發布AI經濟報告：指出AI尚未對失業率造成影響",
-      "summary": "開發Claude的Anthropic發布了2026年12月版的「Anthropic Economic Index」經濟報告。報告中評估了AI對勞動者失業率、時薪以及學生職涯規劃的影響，指出目前AI尚未對失業率產生顯著影響。",
-      "url": "https://gigazine.net/news/20261216-anthropic-economic-index-december-2026/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T16:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI economic index"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gartner調查顯示僅四成企業建立AI治理，點出「最大障礙」",
-      "summary": "Gartner調查指出，儘管高達92%的組織在業務中使用AI，但僅有41%建立了解正式的AI治理框架。高達44%的組織認為，實施有效治理的最大障礙來自於技術以外的因素。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/16/news026.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T16:00:00+09:00",
-      "keywords": [
-        "Gartner",
-        "AI governance",
-        "survey"
-      ],
-      "related": []
-    },
-    {
-      "title": "因應企業AI代理規模化需求，Nutanix明年策略瞄準CIO三大挑戰",
-      "summary": "企業在大規模部署AI代理時將面臨使用情境定義、基礎架構快速部署及資料主權三大挑戰。Nutanix針對這些需求，公布了相應的企業策略來協助CIO因應。",
-      "url": "https://www.ithome.com.tw/news/181388",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T14:58:00+08:00",
-      "keywords": [
-        "Nutanix",
-        "AI agent",
-        "CIO"
-      ],
-      "related": []
-    },
-    {
-      "title": "【資安日報】12月16日，蠕蟲程式NemesIIS Autohunt鎖定全球IIS伺服器，優先攻擊包含臺灣在內的34個國家",
-      "summary": "資安公司 ESET 揭露新型自我擴散蠕蟲程式 NemesIIS Autohunt，利用重大漏洞 CVE-2026-142748 入侵 IIS 與 ASP.NET 伺服器。此攻擊涵蓋全球超過 100 個國家，其中臺灣被列為優先攻擊的 34 個國家之一。",
-      "url": "https://www.ithome.com.tw/news/181387",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T14:56:00+08:00",
-      "keywords": [
-        "NemesIIS Autohunt",
-        "ESET",
-        "IIS",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "[AI模型新作] 蛋白質摺疊模擬AI與30億參數編碼模型等4種",
-      "summary": "Orbital Industries發布了能模擬原子級物理變化的AI模型「OrbMol-v4」及其蛋白質摺疊實驗結果。該模型無需直接學習蛋白質結構，即可透過原子間能量與力來模擬摺疊過程。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218481",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T15:50:00+09:00",
-      "keywords": [
-        "OrbMol-v4",
-        "Orbital Industries",
-        "protein folding"
-      ],
-      "related": []
-    },
-    {
-      "title": "Omdia預測：D램價格將自2028年起下跌，供給超越需求",
-      "summary": "市場研究機構Omdia預測，由於AI基礎設施投資增長趨緩且記憶體產量增加，通用D램價格將在2028年開始走跌。這與三星電子和SK海力士預期供給不足將長期持續的看法有所不同。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218518",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T15:47:34+09:00",
-      "keywords": [
-        "D램",
-        "Omdia",
-        "AI",
-        "記憶體"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟為Office檔案加入Copilot AI生成識別標記",
-      "summary": "為了符合歐盟AI法的透明度要求，微軟開始為Office檔案加入AI溯源標記。這能讓透過Microsoft 365 Copilot生成或修改的內容留下可供辨識的紀錄。",
-      "url": "https://www.ithome.com.tw/news/181386",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T14:39:00+08:00",
-      "keywords": [
-        "Microsoft",
-        "Copilot",
-        "Office",
-        "AI法"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI首款自研AI晶片「Jalapeño」投入AgentX基準測試，效能超越NVIDIA硬體",
-      "summary": "OpenAI的自訂推論晶片「Jalapeño」在代理型推論基準測試「AgentX」中登場。測試結果顯示，在執行Meta的「Muse Spark 1.3」時，其創下了超越NVIDIA硬體的每瓦效能表現。",
-      "url": "https://gigazine.net/news/20261216-jalapeno-agentx-benchmark/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T15:38:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Jalapeño",
-        "AgentX",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub推出Noodles協作工作空間，讓開發者與AI代理人共享開發脈絡",
-      "summary": "GitHub推出了名為Noodles的協作工作空間，供團隊記錄專案規畫與決策理由。開發者可以透過MCP將開發任務交給AI代理人，並追蹤程式碼的實作進度。",
-      "url": "https://www.ithome.com.tw/news/181370",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T14:33:00+08:00",
-      "keywords": [
-        "GitHub",
-        "Noodles",
-        "AI agent",
-        "MCP"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google發布音樂AI「Lyria 4」：先設計整首歌曲再進行部分修改",
-      "summary": "Google推出了能夠先規劃整體曲風結構再生成音樂的次世代AI模型「Lyria 4」。此模型允許用戶在不滿意時選擇性地修改特定區段的歌詞、樂器或編曲，並將陸續導入Flow Music與Gemini API等平台。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218517",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T15:32:41+09:00",
-      "keywords": [
-        "Lyria 4",
-        "Google",
-        "Gemini"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11600,7 +11477,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
