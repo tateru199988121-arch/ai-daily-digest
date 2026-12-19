@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-19T16:30:43.559097+08:00",
+  "updated_at": "2026-12-19T17:01:35.394842+08:00",
   "entries": [
+    {
+      "title": "Google 發布 Model Specializer，透過對話即可完成 AI 微調",
+      "summary": "Google 推出名為 Model Specializer 的自動化代理，讓非技術背景的專業人士僅需透過幾次對話，即可完成數據分析、模型選擇與微調。此工具大幅降低了開發門檻，平均能在 90 分鐘內完成特定領域的 AI 模型客製化。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T17:51:30+09:00",
+      "keywords": [
+        "Google",
+        "Model Specializer",
+        "微調",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 推出 LiteRT 加速器，提升 Gemma 4 在桌面端的執行效能",
+      "summary": "Google 為 LiteRT 推論引擎新增了 NVIDIA TensorRT、Apple Core AI 及 Intel OpenVINO 加速後端。實測顯示在 GeForce RTX 5080 上執行 Gemma 4 26B 模型，其處理速度較 llama.cpp 有顯著提升，並支援高達 256k 的上下文長度。",
+      "url": "https://news.hada.io/topic?id=39296&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T17:40:11+09:00",
+      "keywords": [
+        "LiteRT",
+        "Gemma 4",
+        "GPU加速",
+        "推論"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究顯示中國 Kimi 與 GLM 模型疑似透過蒸餾技術模仿 Claude",
+      "summary": "AI 研究機構 Epoch AI 分析 131 個 AI 模型後發現，中國的 Kimi K3 與 GLM-5.3 在文體上與 Anthropic 的 Claude 3.5 Sonnet 高度相似。此研究結果引發外界對於中國企業是否透過模型蒸餾技術，未經授權複製美國頂尖 AI 模型能力的質疑。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T17:34:39+09:00",
+      "keywords": [
+        "Kimi",
+        "GLM",
+        "Claude",
+        "蒸餾"
+      ],
+      "related": []
+    },
     {
       "title": "FT選出Anthropic創辦人阿莫데이兄妹為「年度人物」",
       "summary": "Anthropic共同創辦人Dario Amodei與Daniela Amodei兄妹獲選為英國《金融時報》（FT）的「年度人物」。FT指出他們在決定我們時代最重要的技術發展方向上發揮了主導作用。",
@@ -11007,86 +11055,6 @@
         "Email"
       ],
       "related": []
-    },
-    {
-      "title": "Google Mac 版 Gemini 電腦操控功能向包含韓國在內的用戶免費開放",
-      "summary": "Google 宣布將先前僅限付費訂閱者的 Gemini「Computer Use（電腦操控）」功能，開放給包括韓國、美國、日本、印度等地的滿 18 歲個人免費 Google 帳號使用。這讓使用者在處理其他事情時，AI 能夠直接代為操作檔案與程式。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T17:50:39+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Computer Use",
-        "Free"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 推出個人 AI 代理「Muse」Windows 應用程式，支援直接操控電腦",
-      "summary": "Meta 繼九月推出 Mac 版後，正式發布個人 AI 代理「Muse」的 Windows 應用程式，支援 x64 與 Arm64 架構 PC。隨著 OpenAI 與 Google 紛紛強化電腦操控功能，個人 AI 代理市場的競爭正日趨白熱化。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T17:44:06+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI Agent",
-        "Windows"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ditonic 的 AI 時空大數據高速運算技術獲選國家新技術（NET）",
-      "summary": "Ditonic 自主開發的「時空大數據高速運算時空搜尋、軌跡壓縮與衝突判定技術」獲得南韓產業通商資源部國家技術標準院的新技術（NET）指定。這項技術能減少不必要運算、快速處理大規模時空資料，是用於都市、物流與製造現場的 AI 基礎設施技術。",
-      "url": "https://zdnet.co.kr/view/?no=20261216173932",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T17:39:32+09:00",
-      "keywords": [
-        "Ditonic",
-        "Spatial-Temporal",
-        "Big Data",
-        "NET"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 攻擊工具利用技術債迅速找出組織安全漏洞",
-      "summary": "美國企業與政府機關頻傳資料外洩與服務中斷，主因是 AI 驅動的自律攻擊工具不再尋找新零日漏洞，而是快速鎖定組織長期放置不管的設定錯誤或已知弱點。這類工具透過串聯多個 AI 代理，能輕易突破防線並取得管理者權限。",
-      "url": "https://news.hada.io/topic?id=39105&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T17:39:31+09:00",
-      "keywords": [
-        "AI Security",
-        "ARTEX",
-        "Vulnerability",
-        "Cyberattack"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA 推出可在 0.018 秒內做出決策的 AI 代理專用開源模型",
-      "summary": "NVIDIA 發布了 80 億參數的決策特化模型「Nemotron 3.5 Decision」，能在約 0.018 秒內處理 AI 代理的重複性決策。這有助於將簡單判斷從大型語言模型轉移至專用小模型，藉此加快代理作業速度並降低營運成本。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218520",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T17:34:40+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Nemotron 3.5 Decision",
-        "AI Agent",
-        "Open Model"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11127,11 +11095,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -11179,7 +11147,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
