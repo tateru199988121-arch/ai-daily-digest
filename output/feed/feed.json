@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T00:30:44.861713+08:00",
+  "updated_at": "2026-12-20T01:01:37.754046+08:00",
   "entries": [
+    {
+      "title": "Mitnc – 適用於所有人的 MIT 授權，但 Anthropic 除外",
+      "summary": "這是一個基於 MIT 授權衍生出的新開源授權條款，特別排除了 Anthropic 公司使用。此舉反映了部分開發者與社群對於特定 AI 企業使用開源程式碼的限制與抗議。這項授權條款的合法性與實際影響仍有待觀察。",
+      "url": "https://github.com/the-shop/mitnc",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-19T16:14:51+00:00",
+      "keywords": [
+        "Mitnc",
+        "Anthropic",
+        "license",
+        "Open Source"
+      ],
+      "related": []
+    },
     {
       "title": "Ask HN：在 AI 時代，授權條款還有什麼意義嗎？",
       "summary": "作者在 Hacker News 上提問，質疑在人人皆使用 AI 的時代是否仍需遵守授權條款。他指出多數 AI 研究機構在收集資料、藝術品與程式碼時，往往忽略了人類創作的授權規範。這引發了關於社會大眾是否應繼續尊重智慧財產權授權的討論。",
@@ -10724,95 +10740,6 @@
         "ethics"
       ],
       "related": []
-    },
-    {
-      "title": "使用 NVIDIA Holoscan Finance 進行大規模串流市場數據處理",
-      "summary": "NVIDIA 推出了 Holoscan Finance，旨在協助金融機構在工作站上以大規模串流方式處理即時市場數據與圖表。該工具結合了高效能運算與視覺化介面，滿足金融領域對低延遲資料分析的需求。",
-      "url": "https://developer.nvidia.com/blog/streaming-market-data-at-scale-with-nvidia-holoscan-finance/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Holoscan Finance",
-        "market data"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過可驗證的 OCI 包裝技能提升 AI 代理構件分發的安全性",
-      "summary": "NVIDIA 探討瞭如何透過採用 OCI 格式且具備可驗證性的技能包裝，來提升 AI 代理在分發與擴充時的安全性。這有助於防止惡意篡改並確保企業環境中 AI 工具執行的可靠性。",
-      "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-16T17:00:00+00:00",
-      "keywords": [
-        "AI Agent",
-        "OCI",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "新型 DeepSeek Flash 在編碼基準測試中超越 Sonnet 5.5 與 GPT-6 Astra",
-      "summary": "最新的 DeepSeek Flash 模型在官方的編碼基準測試中表現優異，超越了 Sonnet 5.5 與 GPT-6 Astra 等強勁對手。這顯示出新一代開源或優化模型在程式碼生成領域的競爭力持續攀升。",
-      "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-      "category": "新模型",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-16T16:53:55+00:00",
-      "keywords": [
-        "DeepSeek Flash",
-        "benchmark",
-        "coding"
-      ],
-      "related": []
-    },
-    {
-      "title": "深度信任的實際應用：在您的規範下讓 AI 代理發揮更大作用",
-      "summary": "AI 代理現在可以代表公司採取行動，其價值取決於你能安全賦予它們多少責任。文章透過航空業改票規則的範例，展示了如何透過 AWS 相關工具與權限管理來落實安全防護。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-16T16:43:51+00:00",
-      "keywords": [
-        "AI agents",
-        "AWS",
-        "IAM"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 認為 AI 代理需要變得更簡單",
-      "summary": "隨著 AI 代理（AI agents）熱潮持續發展，業界歷經了概念化、實驗與部署階段，目前正朝向真正能夠處理真實任務的方向前進。OpenAI 認為，未來的 AI 代理需要朝向更簡單易用的方向發展。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-16T11:33:19-05:00",
-      "keywords": [
-        "OpenAI",
-        "AI agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ubiquiti 公布遠端管理平台 UniFi Remote 與硬體 KVM",
-      "summary": "Ubiquiti 推出了 UniFi Remote，將畫面共享、遠端桌面與硬體 KVM 整合至 Site Manager 中。這讓管理者能從遠端直接監控與控制客戶端裝置，並提供無須安裝額外 App 的遠端技術支援。",
-      "url": "https://news.hada.io/topic?id=39123&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T01:32:07+09:00",
-      "keywords": [
-        "Ubiquiti",
-        "UniFi Remote",
-        "KVM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10857,7 +10784,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -10865,7 +10792,7 @@
       "error": null
     },
     "nvidia_dev": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "ms_research": {
@@ -10901,11 +10828,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 4,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
