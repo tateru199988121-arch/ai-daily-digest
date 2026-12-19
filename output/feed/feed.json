@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T04:31:26.341859+08:00",
+  "updated_at": "2026-12-20T05:01:29.440516+08:00",
   "entries": [
+    {
+      "title": "FAA 吹哨者指出 AI 導入使航管人員感到困惑與挫折",
+      "summary": "聯邦航空總署的一名航管人員表示，匆忙整合名為 SMART 系統的 AI 工具，讓他的同事們感到困惑與挫折。這反映出在關鍵基礎設施中導入 AI 時，若缺乏完善的過渡與訓練可能會帶來負面影響。",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-19T20:43:28+00:00",
+      "keywords": [
+        "FAA",
+        "AI",
+        "SMART system",
+        "air traffic controller"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 限制 AI 研究是為了安全，還是為了壓制競爭對手？",
       "summary": "Anthropic 近期採取了可能引發爭議的限制措施來管理 AI 研究。外界質疑此舉究竟是基於安全考量，還是為了削弱競爭對手的實力。官方對此表示預期這種作法不會太受歡迎。",
@@ -10358,159 +10374,6 @@
         "Gemini Titanium",
         "零日漏洞",
         "網路防禦"
-      ],
-      "related": []
-    },
-    {
-      "title": "可在 NVIDIA GeForce 與 AMD Radeon 之間直接共享 VRAM 的「VRAMShare」",
-      "summary": "VRAMShare 是一款允許在 NVIDIA 與 AMD GPU 之間直接共享 VRAM 的軟體，能在不支援 CUDA P2P 的環境下強化不同硬卡的協同運作。它與 llama.cpp、PyTorch 和 vLLM 等主要 AI 框架相容，提供比系統 RAM 更快速的資料傳輸。",
-      "url": "https://gigazine.net/news/20261217-vramshare/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T06:00:00+09:00",
-      "keywords": [
-        "VRAMShare",
-        "GPU",
-        "Nvidia",
-        "AMD"
-      ],
-      "related": []
-    },
-    {
-      "title": "刪除權重微調 LLM：透過抹除部分權重來優化模型",
-      "summary": "刪除調整（Deletion Tuning）是一種僅將 LLM 部分閘門權重歸零就能微調模型的新技術。實驗顯示，僅刪除不到 0.05% 的權重即可比傳統微調更好地保留基礎模型能力。這為開發者提供了一種更輕量且高效的模型微調新方法。",
-      "url": "https://news.hada.io/topic?id=39137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T05:54:03+09:00",
-      "keywords": [
-        "Deletion Tuning",
-        "LLM",
-        "微調",
-        "LFM3-1.7B"
-      ],
-      "related": []
-    },
-    {
-      "title": "利用兩張 RTX 4090 顯示卡加熱淋浴用水並運行 AI 的 799 美元月租溫水器",
-      "summary": "Superheat 公布了一款利用 GPU 廢熱來加熱家庭用水的 I2C 溫水器試驗產品。透過兩張 RTX 4090 產生的熱能，水箱溫度可達 60°C，使用者還能同時執行本地 AI 模型或參與 GPU 租賃。這項創新結合了硬體運算與日常能源利用，開闢了全新的永續 AI 應用方向。",
-      "url": "https://news.hada.io/topic?id=39136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T05:51:03+09:00",
-      "keywords": [
-        "RTX 4090",
-        "GPU 廢熱",
-        "Superheat",
-        "溫水器"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國各州總檢察長表示，約束前沿 AI 不需要制定新法律",
-      "summary": "四位美國州總檢察長正在援引長期存在的過失、公害和其他現有法律來阻止具潛在危險的前沿 AI 發展，而不是等待立法機關通過新的安全立法。",
-      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T20:48:54+00:00",
-      "keywords": [
-        "AI Regulation",
-        "State Attorneys General"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出網路安全模型「Gemini Titanium」，表現超越 Mythos",
-      "summary": "Google 推出了專門針對網路安全的 AI 模型，能自動處理軟體漏洞發現、駭客攻擊可能性驗證及安全修補程式編寫。其主要評估表現甚至超越了 Anthropic 的未公開模型 Claude Mythos，基於安全考量將僅提供給經過驗證的合作夥伴。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T05:48:04+09:00",
-      "keywords": [
-        "Gemini Titanium",
-        "Google",
-        "Cybersecurity",
-        "AI Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "新型 DeepSeek Flash 在編碼基準測試中與頂級模型並列，成本效益更佳",
-      "summary": "DeepSeek V4.1 Flash 1214 在 Go 後端程式碼測試中與 Claude Sonnet 5.5 及 GPT-6 Astra 並列第四。其每個任務成本僅 0.13 美元，是前十名模型中最便宜且性價比極高的選擇。這展現了新型 AI 模型在維持高效能的同時大幅降低運營成本的潛力。",
-      "url": "https://news.hada.io/topic?id=39135&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T05:48:03+09:00",
-      "keywords": [
-        "DeepSeek V4.1 Flash",
-        "Claude Sonnet 5.5",
-        "GPT-6 Astra",
-        "編碼基準"
-      ],
-      "related": []
-    },
-    {
-      "title": "我的 AI 代理開始預測我的需求，這讓我感到害怕",
-      "summary": "AI 代理正變得極其聰明、功能強大且具有主動性，能夠預測使用者的需求。這引發了外界對於如何掌控這些高度自主性 AI 的討論與省思。",
-      "url": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-16T20:45:00+00:00",
-      "keywords": [
-        "AI Agents",
-        "Autonomous AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "延續中的 Jensen Huang 醜聞：時間軸",
-      "summary": "本文整理了自 NVIDIA 共同創辦人兼執行長 Jensen Huang 辭職與復職以來所發生事件的最新時間軸。記錄了該事件發展過程中的關鍵時間點。",
-      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T20:40:00+00:00",
-      "keywords": [
-        "Jensen Huang",
-        "Nvidia"
-      ],
-      "related": []
-    },
-    {
-      "title": "Muse 在美國 Meta AI 眼鏡上線",
-      "summary": "這項升級讓 Meta AI 眼鏡的佩戴者能夠存取 Muse 的連線應用程式與服務，並跨裝置延續對話，還能使用自定義的喚醒詞。這擴展了穿戴式裝置上的 AI 應用生態。",
-      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T20:38:07+00:00",
-      "keywords": [
-        "Meta AI",
-        "Muse",
-        "Smart Glasses"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 AWS Quick 與 Listen Labs 建立具備代理能力的客戶研究工作流程",
-      "summary": "透過將 Listen Labs MCP 伺服器連接至 AWS Quick，使用者可以在單一對話中完成從目標設定到洞察產出的客戶研究。此功能支援設計與發起帶有人工審批步驟的 AI 主持概念測試，並將訪談轉化為洞察摘要。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-16T20:36:31+00:00",
-      "keywords": [
-        "AWS",
-        "Listen Labs",
-        "AI Agents",
-        "MCP"
       ],
       "related": []
     }
