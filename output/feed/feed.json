@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-20T04:01:29.232588+08:00",
+  "updated_at": "2026-12-20T04:31:26.341859+08:00",
   "entries": [
+    {
+      "title": "Anthropic 限制 AI 研究是為了安全，還是為了壓制競爭對手？",
+      "summary": "Anthropic 近期採取了可能引發爭議的限制措施來管理 AI 研究。外界質疑此舉究竟是基於安全考量，還是為了削弱競爭對手的實力。官方對此表示預期這種作法不會太受歡迎。",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-19T20:05:57+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI research",
+        "safety"
+      ],
+      "related": []
+    },
     {
       "title": "前員工指稱：OpenAI與Anthropic將贏得競爭置於安全之上",
       "summary": "在美國四州法務長對AI企業的訴訟中，前員工透過宣誓書揭露管理階層放寬安全承諾的過程。證詞指出Anthropic在模型上市前刪除了防範高階攻擊者的標準，OpenAI前安全研究員也指出安全團隊受到排擠。",
@@ -10498,50 +10513,6 @@
         "MCP"
       ],
       "related": []
-    },
-    {
-      "title": "善用 AI 需要具備「不隨和」的特質",
-      "summary": "文章探討了在使用 AI 時，使用者需要具備批判性與不隨和的態度，才能更有效地駕馭 AI 工具。這對於提升 AI 互動品質與產出結果的精確度至關重要。",
-      "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/",
-      "category": "應用",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-16T20:28:57+00:00",
-      "keywords": [
-        "AI",
-        "Critical Thinking"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini Live 1 與 Gemini Live Duplex 1",
-      "summary": "Google 推出了 Gemini Live 的最新版本，進一步提升語音互動與即時對話的能力。這有助於強化 AI 助理在自然對話與雙向交流上的應用。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "category": "新模型",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-16T20:07:25+00:00",
-      "keywords": [
-        "Gemini Live",
-        "Gemini Live Duplex",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 Gemini Live 1 與 Gemini Live Duplex 1 推動自然對話的極限",
-      "summary": "Google 宣佈推出 Gemini Live 1 與 Gemini Live Duplex 1，進一步推動自然對話技術的邊界。這項更新將提升 AI 互動的流暢度與擬真感，提供更先進的對話體驗。",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-16T20:03:38+00:00",
-      "keywords": [
-        "Gemini Live",
-        "Gemini Live Duplex",
-        "Google"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10574,7 +10545,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -10586,7 +10557,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
@@ -10634,7 +10605,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
