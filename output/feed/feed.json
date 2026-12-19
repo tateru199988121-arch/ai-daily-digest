@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-19T12:00:54.797868+08:00",
+  "updated_at": "2026-12-19T12:30:48.292386+08:00",
   "entries": [
+    {
+      "title": "AI時代所需的「截圖力」：透過具備橫向滾動功能的「FMV Mouse X」重新審視滑鼠角色",
+      "summary": "在AI時代中，使用者面對錯誤畫面時，越來越常直接將畫面提供給AI查看。重量約70g的「FMV Mouse X」滑鼠不僅配備橫向滾動側輪，其按鍵配置更能有效支援與AI協作時的操作需求。這顯示出硬體設備的快速截圖與操作設計對於提升AI工作效率的重要性。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
+      "category": "應用",
+      "score": 4,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-19T13:00:00+09:00",
+      "keywords": [
+        "FMV Mouse X",
+        "AI協作",
+        "截圖力"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 開源發布 Muse Glimmer 1.5，筆電端效能超越兆級參數 AI",
       "summary": "Meta 推出了具備 30 億參數的開源多模態 AI 模型 Muse Glimmer 1.5，可在個人電腦上離線運行且允許商業使用。該模型在維持相同尺寸下大幅提升了編程與 AI agent 能力，效能甚至超越部分參數多出 30 倍以上的模型。這項發展讓開發者能在本地端更高效地執行複雜的代理任務與長時間編程。",
@@ -1280,6 +1295,21 @@
         "Codex",
         "AI research",
         "human oversight"
+      ],
+      "related": []
+    },
+    {
+      "title": "國防創新技術保安協會將於明年首次開設「K-RMF 實務教育」",
+      "summary": "國防創新技術保安協會將與世宗大學國防AI網路融合研究所合作，於明年2月開設首期「K-RMF 實務教育課程」以培養國防網路安全人才。K-RMF 是一項涵蓋國防資訊系統與武器系統全生命週期的網路安全風險管理制度。這有助於強化國防資訊系統從規劃到廢棄各階段的安全性與風險管控。",
+      "url": "https://zdnet.co.kr/view/?no=20261218200114",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-18T20:01:14+09:00",
+      "keywords": [
+        "K-RMF",
+        "網路安全",
+        "國防AI"
       ],
       "related": []
     },
@@ -11735,97 +11765,6 @@
         "AI Cost"
       ],
       "related": []
-    },
-    {
-      "title": "南韓政府擴大醫療 AI 應用，推動患者康復與復發管理",
-      "summary": "南韓科學技術情報通信部在 2026 年醫療 AI 創新成果報告會上，公布了在 29 家地區及公共醫療機構導入 12 種 AI 診斷與醫療應用的成果。這些方案涵蓋疾病診斷、心理諮商與術後康復管理等領域。",
-      "url": "https://zdnet.co.kr/view/?no=20261216103911",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T13:30:02+09:00",
-      "keywords": [
-        "Medical AI",
-        "NIPA",
-        "Healthcare"
-      ],
-      "related": []
-    },
-    {
-      "title": "新韓金融攜手白帽駭客，針對 AI 進行網路攻擊的先制應對",
-      "summary": "新韓金融集團與資安企業 Stealien 簽署業務協議，以提升金融資安體系並培育專業人才。此合作旨在應對生成式 AI 普及所帶來的網路攻擊威脅。",
-      "url": "https://zdnet.co.kr/view/?no=20261216092025",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T13:27:28+09:00",
-      "keywords": [
-        "AI Security",
-        "Stealien",
-        "Shinhan Financial"
-      ],
-      "related": []
-    },
-    {
-      "title": "新創 Troveo 砸 2,500 萬美元收購「未公開影片」把廢片變黃金，開闢 AI 訓練資料新市場",
-      "summary": "美國新創 Troveo 斥資 2,500 萬美元收購創作者準備刪除的未公開影片，作為 AI 訓練資料。這為人工智慧模型訓練開闢了全新的資料來源市場。",
-      "url": "https://technews.tw/2026/12/16/troveo-acquires-unpublished-footage-25m-youtubers-ai-training/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T04:20:45+00:00",
-      "keywords": [
-        "Troveo",
-        "AI 訓練資料",
-        "影片收購"
-      ],
-      "related": []
-    },
-    {
-      "title": "報導指稱 NVIDIA 執行長黃仁勳證實與另外兩名女性發生性關係",
-      "summary": "《紐約時報》報導指出，因涉嫌走私而面臨美國國會嚴格追查的 NVIDIA 執行長黃仁勳，被證實與比先前承認更多數量的女性有性關係。此一醜聞與相關法律爭議持續引發外界高度關注。",
-      "url": "https://gigazine.net/news/20261216-jensen-huang-more-affairs/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T13:14:00+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Jensen Huang"
-      ],
-      "related": []
-    },
-    {
-      "title": "疑似 AI 代理利用 Citrix NetScaler 漏洞發動攻擊，6 小時內完成偵察、組態竊取及建立 Shell",
-      "summary": "資安公司 Defused Cyber 揭露了一起疑似 AI 代理利用 Citrix NetScaler 重大漏洞（CVE-2026-141110）的攻擊活動。攻擊者利用公開的 PoC 在約 6 小時內完成網路偵察、竊取組態、建立監聽 Shell 等惡意操作。",
-      "url": "https://www.ithome.com.tw/news/181374",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T12:13:00+08:00",
-      "keywords": [
-        "Citrix NetScaler",
-        "CVE-2026-141110",
-        "AI agent",
-        "cyberattack"
-      ],
-      "related": []
-    },
-    {
-      "title": "包含 NASA 在內的多個政府機關遭駭客利用 AI 工具入侵，破口是 NemesIIS 漏洞",
-      "summary": "攻擊者疑似運用 ARTEX AI 代理框架，透過 NemesIIS 漏洞在不到 13 小時內成功入侵 81 臺美國政府伺服器（包含 NASA）並植入 Web Shell 後門。這顯示出 AI 驅動的自動化攻擊正加速政府機關面臨的資安威脅。",
-      "url": "https://www.ithome.com.tw/news/181373",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T12:13:00+08:00",
-      "keywords": [
-        "NASA",
-        "AI agent",
-        "NemesIIS",
-        "ARTEX"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11918,7 +11857,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
@@ -11926,7 +11865,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
@@ -11934,7 +11873,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "kr_aitimes": {
