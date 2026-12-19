@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-19T18:01:18.064677+08:00",
+  "updated_at": "2026-12-19T18:30:51.007938+08:00",
   "entries": [
+    {
+      "title": "NVIDIA 要求確認「客戶的客戶」，美國將 MegaSpeed 相關企業列入制裁",
+      "summary": "NVIDIA 要求 AI 雲端業者必須確認使用其晶片之「客戶的客戶」，以防止中國透過轉租管道繞過 AI 晶片限制。同時，美國政府也將 MegaSpeed 相關企業新增至出口管制名單中。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T19:25:56+09:00",
+      "keywords": [
+        "NVIDIA",
+        "出口管制",
+        "AI 晶片",
+        "雲端"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-6.3 Astra 僅花 20 分鐘成功還原被碎紙機絞碎的文件",
+      "summary": "OpenAI 的最新模型「GPT-6.3 Astra」透過拍攝被碎紙機絞碎的紙張照片，成功還原了原始文件。這項展現 AI 強大視覺能力的實驗引發了外界對個人情報保護的新擔憂。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T19:02:40+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "電腦視覺",
+        "個人情報保護"
+      ],
+      "related": []
+    },
     {
       "title": "Ask HN：個人該如何為開源模型改善做出貢獻？",
       "summary": "受到 Anthropic 限制預訓練研究的影響，社群開始探討個人開發者該如何參與並改善開源模型。這引發了關於開源人工智慧研究貢獻途徑的討論。",
@@ -11105,37 +11137,6 @@
         "openclaw"
       ],
       "related": []
-    },
-    {
-      "title": "歐盟研議AI代理人共通身分驗證機制，為政府數位服務做好迎接AI代理人的準備",
-      "summary": "歐洲互通性委員會認可新版歐洲互通性框架，並提出公部門大規模導入 AI 的發展方向。其中包含研議歐洲共通的 AI 代理人身分驗證機制，以因應未來民眾及企業透過 AI 代理人辦理政府業務的需求。",
-      "url": "https://www.ithome.com.tw/news/181402",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T18:26:00+08:00",
-      "keywords": [
-        "AI代理人",
-        "歐盟",
-        "身分驗證"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國總理警告：AI 駭客攻擊可能導致銀行無法提款",
-      "summary": "英國總理在 G20 峰會中警告，AI 應用的網路攻擊可能導致民眾無法從銀行提款，使金融系統陷入癱瘓。該國上個月的 AI 攻擊通報量已超過前半年總和，突顯金融資安面臨嚴重威脅。",
-      "url": "https://zdnet.co.kr/view/?no=20261216191653",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T19:16:53+09:00",
-      "keywords": [
-        "AI 攻擊",
-        "資安",
-        "金融系統",
-        "G20"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11176,7 +11177,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "hn": {
@@ -11220,7 +11221,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
@@ -11228,7 +11229,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 17,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
