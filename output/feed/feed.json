@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:31:09.069701+08:00",
+  "updated_at": "2026-12-20T03:01:31.735968+08:00",
   "entries": [
     {
       "title": "前員工指稱：OpenAI與Anthropic將贏得競爭置於安全之上",
@@ -10618,69 +10618,6 @@
         "政策"
       ],
       "related": []
-    },
-    {
-      "title": "高效能效能分析：將 CUDA Graph 核心對應至完整的 PyTorch 層名稱",
-      "summary": "對於在 SGLang、TensorRT-LLM 或 vLLM 中進行效能調校的開發者來說，PyTorch 官方文章介紹了解析底層 CUDA Graph 核心與高階 PyTorch 層名稱對應關係的方法，有助於更精準的效能追蹤。",
-      "url": "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:pytorch",
-      "published_at": "2026-12-16T18:50:09+00:00",
-      "keywords": [
-        "PyTorch",
-        "CUDA Graph",
-        "vLLM",
-        "profiling"
-      ],
-      "related": []
-    },
-    {
-      "title": "俄羅斯利用矽谷的 AI 工具吸引外國人赴烏克蘭參戰",
-      "summary": "美國科技企業發現，有俄羅斯招募人員利用矽谷的 AI 與社群媒體工具來誘使外國人前往烏克蘭戰場。這突顯出生成式 AI 技術遭到地緣政治衝突各方濫用的安全隱患。",
-      "url": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-16T18:47:34+00:00",
-      "keywords": [
-        "AI tools",
-        "social media",
-        "Russia",
-        "Ukraine"
-      ],
-      "related": []
-    },
-    {
-      "title": "Allstate 遭受利用 AI 工具進行的近乎不間斷攻擊",
-      "summary": "保險巨頭 Allstate 在過去數週內遭遇了旨在入侵或癱瘓系統的 AI 自動化工具攻擊。為確保安全，該公司被迫逐步關閉部分客戶服務系統，並緊急啟用備用營運計畫以維持理賠服務。",
-      "url": "https://news.hada.io/topic?id=39129&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T03:38:23+09:00",
-      "keywords": [
-        "Allstate",
-        "AI attacks",
-        "cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "Opensky：OpenAI Skydive 的開源替代方案",
-      "summary": "Opensky 是一款適用於 macOS、Windows 與 Linux 的免費開源 AI 代理，支援透過語音或文字控制桌面。它可以完全離線運行（搭配 Ollama 與 Whisper），並自動執行跨視窗的點擊、滾動與輸入任務。",
-      "url": "https://news.hada.io/topic?id=39128&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T03:35:23+09:00",
-      "keywords": [
-        "Opensky",
-        "AI agent",
-        "Ollama",
-        "open source"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10745,11 +10682,11 @@
       "error": null
     },
     "aws_ml": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "pytorch": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "bair": {
