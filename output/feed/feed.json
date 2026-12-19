@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:31:05.700518+08:00",
+  "updated_at": "2026-12-19T12:00:54.797868+08:00",
   "entries": [
     {
       "title": "Meta 開源發布 Muse Glimmer 1.5，筆電端效能超越兆級參數 AI",
@@ -11826,130 +11826,6 @@
         "ARTEX"
       ],
       "related": []
-    },
-    {
-      "title": "紐約時報與 Google 簽署多年期 AI 內容授權協議，合作 AI 摘要",
-      "summary": "紐約時報公司宣布與 Google 簽署多年期 AI 內容授權協議，擴大雙方商業合作並應用於 Google 的 AI 摘要功能。這顯示優質新聞內容在 AI 時代正轉化為重要的授權資產。",
-      "url": "https://technews.tw/2026/12/16/new-york-times-enters-ai-content-partnership-with-google/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T04:00:21+00:00",
-      "keywords": [
-        "紐約時報",
-        "Google",
-        "授權協議",
-        "AI 摘要"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國總統川普在 G20 表態拒絕建立對 AI 進行限制或過度規制的體制",
-      "summary": "美國總統川普在 G20 首腦會談中，明確拒絕建立限制超知能（AI）或過度規制的國際主義體制，反對中歐所提倡的國際安全對策。不過，他也透露將與中國國家主席習近平討論 AI 開發的「ガードレール」（護欄）必要性。這反映出各國在 AI 監管立場上的歧異與角力。",
-      "url": "https://gigazine.net/news/20261216-trump-rejects-ai-restrictions/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T12:50:00+09:00",
-      "keywords": [
-        "川普",
-        "G20",
-        "AI 規制"
-      ],
-      "related": []
-    },
-    {
-      "title": "進廠上工前最後一哩路！為何和椿要建置 250 坪機器人數據採集中心？",
-      "summary": "和椿科技宣佈完成 250 坪機器人數據採集中心，並與相關業者簽署合作備忘錄。此舉旨在為機器人實際進廠上工前做好數據收集與訓練的最後準備。",
-      "url": "https://finance.technews.tw/2026/12/16/robot-data-collection/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T03:48:25+00:00",
-      "keywords": [
-        "和椿科技",
-        "機器人",
-        "數據採集中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 提議設立聯邦 AI 監管機構，要求頂尖模型通過安全檢查點",
-      "summary": "OpenAI 提案成立美國專責 AI 機構，為頂尖系統設立能力上限與安全檢查點，並倡議建立國際組織制定共同標準。此舉旨在確保 AI 的發展由民主機構而非單一開發公司掌控。這對全球 AI 政策與產業規範有深遠影響。",
-      "url": "https://www.inside.com.tw/article/43186-openai-federal-ai-agency-international-body-proposal",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-16T11:46:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "AI 監管",
-        "安全檢查點"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟強化裝置端 AI 影像處理技術，VSR API 首度支援 GPU 改善遊戲串流與手震影片",
-      "summary": "微軟擴充了 Windows 裝置端的 AI 影像處理技術，不僅能改善視訊通話與遊戲串流畫質，還新增了相機文字清晰度強化與防手震功能，且 VSR API 也首度支援 GPU。這有助於大幅提升終端用戶在多媒體與遊戲上的視覺體驗。",
-      "url": "https://www.ithome.com.tw/news/181368",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T11:42:00+08:00",
-      "keywords": [
-        "微軟",
-        "Windows",
-        "VSR API",
-        "GPU"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 在將 Instinct 移出 WhatsApp 後，於印度推出 Muse",
-      "summary": "Meta 在將 Instinct 應用程式強制移出 WhatsApp 之後，選定在印度市場推出 Muse 應用程式。該款新應用程式在印度發表初期僅提供 iOS 版本。",
-      "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T03:42:00+00:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "WhatsApp",
-        "India"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 揭露內部 AI 代理人數量已達員工人數 8 倍",
-      "summary": "Anthropic 公布其內部 AI 代理人的數量已膨脹至員工人數的 8 倍之多。該研究探討了員工如何指揮龐大的 AI 代理人團隊，以及多代理人協作是否能有效加速 AI 研發、軟體開發與科學研究的進度。這展現了未來組織運作與研發效率的新模式。",
-      "url": "https://www.ithome.com.tw/news/181366",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T11:33:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "AI agent",
-        "軟體開發"
-      ],
-      "related": []
-    },
-    {
-      "title": "巴西 Nubank 將為 AI 代理提供 MCP 服務器",
-      "summary": "巴西 Nubank 帳戶連接至 AI 後，使用者將能透過對話查詢帳戶與卡片資訊，並在線上商城請求 Pix 支付。此功能支援開放標準 MCP，可與 ChatGPT、Claude 及 Grok Bot 等工具進行連接。",
-      "url": "https://news.hada.io/topic?id=39095&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T12:32:52+09:00",
-      "keywords": [
-        "Nubank",
-        "MCP",
-        "AI agent",
-        "Pix"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11990,7 +11866,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hn": {
@@ -12042,7 +11918,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
@@ -12050,7 +11926,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 4,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
