@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-19T21:01:25.110174+08:00",
+  "updated_at": "2026-12-19T21:31:33.799120+08:00",
   "entries": [
+    {
+      "title": "名人並非邊境管制資料外洩中最糟糕的部分",
+      "summary": "自 WIRED 揭露廣泛的旅行資料外洩後，多國已針對這些漏洞展開調查。然而，受影響的個人仍未接到關於潛在隱私風險的通知。",
+      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-19T13:00:00+00:00",
+      "keywords": [
+        "WIRED",
+        "data exposure",
+        "privacy"
+      ],
+      "related": []
+    },
     {
       "title": "我們在 2026 年最喜歡的 Installer 精選好物",
       "summary": "這是 Installer 第 156 期指南，帶領讀者探索最具代表性的科技與生活好物。本期內容亦提及了 Mira Murati 以及 AI 電腦相關的閱讀主題。",
@@ -10906,52 +10921,6 @@
         "data"
       ],
       "related": []
-    },
-    {
-      "title": "為 AI 現代化企業基礎設施",
-      "summary": "過去 15 年來，雲端優先一直是企業 IT 的主流策略，假設新工作負載都應該放在雲端。然而，今日的 IT 領導者正在重新評估這項策略，許多人正尋求將關鍵業務系統保留在地端或其他架構。這項轉變反映了企業在導入 AI 時代下，對基礎設施靈活性與成本效益的新思考。",
-      "url": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-16T13:30:00+00:00",
-      "keywords": [
-        "enterprise IT",
-        "cloud-first",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "四州聯合起訴頂尖AI巨頭，試圖阻止「極度危險」的AI模型開發",
-      "summary": "美國四個州已對OpenAI、Anthropic、Google、Meta和SpaceX等全球頂尖AI企業提起訴訟，要求暫停威力日益強大模型的開發。原告認為這些先進模型對公眾安全構成了嚴重威脅。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-16T08:13:06-05:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "Google",
-        "法律訴訟"
-      ],
-      "related": []
-    },
-    {
-      "title": "塞勒布里特成立塞勒布里特基金會，致力於兒童保護、軍警救難人員預雪與實現正義",
-      "summary": "全球 AI 數位調查與情資分析解決方案領導企業 Cellebrite 宣布成立塞勒布里特基金會。該基金會承諾提撥 1% 收入用於社會公益，並由人販消除活動家擔任總幹事，凝聚專業技術與社會資源。",
-      "url": "https://zdnet.co.kr/view/?no=20261216221003",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T22:10:03+09:00",
-      "keywords": [
-        "Cellebrite",
-        "AI",
-        "基金會"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11036,7 +11005,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
