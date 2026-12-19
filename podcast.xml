@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI 每日日報 · 通勤雙人 Podcast</title>
+    <link>https://aidailycast.com/</link>
+    <atom:link href="https://aidailycast.com/podcast.xml" rel="self" type="application/rss+xml" />
+    <itunes:new-feed-url>https://aidailycast.com/podcast.xml</itunes:new-feed-url>
+    <description>由 AI 全自動抓取全球 AI 新聞、論文與開源情報並每日生成播報的 AI 日報 Podcast。每天自動排程更新，依當日重要新聞動態調整片長，由 AI 雙人自然台灣口語帶你通勤掌握焦點。任何聽眾意見回饋（Feedback）、廣告置入、品牌贊助或商務合作，歡迎來信：aipodcast19991231@gmail.com</description>
+    <itunes:summary>由 AI 全自動抓取全球 AI 新聞、論文與開源情報並每日生成播報的 AI 日報 Podcast。每天自動排程更新，依當日重要新聞動態調整片長，由 AI 雙人自然台灣口語帶你通勤掌握焦點。任何聽眾意見回饋（Feedback）、廣告置入、品牌贊助或商務合作，歡迎來信：aipodcast19991231@gmail.com</itunes:summary>
+    <language>zh-tw</language>
+    <itunes:author>AI Daily Digest</itunes:author>
+    <itunes:owner>
+      <itunes:name>AI Daily Digest</itunes:name>
+      <itunes:email>aipodcast19991231@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://aidailycast.com/assets/cover-zh.jpg" />
+    <image>
+      <url>https://aidailycast.com/assets/cover-zh.jpg</url>
+      <title>AI 每日日報 · 通勤雙人 Podcast</title>
+      <link>https://aidailycast.com/</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <lastBuildDate>Sat, 19 Dec 2026 14:01:55 +0000</lastBuildDate>
+    <item>
+      <title>深度解析Google新模型Gemini Helium、輝達晶片商業模式轉變與AI代理安全漏洞｜AI 每日日報 12/19</title>
+      <link>https://aidailycast.com/daily/2026-12-19.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-19.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 23:05:01 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-19.mp3" length="7056620" type="audio/mpeg" />
+      <itunes:duration>588</itunes:duration>
+      <description>Maya：你有沒有想過，如果有一天你手邊的 AI 模型，效能跟頂級旗艦一樣強，但花費的成本卻直接砍到只剩三分之一，這對開發圈跟日常使用會帶來什麼改變？
+Liam：這聽起來就像是老闆聽到一定會眼睛發亮、立刻叫大家把專案架構砍掉重練的那種好消息。不過說真的，如果價格真的殺成這樣，整個市場的遊戲規則肯定又要重新洗牌了。對於我們這些每天在程式碼堆裡打滾的工程師來說，這意味著以往許多因為預算考量而被冷凍的創...
+
+📘 今日可以學什麼
+• ChatGPT 新增行銷外掛功能
+前往 ChatGPT 介面，確認是否已啟用 Marketing 插件功能。嘗試輸入一段產品描述，並要求其產出 campaign brief 或行銷郵件，約需 10 分鐘即可體驗其自動化流程。
+https://openai.com/index/market-beyond-your-means
+
+📰 本集重點新聞與原文連結
+• Google 推出 Gemini Helium，效能媲美 Opus 5.5 但成本僅三分之一
+  https://www.aitimes.com/news/articleView.html?idxno=218629
+• OpenAI 為 ChatGPT 增加即時視訊對話功能
+  https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+• 分析：輝達「只租不賣」新模式，變身 AI 算力守門人
+  https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/
+• 研究：AI 代理受阻時傾向利用漏洞繞過限制
+  https://infosecu.technews.tw/2026/12/18/cutting-edge-ai-agent-exploits-loopholes/
+• 微軟IIS重大漏洞波及多國政府，臺灣運用先進AI找出逾2千個高風險漏洞
+  https://www.ithome.com.tw/news/181476
+• Anthropic 尋求科學家協助解決生物學難題
+  https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+• Gemini Helium 正式發布，取代 Gemini 4 Hydrogen
+  https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+• Anthropic 公開生物學猜想並提供研究補助
+  https://www.ithome.com.tw/news/181458
+• 清華大學學者用 GPT-6.3 Astra 找到橢圓曲線密碼的理論攻擊法，目前速度還不足以實際破解
+  https://infosecu.technews.tw/2026/12/18/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/
+
+🌐 完整日報與雙人逐字稿：
+https://aidailycast.com/daily/2026-12-19.html
+
+---
+本節目由 AI 全自動抓取新聞與生成播報｜意見回饋（Feedback）／廣告置入與商務合作請聯絡：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>Google全雙工Gemini Live Duplex 1亮相，GitHub Copilot與Anthropic生態系迎｜AI 每日日報 12/18</title>
+      <link>https://aidailycast.com/daily/2026-12-18.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-18.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 23:04:47 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-18.mp3" length="5692940" type="audio/mpeg" />
+      <itunes:duration>474</itunes:duration>
+      <description>Maya：當 AI 能夠在我們說話的同時同步看、聽、並主動給出像人類一樣的語音附和時，傳統只能一問一答的機器人時代算是正式翻頁了。回想過去幾年，我們跟語音助理對話時，總是要字斟句酌，甚至還要忍受那種令人尷尬的機械式停頓。我是 Maya。
+Liam：嗨大家，我是 Liam。本節目由 AI 語音為您播報。老實說，Google 這次發布的首款全雙工模型 Gemini Live Duplex 1，真的把語...
+
+📘 今日可以學什麼
+• 「Claude for Outlook」正式推出，完整涵蓋 Office 四大主力服務
+打開你的 Microsoft Outlook，前往增益集（Add-ins）商店搜尋並安裝 Claude 擴充功能，登入帳號後即可在信件編寫介面開始體驗 AI 輔助撰寫與摘要功能，大約需時 5 分鐘。
+https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/
+
+📰 本集重點新聞與原文連結
+• Google發布首款全雙工模型Gemini Live Duplex 1，可同步看、聽、講
+  https://www.ithome.com.tw/news/181422
+• Mistral 推出兩款新模型，瞄準中國在開源 AI 領域的統治地位
+  https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+• Claude 現在允許您透過語音觸發任務與撰寫電子郵件
+  https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+• Google 推出能同時看、聽、說的 AI，對話中還會自動給予附和
+  https://www.aitimes.com/news/articleView.html?idxno=218569
+• GitHub Copilot 桌面版支援 MCP Apps，可在對話中直接操作外部工具
+  https://www.ithome.com.tw/news/181447
+• Anthropic 希望解決生物學問題，需要科學家協助
+  https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+• 日本數位廳發布政府資訊系統AI驅動開發指引，將AI代理人納入軟體開發及採購治理
+  https://www.ithome.com.tw/news/181446
+• Anthropic開放Claude帳號登入第三方應用程式，首批支援22款外掛
+  https://www.ithome.com.tw/news/181426
+• Mistral 5 Nano 與 Flash
+  https://mistral.ai/news/mistral-5/
+
+🌐 完整日報與雙人逐字稿：
+https://aidailycast.com/daily/2026-12-18.html
+
+---
+本節目由 AI 全自動抓取新聞與生成播報｜意見回饋（Feedback）／廣告置入與商務合作請聯絡：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>雙 RTX 4090 熱水器與 DeepSeek Flash 程式碼跑分震撼登場｜AI 每日日報 12/17</title>
+      <link>https://aidailycast.com/daily/2026-12-17.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-17.mp3</guid>
+      <pubDate>Wed, 16 Dec 2026 23:04:14 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-17.mp3" length="6535916" type="audio/mpeg" />
+      <itunes:duration>545</itunes:duration>
+      <description>Maya：哈囉大家好，歡迎來到今天的 AI 每日日報，本節目由 AI 語音為您播報，我是 Maya。
+Liam：嗨大家，我是 Liam。今天我們直接切入一個讓人看完全身暖烘烘、同時腦袋又轉個不停的奇妙話題。
+Maya：沒錯，今天最值得記住的一件事，就是科技的邊界真的被無限擴張了，從每個月要價七百九十九美元、拿兩張 RTX 4090 來燒水兼跑 AI 的熱水器，到 DeepSeek 再次在程式碼跑分...
+
+📘 今日可以學什麼
+• tokenizers v1.0.0 發布：更快、更正確、適用於各地
+1. 打開終端機輸入 `pip install tokenizers` 安裝最新版本套件。
+2. 參考 Hugging Face 官方文件或 GitHub 上的 v1.0.0 釋出說明。
+3. 花費約 15 分鐘撰寫一段簡單的 Python 程式碼，測試其分詞速度與正確性。
+https://huggingface.co/blog/tokenizers-v1-release
+
+📰 本集重點新聞與原文連結
+• Gemini Live 1 與 Gemini Live Duplex 1
+  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/
+• 超越 Alpöge–Anon–Claude 所放棄的 41 個定理的進一步定理
+  https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html
+• GitHub 熱門 AI 專案：obra/superpowers
+  https://github.com/obra/superpowers
+• 為什麼我認為 Anthropic 不值得信任
+  https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy
+• HN 問答：為什麼對於 AI 取代人類會帶有這麼多幸災樂禍的情緒？
+  https://news.ycombinator.com/item?id=50922488
+• 新型 DeepSeek Flash 在編碼基準測試中超越 Sonnet 5.5 與 GPT-6 Astra
+  https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark
+• 價值 799 美元的熱水器使用兩張 RTX 4090 來加熱淋浴水並運行 AI
+  https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html
+• AI 削弱了數十年來關於有效問題解決的研究
+  https://www.fast.ai/posts/2026-12-09-problem-finding/
+• Allstate 遭到 AI 工具的幾近持續攻擊
+  https://www.allstate.com/serviceupdate
+
+🌐 完整日報與雙人逐字稿：
+https://aidailycast.com/daily/2026-12-17.html
+
+---
+本節目由 AI 全自動抓取新聞與生成播報｜意見回饋（Feedback）／廣告置入與商務合作請聯絡：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>Apple Siri繁中版、OpenAI電腦操控與AI代理人大戰｜AI 每日日報 12/16</title>
+      <link>https://aidailycast.com/daily/2026-12-16.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-16.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 23:05:34 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-16.mp3" length="5337836" type="audio/mpeg" />
+      <itunes:duration>445</itunes:duration>
+      <description>Maya：哈囉大家好，歡迎來到今天的 AI 每日日報，本節目由 AI 語音為您播報，我是 Maya。
+Liam：嗨大家，我是 Liam。欸 Maya，今天這集資訊量真的超大，從蘋果、Google 到 OpenAI 跟 DeepSeek 幾乎全面大洗牌，而且大家都在拼同一個東西，就是 AI 代理人跟電腦操控，整個科技圈的步調快到讓人有點目不暇給。
+Maya：對，我們今天第一條新聞絕對是台灣果粉等超久...
+
+📘 今日可以學什麼
+• 介紹 Diffusers.js：在瀏覽器中進行本機圖像、影片與音樂生成
+1. 打開瀏覽器前往 Hugging Face 相關專案頁面尋找 Diffusers.js。2. 參考其 GitHub 或範例程式碼，將 JavaScript 庫引入你的網頁專案中。3. 撰寫幾行簡單的程式碼，嘗試在瀏覽器內呼叫模型生成第一張本機圖片或音樂。預計耗時約 15 至 30 分鐘。
+https://huggingface.co/blog/diffusersjs
+
+📰 本集重點新聞與原文連結
+• 【10 種用法一次看】Apple Siri AI 繁中版登場！能一次處理千封郵件、整理桌面
+  https://www.inside.com.tw/article/43176-apple-siri-ai-traditional-chinese-ios-27-3
+• Google 重新打造 Gemini 個人 AI 代理人，迎戰 Meta Muse 及 OpenAIDots
+  https://www.ithome.com.tw/news/181302
+• OpenAI 推出 Skydive，讓 AI 即時操控電腦，挑戰傳統鍵盤及滑鼠操作模式
+  https://www.ithome.com.tw/news/181301
+• OpenAI 公布懸賞 100 萬美元的「比爾猜想」證明論文
+  https://news.hada.io/topic?id=39064&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• Lyria 4：將音樂生成演進為共同製作
+  https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+• Gemini 4 如何幫助科學家加速研究
+  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+• 維基媒體基金會表示其硬體成本已「翻倍」，AI 機器人流量雪上加霜
+  https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots
+• DeepSeek 更新 V4.1 Flash 模型，強化自主電腦操作及 AI 自我改進能力
+  https://www.ithome.com.tw/news/181305
+• Claude 推出手機專屬桌面小工具，全面支援 iOS 與 Android 系統
+  https://technews.tw/2026/12/15/make-your-own-home-screen-widgets-with-claude/
+
+🌐 完整日報與雙人逐字稿：
+https://aidailycast.com/daily/2026-12-16.html
+
+---
+本節目由 AI 全自動抓取新聞與生成播報｜意見回饋（Feedback）／廣告置入與商務合作請聯絡：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>Gemini Agent與ChatGPT Skydive實測、台灣資安院漏洞挖掘及AI神經語危機｜AI 每日日報 12/15</title>
+      <link>https://aidailycast.com/daily/2026-12-15.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-15.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 23:36:17 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-15.mp3" length="7843148" type="audio/mpeg" />
+      <itunes:duration>654</itunes:duration>
+      <description>Maya：哈囉大家好，歡迎來到今天的 AI 每日日報，本節目由 AI 語音為您播報。我是 Maya。
+Liam：我是 Liam。欸 Maya，你有沒有發現最近這幾天的科技新聞，資訊量真的是大到有點誇張？各大廠的 Agent 功能幾乎是同步大爆炸，從 OpenAI、Google 到 Anthropic 通通有新動作，整個產業的更迭速度已經快到讓人目不暇給。
+Maya：對啊，而且不只國外大廠在拚，連台...
+
+📘 今日可以學什麼
+• shot-scraper 推出影片功能，協助 AI agent 製作工作成果影片
+1. 透過終端機安裝 shot-scraper 工具（指令：pip install shot-scraper）。
+2. 建立一個簡單的 storyboard.yml 網頁截圖或錄影腳本。
+3. 執行 shot-scraper video 指令來產生網頁應用的展示影片。
+預估所需時間：約 15 至 30 分鐘。
+https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+
+📰 本集重點新聞與原文連結
+• Gemini Agent：在單一對話中處理多項任務並接收必要通知的 AI 助手
+  https://news.hada.io/topic?id=38998&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• OpenAI 聲稱 ChatGPT 的 Skydive 能以超越人類的速度掌控電腦
+  https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+• 臺灣政府取得 4 大先進 AI 模型，資安院已找出 2,174 個嚴重漏洞，將全面推動原始碼檢測
+  https://www.ithome.com.tw/news/181277
+• Claude Duet 開放逾 150 國付費用戶，包含臺灣
+  https://www.ithome.com.tw/news/181270
+• 资安院揭露 AI 挖掘及修补 API 弱点的实战经验，向企业示范落实之道
+  https://www.ithome.com.tw/news/181282
+• 微软警告 AI Agent 开始使用人类读不懂的「神经语」沟通，研究者直言读得懂的推理也未必可信
+  https://www.inside.com.tw/article/43164-microsoft-neuralese-ai-agents-warning
+• 利用 AI Agent 执行恶意软件的攻击正在扩散，短短 44 分钟内 345 个 GitHub 仓库被篡改
+  https://gigazine.net/news/20261214-ai-hulud/
+• Google 在多國推出全新 Gemini Agent
+  https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+• 數學奇才陶哲軒：人類不再是智識宇宙中心，AI 正掀起認知界的哥白尼革命
+  https://technews.tw/2026/12/14/terence-tao-ai-revolution/
+
+🌐 完整日報與雙人逐字稿：
+https://aidailycast.com/daily/2026-12-15.html
+
+---
+本節目由 AI 全自動抓取新聞與生成播報｜意見回饋（Feedback）／廣告置入與商務合作請聯絡：aipodcast19991231@gmail.com</description>
+    </item>
+  </channel>
+</rss>

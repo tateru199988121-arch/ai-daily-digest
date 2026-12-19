@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI デイリー速報 · 通勤AIポッドキャスト</title>
+    <link>https://aidailycast.com/</link>
+    <atom:link href="https://aidailycast.com/podcast-ja.xml" rel="self" type="application/rss+xml" />
+    <itunes:new-feed-url>https://aidailycast.com/podcast-ja.xml</itunes:new-feed-url>
+    <description>世界の最新AIニュース・論文・オープンソース動向をAIが毎日自動収集し、自ら台本生成・音声配信するAIデイリーポッドキャストです。ニュースの重要度に応じて長さを自動調整し、自然な日本語の掛け合いで解説します。ご意見・フィードバック（Feedback）、広告掲載・スポンサー・ビジネス提携のお問い合わせ：aipodcast19991231@gmail.com</description>
+    <itunes:summary>世界の最新AIニュース・論文・オープンソース動向をAIが毎日自動収集し、自ら台本生成・音声配信するAIデイリーポッドキャストです。ニュースの重要度に応じて長さを自動調整し、自然な日本語の掛け合いで解説します。ご意見・フィードバック（Feedback）、広告掲載・スポンサー・ビジネス提携のお問い合わせ：aipodcast19991231@gmail.com</itunes:summary>
+    <language>ja</language>
+    <itunes:author>AI Daily Digest</itunes:author>
+    <itunes:owner>
+      <itunes:name>AI Daily Digest</itunes:name>
+      <itunes:email>aipodcast19991231@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://aidailycast.com/assets/cover-ja.jpg" />
+    <image>
+      <url>https://aidailycast.com/assets/cover-ja.jpg</url>
+      <title>AI デイリー速報 · 通勤AIポッドキャスト</title>
+      <link>https://aidailycast.com/</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <lastBuildDate>Sat, 19 Dec 2026 14:01:55 +0000</lastBuildDate>
+    <item>
+      <title>Gemini Helium登場とOpenAI即時視訊對話｜AIデイリー速報 12/19</title>
+      <link>https://aidailycast.com/daily/2026-12-19.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-19-ja.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 23:08:47 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-19-ja.mp3" length="7347788" type="audio/mpeg" />
+      <itunes:duration>612</itunes:duration>
+      <description>Maya：もし手元にあるスマホのカメラを向けるだけで、AIが目の前の複雑な物理的環境や作業スペースを即座に認識して会話してくれたとしたら、私たちの日常の仕事や開発プロセスはどれほど劇的に変わると思いますか。
+Liam：それはもうSF映画の世界が目の前にやってきたような感覚ですよね。実はまさに今日、OpenAIが全雙工視訊機能を正式に導入した「GPT-Live-1.2」を発表して、その未来を現実の形...
+
+📘 今日のピックアップ学習・ツール
+• ChatGPT 新增行銷外掛功能
+前往 ChatGPT 介面，確認是否已啟用 Marketing 插件功能。嘗試輸入一段產品描述，並要求其產出 campaign brief 或行銷郵件，約需 10 分鐘即可體驗其自動化流程。
+https://openai.com/index/market-beyond-your-means
+
+📰 本日の注目ニュース（原文リンク）
+• Google 推出 Gemini Helium，效能媲美 Opus 5.5 但成本僅三分之一
+  https://www.aitimes.com/news/articleView.html?idxno=218629
+• OpenAI 為 ChatGPT 增加即時視訊對話功能
+  https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+• 分析：輝達「只租不賣」新模式，變身 AI 算力守門人
+  https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/
+• Anthropic 尋求科學家協助解決生物學難題
+  https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+• Gemini Helium 正式發布，取代 Gemini 4 Hydrogen
+  https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+• 前 OpenAI CTO 蜜拉·姆拉蒂創立的 Thinking Machines Lab 推出即時互動 AI 模型「Inkling Interaction」
+  https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/
+• 推出支援全雙工視訊的 GPT-Live-1.2
+  https://openai.com/index/introducing-gpt-live-1-2
+• 鴻海涉嫌NVIDIA半導體流向中港，子公司涉案員工全數遭到開分解僱
+  https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/
+• 清華大學數學家利用OpenAI的GPT-6.3 Astra發現橢圓曲線加密的理論攻擊方法
+  https://gigazine.net/news/20261218-gpt-6-3-astra-find-cracks-encryption/
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-19.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>Anthropic・Google・AI｜AIデイリー速報 12/18</title>
+      <link>https://aidailycast.com/daily/2026-12-18.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-18-ja.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 23:07:31 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-18-ja.mp3" length="6261164" type="audio/mpeg" />
+      <itunes:duration>522</itunes:duration>
+      <description>Maya：Google正式發表了首款具備同時看、聽、講能力的全雙工模型Gemini Live Duplex 1，打破了傳統AI語音對話必須輪流發言的限制，甚至能在對話中途給予自然的主動回應與附和。各位聽眾大家好，歡迎收聽今天的AI前沿速遞。本番組はAI音声でお届けします。私はパーソナリティのマヤです。そして、今日の技術トレンドを徹底的に分析してくれるシニアエンジニアのリアムです。リアム、音声AIの...
+
+📘 今日のピックアップ学習・ツール
+• 「Claude for Outlook」正式推出，完整涵蓋 Office 四大主力服務
+打開你的 Microsoft Outlook，前往增益集（Add-ins）商店搜尋並安裝 Claude 擴充功能，登入帳號後即可在信件編寫介面開始體驗 AI 輔助撰寫與摘要功能，大約需時 5 分鐘。
+https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/
+
+📰 本日の注目ニュース（原文リンク）
+• 可在 macOS、Windows 與 Linux 免費執行的開源桌面工具 Opensky
+  https://gigazine.net/news/20261218-opensky/
+• 可並行執行多個 AI 代理並能從手機持續作業的開發環境「Orca」
+  https://gigazine.net/news/20261217-orca/
+• Mistral 推出兩款新模型，瞄準中國在開源 AI 領域的統治地位
+  https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+• Claude 現在允許您透過語音觸發任務與撰寫電子郵件
+  https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+• Google 推出能同時看、聽、說的 AI，對話中還會自動給予附和
+  https://www.aitimes.com/news/articleView.html?idxno=218569
+• Anthropic 希望解決生物學問題，需要科學家協助
+  https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+• Google發布首款全雙工模型Gemini Live Duplex 1，可同步看、聽、講
+  https://www.ithome.com.tw/news/181422
+• Mistral 5 Nano 與 Flash
+  https://mistral.ai/news/mistral-5/
+• 越用越聰明的 AI 代理人「Hermes Agent」推出官方手機 App「Hermes Mobile」
+  https://gigazine.net/news/20261217-hermes-agent-mobile-app/
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-18.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>VRAMShareと最新AIモデル動向：エージェント安全規制の最前線｜AIデイリー速報 12/17</title>
+      <link>https://aidailycast.com/daily/2026-12-17.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-17-ja.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 03:36:17 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-17-ja.mp3" length="6329996" type="audio/mpeg" />
+      <itunes:duration>527</itunes:duration>
+      <description>Maya：本日の最も強烈なインパクトは、NVIDIAとAMDのGPU間でVRAMの直接共有を可能にするソフト「VRAMShare」の登場によって、ハードウェアの壁を越えた高速なAI処理インフラが突如として現実のものになったという点です。みなさんこんにちは、テックの深層へようこそ。この番組はAI音声でお届けします。パーソナリティのマヤです。そして、シニアエンジニアのリアムです。今日も最新のAIトレン...
+
+📘 今日のピックアップ学習・ツール
+• tokenizers v1.0.0 發布：更快、更正確、適用於各地
+1. 打開終端機輸入 `pip install tokenizers` 安裝最新版本套件。
+2. 參考 Hugging Face 官方文件或 GitHub 上的 v1.0.0 釋出說明。
+3. 花費約 15 分鐘撰寫一段簡單的 Python 程式碼，測試其分詞速度與正確性。
+https://huggingface.co/blog/tokenizers-v1-release
+
+📰 本日の注目ニュース（原文リンク）
+• 實現 NVIDIA GeForce 與 AMD Radeon 之間 VRAM 直接共享的「VRAMShare」
+  https://gigazine.net/news/20261217-vramshare/
+• 在 10 億美元 FTC 和解後，Google 將允許學校在搜尋中關閉 AI
+  https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+• 新型 DeepSeek Flash 在編碼基準測試中超越 Sonnet 5.5 與 GPT-6 Astra
+  https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark
+• 以 Gemini Titanium 推進前沿網路防禦
+  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+• 推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力
+  https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/
+• Google 推出其首個專用前沿網路安全模型 Titanium
+  https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/
+• 以 Gemini Live 1 與 Gemini Live Duplex 1 推動自然對話的前沿
+  https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+• 專注於代理安全的資安新創 Cyera 募資 10 億美元
+  https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
+• Adobe 將允許 Photoshop 和 Lightroom 用戶關閉生成式 AI
+  https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-17.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>Apple Siri AIとGeminiエージェントの最新動向｜AIデイリー速報 12/16</title>
+      <link>https://aidailycast.com/daily/2026-12-16.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-16-ja.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 23:06:42 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-16-ja.mp3" length="6123500" type="audio/mpeg" />
+      <itunes:duration>510</itunes:duration>
+      <description>Maya：みなさんこんにちは、テック系トレンドをお届けしているポッドキャストへようこそ。この番組はAI音声でお届けします。ホストのマヤです。
+Liam：同じくホストのリアムです。今日も最新のAIニュースをたっぷり深掘りしていきましょう。マヤ、今日は盛りだくさんですね。
+Maya：本当にそうですね。まずはAppleのSiri AIに関する大きなアップデートから見ていきましょう。アップルが新版Siri...
+
+📘 今日のピックアップ学習・ツール
+• 介紹 Diffusers.js：在瀏覽器中進行本機圖像、影片與音樂生成
+1. 打開瀏覽器前往 Hugging Face 相關專案頁面尋找 Diffusers.js。2. 參考其 GitHub 或範例程式碼，將 JavaScript 庫引入你的網頁專案中。3. 撰寫幾行簡單的程式碼，嘗試在瀏覽器內呼叫模型生成第一張本機圖片或音樂。預計耗時約 15 至 30 分鐘。
+https://huggingface.co/blog/diffusersjs
+
+📰 本日の注目ニュース（原文リンク）
+• 【10 種用法一次看】Apple Siri AI 繁中版登場！能一次處理千封郵件、整理桌面
+  https://www.inside.com.tw/article/43176-apple-siri-ai-traditional-chinese-ios-27-3
+• Google 重新打造 Gemini 個人 AI 代理人，迎戰 Meta Muse 及 OpenAIDots
+  https://www.ithome.com.tw/news/181302
+• OpenAI 推出 Skydive，讓 AI 即時操控電腦，挑戰傳統鍵盤及滑鼠操作模式
+  https://www.ithome.com.tw/news/181301
+• 俄羅斯組織利用 AI 惡意偽造職缺招募人員前往烏克蘭戰場，Anthropic、OpenAI 與 Meta 採取應對行動
+  https://www.itmedia.co.jp/news/article/2612/16/2000004062/
+• Lyria 4：將音樂生成演進為共同製作
+  https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+• Gemini 4 如何幫助科學家加速研究
+  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+• 「DeepSeek-V4.1-Flash」新版本登場　Huawei製GPUも併用し学習、「RSI」に向けた能力も向上
+  https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/
+• Baidu・Tencent・Alibaba 的新型 AI 模型中發現 NVIDIA 輸出規制對象 Blackwell GPU 的痕跡
+  https://gigazine.net/news/20261215-tencent-alibaba-nvidia/
+• 維基媒體基金會表示其硬體成本已「翻倍」，AI 機器人流量雪上加霜
+  https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-16.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>Gemini AgentとOpenAI Skydiveの最新動向｜AIデイリー速報 12/15</title>
+      <link>https://aidailycast.com/daily/2026-12-15.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-15-ja.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 23:38:55 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-15-ja.mp3" length="7645004" type="audio/mpeg" />
+      <itunes:duration>637</itunes:duration>
+      <description>Maya：みなさんこんにちは、テック系ポッドキャストへようこそ。この番組はAI音声でお届けします。私はパーソナリティのマヤです。そしてシニアエンジニアのリアムです。今日も最新のAIニュースをたっぷり深掘りしていきますね。リアム、今週も目が回るようなニュースがたくさん飛び込んできていますが、準備はいいですか。
+Liam：こんにちは、マヤ。もちろん万全ですよ。今週は特にAIエージェントの進化と、それに...
+
+📘 今日のピックアップ学習・ツール
+• shot-scraper 推出影片功能，協助 AI agent 製作工作成果影片
+1. 透過終端機安裝 shot-scraper 工具（指令：pip install shot-scraper）。
+2. 建立一個簡單的 storyboard.yml 網頁截圖或錄影腳本。
+3. 執行 shot-scraper video 指令來產生網頁應用的展示影片。
+預估所需時間：約 15 至 30 分鐘。
+https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+
+📰 本日の注目ニュース（原文リンク）
+• Gemini Agent：在單一對話中處理多項任務並接收必要通知的 AI 助手
+  https://news.hada.io/topic?id=38998&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• 利用 AI Agent 执行恶意软件的攻击正在扩散，短短 44 分钟内 345 个 GitHub 仓库被篡改
+  https://gigazine.net/news/20261214-ai-hulud/
+• OpenAI 聲稱 ChatGPT 的 Skydive 能以超越人類的速度掌控電腦
+  https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+• OpenAI 整合 ChatGPT 的「Chat」與「Work」，取消分頁切換並調整使用額度
+  https://www.itmedia.co.jp/news/article/2612/15/2000004027/
+• 调查显示 AI 倾向搜索符合自身推测的信息，提高推理水平反而会恶化此现象
+  https://gigazine.net/news/20261214-ai-search-smuggling/
+• OpenAI 推出 Skydive，讓 ChatGPT 即時查看並操作 Mac
+  https://openai.com/index/meet-skydive
+• OpenAI 前 CTO 創立的公司發布基盤模型「Inkling 2 Mini Base」，供開發者測試獨家學習技術
+  https://gigazine.net/news/20261214-inkling-2-mini-base/
+• Google 在多國推出全新 Gemini Agent
+  https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+• 臺灣政府取得 4 大先進 AI 模型，資安院已找出 2,174 個嚴重漏洞，將全面推動原始碼檢測
+  https://www.ithome.com.tw/news/181277
+
+🌐 記事全文・スクリプト（Web）：
+https://aidailycast.com/daily/2026-12-15.html
+
+---
+AI自動収集・生成ポッドキャスト｜ご意見・Feedback／広告・スポンサーお問い合わせ：aipodcast19991231@gmail.com</description>
+    </item>
+  </channel>
+</rss>

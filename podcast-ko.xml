@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI 데일리 브리핑 · 출근길 AI 팟캐스트</title>
+    <link>https://aidailycast.com/</link>
+    <atom:link href="https://aidailycast.com/podcast-ko.xml" rel="self" type="application/rss+xml" />
+    <itunes:new-feed-url>https://aidailycast.com/podcast-ko.xml</itunes:new-feed-url>
+    <description>글로벌 최신 AI 뉴스, 논문, 오픈소스 동향을 AI가 매일 자동으로 수집·분석해 직접 제작하는 AI 데일리 브리핑 팟캐스트입니다.그날의 주요 뉴스량에 맞춰 분량을 자동 조절하며 자연스러운 한국어 대담으로 전해드립니다.청취자 피드백(Feedback), 광고·스폰서십 및 비즈니스 제휴 문의: aipodcast19991231@gmail.com</description>
+    <itunes:summary>글로벌 최신 AI 뉴스, 논문, 오픈소스 동향을 AI가 매일 자동으로 수집·분석해 직접 제작하는 AI 데일리 브리핑 팟캐스트입니다.그날의 주요 뉴스량에 맞춰 분량을 자동 조절하며 자연스러운 한국어 대담으로 전해드립니다.청취자 피드백(Feedback), 광고·스폰서십 및 비즈니스 제휴 문의: aipodcast19991231@gmail.com</itunes:summary>
+    <language>ko</language>
+    <itunes:author>AI Daily Digest</itunes:author>
+    <itunes:owner>
+      <itunes:name>AI Daily Digest</itunes:name>
+      <itunes:email>aipodcast19991231@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://aidailycast.com/assets/cover-ko.jpg" />
+    <image>
+      <url>https://aidailycast.com/assets/cover-ko.jpg</url>
+      <title>AI 데일리 브리핑 · 출근길 AI 팟캐스트</title>
+      <link>https://aidailycast.com/</link>
+    </image>
+    <itunes:type>episodic</itunes:type>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Technology" />
+    <lastBuildDate>Sat, 19 Dec 2026 14:01:55 +0000</lastBuildDate>
+    <item>
+      <title>구글 제미나이 헬륨과 오픈에이아이 실시간 시V시 디테일 분석｜AI 데일리 브리핑 12/19</title>
+      <link>https://aidailycast.com/daily/2026-12-19.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-19-ko.mp3</guid>
+      <pubDate>Fri, 18 Dec 2026 23:13:38 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-19-ko.mp3" length="6708716" type="audio/mpeg" />
+      <itunes:duration>559</itunes:duration>
+      <description>Maya：혹시 여러분은 스마트폰 화면이나 주변 풍경을 AI에게 실시간으로 보여주면서 대화하는 상상을 해보신 적 있나요. 오늘 오픈에이아이와 구글이 내놓은 새로운 기술들을 보면 그 상상이 이미 현실이 되었음을 넘어 완전히 새로운 차원으로 진화하고 있다는 걸 실감하게 됩니다. AI 음성으로 전해드리는 방송입니다. 메인 진행을 맡은 마야입니다. 그리고 오늘도 우...
+
+📘 오늘 배워볼 도구·리소스
+• ChatGPT 新增行銷外掛功能
+前往 ChatGPT 介面，確認是否已啟用 Marketing 插件功能。嘗試輸入一段產品描述，並要求其產出 campaign brief 或行銷郵件，約需 10 分鐘即可體驗其自動化流程。
+https://openai.com/index/market-beyond-your-means
+
+📰 오늘의 주요 뉴스 원문 링크
+• Google 推出 Gemini Helium，效能媲美 Opus 5.5 但成本僅三分之一
+  https://www.aitimes.com/news/articleView.html?idxno=218629
+• OpenAI 為 ChatGPT 增加即時視訊對話功能
+  https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/
+• 分析：輝達「只租不賣」新模式，變身 AI 算力守門人
+  https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/
+• Mathocalypse Tracker：追蹤 100 個數學難題解決現狀與 AI 貢獻度的服務
+  https://news.hada.io/topic?id=39261&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• Epic 遊戲高層稱使用生成式 AI 可在數月內打造 GTA 6
+  https://www.aitimes.com/news/articleView.html?idxno=218592
+• Anthropic 尋求科學家協助解決生物學難題
+  https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+• Google AI 在 18 個伊波拉疫情爆發地區中成功預測 15 處，幾分鐘內完成數周分析
+  https://www.aitimes.com/news/articleView.html?idxno=218603
+• Gemini Helium 正式發布，取代 Gemini 4 Hydrogen
+  https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/
+• 推出支援全雙工視訊的 GPT-Live-1.2
+  https://openai.com/index/introducing-gpt-live-1-2
+
+🌐 전체 리포트 및 대본 보기：
+https://aidailycast.com/daily/2026-12-19.html
+
+---
+AI 자동 수집·제작 팟캐스트 | 피드백(Feedback) · 광고 및 제휴 문의: aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>구글 실시간 멀티모달과 앤스로픽 퀵 라이트가 바꿀 AI 인터페이스 패러다임｜AI 데일리 브리핑 12/18</title>
+      <link>https://aidailycast.com/daily/2026-12-18.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-18-ko.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 23:10:12 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-18-ko.mp3" length="4745420" type="audio/mpeg" />
+      <itunes:duration>395</itunes:duration>
+      <description>Maya：구글이 보고 듣고 말하는 것을 동시에 수행하며 대화 중에 자연스러운 추임새까지 넣는 실시간 대화 모델인 제미나이 라이브 원과 제미나이 라이브 듀플렉스 원을 전격 발표했습니다. 이 방송은 AI 음성으로 전해드리는 방송입니다. 사용자가 말을 끝마치기를 기다리지 않고 중간에 반응을 보이며 인간처럼 소통하는 이번 혁신은 인터페이스의 기준을 완전히 바꾸고 ...
+
+📘 오늘 배워볼 도구·리소스
+• 「Claude for Outlook」正式推出，完整涵蓋 Office 四大主力服務
+打開你的 Microsoft Outlook，前往增益集（Add-ins）商店搜尋並安裝 Claude 擴充功能，登入帳號後即可在信件編寫介面開始體驗 AI 輔助撰寫與摘要功能，大約需時 5 分鐘。
+https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/
+
+📰 오늘의 주요 뉴스 원문 링크
+• Google 推出能同時看、聽、說的 AI，對話中還會自動給予附和
+  https://www.aitimes.com/news/articleView.html?idxno=218569
+• Claude 推出可在全 PC 範圍內以語音撰寫與編輯文章的通用 AI 語音輸入工具
+  https://www.aitimes.com/news/articleView.html?idxno=218582
+• Mistral 5 Nano 與 Flash - 可在自有基礎設施執行的開源權重 AI 模型預覽
+  https://news.hada.io/topic?id=39191&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• Claude Conjectures - 公開與科學家共同發掘的數百項生物學研究構想
+  https://news.hada.io/topic?id=39190&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• Mistral 5 Flash 與 Nano 發表，Flash 支援 100 萬 Token 上下文
+  https://news.hada.io/topic?id=39187&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• Mistral 推出兩款新模型，瞄準中國在開源 AI 領域的統治地位
+  https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/
+• Claude 現在允許您透過語音觸發任務與撰寫電子郵件
+  https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/
+• Anthropic 希望解決生物學問題，需要科學家協助
+  https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
+• Mistral 5 Nano 與 Flash
+  https://mistral.ai/news/mistral-5/
+
+🌐 전체 리포트 및 대본 보기：
+https://aidailycast.com/daily/2026-12-18.html
+
+---
+AI 자동 수집·제작 팟캐스트 | 피드백(Feedback) · 광고 및 제휴 문의: aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>구글 AI 10억 달러 화해와 딥시크 플래시 코딩 성능 역전｜AI 데일리 브리핑 12/17</title>
+      <link>https://aidailycast.com/daily/2026-12-17.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-17-ko.mp3</guid>
+      <pubDate>Thu, 17 Dec 2026 03:40:08 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-17-ko.mp3" length="6271532" type="audio/mpeg" />
+      <itunes:duration>523</itunes:duration>
+      <description>Maya：오늘 방송은 AI 음성으로 전해드리는 방송입니다. 교육 현장과 크리에이터 생태계 전반에서 AI 기본 탑재에 대한 거부권과 선택권 보장이 화두로 떠오른 날입니다. 메인 진행을 맡은 마야입니다. 그리고 우리 스튜디오에는 오늘도 날카로운 통찰을 전해 줄 시니어 개발자 리암이 나와 있습니다. 리암, 안녕하세요.
+Liam：안녕하세요, 리암입니다. 오늘 말씀...
+
+📘 오늘 배워볼 도구·리소스
+• tokenizers v1.0.0 發布：更快、更正確、適用於各地
+1. 打開終端機輸入 `pip install tokenizers` 安裝最新版本套件。
+2. 參考 Hugging Face 官方文件或 GitHub 上的 v1.0.0 釋出說明。
+3. 花費約 15 分鐘撰寫一段簡單的 Python 程式碼，測試其分詞速度與正確性。
+https://huggingface.co/blog/tokenizers-v1-release
+
+📰 오늘의 주요 뉴스 원문 링크
+• 在 10 億美元 FTC 和解後，Google 將允許學校在搜尋中關閉 AI
+  https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/
+• 新型 DeepSeek Flash 在編碼基準測試中超越 Sonnet 5.5 與 GPT-6 Astra
+  https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark
+• 以 Gemini Titanium 推進前沿網路防禦
+  https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/
+• 推敲筆跡、重建碎紙圖像，GPT‑6.3 Astra 模型展現強大視覺處理能力
+  https://technews.tw/2026/12/16/gpt%e2%80%916-3-astra-pushes-the-frontier-in-coding-visual-design-and-professional-work/
+• Google 推出其首個專用前沿網路安全模型 Titanium
+  https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/
+• 以 Gemini Live 1 與 Gemini Live Duplex 1 推動自然對話的前沿
+  https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/
+• 專注於代理安全的資安新創 Cyera 募資 10 億美元
+  https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/
+• Google 將支付 10 億美元，並在 FTC 和解中允許學校退出 AI 模式
+  https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/
+• Adobe 將允許 Photoshop 和 Lightroom 用戶關閉生成式 AI
+  https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/
+
+🌐 전체 리포트 및 대본 보기：
+https://aidailycast.com/daily/2026-12-17.html
+
+---
+AI 자동 수집·제작 팟캐스트 | 피드백(Feedback) · 광고 및 제휴 문의: aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>OpenAI 公布懸賞 100 萬美元的・10 種用法一次看Apple Siri・Google 重新打造 Gemini 個｜AI 데일리 브리핑 12/16</title>
+      <link>https://aidailycast.com/daily/2026-12-16.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-16-ko.mp3</guid>
+      <pubDate>Tue, 15 Dec 2026 23:07:33 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-16-ko.mp3" length="2912300" type="audio/mpeg" />
+      <itunes:duration>243</itunes:duration>
+      <description>Maya：안녕하세요! AI 음성으로 전해드리는 2026-12-16 AI 데일리 브리핑, 지은입니다.
+Liam：민수입니다. 오늘은 꼭 알아야 할 핵심 AI 소식 9 가지를 골라왔습니다.
+Maya：다음 주요 소식입니다. OpenAI 公布懸賞 100 萬美元的「比爾猜想」證明論文. OpenAI 利用其私有內部 AI 模型，成功證明瞭將費馬最後定理一般化的數論難題「比爾猜想」...
+
+📘 오늘 배워볼 도구·리소스
+• 介紹 Diffusers.js：在瀏覽器中進行本機圖像、影片與音樂生成
+1. 打開瀏覽器前往 Hugging Face 相關專案頁面尋找 Diffusers.js。2. 參考其 GitHub 或範例程式碼，將 JavaScript 庫引入你的網頁專案中。3. 撰寫幾行簡單的程式碼，嘗試在瀏覽器內呼叫模型生成第一張本機圖片或音樂。預計耗時約 15 至 30 分鐘。
+https://huggingface.co/blog/diffusersjs
+
+📰 오늘의 주요 뉴스 원문 링크
+• OpenAI 公布懸賞 100 萬美元的「比爾猜想」證明論文
+  https://news.hada.io/topic?id=39064&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• 【10 種用法一次看】Apple Siri AI 繁中版登場！能一次處理千封郵件、整理桌面
+  https://www.inside.com.tw/article/43176-apple-siri-ai-traditional-chinese-ios-27-3
+• Google 重新打造 Gemini 個人 AI 代理人，迎戰 Meta Muse 及 OpenAIDots
+  https://www.ithome.com.tw/news/181302
+• OpenAI 推出 Skydive，讓 AI 即時操控電腦，挑戰傳統鍵盤及滑鼠操作模式
+  https://www.ithome.com.tw/news/181301
+• OpenPilot 1.0：將轉向、加速與煞車整合至單一 AI 模型開源駕駛輔助系統
+  https://news.hada.io/topic?id=39068&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• OpenAI 將 Work 整合進 ChatGPT，讓用戶在一般對話中直接呼叫代理功能
+  https://www.aitimes.com/news/articleView.html?idxno=218460
+• Lyria 4：將音樂生成演進為共同製作
+  https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/
+• Gemini 4 如何幫助科學家加速研究
+  https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/
+• 維基媒體基金會表示其硬體成本已「翻倍」，AI 機器人流量雪上加霜
+  https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots
+
+🌐 전체 리포트 및 대본 보기：
+https://aidailycast.com/daily/2026-12-16.html
+
+---
+AI 자동 수집·제작 팟캐스트 | 피드백(Feedback) · 광고 및 제휴 문의: aipodcast19991231@gmail.com</description>
+    </item>
+    <item>
+      <title>Gemini Agent와 Skydive로 열리는 에이전틱 AI 시대｜AI 데일리 브리핑 12/15</title>
+      <link>https://aidailycast.com/daily/2026-12-15.html</link>
+      <guid isPermaLink="true">https://tateru199988121-arch.github.io/ai-daily-digest/audio/2026-12-15-ko.mp3</guid>
+      <pubDate>Mon, 14 Dec 2026 23:41:19 +0000</pubDate>
+      <enclosure url="https://aidailycast.com/audio/2026-12-15-ko.mp3" length="6722252" type="audio/mpeg" />
+      <itunes:duration>560</itunes:duration>
+      <description>Maya：안녕하세요 여러분, 오늘 하루의 가장 뜨거운 기술 소식을 깊이 있게 파헤쳐 보는 테크 팟캐스트에 오신 걸 환영합니다. 이 방송은 AI 음성으로 전해드리는 방송입니다. 저는 메인 진행을 맡은 마야고요, 오늘도 우리 스튜디오에는 어김없이 든든한 시니어 개발자 리암이 나와 있습니다. 리암, 안녕하세요.
+Liam：안녕하세요, 리암입니다. 오늘 다룰 소식들...
+
+📘 오늘 배워볼 도구·리소스
+• shot-scraper 推出影片功能，協助 AI agent 製作工作成果影片
+1. 透過終端機安裝 shot-scraper 工具（指令：pip install shot-scraper）。
+2. 建立一個簡單的 storyboard.yml 網頁截圖或錄影腳本。
+3. 執行 shot-scraper video 指令來產生網頁應用的展示影片。
+預估所需時間：約 15 至 30 分鐘。
+https://simonwillison.net/2026/Dec/13/shot-scraper-video/
+
+📰 오늘의 주요 뉴스 원문 링크
+• Gemini Agent：在單一對話中處理多項任務並接收必要通知的 AI 助手
+  https://news.hada.io/topic?id=38998&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news
+• OpenAI 聲稱 ChatGPT 的 Skydive 能以超越人類的速度掌控電腦
+  https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use
+• 「人類不再是智慧中心」：世界頂尖數學家回顧過去一年的感觸
+  https://www.aitimes.com/news/articleView.html?idxno=218410
+• 利用 AI Agent 执行恶意软件的攻击正在扩散，短短 44 分钟内 345 个 GitHub 仓库被篡改
+  https://gigazine.net/news/20261214-ai-hulud/
+• OpenAI 推出 Skydive，讓 ChatGPT 即時查看並操作 Mac
+  https://openai.com/index/meet-skydive
+• Waymo 行驶里程分析显示，其人身伤害相关保险索赔率比人类低 95% 以上
+  https://www.aitimes.com/news/articleView.html?idxno=218436
+• Google 在多國推出全新 Gemini Agent
+  https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/
+• 臺灣政府取得 4 大先進 AI 模型，資安院已找出 2,174 個嚴重漏洞，將全面推動原始碼檢測
+  https://www.ithome.com.tw/news/181277
+• Claude Duet 開放逾 150 國付費用戶，包含臺灣
+  https://www.ithome.com.tw/news/181270
+
+🌐 전체 리포트 및 대본 보기：
+https://aidailycast.com/daily/2026-12-15.html
+
+---
+AI 자동 수집·제작 팟캐스트 | 피드백(Feedback) · 광고 및 제휴 문의: aipodcast19991231@gmail.com</description>
+    </item>
+  </channel>
+</rss>

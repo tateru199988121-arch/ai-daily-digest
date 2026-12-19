@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:01:07.254377+08:00",
+  "site_url": "https://aidailycast.com/",
+  "languages": {
+    "zh-TW": {
+      "episode_title": "深度解析Google新模型Gemini Helium、輝達晶片商業模式轉變與AI代理安全漏洞｜AI 每日日報 12/19",
+      "duration_sec": 588,
+      "highlights": [
+        {
+          "title": "Google 推出 Gemini Helium，效能媲美 Opus 5.5 但成本僅三分之一",
+          "summary": "Google 發表了針對大工作量與 AI agent 設計的全新中階模型 Gemini Helium，其綜合效能與 Anthropic 的 Claude Opus 5.5 相當，但成本大幅降低。此模型已被選為免費版 Gemini agent 的基礎模型。",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+          "source": "rss:kr_aitimes",
+          "score": 9
+        },
+        {
+          "title": "OpenAI 為 ChatGPT 增加即時視訊對話功能",
+          "summary": "使用者現在可以透過手機鏡頭向 ChatGPT 展示周遭環境，並獲得基於視覺內容的即時回覆。此功能大幅提升了 AI 與物理世界的互動能力。",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source": "rss:techcrunch_ai",
+          "score": 9
+        },
+        {
+          "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人",
+          "summary": "知情人士透露輝達將推出全新的 AI 晶片商業模式，保留 AI 伺服器的所有權並與雲端服務商按 GPU 租賃收益分潤。這項轉變將使輝達搖身一變成為 AI 算力的守門人。",
+          "url": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/",
+          "source": "rss:technews_ai",
+          "score": 9
+        }
+      ],
+      "learn": {
+        "title": "ChatGPT 新增行銷外掛功能",
+        "summary": "前往 ChatGPT 介面，確認是否已啟用 Marketing 插件功能。嘗試輸入一段產品描述，並要求其產出 campaign brief 或行銷郵件，約需 10 分鐘即可體驗其自動化流程。",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "category": "應用",
+        "score": 5
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9",
+        "apple": "https://podcasts.apple.com/podcast/id6845448336",
+        "pocket_casts": "https://pca.st/65v4aou9",
+        "rss": "https://aidailycast.com/podcast.xml",
+        "web": "https://aidailycast.com/daily/2026-12-19.html"
+      },
+      "short_post": "🎧 深度解析Google新模型Gemini Helium、輝達晶片商業模式轉變與AI代理安全漏洞｜AI 每日日報 12/19\n• Google 推出 Gemini Helium，效能媲美 Opus \n• OpenAI 為 ChatGPT 增加即時視訊對話功能\nSpotify: https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9\n#AI #AI新聞 #Podcast"
+    },
+    "ja": {
+      "episode_title": "Gemini Helium登場とOpenAI即時視訊對話｜AIデイリー速報 12/19",
+      "duration_sec": 612,
+      "highlights": [
+        {
+          "title": "Google 推出 Gemini Helium，效能媲美 Opus 5.5 但成本僅三分之一",
+          "summary": "Google 發表了針對大工作量與 AI agent 設計的全新中階模型 Gemini Helium，其綜合效能與 Anthropic 的 Claude Opus 5.5 相當，但成本大幅降低。此模型已被選為免費版 Gemini agent 的基礎模型。",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+          "source": "rss:kr_aitimes",
+          "score": 9
+        },
+        {
+          "title": "OpenAI 為 ChatGPT 增加即時視訊對話功能",
+          "summary": "使用者現在可以透過手機鏡頭向 ChatGPT 展示周遭環境，並獲得基於視覺內容的即時回覆。此功能大幅提升了 AI 與物理世界的互動能力。",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source": "rss:techcrunch_ai",
+          "score": 9
+        },
+        {
+          "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人",
+          "summary": "知情人士透露輝達將推出全新的 AI 晶片商業模式，保留 AI 伺服器的所有權並與雲端服務商按 GPU 租賃收益分潤。這項轉變將使輝達搖身一變成為 AI 算力的守門人。",
+          "url": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/",
+          "source": "rss:technews_ai",
+          "score": 9
+        }
+      ],
+      "learn": {
+        "title": "ChatGPT 新增行銷外掛功能",
+        "summary": "前往 ChatGPT 介面，確認是否已啟用 Marketing 插件功能。嘗試輸入一段產品描述，並要求其產出 campaign brief 或行銷郵件，約需 10 分鐘即可體驗其自動化流程。",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "category": "應用",
+        "score": 5
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq",
+        "apple": "https://podcasts.apple.com/podcast/id6845451182",
+        "pocket_casts": "https://pca.st/4083oasm",
+        "rss": "https://aidailycast.com/podcast-ja.xml",
+        "web": "https://aidailycast.com/daily/2026-12-19.html"
+      },
+      "short_post": "🎧 Gemini Helium登場とOpenAI即時視訊對話｜AIデイリー速報 12/19\n最新のAIニュースを通勤5分で解説。\nSpotify: https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq\n#AI #生成AI #ポッドキャスト"
+    },
+    "ko": {
+      "episode_title": "구글 제미나이 헬륨과 오픈에이아이 실시간 시V시 디테일 분석｜AI 데일리 브리핑 12/19",
+      "duration_sec": 559,
+      "highlights": [
+        {
+          "title": "Google 推出 Gemini Helium，效能媲美 Opus 5.5 但成本僅三分之一",
+          "summary": "Google 發表了針對大工作量與 AI agent 設計的全新中階模型 Gemini Helium，其綜合效能與 Anthropic 的 Claude Opus 5.5 相當，但成本大幅降低。此模型已被選為免費版 Gemini agent 的基礎模型。",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+          "source": "rss:kr_aitimes",
+          "score": 9
+        },
+        {
+          "title": "OpenAI 為 ChatGPT 增加即時視訊對話功能",
+          "summary": "使用者現在可以透過手機鏡頭向 ChatGPT 展示周遭環境，並獲得基於視覺內容的即時回覆。此功能大幅提升了 AI 與物理世界的互動能力。",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source": "rss:techcrunch_ai",
+          "score": 9
+        },
+        {
+          "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人",
+          "summary": "知情人士透露輝達將推出全新的 AI 晶片商業模式，保留 AI 伺服器的所有權並與雲端服務商按 GPU 租賃收益分潤。這項轉變將使輝達搖身一變成為 AI 算力的守門人。",
+          "url": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/",
+          "source": "rss:technews_ai",
+          "score": 9
+        }
+      ],
+      "learn": {
+        "title": "ChatGPT 新增行銷外掛功能",
+        "summary": "前往 ChatGPT 介面，確認是否已啟用 Marketing 插件功能。嘗試輸入一段產品描述，並要求其產出 campaign brief 或行銷郵件，約需 10 分鐘即可體驗其自動化流程。",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "category": "應用",
+        "score": 5
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z",
+        "apple": "https://podcasts.apple.com/podcast/id6845451775",
+        "pocket_casts": "https://pca.st/hu98pf7g",
+        "rss": "https://aidailycast.com/podcast-ko.xml",
+        "web": "https://aidailycast.com/daily/2026-12-19.html"
+      },
+      "short_post": "🎧 구글 제미나이 헬륨과 오픈에이아이 실시간 시V시 디테일 분석｜AI 데일리 브리핑 12/19\n출근길 5분 글로벌·한국 AI 핵심 브리핑.\nSpotify: https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z\n#AI #인공지능 #팟캐스트"
+    },
+    "en": {
+      "episode_title": "OpenAI ChatGPT Video & Nvidia AI Rental Model Shift｜AI Daily Briefing 12/19",
+      "duration_sec": 596,
+      "highlights": [
+        {
+          "title": "Google 推出 Gemini Helium，效能媲美 Opus 5.5 但成本僅三分之一",
+          "summary": "Google 發表了針對大工作量與 AI agent 設計的全新中階模型 Gemini Helium，其綜合效能與 Anthropic 的 Claude Opus 5.5 相當，但成本大幅降低。此模型已被選為免費版 Gemini agent 的基礎模型。",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+          "source": "rss:kr_aitimes",
+          "score": 9
+        },
+        {
+          "title": "OpenAI 為 ChatGPT 增加即時視訊對話功能",
+          "summary": "使用者現在可以透過手機鏡頭向 ChatGPT 展示周遭環境，並獲得基於視覺內容的即時回覆。此功能大幅提升了 AI 與物理世界的互動能力。",
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+          "source": "rss:techcrunch_ai",
+          "score": 9
+        },
+        {
+          "title": "分析：輝達「只租不賣」新模式，變身 AI 算力守門人",
+          "summary": "知情人士透露輝達將推出全新的 AI 晶片商業模式，保留 AI 伺服器的所有權並與雲端服務商按 GPU 租賃收益分潤。這項轉變將使輝達搖身一變成為 AI 算力的守門人。",
+          "url": "https://technews.tw/2026/12/18/nvidias-rental-only-model-turns-it-into-a-gatekeeper-for-ai-computing-power/",
+          "source": "rss:technews_ai",
+          "score": 9
+        }
+      ],
+      "learn": {
+        "title": "ChatGPT 新增行銷外掛功能",
+        "summary": "前往 ChatGPT 介面，確認是否已啟用 Marketing 插件功能。嘗試輸入一段產品描述，並要求其產出 campaign brief 或行銷郵件，約需 10 分鐘即可體驗其自動化流程。",
+        "url": "https://openai.com/index/market-beyond-your-means",
+        "category": "應用",
+        "score": 5
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1",
+        "apple": "https://podcasts.apple.com/podcast/id6845451821",
+        "pocket_casts": "https://pca.st/4prjchlk",
+        "rss": "https://aidailycast.com/podcast-en.xml",
+        "web": "https://aidailycast.com/daily/2026-12-19.html"
+      },
+      "short_post": "🎧 OpenAI ChatGPT Video & Nvidia AI Rental Model Shift｜AI Daily Briefing 12/19\nDaily 5-min AI & Asia tech briefing.\nSpotify: https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1\n#AI #TechNews #Podcast"
+    }
+  }
+}
