@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T01:01:37.754046+08:00",
+  "updated_at": "2026-12-20T01:31:17.786640+08:00",
   "entries": [
+    {
+      "title": "Anthropic 正在成為科學研究自由的最大威脅之一",
+      "summary": "批評指出 Anthropic 基於多年公開 AI 研究成長，卻刻意限制大眾模型的強大功能以阻止他人創新。同時，他們將遞歸自我改進視為生存威脅，卻在自家內部研究模型中豁免這些限制。這引發了外界對於大型 AI 公司雙重標準與阻礙科學開放性的擔憂。",
+      "url": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T01:43:30+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI 研究",
+        "開源",
+        "AI 安全"
+      ],
+      "related": []
+    },
     {
       "title": "Mitnc – 適用於所有人的 MIT 授權，但 Anthropic 除外",
       "summary": "這是一個基於 MIT 授權衍生出的新開源授權條款，特別排除了 Anthropic 公司使用。此舉反映了部分開發者與社群對於特定 AI 企業使用開源程式碼的限制與抗議。這項授權條款的合法性與實際影響仍有待觀察。",
@@ -10710,36 +10726,6 @@
         "cybersecurity"
       ],
       "related": []
-    },
-    {
-      "title": "為什麼我認為 Anthropic 不值得信任",
-      "summary": "社群平台上出現了對 AI 實驗室 Anthropic 信譽與作法的質疑聲浪。文章作者闡述了不信任該公司的具體理由，引發外界對大型 AI 企業透明度與安全承諾的討論。",
-      "url": "https://mrinank.substack.com/p/why-i-believe-anthropic-is-not-trustworthy",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-16T17:29:10+00:00",
-      "keywords": [
-        "Anthropic",
-        "trust",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "為什麼社會上會出現對於 AI 取代人類的興奮感？",
-      "summary": "社會大眾與科技圈對於人工智慧可能逐漸取代人類的現象，浮現了一股奇特的樂觀與狂熱情緒。這引發了人們對於技術萬能主義以及人類未來定位的深刻反思與討論。",
-      "url": "https://news.ycombinator.com/item?id=50922488",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-16T17:10:35+00:00",
-      "keywords": [
-        "AI",
-        "humanity",
-        "ethics"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10872,7 +10858,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 0,
       "error": null
     }
   }
