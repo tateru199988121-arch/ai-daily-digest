@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:01:29.440516+08:00",
+  "updated_at": "2026-12-20T05:31:24.750128+08:00",
   "entries": [
     {
       "title": "FAA 吹哨者指出 AI 導入使航管人員感到困惑與挫折",
@@ -18,6 +18,38 @@
       "related": []
     },
     {
+      "title": "電腦科學學術會議過載，同儕審查系統崩壞",
+      "summary": "電腦科學學術會議因承載過多功能而導致同儕審查系統面臨極大負擔。在傳統以論文數量評估研究的 관행上，結合 AI 帶來的研究自動化使得投搞量暴增，導致審查品質與專業配對難以維持。這顯示出學術界在 AI 時代下面臨的結構性評估危機。",
+      "url": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T05:40:56+09:00",
+      "keywords": [
+        "peer review",
+        "NeurIPS",
+        "AI automation",
+        "academia"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google AI 可解釋性團隊負責人 Neel Nanda 宣布辭職",
+      "summary": "帶領 Google AI 可解釋性團隊三年的 Neel Nanda 於今日宣佈辭職。他認為目前的 AI 發展速度過快，現有趨勢難以即時解決 AI 安全性與可解釋性問題，因此呼籲放慢 AI 開發速度並加快安全確保。這凸顯出業界對當前 AI 發展步伐與安全風險的憂慮。",
+      "url": "https://news.hada.io/topic?id=39322&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T05:37:56+09:00",
+      "keywords": [
+        "Google",
+        "Neel Nanda",
+        "AI safety",
+        "interpretability"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 限制 AI 研究是為了安全，還是為了壓制競爭對手？",
       "summary": "Anthropic 近期採取了可能引發爭議的限制措施來管理 AI 研究。外界質疑此舉究竟是基於安全考量，還是為了削弱競爭對手的實力。官方對此表示預期這種作法不會太受歡迎。",
       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
@@ -29,6 +61,22 @@
         "Anthropic",
         "AI research",
         "safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "HN討論：Opus 5.5拒絕所有與生物學相關的程式碼工作",
+      "summary": "有開發者指出 Opus 5.5 開始拒絕所有生物學相關的機器學習程式碼工作，並顯示安全防護攔截訊息。其研究團隊僅使用健康捐贈者的正常狀態人類血細胞資料進行電腦分析，卻遭到全面封鎖。這反映出 AI 安全過濾機制在科研場景中可能帶來誤判與不便。",
+      "url": "https://news.hada.io/topic?id=39320&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T04:37:09+09:00",
+      "keywords": [
+        "Opus 5.5",
+        "bio",
+        "machine learning",
+        "安全機制"
       ],
       "related": []
     },
