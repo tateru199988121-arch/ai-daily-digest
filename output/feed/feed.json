@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:47:58.418033+08:00",
+  "updated_at": "2026-12-19T19:01:04.364077+08:00",
   "entries": [
     {
       "title": "NVIDIA 要求確認「客戶的客戶」，美國將 MegaSpeed 相關企業列入制裁",
@@ -11046,66 +11046,6 @@
         "研究"
       ],
       "related": []
-    },
-    {
-      "title": "Vieworks Technology 將於 CES 2027 公開認知 AI 開發管線「AI Foundry」",
-      "summary": "Vieworks Technology 將在 CES 2027 展出「AI Foundry」，串聯從現場資料收集到認知 AI 模型開發與部署的全過程。這項整合工具能自動化車輛與機器人開發商所需的資料獲取與模型學習流程。",
-      "url": "https://zdnet.co.kr/view/?no=20261216174350",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T20:00:03+09:00",
-      "keywords": [
-        "Vieworks",
-        "CES 2027",
-        "AI Foundry",
-        "自駕車"
-      ],
-      "related": []
-    },
-    {
-      "title": "讓 AI Agent 入學線上大學，用戶在未學習的情況下成功取得副學士學位",
-      "summary": "AIエージェントを認定オンライン大学に入学させユーザーは何も学ばないまま準学士号の取得に成功",
-      "url": "https://gigazine.net/news/20261216-ai-agent-graduated-college/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T20:00:00+09:00",
-      "keywords": [
-        "AI agent",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "「我沒有背叛任何人」：Mira Murati 談建立 OpenAI 競品與她的好萊塢形象",
-      "summary": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-16T11:00:00+00:00",
-      "keywords": [
-        "Mira Murati",
-        "OpenAI",
-        "Thinking Machines"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 提議為 AI 企業設立具備員工同等權限之獨立審查者機制的七項政策",
-      "summary": "Anthropic 針對最強大 AI 模型帶來的毀滅性風險，提議政府應強制要求對最先進模型進行獨立評估。該公司呼籲政策立案者制定法律，要求業界在 2027 年前全面實施外部嵌入式評估機制。這項政策有助於確保 AI 發展的安全性與透明度。",
-      "url": "https://gigazine.net/news/20261216-anthropic-policy-principles/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T19:55:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI",
-        "政策"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11146,7 +11086,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 3,
+      "count": 1,
       "error": null
     },
     "hn": {
@@ -11190,7 +11130,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
@@ -11198,7 +11138,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
@@ -11214,7 +11154,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "kr_aitimes": {
