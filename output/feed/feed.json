@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-19T20:31:06.768828+08:00",
+  "updated_at": "2026-12-19T21:01:25.110174+08:00",
   "entries": [
+    {
+      "title": "我們在 2026 年最喜歡的 Installer 精選好物",
+      "summary": "這是 Installer 第 156 期指南，帶領讀者探索最具代表性的科技與生活好物。本期內容亦提及了 Mira Murati 以及 AI 電腦相關的閱讀主題。",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "category": "應用",
+      "score": 4,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-19T08:00:00-05:00",
+      "keywords": [
+        "Installer",
+        "Mira Murati",
+        "AI computers"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "這是一個在 GitHub 上獲得近 40 萬顆星、以 TypeScript 開發的熱門 AI 專案。它主打能在各種作業系統與平台上執行、真正能處理實際任務的 AI 工具。",
@@ -1226,6 +1241,20 @@
         "libjpeg-turbo",
         "open source",
         "AI bugs"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia 沒人談論的問題",
+      "summary": "本文探討了關於 Nvidia 鮮少被提及的潛在問題與挑戰。這對於理解當前AI硬體市場的發展與隱憂具有重要參考價值。",
+      "url": "https://www.meidasplus.com/p/the-issue-with-nvidia-no-one-is-talking",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-18T21:36:10+00:00",
+      "keywords": [
+        "Nvidia",
+        "AI hardware"
       ],
       "related": []
     },
@@ -10923,81 +10952,6 @@
         "基金會"
       ],
       "related": []
-    },
-    {
-      "title": "為對抗美中AI壟斷，法國政府為Mistral AI提供基礎設施貸款保證",
-      "summary": "法國政府將為自家的Mistral AI在巴黎南部建立AI運算基礎設施提供貸款保證，金額達1.145億歐元。此舉旨在降低企業投資負擔，確保歐洲在美中主導的全球AI市場中擁有獨立的競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261216214101",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T22:00:02+09:00",
-      "keywords": [
-        "Mistral AI",
-        "法國政府",
-        "AI 基礎設施"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT的Skydive語音控制模式帶來創新的AI電腦未來願景",
-      "summary": "實際體驗ChatGPT的Skydive語音控制模式後，發現其反應快速且運作自然，扮演了稱職的無聲合作夥伴角色。這項功能徹底顛覆了以往對科技語音互動的抗拒與想像。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-16T08:00:00-05:00",
-      "keywords": [
-        "ChatGPT",
-        "Skydive",
-        "語音控制"
-      ],
-      "related": []
-    },
-    {
-      "title": "國際犯罪組織鎖定運輸卡車，盜竊AI與加密貨幣挖礦硬體設備",
-      "summary": "隨著全球AI需求飆升導致相關晶片與硬體價格高漲，國際犯罪組織開始鎖定運送中的貨車下手。外媒報導指出，這類針對AI晶片與加密貨幣硬體的竊盜活動正呈現日益活絡的趨勢。",
-      "url": "https://gigazine.net/news/20261216-cargo-theft-surges-ai-chips-crypto/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T22:00:00+09:00",
-      "keywords": [
-        "AI 晶片",
-        "硬體安全",
-        "犯罪組織"
-      ],
-      "related": []
-    },
-    {
-      "title": "在人工智慧時代將資料安全性轉化為企業競爭優勢",
-      "summary": "企業利用AI來加速分析並訓練更強大的模型以提取新價值，但同時也面臨後量子密碼學規範等安全挑戰。如何在AI時代妥善處理資料安全已成為企業的一大關鍵課題。",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-16T13:00:00+00:00",
-      "keywords": [
-        "人工智慧",
-        "資料安全",
-        "企業應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究顯示通用AI撰寫的CT綜合判讀門診仍存重大錯誤，放射科醫師培育存廢再受檢視",
-      "summary": "一項針對8款AI模型與356筆醫療影像的評估顯示，模型在特定異常如骨折的檢測率表現良好，但在複雜的胸腹部CT綜合判讀中仍有極高比例出現重大錯誤。這凸顯出當前AI在實際臨床綜合判讀能力上與專科醫師相比仍有顯著差距。",
-      "url": "https://news.hada.io/topic?id=39112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T21:33:56+09:00",
-      "keywords": [
-        "RadAIBench",
-        "GPT-6.3 Astra",
-        "醫療AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11042,7 +10996,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -11106,7 +11060,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "kr_aitimes": {
