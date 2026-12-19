@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-19T17:31:26.295990+08:00",
+  "updated_at": "2026-12-19T18:01:18.064677+08:00",
   "entries": [
+    {
+      "title": "Ask HN：個人該如何為開源模型改善做出貢獻？",
+      "summary": "受到 Anthropic 限制預訓練研究的影響，社群開始探討個人開發者該如何參與並改善開源模型。這引發了關於開源人工智慧研究貢獻途徑的討論。",
+      "url": "https://news.hada.io/topic?id=39297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T18:32:01+09:00",
+      "keywords": [
+        "Anthropic",
+        "開源模型",
+        "Hacker News"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 將「Skydive」擴展至 Windows，並支援 Apple Watch 與「Dots」通話",
+      "summary": "OpenAI 繼 Mac 之後，在 Windows 的 ChatGPT 桌面應用程式中推出了能透過語音即時控制電腦的「Skydive」功能。同時，使用者也能透過 Apple Watch 與個人 AI agent「Dots」進行通話，持續擴大語音 AI 的應用裝置範圍。這讓使用者能更直覺地透過語音指令操作電腦與處理日常工作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T18:31:38+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "Windows",
+        "agent"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 發表 GPT-Live-1.2，支援影音同步處理並應用於 dot 通話",
       "summary": "OpenAI 發表全二重語音 AI 模型 GPT-Live-1.2，能同時處理聽覺、發話與即時影像辨識。該功能已陸續向付費訂閱用戶推出，並整合至 iOS、Android 及 dot 語音通話中。",
@@ -1011,6 +1042,22 @@
         "Google Search",
         "Bing",
         "browser extension"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hugging Face 熱門模型：unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "summary": "Hugging Face 近期推出熱門開源圖像文字互換模型 unsloth/Muse-Glimmer-1.5-30B-GGUF。該模型在平台上獲得高度關注與愛好者收藏。這有助於推動多模態開源技術的發展與應用。",
+      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
+      "category": "新模型",
+      "score": 6,
+      "source": "hf_models",
+      "published_at": "2026-12-18T22:10:22+00:00",
+      "keywords": [
+        "Hugging Face",
+        "unsloth",
+        "Muse-Glimmer",
+        "GGUF"
       ],
       "related": []
     },
@@ -11089,85 +11136,6 @@
         "G20"
       ],
       "related": []
-    },
-    {
-      "title": "美南加州警破獲重大貨運竊案，追回逾 2 億美元輝達晶片並逮兩嫌",
-      "summary": "美國南加州警方宣布破獲一件重大貨運竊案，成功追回總值超過 2 億美元遭竊的輝達晶片並逮捕兩名嫌犯。此事件凸顯了高價值 AI 晶片在運輸過程中所面臨的高風險與安全挑戰。",
-      "url": "https://technews.tw/2026/12/16/nvidia-chips-stolen-recovered-southern-california/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T10:00:12+00:00",
-      "keywords": [
-        "Nvidia",
-        "晶片",
-        "竊案"
-      ],
-      "related": []
-    },
-    {
-      "title": "開源自動駕駛系統 openpilot 歷經 10 年觀察 200 萬次駕駛後正式升級 1.0 版",
-      "summary": "由 comma.ai 開發的開源自動駕駛系統 openpilot，自首個 alpha 版本釋出以來歷經 10 年發展，累積觀察並學習 200 萬次駕駛行為後，終於正式公開 1.0 版本。這象徵其開源自動駕駛技術達到新的穩定與成熟里程碑。",
-      "url": "https://gigazine.net/news/20261216-openpilot-1-0/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T19:00:00+09:00",
-      "keywords": [
-        "comma.ai",
-        "openpilot",
-        "Autonomous Driving",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "數發部公布我國智慧政府五年計畫，擴大 AI 應用至申辦引導與主動服務",
-      "summary": "數位發展部將與 16 個部會共同推動 2026 至 2030 年的智慧政府計畫，將 AI 應用從資訊查詢延伸至申辦引導及主動提供個人化服務。不過，所有涉及民眾權益的最終決定仍將嚴格保留人工覆核。",
-      "url": "https://www.ithome.com.tw/news/181400",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T17:55:00+08:00",
-      "keywords": [
-        "數發部",
-        "智慧政府",
-        "AI Application",
-        "Government"
-      ],
-      "related": []
-    },
-    {
-      "title": "Tatum 與韓진資訊通信舉辦合作夥伴 CNAPP 實作教育",
-      "summary": "雲端與 AI 安全企業 Tatum Security 與總經銷商韓진資訊通信共同舉辦實作教育，針對雲端原生應用程式保護平台（CNAPP）展開訓練。合作夥伴技術人員親自實作產品安裝、營運與首次技術支援等流程。",
-      "url": "https://zdnet.co.kr/view/?no=20261216183950",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T18:46:10+09:00",
-      "keywords": [
-        "Tatum",
-        "CNAPP",
-        "雲端安全",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 建議為維持人類主體決策，應接受人工智慧發展速度放緩",
-      "summary": "繼山姆·奧特曼提出人類需決定高性能 AI 極限的言論後，OpenAI 對齊負責人凱·陳發表文章，探討超智慧時代中如何維持人類的理解能力。文中並提議為了讓人類在 AI 時代保有主體決策權，即使人工智慧的技術進步速度放緩也應該被接受。",
-      "url": "https://gigazine.net/news/20261216-openai-preserving-human-understanding/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T18:45:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Superintelligence",
-        "Alignment",
-        "Human Agency"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11208,11 +11176,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -11276,7 +11244,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
@@ -11296,7 +11264,7 @@
       "error": null
     },
     "hf_models": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "bluesky": {
