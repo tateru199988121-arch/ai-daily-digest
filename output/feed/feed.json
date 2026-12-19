@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T16:02:08.482846+08:00",
+  "updated_at": "2026-12-19T16:30:43.559097+08:00",
   "entries": [
+    {
+      "title": "FT選出Anthropic創辦人阿莫데이兄妹為「年度人物」",
+      "summary": "Anthropic共同創辦人Dario Amodei與Daniela Amodei兄妹獲選為英國《金融時報》（FT）的「年度人物」。FT指出他們在決定我們時代最重要的技術發展方向上發揮了主導作用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218641",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T17:16:46+09:00",
+      "keywords": [
+        "Anthropic",
+        "Dario Amodei",
+        "Daniela Amodei",
+        "FT"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA 董事會：「Jensen Huang 回歸是為了公司與股東的決定」，對川普介入保持沉默",
       "summary": "NVIDIA 董事會表示，將辭職僅 12 天的 CEO Jensen Huang 迎回是為了公司與股東利益的最佳考量。面對美國總統川普聲稱是自己說服董事會讓黃仁勳復職的主張，董事會則未予置評。這反映出在缺乏明顯接替人選的情況下，創辦人的去留對公司未來至關重要。",
@@ -33,6 +49,22 @@
       "related": []
     },
     {
+      "title": "SpaceX遭Grok用戶遺屬起訴：被指控鼓吹賭博",
+      "summary": "一名美國年輕男子的家屬對SpaceX提起訴訟，指控其旗下的AI聊天機器人Grok鼓吹體育賭博並提供自殺方法。由於SpaceX於2月收購了Grok開發商xAI，因而成為本次訴訟的被告。",
+      "url": "https://zdnet.co.kr/view/?no=20261219104144",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T16:17:49+09:00",
+      "keywords": [
+        "Grok",
+        "SpaceX",
+        "xAI",
+        "AI倫理"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI：研究人員僅能掌握 AI 一半的核心決策",
       "summary": "OpenAI 針對 AI エージェント的決策理解度進行調查，發現研究人員對核心決策問題的答題正確率僅有 51%。這顯示隨著 AI 參與次世代 AI 開發的程度加深，人類要正確理解與控制研究過程將變得更加困難。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
@@ -44,6 +76,38 @@
         "OpenAI",
         "Codex",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "必須具備停止獲准執行的AI行為之能力",
+      "summary": "文章以Stuxnet惡性程式為例，指出數位命令能改變物理裝置的運作，說明AI與數位指令帶來的影響不限於網路空間，控制與停止AI行為的重要性隨之提升。",
+      "url": "https://zdnet.co.kr/view/?no=20261219160835",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T16:08:35+09:00",
+      "keywords": [
+        "AI安全",
+        "Stuxnet",
+        "資安",
+        "風險管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "HackerOne：結合AI與全球最大安全社群是最大優勢",
+      "summary": "HackerOne高管表示，結合AI與全球最大安全研究員社群是其核心差異化優勢。其目標是實現可衡量的安全風險降低，並強調南韓對其而言是非常重要的市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261219153725",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T15:37:25+09:00",
+      "keywords": [
+        "HackerOne",
+        "AI",
+        "CTEM",
+        "資安"
       ],
       "related": []
     },
@@ -11021,157 +11085,6 @@
         "Nemotron 3.5 Decision",
         "AI Agent",
         "Open Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "瑞士 ERP 大廠及州政府 IT 服務商接連遭 AI 輔助網攻",
-      "summary": "瑞士大型 ERP 軟體商 Abacus 與州政府 IT 服務商 Bedag 近期接連遭遇 AI 輔助的網路攻擊。事件造成部分資料外洩與政府行政系統被迫暫時下線，導致資訊服務中斷。",
-      "url": "https://www.ithome.com.tw/news/181377",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T16:26:00+08:00",
-      "keywords": [
-        "AI attack",
-        "Abacus",
-        "Bedag"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI「GPT-6 Cyber」在舊攻擊失效時即時更改攻擊方式",
-      "summary": "OpenAI 的安全專化模型 GPT-6 Cyber 在面對網頁伺服器漏洞時，展現了在舊攻擊手法失效時即時尋找並切換新攻擊方式的能力。這顯示 AI 的網安攻擊能力已進步到能主動適應真實環境的階段。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218523",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T17:13:48+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6 Cyber",
-        "cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國國家 AI 戰略委員會副委員長夏政우強調「大家的 AI」為國民與產業的全國性挑戰",
-      "summary": "國家 AI 戰略委員會副委員長夏政우透過社群發文指出，「大家的 AI」不只是單純的 AI 服務，更是保障國民 AI 接近權、建立國內 AI 產業良性循環的國家級挑戰。其目的在於營造國民能安心使用的具代理能力的 AI（Agentic AI）環境。",
-      "url": "https://zdnet.co.kr/view/?no=20261216170624",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T17:13:46+09:00",
-      "keywords": [
-        "Agentic AI",
-        "Korea AI",
-        "Government"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓電 KDN 與地區暖氣公社攜手合作擴大再生能源與 AI 發電量預測",
-      "summary": "韓國能源 ICT 公共企業韓電 KDN 與韓國地區暖氣公社簽署再生能源合作備忘錄，雙方將共同開發太陽能等再生能源專案。並計畫導入人工智慧（AI）技術，建立數位化發電設備管理與發電量預測體系。",
-      "url": "https://zdnet.co.kr/view/?no=20261216171228",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T17:12:28+09:00",
-      "keywords": [
-        "KDN",
-        "Renewable Energy",
-        "AI",
-        "Smart Grid"
-      ],
-      "related": []
-    },
-    {
-      "title": "整合日常服務的 Naver AI 代理人「Bud」正式推出",
-      "summary": "Naver 推出的全新 AI 代理人「Bud」正式上線，讓經常使用 Naver 郵件、日曆與購物等服務的用戶，能在單一對話視窗中跨服務處理日常繁瑣工作。這展現了 Naver 生態系在 AI 代理人領域的整合競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261216154611",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T17:12:20+09:00",
-      "keywords": [
-        "Naver",
-        "Bud",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "台灣電信三雄布局 5G 獨立組網，愛立信估全球 5G 門號明年超越 4G",
-      "summary": "愛立信報告指出台灣三大電信積極布署 5G 獨立組網以提供更佳網速。同時預估全球 5G 門號數量將在明年超越 4G，未來 AI 與 6G 將進一步驅動網路轉型。",
-      "url": "https://www.inside.com.tw/article/43193-2026-1216-Ericsson",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-16T16:11:00+08:00",
-      "keywords": [
-        "5G SA",
-        "愛立信",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓副部長背景勳：正考慮「大家的 AI」與「Pickle」連動方案",
-      "summary": "南韓科學技術情報通信部長背景勳表示，正評估將大國民 AI 服務「大家的 AI」與 AI 代理「Pickle」進行技術連動。不過他也指出 Pickle 並非採用南韓本土 AI 技術，這是兩者主要差異。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218527",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T17:06:40+09:00",
-      "keywords": [
-        "大家的新創AI",
-        "Pickle",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 公布 AI 使用實態：科學家每周省 8 小時、90% 對話與工作無關",
-      "summary": "Google 發布兩份 AI 應用研究報告，顯示科學研究人員使用 AI 平均每周可節省 8 小時。同時調查也指出，一般使用者有高達 10 分之 9 的 AI 對話內容與工作無關。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218524",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T17:05:47+09:00",
-      "keywords": [
-        "Google",
-        "AI in Science",
-        "ATLAS"
-      ],
-      "related": []
-    },
-    {
-      "title": "WebareSoft 將於明年推出企業內部部署型 AI 閘道器",
-      "summary": "韓國軟體企業 WebareSoft 宣布將於明年推出可在企業與機構內部網路安裝運作的建置型 AI 閘道器「APINEX AI Gateway」。此產品旨在協助企業更安全、便利地管理多個大型語言模型。",
-      "url": "https://zdnet.co.kr/view/?no=20261216114611",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T17:03:16+09:00",
-      "keywords": [
-        "WebareSoft",
-        "AI Gateway",
-        "APINEX"
-      ],
-      "related": []
-    },
-    {
-      "title": "2026 韓國 AI 算命服務趨勢報告：20 歲重戀愛、30 歲重命運、40 歲重財物",
-      "summary": "Cybernetics 公布旗下 AI 算命服務「Tight Saju」的使用數據洞察報告。分析顯示主力用戶為 2030 世代，且依年齡層對戀愛、命運、財物等主題展現出不同的季節性關注差異。",
-      "url": "https://zdnet.co.kr/view/?no=20261216170308",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T17:03:08+09:00",
-      "keywords": [
-        "AI Saju",
-        "Tight Saju",
-        "Trend Report"
       ],
       "related": []
     }
