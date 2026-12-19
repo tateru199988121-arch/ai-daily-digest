@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:31:08.183571+08:00",
+  "updated_at": "2026-12-19T09:00:50.396297+08:00",
   "entries": [
     {
       "title": "a16z 明星合伙人 Martin Casado 談為何我們不該害怕 AI 資安末日",
@@ -12403,156 +12403,6 @@
         "creative thinking"
       ],
       "related": []
-    },
-    {
-      "title": "KOSA 加速改善 AI 與軟體產業不公平慣例，今年受理 75 件舉報",
-      "summary": "韓國人工智慧與軟體產業協會（KOSA）積極推動 AI 及軟體產業的不公平慣例改善與企業權益保護。KOSA 透過舉辦民官聯合 SW 監控團總召集，全力協助解決現場的不公平行為與下包合約紛爭。",
-      "url": "https://zdnet.co.kr/view/?no=20261216095445",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T09:56:17+09:00",
-      "keywords": [
-        "KOSA",
-        "AI",
-        "軟體產業"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國 AI 大廠加速海外建設，Anthropic 再租澳洲資料中心",
-      "summary": "Claude 開發商 Anthropic 為了擴大澳洲算力布局，與當地資料中心開發商達成租賃協議。這顯示美國 AI 大廠正加速在全球各地建立算力基礎設施。",
-      "url": "https://technews.tw/2026/12/16/us-ai-giants-overseas-expansion-anthropic-australian-data-center/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T00:54:55+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "資料中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發表判斷特化型 AI「Gemini Decision 2」",
-      "summary": "Google 推出支援文字、圖片與影片的判斷特化型 AI 模型 Gemini Decision 2。在維持價格不變的情況下，精確度提升且處理時間縮短約 40%。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/16/2000004066/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T09:53:02+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Decision 2",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 時代的資安策略：從逐一修補漏洞轉向直接消除漏洞類型",
-      "summary": "技術專家 Will Larson 認為，隨著 AI 發展，與其花時間修補個別漏洞，不如透過良好的系統設計直接消滅特定類型的漏洞。雖然攻擊成本降低，但防禦方也能利用相同技術來審視整體程式碼與基礎設施。",
-      "url": "https://news.hada.io/topic?id=39083&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T09:50:02+09:00",
-      "keywords": [
-        "資安",
-        "AI",
-        "Will Larson"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發表音樂生成 AI「Lyria 4」，哼唱即可創作 5 分鐘歌曲",
-      "summary": "Google 推出了最新的音樂生成 AI 模型 Lyria 4，支援從哼唱或樂器演奏中產生音樂，並能進行曲調構成與樂器編排等全方位的編曲支援。使用者可以透過簡單的輸入，反覆修改並製作出完整的音樂作品。",
-      "url": "https://zdnet.co.kr/view/?no=20261216094228",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T09:46:35+09:00",
-      "keywords": [
-        "Google",
-        "Lyria 4",
-        "音樂生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "LGU+ 連續 2 年榮獲 IPTV 與網際網路推薦企業第一名",
-      "summary": "LG Uplus 在 IPTV 與超高速網際網路服務中導入 AI 技術以提升便利性與服務品質，獲得了客戶高度評價。該公司在韓國能率協會諮詢（KMAC）的調查中，連續兩年在兩項服務皆拿下滿意度第一名。",
-      "url": "https://zdnet.co.kr/view/?no=20261216093024",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T09:41:14+09:00",
-      "keywords": [
-        "LG유플러스",
-        "IPTV",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "創作者的時間表與代理的時間表：AI 讓寫程式變快了，為什麼反而更忙？",
-      "summary": "隨著 AI 程式碼代理的普及，工程師常在同一個程式碼庫中同時開啟多個 Pull Request，導致日常工作被頻繁的人工介入切得極為破碎。數據顯示，工程師同時開多個 PR 的比例出現了顯著的激增現象。",
-      "url": "https://news.hada.io/topic?id=39082&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T09:41:01+09:00",
-      "keywords": [
-        "AI agent",
-        "PR",
-        "開發效率"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 傳擬向華府提案，成立人工智慧聯邦專責機構",
-      "summary": "OpenAI 高階主管透露，執行長阿特曼與總裁布羅克曼將前往華府，向美國政府提議成立人工智慧聯邦專責機構。此舉顯示 AI 企業正積極尋求與政府建立更緊密的監管架構。",
-      "url": "https://infosecu.technews.tw/2026/12/16/openai-proposes-federal-ai-agency-washington/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T00:40:36+00:00",
-      "keywords": [
-        "OpenAI",
-        "Sam Altman",
-        "華府"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 決定不推行完全的 RSI：「若無法跟上人類理解則中止」",
-      "summary": "OpenAI 宣布放棄推行無需人類介入的「完全遞歸自我改進（Full RSI）」。此舉旨在確保超智慧時代中，人類對 AI 的理解與驗證能力不被拋在後頭。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218495",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T09:40:16+09:00",
-      "keywords": [
-        "OpenAI",
-        "RSI",
-        "superintelligence"
-      ],
-      "related": []
-    },
-    {
-      "title": "ACE Music V1 Flash：可在筆電上生成長達 10 分鐘歌曲的 AI 模型",
-      "summary": "這是一款針對個人電腦最佳化的音樂生成模型，僅憑文字描述與歌詞就能製作出完整的歌曲。它支援 30 種語言的演唱與演奏曲，並能即時播放生成中的音樂。",
-      "url": "https://news.hada.io/topic?id=39081&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T09:40:02+09:00",
-      "keywords": [
-        "ACE Music V1 Flash",
-        "音樂生成",
-        "AI模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12645,7 +12495,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 28,
       "error": null
     },
     "inside_tw": {
