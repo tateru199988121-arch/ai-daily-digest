@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:01:46.431571+08:00",
+  "updated_at": "2026-12-19T08:31:08.183571+08:00",
   "entries": [
     {
       "title": "a16z 明星合伙人 Martin Casado 談為何我們不該害怕 AI 資安末日",
@@ -46,6 +46,22 @@
         "Nova Lake",
         "NPU",
         "HP"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 經過驗證的 Rattle 解析器中發現三個錯誤",
+      "summary": "Anthropic 的 Rattle 解析器被發現存在三個錯誤。這項發現有助於開發者了解並修復該解析器潛在的安全或邏輯漏洞。",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-18T23:17:24+00:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "parser",
+        "bugs"
       ],
       "related": []
     },
@@ -12537,97 +12553,6 @@
         "AI模型"
       ],
       "related": []
-    },
-    {
-      "title": "Naver 推出日常 AI 代理「Bird」，從搜尋到預約與購買皆能包辦",
-      "summary": "Naver 推出了個人化 AI 代理應用程式「Bird」，旨在處理日常搜尋、商品購買、餐廳預約與行程管理等事務。該服務結合了自身搜尋、購物與地圖等服務優勢，期望在 AI 代理市場中展現差異化。",
-      "url": "https://zdnet.co.kr/view/?no=20261216092911",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T09:30:38+09:00",
-      "keywords": [
-        "Naver",
-        "Bird",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Clipy：透過畫面錄製呈現臭蟲，即可讓 AI 程式碼代理理解的工具",
-      "summary": "Clipy 是一個開源的畫面錄製工具，能將錄影時的語音說明與滑鼠點擊等操作自動轉換成 AI 代理可分析的格式。使用者可將錄製內容傳送至 Claude Code、Codex 或 Cursor 等工具，以協助進行臭蟲分析或 UI 修改。",
-      "url": "https://news.hada.io/topic?id=39079&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T09:30:02+09:00",
-      "keywords": [
-        "Clipy",
-        "AI coding agent",
-        "Claude Code",
-        "Cursor"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 能解題，但決定「該解決什麼」的仍是人",
-      "summary": "隨著人工智慧快速滲透職場，企業領導者面臨決定未來人才需求的關鍵問題。這篇文章探討在 AI 能代勞解題的時代，人類界定問題與決策的核心價值。",
-      "url": "https://technews.tw/2026/12/16/ai-solves-problems-humans-decide-what-to-solve/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T00:30:02+00:00",
-      "keywords": [
-        "人工智慧",
-        "職場",
-        "人才"
-      ],
-      "related": []
-    },
-    {
-      "title": "MakinaRocks 與 LIG System 共同發掘國防 AI 事業",
-      "summary": "MakinaRocks 與 LIG System 簽署業務合作備忘錄（MOU），雙方將在國防與製造領域展開 AI 技術合作。此合作結合了 LIG System 在國防資訊體系的豐富建置經驗與 MakinaRocks 的 AI 技術，共同推進相關事業。",
-      "url": "https://zdnet.co.kr/view/?no=20261216092848",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T09:29:56+09:00",
-      "keywords": [
-        "MakinaRocks",
-        "LIG시스템",
-        "國防AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "羅민，因公部門文件 AI 開發成果榮獲科學技術情報通信部長官獎",
-      "summary": "다큐먼트 AI 企業羅민開發了公部門無需額外建置伺服器即可使用的文件自動化服務，在「數位服務高峰會 2026」中獲選為公部門 SaaS 開發優秀案例，並獲得科學技術情報通信部長官獎。這項殊榮肯定了其技術完成度與在公部門現場的活化表現。",
-      "url": "https://zdnet.co.kr/view/?no=20261216091853",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T09:19:32+09:00",
-      "keywords": [
-        "로민",
-        "SaaS",
-        "AI文件自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "MNT Research 的 AI 政策",
-      "summary": "MNT Research 呼籲開源軟硬體貢獻者不要放入任何由生成式 AI 或 LLM 產生的內容。該組織認為比起盲目追求生產力，更重視與社群理解技術運作原理及人與人之間的信任。",
-      "url": "https://news.hada.io/topic?id=39078&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T09:08:23+09:00",
-      "keywords": [
-        "MNT Research",
-        "開源",
-        "LLM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12672,8 +12597,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 14,
+      "error": null
     },
     "hf_papers": {
       "count": 0,
@@ -12704,7 +12629,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -12720,7 +12645,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
