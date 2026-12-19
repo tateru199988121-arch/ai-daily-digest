@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:30:48.292386+08:00",
+  "updated_at": "2026-12-19T13:00:55.757828+08:00",
   "entries": [
     {
       "title": "AI時代所需的「截圖力」：透過具備橫向滾動功能的「FMV Mouse X」重新審視滑鼠角色",
@@ -11675,96 +11675,6 @@
         "Safety"
       ],
       "related": []
-    },
-    {
-      "title": "歐洲 AI 資料中心需求仍旺，ABB 砸 2 億美元擴產",
-      "summary": "瑞士電氣工程巨頭 ABB 宣布將斥資 2 億美元擴大歐洲生產規模。此舉是為了因應 AI 資料中心快速擴張以及各產業加速電力轉型的強勁需求。",
-      "url": "https://finance.technews.tw/2026/12/16/abb-invests-200-million-to-expand-production/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T05:00:30+00:00",
-      "keywords": [
-        "ABB",
-        "AI 資料中心",
-        "歐洲"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 IPTV 觀看數據大放異彩的 Edge TV 與 Dramax",
-      "summary": "南韓 IPTV 放送協會舉辦了「2026 IPTV 之日」紀念式與會議，展示付費廣播產業的發展成果。活動中基於 IPTV 3 家公司的觀看與 VOD 數據，公布了優秀廣播頻道與獨立藝術電影得獎作品。",
-      "url": "https://zdnet.co.kr/view/?no=20261216122054",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T13:54:22+09:00",
-      "keywords": [
-        "IPTV",
-        "VOD",
-        "Data"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓總統李在明：IPTV 應轉型為基於 AI 的智慧平台",
-      "summary": "南韓總統李在明在「2026 IPTV 之日」紀念活動中強調，IPTV 產業應透過差異化內容競爭力與 AI 平台轉型來實現永續成長。政府也承諾將改善過時法規並擴大技術研發支援。",
-      "url": "https://zdnet.co.kr/view/?no=20261216115806",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T13:46:41+09:00",
-      "keywords": [
-        "IPTV",
-        "AI Platform",
-        "Media"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 公布內部 AI 使用狀況，AI 代理數量為人類的 8 倍以上",
-      "summary": "開發 Claude 的 Anthropic 公司公開了 2026 年內部員工使用 AI 的狀況，指出 Claude 已經承擔了大量業務。其中，社群內運作的 AI 代理數量更是超過人類員工數量的 8 倍以上。",
-      "url": "https://gigazine.net/news/20261216-anthropic-ai-work/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T13:46:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "首爾大學研究團隊開發出 Google 級 AI 天氣預報模型，節省 90% 運算資源",
-      "summary": "韓國首爾大學研究團隊開發出名為「Astra Weather」的 AI 前地球氣候機率預報模型，其性能與 Google DeepMind 的 GenCast 相當，但學習所需的運算資源大減 90%。這項突破性的研發成果源自於韓國官方的極限挑戰 R&D 專案。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218504",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T13:39:18+09:00",
-      "keywords": [
-        "Astra Weather",
-        "GenCast",
-        "weather prediction"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 AI 成為不可或缺的工具之前，AI 曾是如此便宜",
-      "summary": "隨著 AI 服務整合多種功能並根據運算量扣除使用額度，即使月訂閱費不變，處理任務的實際成本也可能改變。例如 OpenAI 的電腦操作代理 Skydive 在耗盡基本額度後，以最高速度使用可能花費高昂費用。",
-      "url": "https://news.hada.io/topic?id=39096&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T13:36:16+09:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "AI Cost"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11789,7 +11699,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "mistral": {
@@ -11857,7 +11767,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
