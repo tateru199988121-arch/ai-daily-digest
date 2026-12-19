@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T21:31:33.799120+08:00",
+  "updated_at": "2026-12-19T22:01:18.594718+08:00",
   "entries": [
+    {
+      "title": "大型科技公司互相導入模型，AI 影片市場進入「競爭與合作」時代",
+      "summary": "隨著 AI 影片模型成熟，市場競爭焦點已從單一模型效能轉向支援整體創作過程的平台。字節跳動、阿里巴巴與騰訊等企業開始導入競爭對手的模型，並透過基於代理的工作流程整合從企劃到後製的完整環節。獨立平台也逐漸成為新模型的主要分發管道，提升了對模型供應商的談判籌碼。",
+      "url": "https://news.hada.io/topic?id=39305&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T22:47:19+09:00",
+      "keywords": [
+        "AI video",
+        "位元組跳動",
+        "阿里巴巴",
+        "騰訊"
+      ],
+      "related": []
+    },
     {
       "title": "名人並非邊境管制資料外洩中最糟糕的部分",
       "summary": "自 WIRED 揭露廣泛的旅行資料外洩後，多國已針對這些漏洞展開調查。然而，受影響的個人仍未接到關於潛在隱私風險的通知。",
@@ -28,6 +44,22 @@
         "Installer",
         "Mira Murati",
         "AI computers"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 評估研究人員對研究代理所做決策的掌握程度",
+      "summary": "OpenAI 分析了 15 萬筆 Codex 代理的作業記錄，發現其設計決策大幅增加，但代理僅在最終答案中揭露不到一半的決策。經詢問 94 名研究人員，高達 43% 表示不知道代理的決定，且答題正確率僅 45%。這項研究突顯了人類在監督高度自主 AI 系統時面臨的透明度與理解挑戰，對未來 AI 協同研究至關重要。",
+      "url": "https://news.hada.io/topic?id=39303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T21:59:46+09:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "AI agent",
+        "研究"
       ],
       "related": []
     },
@@ -10872,53 +10904,6 @@
         "Everpure",
         "雲端",
         "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Adobe 將允許 Photoshop 和 Lightroom 用戶關閉生成式 AI",
-      "summary": "Adobe 的新設定將允許用戶關閉生成式填色等 AI 功能。此舉是為了回應攝影師對 AI 編輯工具的抱怨以及對影像真實性的擔憂。",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "keywords": [
-        "Adobe",
-        "Photoshop",
-        "Lightroom",
-        "Generative AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "可公開與版本管理 AI 成果的自架平台「Open Artifacts」，支援 Cloudflare Workers 且可多人共享",
-      "summary": "「Open Artifacts」是一個開源平台，能讓用戶將 AI 生成的 HTML、Markdown 或 PDF 等成果在自己的 Cloudflare 環境中發布、進行版本控制並與多人共享。它解決了 AI 成果容易埋沒在聊天紀錄中或被封閉在特定服務內的痛點，並支援 MCP 標準規格。",
-      "url": "https://gigazine.net/news/20261216-open-artifacts/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T23:00:00+09:00",
-      "keywords": [
-        "Open Artifacts",
-        "Cloudflare Workers",
-        "MCP",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "機器人已經佔領了網路，數據證實了這一點",
-      "summary": "根據全球網路公司的年度回顧報告，網路上的機器人數量首次超過了人類。這解釋了為什麼網路雖然變得更擁擠，卻同時讓人感到孤獨。",
-      "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-16T14:00:00+00:00",
-      "keywords": [
-        "bots",
-        "internet",
-        "data"
       ],
       "related": []
     }
