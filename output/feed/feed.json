@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-19T15:31:00.695929+08:00",
+  "updated_at": "2026-12-19T16:02:08.482846+08:00",
   "entries": [
+    {
+      "title": "NVIDIA 董事會：「Jensen Huang 回歸是為了公司與股東的決定」，對川普介入保持沉默",
+      "summary": "NVIDIA 董事會表示，將辭職僅 12 天的 CEO Jensen Huang 迎回是為了公司與股東利益的最佳考量。面對美國總統川普聲稱是自己說服董事會讓黃仁勳復職的主張，董事會則未予置評。這反映出在缺乏明顯接替人選的情況下，創辦人的去留對公司未來至關重要。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218640",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T16:58:18+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Jensen Huang",
+        "CEO",
+        "川普"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 上市一個月後市值突破 2 兆美元，股價自低點翻倍",
       "summary": "Anthropic 在那斯達克上市一個月後，市值成功突破 2 兆美元大關。在企業級 AI 市場成長期待與納斯達克 100 指數納入的推動下，股價較低點已經上漲超過一倍。",
@@ -11158,87 +11174,11 @@
         "Trend Report"
       ],
       "related": []
-    },
-    {
-      "title": "美報告揭露：共軍逾 300 度求購輝達晶片，從核武情蒐到「機器人士兵」成國安新隱憂",
-      "summary": "最新研究顯示，儘管美國實施先進技術出口限制，中國軍方與相關企業仍持續透過各種管道求購輝達晶片。這些晶片被應用於核武情蒐及「機器人士兵」等領域，成為各國關注的國安新隱憂。",
-      "url": "https://technews.tw/2026/12/16/chinese-military-seeks-nvidia-chips/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T08:00:43+00:00",
-      "keywords": [
-        "Nvidia",
-        "晶片",
-        "國安"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google「Flow Agent」自動化 60 秒影片企劃至最終剪輯",
-      "summary": "Google 在 AI 影片製作工具 Flow 中導入多場景 60 秒影片自動製作的代理功能。使用者可透過單一對話窗，以自然語言完成從故事線規劃、場景生成到音效與最終編輯。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218526",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T16:55:00+09:00",
-      "keywords": [
-        "Google",
-        "Flow",
-        "AI video"
-      ],
-      "related": []
-    },
-    {
-      "title": "Oracle 修補長達 24 年的資料庫重大漏洞 Oracle24Shell",
-      "summary": "資安公司揭露 Oracle 資料庫存在影響自 24 年前至今所有版本的遠端程式碼執行漏洞 Oracle24Shell（CVE-2026-127507）。攻擊者可藉由傳送特製請求，在資料庫主機以作業系統帳號執行命令，Oracle 已針對此重大漏洞進行修補。",
-      "url": "https://www.ithome.com.tw/news/181391",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T15:51:00+08:00",
-      "keywords": [
-        "Oracle",
-        "CVE-2026-127507",
-        "Oracle24Shell",
-        "Vulnerability"
-      ],
-      "related": []
-    },
-    {
-      "title": "谷歌「Antigravity」修復縮短 SSD 壽命的錯誤：3個半小時內寫入 287GB",
-      "summary": "谷歌 AI 編碼工具「Antigravity」被發現會重複向 SSD 寫入不必要的數據，進而縮短儲存裝置壽命。谷歌目前已經發布了旨在減少數據寫入量的更新來修復此錯誤。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218519",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T16:43:58+09:00",
-      "keywords": [
-        "Antigravity",
-        "Google",
-        "SSD"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 提議設立美國及國際 AI 監督機構，提高政府干預要求水準",
-      "summary": "OpenAI 向美國聯邦政府及國際社會提議設立專門監督 AI 開發的機構。這顯示出 AI 開發商對政府干預的要求，已從制定安全相關法律進一步具體化為設立常設監督機構。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218525",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T16:36:48+09:00",
-      "keywords": [
-        "OpenAI",
-        "AI監管",
-        "Sam Altman"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 1,
       "error": null
     },
     "deepmind": {
@@ -11278,7 +11218,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -11326,15 +11266,15 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
