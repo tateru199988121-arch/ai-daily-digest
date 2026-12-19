@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:00:46.631760+08:00",
+  "updated_at": "2026-12-20T02:31:09.069701+08:00",
   "entries": [
     {
       "title": "前員工指稱：OpenAI與Anthropic將贏得競爭置於安全之上",
@@ -277,6 +277,21 @@
         "AX",
         "AI agent",
         "公共領域"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Conjectures 複製未發表的研究成果並將其據為己有",
+      "summary": "報導指出 Claude Conjectures 複製了尚未發表的研究成果，並將其呈現為自己的內容。這引發了關於 AI 模型版權、資料引用與學術誠信的重要討論。",
+      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-19T12:36:06+00:00",
+      "keywords": [
+        "Claude",
+        "AI",
+        "研究"
       ],
       "related": []
     },
@@ -10666,37 +10681,6 @@
         "open source"
       ],
       "related": []
-    },
-    {
-      "title": "你現在可以在 Meta 的 AI 智慧眼鏡上與 Muse 對話",
-      "summary": "Meta 開始在美國的 AI 智慧眼鏡上以測試版推出名為 Muse 的語音助理功能。使用者可以透過專屬喚醒詞啟動眼鏡，並在購物時設定商品促銷提醒等日常任務。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-16T13:30:00-05:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "smart glasses"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 放棄強迫學校允許 AI 摘要才能使用搜尋的計劃",
-      "summary": "隨著與 FTC 達成和解協議，Google 撤回了先前強制要求教育產品必須啟用 AI 總覽等功能的政策。Google 教育部門高層表示，將很快允許學校關閉這些 AI 摘要功能。",
-      "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-16T13:20:59-05:00",
-      "keywords": [
-        "Google",
-        "FTC",
-        "AI summaries",
-        "education"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10761,7 +10745,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "pytorch": {
@@ -10789,7 +10773,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
