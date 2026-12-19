@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-19T15:01:20.164567+08:00",
+  "updated_at": "2026-12-19T15:31:00.695929+08:00",
   "entries": [
+    {
+      "title": "Anthropic 上市一個月後市值突破 2 兆美元，股價自低點翻倍",
+      "summary": "Anthropic 在那斯達克上市一個月後，市值成功突破 2 兆美元大關。在企業級 AI 市場成長期待與納斯達克 100 指數納入的推動下，股價較低點已經上漲超過一倍。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218639",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T16:29:29+09:00",
+      "keywords": [
+        "Anthropic",
+        "股票",
+        "AI市場"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI：研究人員僅能掌握 AI 一半的核心決策",
+      "summary": "OpenAI 針對 AI エージェント的決策理解度進行調查，發現研究人員對核心決策問題的答題正確率僅有 51%。這顯示隨著 AI 參與次世代 AI 開發的程度加深，人類要正確理解與控制研究過程將變得更加困難。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T16:12:47+09:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "安碁資訊分析 AI 如何改變資安檢測能力",
       "summary": "企業導入 AI 帶來了全新的資安風險與攻擊手法，安碁資訊對此分析了 AI 應用的五大攻擊面。同時也探討了 AI 在滲透測試與紅隊演練中所展現的三大強項，協助企業應對攻防情勢的轉變。",
@@ -11204,187 +11234,6 @@
         "Sam Altman"
       ],
       "related": []
-    },
-    {
-      "title": "Rapidus 靠輝達加速 2 奈米開發，外媒看 SRAM、製程穩定性挑戰未解",
-      "summary": "日本晶圓代工新創 Rapidus 持續推進 2 奈米製程布局，並決定導入輝達技術以加速開發進度。不過，外媒分析指出其在 SRAM 與製程穩定性方面仍面臨尚未解決的重大挑戰。",
-      "url": "https://technews.tw/2026/12/16/rapidus-nvidia-digital-twins/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T07:28:43+00:00",
-      "keywords": [
-        "Rapidus",
-        "Nvidia",
-        "2奈米"
-      ],
-      "related": []
-    },
-    {
-      "title": "Plantynet 參與開發追蹤性剝削與賭博等非法網站的 AI 事業",
-      "summary": "Plantynet 將參與政府的 AI 技術開發事業，以應對性剝削物和賭博等非法網站。此項目的核心在於解決非法網站透過不斷變更網域（Domain Shuttling）來規避法規監管的問題。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218522",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T16:26:23+09:00",
-      "keywords": [
-        "AI",
-        "Plantynet",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "POSCO ICT與 HNSLAB 合作推進造船與製造現場的電子文件、AI 與資安合作",
-      "summary": "포시에스與 HNSLAB 簽署業務協議，共同推動造船與製造現場文件業務的電子化。雙方將結合電子文件與 AI 技術，應用於基於 AI 的知識搜尋與業務支援，並拓展國內外新市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261216162507",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T16:25:07+09:00",
-      "keywords": [
-        "AI",
-        "電子文件",
-        "Smart Factory"
-      ],
-      "related": []
-    },
-    {
-      "title": "美而快跨足記憶體轉虧為盈！副董何添順曝 DRAM 與 NAND Flash 兩樣情",
-      "summary": "美而快召開法人說明會宣布，今年透過子公司跨足記憶體模組市場，成功帶動整體業務轉虧為盈。高層並在會中分析了 DRAM 與 NAND Flash 市場的截然不同景況，展現企業多角化經營的成效。",
-      "url": "https://finance.technews.tw/2026/12/16/v-color-dram/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T07:23:23+00:00",
-      "keywords": [
-        "DRAM",
-        "NAND Flash",
-        "美而快"
-      ],
-      "related": []
-    },
-    {
-      "title": "「新的一年與dots過上充實生活」...OpenAI在聖수洞開設體驗快閃店",
-      "summary": "OpenAI在首爾聖수洞舉辦媒體預覽會，公開了ChatGPT的AI代理「dots」體驗快閃店「dots總部」。該活動旨在讓民眾透過與dots對話來設定目標並重新規劃新年計畫。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218516",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T16:13:50+09:00",
-      "keywords": [
-        "OpenAI",
-        "dots",
-        "ChatGPT"
-      ],
-      "related": []
-    },
-    {
-      "title": "[2026 數據品質認證] SEEDERS「對作物育種標記數據品質獲得認證感到高興」",
-      "summary": "數位育種專門數據企業 SEEDERS 在「2026年數據價值評估及品質認證制度案例分享會」中獲得韓國數據產業振興院院長獎。該公司致力於開發作物基因體與表現體分析解決方案及 AI 育種家「AIBREEDER」。",
-      "url": "https://zdnet.co.kr/view/?no=20261216161206",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T16:12:06+09:00",
-      "keywords": [
-        "SEEDERS",
-        "AIBREEDER",
-        "AI育種"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek也宣布開發「RSI」，中國AI自我改善競爭正式展開",
-      "summary": "DeepSeek在推出最新模型時將「邁向遞迴自我改善（RSI）」列為官方開發目標。這顯示在OpenAI與Anthropic關注RSI的同時，中國的AI自我改善競爭也正式引爆。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218521",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T16:11:24+09:00",
-      "keywords": [
-        "DeepSeek",
-        "RSI",
-        "recursive self-improvement"
-      ],
-      "related": []
-    },
-    {
-      "title": "假職缺真參軍，科技巨頭聯手揭露俄企濫用 AI 設招募陷阱",
-      "summary": "Meta、OpenAI 和 Anthropic 於 15 日首度聯手，揭露一家俄羅斯公司利用 AI 設置假職缺作為參軍招募陷阱。三大科技巨頭共同採取行動打擊此類濫用 AI 的惡意行為，展現業界防範 AI 被用於地緣政治與詐騙的決心。",
-      "url": "https://infosecu.technews.tw/2026/12/16/tech-giants-expose-russian-ai-recruitment-traps/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T07:10:50+00:00",
-      "keywords": [
-        "Meta",
-        "OpenAI",
-        "Anthropic",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "TCL 在 CES 2027 展示「日常中的 AI」，拓展顯示器創新與智慧生態系的進化",
-      "summary": "TCL 宣布將以「日常中的 AI（AI for Real）」為主題參加 CES 2027，並大舉展出世界首發產品。此舉展現了 TCL 在顯示器創新與智慧生態系中，將 AI 應用範圍延伸至數位世界之外的企圖心。",
-      "url": "https://zdnet.co.kr/view/?no=20261216161004",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T16:10:04+09:00",
-      "keywords": [
-        "TCL",
-        "CES 2027",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 AI 回答的文章流入一目了然... D이블，推出面向媒體的「GEO dashboard」",
-      "summary": "D이블正式推出了「GEO dashboard」，讓媒體能夠直接確認透過生成式 AI 回答帶入的網站訪問量。隨著利用生成式 AI 尋找資訊的用戶迅速增加，這項工具滿足了媒體對 AI 流量數據的追蹤需求。",
-      "url": "https://zdnet.co.kr/view/?no=20261216160833",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T16:08:33+09:00",
-      "keywords": [
-        "GEO",
-        "AI",
-        "D이블"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟超越 AI 模型打造「前沿生態系」，將企業know-how轉化為 AI 資產",
-      "summary": "微軟在首爾舉辦「Microsoft Ignite 2026 Korea」，提出打造「前沿生態系」的戰略。該戰略旨在將企業的獨特知識與業務經驗積累為 AI 資產，並支援 AI 代理的任務執行與控制。",
-      "url": "https://zdnet.co.kr/view/?no=20261216160403",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T16:05:09+09:00",
-      "keywords": [
-        "Microsoft",
-        "AI Agent",
-        "Frontier Ecosystem"
-      ],
-      "related": []
-    },
-    {
-      "title": "國家幹線도로망從 7736km 擴大至 8426km... 도로망 연결을 안전하고 촘촘하게",
-      "summary": "韓國國土交通部確定了國家道路網綜合計劃修正計劃，將國家幹線도로망從 7736km 擴大至 8426km。同時，此計畫將全面引入人工智慧（AI）進行道路交通管理，建立數據驅動的道路管理體系。",
-      "url": "https://zdnet.co.kr/view/?no=20261216160253",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T16:02:53+09:00",
-      "keywords": [
-        "AI",
-        "交通",
-        "韓國"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11461,7 +11310,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "mit_tr_ai": {
@@ -11477,7 +11326,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
