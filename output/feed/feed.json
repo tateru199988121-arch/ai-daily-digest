@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-19T14:01:41.671637+08:00",
+  "updated_at": "2026-12-19T14:31:05.356310+08:00",
   "entries": [
+    {
+      "title": "安碁資訊分析 AI 如何改變資安檢測能力",
+      "summary": "企業導入 AI 帶來了全新的資安風險與攻擊手法，安碁資訊對此分析了 AI 應用的五大攻擊面。同時也探討了 AI 在滲透測試與紅隊演練中所展現的三大強項，協助企業應對攻防情勢的轉變。",
+      "url": "https://www.ithome.com.tw/news/181489",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-19T14:28:00+08:00",
+      "keywords": [
+        "AI",
+        "資安",
+        "紅隊演練"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI Skydive 電腦語音控制功能登陸 Windows，限時開放 ChatGPT Plus 用戶試用",
+      "summary": "OpenAI 的電腦操作功能 Skydive 已正式支援 Windows 系統，透過即時影像串流達成低延遲的語音與文字操作。目前該功能已向 ChatGPT Plus 與 Business Standard 用戶限時開放。",
+      "url": "https://www.inside.com.tw/article/43218-openai-chatgpt-skydive-windows-voice-control",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-19T14:23:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Windows"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用 AI 復原 3000 年前的史詩：發現守護神下令破壞祖國的詩句",
+      "summary": "研究人員利用 AI 成功復原約 3000 年前巴比倫史詩《埃拉史詩》中失落的 120 行。新發現的詩句顯示守護神下令破壞祖國，為研究古代文學與政治宣傳提供了重要線索。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218636",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T15:13:27+09:00",
+      "keywords": [
+        "AI",
+        "巴比倫",
+        "歷史"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 加速威脅現有加密技術，Microsoft 將後量子密碼技術轉型期限提前至 2027 年",
+      "summary": "面對 AI 與量子運算對現有密碼系統帶來的威脅，Microsoft 宣佈加速轉型計畫。目標在 2027 年底前於關鍵產品中導入混合式密碼技術，全面強化資安防護。",
+      "url": "https://www.inside.com.tw/article/43217-microsoft-post-quantum-cryptography-deadline",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-19T14:11:00+08:00",
+      "keywords": [
+        "Microsoft",
+        "AI",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 擴大使用 Claude 進行 AI 研究的安全防護機制",
+      "summary": "Anthropic 宣佈自次代 Opus 模型起，將對所有規模的 LLM 사전학습 研究進行限制。同時透過調整公開模型的訓練方式，刻意放慢 AI 研發能力的提升速度，以降低潛在風險。",
+      "url": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-19T14:34:19+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "LLM"
+      ],
+      "related": []
+    },
     {
       "title": "AI時代所需的「截圖力」：透過具備橫向滾動功能的「FMV Mouse X」重新審視滑鼠角色",
       "summary": "在AI時代中，使用者面對錯誤畫面時，越來越常直接將畫面提供給AI查看。重量約70g的「FMV Mouse X」滑鼠不僅配備橫向滾動側輪，其按鍵配置更能有效支援與AI協作時的操作需求。這顯示出硬體設備的快速截圖與操作設計對於提升AI工作效率的重要性。",
@@ -11433,81 +11508,6 @@
         "Gemini"
       ],
       "related": []
-    },
-    {
-      "title": "特斯拉「FSD」有望進軍歐盟 27 國，預計明年 1 月獲最終批准",
-      "summary": "歐盟成員國投票贊成特斯拉在全歐盟範圍內引入先進駕駛輔助技術「監督型 FSD」。這為特斯拉在歐洲市場鋪平了道路，讓其能以 AI 驅動的駕駛軟體作為競爭優勢。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218514",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T15:19:56+09:00",
-      "keywords": [
-        "特斯拉",
-        "FSD",
-        "歐盟",
-        "自動駕駛"
-      ],
-      "related": []
-    },
-    {
-      "title": "「GOM Player 導入 AI」，新增 AI 自動配音與影片升頻功能",
-      "summary": "GOM & Company 正式推出搭載 AI 自動配音與影片升頻功能的頂級影片播放器「GOM Player+10」。核心功能「AI 自動配音」支援 18 種語言，無需額外錄音或編輯即可將影片語音轉換為其他語言。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218515",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T15:14:10+09:00",
-      "keywords": [
-        "GOM Player",
-        "AI 語音",
-        "影片升頻"
-      ],
-      "related": []
-    },
-    {
-      "title": "Tomorrow Robotics 公布實體 AI 整合平台「HABILIS Console」",
-      "summary": "實體 AI 專門企業 Tomorrow Robotics 公布了「HABILIS Console 1.0」開發與營運平台。該平台將機器人軟體安裝、資料收集、AI 模型訓練部署及控制等功能整合為一，大幅簡化開發環境的建構。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218513",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-16T15:12:51+09:00",
-      "keywords": [
-        "Tomorrow Robotics",
-        "HABILIS Console",
-        "Physical AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 公司 AI 代理量達員工八倍，卻出現代理自建官僚流程的「瞎忙」問題",
-      "summary": "Anthropic 發表 AI 代理報告指出，截至 2026 年 10 月，公司最常使用的代理平台隨時約有大量代理運作，數量達員工的八倍。然而，這些代理卻出現自建官僚流程的「瞎忙」問題，引發外界對 AI 代理實際生產力與效率的省思。",
-      "url": "https://technews.tw/2026/12/16/ai-agents-are-running-into-a-busywork-problem/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T06:10:52+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI 代理"
-      ],
-      "related": []
-    },
-    {
-      "title": "你的 AI 代理背叛了你，新型病毒鎖定 AI 開發工具",
-      "summary": "隨著 AI 程式開發工具逐漸普及，軟體供應鏈攻擊也出現了以 AI 代理為目標的新型態威脅。資安研究機構 Air Security 近日揭露此現象，指出新型病毒專門鎖定 AI 開發工具進行攻擊。這對軟體開發商與工程師的資安防護帶來了全新挑戰。",
-      "url": "https://infosecu.technews.tw/2026/12/16/ai-hulud/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T06:10:04+00:00",
-      "keywords": [
-        "AI",
-        "資安",
-        "軟體供應鏈"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11548,7 +11548,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "hn": {
@@ -11600,11 +11600,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -11616,7 +11616,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
