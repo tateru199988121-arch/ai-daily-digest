@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T03:01:31.735968+08:00",
+  "updated_at": "2026-12-20T03:31:26.126954+08:00",
   "entries": [
     {
       "title": "前員工指稱：OpenAI與Anthropic將贏得競爭置於安全之上",
@@ -30,6 +30,22 @@
         "Anthropic",
         "開源授權",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 發布開源工具以減少 coding agent 的 token 使用量",
+      "summary": "Google 推出了一款旨在降低程式碼編寫 agent 的 token 消耗的開源工具。這項工具對於優化 AI 開發流程、降低成本與提升效率至關重要。",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "category": "開發工具",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-19T16:58:16+00:00",
+      "keywords": [
+        "Google",
+        "coding agent",
+        "open-source",
+        "token"
       ],
       "related": []
     },
@@ -10556,68 +10572,6 @@
         "research"
       ],
       "related": []
-    },
-    {
-      "title": "超出 Alpöge–Anon–Claude 放棄的 41 個定理之外的進一步定理",
-      "summary": "這是一篇關於數學定理探索的文章，探討了在特定研究脈絡之外的進一步數學成果。內容涉及數學證明的延伸與推導。",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
-      "category": "研究",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-16T19:15:05+00:00",
-      "keywords": [
-        "Theorems",
-        "Mathematics"
-      ],
-      "related": []
-    },
-    {
-      "title": "專注於代理安全的新創公司 Cyera 募資 10 億美元，估值達 200 軟億",
-      "summary": "提供軟體平台協助企業監控與審核 AI 代理行為的資安新創 Cyera 成功完成 10 億美元融資，目前估值已達 200 億美元。這反映出企業界對 AI 代理安全治理的需求正急劇增長。",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T19:13:34+00:00",
-      "keywords": [
-        "Cyera",
-        "cybersecurity",
-        "AI agents",
-        "funding"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cellebrite 收購網路情報領先企業 Vetrilo",
-      "summary": "提供 AI 數位調查與情資分析的 Cellebrite 宣布收購網路安全與威脅情報企業 Vetrilo。這次收購將使其探討領域擴展至影片等線上最初威脅徵兆，並開拓企業客戶市場。此舉有助於強化其數位風險保護與威脅情報分析能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261217041015",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T04:10:15+09:00",
-      "keywords": [
-        "Cellebrite",
-        "Vetrilo",
-        "AI",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "美等國政府高層將擔任 CES 2027 創新政策專案主要演講者",
-      "summary": "美國消費者技術協會（CTA）宣佈將邀請美國內閣閣員、各國部長及監管官員等高層擔任 CES 2027 的主要演講者。這些官員將齊聚探討包括 AI 在內的快速發展新技術相關政策。此舉有助於推動全球產官學界對前沿科技監管與發展的交流。",
-      "url": "https://zdnet.co.kr/view/?no=20261217041004",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T04:10:04+09:00",
-      "keywords": [
-        "CES 2027",
-        "CTA",
-        "AI",
-        "政策"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10662,7 +10616,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -10682,7 +10636,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "pytorch": {
@@ -10710,7 +10664,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
