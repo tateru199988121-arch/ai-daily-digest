@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-19T09:31:17.723691+08:00",
+  "updated_at": "2026-12-19T09:59:38.469444+08:00",
   "entries": [
+    {
+      "title": "日本發表首個自主AI開發成果 性能超越OpenAI「GPT-OSS」與阿里巴巴「Qwen 3」",
+      "summary": "日本政府與企業推動的「FRONTia」專案發表了首批兩款大型語言模型，參數規模分別為1100億與2260億。根據其綜合評估，這兩款模型在開發5個月後已超越OpenAI的GPT-OSS與阿里巴巴的Qwen 3。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T10:51:57+09:00",
+      "keywords": [
+        "LLM",
+        "OpenAI",
+        "Qwen",
+        "日本"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI轉型為公眾利益公司後首次發布公眾利益影響報告",
+      "summary": "OpenAI轉型為PBC（公眾利益公司）後，首次公開2026年公眾利益影響報告，說明在AI發展、安全性、社會貢獻及環境影響的成果。報告指出其每週活躍用戶已突破12億人，且超過九成用戶免費使用服務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T10:40:23+09:00",
+      "keywords": [
+        "OpenAI",
+        "AGI",
+        "PBC"
+      ],
+      "related": []
+    },
     {
       "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推出視覺模型套件正面挑戰 OpenAI Astra",
       "summary": "舊金山 AI 研究團隊 Memories.ai 於 12 月 8 日推出名為 Memories Re... 的視覺模型套件。此套件主打大幅降低成本並提升速度，正面迎戰 OpenAI Astra。",
@@ -66,6 +97,35 @@
       "related": []
     },
     {
+      "title": "內面地圖繪製 47 Inner Mapping：尋找自我的地圖",
+      "summary": "本文探討了人們在聖誕節與傳統節慶期間對於自我檢視與童年記憶的反思。透過各國不同的節慶傳說與文化，引導讀者進行內心的探索與對話。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218628",
+      "category": "應用",
+      "score": 3,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T10:00:00+09:00",
+      "keywords": [
+        "Inner Mapping",
+        "文化"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI卡通：資深IT人員Bob - 應對銀行駭客攻擊",
+      "summary": "這是由Dr. Alf創作的AI卡通專欄，內容主要描述資深IT人員Bob如何應對銀行駭客攻擊的情境。透過漫畫形式呈現資深技術人員在面臨資安威脅時的處理過程。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218627",
+      "category": "應用",
+      "score": 2,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T10:00:00+09:00",
+      "keywords": [
+        "AI",
+        "資安",
+        "卡通"
+      ],
+      "related": []
+    },
+    {
       "title": "每日執行超過 100 萬個沙盒的 Microsoft AI 代理平台內部結構",
       "summary": "微軟為 AI 代理每日執行超過 100 萬個沙盒，並透過 Agent 365 管理超過 5,000 萬個代理。為了確保安全，微軟將通控裝置設計在代理外部，並利用 Windows 11 的 MXC 與 Azure 限制其檔案與網路存取。",
       "url": "https://news.hada.io/topic?id=39270&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -97,6 +157,21 @@
       "related": []
     },
     {
+      "title": "Aniplance與K網漫及網小說IP合作製作AI動畫",
+      "summary": "韓國Aniplance與15家主要內容企業及動畫製作公司簽署MOU，成立AIA（AI Animation）全球製作委員會。雙方將結合優質的原著IP與自身的AI製作技術及全球發行基礎設施，共同開發AI混合動畫。",
+      "url": "https://zdnet.co.kr/view/?no=20261218202250",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-19T09:34:15+09:00",
+      "keywords": [
+        "AI",
+        "Animation",
+        "IP"
+      ],
+      "related": []
+    },
+    {
       "title": "ICEYE 雷達衛星結合 LUMI 超級電腦，加速洪災野火應變",
       "summary": "芬蘭衛星業者 ICEYE 利用火箭再次發射三顆合成孔徑雷達（SAR）衛星來擴充星系。這項技術結合超級電腦，能有效加速洪災與野火等災害的應變速度。",
       "url": "https://technews.tw/2026/12/19/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-18/",
@@ -109,6 +184,36 @@
         "LUMI",
         "SAR",
         "SpaceX"
+      ],
+      "related": []
+    },
+    {
+      "title": "因應AI資料中心電力需求 韓國能源工大推動無需增設輸電線的100MW級容量擴充技術",
+      "summary": "為因應AI資料中心與半導體產業等大增的用電需求，韓國能源工科大學（KENTECH）團隊獲選主導虛擬輸電線路（VPL）研究計畫。該研究目標是在不額外新建輸電線路的情況下，增加100百瓦（MW）級以上的額外輸電容量。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218584",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T09:10:00+09:00",
+      "keywords": [
+        "AI",
+        "資料中心",
+        "KENTECH"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國第三季度太陽能發電量增加20% 佔再生能源發電比例創歷史新高",
+      "summary": "英國今年第三季度太陽能發電量較去年同期增長20%，推動整體再生能源發電佔比達到56.3%的歷史新高。英國能源安保暨淨零部在能源動態報告中公佈了這項數據，顯示整體發電量與再生能源產出皆有所成長。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218598",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-19T09:05:00+09:00",
+      "keywords": [
+        "太陽能",
+        "再生能源",
+        "英國"
       ],
       "related": []
     },
@@ -12227,218 +12332,6 @@
         "產能"
       ],
       "related": []
-    },
-    {
-      "title": "金融業競相推出「超級App」，面臨AI時代零UI的反思",
-      "summary": "國內金融機構為掌握客戶接觸點，積極推動整合服務的「原앱（One-App）」。然而這與強調不需開啟應用程式的AIエージェント（AI代理）時代趨勢產生結構性矛盾。",
-      "url": "https://zdnet.co.kr/view/?no=20261216085126",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T10:58:02+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "金融",
-        "One-App"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟企業版Copilot周活躍用戶突破8千萬，一年內成長一倍",
-      "summary": "微軟透露其企業版AI助理Copilot的周活躍用戶數在一年內實現倍增，突破8千萬人。同時，官方也改善了用戶留存率與AI回答的品質。",
-      "url": "https://zdnet.co.kr/view/?no=20261216085604",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T10:57:32+09:00",
-      "keywords": [
-        "Microsoft",
-        "Copilot",
-        "AI助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "CoreWeave融資43億美元以採購Meta所需的GPU",
-      "summary": "美國AI雲端企業CoreWeave完成43億美元的貸款協議，用於採購約6萬個NVIDIA GB300 GPU並建構相關基礎設施。此舉旨在滿足Meta的長期供應需求，加速AI基礎設施的擴充。",
-      "url": "https://zdnet.co.kr/view/?no=20261216090337",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T10:57:13+09:00",
-      "keywords": [
-        "CoreWeave",
-        "GPU",
-        "Meta",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "美中雙方探討AI安全治理與潛在規範",
-      "summary": "美國總統川普在G20峰會期間表示，將與中國國家主席習近平探討引入AI安全保護裝置。雙方正評估建立相關AI技術規範，以應對人工智慧發展帶來的潛在風險。",
-      "url": "https://zdnet.co.kr/view/?no=20261216084656",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-16T10:56:14+09:00",
-      "keywords": [
-        "AI",
-        "G20",
-        "川普",
-        "習近平"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI、Anthropic 與 Meta 聯手揭露俄羅斯利用 AI 誘騙外籍人士參戰",
-      "summary": "OpenAI、Anthropic 與 Meta 共同揭發了一起源自俄羅斯的欺騙性軍事招募行動。該組織利用多種 AI 模型與社群平台，以海外高薪工作為誘餌誘騙外籍人士加入俄軍，凸顯大型 AI 業者合力打擊濫用行為的重要趨勢。",
-      "url": "https://www.ithome.com.tw/news/181354",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T09:47:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "Meta",
-        "AI security"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 LLM 實現速度更快無損壓縮",
-      "summary": "這篇報導探討了如何利用大型語言模型（LLM）來達成速度更快的無損資料壓縮技術。這展示了生成式 AI 在傳統電腦科學與資料壓縮領域的新應用可能。",
-      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-      "category": "應用",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-16T01:42:12+00:00",
-      "keywords": [
-        "LLM",
-        "lossless compression"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國國會公開信與請願：促請保護開源與開權重AI",
-      "summary": "各界專家向美國國會發出公開信，強烈呼籲保護開源與開權重AI並反對TRACE法案。該法案要求記錄外國開源AI模型下載者的用戶身分，引發侵害原始碼與匿名表達保護的爭議。這攸關全球開源AI技術的發展與隱私權益。",
-      "url": "https://news.hada.io/topic?id=39092&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T10:41:18+09:00",
-      "keywords": [
-        "開源AI",
-        "TRACE Act",
-        "開權重"
-      ],
-      "related": []
-    },
-    {
-      "title": "G20 峰會落幕，川普：若中國設立 AI 護欄美國也會設",
-      "summary": "G20 峰會落幕後，美國總統川普表示若中國設立 AI 護欄，美國也會跟進設置。會中成員並共同發布了「多羅宣言」來因應相關議題。",
-      "url": "https://technews.tw/2026/12/16/g20-summit-trump-ai-guardrails-china-us/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-16T01:40:33+00:00",
-      "keywords": [
-        "G20",
-        "川普",
-        "AI 護欄"
-      ],
-      "related": []
-    },
-    {
-      "title": "《紐約時報》與 Google 達成 AI 內容合約，將提供文章供 AI 產品使用",
-      "summary": "《紐約時報》與 Google 擴大合作並簽署 AI 內容合約，將授權文章提供給 Google 的 AI 產品與服務使用。據悉此為允許多年期文章授權、即時摘要與模型訓練的合作協議。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004068/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-16T10:39:36+09:00",
-      "keywords": [
-        "The New York Times",
-        "Google",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini Decision 2：能更快速且準確評估多模態輸入與長文本的決策模型",
-      "summary": "Google推出能直接處理文字、影音與PDF等多模態輸入的新決策模型Gemini Decision 2。它能針對單一輸入同時評估數百個問題並返回選擇題概率分數，已於Google AI Studio上線。這大幅強化了AI在複雜情境下的決策分析能力。",
-      "url": "https://news.hada.io/topic?id=39091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T10:38:18+09:00",
-      "keywords": [
-        "Gemini Decision 2",
-        "Google",
-        "多模態"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 發布開放權重決策模型 Nemotron 3.5 Decision",
-      "summary": "Nvidia 推出首款開放權重決策模型 Nemotron 3.5 Decision，主要聚焦於加快 AI 代理在執行任務時的判斷速度。這有助於提升 AI 系統在複雜互動與自動化工作流程中的反應效率。",
-      "url": "https://www.ithome.com.tw/news/181353",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-16T09:38:00+08:00",
-      "keywords": [
-        "Nvidia",
-        "Nemotron",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "《紐約時報》與 Google 簽署 AI 授權合約",
-      "summary": "《紐約時報》宣布擴大與 Google 的商業夥伴關係，將授權內容提供給 Google 的 AI 產品與服務。這項多年期合約涵蓋即時顯示摘要與支援模型學習等應用，反映媒體內容在 AI 時代的授權價值。",
-      "url": "https://gigazine.net/news/20261216-the-new-york-times-google-expand-relationship-ai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T10:38:00+09:00",
-      "keywords": [
-        "The New York Times",
-        "Google",
-        "AI license"
-      ],
-      "related": []
-    },
-    {
-      "title": "維基百科硬體成本短短一年內激增3倍，主因是AI資料中心導致零件價格飆漲",
-      "summary": "營運維基百科的維基媒體基金會透露，由於AI資料中心激增帶動零件價格大漲，加上AI機器人帶來大量存取負擔，其硬體採購成本在一年內暴增了3倍。這顯示AI基礎設施的需求擴張已對非營利組織的營運成本造成實質壓力。",
-      "url": "https://gigazine.net/news/20261216-wikimedia-foundation-server-costs/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-16T10:35:00+09:00",
-      "keywords": [
-        "Wikipedia",
-        "AI data center",
-        "Wikimedia Foundation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Naver推出AI代理服務「Bird」",
-      "summary": "韓國網路巨頭Naver正式推出並公開其自行開發的AI代理服務「Bird」。目前採取大排長龍與邀請碼註冊機制，正逐步開放用戶使用。這擴展了Naver在對話式AI代理市場的佈局。",
-      "url": "https://news.hada.io/topic?id=39090&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-16T10:34:28+09:00",
-      "keywords": [
-        "Naver",
-        "AI 에이전트",
-        "Bird"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12471,7 +12364,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -12531,15 +12424,15 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 8,
+      "count": 5,
       "error": null
     },
     "jp_publickey": {
