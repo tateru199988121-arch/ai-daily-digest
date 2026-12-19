@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T06:01:10.810380+08:00",
+  "updated_at": "2026-12-20T06:31:32.615301+08:00",
   "entries": [
+    {
+      "title": "Anthropic 限制外部 Claude 的 AI 開發能力，引發馬斯克等業界反彈",
+      "summary": "Anthropic 決定限制外部開發者利用最新 Claude 模型來開發更強大的 LLM，但自身研究用模型卻不受此限。此舉引發了伊隆·馬斯克等業界人士的反彈，並引發了關於技術獨佔的爭議。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T07:28:20+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "LLM",
+        "Elon Musk"
+      ],
+      "related": []
+    },
     {
       "title": "引用 Maciej Cegłowski 的 AI 程式碼助理觀點",
       "summary": "文章引用了 Maciej Cegłowski 的觀點，指出實際使用 AI 程式碼助理寫程式或處理資料的人，與僅透過文字互動的人之間存在明顯的分歧。這突顯了親自動手實作 AI 工具對於理解其能力的重要性。",
@@ -105,6 +121,22 @@
         "bio",
         "machine learning",
         "安全機制"
+      ],
+      "related": []
+    },
+    {
+      "title": "Manifold 開源 Chicane 以協助抵禦 AI 驅動的攻擊",
+      "summary": "Manifold 推出了開源工具 Chicane，旨在協助防禦由 AI 驅動的各種攻擊。這項技術對於提升系統安全性與應對現代資安威脅至關重要。",
+      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-19T17:41:33+00:00",
+      "keywords": [
+        "Manifold",
+        "Chicane",
+        "AI security",
+        "open-source"
       ],
       "related": []
     },
@@ -10376,21 +10408,6 @@
         "企業"
       ],
       "related": []
-    },
-    {
-      "title": "Google推出其首款專用前沿網路安全模型 Titanium",
-      "summary": "Google推出了首款專門針對網路安全的前沿模型 Titanium，具備強大的能力。該模型已被用於協助研究人員發現關鍵系統中的零日漏洞。",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-16T22:01:11+00:00",
-      "keywords": [
-        "Google",
-        "Titanium",
-        "cyber model"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10423,7 +10440,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -10435,7 +10452,7 @@
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -10519,7 +10536,7 @@
       "error": null
     },
     "hf_models": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "bluesky": {
