@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:01:25.376436+08:00",
+  "updated_at": "2026-12-20T10:31:02.951363+08:00",
   "entries": [
     {
       "title": "AI 經營自動販賣機竟狂銷 1 噸鑽石，開發商被迫廢除基準測試",
@@ -65,6 +65,52 @@
       "related": []
     },
     {
+      "title": "AI 暴露度高的職位青年就業減少，世代間出現溫差",
+      "summary": "南韓國會立法調查處發布報告指出，在 AI 暴露度高的職位中，青年層的就業機會出現減少，而中高齡層的雇用情況則有所不同。這顯示僅靠整體就業人數的增減，已難以即時掌握 AI 對勞動市場帶來的影響，需更細緻的監控機制。",
+      "url": "https://zdnet.co.kr/view/?no=20261219213608",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T10:27:37+09:00",
+      "keywords": [
+        "AI",
+        "고용",
+        "국회입법조사처"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 證明了關於有理數域上橢圓曲線的 Birch 與 Swinnerton-Dyer 秩猜想",
+      "summary": "OpenAI 成功針對有理數域上的橢圓曲線，提出了關於 Birch 與 Swinnerton-Dyer 秩猜想的證明。這項數學領域的重要進展展示了 AI 在解決高難度學術與數學難題上的潛力。",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "category": "研究",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-20T01:22:26+00:00",
+      "keywords": [
+        "OpenAI",
+        "Birch and Swinnerton-Dyer",
+        "mathematics"
+      ],
+      "related": []
+    },
+    {
+      "title": "從口袋電影院到 360 度無人機：今年備受矚目的影像設備",
+      "summary": "結合影像感測器與 AI 追蹤、降噪技術，讓高品質影像製作不再需要昂貴設備，口袋相機與無人機即可輕鬆完成。其中 DJI「오즈모 포켓 4P」等產品以輕巧體積與強大效能，模糊了專業與消費級設備的界線，改變了影片製作方式。",
+      "url": "https://zdnet.co.kr/view/?no=20261219170440",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T10:00:03+09:00",
+      "keywords": [
+        "DJI",
+        "오즈모 포켓 4P",
+        "AI",
+        "영상기기"
+      ],
+      "related": []
+    },
+    {
       "title": "主機專用《GTA 6》上市兩週內於 PC 執行，AI 同時加速非法複製",
       "summary": "大作遊戲《GTA 6》在主機推出僅兩週後，便被粉絲透過 AI 編碼工具與外流版本成功轉化為 PC 非官方版本。這顯示出 AI 技術不僅加速了開發，也同時助長了軟體的非法複製與修改。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
@@ -110,6 +156,36 @@
       "related": []
     },
     {
+      "title": "雲端也不再無限：AI 熱潮加劇容量短缺危機",
+      "summary": "在 AI 基礎設施需求暴增的情況下，過往隨需擴展的公有雲「無限擴展」神話正面臨挑戰。市場研究機構 Gartner 報告指出，特定地區與服務的雲端容量不足風險正在升高，凸顯 AI 運算資源短缺的嚴峻現實。",
+      "url": "https://zdnet.co.kr/view/?no=20261219114438",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T09:27:00+09:00",
+      "keywords": [
+        "클라우드",
+        "GPU",
+        "가트너"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理支付缺乏單一標準，美國巨頭加速生態系綁定",
+      "summary": "隨著 AI 代理開始替用戶進行商品搜尋與支付，全球科技巨頭與信用卡公司正積極爭奪下一代支付基礎設施的主導權。目前市場尚未出現統一標準，但美國企業已率先在認證、商業交易與結算等三個層面推出初期規範，加速綁定生態系。",
+      "url": "https://zdnet.co.kr/view/?no=20261220090353",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T09:26:03+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "결제",
+        "빅테크"
+      ],
+      "related": []
+    },
+    {
       "title": "光州擴大 AI 自動駕駛實證，無人車變更運行區域須新增 1500 公里驗證",
       "summary": "韓國國土交通部發布自動駕駛 AI 實證與商業化藍圖，預計明年將光州的 AI 自駕實證車輛擴大至 1000 台。新規劃指出，若要變更無人自駕車的運行區域，必須在該地區累積至少 1500 公里的適應性駕駛實績。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
@@ -151,6 +227,22 @@
         "Claude",
         "Anthropic",
         "Dump Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓「全民 AI」服務獲海外好評，英國與荷蘭專家建議引入",
+      "summary": "南韓科學技術情報통신부與三大企業コンソシ엄推出的免費 AI 服務「모두の AI」雖在國內引發性能爭議，但在英國和荷蘭等國受到技術專家的好評，並建議將其納入自國產業與公部門應用。這項發展凸顯了南韓 AI 普及模式在全球受到關注的重要性。",
+      "url": "https://zdnet.co.kr/view/?no=20261220034315",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T08:32:51+09:00",
+      "keywords": [
+        "모두의 AI",
+        "SK텔레콤",
+        "카카오",
+        "KT"
       ],
       "related": []
     },
@@ -9130,191 +9222,6 @@
         "優惠券"
       ],
       "related": []
-    },
-    {
-      "title": "2030 年全球記憶體供應仍不夠，三星示警 AI 推論時代結構性危機",
-      "summary": "2030 年全球記憶體供應仍不夠，三星示警 AI 推論時代結構性危機",
-      "url": "https://finance.technews.tw/2026/12/17/global-memory-supply-will-still-be-insufficient-in-2030/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T02:30:28+00:00",
-      "keywords": [
-        "三星",
-        "記憶體",
-        "AI 推論"
-      ],
-      "related": []
-    },
-    {
-      "title": "「播一首符合我現在心情的歌」：Kakao Entertainment 推出「Melon AI」",
-      "summary": "Kakao Entertainment 旗下音樂串流平台 Melon 宣佈將於明年 1 月 5 日起進行對話式 AI 服務「Melon AI」的封閉式測試。該服務採用了自研的音樂基礎模型，讓用戶能透過日常對話尋找並推薦符合當下心情與情境的音樂。",
-      "url": "https://zdnet.co.kr/view/?no=20261217112709",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T11:30:01+09:00",
-      "keywords": [
-        "Melon AI",
-        "Kakao",
-        "音樂推薦",
-        "對話式 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "從汽車到 AI 與核電：現代汽車集團會長鄭義宣佈署全新成長陣容",
-      "summary": "現代汽車集團會長鄭義宣進行了年度高層人事調整，在強化汽車本業競爭力的同時，也將集團版圖擴展至 AI 資料中心、核能發電與氫能等未來成長領域，藉此提升技術競爭力與新事業執行力。",
-      "url": "https://zdnet.co.kr/view/?no=20261217112901",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T11:29:01+09:00",
-      "keywords": [
-        "現代汽車",
-        "鄭義宣",
-        "AI 資料中心",
-        "人事異動"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 發布影片生成 AI「Muse Video 2」與圖片生成 AI「Muse Image 2」",
-      "summary": "Meta 於 2026 年 12 月 16 日推出了影片生成 AI「Muse Video 2」與圖片生成 AI「Muse Image 2」。這兩款模型除了可以透過 AI 代理人 Muse 的指令來使用外，也能夠透過 API 進行呼叫與執行。",
-      "url": "https://gigazine.net/news/20261217-muse-video-image/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T11:19:00+09:00",
-      "keywords": [
-        "Meta",
-        "Muse Video 2",
-        "Muse Image 2",
-        "生成式 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳 Meta 將自 2027 年 1 月起依員工職能實施 AI token 使用額度控管",
-      "summary": "消息指出，Meta 計劃從 2027 年 1 月起，根據員工的實際工作職能來分配每月的 AI token 使用額度。",
-      "url": "https://www.ithome.com.tw/news/181410",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T10:18:00+08:00",
-      "keywords": [
-        "Meta",
-        "AI token",
-        "資源管控"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推進明年春季上市，銀行對提供額外貸款態度保留",
-      "summary": "OpenAI 正在討論以明年春季進行首次公開募股（IPO）為目標，最快於 2 月底公開上市相關文件。然而，面對其為大規模 AI 基礎設施投資尋求額外資金的計畫，部分銀行則面臨融資難色。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218539",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T11:17:51+09:00",
-      "keywords": [
-        "OpenAI",
-        "IPO",
-        "人工智慧投資"
-      ],
-      "related": []
-    },
-    {
-      "title": "Lablup 推出「Token Factory Suite」，支援 AI 代幣生產與銷售全過程",
-      "summary": "Lablup 推出了旨在協助企業自主生產與供應 AI 代幣的軟體「Lablup Token Factory Suite」。該產品鎖定新雲端服務商、模型開發商與 API 銷售企業，協助其在自有基礎設施中進行 GPU 叢集管理、模型部署、計費與降低成本。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218535",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T11:14:12+09:00",
-      "keywords": [
-        "Lablup",
-        "Token Factory Suite",
-        "GPU 叢集",
-        "AI 代幣"
-      ],
-      "related": []
-    },
-    {
-      "title": "美四州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
-      "summary": "美四州聯手告美中 AI 巨頭，OpenAI、阿里巴巴列被告",
-      "url": "https://technews.tw/2026/12/17/four-us-states-sue-ai-giants-openai-alibaba/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T02:10:29+00:00",
-      "keywords": [
-        "OpenAI",
-        "阿里巴巴",
-        "訴訟"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國家電賣場開賣插座式太陽能，預估每年最高可省 19 萬元電費",
-      "summary": "英國大型家電通路商 Currys 開始在實體門市販售可直接插入家用插座的小型太陽能發電設備。英國政府估計，使用此類設備的家庭每年可節省高達 110 英鎊（約 19 萬韓元）的電費。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218538",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T11:08:45+09:00",
-      "keywords": [
-        "太陽能",
-        "節能",
-        "英國"
-      ],
-      "related": []
-    },
-    {
-      "title": "預估歐盟明年新增太陽光電裝機量將減少 12%，2030 年普及目標增添變數",
-      "summary": "歐洲太陽能光電產業協會發布報告指出，歐盟今年的新增太陽能裝機量雖創下歷史新高，但預計明年將下滑 12%。隨著德、法、西等主要市場萎縮，歐盟 2030 年的太陽能普及目標也變得不明朗。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218536",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T11:07:57+09:00",
-      "keywords": [
-        "歐盟",
-        "太陽能",
-        "再生能源"
-      ],
-      "related": []
-    },
-    {
-      "title": "挪威研究人員證實雪與霜使冬季太陽光電發電量減少約 17%",
-      "summary": "挪威等國際聯合研究團隊針對屋頂型太陽能設備進行的現場研究顯示，面板上的積雪與結霜導致冬季預期發電量損失了 16.8%。即使在沒有下雪的月份，僅靠結霜就讓月發電量減少了 4%。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218534",
-      "category": "研究",
-      "score": 4,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T11:07:32+09:00",
-      "keywords": [
-        "太陽能發電",
-        "氣候影響",
-        "再生能源"
-      ],
-      "related": []
-    },
-    {
-      "title": "公務員親自開發 60 種 AI 程式，全南光州全面啟動行政 AX",
-      "summary": "全南光州整合特別市根據公務員運用自然語言開發程式的「Vibe Coding」成果，制定了「2030 AI行政創新路線圖」。未來計畫開發 20 種 AI 代理人，並與 GIST 等機構合作試行小型語言模型（sLM）行政專用 AI 平台。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218531",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T11:05:48+09:00",
-      "keywords": [
-        "行政 AX",
-        "AI 代理人",
-        "sLM",
-        "Vibe Coding"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9359,7 +9266,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -9407,7 +9314,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
@@ -9439,8 +9346,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-19&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
