@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:30:52.106542+08:00",
+  "updated_at": "2026-12-21T02:52:19.563705+08:00",
   "entries": [
     {
       "title": "2026年被低估的一課：政府對AI實驗室與應用的影響力",
@@ -7321,53 +7321,6 @@
         "surveillance"
       ],
       "related": []
-    },
-    {
-      "title": "Mistral 認為其全新開源權重的 AI 模型具備極高性價比，足以超越中國競爭對手",
-      "summary": "法國 AI 實驗室 Mistral 推出了全新的開源權重模型，雖然其效能可能不及中國的產品，但極低的價格點彌補了這項差距。這款新模型主打高性價比，試圖在市場上急起直追。",
-      "url": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-17T18:42:51+00:00",
-      "keywords": [
-        "Mistral",
-        "Open-Weight",
-        "AI models"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral 5 Flash與Nano發布，Flash支援100萬token上下文",
-      "summary": "Mistral AI在API中新增Mistral 5 Flash與Nano模型，Flash具備100萬token上下文視窗並支援工具使用與圖像輸入。兩款模型分別擁有240億與70億個啟動參數。",
-      "url": "https://news.hada.io/topic?id=39187&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T03:36:33+09:00",
-      "keywords": [
-        "Mistral 5 Flash",
-        "Mistral 5 Nano",
-        "Mistral AI",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "GS Caltex 透過 Amazon SageMaker AI 與 Claude Code 實現 Agent 驅動的 MLOps",
-      "summary": "GS Caltex 與 GS Neotek 將機器學習模型標準化，並利用 Claude Code 與 Amazon Bedrock 建立 AI Agent 來同時運行多個專案。這項改進將新模型的上線時間從一週縮短至平均 4 天，大幅提升開發效率。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-17T18:31:34+00:00",
-      "keywords": [
-        "Amazon SageMaker AI",
-        "Claude Code",
-        "MLOps",
-        "Amazon Bedrock"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7460,7 +7413,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
