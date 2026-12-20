@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T02:01:20.553053+08:00",
+  "updated_at": "2026-12-21T02:30:52.106542+08:00",
   "entries": [
     {
       "title": "2026年被低估的一課：政府對AI實驗室與應用的影響力",
@@ -13,6 +13,22 @@
         "AI Labs",
         "government",
         "regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "已經太遲了：AI 與智慧財產權的終結",
+      "summary": "隨著 AI 讓所有數位生產成本趨近於零，過去 40 年美國經濟依賴的智慧財產權商業模式預計將走向終結。現在任何人都可以用百分之一的成本雇用具備同等實力的軟體工程師，美術、音樂和影音製作等領域的職缺也受到威脅。",
+      "url": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T02:32:38+09:00",
+      "keywords": [
+        "AI",
+        "智慧財產權",
+        "Anthropic",
+        "數位生產"
       ],
       "related": []
     },
@@ -7352,84 +7368,6 @@
         "Amazon Bedrock"
       ],
       "related": []
-    },
-    {
-      "title": "Mistral 推出兩款新模型，旨在對抗中國的開源 AI 主導地位",
-      "summary": "法國 AI 新創公司 Mistral 發布了兩款更小、能力極強且具備開放權重的模型，其效能與效率足以媲美中國競爭對手。此舉展現其企圖在 AI 前沿領域取得領先地位的決心。",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T18:29:37+00:00",
-      "keywords": [
-        "Mistral",
-        "open-weight",
-        "AI models"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 內部人士希望利用更多 AI 來稽核前沿實驗室",
-      "summary": "一個由 OpenAI 和 Anthropic 等企業內部員工組成的團體，希望在公司內部嵌入受信任的 AI Agent，以確保強大的模型能夠遵守規範並正確行事。這反映了業界對於前沿 AI 模型安全治理的重視與新嘗試。",
-      "url": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-17T18:16:09+00:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "AI agents",
-        "audit"
-      ],
-      "related": []
-    },
-    {
-      "title": "維運團隊如何使用 AWS Quick 達成卓越維運",
-      "summary": "維運團隊經常需要處理散布在不同系統中的資料，導致領導階層的簡單問題也需要數天才能解答。AWS Quick 透過自動化跨系統工作流程、提供排程報告以及直接回答問題，協助維運團隊達成卓越維運。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-17T18:12:48+00:00",
-      "keywords": [
-        "AWS Quick",
-        "operations",
-        "workflows"
-      ],
-      "related": []
-    },
-    {
-      "title": "現在你可以使用 Claude 在其他應用程式與網站中進行語音聽寫",
-      "summary": "Claude 桌面版推出全新的 quick write 測試功能，允許使用者透過語音直接在 Windows、Mac 和 Linux 的其他應用程式中由 AI 代為輸入文字。這項功能省去了從 Claude App 複製貼上語音轉文字內容的麻煩，提升了跨應用輸入的效率。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-17T13:12:25-05:00",
-      "keywords": [
-        "Claude",
-        "quick write",
-        "beta",
-        "dictate"
-      ],
-      "related": []
-    },
-    {
-      "title": "Lovable 現在支援透過 Vibe-code 建立原生 iOS 與 Android App",
-      "summary": "AI 應用建構工具 Lovable 將服務範圍擴展至網頁應用之外，協助使用者建立、測試並提交原生行動應用程式至蘋果與 Google 的應用程式商店。這讓開發者能更輕鬆地透過自然語言打造跨平台行動 App。",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T18:09:35+00:00",
-      "keywords": [
-        "Lovable",
-        "vibe-code",
-        "iOS",
-        "Android"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7522,7 +7460,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
