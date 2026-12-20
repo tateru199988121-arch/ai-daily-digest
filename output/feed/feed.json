@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T06:22:49.522466+08:00",
+  "updated_at": "2026-12-21T06:30:58.076472+08:00",
   "entries": [
+    {
+      "title": "減少等待與設定地獄！備受IT部門關注的AI更新總整理",
+      "summary": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "keywords": [
+        "Google Workspace",
+        "OpenAI",
+        "Microsoft 365 Copilot",
+        "IT"
+      ],
+      "related": []
+    },
     {
       "title": "《沙丘》導演表示「電影中沒有使用 AI」",
       "summary": "《沙丘》（Dune）導演公開表示電影中並未使用 AI。他認為如果 AI 取代了人類的創造力，那就會產生真正的問題。",
@@ -7170,7 +7186,7 @@
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
@@ -7218,7 +7234,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
@@ -7226,7 +7242,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
