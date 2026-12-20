@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T13:01:56.854307+08:00",
+  "updated_at": "2026-12-20T13:31:16.830330+08:00",
   "entries": [
     {
       "title": "2027 年 AI 發展速度預計加快 10 倍",
@@ -583,6 +583,22 @@
         "Claude",
         "LLM",
         "Elon Musk"
+      ],
+      "related": []
+    },
+    {
+      "title": "SSHush：具備政策感知能力的 SSH agent",
+      "summary": "這是一個全新的 SSH agent 工具，能讓使用者在連線時執行政策檢查與管理。它的出現有助於提升遠端連線與金鑰管理的安全性，適合需要嚴格存取控制的開發環境。",
+      "url": "https://sshu.sh/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-19T22:27:57+00:00",
+      "keywords": [
+        "SSH",
+        "SSH agent",
+        "security",
+        "policy"
       ],
       "related": []
     },
@@ -8575,37 +8591,6 @@
         "AI Agent"
       ],
       "related": []
-    },
-    {
-      "title": "Legola攜手栗村加快進攻韓國法律AI市場",
-      "summary": "韓國法律事務所栗村已將法律專家專用AI agent平台「Legola」全面導入全社。此次合作有助於加速Legola在韓國法律AI市場的佈局，並提升法律領域的資料審查與文件編寫效率。",
-      "url": "https://zdnet.co.kr/view/?no=20261217142819",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T14:28:19+09:00",
-      "keywords": [
-        "Legola",
-        "AI agent",
-        "法律AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳 Anthropic 融資 170 億美元購買 NVIDIA 晶片，正與高盛、Apollo、黑石洽談安排",
-      "summary": "傳出 Anthropic 正與高盛、Apollo 及黑石等機構洽談約 170 億美元的融資計畫，用於採購 NVIDIA 晶片。這項融資預期將成為 NVIDIA 高達 5,000 億美元融資平台的首筆重大交易。",
-      "url": "https://www.inside.com.tw/article/43196-anthropic-17-billion-nvidia-chip-debt-financing",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-17T13:22:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "NVIDIA",
-        "融資",
-        "晶片"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8650,7 +8635,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -8698,7 +8683,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
