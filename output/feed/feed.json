@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:01:21.066113+08:00",
+  "updated_at": "2026-12-20T19:31:01.665368+08:00",
   "entries": [
     {
       "title": "Anthropic 甚至討論過發薪水給 Claude 並幫其開設銀行帳戶的方案",
@@ -64,6 +64,22 @@
       "related": []
     },
     {
+      "title": "Superb AI 取得「即時動作基礎模型」之成果",
+      "summary": "韓國科學技術情報通信部與情報通信產業振興院舉辦了國家 AI 數據中心升級事業成果報告會。此事業旨在提供高效能 GPU 計算資源以支援 AI 模型的開發與實證。Superb AI 在會中展現了取得即時動作基礎模型的相關成果。",
+      "url": "https://zdnet.co.kr/view/?no=20261220190235",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T19:02:35+09:00",
+      "keywords": [
+        "Superb AI",
+        "AI",
+        "GPU",
+        "파운데이션 모델"
+      ],
+      "related": []
+    },
+    {
       "title": "LLM 與決策模型的使用區分標準",
       "summary": "LLMと意志決定モデルの使い分けの基準",
       "url": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
@@ -123,6 +139,22 @@
         "中國",
         "AI 合作組織",
         "王毅"
+      ],
+      "related": []
+    },
+    {
+      "title": "「國家 AI 數據中心」對企業成長有很大幫助",
+      "summary": "科學技術情報通信部與情報通信產業振興院舉辦了「國家 AI 數據中心升級事業」成果報告會。該事業為國內 AI 企業、大學與研究機構提供高效能 GPU 計算資源，支持 AI 模型開發、學習與商業化。這讓相關單位無需自行購買昂貴伺服器或建置大型數據中心即可獲得基礎設施支援。",
+      "url": "https://zdnet.co.kr/view/?no=20261220181326",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T18:13:26+09:00",
+      "keywords": [
+        "AI",
+        "GPU",
+        "NIPA",
+        "AI데이터센터"
       ],
       "related": []
     },
