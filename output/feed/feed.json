@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-21T05:31:42.917418+08:00",
+  "updated_at": "2026-12-21T06:01:29.514991+08:00",
   "entries": [
+    {
+      "title": "《沙丘》導演表示「電影中沒有使用 AI」",
+      "summary": "《沙丘》（Dune）導演公開表示電影中並未使用 AI。他認為如果 AI 取代了人類的創造力，那就會產生真正的問題。",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "keywords": [
+        "Dune",
+        "AI",
+        "導演",
+        "創造力"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：AI 的未來會是什麼樣子？",
+      "summary": "有開發者在 Hacker News 發文指出 AI 已經能非常出色地處理所有軟體工作，甚至正吞噬無數新創公司。這引發了關於未來現實展望、競爭優勢轉變以及新世界動態的好奇與討論。",
+      "url": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T06:45:51+09:00",
+      "keywords": [
+        "AI",
+        "Hacker News",
+        "軟體開發",
+        "新創"
+      ],
+      "related": []
+    },
     {
       "title": "美國參議院通過新的晶片出口管制",
       "summary": "美國參議院已通過一項新的晶片出口管制法案，眾議院最快可能在週臨近的星期一審議此法案。這項政策變動將對全球半導體產業鏈與AI晶片出口帶來深遠影響。",
@@ -13,6 +45,22 @@
         "US Senate",
         "chip export controls",
         "House"
+      ],
+      "related": []
+    },
+    {
+      "title": "3FS：高效能分散式檔案系統",
+      "summary": "為了 AI 訓練與推論需求，3FS 結合了數千個 SSD 與數百個儲存節點的 RDMA 網路頻寬，建立不受資料位置限制的共享儲存空間。它透過 CRAQ 鏈結複製確保強一致性，並支援從一般檔案介面到使用者空間的高效能 I/O 介面。",
+      "url": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T05:45:11+09:00",
+      "keywords": [
+        "3FS",
+        "SSD",
+        "RDMA",
+        "CRAQ"
       ],
       "related": []
     },
@@ -7093,112 +7141,6 @@
         "語音輸入"
       ],
       "related": []
-    },
-    {
-      "title": "開源工具 Opensky：免費實現類似 OpenAI Skydive 的功能，支援跨平台桌面操作",
-      "summary": "Opensky 是一款可在 macOS、Windows 與 Linux 運行的免費開源 AI 桌面 agent。使用者能透過語音或文字指令操作電腦，甚至結合 Ollama 或 Whisper 實現離線運行。",
-      "url": "https://gigazine.net/news/20261218-opensky/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-18T07:00:00+09:00",
-      "keywords": [
-        "Opensky",
-        "agent",
-        "Ollama",
-        "Whisper"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本能成為「世界資料中心基地」嗎？關鍵在於半導體與電力",
-      "summary": "日本被視為建設 AI 資料中心的好去處，在半導體晶片取得上有優勢，但電力供應仍是挑戰。這項議題探討了日本在爭取全球資料中心市場所面臨的機遇與瓶頸。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/18/news020.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-18T07:00:00+09:00",
-      "keywords": [
-        "資料中心",
-        "半導體",
-        "電力"
-      ],
-      "related": []
-    },
-    {
-      "title": "失業率無法呈現的 AI 時代勞動市場變化",
-      "summary": "儘管 ChatGPT 推出已四年且引發大量失業預期，但美國整體就業數據並未出現明顯的大規模失業潮。歷史經驗顯示重大技術重塑勞動市場需要時間，而 Anthropic 等公司的最新動態也持續引發關注。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218540",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T07:00:00+09:00",
-      "keywords": [
-        "勞動市場",
-        "Anthropic",
-        "生成式AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國國會質詢商務部長 Howard Lutnick，焦點直指晶片走私問題",
-      "summary": "商務部長 Howard Lutnick 面對兩黨參議員質疑先進 Nvidia 晶片疑似走私至中國的問題時，試圖轉移責任但成效有限。長達三小時的聽證會充滿對立氣氛，顯示美國政界對高科技出口管制的執法力度保持高度關注。這場質詢凸顯了美中晶片角力下的監管壓力。",
-      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-17T16:56:23-05:00",
-      "keywords": [
-        "Nvidia",
-        "Howard Lutnick",
-        "Congress",
-        "China"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：Firecrawl",
-      "summary": "Firecrawl 是一個旨在讓 AI agent 更聰明的知識基礎設施專案。它能將 agent 連接到網路及各種資料庫，提升資訊擷取與處理能力。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-17T21:55:43+00:00",
-      "keywords": [
-        "Firecrawl",
-        "agent",
-        "TypeScript"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳 OpenAI 延後智慧音箱計畫，正評估潛在商業用途",
-      "summary": "OpenAI 據傳已取消今年發表該裝置的計畫，目前正在重新評估其潛在的商業應用。這項調整顯示出該公司在硬體產品的推出上採取更為謹慎的態度。轉向商業應用的考量可能會影響未來產品的定位與市場策略。",
-      "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-17T21:45:45+00:00",
-      "keywords": [
-        "OpenAI",
-        "smart speaker",
-        "hardware"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 公司說出了心裡話",
-      "summary": "報導指出 AI 相關企業近期在公開發言或策略上透露了更多內情。這反映出業界在快速發展的同時，對於未來走向與潛在影響的態度轉變。",
-      "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-17T21:33:07+00:00",
-      "keywords": [
-        "AI",
-        "industry"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7231,7 +7173,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -7275,7 +7217,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "mit_tr_ai": {
