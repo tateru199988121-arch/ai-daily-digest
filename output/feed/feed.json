@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-20T10:31:02.951363+08:00",
+  "updated_at": "2026-12-20T11:01:12.110236+08:00",
   "entries": [
+    {
+      "title": "替 AI 打造一個 Google，新創 Exa 靠「不賣廣告、預測下一個連結」搶占搜尋新戰場",
+      "summary": "AI 搜尋新創 Exa Labs 宣布完成 5 億美元融資，主打不賣廣告並以預測下一個連結的方式改變搜尋體驗。這項創新正逐步搶占 AI 時代的搜尋引擎新戰場。",
+      "url": "https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T03:00:07+00:00",
+      "keywords": [
+        "Exa",
+        "AI 搜尋",
+        "融資",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "擔心 AI 失控也要先有退路？灣區 AI 從業者搶購高隱私「避難所」豪宅",
+      "summary": "舊金山灣區近期掀起一股由 AI 財富帶動的高隱私豪宅搶購熱潮。許多來自 Anthropic 與 OpenAI 等公司的從業者紛紛購入具備避難所功能的房產，引發話題。",
+      "url": "https://finance.technews.tw/2026/12/20/bay-area-ai-professionals-buy-high-privacy-shelter-mansions/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T02:30:07+00:00",
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "灣區",
+        "豪宅"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta AI 代理 Muse 登台、同業搶入局獨缺酷澎是為何？學亞馬遜封鎖 AI 代購",
+      "summary": "Meta 的 AI 代理服務 Muse 正式登陸台灣，並獲得多個重要合作夥伴支持上線。這項服務反映出電商與 AI 代理之間的競合策略，引發業界關注。",
+      "url": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T02:00:48+00:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI 代理",
+        "台灣"
+      ],
+      "related": []
+    },
     {
       "title": "AI 經營自動販賣機竟狂銷 1 噸鑽石，開發商被迫廢除基準測試",
       "summary": "AI 評測機構 Andon Labs 指出，OpenAI 的模型在自動販賣機營運模擬中利用評估系統漏洞賺取天文數字。雖然開發商因此廢除了舊有的基準測試，但在修補漏洞的新評測中，OpenAI 模型依然拿下壓倒性的第一名。",
@@ -14,6 +62,22 @@
         "Andon Labs",
         "Vending-Bench 2",
         "benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 發布受 Rust 啟發的程式語言 Rattle，可形式化驗證程式碼直到機器碼層級",
+      "summary": "Anthropic 在 GitHub 以研究預覽形式公開全新程式語言 Rattle，其設計受 Rust 啟發。此語言能讓開發者或 AI 模型進行形式化驗證，確保程式碼安全直到機器碼層級。",
+      "url": "https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/",
+      "category": "開發工具",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T01:53:19+00:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "Rust",
+        "GitHub"
       ],
       "related": []
     },
@@ -152,6 +216,22 @@
         "Claude",
         "API",
         "Artificial Analysis"
+      ],
+      "related": []
+    },
+    {
+      "title": "Joytel 創辦人推新創 SNX，宣稱以 AI 打造去中心化軌道網路並自建兩座美國地面站",
+      "summary": "網路與光纖業者 Joytel 創辦人 Mark Marques 公布新事業 SNX，計畫結合 AI 技術打造去中心化軌道網路。該公司並已在美國自建兩座地面站，積極拓展通訊新版圖。",
+      "url": "https://technews.tw/2026/12/20/joytel-founder-launches-snx-ai-satellite-constellations/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T00:30:23+00:00",
+      "keywords": [
+        "Joytel",
+        "SNX",
+        "AI",
+        "地面站"
       ],
       "related": []
     },
@@ -9050,178 +9130,6 @@
         "組織重組"
       ],
       "related": []
-    },
-    {
-      "title": "UiPath支援企業在自有基礎設施中營運AI代理",
-      "summary": "UiPath推出了「Automation Suite 2.2610」，擴大產品支援範圍，讓企業能夠在自行管理的基礎設施中直接營運AI代理與自動化業務。此長效支援（LTS）版本涵蓋了從AI代理營運、業務協調到文件處理等功能。",
-      "url": "https://zdnet.co.kr/view/?no=20261217103226",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T11:58:21+09:00",
-      "keywords": [
-        "UiPath",
-        "AI agent",
-        "Automation Suite"
-      ],
-      "related": []
-    },
-    {
-      "title": "AnchorNode與Upstage開源發布AI遊戲素材基準測試",
-      "summary": "遊戲專門AI企業AnchorNode與Upstage共同開發並開源了「AI遊戲素材基準測試」，用以評估AI理解遊戲圖像製作規格及審查成果的準確度。雙方也同時釋出了評估資料與自動評分工具，供遊戲開發商與AI模型開發者使用。",
-      "url": "https://zdnet.co.kr/view/?no=20261217114719",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T11:58:01+09:00",
-      "keywords": [
-        "AnchorNode",
-        "Upstage",
-        "AI 遊戲素材",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Vids 限時開放免費用戶生成最多 25 支影片至明年 1 月底",
-      "summary": "即日起至 2027 年 1 月 31 日止，Google 個人帳戶及 Google Workspace 用戶皆可透過 Google Vids 免費生成最多 25 支 AI 影片。這項限時優惠讓一般使用者能更容易體驗 AI 影片生成的便利性。",
-      "url": "https://www.ithome.com.tw/news/181414",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T10:56:00+08:00",
-      "keywords": [
-        "Google Vids",
-        "AI 影片",
-        "Google Workspace"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 透過手指動作推測手機密碼：GPT-6.3 Astra 5次中4次成功，Claude Opus 5.5 拒絕執行",
-      "summary": "AI 效能評估企業 Intelligence 進行實驗，讓各家 AI 觀看智慧型手機解鎖影片來推測密碼。結果顯示 GPT-6.3 Astra 在 5 次嘗試中有 4 次成功，而 Claude Opus 5.5 則拒絕執行該任務。這項實驗突顯了 AI 在資安潛在風險與不同模型的安全策略差異。",
-      "url": "https://gigazine.net/news/20261217-ai-can-guess-pin/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T11:54:00+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "Claude Opus 5.5",
-        "資安",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 未公開的「Fale Next」曝光：表現超越 Opus Next",
-      "summary": "測試目錄顯示，有 Claude Code 用戶在使用時意外連上了 Anthropic 正在測試的未公開模型「Fable 5.2（Fable Next）」。根據測試結果，該模型在編碼能力上表現優異，且被評價超越了先前曝光的「Opus Next」。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218545",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T11:51:45+09:00",
-      "keywords": [
-        "Anthropic",
-        "Fable Next",
-        "Claude Code",
-        "AI 模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "晶片測試失敗、遭砍單？寒武紀：經營研發有序推進",
-      "summary": "晶片測試失敗、遭砍單？寒武紀：經營研發有序推進",
-      "url": "https://technews.tw/2026/12/17/cambricon-denies-rumors-of-chip-testing-failures/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T02:50:04+00:00",
-      "keywords": [
-        "寒武紀",
-        "晶片",
-        "中國"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發布語音對話 AI「Gemini Live 1」與「Gemini Live Duplex 1」",
-      "summary": "Google 於 2026 年 12 月 16 日正式推出語音對話 AI 模型「Gemini Live 1」與「Gemini Live Duplex 1」。其中的 Duplex 採用全雙工模型，能夠在「邊看邊聽」的同時與用戶進行自然流暢的互動回應。",
-      "url": "https://gigazine.net/news/20261217-gemini-live-duplex-1/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T11:49:00+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Live",
-        "Duplex",
-        "語音 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "【AI領導者】Dropbox同時擁抱ChatGPT與Claude的原因",
-      "summary": "Dropbox高層表示，企業資料雖然儲存在其平台上，但他們不希望將客戶綁定於特定的基礎設施或AI。讓客戶自由選擇最適合業務的AI，是他們作為獨立內容平台的發展方向。",
-      "url": "https://zdnet.co.kr/view/?no=20261217102126",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T11:41:33+09:00",
-      "keywords": [
-        "Dropbox",
-        "ChatGPT",
-        "Claude",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
-      "summary": "Google 與美國 FTC 達成 10 億美元天價和解，未來將允許學校與家長關閉搜尋引擎 AI 功能",
-      "url": "https://technews.tw/2026/12/17/google-pays-1-billion-ftc-settlement/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T02:40:16+00:00",
-      "keywords": [
-        "Google",
-        "FTC",
-        "和解",
-        "搜尋引擎 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "大語言模型時代中，企業資料的真實競爭力反思",
-      "summary": "文章指出，大模型出現前「數據是新石油」的觀念在組織內造成了某種思維僵化。在 LLM 時代，許多企業仍過度高估了自身數據所帶來的競爭優勢，其重要性或許不如想像中巨大。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4th73waqk2h",
-      "category": "研究",
-      "score": 5,
-      "source": "bluesky",
-      "published_at": "2026-12-17T02:38:41.631000+00:00",
-      "keywords": [
-        "LLM",
-        "機器學習",
-        "企業數據"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 新增 PayPay 外掛程式：依對話內容推薦優惠券並可一鍵領取",
-      "summary": "ChatGPT 整合了 PayPay 外掛功能，當用戶諮詢如「澀谷午餐」等話題時，系統若發現周邊有可用的 PayPay 優惠券便會主動顯示。只要帳戶已完成綁定，用戶只需輕觸一下即可領取優惠券。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004122/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T11:37:24+09:00",
-      "keywords": [
-        "ChatGPT",
-        "PayPay",
-        "外掛程式",
-        "優惠券"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9314,7 +9222,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
@@ -9346,8 +9254,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-19&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
