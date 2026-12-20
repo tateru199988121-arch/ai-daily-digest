@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-20T15:31:24.937109+08:00",
+  "updated_at": "2026-12-20T16:01:00.365939+08:00",
   "entries": [
+    {
+      "title": "Claude的1450萬行數學證明引發學界反彈、遭呼籲抵制，Anthropic研究員致歉",
+      "summary": "Anthropic的Claude雖接連解決數學難題，但因公開的證明過程讓人類難以理解，引發數學家呼籲抵制。主導研究的Anthropic研究員Levent Alpoge對此發文致歉，並解釋是因安全機制導致在整理證明時遇到困難。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T16:57:37+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "數學證明"
+      ],
+      "related": []
+    },
+    {
+      "title": "講話1分鐘就夠...AI助陣找出失智症風險信號",
+      "summary": "美國研究人員開發出能透過分析1分鐘發話數據來找出認知功能下降徵兆的AI技術。這項技術有望縮短現行失智症篩檢的時間，並讓人在日常生活中也能檢視認知功能的變化。",
+      "url": "https://zdnet.co.kr/view/?no=20261219224921",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T15:10:01+09:00",
+      "keywords": [
+        "AI",
+        "認知功能",
+        "失智症"
+      ],
+      "related": []
+    },
     {
       "title": "為目前的 Gemini 4 模型製作記憶法",
       "summary": "用戶向 Carbon 請求為目前所有的 Gemini 4 模型製作一組記憶法，Carbon 隨即表示理解並確認。這展現了 AI 在日常創意與輔助記憶上的應用互動。",
@@ -8061,82 +8091,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "Ffulfillment 服務 Poomgo 驗證物流 AI 代理人「Baco」",
-      "summary": "物流服務商 품고（Poomgo）正在對其自行開發的客戶向 AI 代理人「Baco」進行非公開測試。該系統結合了內部物流現場的操作智慧，期望將自動化與智慧化技術擴展至品牌的物流營運領域。",
-      "url": "https://zdnet.co.kr/view/?no=20261217165411",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T16:54:11+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "물류 AI",
-        "바코"
-      ],
-      "related": []
-    },
-    {
-      "title": "搭載國產 NPU 的 AI CCTV 達 17,000 台... 守護全國山林、產業園區與道路",
-      "summary": "國產 AI 半導體已應用於 17,600 多台公共 CCTV 中，投入災害與事故監控。這是首次在公共影像監控現場大規模導入國產神經網路處理器（NPU）的案例。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218576",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T16:51:18+09:00",
-      "keywords": [
-        "NPU",
-        "AI CCTV",
-        "MSIT"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 韓國代表定期賢：韓國文化與 AI 結合將引領世界",
-      "summary": "OpenAI 韓國新任代表定期賢在社群媒體上表示，期望韓國廣受喜愛的文化與 AI 結合後能再次引領世界。他同時指出，韓國使用者積極接受並具創造性地應用新技術，是吸引他加入 OpenAI 的重要潛力。",
-      "url": "https://zdnet.co.kr/view/?no=20261217164932",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T16:51:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "定期賢",
-        "AI 생태계"
-      ],
-      "related": []
-    },
-    {
-      "title": "나무AX 獲得韓國 AI 軟體企業競爭力大賽最優秀獎",
-      "summary": "나무AX 因其在營造員工專業發揮與成長的組織文化及人力資源營運上的表現，獲得了第 25 屆韓國 AI 與軟體企業競爭力大賽員工滿意度部門最優秀獎。該獎項旨在發掘引領國內人工智慧與軟體產業的優秀企業並提升產業競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261217164532",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T16:46:08+09:00",
-      "keywords": [
-        "나무AX",
-        "AI SW",
-        "韓國"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 解開數學難題... MIT 進行證明驗證、陶哲軒公開解說論文",
-      "summary": "針對 OpenAI 與 Anthropic 陸續公布解決數學難題的成果，數學家們開始進行正式驗證。麻省理工學院教授利用電腦獨立驗證了 AI 的證明，而菲爾茲獎得主陶哲軒則公開了解釋 AI 提出解法的 35 頁論文。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218577",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T16:35:53+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "MIT",
-        "Terence Tao"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8229,7 +8183,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
