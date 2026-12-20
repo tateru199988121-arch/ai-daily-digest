@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T11:01:12.110236+08:00",
+  "updated_at": "2026-12-20T11:30:58.403518+08:00",
   "entries": [
+    {
+      "title": "OpenAI：「現有回答格式是AI應用的阻礙」，公開UI生成技術",
+      "summary": "OpenAI公開了「智慧型UI（Intelligent UI）」的運作原理，旨在讓AI根據使用者問題直接設計回答畫面。此舉是為了打破傳統文字中心回答方式的限制，充分發揮先進AI模型的潛能。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T12:00:49+09:00",
+      "keywords": [
+        "OpenAI",
+        "Intelligent UI",
+        "GPT-6",
+        "ChatGPT"
+      ],
+      "related": []
+    },
     {
       "title": "替 AI 打造一個 Google，新創 Exa 靠「不賣廣告、預測下一個連結」搶占搜尋新戰場",
       "summary": "AI 搜尋新創 Exa Labs 宣布完成 5 億美元融資，主打不賣廣告並以預測下一個連結的方式改變搜尋體驗。這項創新正逐步搶占 AI 時代的搜尋引擎新戰場。",
@@ -14,6 +30,22 @@
         "AI 搜尋",
         "融資",
         "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google公開AI編碼Token最多減少50%技術，支援Claude Code與Codex",
+      "summary": "Google推出了名為「SpannerCG」的開源技術，旨在提升AI編碼代理的程式碼搜尋效率。這項技術解決了大型軟體專案中代理常耗費大量Token尋找與分析程式碼的問題，並支援Claude Code與Codex等模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T11:36:25+09:00",
+      "keywords": [
+        "SpannerCG",
+        "Claude Code",
+        "Codex",
+        "Google Cloud"
       ],
       "related": []
     },
@@ -9053,83 +9085,6 @@
         "資安防護"
       ],
       "related": []
-    },
-    {
-      "title": "63% Z 世代深陷 FOBO 焦慮，AI 衝擊讓年輕人最怕技能過時",
-      "summary": "63% Z 世代深陷 FOBO 焦慮，AI 衝擊讓年輕人最怕技能過時",
-      "url": "https://technews.tw/2026/12/17/ai-fobo-anxiety/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T03:30:05+00:00",
-      "keywords": [
-        "Z 世代",
-        "FOBO",
-        "職場焦慮",
-        "技能過時"
-      ],
-      "related": []
-    },
-    {
-      "title": "Adobe 推出一鍵停用生成式 AI 功能，率先支援 Photoshop 及 Lightroom",
-      "summary": "Adobe 宣布在 Creative Cloud 旗下創作軟體新增一鍵停用生成式 AI 功能的選項。此功能將率先支援 Photoshop 及 Lightroom，提供使用者更多控制權。",
-      "url": "https://www.ithome.com.tw/news/181415",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T11:17:00+08:00",
-      "keywords": [
-        "Adobe",
-        "Photoshop",
-        "Lightroom",
-        "Generative AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 推出「使用 Claude 登入」功能，支援外部服務帳戶連結",
-      "summary": "Anthropic 官方宣布推出「Sign in with Claude」beta 功能，允許用戶透過 Claude 帳戶登入外部應用程式與網站。使用者能在對話中免去繁雜註冊程序，直接利用 Claude 帳戶或連接現有服務。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218548",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T12:13:02+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Sign in with Claude"
-      ],
-      "related": []
-    },
-    {
-      "title": "現代AutoEver上任未滿一年即換帥，下一個勝負處為AI基礎設施",
-      "summary": "現代汽車集團撤換上任未滿一年的現代AutoEver代表，並網羅曾負責三星SDS生成式AI業務的外部專家接任。此舉旨在強化集團在AI轉型（AX）、AI資料中心（AIDC）及GPU服務（GPUaaS）等未來新事業的執行力。",
-      "url": "https://zdnet.co.kr/view/?no=20261217114156",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T12:08:42+09:00",
-      "keywords": [
-        "現代AutoEver",
-        "AI 基礎設施",
-        "三星SDS"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI改變企業營運方式：IBM預測2027年將重組組織與成本結構",
-      "summary": "IBM預估隨著AI代理從輔助工具升級為直接執行業務的主體，企業組織將轉為水平架構，且AI成本將反映在生產成本中。這將導致現有的經營體系與組織在2027年前面臨重大重組。",
-      "url": "https://zdnet.co.kr/view/?no=20261217115050",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T12:03:19+09:00",
-      "keywords": [
-        "IBM",
-        "AI agent",
-        "組織重組"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9222,7 +9177,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
