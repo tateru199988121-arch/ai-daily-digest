@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-20T09:30:52.678372+08:00",
+  "updated_at": "2026-12-20T09:49:16.578023+08:00",
   "entries": [
+    {
+      "title": "LLM 在醫療診斷與日常應用中的潛在影響",
+      "summary": "許多家庭開始流傳親友的重大醫療問題被 LLM 檢出的故事。接下來常見的正面 AI 故事，很可能是關於 AI agent 幫忙省錢，例如解決客服問題或尋找機會。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
+      "category": "應用",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-20T01:31:14.395000+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "medical issue"
+      ],
+      "related": []
+    },
     {
       "title": "主機專用《GTA 6》上市兩週內於 PC 執行，AI 同時加速非法複製",
       "summary": "大作遊戲《GTA 6》在主機推出僅兩週後，便被粉絲透過 AI 編碼工具與外流版本成功轉化為 PC 非官方版本。這顯示出 AI 技術不僅加速了開發，也同時助長了軟體的非法複製與修改。",
@@ -9377,69 +9392,6 @@
         "信貸緊縮"
       ],
       "related": []
-    },
-    {
-      "title": "生成式 AI 非人人買單，Adobe 開放 Photoshop、Lightroom 關閉",
-      "summary": "生成式 AI 非人人買單，Adobe 開放 Photoshop、Lightroom 關閉",
-      "url": "https://technews.tw/2026/12/17/genai-adobe-photoshop-lightroom/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T01:44:35+00:00",
-      "keywords": [
-        "Adobe",
-        "Photoshop",
-        "生成式 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google推出前沿資安模型Gemini Titanium，迎戰Anthropic與OpenAI",
-      "summary": "Google推出專為資訊安全打造的前沿AI模型Gemini Titanium，具備漏洞探索、滲透測試與漏洞修補等能力。該模型初期僅開放給經過審查的合作夥伴使用。",
-      "url": "https://www.ithome.com.tw/news/181406",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T09:44:00+08:00",
-      "keywords": [
-        "Google",
-        "Gemini Titanium",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片",
-      "summary": "川習會談 AI 護欄與晶片合作，川普：願售中國非頂級晶片",
-      "url": "https://technews.tw/2026/12/17/trump-xi-ai-guardrails-chip-cooperation-sales/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T01:40:23+00:00",
-      "keywords": [
-        "川普",
-        "習近平",
-        "AI 護欄",
-        "晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "四州檢察長對Alphabet、Anthropic、Google等科技巨頭提起訴訟",
-      "summary": "美國跨黨派的州檢察長團體對包括Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX以及中國的Alibaba、DeepSeek、Moonshot AI、Z.ai在內的多家AI企業提起訴訟。他們主張，現有的法律已經足以用來規範最先進的AI技術。",
-      "url": "https://gigazine.net/news/20261217-state-ags-say-not-need-new-laws-frontier-ai/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T10:33:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Google",
-        "Anthropic",
-        "DeepSeek"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9484,7 +9436,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -9572,7 +9524,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 0,
+      "count": 1,
       "error": null
     }
   }
