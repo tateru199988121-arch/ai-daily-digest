@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-20T20:31:00.397702+08:00",
+  "updated_at": "2026-12-20T21:00:49.199345+08:00",
   "entries": [
+    {
+      "title": "阻擋 Anthropic 的流量訪問您的網站",
+      "summary": "有開發者或網站管理員開始探討如何封鎖來自 Anthropic 的網路流量。這反映出網站擁有者對於 AI 爬蟲或自動化工具抓取內容的防範意識正在提升。",
+      "url": "https://github.com/LEXUGE/robotic",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-20T12:37:23+00:00",
+      "keywords": [
+        "Anthropic",
+        "traffic",
+        "websites"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 宣稱解決另一個數學界的千禧年大獎難題",
       "summary": "OpenAI 表示已解決數學界最棘手的開放性難題之一，克服了數十年來困擾頂尖數學家的挑戰。若此成就獲得證實，將為 AI 在科學研究領域的突破再添一筆重要紀錄。",
@@ -7844,21 +7859,6 @@
         "責任歸屬"
       ],
       "related": []
-    },
-    {
-      "title": "韓國實體AI協會歡迎「大家的AI」發布",
-      "summary": "韓國實體AI協會發布聲明，歡迎韓國推出大眾化人工智慧服務「大家的AI」。該服務整合了SKT、Kakao與KT等國內AI模型，方便民眾透過多種管道使用。",
-      "url": "https://zdnet.co.kr/view/?no=20261217213508",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T21:35:08+09:00",
-      "keywords": [
-        "韓國",
-        "實體AI",
-        "大家的AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7895,7 +7895,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -7943,7 +7943,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -7951,7 +7951,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
