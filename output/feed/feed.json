@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-21T06:30:58.076472+08:00",
+  "updated_at": "2026-12-21T07:31:39.694593+08:00",
   "entries": [
+    {
+      "title": "日本的 AI 是否會持續被美中擺布？向 3 位專家請教「主權 AI」的真正含義",
+      "summary": "2026 年 6 月美國政府對 Anthropic 的最先端 AI 模型下達了外國籍人士訪問限制令，凸顯即使是同盟國也無法保證能持續使用美國製 AI，因此「主權 AI」備受關注。文章透過訪問政策、模型開發與企業支援第一線的三位專家，探討日本企業在建構國產模型或在地化數據時常忽略的論點。這反映了地緣政治下各國對 AI 自主權的戰略思考。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004162/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T08:00:00+09:00",
+      "keywords": [
+        "ソブリンAI",
+        "Anthropic",
+        "美國",
+        "日本"
+      ],
+      "related": []
+    },
+    {
+      "title": "如何擺脫「只是加入了 AI 工具」？超越 PoC 階段的企業共通點",
+      "summary": "探討導入 AI 工具卻不見現場改變的企業，與成功產生成果的企業之間有何不同。本文以將 30 分鐘手續業務縮短至 2 分鐘的企業案例為基礎，解說如何藉由重新檢視業務流程以及決定人與 AI 的角色分工來跨越 PoC（實証實驗）。這對於企業推動 AI 轉型與實際落地具有重要的參考價值。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/18/news006.html",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T08:00:00+09:00",
+      "keywords": [
+        "AIツール",
+        "PoC",
+        "業務プロセス",
+        "DX"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 解決問題存在陷阱，50 多年研究顯示「發現問題」的重要性",
+      "summary": "AI 雖然擅長快速解決被賦予的問題，但許多情況下最困難的是判定「究竟該解決什麼」。fast.ai 共同創辦人 Rachel Thomas 指出，50 年以上的問題解決研究成果與現今的 AI 開發方針存在矛盾。這項觀點提醒我們，在過度依賴 AI 進行解答時，不能忽略定義正確問題的核心能力。",
+      "url": "https://gigazine.net/news/20261221-problem-finding/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T08:00:00+09:00",
+      "keywords": [
+        "fast.ai",
+        "問題解決",
+        "AI開発",
+        "レイチェル・トーマス"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 將運用 AI 代理程式「Muse」對話來進行廣告投放，關閉功能後已共用資訊可能仍會持續使用",
+      "summary": "Meta 推出了「Interests Connector」新機能，會將 AI 代理程式「Muse」對話中提取的興趣資訊與 Instagram 和 Facebook 共享，預計最快於 2027 年 3 月 31 日起用於廣告。新用戶預設為啟用狀態，即使後續停用，先前已被取得的資訊仍有可能繼續被利用。這項變更涉及用戶隱私與數據在社群平台的廣告應用，引發關注。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T07:25:27+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AIエージェント",
+        "Interests Connector"
+      ],
+      "related": []
+    },
     {
       "title": "減少等待與設定地獄！備受IT部門關注的AI更新總整理",
       "summary": "「待ち時間と設定地獄」がちょっと減る、情シス注目のAIアップデートまとめ",
@@ -7006,142 +7070,6 @@
         "開放權重模型"
       ],
       "related": []
-    },
-    {
-      "title": "ITDA Semiconductor：AI 程式碼僅是 80 分初稿，透過設計自動化大幅縮短晶片開發時間",
-      "summary": "雖然 AI 能協助編寫程式碼，但在半導體設計現場中，要將生成內容轉化為實際產品仍需面對龐大的驗證與整合挑戰。ITDA Semiconductor 執行長指出，關鍵在於透過設計基礎設施來減少重複作業與累積專業知識，才能真正提升晶片開發效率。",
-      "url": "https://zdnet.co.kr/view/?no=20261217153332",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T08:30:01+09:00",
-      "keywords": [
-        "ITDA Semiconductor",
-        "AI 程式碼",
-        "半導體設計"
-      ],
-      "related": []
-    },
-    {
-      "title": "JEITA 預測 2030 年數位市場達 12.1 兆美元，AI 投資需以 5 年為週期持續關注",
-      "summary": "JEITA 舉辦記者會說明 Physical AI、跨產業數據串聯、AI 投資永續性及規則制定，並首度公佈更新世界生產預測的「數位經濟調查報告」。此報告有助於產業界掌握全球數位與 AI 市場的長期發展趨勢，對未來策略規劃具參考價值。",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-18T08:30:00+09:00",
-      "keywords": [
-        "JEITA",
-        "AI 投資",
-        "數位經濟"
-      ],
-      "related": []
-    },
-    {
-      "title": "瑞士新創 Weight Space Labs 開源首款神經網路基礎模型 Theta，打造 AI 壓縮空間",
-      "summary": "總部位於瑞士的新創 Weight Space Labs 發表了首款神經網路基礎模型 Theta。此模型透過 5 萬組模型權重，成功打造出獨特的 AI 壓縮空間。",
-      "url": "https://technews.tw/2026/12/18/swiss-startup-weight-space-labs-theta-neural-network-foundation-model/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T23:20:58+00:00",
-      "keywords": [
-        "Weight Space Labs",
-        "Theta",
-        "開源模型",
-        "神經網路"
-      ],
-      "related": []
-    },
-    {
-      "title": "威爾斯的 Brecon Beacons 是否能放入亞利桑那州的 Grand Canyon",
-      "summary": "透過 GPT-6.3 Astra 進行 vibe coding 的協助，作者解答了威爾斯的 Brecon Beacons 是否能完整放入亞利桑那州 Grand Canyon 的疑問。相關工具與成果已發布於線上供人參考。",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n4vmblpymc2m",
-      "category": "應用",
-      "score": 4,
-      "source": "bluesky",
-      "published_at": "2026-12-17T23:14:53.500000+00:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "vibe coding",
-        "Grand Canyon"
-      ],
-      "related": []
-    },
-    {
-      "title": "專家指出當前 AI 正在損害人類的「自主性」、「專注力」與「柔軟性」",
-      "summary": "舊金山大學應用數據倫理中心創辦人 Rachel Thomas 指出，雖然 AI 帶來了解決問題的成果，但其發展方向卻損害了人類數十年來關於有效解決問題的研究，甚至讓人們感到不幸。這項觀點突顯了省思當前 AI 發展與人類心理影響的重要性。",
-      "url": "https://gigazine.net/news/20261218-ai-miserable/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-18T08:00:00+09:00",
-      "keywords": [
-        "AI",
-        "自主性",
-        "倫理"
-      ],
-      "related": []
-    },
-    {
-      "title": "三菱電機為什麼要取得 AI 管理國際標準「ISO/IEC 42001」認證",
-      "summary": "三菱電機於 2026 年 10 月針對支撐集團 AI 應用的「AI agent 基盤」取得 AI 管理系統國際標準「ISO/IEC 42001」認證。本文探討了三菱電機為何在製造業中率先致力於取得此認證的目標與其工夫。",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news063.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-18T08:00:00+09:00",
-      "keywords": [
-        "ISO/IEC 42001",
-        "AI agent",
-        "三菱電機"
-      ],
-      "related": []
-    },
-    {
-      "title": "邁向人人皆使用 agent 的時代：回顧今年的「AI 趨勢」",
-      "summary": "AI 話題進入主流媒體四年後，今年 AI 已深入職場、改變日文輸入、協助影片編輯甚至進入眼鏡中。個人專屬的 AI agent 開始在「夢境」中分析使用者的性格，本文藉由作者親自嘗試的工具回顧 2026 年的 AI 發展。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/18/2000004160/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-18T08:00:00+09:00",
-      "keywords": [
-        "AI trend",
-        "agent",
-        "ATOK"
-      ],
-      "related": []
-    },
-    {
-      "title": "微調 NVIDIA Nemotron 3.5 以進行 Agents 中的模型交接",
-      "summary": "本文探討如何微調 NVIDIA Nemotron 3.5 模型，以便在多代理系統（Agents）中實現流暢的模型交接與決策。這有助於提升複雜 AI 工作流程的效率與協同運作能力。",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-17T22:51:03+00:00",
-      "keywords": [
-        "NVIDIA Nemotron 3.5",
-        "Fine-Tuning",
-        "agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "還原愛 Epstein 檔案中的碎紙文件",
-      "summary": "FBI 使用 GPT-6.3 Astra 重新組合從傑佛里·愛 Epstein 個人島嶼收集的 109 頁碎紙掃描件，成功配置了 89.7% 的紙張碎片。先前 FBI 嘗試使用 Matchmaker 軟體進行還原時，成功配置的比例僅有 24.7%。",
-      "url": "https://news.hada.io/topic?id=39192&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T07:35:33+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "FBI",
-        "Matchmaker"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7186,7 +7114,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -7234,7 +7162,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
@@ -7242,7 +7170,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "jp_publickey": {
@@ -7250,7 +7178,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
