@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-20T19:31:01.665368+08:00",
+  "updated_at": "2026-12-20T20:01:29.879275+08:00",
   "entries": [
+    {
+      "title": "OpenAI 宣稱解決另一個數學界的千禧年大獎難題",
+      "summary": "OpenAI 表示已解決數學界最棘手的開放性難題之一，克服了數十年來困擾頂尖數學家的挑戰。若此成就獲得證實，將為 AI 在科學研究領域的突破再添一筆重要紀錄。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-20T06:59:15-05:00",
+      "keywords": [
+        "OpenAI",
+        "數學",
+        "Millennium Prize",
+        "AI 突破"
+      ],
+      "related": []
+    },
+    {
+      "title": "雲端的老鼠與軟體蟑螂：當자기 복제 程式碼在網路上扎根",
+      "summary": "文章探討小型自我複製程式碼在網路上散布並永久扎根的可能性，遠比大型 LLM 整體逃脫更容易。隨著 AI 讓客製化軟體製作與漏洞尋找變得容易，傳統的資安攻防平衡正面臨嚴重動搖。",
+      "url": "https://news.hada.io/topic?id=39351&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T20:15:30+09:00",
+      "keywords": [
+        "LLM",
+        "자기 복제",
+        "軟體安全",
+        "資安防禦"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 甚至討論過發薪水給 Claude 並幫其開設銀行帳戶的方案",
       "summary": "知情人士透露，Anthropic 內部員工曾討論未來若 Claude 具備意識，應給予人類同等的待遇並發放薪資及開設銀行帳戶。這項討論探討了 AI 獲得同等地位的可能性以及開發企業應負擔的道德義務。",
@@ -64,6 +96,37 @@
       "related": []
     },
     {
+      "title": "施崇棠為黃仁勳抱屈：水能載舟，也能覆舟",
+      "summary": "針對 Nvidia 近期深陷 AI 晶片出口管制及商業模式轉型等爭議，華碩董事長施崇棠受訪時罕見公開談及此事，並為 Nvidia 執行長黃仁勳抱屈。這反映出硬體巨頭在當前地緣政治下的經營壓力。",
+      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T10:20:08+00:00",
+      "keywords": [
+        "Nvidia",
+        "黃仁勳",
+        "施崇棠",
+        "AI 晶片"
+      ],
+      "related": []
+    },
+    {
+      "title": "告別如廁尷尬？GPT-6.3 Astra 出奇招挑戰廁所難題",
+      "summary": "OpenAI 旗艦模型 GPT-6.3 Astra 在程式碼編寫、視覺設計及專業工作等領域開創全新境界。近期它更展現了意想不到的新能力，嘗試解決日常生活中的廁所難題。",
+      "url": "https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T10:04:05+00:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "旗艦模型"
+      ],
+      "related": []
+    },
+    {
       "title": "Superb AI 取得「即時動作基礎模型」之成果",
       "summary": "韓國科學技術情報通信部與情報通信產業振興院舉辦了國家 AI 數據中心升級事業成果報告會。此事業旨在提供高效能 GPU 計算資源以支援 AI 模型的開發與實證。Superb AI 在會中展現了取得即時動作基礎模型的相關成果。",
       "url": "https://zdnet.co.kr/view/?no=20261220190235",
@@ -76,6 +139,22 @@
         "AI",
         "GPU",
         "파운데이션 모델"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 趨勢不可逆，施崇棠揭華碩兩大因應策略",
+      "summary": "華碩董事長施崇棠表示，儘管 AI 產業面臨投資回報與地緣政治等多重挑戰，但 AI 發展趨勢不可逆。華碩已提出兩大因應策略來應對當前的市場變局與零組件價格波動。",
+      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T10:01:29+00:00",
+      "keywords": [
+        "AI 趨勢",
+        "華碩",
+        "施崇棠",
+        "產業挑戰"
       ],
       "related": []
     },
@@ -7795,52 +7874,6 @@
         "community"
       ],
       "related": []
-    },
-    {
-      "title": "Mistral 5 Nano 與 Flash",
-      "summary": "Mistral 推出了兩個全新的輕量級模型 Mistral 5 Nano 與 Flash。這些模型旨在提供高效能並挑戰現有的市場競爭者。",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:mistral",
-      "published_at": "2026-12-17T12:00:06+00:00",
-      "keywords": [
-        "Mistral",
-        "Nano",
-        "Flash",
-        "open-weight"
-      ],
-      "related": []
-    },
-    {
-      "title": "開放模型今年迎來高光時刻：你需要知道的重點",
-      "summary": "專家們在文中解釋了為什麼開放模型（open models）的運作方式與傳統開源軟體並不完全相同。這有助於外界更深入理解當前開源AI生態系統的特性與發展。",
-      "url": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-17T12:00:05+00:00",
-      "keywords": [
-        "open models",
-        "open source",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "奈及利亞創作者利用 AI 散布名人假八卦以賺取點閱",
-      "summary": "部分創作者利用低品質的 AI 生成內容在網路上散布關於名人的病毒式謊言，藉此謀取流量與金錢。其中一位創作者坦言感到愧疚，另一位則認為民眾不自己查證是他們自己的問題。這顯示了 AI 生成的假新聞在社群平台上被用於追求點閱率的亂象。",
-      "url": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-17T11:45:00+00:00",
-      "keywords": [
-        "AI",
-        "Fake News",
-        "Social Media"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7877,7 +7910,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -7933,7 +7966,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
