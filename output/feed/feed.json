@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-20T23:30:51.887334+08:00",
+  "updated_at": "2026-12-21T00:00:38.751458+08:00",
   "entries": [
+    {
+      "title": "「State of JavaScript 2026」發表：在 AI 編碼時代，選擇框架的意義變薄弱了嗎？",
+      "summary": "匯集全球 2627 名 IT 技術人員問卷調查結果的「State of JavaScript 2026」正式公開。這項調查反映了當 AI 開始協助編碼時，開發者對於 JavaScript 框架選擇的最新看法與趨勢。",
+      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_publickey",
+      "published_at": "2026-12-20T15:34:00+00:00",
+      "keywords": [
+        "JavaScript",
+        "State of JavaScript",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "Show GN: git-ai-lens - AI 寫的程式碼，兩週後能存活百分之幾？",
       "summary": "這是一個本機 Git 分析 CLI 工具，旨在追蹤並比較 AI 代理人所寫程式碼與人類程式碼在 14 天內的存活率。它能自動偵測 8 種 AI 工具，並分析程式碼是否在短時間內被刪除或重寫。這對於評估不同 AI 程式輔助工具的實際產出品質具有重要參考價值。",
@@ -30,6 +45,20 @@
         "startup",
         "coding agent",
         "web book"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 的未來",
+      "summary": "探討人工智慧未來的發展方向與趨勢。這篇文章關注 AI 技術在各領域可能帶來的深遠影響。",
+      "url": "https://news.ycombinator.com/item?id=50977135",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-20T14:12:38+00:00",
+      "keywords": [
+        "AI",
+        "Future of AI"
       ],
       "related": []
     },
@@ -7680,36 +7709,6 @@
         "模型優化"
       ],
       "related": []
-    },
-    {
-      "title": "利用 Torch-TensorRT-RTX 降低 RTX GPU 上的擴散模型延遲",
-      "summary": "NVIDIA 介紹了如何使用 Torch-TensorRT-RTX 在 RTX GPU 上縮短擴散模型的延遲時間。這對於優化開發工具與提升生成式 AI 執行效能相當重要。",
-      "url": "https://developer.nvidia.com/blog/cut-diffusion-model-latency-on-rtx-gpus-with-torch-tensorrt-rtx/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "keywords": [
-        "Torch-TensorRT-RTX",
-        "RTX GPU",
-        "Diffusion Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 OpenShell 與 NVIDIA NeMo Relay 控制與追蹤持久化模擬代理",
-      "summary": "NVIDIA 介紹了如何利用 OpenShell 與 NeMo Relay 來控制與追蹤持久化模擬代理。這項技術有助於企業更有效地管理與監控 AI Agent 的運作。",
-      "url": "https://developer.nvidia.com/blog/controlling-and-tracing-durable-simulation-agents-with-nvidia-openshell-and-nvidia-nemo-relay/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-17T16:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "NeMo",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7754,7 +7753,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -7802,7 +7801,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
