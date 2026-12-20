@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-21T05:01:36.523898+08:00",
+  "updated_at": "2026-12-21T05:31:42.917418+08:00",
   "entries": [
+    {
+      "title": "美國參議院通過新的晶片出口管制",
+      "summary": "美國參議院已通過一項新的晶片出口管制法案，眾議院最快可能在週臨近的星期一審議此法案。這項政策變動將對全球半導體產業鏈與AI晶片出口帶來深遠影響。",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "keywords": [
+        "US Senate",
+        "chip export controls",
+        "House"
+      ],
+      "related": []
+    },
     {
       "title": "我取得了所有人 Gemini 聊天標題的即時串流",
       "summary": "有開發者發現並取得所有人 Gemini 聊天標題的即時串流資訊。這揭露了與使用者隱私與資料安全相關的重要漏洞或現象。",
@@ -7184,53 +7199,6 @@
         "industry"
       ],
       "related": []
-    },
-    {
-      "title": "聯邦政府為何關心 AI 研究人員的私生活？",
-      "summary": "本週的「Uncanny Valley」節目探討了安全許可審查中意料之外的障礙、G20 峰會上的 AI 焦慮以及 Howard Lutnick 的參議院聽證會。節目同時解答了聽眾關於 AI 與相關政策的提問。這些討論反映出政府對 AI 領域的安全與監管日益關注。",
-      "url": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-17T21:19:42+00:00",
-      "keywords": [
-        "AI 研究人員",
-        "安全許可",
-        "G20",
-        "Uncanny Valley"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 推出 PC 端語音寫作與編輯功能，進軍通用 AI 語音輸入工具",
-      "summary": "Anthropic 在 Claude 桌面應用程式中推出了名為「Quick Write」的測試版語音寫作功能，讓使用者能在電腦的各種軟體和網站中直接透過語音撰寫與編輯文字。此舉使 Claude 跨足通用 AI 語音輸入領域，正式加入與 OpenAI 和 Google 的語音介面競爭。這為日常文書處理與多工操作帶來更便捷的互動方式。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T06:09:19+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Quick Write",
-        "語音輸入"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過對話在 AWS Quick 中建立與精進儀表板",
-      "summary": "AWS Quick 現在允許作者透過對話建構並精進多頁面分析，隨後可將其發布為儀表板。這項新功能讓使用者能從最初的提示詞一路走到完成分析。這大幅提升了資料分析與儀表板製作的效率與互動性。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-and-refine-dashboards-through-conversation-in-aws-quick/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-17T21:02:54+00:00",
-      "keywords": [
-        "AWS Quick",
-        "Dashboard",
-        "對話式 AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7263,7 +7231,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -7275,7 +7243,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
