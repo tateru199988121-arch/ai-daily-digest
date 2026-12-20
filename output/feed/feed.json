@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-20T21:31:17.276370+08:00",
+  "updated_at": "2026-12-20T22:01:28.855981+08:00",
   "entries": [
+    {
+      "title": "[安광섭 AI 綜合] AI 時代的「螃蟹籠」：羞恥的自畫像",
+      "summary": "AI 讓繪畫、編寫程式與研究等任務的入門門檻大幅降低，使許多人能輕易跨出第一步。然而，面對身邊的人突然產生成就時，人們往往會產生複雜的心態與嫉妒。作者認為面對 AI 時代，如何調適這種競爭心態將是關鍵的分水嶺。",
+      "url": "https://zdnet.co.kr/view/?no=20261220221738",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T22:17:38+09:00",
+      "keywords": [
+        "AI",
+        "Crab Bucket Syndrome"
+      ],
+      "related": []
+    },
+    {
+      "title": "CCK Solution：利用國家支援的 GPU 進行技術開發並守住國庫補助金",
+      "summary": "科學技術情報統信部與情報通信產業振興院舉辦了「國家 AI 數據中心升級事業」成果報告會。此事業旨在向國內 AI 企業與大學提供高效能 GPU 資源以支援模型開發與商用化。這項措施大幅降低了研究機構購置大規模數據中心硬體的成本負擔。",
+      "url": "https://zdnet.co.kr/view/?no=20261220215820",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T21:58:20+09:00",
+      "keywords": [
+        "GPU",
+        "AI",
+        "CCK솔루션"
+      ],
+      "related": []
+    },
     {
       "title": "阻擋 Anthropic 的流量訪問您的網站",
       "summary": "有開發者或網站管理員開始探討如何封鎖來自 Anthropic 的網路流量。這反映出網站擁有者對於 AI 爬蟲或自動化工具抓取內容的防範意識正在提升。",
@@ -29,6 +58,21 @@
         "數學",
         "Millennium Prize",
         "AI 突破"
+      ],
+      "related": []
+    },
+    {
+      "title": "高麗大學產學團：能進行以往無法嘗試的研究真是太好了",
+      "summary": "科學技術情報통신部與情報通信產業振興院舉辦了「國家 AI 數據中心升級事業」成果報告會。該事業透過提供高效能 GPU 計算資源，協助韓國國內企業與研究機構進行 AI 模型開發與驗證。這項基礎設施讓各單位無需自行購買昂貴設備即可推進研究。",
+      "url": "https://zdnet.co.kr/view/?no=20261220202127",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T20:21:27+09:00",
+      "keywords": [
+        "GPU",
+        "AI",
+        "NIPA"
       ],
       "related": []
     },
@@ -7754,96 +7798,6 @@
         "Genesys On-Premises"
       ],
       "related": []
-    },
-    {
-      "title": "Orca：專為開發者設計的平行 AI Agent 開發環境",
-      "summary": "Orca 是一款開源的 AI Agent 開發環境，旨在讓開發者透過 git worktree 並行執行 Claude Code 等工具。它支援從 PC、遠端伺服器到手機的跨裝置開發，強調開發者對 AI 工具的掌控力。",
-      "url": "https://gigazine.net/news/20261217-orca/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T23:00:00+09:00",
-      "keywords": [
-        "Orca",
-        "AI Agent",
-        "Git"
-      ],
-      "related": []
-    },
-    {
-      "title": "藝術家在 2026 年對創作工具的啟示",
-      "summary": "本文探討了藝術家在 2026 年透過各種拼貼與創作作品，為 AI 與數位創作工具帶來的反思與教訓。這有助於開發者理解未來創意工具的發展方向與使用者需求。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-17T14:00:00+00:00",
-      "keywords": [
-        "creative tools",
-        "artists",
-        "2026"
-      ],
-      "related": []
-    },
-    {
-      "title": "KISA與現代海上保險支援釜山中小企業投保網路安全險",
-      "summary": "韓國網路振興院（KISA）與現代海上火災保險簽署合作備忘錄，協助釜山地區的中小企業加強網路安全並投保相關保險。此舉旨在緩解中小企業因資安預算與人才不足所面臨的潛在經濟風險。",
-      "url": "https://zdnet.co.kr/view/?no=20261217225820",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T22:58:20+09:00",
-      "keywords": [
-        "KISA",
-        "網路安全",
-        "中小企業"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN：八旬長者利用 AI 打造「智慧遊樂場」",
-      "summary": "The Wisdom Table 是一個 AI 驅動的互動平台，讓使用者能與歷史上的哲學家、科學家及各行各業的普通人進行對話。該平台涵蓋了愛、生命目的與寬恕等八大主題，旨在透過 AI 探索人生重大問題。",
-      "url": "https://news.hada.io/topic?id=39174&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T22:50:25+09:00",
-      "keywords": [
-        "The Wisdom Table",
-        "AI 應用",
-        "哲學"
-      ],
-      "related": []
-    },
-    {
-      "title": "如果 AI 取代了所有工作，人們整天要做什麼？",
-      "summary": "探討當人工智慧接管所有工作職缺後，人類在日常生活與社會結構中的角色轉變。這是一個引人深思的未來社會學與經濟學議題。",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-17T13:40:46+00:00",
-      "keywords": [
-        "AI",
-        "Jobs",
-        "Future of Work"
-      ],
-      "related": []
-    },
-    {
-      "title": "網路好友：xkcd 描繪的線上友誼與信任變遷",
-      "summary": "xkcd 透過長篇漫畫回顧從數據機到生成式 AI 的網路歷史，強調網路的核心價值在於人與人之間的連結。隨著小型社群被大型平台取代及個人化演算法的興起，生成式 AI 的出現正進一步改變網路互動的本質。",
-      "url": "https://news.hada.io/topic?id=39169&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T22:39:56+09:00",
-      "keywords": [
-        "xkcd",
-        "網路文化",
-        "生成式 AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7880,7 +7834,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "ithome_ai": {
@@ -7888,7 +7842,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
