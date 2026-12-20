@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T00:00:38.751458+08:00",
+  "updated_at": "2026-12-21T00:40:52.165022+08:00",
   "entries": [
+    {
+      "title": "a16z 的 Martin Casado 投入 AI 熱潮，正在打造屬於自己的 Westworld",
+      "summary": "創投人 Martin Casado 全面投入 AI 領域，不僅打造受 Westworld 啟發的持久世界，還讓 Grokbot 接管他的家並建構充滿實驗性質的空間。這顯示出業界領袖正將 AI 實驗融入實際生活環境中。",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "keywords": [
+        "Martin Casado",
+        "a16z",
+        "Grokbot",
+        "Westworld"
+      ],
+      "related": []
+    },
     {
       "title": "「State of JavaScript 2026」發表：在 AI 編碼時代，選擇框架的意義變薄弱了嗎？",
       "summary": "匯集全球 2627 名 IT 技術人員問卷調查結果的「State of JavaScript 2026」正式公開。這項調查反映了當 AI 開始協助編碼時，開發者對於 JavaScript 框架選擇的最新看法與趨勢。",
@@ -7648,67 +7664,6 @@
         "帳號停權"
       ],
       "related": []
-    },
-    {
-      "title": "大型模型如何在 GPU 節點間拆分，第一部分：訓練",
-      "summary": "本篇探討大型模型在多節點訓練時的拆分策略，錯誤的拆分方式會導致網路傳輸瓶頸。文章提供了在 Amazon EKS 與 SageMaker HyperPod 上建立感知部署的工作流程。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-17T16:07:20+00:00",
-      "keywords": [
-        "AWS",
-        "GPU",
-        "訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "大型模型如何在 GPU 節點間拆分，第二部分：推理",
-      "summary": "本篇探討如何在多個 GPU 節點上進行大型模型的推理部署。文章介紹了在 Amazon EKS 與 SageMaker HyperPod 上處理模型複製與平行運算的實務流程。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-17T16:07:06+00:00",
-      "keywords": [
-        "AWS",
-        "GPU",
-        "推理"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral 5 Flash 與 Nano",
-      "summary": "Mistral 推出了全新模型 Mistral 5 Flash 與 Nano。這些新模型擴展了其產品線，提供更多樣化的效能與部署選擇。",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "category": "新模型",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-17T16:05:10+00:00",
-      "keywords": [
-        "Mistral 5",
-        "Flash",
-        "Nano",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "從基準到最佳模型：使用 SageMaker AI 優化器自定義與託管模型",
-      "summary": "Amazon 推出 SageMaker AI 優化器，這是一種全新的代理式體驗。它能協助開發者規劃任務、測試模型並自動化從提示詞優化到微調的實驗流程。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-17T16:02:12+00:00",
-      "keywords": [
-        "AWS",
-        "SageMaker",
-        "模型優化"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7741,7 +7696,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -7753,7 +7708,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -7801,7 +7756,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
