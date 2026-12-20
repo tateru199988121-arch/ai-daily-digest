@@ -356,8 +356,17 @@ def load_previous_topics(
     return {"entities": entities, "bigrams": bigrams, "phrases": phrases[:8]}
 
 
-# 幽默試作日期（僅 zh-TW）：試作後由使用者決定是否常駐，未列入的日期不啟用
-HUMOR_TRIAL_DATES = {"2026-12-17"}
+_HUMOR_RULE_ZH = (
+    "整集 2～3 處，分散在對談裡。笑點是概念的載體，每個笑點綁一個當下聊的概念。"
+    "從當則新聞或長期使用 AI 的上班族在工作、通勤時的日常取材，"
+    "用荒謬或貼切的生活場景把抽象概念演給聽眾看。"
+    "一位主持人順口帶出畫面，另一位接一句，兩人可以互相吐槽或自嘲，隨即回到資訊本身，講清楚「這對你有什麼影響」。"
+    "手法示例（不要原句照抄）：把可隨時喊停的 AI 代理人比作「動作超快的實習生」，"
+    "你拍拍他的肩膀，他就停下來等你改指令。把權限邊界演成你交代他整理辦公桌，卻有一格「不能開的抽屜」。"
+    "不另開笑話段落，不套用現成段子，不冷笑話連發，不諧音梗過量。"
+    "裁員、資安事故、傷亡等嚴肅新聞不開玩笑，整集都嚴肅時可以少放，必要時省略。"
+    "不拿特定個人或族群開玩笑，不得編造或扭曲新聞事實，絕不為了好笑犧牲正確性。"
+)
 
 OPENING_STYLES = (
     "headline_hook",
@@ -759,14 +768,6 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
             + f"開場禁用罐頭詞：{_BANNED_OPENING_PHRASES_ZH}；不要用「今天消息很多」這類空泛開場。"
             "自我介紹一句帶過即可（仍須自然帶過「本節目由 AI 語音為您播報」）。"
         )
-        # 幽默試作（2026-12-17 一天，僅中文）：笑點綁概念、用生活場景把抽象概念演給聽眾看
-        if issue_date in HUMOR_TRIAL_DATES:
-            seo_rule += (
-                "\n\n幽默規定（試作）：整集安排 2～3 處輕鬆笑點，笑點必須綁當下聊的新聞概念，"
-                "用荒謬或貼切的生活場景把抽象概念演給聽眾看，落點回到資訊本身（例如把 AI 代理人講成「動作超快的實習生，隨時可以拍肩喊停」、"
-                "把權限邊界講成「不能開的抽屜」）。主持人可互相吐槽或自嘲。不要冷笑話連發、不要諧音梗過量、"
-                "不要為了好笑犧牲資訊正確性；涉及資安事故、裁員、災害等嚴肅新聞時不開玩笑。"
-            )
         if prev_openings:
             joined = "；".join(f"「{o}」" for o in prev_openings[:3])
             seo_rule += f"前幾天的開場是：{joined}。今天的開場不得重複這些用詞、句式或結構，換一個完全不同的切入點。"
@@ -787,7 +788,11 @@ def _prompt_payload(issue: dict[str, Any], lang: str = "zh-TW") -> str:
         template = (
             Path(__file__).resolve().parent.parent / "prompts" / "podcast.md"
         ).read_text(encoding="utf-8")
-        intro = template + "\n\n補充規定：開場第一句請自然帶過「本節目由 AI 語音為您播報」。" + seo_rule
+        intro = (
+            template.replace("{humor_rule}", _HUMOR_RULE_ZH)
+            + "\n\n補充規定：開場第一句請自然帶過「本節目由 AI 語音為您播報」。"
+            + seo_rule
+        )
     else:
         intro = cfg["script_instruction"] + seo_rule
     return intro + "\n\nInput JSON:\n" + json.dumps(slim, ensure_ascii=False, indent=2)
@@ -1011,7 +1016,8 @@ def _build_expand_prompt(
             "1. 在現有新聞討論上加深內容：補充背景脈絡、對一般人與工程師各自的影響、兩位主持人的不同看法或小爭論、以及台灣讀者的實際例子。\n"
             "2. 絕不要重複講過的重點、不要灌水或塞客套空話。\n"
             "3. 絕不要新增原腳本與輸入資料沒有的事實、數據、金額或人物。\n"
-            "4. 請直接輸出擴寫後的完整雙人對話腳本全文，不要加任何說明或前言。"
+            f"4. {_HUMOR_RULE_ZH}原稿已有的笑點也算在內，不要用笑點湊字數。\n"
+            "5. 請直接輸出擴寫後的完整雙人對話腳本全文，不要加任何說明或前言。"
         )
 
     return (
