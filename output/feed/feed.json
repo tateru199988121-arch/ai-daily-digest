@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:01:36.199058+08:00",
+  "updated_at": "2026-12-20T17:31:59.448008+08:00",
   "entries": [
     {
       "title": "免費開源視覺化 UI 設計工具 Onlook 支援 AI 代理人，可在畫布上即時顯示實際應用程式",
@@ -61,6 +61,22 @@
         "Claude",
         "Anthropic",
         "數學證明"
+      ],
+      "related": []
+    },
+    {
+      "title": "Arto AI實現語音對話進行飛機維修，模型訓練縮短5個月",
+      "summary": "在科學技術情報通訊部與資訊通信產業振興院推動的「國家AI數據中心高階化事業」成果報告會上，Arto AI展示了透過語音對話進行航空器維修的成果，並將模型訓練時間縮短了5個月。這項計畫透過提供國內AI企業與研究機構高效能GPU運算資源，大幅降低了AI模型開發與應用的門檻。不論是企業或學研單位，都能在不自行購買昂貴GPU伺服器的情況下，利用政府支援的基礎設施進行AI研發與實證。",
+      "url": "https://zdnet.co.kr/view/?no=20261220163421",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T16:34:21+09:00",
+      "keywords": [
+        "Arto AI",
+        "GPU",
+        "AI",
+        "模型訓練"
       ],
       "related": []
     },
@@ -7789,96 +7805,6 @@
         "自動化"
       ],
       "related": []
-    },
-    {
-      "title": "隨著使用越發成長的 AI エージェント「Hermes Agent」推出官方手機應用程式「Hermes Mobile」",
-      "summary": "開發開源 AI 代理程式「Hermes Agent」的 Nous Research 推出了 iOS 與 Android 官方應用程式「Hermes Mobile」。使用者可以從手機向 AI 代理指派工作，或在外出時接續電腦上進行中的作業。",
-      "url": "https://gigazine.net/news/20261217-hermes-agent-mobile-app/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T18:27:00+09:00",
-      "keywords": [
-        "Hermes Agent",
-        "Hermes Mobile",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 在 Claude Code 引入實時語音對話，讓開發者能用說的來協作",
-      "summary": "Anthropic 將編碼代理程式「Claude Code」從文字互動擴展至實時語音對話，讓開發者能以自然語言下達指令並接收語音結果。這標誌著對話式 AI エージェント在開發環境中的應用邁入新階段。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218555",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T18:23:59+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Code",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "雪佛龍鎖定 AI 用電商機，與微軟簽下 20 年購電協議",
-      "summary": "石油巨頭雪佛龍看準 AI 資料中心龐大的電力需求，與微軟簽署長達 20 年的購電協議。此舉顯示能源產業正積極布局 AI 基礎設施市場。",
-      "url": "https://technews.tw/2026/12/17/chevron-ai-power-microsoft-20-year-ppa/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T09:23:38+00:00",
-      "keywords": [
-        "雪佛龍",
-        "Microsoft",
-        "能源"
-      ],
-      "related": []
-    },
-    {
-      "title": "KT Studio Genie 與 Google 合作，導入 AI 優化影視製作流程",
-      "summary": "KT Studio Genie 將與 Google 合作，將 AI 技術應用於電影與電視劇的企劃、視覺化及後製階段。此合作旨在結合影視製作經驗與 Google 的 AI 工具，探索創新的內容製作模式。",
-      "url": "https://zdnet.co.kr/view/?no=20261217172447",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T18:09:36+09:00",
-      "keywords": [
-        "KT Studio Genie",
-        "Google AI",
-        "影視製作"
-      ],
-      "related": []
-    },
-    {
-      "title": "Plus Zero 推出 AI 行銷工具「Campeng」，自動化分析與廣告製作",
-      "summary": "Plus Zero 推出「Campeng」服務，透過輸入產品 URL 即可自動分析用戶評論並生成廣告素材。該工具利用 AI Agent 簡化行銷流程，協助行銷人員快速產出符合消費者需求的內容。",
-      "url": "https://zdnet.co.kr/view/?no=20261217173836",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T18:09:17+09:00",
-      "keywords": [
-        "AI行銷",
-        "Campeng",
-        "自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 同步推出圖像與影片生成模型，影片生成時間提升三倍",
-      "summary": "Meta 在個人 AI 服務「Muse」中導入了全新的「Muse Image 2」圖像生成模型與「Muse Video 2」影片生成模型。其中影片生成時間拉長至最長 30 秒，並支援場景串接與精確編輯，大幅提升創作靈活性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218551",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T18:08:27+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7979,7 +7905,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
