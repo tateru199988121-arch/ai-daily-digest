@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-20T14:01:14.859023+08:00",
+  "updated_at": "2026-12-20T14:31:19.430704+08:00",
   "entries": [
+    {
+      "title": "為目前的 Gemini 4 模型製作記憶法",
+      "summary": "用戶向 Carbon 請求為目前所有的 Gemini 4 模型製作一組記憶法，Carbon 隨即表示理解並確認。這展現了 AI 在日常創意與輔助記憶上的應用互動。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
+      "category": "應用",
+      "score": 5,
+      "source": "bluesky",
+      "published_at": "2026-12-20T06:09:21.386000+00:00",
+      "keywords": [
+        "Gemini",
+        "Carbon",
+        "mnemonic"
+      ],
+      "related": []
+    },
+    {
+      "title": "過去抓瑕疵的 AI，現在甚至能營運工廠…製造業迎來「自主營運」時代",
+      "summary": "製造現場的 AI 應用已從過去的檢測不良品與設備異常，擴展至工廠營運的全面管理。面對複雜的生產工藝與熟練人力短缺，企業正加速建構透過 AI 進行即時數據分析與決策的「自主營運工廠」。",
+      "url": "https://zdnet.co.kr/view/?no=20261218193721",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T14:20:01+09:00",
+      "keywords": [
+        "AI",
+        "제조업",
+        "자율운영공장"
+      ],
+      "related": []
+    },
+    {
+      "title": "尋找公共 AX 解法，實務工作者親自尋找：「2026 公共 AX Unconference」舉辦",
+      "summary": "來自全國 15 個市道、100 多個機構的 130 多名公部門實務工作者齊聚一堂，分享 AI 應用經驗與試錯心得，共同探索公共部門 AI 轉型（AX）的解法。這場由實務工作者自行策劃與進行的活動，吸引了超過 40% 的非首都圈機構參與。",
+      "url": "https://zdnet.co.kr/view/?no=20261220135238",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T13:52:48+09:00",
+      "keywords": [
+        "AX",
+        "공공부문",
+        "인공지능"
+      ],
+      "related": []
+    },
     {
       "title": "AI 峰會上的筆記：AI 如何挑戰社會信任與制度",
       "summary": "隨著 AI 能大量生成文字，文字、照片與影片逐漸失去作為現實與努力證明的信賴度。這衝擊了依賴寫作時間與熟練度的招募、司法、行政與高等教育等既有制度。這項討論凸顯了生成式 AI 對社會基礎信賴機制的深遠影響。",
@@ -14,6 +59,21 @@
         "LLM",
         "社會影響",
         "生成式AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "機票越早買越便宜？AI 正在改變定價公式",
+      "summary": "隨著航空公司利用 AI 即時預測需求並調整價格，傳統越早預訂越便宜的規律正在改變。這使得消費者在購票時需要更複雜的計算，有時甚至在出發日期臨近時會出現價格大幅下跌的情況。",
+      "url": "https://zdnet.co.kr/view/?no=20261218201152",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T13:30:01+09:00",
+      "keywords": [
+        "AI",
+        "항공권",
+        "가격 결정"
       ],
       "related": []
     },
@@ -8408,96 +8468,6 @@
         "資料中心"
       ],
       "related": []
-    },
-    {
-      "title": "「攻擊者使用AI武器、防禦者使用傳統工具...須防止第二起LG能源解決方案事件」",
-      "summary": "專家指出，為將類似LG能源解決方案系統癱瘓的事件傷害降到最低，必須將AI資安提升至CEO的經營議程，甚至擴大至國家層級的應對體系。這是在OpenAI舉辦的「防禦者時間」記者會座談會中所提出的核心觀點。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218560",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T15:28:48+09:00",
-      "keywords": [
-        "OpenAI",
-        "AI 資安",
-        "LG에너지솔루션"
-      ],
-      "related": []
-    },
-    {
-      "title": "現代汽車集團延攬三星SDS出身的AI專家新계영副社長擔任現代AutoEver首長",
-      "summary": "現代汽車集團進行2026年定期高階主管人事改組，網羅三星SDS出身的生成式AI專家新계영擔任現代AutoEver代表이사。此舉意在加速集團的AX轉型以及軟體定義車輛（SDV）的發展步伐。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218559",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T15:26:49+09:00",
-      "keywords": [
-        "現代汽車",
-        "現代AutoEver",
-        "生成式AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "UMOS ONE推出智慧倉儲管理解決方案「ItStock」",
-      "summary": "UMOS ONE發表了整合倉儲管理、貨物運輸、車輛管制與企業接駁車的物流與行動整合品牌「It」，並正式推出智慧倉儲管理解決方案「ItStock 1.0」。這是該公司整合後的首款代表性產品。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218567",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T15:22:34+09:00",
-      "keywords": [
-        "UMOS ONE",
-        "ItStock",
-        "智慧倉儲"
-      ],
-      "related": []
-    },
-    {
-      "title": "最苦澀的教訓",
-      "summary": "理查·瑟頓的「苦澀教訓」指出，利用大量運算資源的通用方法最終會勝過人類設計的複雜演算法。作者將其延伸為機器人學習的重要性排序，並舉例說明正確選擇任務與數據往往比複雜演算法更重要。這對機器學習領域的研究方針具有深遠的啟示。",
-      "url": "https://news.hada.io/topic?id=39157&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T15:17:23+09:00",
-      "keywords": [
-        "The Bitterest Lesson",
-        "Machine Learning",
-        "Rich Sutton"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta曾將AI使用率納入人事考核，明年起改採「代幣預算制」",
-      "summary": "Meta宣佈從明年1月起，將依據不同職軍為員工分配每月AI代幣使用預算。這顯示Meta在推動AI普及一年後，開始轉向更加嚴格的內部成本控管。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218568",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T15:09:44+09:00",
-      "keywords": [
-        "Meta",
-        "AI tokens",
-        "Cost management"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google推出Gemini Titanium資安模型！48小時助研究員找出逾百個零時差漏洞",
-      "summary": "考量模型具備強大的攻擊與防禦能力，Google僅向通過額外資格及安全審查的機構開放Gemini Titanium的使用權限。該模型在48小時內協助研究員找出了超過一百個零時差漏洞。",
-      "url": "https://www.inside.com.tw/article/43202-google-gemini-titanium-frontier-cyber-defense",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-17T14:09:00+08:00",
-      "keywords": [
-        "Gemini Titanium",
-        "資安",
-        "零時差漏洞"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8538,7 +8508,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "hn": {
@@ -8590,11 +8560,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -8630,7 +8600,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
