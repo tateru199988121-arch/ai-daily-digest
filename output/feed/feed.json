@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T16:01:00.365939+08:00",
+  "updated_at": "2026-12-20T16:09:04.362702+08:00",
   "entries": [
+    {
+      "title": "售價逾36萬日圓的摺疊手機「iPhone Duo」效能是否能與iPhone 18 Pro匹敵？實測處理效能、發熱與續航力",
+      "summary": "蘋果的摺疊式智慧型手機「iPhone Duo」搭載了與iPhone 18 Pro相同的A20 Pro晶片。然而，由於機身形狀與散熱設計不同，實際的處理效能、發熱狀況以及雙螢幕帶來的續航力差異備受關注。本文透過各種基準測試應用程式，比較了iPhone Duo與前代機型的CPU、GPU及AI處理表現。",
+      "url": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-20T17:00:00+09:00",
+      "keywords": [
+        "iPhone Duo",
+        "iPhone 18 Pro",
+        "Apple",
+        "摺疊手機"
+      ],
+      "related": []
+    },
     {
       "title": "Claude的1450萬行數學證明引發學界反彈、遭呼籲抵制，Anthropic研究員致歉",
       "summary": "Anthropic的Claude雖接連解決數學難題，但因公開的證明過程讓人類難以理解，引發數學家呼籲抵制。主導研究的Anthropic研究員Levent Alpoge對此發文致歉，並解釋是因安全機制導致在整理證明時遇到困難。",
@@ -8075,22 +8091,6 @@
         "金融科技"
       ],
       "related": []
-    },
-    {
-      "title": "Show GN：介紹利用AI以一人開發推出的iOS遊戲「Wording」",
-      "summary": "開發者利用AI與嵌入模型（embedding）的語意相似度計算，打造了一款1對1對戰的iOS單人開發遊戲「Wording」。玩家需輸入與對手單詞意思相近的詞彙來搶奪地盤，核心難點在於確保判定結果讓玩家信服。",
-      "url": "https://news.hada.io/topic?id=39159&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T17:03:37+09:00",
-      "keywords": [
-        "iOS",
-        "embedding",
-        "game",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8183,7 +8183,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
@@ -8199,7 +8199,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "kr_aitimes": {
