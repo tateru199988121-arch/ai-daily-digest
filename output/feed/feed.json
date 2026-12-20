@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T13:31:16.830330+08:00",
+  "updated_at": "2026-12-20T14:01:14.859023+08:00",
   "entries": [
+    {
+      "title": "AI 峰會上的筆記：AI 如何挑戰社會信任與制度",
+      "summary": "隨著 AI 能大量生成文字，文字、照片與影片逐漸失去作為現實與努力證明的信賴度。這衝擊了依賴寫作時間與熟練度的招募、司法、行政與高等教育等既有制度。這項討論凸顯了生成式 AI 對社會基礎信賴機制的深遠影響。",
+      "url": "https://news.hada.io/topic?id=39338&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T13:35:07+09:00",
+      "keywords": [
+        "AI 서밋",
+        "LLM",
+        "社會影響",
+        "生成式AI"
+      ],
+      "related": []
+    },
     {
       "title": "2027 年 AI 發展速度預計加快 10 倍",
       "summary": "專家預測 2027 年 AI 的演進速度將呈等比級數增長，導致頂尖研究機構與一般大眾之間的應用落差急遽擴大。未來懂得善用 AI 代理人軍集的企業將在生產力上拉開巨大的競爭優勢。",
@@ -8482,115 +8498,6 @@
         "零時差漏洞"
       ],
       "related": []
-    },
-    {
-      "title": "川普擴大 AI 監管合作，亞馬遜、微軟將簽署白宮協議",
-      "summary": "美國總統川普宣布亞馬遜與微軟將加入「白宮超級智慧協議」。此舉旨在強化政府對 AI 發展的監管與合作，確保技術發展符合國家安全與規範。",
-      "url": "https://infosecu.technews.tw/2026/12/17/trump-expands-ai-regulation-amazon-microsoft-white-house-agreement/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T06:00:22+00:00",
-      "keywords": [
-        "川普",
-        "Amazon",
-        "Microsoft",
-        "AI 監管"
-      ],
-      "related": []
-    },
-    {
-      "title": "受限算力不足，中國 AI 企業四面受困抱怨連連",
-      "summary": "受限於美國對先進 AI 晶片的出口管制，中國 AI 新創公司面臨嚴重的算力短缺問題。這導致企業在國際競爭中處於劣勢，並引發業界對未來發展的擔憂。",
-      "url": "https://technews.tw/2026/12/17/china-ai-companies-computing-power-shortage-struggles/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T06:00:13+00:00",
-      "keywords": [
-        "算力",
-        "中國",
-        "晶片管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "[專欄] 已定等級，未定故事",
-      "summary": "自ChatGPT問世以來，社會各界積極討論如何在不損害AI創新與新技術發展的前提下，兼顧使用者權利與個人隱私保護。法務法人太平洋的AI團隊將透過專欄探討資訊社會中AI與隱私保護的平衡之道。",
-      "url": "https://zdnet.co.kr/view/?no=20261217135957",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T14:58:27+09:00",
-      "keywords": [
-        "ChatGPT",
-        "個人隱私",
-        "AI 規範"
-      ],
-      "related": []
-    },
-    {
-      "title": "馬斯克 SpaceX 傳攜手博通與台積電，推進自研 AI 晶片計畫",
-      "summary": "SpaceX 計劃委託台積電代工生產自研 AI 晶片，並與博通合作設計。此舉顯示馬斯克在 AI 硬體供應鏈上的佈局，避開了自有晶圓廠的限制。",
-      "url": "https://www.inside.com.tw/article/43203-spacex-broadcom-custom-ai-chip-tsmc",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-17T13:56:00+08:00",
-      "keywords": [
-        "SpaceX",
-        "TSMC",
-        "Broadcom",
-        "AI Chip"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Gemini Notebook 新增沉浸式音訊功能，支援客製化音訊製作",
-      "summary": "Google 為 Gemini Notebook 推出「沉浸式音訊概覽」功能，允許使用者將資料轉化為音樂、效果音與多樣化的音訊節目。這項更新超越了傳統的語音摘要，提供更豐富的內容創作體驗。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218566",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T14:53:33+09:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "Audio",
-        "Generative AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "打造更聰明的冰箱與電飯鍋：CrowdWorks建立AI家電資料集",
-      "summary": "CrowdWorks獲得產業通商資源部的AI應用產品快速商用化支援事業專案，著手建立「AI家電資料集與應用平台」。此舉旨在降低家電製造商獲取AI學習資料的負擔，並支援AI家電的快速商用化。",
-      "url": "https://zdnet.co.kr/view/?no=20261217144227",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T14:42:27+09:00",
-      "keywords": [
-        "CrowdWorks",
-        "AI家電",
-        "資料集"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 攜手 Arm 推進模型硬體標準 MHS，擴展 AI Agent 應用場景",
-      "summary": "Anthropic 與 Arm 合作開發模型硬體標準（MHS），旨在讓 AI Agent 能直接操作機器人、感測器及工廠設備。此舉將 AI 的控制能力從軟體層面延伸至實體工業硬體。",
-      "url": "https://www.inside.com.tw/article/43197-arm-anthropic-mhs-ai-agents-robots",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-17T13:40:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Arm",
-        "MHS",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8683,7 +8590,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
