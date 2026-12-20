@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T22:32:23.096091+08:00",
+  "updated_at": "2026-12-20T23:00:49.798988+08:00",
   "entries": [
     {
       "title": "阻擋網站上的 Anthropic 流量",
@@ -7722,68 +7722,6 @@
         "心理健康"
       ],
       "related": []
-    },
-    {
-      "title": "Signal 總裁 Meredith Whittaker 警告：AI 可能在兩年內終結私密通訊",
-      "summary": "Signal 基金會總裁 Meredith Whittaker 警告，AI 技術的發展可能對加密通訊構成威脅，甚至在兩年內終結私密通訊。她強調 AI 對隱私與資訊安全帶來的潛在風險，呼籲大眾關注技術發展對通訊自由的影響。",
-      "url": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-17T10:00:00-05:00",
-      "keywords": [
-        "Signal",
-        "隱私",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "TeamSparta 成功舉辦「HRD·AX Connected 2027」探討以人為本的 AI 轉型",
-      "summary": "TeamSparta 在首爾舉辦了以「以人為本的 AI 轉型」為主題的研討會，吸引了 150 多位企業 HR 與 AX 專責人員參與。會中分享了企業 AX 教育趨勢分析以及各產業的實際執行案例，協助企業規劃明年的推動策略。這有助於企業在 AI 轉型浪潮中重視人才培訓與實務應用的結合。",
-      "url": "https://zdnet.co.kr/view/?no=20261217235921",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T23:59:21+09:00",
-      "keywords": [
-        "TeamSparta",
-        "AX",
-        "AI 轉型",
-        "HRD"
-      ],
-      "related": []
-    },
-    {
-      "title": "譴責 Alpöge 與 Anthropic 的反科學行為",
-      "summary": "數學界對 Levent Alpöge 使用 Claude 解決數學難題並公開難以理解的證明代碼表示強烈批評。批評者認為這種將代碼混淆化的做法違背了科學透明原則。",
-      "url": "https://news.hada.io/topic?id=39178&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T23:44:32+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "數學證明"
-      ],
-      "related": []
-    },
-    {
-      "title": "詢問 Huawei GPU 與本地模型時，Opus 5.5 的安全機制被觸發",
-      "summary": "有使用者在詢問如何利用 Huawei Atlas300i 運行本地模型時，觸發了 Opus 5.5 的安全防護機制，導致模型自動切換至 Opus 5。此事件顯示 AI 模型在處理特定硬體或敏感技術諮詢時，可能存在過度敏感的安全限制。",
-      "url": "https://news.hada.io/topic?id=39177&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T23:41:32+09:00",
-      "keywords": [
-        "Huawei",
-        "Opus 5.5",
-        "本地模型",
-        "VRAM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7820,7 +7758,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "ithome_ai": {
@@ -7888,7 +7826,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "jp_gigazine": {
