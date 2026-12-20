@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-20T23:00:49.798988+08:00",
+  "updated_at": "2026-12-20T23:30:51.887334+08:00",
   "entries": [
+    {
+      "title": "Show GN: git-ai-lens - AI 寫的程式碼，兩週後能存活百分之幾？",
+      "summary": "這是一個本機 Git 分析 CLI 工具，旨在追蹤並比較 AI 代理人所寫程式碼與人類程式碼在 14 天內的存活率。它能自動偵測 8 種 AI 工具，並分析程式碼是否在短時間內被刪除或重寫。這對於評估不同 AI 程式輔助工具的實際產出品質具有重要參考價值。",
+      "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T00:19:34+09:00",
+      "keywords": [
+        "git-ai-lens",
+        "AI agents",
+        "CLI",
+        "code survival rate"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用 AI 的一人新創研究 – 整理如何用 AI 獨自開發與營運產品的網路書籍",
+      "summary": "這是一本從開發者角度出發的網路書籍，記錄了作者如何利用 AI 程式碼代理人獨自開發與營運產品的實驗結果。書中內容會隨著模型與工具的更新而不定期修訂，專注於技術實踐而非一般創業流程。的重要性在於為個人開發者提供了實用的 AI 工作流程參考。",
+      "url": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T23:57:47+09:00",
+      "keywords": [
+        "AI",
+        "startup",
+        "coding agent",
+        "web book"
+      ],
+      "related": []
+    },
     {
       "title": "阻擋網站上的 Anthropic 流量",
       "summary": "Robotic 是一個能基於 Anthropic 的 ASN、爬蟲與 IP 地址來阻擋其流量的工具。此工具是為了抗議 Anthropic 對外部使用者限制 AI 研發、卻對自身研究模型無限制的政策而開發。它利用 nftables 規則來阻擋來自指定地址的所有流量。",
@@ -7676,50 +7708,6 @@
         "NVIDIA",
         "NeMo",
         "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "新 Mistral 模型發布",
-      "summary": "Mistral AI 發布了全新的模型，持續擴展其在開源與高效能 AI 模型領域的影響力。",
-      "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-      "category": "新模型",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-17T15:30:01+00:00",
-      "keywords": [
-        "Mistral",
-        "新模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "前沿實驗室未開放 AI Chatbots 供使用者安全測試",
-      "summary": "AI 安全研究人員表示，若沒有前沿實驗室提供更多存取權限，他們將無法評估聊天機器人對使用者的心理健康是否安全。這項限制阻礙了獨立機構對 AI 產品潛在心理風險的全面審查。由於缺乏透明度，外界難以得知當前模型的真實影響。",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T15:21:16+00:00",
-      "keywords": [
-        "AI safety",
-        "chatbots",
-        "frontier labs"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 帶來的焦慮感加深，觸及人類存在價值與心理健康",
-      "summary": "AI 不僅引發取代工作機會的擔憂，更進一步侵入創作與判斷領域，對人類的存在價值與身份認同造成恐慌。根據跨國訪談顯示，這類焦慮已超越經濟層面，甚至引發部分職場人士的心理健康問題與恐慌發作。這反映出社會在快速導入 AI 的同時，心理調適與倫理衝擊正成為重要議題。",
-      "url": "https://zdnet.co.kr/view/?no=20261217222200",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T00:05:01+09:00",
-      "keywords": [
-        "AI 焦慮",
-        "職場",
-        "心理健康"
       ],
       "related": []
     }
