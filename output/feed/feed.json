@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:40:52.165022+08:00",
+  "updated_at": "2026-12-21T01:01:00.760866+08:00",
   "entries": [
     {
       "title": "a16z 的 Martin Casado 投入 AI 熱潮，正在打造屬於自己的 Westworld",
@@ -7540,130 +7540,6 @@
         "AI Hardware"
       ],
       "related": []
-    },
-    {
-      "title": "進入 Omniverse：開發者如何利用前端 AI Agent 將想法轉化為模擬",
-      "summary": "將模擬想法轉化為可運作的應用程式，需要組合資產、連接物理與渲染並檢查場景。開發者正結合前端 AI 模型與 NVIDIA Omniverse 庫來協助執行這些工作。",
-      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:nvidia",
-      "published_at": "2026-12-17T17:00:35+00:00",
-      "keywords": [
-        "NVIDIA Omniverse",
-        "AI Agents",
-        "Simulations"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 想要解決生物學問題，它需要科學家的協助",
-      "summary": "一項新計畫提供高達 1 億美元資金，供科學家研究由 Claude 生成的生物學猜想。不過，並非所有人都對 AI 系統設定研究優先順序感到興奮。",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Biology"
-      ],
-      "related": []
-    },
-    {
-      "title": "Pocket 宣佈已售出 60 万台設備，正準備推出用於工作自動化的 agent",
-      "summary": "Pocket 的年化營收已達到 2.0 億美元，軟體佔其營收的 30% 至 40%。公司目前正積極準備推出專門用於工作自動化的 agent 產品。",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "keywords": [
-        "Pocket",
-        "agent",
-        "automation",
-        "revenue"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 NVIDIA Auto-Ontology 在商業情境中建立 Ground Agents",
-      "summary": "NVIDIA 推出了 Auto-Ontology 技術，協助開發者在複雜的商業情境中更好地建立與錨定 agent。這項技術結合了資料庫表格與本體論圖譜，提升 AI 在企業應中的準確度。",
-      "url": "https://developer.nvidia.com/blog/ground-agents-in-business-context-with-nvidia-auto-ontology/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Auto-Ontology",
-        "agent",
-        "enterprise"
-      ],
-      "related": []
-    },
-    {
-      "title": "推出用於生物醫學的 EmbeddingGemma",
-      "summary": "Google 推出了針對生物醫學領域設計的 EmbeddingGemma 模型。此模型有助於推動醫療與生物科學領域的文字與資料嵌入分析。",
-      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "keywords": [
-        "EmbeddingGemma",
-        "生物醫學",
-        "Google",
-        "嵌入模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "全球選舉後報告",
-      "summary": "OpenAI 回顧了 ChatGPT 如何在 2026 年協助選民找到可靠資訊。該報告涵蓋了遏制 AI 濫用和保護選舉系統的努力。",
-      "url": "https://openai.com/index/global-post-election-report",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:openai",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Election"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 iOS 上試用全新的 Google Finance App，獲得即時市場數據與即時見解",
-      "summary": "全新的 Google Finance App 現已登陸 iOS 平台。使用者可以透過即時數據追蹤投資組合併獲得即時的 AI 見解。",
-      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-17T17:00:00+00:00",
-      "keywords": [
-        "Google Finance",
-        "iOS",
-        "AI insights"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 因疑似違反 Gemini 條款而暫停了我們的整個 GCP 專案",
-      "summary": "有開發者回報其整個 Google Cloud Platform 專案因疑似違反 Gemini 相關條款遭到 Google 暫停。這凸顯了雲端服務在 AI 條款審查與執行上的嚴格性與潛在風險。",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-17T16:45:43+00:00",
-      "keywords": [
-        "Google",
-        "GCP",
-        "Gemini",
-        "帳號停權"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7708,7 +7584,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
