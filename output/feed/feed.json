@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-21T04:31:24.085923+08:00",
+  "updated_at": "2026-12-21T05:01:36.523898+08:00",
   "entries": [
+    {
+      "title": "我取得了所有人 Gemini 聊天標題的即時串流",
+      "summary": "有開發者發現並取得所有人 Gemini 聊天標題的即時串流資訊。這揭露了與使用者隱私與資料安全相關的重要漏洞或現象。",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "category": "應用",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-20T19:52:05+00:00",
+      "keywords": [
+        "Gemini",
+        "安全性",
+        "即時串流"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：n8n-io/n8n",
       "summary": "GitHub 熱門 AI 專案：n8n-io/n8n",
@@ -108,6 +123,22 @@
         "a16z",
         "Grokbot",
         "Westworld"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI透過臉部微小變化判斷健康狀態與死亡風險",
+      "summary": "丹麥研究團隊開發了一款AI模型，能透過患者的一張臉部照片分析並預測短期的死亡風險。這項技術有助於急診室識別出傳統重症評估中可能遺漏的高風險患者。",
+      "url": "https://zdnet.co.kr/view/?no=20261220225039",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T01:00:01+09:00",
+      "keywords": [
+        "AI",
+        "健康風險",
+        "急診室",
+        "模型"
       ],
       "related": []
     },
@@ -7200,53 +7231,6 @@
         "對話式 AI"
       ],
       "related": []
-    },
-    {
-      "title": "Mercor坦承在安全事件後有客戶暫停專案",
-      "summary": "Mercor執行長針對競爭對手匿名帳號爆料的中國業務指控做出回應，並坦承公司在經歷安全事件後，部分客戶已暫停合作專案。目前相關爆料指控已遭到撤回。",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T20:58:38+00:00",
-      "keywords": [
-        "Mercor",
-        "security incident",
-        "startup"
-      ],
-      "related": []
-    },
-    {
-      "title": "Lutnick力挺陷入困境的Nvidia執行長黃仁勳",
-      "summary": "美國商務部長Howard Lutnick表示，他並不知道Nvidia執行長黃仁勳有任何危害國家安全的行為。這番言論引發了參議員的質疑與討論。",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T20:52:29+00:00",
-      "keywords": [
-        "Nvidia",
-        "Jensen Huang",
-        "Howard Lutnick",
-        "national security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral 5 Nano與Flash：公開可在自有基礎設施執行的開源權重AI模型預覽",
-      "summary": "Mistral與合作夥伴共同推出Mistral 5 Nano與Flash，兩者在開源權重模型中皆達到頂尖水準。Nano擁有70億個啟動參數，為開發者提供高效能的本地部署選項。",
-      "url": "https://news.hada.io/topic?id=39191&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T05:32:36+09:00",
-      "keywords": [
-        "Mistral 5 Nano",
-        "Mistral 5 Flash",
-        "open-weight models",
-        "Nvidia"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7279,7 +7263,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "theverge_ai": {
@@ -7291,7 +7275,7 @@
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
