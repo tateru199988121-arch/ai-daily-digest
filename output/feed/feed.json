@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:09:04.362702+08:00",
+  "updated_at": "2026-12-20T16:31:45.018880+08:00",
   "entries": [
     {
       "title": "售價逾36萬日圓的摺疊手機「iPhone Duo」效能是否能與iPhone 18 Pro匹敵？實測處理效能、發熱與續航力",
@@ -7999,98 +7999,6 @@
         "軟體開發"
       ],
       "related": []
-    },
-    {
-      "title": "AI agent的自律行動責任歸屬？權限設計與管理要點",
-      "summary": "探討當授權AI agent存取內部系統與數據時，應授權到什麼程度以及發生非預期動作時的責任歸屬。這有助於企業在導入AI agent時建立完善的權限與管理機制。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/17/news032.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T17:30:00+09:00",
-      "keywords": [
-        "AI agent",
-        "權限設計",
-        "系統安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺灣生成式AI使用率首度突破五成，數位落差延伸至付費與人機協作",
-      "summary": "根據《2026年臺灣網路報告》，臺灣成年民眾的生成式AI使用率達到52.45%，但年輕族群、高學歷及專業工作者仍具明顯優勢。隨著AI分擔認知工作，新的數位落差已擴大至付費能力與人機協作能力。",
-      "url": "https://www.ithome.com.tw/news/181448",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T16:23:00+08:00",
-      "keywords": [
-        "臺灣網路報告",
-        "生成式AI",
-        "數位落差"
-      ],
-      "related": []
-    },
-    {
-      "title": "IITP 計畫投入 3000 億韓元打造 AI Cyber Shield Dome",
-      "summary": "南韓政府新的一年計畫投入 550 億韓元預算推進「AI Cyber Shield Dome」事業，總事業規模約 3000 億韓元正在審議中。這項資安新研發專案佔了資訊保護新研發預算的大多數比重。",
-      "url": "https://zdnet.co.kr/view/?no=20261217170446",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T17:22:52+09:00",
-      "keywords": [
-        "IITP",
-        "AI 사이버 쉴드돔",
-        "보안"
-      ],
-      "related": []
-    },
-    {
-      "title": "Dalpa 加入 Databricks 與 AWS 夥伴計畫，擴大企業 AX 業務",
-      "summary": "Dalpa 正式加入 Databricks 的 C&amp;SI 夥伴計畫及 AWS 夥伴網路，擴大企業 AI 轉型業務。此舉有助於強化其資料收集與精煉能力，以支援 엔터프라이즈 客戶的 AI 導入並驗證其研究中的社交世界模型預測性能。",
-      "url": "https://zdnet.co.kr/view/?no=20261217171834",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T17:18:34+09:00",
-      "keywords": [
-        "Dalpa",
-        "Databricks",
-        "AWS",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "現代汽車與起亞參與光州自動駕駛民官合作並驗證 Atria AI",
-      "summary": "現代汽車與起亞透過光州自動駕駛實證事業，參與民官合作協議以推動自動駕駛服務商業化。他們將在實證中提供車輛並負責自身的「Atria AI」技術驗證與車輛呼叫、管制平臺營運。",
-      "url": "https://zdnet.co.kr/view/?no=20261217170934",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T17:13:47+09:00",
-      "keywords": [
-        "現代汽車",
-        "기아",
-        "자율주행",
-        "Atria AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國四大商業銀行全淪陷！友利、渣打相繼證實遭 AI 駭客入侵，逾 1.4 萬筆個資外洩",
-      "summary": "韓國四大商業銀行近期接連遭受駭客攻擊，導致大量客戶個資外洩。這顯示金融業在面對 AI 驅動的網路攻擊時，資安防護面臨嚴峻挑戰。",
-      "url": "https://infosecu.technews.tw/2026/12/17/personal-info-leaked-from-2-more-banks-in-hacks/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T08:10:37+00:00",
-      "keywords": [
-        "資安",
-        "駭客",
-        "金融科技"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8183,7 +8091,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
