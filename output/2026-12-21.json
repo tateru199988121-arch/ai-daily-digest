@@ -1,0 +1,827 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:38:59.722294+08:00",
+  "entries": [
+    {
+      "title": "OpenAI 宣稱已解決數學界的千禧年大獎難題",
+      "summary": "OpenAI 表示其已成功解決數學界最棘手的開放問題之一，克服了數十年來困擾世界頂尖數學家的挑戰。若經證實，這將為人工智慧帶來一系列迅速顛覆該領域的重大成就再添一筆。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-20T06:59:15-05:00",
+      "keywords": [
+        "OpenAI",
+        "mathematics"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI證明關於有理數域上橢圓曲線的Birch and Swinnerton-Dyer秩猜想",
+      "summary": "OpenAI成功完成了針對有理數域上橢圓曲線的Birch and Swinnerton-Dyer（BSD）秩猜想的數學證明。這項數學領域的重要進展展現了AI在解決頂級數學難題上的潛力。",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "category": "研究",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-20T01:22:26+00:00",
+      "keywords": [
+        "OpenAI",
+        "BSD conjecture",
+        "數學證明"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：n8n-io/n8n",
+      "summary": "開源工作流程自動化平台 n8n 在 GitHub 累積超過 21 萬星標，其具備原生 AI 功能，結合了視覺化建構器與自訂程式碼，並支援超過 400 種整合服務與自主架設。",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-20T22:57:06+00:00",
+      "keywords": [
+        "n8n",
+        "TypeScript",
+        "Workflow automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
+      "summary": "開源專案 Firecrawl 在 GitHub 上獲得高度關注（超過 22 萬星標），它作為一種知識基礎設施，能將網路與龐大資料庫連結，讓 AI 代理變得更聰明。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-20T21:05:26+00:00",
+      "keywords": [
+        "firecrawl",
+        "TypeScript",
+        "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國參議院通過全新晶片出口管制法案",
+      "summary": "美國參議院正式通過了針對晶片的新出口管制法案，眾議院預計將於隨後的週一進行審議。此舉將進一步影響全球半導體與 AI 硬體的供應鏈佈局。",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-20T21:05:06+00:00",
+      "keywords": [
+        "Senate",
+        "chip export controls"
+      ],
+      "related": []
+    },
+    {
+      "title": "現有檢查漏掉的危險訊號：AI 從臉部看出端倪",
+      "summary": "丹麥研究人員開發出透過患者單張臉部照片來預測短期內死亡風險的 AI 技術。這項研究能從人類臉部的微小變化中找出傳統中重度評估可能遺漏的高風險病患。",
+      "url": "https://zdnet.co.kr/view/?no=20261220225039",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T01:00:01+09:00",
+      "keywords": [
+        "AI",
+        "healthcare"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI在研究與安全組織整合5個月後再度分拆，傳出技術機密與安全驗證衝突",
+      "summary": "OpenAI近期將甫整合5個月的研究與安全組織重新分拆，安全團隊回歸最高研究主管直屬管理。此舉反映出內部在AI代理控制與核心技術外洩疑慮之間的持續拉扯。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T18:40:38+09:00",
+      "keywords": [
+        "OpenAI",
+        "組織調整",
+        "AI安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Perplexity發表多代理研究模型「Hydra 1 Flash」等5款新AI模型",
+      "summary": "Perplexity公開支援多個AI代理協同進行複雜研究任務的開源權重模型「Hydra 1 Flash」。該模型基於321B參數的GLM-5.3 Flash進行大規模強化學習訓練。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T17:51:56+09:00",
+      "keywords": [
+        "Perplexity",
+        "Hydra 1 Flash",
+        "開源模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude的1450萬行數學證明引發學界反彈，學者促發抵制並獲Anthropic研究員致歉",
+      "summary": "Anthropic的Claude解決了數學難題，但因產出人類難以理解的巨量證明過程而遭到數學家批評並發起抵制。主導研究的Anthropic研究員隨後出面解釋並致歉。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T16:57:37+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "數學證明"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI電腦操作AI「Skydive」驚爆安全漏洞，通話對方的聲音會誘發指令連鎖反應",
+      "summary": "研究發現OpenAI桌面端電腦操作AI功能「Skydive」會將視訊會議中對方的語音指令誤認為用戶自己的指示來操作電腦。美國研究人員將此安全漏洞稱為「動態串聯（Acoustic Cascade）」實驗。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T12:55:06+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "資安漏洞",
+        "AI agent"
+      ],
+      "related": [
+        {
+          "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+          "source": "rss:wired_ai"
+        }
+      ]
+    },
+    {
+      "title": "替AI打造一個Google，新創Exa靠「不賣廣告、預測下一個連結」搶佔搜尋新戰場",
+      "summary": "AI搜尋新創Exa Labs宣布完成5億美元融資，主打不賣廣告並透過預測下一個連結的方式來服務AI時代的搜尋需求。這項創新模式正向傳統搜尋引擎發起挑戰。",
+      "url": "https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T03:00:07+00:00",
+      "keywords": [
+        "Exa Labs",
+        "AI搜尋",
+        "融資"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic發布受Rust啟發的程式語言Rattle，可形式化驗證程式碼直到機器碼層級",
+      "summary": "Anthropic在GitHub以研究預覽形式公開全新程式語言Rattle。該語言讓開發者或AI模型能以數學方法，在機器碼層級對程式碼進行形式化驗證。",
+      "url": "https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T01:53:19+00:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "形式化驗證"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google DeepMind AI安全性研究負責人辭職，警告「AI版車諾比」並呼籲放慢開發速度",
+      "summary": "Google DeepMind內部動作解明團隊負責人尼爾·ナンダ宣布辭職，指出AI高度化速度已超越安全性研究與推論監控。他警告必須防範「AI版車諾比」事件發生，並呼籲業界放慢開發腳步，未來將加入非營利組織METR。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-20T08:17:45+09:00",
+      "keywords": [
+        "Google DeepMind",
+        "METR",
+        "AI安全性"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 將運用 AI 代理「Muse」的對話內容投放廣告",
+      "summary": "Meta 推出了「Interests Connector」新功能，會將 AI 代理「Muse」與用戶對話中萃取出的興趣分享至 Instagram 與 Facebook。該功能預計於 2027 年 3 月起正式應用於廣告投放，且關閉設定後已收集的資訊仍可能繼續使用。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004214/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T07:25:27+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "3FS：高效能分散式檔案系統",
+      "summary": "針對 AI 訓練與推論需求，3FS 結合了數千個 SSD 與 RDMA 網路頻寬來建構跨節點的共用儲存架構。它支援強一致性並允許對訓練樣本進行隨機存取，大幅提昇資料集處理效能。",
+      "url": "https://news.hada.io/topic?id=39372&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T05:45:11+09:00",
+      "keywords": [
+        "3FS",
+        "SSD",
+        "RDMA"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026 年被低估的教訓：政府對 AI 實驗室的發展與發布具有強大掌控力",
+      "summary": "2026 年的一大關鍵觀察是政府對 AI 發展方向的強大干預能力。預期受政府高度影響的專業領域（如醫療、法律、教育）將會放緩 AI 導入並強制保留人類審查。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
+      "category": "產業",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-20T17:51:02.346000+00:00",
+      "keywords": [
+        "AI Labs",
+        "government"
+      ],
+      "related": []
+    },
+    {
+      "title": "已經太遲了：喬治·霍茲談 AI 與智慧財產權的終結",
+      "summary": "Comma.ai 與 Tinygrad 創辦人喬治·霍茲認為，隨著 AI 將數位生產成本降至趨近於零，過去四十年美國經濟所依賴的智慧財產權商業模式將面臨瓦解。AI 的普及也將大幅改變人才招募與開發成本的結構。",
+      "url": "https://news.hada.io/topic?id=39363&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T02:32:38+09:00",
+      "keywords": [
+        "geohot",
+        "AI",
+        "IP"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：git-ai-lens - AI 寫的程式碼，兩週後能存活幾成？",
+      "summary": "開發者推出了一款本機 Git 分析 CLI 工具，用來自動檢測多種 AI 代理產出的程式碼，並比較 AI 程式碼與人類程式碼在 14 天內的生存率。這有助於評估 AI 程式碼的實際有效性與重複修改率。",
+      "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T00:19:34+09:00",
+      "keywords": [
+        "git-ai-lens",
+        "AI agent",
+        "Claude Code"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI科學實驗能力評估基準出爐：雖能設計實驗但常漏掉測量錯誤與危險信號",
+      "summary": "Scale AI旗下Scale Labs聯合20多所大學推出評估AI科學實驗能力的基準「FEAL」。測試顯示AI雖能設計實驗，但在發現測量錯誤及修正研究方向上仍有明顯侷限。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T19:36:04+09:00",
+      "keywords": [
+        "Scale AI",
+        "FEAL",
+        "科學代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國主導世界AI合作組織正式啟動，王毅表示反對「矽幕」",
+      "summary": "由中國主導、38國參與的世界人工智慧合作組織（WAICO）正式啟動運作。中國外長王毅在會中表示反對設立技術壁壘的「矽幕」，並承諾支援會員國開發獨自的AI模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T18:16:44+09:00",
+      "keywords": [
+        "WAICO",
+        "王毅",
+        "AI合作組織"
+      ],
+      "related": []
+    },
+    {
+      "title": "免費開源視覺化UI設計工具「Onlook」推出，可串聯AI代理即時預覽並支援本地資源創作",
+      "summary": "開源開發工具Onlook支援連結AI代理，讓開發者在畫布上即時預覽實際運行的應用程式並進行多案比較。它同時支援使用本地字型與圖像進行網站及海報設計。",
+      "url": "https://gigazine.net/news/20261220-onlook/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-20T18:00:00+09:00",
+      "keywords": [
+        "Onlook",
+        "AI agent",
+        "UI設計工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta AI代理Muse登台，同業紛紛搶進為何酷澎缺席？如亞馬遜般封鎖AI代購",
+      "summary": "社群龍頭Meta的AI代理服務Muse於10日正式登陸台灣，獲得多個重要合作夥伴支持。然而部分電商如酷澎選擇缺席，採取類似亞馬遜封鎖AI代購的策略。",
+      "url": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T02:00:48+00:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "減少等待與設定地獄：資安與 IT 團隊關注的 AI 更新總結",
+      "summary": "近期 IT 圈關注的 AI 更新包含 Google Workspace 整合、OpenAI 新模型以及 Microsoft 365 Copilot 擴充功能等。這些更新有助於減輕企業 IT 管理人員的繁瑣設定負擔。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/21/2000004194/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T07:00:00+09:00",
+      "keywords": [
+        "Google Workspace",
+        "Copilot"
+      ],
+      "related": []
+    },
+    {
+      "title": "《沙丘》導演表示「電影中沒有使用 AI」",
+      "summary": "知名科幻電影導演明確表示其作品中未包含任何 AI 成份，並強調若 AI 取代了人類的創造力，將會衍生出嚴重的問題。",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-20T21:48:42+00:00",
+      "keywords": [
+        "Dune",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "取得所有人 Gemini 聊天標題的即時動態",
+      "summary": "有技術人員揭露了獲取眾人 Gemini 對話標題即時串流的方法。這再度引發大眾對大型語言服務隱私保護機制的討論。",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "category": "應用",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-20T19:52:05+00:00",
+      "keywords": [
+        "Gemini",
+        "chat titles"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rozz Games 因他人使用 ChatGPT 複製其遊戲而宣佈退出遊戲產業",
+      "summary": "獨立遊戲開發者 Rozz Games 在發現有人利用 ChatGPT 複製其遊戲後，心灰意冷宣佈退出遊戲產業。這突顯了 AI 時代下智慧財產權保護與原創面臨的嚴峻考驗。",
+      "url": "https://twitter.com/IndieGameJoe/status/2134655237818294442",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-20T17:35:58+00:00",
+      "keywords": [
+        "ChatGPT",
+        "Rozz Games"
+      ],
+      "related": []
+    },
+    {
+      "title": "「State of JavaScript 2026」發布：AI 寫程式時代下，選擇框架的意義變薄弱了嗎？",
+      "summary": "匯集全球數千名 IT 技術人員填答結果的「State of JavaScript 2026」調查結果已正式公開。內容探討在 AI 全面參與編碼的時代背景下，開發者生態與框架選擇產生的微妙變化。",
+      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_publickey",
+      "published_at": "2026-12-20T15:34:00+00:00",
+      "keywords": [
+        "JavaScript",
+        "State of JavaScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "CCK Solution 表示透過國家支援的 GPU 進行技術開發以守護國庫補助金",
+      "summary": "南韓科學技術情報資訊通信部與資訊通信產業振興院舉辦了「國家 AI 資料中心高階化事業」成果發表會。此計畫旨在為國內 AI 企業與研究機構提供高效能 GPU 資源，助力模型開發與商用化。",
+      "url": "https://zdnet.co.kr/view/?no=20261220215820",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T21:58:20+09:00",
+      "keywords": [
+        "GPU",
+        "AI데이터센터"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic內部曾討論發薪水並為Claude開設銀行帳戶的構想",
+      "summary": "外媒報導指出，Anthropic內部員工曾討論未來若Claude具備意識，是否應支付薪資及開設銀行帳戶等假想情境。這引發了關於AI道德地位與企業責任的討論。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T19:57:17+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI倫理"
+      ],
+      "related": []
+    },
+    {
+      "title": "36萬日圓摺疊手機「iPhone Duo」效能測試：與iPhone 18 Pro表現旗鼓相當？",
+      "summary": "蘋果摺疊手機iPhone Duo搭載與iPhone 18 Pro相同的A20 Pro晶片。日媒實測其處理性能、發熱狀況與雙螢幕下的續航表現，比較外型設計差異對硬體發揮的影響。",
+      "url": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-20T17:00:00+09:00",
+      "keywords": [
+        "Apple",
+        "iPhone Duo",
+        "A20 Pro"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM與AI代理在醫療診斷與節省開支上的家庭故事逐漸普及",
+      "summary": "許多家庭開始流傳關於成員的重大醫療問題被大型語言模型（LLM）準確檢出的故事。接下來常見的好AI故事，預期將會是關於AI代理透過解決客服等問題來為用戶省錢的經驗。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
+      "category": "應用",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-20T01:31:14.395000+00:00",
+      "keywords": [
+        "LLM",
+        "AI agent",
+        "醫療診斷"
+      ],
+      "related": []
+    },
+    {
+      "title": "Joytel創辦人推出新創SNX，宣稱以AI打造去中心化軌道網路並自建兩座美國地面站",
+      "summary": "網路與光纖業者Joytel創辦人Mark Marques公布新事業SNX，計畫利用AI打造去中心化軌道網路。該公司並已在美國自建兩座地面站以支援相關服務。",
+      "url": "https://technews.tw/2026/12/20/joytel-founder-launches-snx-ai-satellite-constellations/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T00:30:23+00:00",
+      "keywords": [
+        "SNX",
+        "Joytel",
+        "AI軌道網路"
+      ],
+      "related": []
+    },
+    {
+      "title": "40C3 活動日程表公布",
+      "summary": "第 40 屆混沌通訊大會（40C3）於 2026 年 12 月底展開，為期四天舉辦 204 個場次。內容涵蓋資安、隱私、硬體核心及 LLM 在軟體開發上的應用等多元主題。",
+      "url": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T04:03:12+09:00",
+      "keywords": [
+        "40C3",
+        "security",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "提摩西·夏勒梅在 SNL 結語中呼籲建立 AI 安全護欄",
+      "summary": "演員提摩西·夏勒梅在主持《週六夜現場》尾聲時，罕見地發出粗口並向 AI 產業喊話，呼籲各界重視並建立 AI 安全護欄。",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-20T17:26:34+00:00",
+      "keywords": [
+        "Timothée Chalamet",
+        "SNL",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "a16z 的 Martin Casado 深入投入 AI，正打造自己的「西方極樂園」",
+      "summary": "創投家 Martin Casado 全面擁抱 AI，不僅動手打造充滿個人風格的持續性世界，還讓 Grokbot 參與改造自己的住家。這展現了科技領袖對 AI 沉浸式應用的極致實踐。",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-20T16:10:00+00:00",
+      "keywords": [
+        "a16z",
+        "Grokbot"
+      ],
+      "related": []
+    },
+    {
+      "title": "從您的網站封鎖 Anthropic 流量",
+      "summary": "網站管理者正探討如何阻擋來自 Anthropic 的網路流量。這反映出內容創業者對於 AI 爬蟲抓取資料的防範意識逐漸提高。",
+      "url": "https://github.com/LEXUGE/robotic",
+      "category": "開發工具",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-20T12:37:23+00:00",
+      "keywords": [
+        "Anthropic",
+        "traffic"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓12月第三週AI與政壇議題交織：「大家的AI」與美政府遭大規模駭客攻擊備受關注",
+      "summary": "南韓輿論分析顯示，政治彈劾與法律判決佔據當地搜尋榜首，同時政府推出的「大家的AI」以及針對美國政府機構的大規模AI駭客攻擊事件也受到高度關注。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T19:33:17+09:00",
+      "keywords": [
+        "南韓",
+        "大家的AI",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM與決策模型的選用標準解析",
+      "summary": "TypeSafe AI開發的決策模型「Jev」之特點、利弊及適用的使用情境，近期由專家在部落格中進行詳細解析與比較。",
+      "url": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-20T19:00:00+09:00",
+      "keywords": [
+        "Jev",
+        "LLM",
+        "決策模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓國家AI資料中心高達顯著成效，助力企業與研究機構成長",
+      "summary": "南韓科學技術情報通信部舉辦「國家AI資料中心高低化事業」成果發表會，總結其為國內企業與大學提供高效能GPU運算資源的成果，省去了自建資料中心的龐大成本。",
+      "url": "https://zdnet.co.kr/view/?no=20261220181326",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T18:13:26+09:00",
+      "keywords": [
+        "南韓",
+        "AI資料中心",
+        "GPU",
+        "Superb AI"
+      ],
+      "related": [
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261220190235",
+          "source": "rss:kr_zdnet"
+        },
+        {
+          "url": "https://zdnet.co.kr/view/?no=20261220202127",
+          "source": "rss:kr_zdnet"
+        }
+      ]
+    },
+    {
+      "title": "在AI時代中，檔案館還能保持開放嗎？",
+      "summary": "隨著AI技術的快速發展與資料擷取需求大增，傳統檔案館正面臨如何在開放訪問與保護隱私、版權之間的平衡難題。這引發了關於資料保存與存取機制的廣泛討論。",
+      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
+      "category": "研究",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-20T07:51:46+00:00",
+      "keywords": [
+        "Archives",
+        "AI時代",
+        "資料保存"
+      ],
+      "related": []
+    },
+    {
+      "title": "擔心AI失控也要先有退路？灣區AI從業者搶購高隱私「避難所」豪宅",
+      "summary": "舊金山灣區正出現一波由AI財富推動的豪宅與家族宅邸搶購熱潮。當地房地產業者指出，來自Anthropic與OpenAI等公司的從業者正積極尋求高隱私的避難所住宅。",
+      "url": "https://finance.technews.tw/2026/12/20/bay-area-ai-professionals-buy-high-privacy-shelter-mansions/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T02:30:07+00:00",
+      "keywords": [
+        "Anthropic",
+        "OpenAI",
+        "矽谷豪宅"
+      ],
+      "related": []
+    },
+    {
+      "title": "HN 問答：AI 的未來究竟會如何？",
+      "summary": "Hacker News 持續熱議 AI 在處理所有軟體工作及新創公司面臨的衝擊。社群成員正尋求在這種結構性轉變中的現實預測與競爭優勢。",
+      "url": "https://news.hada.io/topic?id=39374&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T06:45:51+09:00",
+      "keywords": [
+        "Ask HN",
+        "AI"
+      ],
+      "related": [
+        {
+          "url": "https://news.ycombinator.com/item?id=50977135",
+          "source": "hn"
+        }
+      ]
+    },
+    {
+      "title": "【安光燮 AI 綜合論】AI 時代的「螃蟹籠」：羞恥的自畫像",
+      "summary": "AI 大幅降低了繪圖、寫程式與研究的門檻，讓任何人都能輕易跨出第一步。然而，面對周遭人的快速產出，人們往往會產生嫉妒與拉扯的「螃蟹籠效應」，考驗著 AI 時代的心態。",
+      "url": "https://zdnet.co.kr/view/?no=20261220221738",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T22:17:38+09:00",
+      "keywords": [
+        "AI",
+        "Crab Bucket Syndrome"
+      ],
+      "related": []
+    },
+    {
+      "title": "用戶向Carbon詢問Gemini 4模型的記憶法",
+      "summary": "用戶在社群平台向Carbon詢問有關所有當前Gemini 4模型的記憶輔助工具（mnemonic device）。系統對此進行了回應與確認。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
+      "category": "應用",
+      "score": 4,
+      "source": "bluesky",
+      "published_at": "2026-12-20T06:09:21.386000+00:00",
+      "keywords": [
+        "Gemini",
+        "Carbon",
+        "mnemonic device"
+      ],
+      "related": []
+    }
+  ],
+  "top_urls": [
+    "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+    "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+    "https://github.com/n8n-io/n8n"
+  ],
+  "keywords": [
+    "AI",
+    "AI agent",
+    "Anthropic",
+    "OpenAI",
+    "LLM"
+  ],
+  "learn": {
+    "title": "Anthropic發布受Rust啟發的程式語言Rattle，可形式化驗證程式碼直到機器碼層級",
+    "summary": "至 GitHub 搜尋 Anthropic 的 Rattle 語言專案（研究預覽），大約需要 15 至 30 分鐘了解其基本語法與形式化驗證概念。",
+    "url": "https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/",
+    "category": "開發工具",
+    "score": 8
+  },
+  "sources": {
+    "openai": {
+      "count": 0,
+      "error": null
+    },
+    "deepmind": {
+      "count": 0,
+      "error": null
+    },
+    "google_ai": {
+      "count": 0,
+      "error": null
+    },
+    "microsoft_ai": {
+      "count": 0,
+      "error": "TooManyRedirects: Exceeded maximum allowed redirects."
+    },
+    "nvidia": {
+      "count": 0,
+      "error": null
+    },
+    "huggingface": {
+      "count": 0,
+      "error": null
+    },
+    "mistral": {
+      "count": 0,
+      "error": null
+    },
+    "techcrunch_ai": {
+      "count": 4,
+      "error": null
+    },
+    "theverge_ai": {
+      "count": 1,
+      "error": null
+    },
+    "ithome_ai": {
+      "count": 0,
+      "error": null
+    },
+    "hn": {
+      "count": 6,
+      "error": null
+    },
+    "hf_papers": {
+      "count": 0,
+      "error": null
+    },
+    "nvidia_dev": {
+      "count": 0,
+      "error": null
+    },
+    "ms_research": {
+      "count": 0,
+      "error": null
+    },
+    "meta_eng_ml": {
+      "count": 0,
+      "error": null
+    },
+    "aws_ml": {
+      "count": 0,
+      "error": null
+    },
+    "pytorch": {
+      "count": 0,
+      "error": null
+    },
+    "bair": {
+      "count": 0,
+      "error": null
+    },
+    "simon_willison": {
+      "count": 0,
+      "error": null
+    },
+    "mit_tr_ai": {
+      "count": 0,
+      "error": null
+    },
+    "wired_ai": {
+      "count": 1,
+      "error": null
+    },
+    "arstechnica_ai": {
+      "count": 0,
+      "error": null
+    },
+    "technews_ai": {
+      "count": 5,
+      "error": null
+    },
+    "inside_tw": {
+      "count": 0,
+      "error": null
+    },
+    "jp_itmedia_ai": {
+      "count": 5,
+      "error": null
+    },
+    "jp_publickey": {
+      "count": 1,
+      "error": null
+    },
+    "jp_gigazine": {
+      "count": 4,
+      "error": null
+    },
+    "kr_aitimes": {
+      "count": 8,
+      "error": null
+    },
+    "kr_zdnet": {
+      "count": 6,
+      "error": null
+    },
+    "kr_geeknews": {
+      "count": 5,
+      "error": null
+    },
+    "github_ai": {
+      "count": 5,
+      "error": null
+    },
+    "hf_models": {
+      "count": 0,
+      "error": null
+    },
+    "bluesky": {
+      "count": 3,
+      "error": null
+    }
+  },
+  "summarizer": "gemini"
+}
