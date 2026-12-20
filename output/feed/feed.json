@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-20T22:01:28.855981+08:00",
+  "updated_at": "2026-12-20T22:31:08.000566+08:00",
   "entries": [
+    {
+      "title": "阻擋網站上的 Anthropic 流量",
+      "summary": "Robotic 是一個能基於 Anthropic 的 ASN、爬蟲與 IP 地址來阻擋其流量的工具。此工具是為了抗議 Anthropic 對外部使用者限制 AI 研發、卻對自身研究模型無限制的政策而開發。它利用 nftables 規則來阻擋來自指定地址的所有流量。",
+      "url": "https://news.hada.io/topic?id=39354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T22:33:17+09:00",
+      "keywords": [
+        "Anthropic",
+        "Robotic",
+        "nftables",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "[安광섭 AI 綜合] AI 時代的「螃蟹籠」：羞恥的自畫像",
       "summary": "AI 讓繪畫、編寫程式與研究等任務的入門門檻大幅降低，使許多人能輕易跨出第一步。然而，面對身邊的人突然產生成就時，人們往往會產生複雜的心態與嫉妒。作者認為面對 AI 時代，如何調適這種競爭心態將是關鍵的分水嶺。",
@@ -7768,36 +7784,6 @@
         "VRAM"
       ],
       "related": []
-    },
-    {
-      "title": "Lutnick 就 Megaspeed 延遲制裁案作證，參議員追問內情",
-      "summary": "商務部長 Howard Lutnick 針對 Nvidia 相關醜聞出席參議院銀行委員會作證。參議員質疑為何儘管有四個機構敦促行動，商務部仍延遲將 Megaspeed 列入黑名單。",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T14:30:22+00:00",
-      "keywords": [
-        "Howard Lutnick",
-        "Megaspeed",
-        "Nvidia"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cellebrite 將具代理功能的 AI 平台拓展至 Genesys On-Premises",
-      "summary": "Cellebrite 宣布將其專為數位調查打造的 agentic AI 平台擴展至 Genesys On-Premises。這項應用為具備離線需求的機構與組織提供了更廣泛的 AI 支援。",
-      "url": "https://zdnet.co.kr/view/?no=20261217231004",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T23:10:04+09:00",
-      "keywords": [
-        "Cellebrite",
-        "agentic AI",
-        "Genesys On-Premises"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7842,7 +7828,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -7890,7 +7876,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
