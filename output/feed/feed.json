@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:49:16.578023+08:00",
+  "updated_at": "2026-12-20T09:55:42.928621+08:00",
   "entries": [
     {
       "title": "LLM 在醫療診斷與日常應用中的潛在影響",
@@ -28,6 +28,36 @@
         "GTA 6",
         "Claude",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ming-Image Design Layer - 將單張圖片分離為多個可編輯圖層的 AI 模型",
+      "summary": "這是一個擁有 60 億參數的 AI 模型，能將單張合併的圖片拆分為帶透明背景且可獨立編輯的 RGBA 圖層。它適用於海報與商品圖設計，並允許使用者指定圖層數量或透過提示詞說明要包含的元素。",
+      "url": "https://news.hada.io/topic?id=39333&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T09:40:02+09:00",
+      "keywords": [
+        "Ming-Image Design Layer",
+        "AI 模型",
+        "影像編輯"
+      ],
+      "related": []
+    },
+    {
+      "title": "不要支付 Claude API 費用",
+      "summary": "根據 Artificial Analysis 的 Intelligence Index 顯示，除了 Claude Fable 5.2 之外，其他 Claude 模型都有性價比更高的競爭對手。由於 Claude 在相同任務中通常會消耗更多 Token，因此選擇模型時應比較實際的作業成本。",
+      "url": "https://news.hada.io/topic?id=39332&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T09:34:32+09:00",
+      "keywords": [
+        "Claude",
+        "API",
+        "Artificial Analysis"
       ],
       "related": []
     },
@@ -9329,67 +9359,6 @@
         "Google",
         "Gemini Titanium",
         "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "明年公用軟體去哪買？「KONAVI」平台讓 4447 億預算需求一目了然",
-      "summary": "韓國商用人工智慧軟體協會營運的 AI 與軟體資訊入口網站「KONAVI」公開了 2027 年公用部門軟體採購預期資料。這讓外界能夠清晰掌握各機構採購商用軟體與 SaaS 的時程與需求。",
-      "url": "https://zdnet.co.kr/view/?no=20261217100030",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:54:07+09:00",
-      "keywords": [
-        "KONAVI",
-        "SaaS",
-        "公用軟體"
-      ],
-      "related": []
-    },
-    {
-      "title": "用同款 AI 結果卻不同？Canva CPO 點出核心關鍵能力",
-      "summary": "Canva 共同創辦人兼 CPO 認為，在 AI 時代中，審美感、判斷力與故事講述能力是決定創作競爭力的關鍵。即使使用相同的 AI 工具，根據參考資料與訊息側重點的不同，最終呈現的設計品質也會大相逕庭。",
-      "url": "https://zdnet.co.kr/view/?no=20261217100635",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:53:51+09:00",
-      "keywords": [
-        "Canva",
-        "CPO",
-        "AI 創作"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國 4 個州聯合起訴 AI 企業：對缺乏安全驗證的高風險 AI 開發踩煞車",
-      "summary": "美國四個州政府的法務長向法院對 OpenAI、Google、Anthropic 等主要 AI 企業提起訴訟。他們指控這些企業在技術競爭中忽視了足夠的安全性，開發並部署了高風險的 AI 技術。",
-      "url": "https://zdnet.co.kr/view/?no=20261217102834",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:53:25+09:00",
-      "keywords": [
-        "AI 監管",
-        "OpenAI",
-        "Google",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮",
-      "summary": "Fed 高官示警 AI 融資風險，恐致市場崩跌及信貸緊縮",
-      "url": "https://finance.technews.tw/2026/12/17/fed-official-warns-ai-financing-risks-market-crash-credit-crunch/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T01:50:37+00:00",
-      "keywords": [
-        "Fed",
-        "AI 融資",
-        "信貸緊縮"
       ],
       "related": []
     }
