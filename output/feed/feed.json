@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-21T01:31:45.431834+08:00",
+  "updated_at": "2026-12-21T02:01:20.553053+08:00",
   "entries": [
+    {
+      "title": "2026年被低估的一課：政府對AI實驗室與應用的影響力",
+      "summary": "2026年一個被低估的教訓是，政府對於AI實驗室的運作以及產品發布具有相當大的掌控力。預期受政府影響較深的職業（如醫生、律師、教師）將會放緩AI的導入，並要求在某些工作流程中必須由人類來執行。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n54llb4hck2q",
+      "category": "產業",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-20T17:51:02.346000+00:00",
+      "keywords": [
+        "AI Labs",
+        "government",
+        "regulation"
+      ],
+      "related": []
+    },
     {
       "title": "Timothée Chalamet 在 SNL 結尾呼籲建立 AI 防護機制",
       "summary": "演員 Timothée Chalamet 在主持「Saturday Night Live」節目尾聲時，表達了對人工智慧產業缺乏規範的擔憂並呼籲建立防護機制。此舉反映出影視從業人員對 AI 發展帶來的潛在衝擊日益感到不安。",
@@ -7415,131 +7430,6 @@
         "Android"
       ],
       "related": []
-    },
-    {
-      "title": "Meta 的 Muse 成為你應用程式的聲音",
-      "summary": "Meta 推出了驅動 Muse 語音互動的相同模型，並正式提供給開發者使用。這讓第三方應用程式也能輕鬆整合高品質的語音互動功能。",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T18:00:31+00:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "語音互動",
-        "開發者工具"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 現在支援以語音觸發任務、撰寫電子郵件與即時翻譯",
-      "summary": "Anthropic 的 Claude 推出新功能，允許使用者透過語音觸發任務、撰寫電子郵件，甚至能與其他人進行即時對話翻譯。這些更新大幅提升了日常辦公與跨語言溝通的便利性。",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T18:00:08+00:00",
-      "keywords": [
-        "Claude",
-        "語音助理",
-        "即時翻譯",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 PyTorch 微調 NVIDIA Nemotron 3.5 Decision",
-      "summary": "NVIDIA 開發者部落格介紹了如何使用 PyTorch 來微調 Nemotron 3.5 Decision 模型。這讓開發者能更容易地將該模型應用於決策相關的任務中。",
-      "url": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-17T18:00:00+00:00",
-      "keywords": [
-        "Nvidia",
-        "Nemotron",
-        "PyTorch",
-        "模型微調"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral 5 Flash",
-      "summary": "Mistral 發布了全新的 Mistral 5 Flash 模型。該模型具備高效能與輕量特性，針對效能與效率進行了優化。",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "category": "新模型",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-17T17:56:25+00:00",
-      "keywords": [
-        "Mistral",
-        "Flash"
-      ],
-      "related": []
-    },
-    {
-      "title": "Granite Switch 4.1.2：以 Granite Switch 擴充前沿模型",
-      "summary": "Hugging Face 釋出了關於 Granite Switch 4.1.2 的更新，探討如何利用 Granite Switch 來擴充前沿模型的能力。這為模型架構與組合提供了新的可能性。",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-      "category": "新模型",
-      "score": 6,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-17T17:52:43+00:00",
-      "keywords": [
-        "Granite Switch",
-        "Hugging Face",
-        "模型擴充"
-      ],
-      "related": []
-    },
-    {
-      "title": "PyTorch 2.16 發布日誌",
-      "summary": "PyTorch 官方正式發布了 PyTorch 2.16 版本。本次更新包含在 torch.distributed._transport 中支援 Mooncake 備用後端以連接分散式系統。",
-      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:pytorch",
-      "published_at": "2026-12-17T17:45:48+00:00",
-      "keywords": [
-        "PyTorch",
-        "PyTorch 2.16",
-        "Mooncake",
-        "分散式訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 董事會被要求明年就晶片走私案出庭作證",
-      "summary": "美國國會議員對 Nvidia 在涉嫌將 AI 晶片走私至中國的事件中所扮演的角色感到不滿，要求其董事會明年公開作證以尋求更多答案。此事件涉及嚴格的晶片出口管制與地緣政治議題。",
-      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T17:42:57+00:00",
-      "keywords": [
-        "Nvidia",
-        "晶片走私",
-        "美國國會",
-        "出口管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "CCCL 中的彈性浮點數精度與分析",
-      "summary": "NVIDIA 發布了關於 CCCL 中彈性浮點數精度與分析的技術更新。這有助於開發者在高效能運算中更靈活地處理數值精度問題。",
-      "url": "https://developer.nvidia.com/blog/flexible-floating-point-precision-and-analysis-in-cccl/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:nvidia_dev",
-      "published_at": "2026-12-17T17:39:15+00:00",
-      "keywords": [
-        "NVIDIA",
-        "CCCL",
-        "浮點數精度",
-        "高效能運算"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7584,7 +7474,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
@@ -7632,7 +7522,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
@@ -7672,7 +7562,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
