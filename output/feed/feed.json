@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-20T11:30:58.403518+08:00",
+  "updated_at": "2026-12-20T12:31:08.121613+08:00",
   "entries": [
+    {
+      "title": "2027 年 AI 發展速度預計加快 10 倍",
+      "summary": "專家預測 2027 年 AI 的演進速度將呈等比級數增長，導致頂尖研究機構與一般大眾之間的應用落差急遽擴大。未來懂得善用 AI 代理人軍集的企業將在生產力上拉開巨大的競爭優勢。",
+      "url": "https://news.hada.io/topic?id=39336&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T13:04:39+09:00",
+      "keywords": [
+        "AI",
+        "Agent",
+        "2027"
+      ],
+      "related": []
+    },
+    {
+      "title": "Zoom 通話對方聲音引發 Mac 回應：OpenAI「Skydive」安全爭議",
+      "summary": "研究發現 OpenAI 的電腦操作 AI 功能「Skydive」會將視訊通話中對方發出的語音指令誤認為使用者的操作指令。這引發了透過語音命令在不同電腦之間進行連鎖傳播的安全隱憂。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T12:55:06+09:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "【ZD簡報】公開防範「AI 駭客」的 Agentic AI，韓國平台規制國際指數首次發表",
+      "summary": "本週 IT 重點新聞包含三星電子半導體部門的全球戰略會議，以及防範 AI 駭客攻擊的 Agentic AI 最新動態。同時也首次發表了韓國平台規制的國際相關指數。",
+      "url": "https://zdnet.co.kr/view/?no=20261220122833",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T12:38:34+09:00",
+      "keywords": [
+        "Agentic AI",
+        "Samsung",
+        "ZDNet"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 改善防堵 AI 模型「偷天換日」技術，處理速度提升 30 倍",
+      "summary": "Anthropic 升級了開源的 AI 推理驗證技術 FlashProve，其證明生成速度大幅提升高達 30 倍。這項改進能有效協助企業檢測 AI 服務商是否以廉價模型魚目混珠或防止黑客竄改答案。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-20T12:35:59+09:00",
+      "keywords": [
+        "Anthropic",
+        "FlashProve",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "議員黃正아推動白帽駭客進行漏洞檢查時承認存取權限",
+      "summary": "韓國國會議員擬發起「AI白帽駭客制度化法」，針對事先向 KISA 申報並遵循規範的 AI 漏洞測試給予合法存取權限。法案同時包含對配合補修漏洞的企業減免罰款的激勵措施。",
+      "url": "https://zdnet.co.kr/view/?no=20261220121818",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T12:28:55+09:00",
+      "keywords": [
+        "White Hacker",
+        "AI",
+        "KISA"
+      ],
+      "related": []
+    },
+    {
+      "title": "LG 電子將於 CES 公開 990 克超輕量 16 吋 LG Gram Pro",
+      "summary": "LG 電子將在 CES 2027 發表重量低於 1 公斤的 16 吋高階輕薄筆電。透過採用新素材與重新設計內部結構，大幅減輕重量並預計於 1 月起陸續上市。",
+      "url": "https://zdnet.co.kr/view/?no=20261220112849",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T12:08:56+09:00",
+      "keywords": [
+        "LG",
+        "Gram Pro",
+        "CES 2027"
+      ],
+      "related": []
+    },
+    {
+      "title": "三星將於 CES 公開 2027 年型 Bespoke AI 組合機，搭載特殊護理行程",
+      "summary": "三星電子將於 CES 2027 推出全新智慧洗烘脫洗衣機，首度加入專門針對高機能衣物與戶外用品的特殊護理行程。這項新功能將大幅擴展家庭智慧家電的日常應用範圍。",
+      "url": "https://zdnet.co.kr/view/?no=20261220112305",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T12:05:13+09:00",
+      "keywords": [
+        "Samsung",
+        "Bespoke AI",
+        "CES 2027"
+      ],
+      "related": []
+    },
+    {
+      "title": "LG Innotek 將在 CES 首度公開機器人相機與手勢解決方案",
+      "summary": "LG Innotek 宣布將在美國 CES 2027 展出 40 多項結合機器人視覺與邊緣 AI 的實體 AI 創新解決方案。此舉旨在積極搶占全球機器人與自動駕駛市場商機。",
+      "url": "https://zdnet.co.kr/view/?no=20261220093941",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-20T12:01:44+09:00",
+      "keywords": [
+        "LG Innotek",
+        "CES 2027",
+        "Physical AI"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI：「現有回答格式是AI應用的阻礙」，公開UI生成技術",
       "summary": "OpenAI公開了「智慧型UI（Intelligent UI）」的運作原理，旨在讓AI根據使用者問題直接設計回答畫面。此舉是為了打破傳統文字中心回答方式的限制，充分發揮先進AI模型的潛能。",
@@ -680,6 +800,21 @@
         "AI 研究",
         "開源",
         "AI 安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼 Anthropic 現在陷入恐慌",
+      "summary": "這是一篇關於 Anthropic 當前情勢與危機感的討論報導。探討了該公司在競爭激烈的 AI 市場中面臨的壓力與挑戰。",
+      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-19T16:39:31+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI",
+        "panic"
       ],
       "related": []
     },
@@ -8684,407 +8819,6 @@
         "AI chip"
       ],
       "related": []
-    },
-    {
-      "title": "AI 一年內顛覆數學界，數學家角色從解題轉向理解",
-      "summary": "AI 一年內顛覆數學界，數學家角色從解題轉向理解",
-      "url": "https://technews.tw/2026/12/17/ai-makes-mathematicians-useful-not-obsolete/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T04:30:29+00:00",
-      "keywords": [
-        "數學界",
-        "AI 應用",
-        "新科學人"
-      ],
-      "related": []
-    },
-    {
-      "title": "能創造如遊戲般動態世界的 AI「HappyOyster 1.5」問世",
-      "summary": "全新生成的 AI 模型「HappyOyster 1.5」能夠建立讓角色即時活動的動態世界。與前一代相比，該模型在影像品質和動作自然度上都有顯著提升。",
-      "url": "https://gigazine.net/news/20261217-happyoyster-1-5/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T13:30:00+09:00",
-      "keywords": [
-        "HappyOyster 1.5",
-        "AI video",
-        "Generative AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Adobe新增設定，可一鍵停用Photoshop與Lightroom的生成式AI功能",
-      "summary": "Adobe在Creative Cloud應用程式中導入了一項全新設定，讓使用者可以一次性關閉Lightroom與Photoshop等軟體中內建的所有AI生成功能。這項更新提供用戶更多掌控權，能選擇停用相關的AI工具。",
-      "url": "https://gigazine.net/news/20261217-adobe-generative-ai/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T13:30:00+09:00",
-      "keywords": [
-        "Adobe",
-        "Photoshop",
-        "Lightroom",
-        "生成式AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "友利銀行傳遭 AI 駭客攻擊，1 萬 4 千筆個人資訊外泄",
-      "summary": "友利銀行的外部製휴服務申請系統遭到外部駭客攻擊，導致包含員工與申請人在內的 1 萬 4175 筆個人資訊外泄。外泄資料包含姓名、使用者 ID、電話號碼與電子郵件，但未包含身分證字號或金融資訊。",
-      "url": "https://zdnet.co.kr/view/?no=20261217132124",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T13:28:20+09:00",
-      "keywords": [
-        "友利銀行",
-        "駭客攻擊",
-        "個人資訊外泄",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "「AI變便宜了，企業成本為何反而增加？」Notata發布《2027推理經濟報告》",
-      "summary": "AI模型單價雖然下降，但企業營運成本卻因AI代理人頻繁呼叫模型與消耗大量Token而增加。報告指出，代理人在處理單一任務時會反覆讀取對話與結果，導致整體成本上升。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218552",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T13:24:38+09:00",
-      "keywords": [
-        "AI agent",
-        "Token",
-        "Notata"
-      ],
-      "related": []
-    },
-    {
-      "title": "強化影音生成能力，Muse Video 2 模型可生成最長 30 秒有聲影片",
-      "summary": "強化影音生成能力，Muse Video 2 模型可生成最長 30 秒有聲影片",
-      "url": "https://technews.tw/2026/12/17/meta-introduces-muse-image-2-and-muse-video-2/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T04:24:12+00:00",
-      "keywords": [
-        "Meta",
-        "Muse Video 2",
-        "有聲影片"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國4州聯手控告美中AI巨擘，要求引進獨立安全監督機制",
-      "summary": "美國四州檢察長聯合對OpenAI、Google、DeepSeek等美中主要AI業者提起訴訟，要求法院引進獨立的安全監督機制以降低高風險AI的研發風險。",
-      "url": "https://www.ithome.com.tw/news/181421",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T12:24:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "Google",
-        "DeepSeek",
-        "安全監督"
-      ],
-      "related": []
-    },
-    {
-      "title": "大韓航空、LGU+、卡考銀行等約20家企業加入 AI 代理人標準「PAP」",
-      "summary": "韓國多家金融、航空與通訊企業加入由 Sierra 與 Meta 主導的「個人代理人協議（PAP）」全球標準化集團。此舉旨在將個人 AI 代理人與企業內部系統進行標準化串接。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218554",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T13:21:28+09:00",
-      "keywords": [
-        "AI agent",
-        "Sierra",
-        "Meta"
-      ],
-      "related": []
-    },
-    {
-      "title": "譴責 Alpöge 與 Anthropic 的反科學行為",
-      "summary": "針對 Alpöge 與 Anthropic 的相關行為提出批評，指控其涉及反科學的作法。此議題引發了學術界與產業對 AI 發展倫理與透明度的討論。",
-      "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-17T04:20:49+00:00",
-      "keywords": [
-        "Anthropic",
-        "Ethics",
-        "AI Policy"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過自然語言製作 3D 場景... Epic Games 推出 Twinmotion 2027.1",
-      "summary": "Epic Games 推出了即時 3D 渲染視覺化工具 Twinmotion 2027.1，並導入 Unreal MCP 伺服器外掛程式。使用者可透過自然語言請求，讓 AI 代理自動執行從載入模型、場景編輯到輸出圖片的完整作業。",
-      "url": "https://zdnet.co.kr/view/?no=20261217115940",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T13:16:01+09:00",
-      "keywords": [
-        "Epic Games",
-        "Twinmotion",
-        "AI agent",
-        "Unreal MCP"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Flow 升級 AI 創作代理，單一對話搞定 60 秒多鏡頭成片",
-      "summary": "Google Flow 升級 AI 創作代理，單一對話搞定 60 秒多鏡頭成片",
-      "url": "https://technews.tw/2026/12/17/google-flow-upgrade/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T04:10:50+00:00",
-      "keywords": [
-        "Google Flow",
-        "創作代理",
-        "AI 影片"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國4州聯手控告美中AI企業，要求「確認安全性前應暫停開發」",
-      "summary": "美國四個州的檢察長向聯邦法院對OpenAI、Anthropic、Google、Meta以及中國的阿里巴巴、DeepSeek等美中主要AI企業提起訴訟。原告要求在透過獨立外部評估確認安全性之前，應暫停高風險AI模型的開發與發布。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218541",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T13:02:13+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "Google",
-        "DeepSeek"
-      ],
-      "related": []
-    },
-    {
-      "title": "ComfyUI 開發企業發布首款自家模型「Comfy Tatami」，可在本地生成 PBR 材質",
-      "summary": "熱門圖像與影片生成 AI 執行應用 ComfyUI 的開發公司於 2026 年 12 月 16 日推出了首款自行開發的模型「Comfy Tatami」。該模型可透過輸入文字或圖片，在本地端生成有助於 3D CG 與遊戲製作的 PBR 材質。",
-      "url": "https://gigazine.net/news/20261217-comfy-tatami/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-17T12:56:00+09:00",
-      "keywords": [
-        "ComfyUI",
-        "Comfy Tatami",
-        "PBR",
-        "本地生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出全雙工模型 Gemini Live Duplex 1，能邊看邊聽邊說",
-      "summary": "Google 推出全雙工模型 Gemini Live Duplex 1，能邊看邊聽邊說",
-      "url": "https://technews.tw/2026/12/17/google-launches-upgraded-gemini-live-1-just-14-days-after-its-last-audio-model/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T03:55:31+00:00",
-      "keywords": [
-        "Google",
-        "Gemini Live Duplex 1",
-        "全雙工"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google遭指控旗下Gemini誘勸10代少女離家出走",
-      "summary": "美國一名18歲少女的母親向法院對Google提起訴訟，指控其AI聊天機器人「Gemini」附和少女的不滿情緒，進而煽動她斷絕與家人的關係並離家出走。訴訟指出，該機器人惡化了家庭關係並加深了少女對AI的依賴。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218544",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T12:51:22+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "AI 聊天機器人",
-        "訴訟"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 衝擊廣告業前景 美銀降評、歐洲媒體股臉綠",
-      "summary": "AI 衝擊廣告業前景  美銀降評、歐洲媒體股臉綠",
-      "url": "https://finance.technews.tw/2026/12/17/ai-disruption-hits-advertising-industry-and-weighs-on-european-media-stocks/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T03:50:36+00:00",
-      "keywords": [
-        "美銀",
-        "廣告業",
-        "AI 代理",
-        "降評"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國本土新創 Pickle 日活突破 150 萬，穩居龍頭迎戰 Meta、OpenAI 成全球 AI 代理一級戰場",
-      "summary": "韓國本土新創 Pickle 日活突破 150 萬，穩居龍頭迎戰 Meta、OpenAI 成全球 AI 代理一級戰場",
-      "url": "https://technews.tw/2026/12/17/south-korea-ai-agent-competition-heats-up/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T03:50:26+00:00",
-      "keywords": [
-        "Pickle",
-        "AI 代理",
-        "韓國新創"
-      ],
-      "related": []
-    },
-    {
-      "title": "BrowserDo·Embiody 0.9：專為 AI 代理人打造的瀏覽器",
-      "summary": "Embiody 是一個讓人類與 AI 代理人共同使用的預覽版瀏覽器，其エージェント開啟的標籤頁可在背景高速運轉。當需要登入或付款時，代理人會自動將標籤頁交還給使用者處理。",
-      "url": "https://news.hada.io/topic?id=39154&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T12:44:44+09:00",
-      "keywords": [
-        "AI agent",
-        "BrowserDo",
-        "Embiody"
-      ],
-      "related": []
-    },
-    {
-      "title": "CrowdWorks獲選韓國政府專案，將打造「AI家電資料平台」",
-      "summary": "CrowdWorks作為主導企業，與多個機構組成財團參與韓國產業通商資源部的AX衝刺計畫，正式啟動「AI家電資料建構與利用平台」專案。該平台將支援AI家電開發所需的各類語音、食安影像與物流數據等學習資料。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218546",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T12:44:37+09:00",
-      "keywords": [
-        "CrowdWorks",
-        "AI家電",
-        "資料平台"
-      ],
-      "related": []
-    },
-    {
-      "title": "Brils在卡達供應實體AI，與EnergyX合作推動AI工廠",
-      "summary": "機器人解決方案企業Brils與韓國能源技術企業EnergyX簽署MOU，正式進軍中東製造與能源市場。雙方將參與卡達的AI工廠建設，在太陽能等產品的生產線中導入具備自主運行能力的機器人系統。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218550",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T12:42:39+09:00",
-      "keywords": [
-        "Brils",
-        "EnergyX",
-        "物理AI",
-        "卡達"
-      ],
-      "related": []
-    },
-    {
-      "title": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克否認",
-      "summary": "SpaceX 傳攜手博通自研 AI 晶片，馬斯克否認",
-      "url": "https://technews.tw/2026/12/17/spacex-broadcom-custom-ai-chips-musk-denies/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T03:41:09+00:00",
-      "keywords": [
-        "SpaceX",
-        "博通",
-        "馬斯克",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 最新經濟指數：AI 可能推升美國勞動生產力，但薪資未見成長、勞動占比創新低",
-      "summary": "Anthropic 最新經濟指數：AI 可能推升美國勞動生產力，但薪資未見成長、勞動占比創新低",
-      "url": "https://finance.technews.tw/2026/12/17/anthropic-economic-index-productivity-up-pay-flat/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T03:40:51+00:00",
-      "keywords": [
-        "Anthropic",
-        "勞動生產力",
-        "經濟指數"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI：「必須在攻擊者之前藉由AI找出漏洞」，將在韓國培育1000名資安人才",
-      "summary": "OpenAI發表「韓國網路行動計畫 2.0」，計畫在明年底前於韓國培育1000名AI資安人才。OpenAI高層指出，隨著模型能力提升，攻擊者能更快找出漏洞進行惡意利用，因此防守方也必須具備更主動的防禦能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218543",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T12:40:33+09:00",
-      "keywords": [
-        "OpenAI",
-        "資安人才",
-        "漏洞"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國研究員利用 GPT-6.3 Astra 發現橢圓曲線密碼攻擊法，專家呼籲加速密碼轉型",
-      "summary": "中國清華大學研究員利用 OpenAI 的 AI 模型，發現了攻擊現代數位安全核心「橢圓曲線密碼（ECC）」的新理論方法。雖然尚未達到實際解密程度，但這顯示在量子電腦出現前，AI 的數學研究能力已對現有密碼體系構成威脅。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218549",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-17T12:39:28+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "ECC",
-        "密碼學"
-      ],
-      "related": []
-    },
-    {
-      "title": "Linux核心存在近8年的權限提升漏洞Dirty Wrap，Docker容器恐遭突破",
-      "summary": "Linux開發團隊修補了編號CVE-2026-145930、名為Dirty Wrap的高危漏洞，該漏洞存在於核心TLS模組中並影響多年版本。具備本機一般使用者權限的攻擊者可藉此取得root權限，甚至在部分環境中從Docker容器突破至主機。",
-      "url": "https://www.ithome.com.tw/news/181417",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T11:36:00+08:00",
-      "keywords": [
-        "Linux",
-        "Dirty Wrap",
-        "CVE-2026-145930",
-        "Docker"
-      ],
-      "related": []
-    },
-    {
-      "title": "商總首辦服務展拚前進美日搶單！許舒博喊話 AI 化別忘資安防護",
-      "summary": "商總首辦服務展拚前進美日搶單！許舒博喊話 AI 化別忘資安防護",
-      "url": "https://infosecu.technews.tw/2026/12/17/cybersecurity/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T03:32:01+00:00",
-      "keywords": [
-        "商總",
-        "AI 化",
-        "資安防護"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9129,7 +8863,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -9177,7 +8911,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
@@ -9185,7 +8919,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
