@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-20T18:01:01.359695+08:00",
+  "updated_at": "2026-12-20T18:31:14.128410+08:00",
   "entries": [
+    {
+      "title": "LLM 與決策模型的使用區分標準",
+      "summary": "LLMと意志決定モデルの使い分けの基準",
+      "url": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-20T19:00:00+09:00",
+      "keywords": [
+        "LLM",
+        "Jev",
+        "TypeSafe AI"
+      ],
+      "related": []
+    },
     {
       "title": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
       "summary": "針對近期 AI 伺服器流入中國的走私疑雲持續擴大，台灣供應鏈出口管控備受關注。華碩董事長施崇棠表示，公司已採取主動暫停部分東南亞出貨的因應措施。",
@@ -7763,67 +7778,6 @@
         "semiconductor"
       ],
       "related": []
-    },
-    {
-      "title": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案",
-      "summary": "台灣 AI 伺服器供應鏈再傳晶片外流事件，鴻海旗下鴻佰科技爆發內鬼案。此事件凸顯高階 AI 晶片在供應鏈管理與資安防護上的漏洞。",
-      "url": "https://technews.tw/2026/12/17/ingrasys-nvidia-ai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T10:27:18+00:00",
-      "keywords": [
-        "鴻海",
-        "AI 晶片",
-        "供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺北榮總導入 16 張 B300 GPU 擴充算力，強化醫療 AI 研發",
-      "summary": "臺北榮總為因應 AI 算力需求，增設二號雲並導入 16 張 B300 GPU，與原有系統分工支援臨床應用與模型訓練。此舉將推動醫療 AI 全生命週期管理，並專注於多模態醫療 AI 的開發。",
-      "url": "https://www.ithome.com.tw/news/181456",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-17T18:14:00+08:00",
-      "keywords": [
-        "臺北榮總",
-        "醫療AI",
-        "B300"
-      ],
-      "related": []
-    },
-    {
-      "title": "KT擴大代理型與實體AI安全性評估",
-      "summary": "韓國電信公司KT發布2026年負責任的AI報告，將AI安全性和信賴性評估範圍擴大至代理型AI與實體AI。此舉旨在透過技術開發與實踐活動，確保AI在自主行動與物理環境運作時的安全性。",
-      "url": "https://zdnet.co.kr/view/?no=20261217170750",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T19:12:59+09:00",
-      "keywords": [
-        "KT",
-        "agentic AI",
-        "physical AI",
-        "AI safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國企業新招規避美國 AI 算力管制，微信赫見有人兜售輝達晶片",
-      "summary": "面對美國嚴格的 AI 晶片管制，中國科技巨頭正尋求赴美租用資料中心等替代方案。同時，市場上亦出現透過非法管道兜售輝達晶片的現象。",
-      "url": "https://technews.tw/2026/12/17/chinese-companies-evade-us-ai-controls-nvidia-chips-wechat/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T10:10:49+00:00",
-      "keywords": [
-        "晶片管制",
-        "Nvidia",
-        "中國"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7932,7 +7886,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
