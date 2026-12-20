@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-21T03:01:25.792664+08:00",
+  "updated_at": "2026-12-21T03:31:24.807333+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：n8n-io/n8n",
+      "summary": "GitHub 熱門 AI 專案：n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-20T19:23:34+00:00",
+      "keywords": [
+        "n8n",
+        "workflow",
+        "automation",
+        "TypeScript"
+      ],
+      "related": []
+    },
+    {
+      "title": "40C3 活動日程表公佈",
+      "summary": "40C3 행사 일정표",
+      "url": "https://news.hada.io/topic?id=39365&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T04:03:12+09:00",
+      "keywords": [
+        "40C3",
+        "security",
+        "AI",
+        "software development"
+      ],
+      "related": []
+    },
     {
       "title": "2026年被低估的一課：政府對AI實驗室與應用的影響力",
       "summary": "2026年一個被低估的教訓是，政府對於AI實驗室的運作以及產品發布具有相當大的掌控力。預期受政府影響較深的職業（如醫生、律師、教師）將會放緩AI的導入，並要求在某些工作流程中必須由人類來執行。",
@@ -7262,51 +7294,6 @@
         "AI agents"
       ],
       "related": []
-    },
-    {
-      "title": "小管線可以成為大生意—如果 Autofac 能將其自動化",
-      "summary": "創投界正逐步深入工業硬體的細節與基石尋找新機會，Autofac 正試圖將小型管線的製造與相關流程自動化。這顯示出 AI 與自動化技術正逐漸滲透到傳統的工業硬體製造領域。",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T19:30:32+00:00",
-      "keywords": [
-        "Autofac",
-        "Industrial Hardware",
-        "Automation"
-      ],
-      "related": []
-    },
-    {
-      "title": "為 Molmo 3 的 vLLM 添加分割與無文字指向功能",
-      "summary": "vLLM 正在擴充功能，為 Molmo 3 模型加入影像分割（segmentation）與無文字指向（text-free pointing）的能力。這有助於提升視覺語言模型在處理空間與物件對應時的效能。",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-17T19:24:18+00:00",
-      "keywords": [
-        "vLLM",
-        "Molmo 3",
-        "Segmentation"
-      ],
-      "related": []
-    },
-    {
-      "title": "LG 宣布在其 2027 年顯示器中推出「AI sidekick」軟體",
-      "summary": "透過全新推出的 AIbyME 軟體，LG 的 2027 年顯示器將能具備一個專門用來執行 chatbot 的螢幕區域。這項功能將 AI 助理直接整合至硬體顯示器中，提升使用者互動性。",
-      "url": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-17T19:18:22+00:00",
-      "keywords": [
-        "LG",
-        "AI sidekick",
-        "AIbyME"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7399,7 +7386,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
