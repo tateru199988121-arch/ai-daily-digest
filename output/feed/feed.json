@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T09:02:01.352154+08:00",
+  "updated_at": "2026-12-20T09:30:52.678372+08:00",
   "entries": [
     {
       "title": "主機專用《GTA 6》上市兩週內於 PC 執行，AI 同時加速非法複製",
@@ -9440,150 +9440,6 @@
         "DeepSeek"
       ],
       "related": []
-    },
-    {
-      "title": "路透：SpaceX 攜博通研發 AI 晶片，擬委託台積電代工",
-      "summary": "路透：SpaceX 攜博通研發 AI 晶片，擬委託台積電代工",
-      "url": "https://technews.tw/2026/12/17/spacex-developing-in-house-ai-chip-with-broadcom/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T01:30:33+00:00",
-      "keywords": [
-        "SpaceX",
-        "博通",
-        "台積電",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "UDM更名為「한컴UDM」，強化AI基礎行銷事業",
-      "summary": "한컴集團旗下的綜合行銷企業UDM宣佈將公司名稱更改為「한컴UDM」並公開新的企業識別（CI）。此舉旨在維持品牌資產的同時，提升身為한컴集團成員的歸屬感與對外品牌知名度。",
-      "url": "https://zdnet.co.kr/view/?no=20261217102827",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:28:37+09:00",
-      "keywords": [
-        "한컴유디엠",
-        "UDM",
-        "AI",
-        "마케팅"
-      ],
-      "related": []
-    },
-    {
-      "title": "「Claude for Outlook」正式推出，Excel、PowerPoint、Word 整合全數到位",
-      "summary": "Anthropic 宣布「Claude for Outlook」正式提供使用，隨著先前於 5 月正式公開的 Excel、PowerPoint 和 Word，四大 Office 服務的正式版至此全數湊齊。這項整合讓使用者能在日常辦公軟體中直接運用 AI 能力，大幅提升工作效率。電源、文件與簡報的全面串聯，標誌著 Claude 在企業生產力工具市場的重要進展。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/17/2000004108/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T10:26:43+09:00",
-      "keywords": [
-        "Claude",
-        "Outlook",
-        "Office",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "現代汽車集團迎進三星出身AI與資安專家，實施232人高階主管人事異動",
-      "summary": "現代汽車集團擴大33%的副社長與專務晉升規模，並網羅三星SDS出身的AI與資安專家。此次人事異動總計232人，旨在兼顧經營穩定性與強化車輛技術競爭力及未來新事業。",
-      "url": "https://zdnet.co.kr/view/?no=20261217101501",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:24:28+09:00",
-      "keywords": [
-        "현대차그룹",
-        "AI",
-        "인사",
-        "삼성SDS"
-      ],
-      "related": []
-    },
-    {
-      "title": "오썸피아擴大在全國觀光景點供應XR望遠鏡",
-      "summary": "오썸피아正在擴大結合AI與XR技術的智慧望遠鏡「보라 (BORA)」之供應，最近已在京畿道楊州회암사지與釜山태종대設置。遊客可透過觸控螢幕將即時景觀放大100倍，並一併查詢歷史文化與景點資訊。",
-      "url": "https://zdnet.co.kr/view/?no=20261217102015",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:20:41+09:00",
-      "keywords": [
-        "XR",
-        "보라",
-        "오썸피아",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 發布「Muse Video 2」與「Muse Image 2」，支援長達 30 秒的帶音訊影片生成",
-      "summary": "Meta 推出了「Muse Video 2」影片生成 AI 與「Muse Image 2」圖像生成 AI，並透過 Muse agent 與 API 提供服務。Video 2 支援生成 4 到 30 秒帶有音訊的影片，並具備維持人物與畫風一致性的長片製作能力。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004107/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T10:20:39+09:00",
-      "keywords": [
-        "Meta",
-        "Muse Video 2",
-        "Muse Image 2",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "Pudu Robotics將於CES 2027在北美首次公開人形與半人形機器人",
-      "summary": "全球商用機器人企業Pudu Robotics宣布參加CES 2027，並將展示涵蓋人形機器人在內的6大產品線及具身AI技術。該公司期望實現「從室內到室外、以一個大腦驅動多種機器人」的願景。",
-      "url": "https://zdnet.co.kr/view/?no=20261217101013",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:10:13+09:00",
-      "keywords": [
-        "Pudu Robotics",
-        "CES",
-        "Embodied AI",
-        "휴머노이드"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 的 Muse 現在可以製作圖像和影片，迎接假期的 AI 內容浪潮",
-      "summary": "Meta 的 Muse agent 用戶現在可以生成圖片和影片，並在該社群巨頭的各種應用程式中分享。這可能會帶來新一波的 AI 生成內容。",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T01:09:22+00:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI agent",
-        "video generation"
-      ],
-      "related": []
-    },
-    {
-      "title": "요기요與Kakao AI「Kanana」連動，實現透過Kakaotalk對話訂餐",
-      "summary": "요기요將與Kakao合作，整合進「Kanana Business Connect」夥伴計畫。消費者未來不需安裝獨立外送App，直接透過KakaoTalk對話就能搜尋與進行外送餐點的包裝訂購。雙方預計於明年1月正式推出這項整合服務。",
-      "url": "https://zdnet.co.kr/view/?no=20261217100223",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-17T10:06:31+09:00",
-      "keywords": [
-        "요기요",
-        "카카오",
-        "카나나",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9676,7 +9532,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
