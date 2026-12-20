@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-20T08:01:57.304145+08:00",
+  "updated_at": "2026-12-20T08:30:58.580932+08:00",
   "entries": [
+    {
+      "title": "取消訂閱 Claude 以捍衛 AI 研究開放性",
+      "summary": "「Dump Claude」是一項發起取消訂閱 Anthropic 服務的運動，旨在抗議其 AI 模型開發限制。此舉凸顯了開發者對於 AI 企業限制模型預訓練與研究開放性的擔憂。",
+      "url": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T08:34:21+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Dump Claude"
+      ],
+      "related": []
+    },
     {
       "title": "Google DeepMind AI 安全性研究負責人離職，警告「AI 版車諾比」並呼籲放慢開發速度",
       "summary": "Google DeepMind 負責 AI 內部動作解明團隊的 Neven Nanda 宣布離職，並指出安全研究跟不上 AI 高度化的腳步。他呼籲業界放慢開發速度以防止「AI 版車諾比」，未來將加入非營利組織 METR 參與 AI 風險評估。",
@@ -14,6 +29,21 @@
         "Neven Nanda",
         "METR",
         "AI safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "阿里巴巴公開一次生成長達 45 秒影片的 AI 模型 HappyWan",
+      "summary": "阿里巴巴基於 Wan 與 HappyHorse 開發了次世代 AI 影片生成模型 HappyWan。它能一次生成長達 45 秒的影片、對話、背景音樂與音效，並在多個場景中保持角色與道具的一致性。",
+      "url": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-20T08:00:06+09:00",
+      "keywords": [
+        "HappyWan",
+        "Alibaba",
+        "AI 影片生成"
       ],
       "related": []
     },
@@ -309,6 +339,20 @@
         "Anthropic",
         "license",
         "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM 時代的 Linux",
+      "summary": "探討在大型語言模型（LLM）普及的時代下，Linux 系統所面臨的變化與挑戰。這對於理解 AI 技術如何影響底層作業系統與開發環境具有重要意義。",
+      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-19T16:08:32+00:00",
+      "keywords": [
+        "Linux",
+        "LLM"
       ],
       "related": []
     },
@@ -9573,115 +9617,6 @@
         "API"
       ],
       "related": []
-    },
-    {
-      "title": "Sculta：專為 AI agent 設計的 1.7MB 3D 建模引擎",
-      "summary": "這是一個以 Rust 從頭實作的開源引擎，能讓 AI agent 自動化生成、驗證與修改 3D 模型。它透過簡潔的宣告式語言取代了傳統需要繁複 Python 程式碼的 Blender 操作。",
-      "url": "https://news.hada.io/topic?id=39145&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-17T09:30:02+09:00",
-      "keywords": [
-        "Sculta",
-        "AI agent",
-        "3D modeling",
-        "Rust"
-      ],
-      "related": []
-    },
-    {
-      "title": "融資循環成形？Anthropic 傳籌資買 GPU、輝達擔保",
-      "summary": "融資循環成形？Anthropic 傳籌資買 GPU、輝達擔保",
-      "url": "https://finance.technews.tw/2026/12/17/anthropic-in-talks-for-17-billion-financing-to-buy-nvidia-chips/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T00:25:00+00:00",
-      "keywords": [
-        "Anthropic",
-        "GPU",
-        "Nvidia",
-        "融資"
-      ],
-      "related": []
-    },
-    {
-      "title": "前AI研究人員指控OpenAI與Anthropic為保持競爭力而妥協安全標準",
-      "summary": "OpenAI與Anthropic的前研究人員透過宣誓書指控，商業壓力、員工財務誘因以及激烈的市場競爭，已削弱了這些公司自我審查AI安全實踐的能力。這項指控引發外界對業界AI安全標準的質疑。",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-17T00:21:58+00:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "AI safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "埃及推兒童 AI 憲章，列出四類風險並區分法例與指引",
-      "summary": "埃及推兒童 AI 憲章，列出四類風險並區分法例與指引",
-      "url": "https://technews.tw/2026/12/17/egypt-introduces-ai-charter-for-children/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T00:20:19+00:00",
-      "keywords": [
-        "埃及",
-        "負責任 AI",
-        "兒童安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "評論指出傳統隱私觀念已死，LLM加速普及全天候記錄與分析",
-      "summary": "評論指出，隨著無所不在的記錄普及以及LLM能夠從中萃取意義，傳統的隱私觀念已經失效。這包含聲音、影片甚至是線上足跡的全面解析，引發外界對隱私保護的擔憂。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n4t7fvmn5k2t",
-      "category": "研究",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-17T00:19:19.975000+00:00",
-      "keywords": [
-        "LLM",
-        "隱私",
-        "GPT"
-      ],
-      "related": []
-    },
-    {
-      "title": "不只替 AI 晶片降溫更挑戰鑽石造晶片，新創 Kara 完成 820 萬美元種子輪募資",
-      "summary": "不只替 AI 晶片降溫更挑戰鑽石造晶片，新創 Kara 完成 820 萬美元種子輪募資",
-      "url": "https://technews.tw/2026/12/17/kara-raises-8-million-lab-grown-diamonds-cool-ai-chips/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-17T00:10:45+00:00",
-      "keywords": [
-        "Kara",
-        "AI 晶片",
-        "種子輪募資",
-        "Y Combinator"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google發表「Gemini Live Duplex 1」全雙工AI模型，支援即時語音與視覺互動",
-      "summary": "Google發表了即時語音與視訊對話模型「Gemini Live 1」以及首款全雙工模型「Gemini Live Duplex 1」。其中 Duplex 1 具備邊聽邊說並能辨識影像做出反應的能力，目前已於API Beta版推出。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004104/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-17T09:05:30+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Duplex 1",
-        "全雙工"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9726,7 +9661,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -9774,7 +9709,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
