@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-21T08:01:24.252665+08:00",
+  "updated_at": "2026-12-21T08:31:16.200551+08:00",
   "entries": [
+    {
+      "title": "盤點 2026 年最令人驚豔與失望的科技產品",
+      "summary": "2026 年對 PC 產業而言是充滿矛盾的一年，處理器與半導體製程雖有顯著進步，但也伴隨著不同的市場表現。文章盤點了今年最令人驚豔與失望的科技產品。",
+      "url": "https://technews.tw/2026/12/21/2026-best-worst-tech-products/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T00:00:50+00:00",
+      "keywords": [
+        "PC 產業",
+        "半導體",
+        "2026 科技產品"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLMOps 到 AgentOps",
+      "summary": "新書探討如何將デモ階段的代理程式轉化為可信賴的系統，提供實戰運作標準。內容涵蓋安全治理與運作檢查清單，協助開發者填補建置與控制的落差。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T09:00:00+09:00",
+      "keywords": [
+        "LLMOps",
+        "AgentOps",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 攻擊快到來不及修補，「拔插頭」從禁忌變成資安防線",
+      "summary": "微軟在美國時間 12 月 8 日公布資安警示，面對快速到來且來不及修補的 AI 攻擊，手動「拔插頭」斷網已從資安禁忌變成一項防線。",
+      "url": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T23:50:52+00:00",
+      "keywords": [
+        "微軟",
+        "AI 攻擊",
+        "資安"
+      ],
+      "related": []
+    },
     {
       "title": "Muse Video 2：Meta 推出可生成與編輯帶聲音影片的 AI 模型",
       "summary": "Meta 發布了全新的 AI 模型 Muse Video 2，能根據文字、參考圖片、影片與音訊輸入來生成帶有聲音的影片。它支援 720p 解析度、多種畫面比例，並能維持角色與風格的一致性。這項工具大幅增強了影片生成與編輯的連續性控制。",
@@ -14,6 +59,21 @@
         "Muse Video 2",
         "影片生成",
         "AI  모델"
+      ],
+      "related": []
+    },
+    {
+      "title": "伊利諾大學開發 AI 3D 掃描，一般照片 10 秒內量測、誤差 0.1 公釐",
+      "summary": "美國伊利諾大學香檳分校研究人員開發了以 AI 驅動的 3D 掃描技術，能夠利用一般照片重建實體物件。該技術可在不到 10 秒內完成量測，且誤差僅 0.1 公釐。",
+      "url": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T23:40:43+00:00",
+      "keywords": [
+        "AI",
+        "3D 掃描",
+        "伊利諾大學"
       ],
       "related": []
     },
@@ -45,6 +105,51 @@
         "Dalpa",
         "融資",
         "世界模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "人人都買得到 AI 模型，行為數據才是企業難以被複製的競爭優勢",
+      "summary": "隨著企業加速導入人工智慧，市場的競爭優勢來源正在改變。最新觀點指出，真正難以被對手複製的關鍵已不再是 AI 模型本身，而是行為數據。",
+      "url": "https://technews.tw/2026/12/21/enterprise-ai-behavioral-data-core-asset/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T23:20:37+00:00",
+      "keywords": [
+        "AI 模型",
+        "行為數據",
+        "競爭優勢"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 從 2027 年 1 月起為員工設每月 AI Token 預算，依五類職能分配額度",
+      "summary": "Meta 據報將於 2027 年 1 月起為全職員工推出每月 AI Token 預算，藉此控制內部的 AI 使用成本。這項政策將依據五類不同的職能來分配相應的額度。",
+      "url": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T23:10:49+00:00",
+      "keywords": [
+        "Meta",
+        "AI Token",
+        "預算"
+      ],
+      "related": []
+    },
+    {
+      "title": "通訊架構由地面延伸至太空，供應鏈全面轉型以克服傳輸瓶頸",
+      "summary": "隨著 3GPP 6G 標準化邁向關鍵階段，通訊產業發展將聚焦於 AI 原生架構。此轉型旨在克服傳輸瓶頸，推動通訊架構由地面延伸至太空。",
+      "url": "https://technews.tw/2026/12/21/ground-to-space-communication-architecture-supply-chain-transformation-transmission-bottlenecks/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-20T23:00:19+00:00",
+      "keywords": [
+        "3GPP",
+        "6G",
+        "AI-Native"
       ],
       "related": []
     },
@@ -6102,53 +6207,6 @@
         "晶片出口"
       ],
       "related": []
-    },
-    {
-      "title": "引用 Gilad Edelman 的觀點",
-      "summary": "本文引用了 Gilad Edelman 的言論，探討不作弊、堅持以傳統且痛苦的情感代價親自動手寫作的作家們所面臨的困境。",
-      "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-18T00:27:27+00:00",
-      "keywords": [
-        "Gilad Edelman",
-        "寫作",
-        "文學"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理出錯誰負責？各大企業執行長看法分歧",
-      "summary": "隨著 AI 代理（AI Agent）承擔的工作日益增加，當系統出錯時該由誰來承擔責任，成為企業界關注的新難題。科技巨頭的執行長們對此議題也持有不同的看法。",
-      "url": "https://finance.technews.tw/2026/12/18/who-is-accountable-when-ai-writes-code-for-a-regulated-device/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T00:10:04+00:00",
-      "keywords": [
-        "AI 代理",
-        "企業責任",
-        "AI Agent",
-        "執行長"
-      ],
-      "related": []
-    },
-    {
-      "title": "防堵 AI 晶片走私，美國擬祭出強制追蹤及停用新規",
-      "summary": "美國持續加強先進 AI 晶片的出口管制，商務部長透露正研擬全新法規。新規預計將強制追蹤並具備停用機制，以防止晶片遭到非法走私。",
-      "url": "https://technews.tw/2026/12/18/us-ai-chip-smuggling-tracking-disable-rules/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T00:02:34+00:00",
-      "keywords": [
-        "AI 晶片",
-        "出口管制",
-        "美國商務部",
-        "走私防堵"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6241,7 +6299,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 19,
       "error": null
     },
     "inside_tw": {
