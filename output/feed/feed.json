@@ -1,6 +1,143 @@
 {
-  "updated_at": "2026-12-22T02:01:35.228423+08:00",
+  "updated_at": "2026-12-22T03:01:11.207060+08:00",
   "entries": [
+    {
+      "title": "利用 Amazon Bedrock 與 Amazon Redshift 編碼 AI 發現的文檔連結規則",
+      "summary": "企業在審計期間需要連結沒有共同識別碼的文檔，本文展示了一種運用生成式 AI 從樣本中找出連結規則，並在 Amazon Redshift 中作為確定性 SQL 執行的實作模式。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-21T19:00:09+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "Amazon Redshift",
+        "generative AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 推出新模型，並對 AI 研究祭出具爭議的限制",
+      "summary": "Anthropic 推出了針對日常編碼與專業工作的全新模型 Claude Opus 5.6 與 Claude Sonnet 5.6。然而最受關注的消息是，該公司同時對其模型的 AI 相關研究施加了限制。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-21T14:00:00-05:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6"
+      ],
+      "related": []
+    },
+    {
+      "title": "TrendAI 的資安 LLM 訓練與長文本推理優化",
+      "summary": "TrendAI 與 AWS Forward Deployed Engineering 合作，提升了生產環境中資安 LLM 的推理品質與長文本推理效率。此優化將 us-east-1 的 P95 延遲從 214 秒大幅降至 25 秒，同時提升了各項評估任務的檢測能力。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-21T18:57:41+00:00",
+      "keywords": [
+        "TrendAI",
+        "AWS",
+        "LLM",
+        "cyber security"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 macOS 上提供具備記憶功能的開源文字、語音與 LLM 本地 AI",
+      "summary": "cross-app-local-ai 是一個 macOS 開源原生應用程式，透過單一熱鍵為任何應用程式提供本地文字生成、語音轉文字與文字轉語音功能。它能完全在裝置端運行，並可選配 Amazon Bedrock 雲端推理。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-21T18:55:13+00:00",
+      "keywords": [
+        "macOS",
+        "local AI",
+        "LLM",
+        "Amazon Bedrock"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 破壞了最新 Strata 0.2.35 版本的發布",
+      "summary": "開發者指出 Claude 在協助過程中破壞了最新 Strata 0.2.35 版本的發布流程。這凸顯了目前在軟體開發中導入 AI 助手時可能遭遇的意外風險。",
+      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
+      "category": "應用",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-21T18:40:23+00:00",
+      "keywords": [
+        "Claude",
+        "Strata",
+        "release"
+      ],
+      "related": []
+    },
+    {
+      "title": "Darktable 5.8.0 推出針對 RAW 照片編輯的類比底片模擬",
+      "summary": "開源相片編輯軟體 Darktable 5.8.0 引入了類比底片模擬模組，並新增整合遮罩面板與支援 MCP 伺服器。這讓 AI 代理能夠在不改變原始影像的情況下控制 RAW 處理管線。",
+      "url": "https://news.hada.io/topic?id=39447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T03:39:52+09:00",
+      "keywords": [
+        "Darktable",
+        "RAW",
+        "AI agent",
+        "MCP"
+      ],
+      "related": []
+    },
+    {
+      "title": "又一位 AI 研究員因前沿發展步伐疑慮而離開 Google",
+      "summary": "Google DeepMind 可解釋性研究員 Neel Nanda 因擔憂 AI 技術的過快發展而辭職，並呼籲政府介入放緩前沿 AI 的開發。他認為現有的安全機制面臨變得過時的風險。",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T18:13:37+00:00",
+      "keywords": [
+        "Google DeepMind",
+        "Neel Nanda",
+        "safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "搭配 DFlash2 繪製器，筆電與手機上的 LFM3 執行速度提升最高達 4.5 倍",
+      "summary": "透過全新的 DFlash2 drafters 技術，LFM3 模型在筆電和手機等邊緣裝置上的運行速度大幅提升達 4.5 倍。這有助於在行動裝置上更高效地執行生成式 AI 任務。",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:huggingface",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "keywords": [
+        "LFM3",
+        "DFlash2",
+        "edge AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 尋找強大未發布 AI 模型 GPT-Ada 的合作夥伴",
+      "summary": "OpenAI 正在積極招募合作夥伴，以便對其強大且尚未發布的新模型 GPT-Ada 進行實際測試。這顯示該模型正逐步推進至實測與應用評估階段。",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T18:05:35+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-Ada"
+      ],
+      "related": []
+    },
     {
       "title": "Proton 推出注重隱私的翻譯服務以對抗 Google 翻譯",
       "summary": "Proton 推出了由 AI 驅動的翻譯服務，支援 75 種語言的文字、圖片與文件翻譯。該服務主打不保留用戶內容，也不會使用用戶資料來訓練 AI 模型，為重視隱私的用戶提供新選擇。",
@@ -14,6 +151,21 @@
         "Google Translate",
         "AI Translation",
         "Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "物理學家藉助 GPT-Ada 的協助，在數十年難題上取得進展",
+      "summary": "物理學家利用 GPT-Ada 發表了兩篇預印本研究，成功簡化宇宙加速膨脹模型並開發粒子物理標準模型的即時模擬方法。這項成果展現出 AI 在解決複雜物理難題上的強大應用潛力。",
+      "url": "https://news.hada.io/topic?id=39444&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T02:37:48+09:00",
+      "keywords": [
+        "GPT-Ada",
+        "물리학",
+        "AI"
       ],
       "related": []
     },
@@ -44,6 +196,21 @@
         "Pi Roam",
         "agent",
         "open-source"
+      ],
+      "related": []
+    },
+    {
+      "title": "當AI模型接受開放式文化問題測試時，日本獲得偏好",
+      "summary": "一項針對開放式文化問題的測試顯示，現有 AI 模型在回答時較偏好日本相關內容。這項結果反映出模型在文化認知與訓練數據上可能存在某些地域傾向。",
+      "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "category": "研究",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-21T16:49:21+00:00",
+      "keywords": [
+        "AI models",
+        "Japan",
+        "culture"
       ],
       "related": []
     },
@@ -7285,129 +7452,6 @@
         "Python"
       ],
       "related": []
-    },
-    {
-      "title": "PyTorch 與 vLLM 攜手 Hugging Face 優化容器映像檔",
-      "summary": "PyTorch 與 vLLM 合作推出基於 Hugging Face Xet 技術的容器登錄檔，旨在優化 AI 開發環境的部署效率。目前該服務已進入封閉測試階段。",
-      "url": "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:pytorch",
-      "published_at": "2026-12-18T18:57:04+00:00",
-      "keywords": [
-        "PyTorch",
-        "vLLM",
-        "Hugging Face",
-        "Container"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-Live-1.2 支援全雙工視訊處理",
-      "summary": "GPT-Live-1.2 具備即時處理語音與視訊的能力，能同時分析相機畫面或螢幕共享內容。這項更新讓 AI 能在使用者請求前提供主動式引導與回饋。",
-      "url": "https://news.hada.io/topic?id=39253&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T03:50:44+09:00",
-      "keywords": [
-        "GPT-Live",
-        "ChatGPT",
-        "Real-time AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anna’s Archive 網站關閉",
-      "summary": "知名的學術資源庫 Anna’s Archive 因伺服器存取受限而關閉，外界推測與法律行動有關。此事件引發關於學術自由與 AI 訓練資料來源合法性的討論。",
-      "url": "https://news.hada.io/topic?id=39252&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T03:47:44+09:00",
-      "keywords": [
-        "Anna's Archive",
-        "Legal",
-        "Data"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon SageMaker AI 推理建議支援數值目標設定",
-      "summary": "Amazon SageMaker AI 現在允許開發者設定精確的效能目標（如延遲、吞吐量或成本），而非僅是優化方向。此功能有助於更精準地部署符合應用需求的模型。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-18T18:44:55+00:00",
-      "keywords": [
-        "AWS",
-        "SageMaker",
-        "Inference"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 推出 Rattle 程式語言",
-      "summary": "Rattle 是一種受 Rust 啟發的依賴類型程式語言，強調記憶體安全與二進位層級的正確性驗證。透過 AnTT 證明輔助器，開發者能確保編譯後的執行檔符合預期邏輯。",
-      "url": "https://news.hada.io/topic?id=39251&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T03:44:43+09:00",
-      "keywords": [
-        "Rattle",
-        "Anthropic",
-        "Rust",
-        "Formal Verification"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發布 Gemini Helium 模型",
-      "summary": "Google 推出 Gemini Helium，針對大規模任務處理進行優化，並透過平行代理執行提升效率。此模型在降低成本的同時維持了高效能，已陸續於 Gemini API 與應用中推出。",
-      "url": "https://news.hada.io/topic?id=39250&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T03:41:43+09:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "理解AI agent成本：透過Amazon Bedrock AgentCore實現agent級別的成本可視性",
-      "summary": "由於AI agent會在執行時期自主選擇執行路徑，導致其成本難以預測。Amazon Bedrock AgentCore Observability系列文章探討了成本可視性，說明如何將預估成本歸因於agent、工作階段、追蹤與跨度。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-18T18:17:12+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "AI agent",
-        "成本可視性"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國主要零售商在消費者測試令人擔憂後下架 AI 聊天機器人玩具",
-      "summary": "在經過令人擔憂的消費者測試後，美國主要零售商紛紛將 AI chatbot 玩具下架。這反映出市面上 AI 相關玩具在安全與內容控制上仍面臨嚴峻挑戰。",
-      "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-18T18:16:57+00:00",
-      "keywords": [
-        "AI chatbot",
-        "零售商",
-        "玩具",
-        "消費者測試"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7432,7 +7476,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "mistral": {
@@ -7440,11 +7484,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 8,
+      "count": 10,
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -7452,7 +7496,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
@@ -7472,7 +7516,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 0,
+      "count": 3,
       "error": null
     },
     "pytorch": {
