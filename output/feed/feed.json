@@ -1,6 +1,50 @@
 {
-  "updated_at": "2026-12-22T06:01:03.838286+08:00",
+  "updated_at": "2026-12-22T06:30:55.854617+08:00",
   "entries": [
+    {
+      "title": "儘管發展加速，AI寫作在許多方面仍然非常薄弱",
+      "summary": "儘管AI發展加速，但在許多方面AI寫作仍然非常薄弱，所有模型都仍存在心智理論（theory-of-mind）的問題，無法理解受眾知道什麼。實驗室雖然一直說這可以解決，但實際上並沒有太大改善。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
+      "category": "研究",
+      "score": 5,
+      "source": "bluesky",
+      "published_at": "2026-12-21T22:22:50.468000+00:00",
+      "keywords": [
+        "AI writing",
+        "theory-of-mind"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic發布「Claude Opus 5.6」與「Sonnet 5.6」，價格維持不變且年末年初使用額度加倍",
+      "summary": "Anthropic發布了「Claude Opus 5.6」與「Sonnet 5.6」，在保持API價格不變的同時提升了效能，免費方案也能使用Sonnet 5.6。同時還發表了「Claude 3D Builds」β版與修訂版「Constitution」，並在年末年初將付費方案的使用額度實質加倍。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T07:16:42+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Sonnet 5.6"
+      ],
+      "related": []
+    },
+    {
+      "title": "現在可從Claude直接操作Box，存取權限與治理機制將如何變化？",
+      "summary": "Box與Anthropic擴大合作，強化了「Claude專用Box插件」。使用者可以直接透過Claude操作Box檔案來完成業務。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "keywords": [
+        "Claude",
+        "Box",
+        "Anthropic"
+      ],
+      "related": []
+    },
     {
       "title": "法國安盛保險執行長預測使用中國 AI 模型「不可避免」",
       "summary": "法國保險巨頭安盛（AXA）執行長 Thomas Buberl 表示，保險業未來使用中國 AI 模型將是不可避免的趨勢。同時他也認為，AI 的普及反而會增加市場對人類專業人才的需求。",
@@ -17,6 +61,21 @@
       "related": []
     },
     {
+      "title": "最近流行的Meta AI agent「Muse」是什麼？",
+      "summary": "Meta推出的AI agent「Muse」在社群網路上成為話題，據說只要給予指示，就能執行收集資訊、發送郵件與操作外部服務等任務。本文探討其功能與機制，並思考在企業中的活用方法。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "keywords": [
+        "Meta",
+        "AI agent",
+        "Muse"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 在 Gemini 中移除數字改用元素名稱的原因",
       "summary": "Google 近期推出的 AI 模型如亞爾金、碳、氫、氖及氦等，皆改以化學元素命名，甚至在 Google AI Studio 推出了週期表風格的模型選擇介面。這種獨特的命名方式引起了用戶與市場的廣泛關注與討論。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218681",
@@ -29,6 +88,36 @@
         "Gemini",
         "元素命名",
         "AI Studio"
+      ],
+      "related": []
+    },
+    {
+      "title": "連RIZAP也無法對資安做出承諾……AI誤輸入個人資料事件的後續報導",
+      "summary": "在個人使用生成AI時發生誤輸入客戶資料的當天，RIZAP社內究竟發生了什麼事。本文採訪了該公司為防止再次發生所採取的應對措施。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004248/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "keywords": [
+        "RIZAP",
+        "生成AI",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "轉帳手續費僅95日圓仍陷入「消耗戰」：三菱UFJ作為壓軸挑戰3大巨頭企業帳戶爭奪戰",
+      "summary": "三菱UFJ銀行推出中小企業專用數位金融服務「BizMO」。本文探討為何3大銀行現在紛紛致力於爭取中小企業客戶，並透過比較各行服務來探尋其背後的銀行業務變化。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/22/news023.html",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T07:00:00+09:00",
+      "keywords": [
+        "三菱UFJ",
+        "BizMO",
+        "數位金融"
       ],
       "related": []
     },
@@ -7833,38 +7922,6 @@
         "AI model"
       ],
       "related": []
-    },
-    {
-      "title": "EFF呼籲Google允許所有用戶關閉搜尋中的AI，並推出移除擴充功能",
-      "summary": "數位權利組織EFF呼籲Google讓用戶自由關閉搜尋結果中的AI功能，並同步推出了一款能自動移除Google與Bing搜尋中AI生成摘要的免費瀏覽器擴充功能。此舉反映出外界對於強行植入搜尋的AI內容的反彈與對自主選擇權的重視。",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-18T22:19:44+00:00",
-      "keywords": [
-        "EFF",
-        "Google Search",
-        "Bing",
-        "browser extension"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hugging Face 熱門模型：unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "summary": "Hugging Face 近期推出熱門開源圖像文字互換模型 unsloth/Muse-Glimmer-1.5-30B-GGUF。該模型在平台上獲得高度關注與愛好者收藏。這有助於推動多模態開源技術的發展與應用。",
-      "url": "https://huggingface.co/unsloth/Muse-Glimmer-1.5-30B-GGUF",
-      "category": "新模型",
-      "score": 6,
-      "source": "hf_models",
-      "published_at": "2026-12-18T22:10:22+00:00",
-      "keywords": [
-        "Hugging Face",
-        "unsloth",
-        "Muse-Glimmer",
-        "GGUF"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7957,7 +8014,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 35,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
@@ -7997,7 +8054,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 4,
       "error": null
     }
   }
