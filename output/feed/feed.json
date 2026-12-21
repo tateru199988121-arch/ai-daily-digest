@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-22T07:00:52.370810+08:00",
+  "updated_at": "2026-12-22T07:31:15.425684+08:00",
   "entries": [
+    {
+      "title": "Nvidia 醜聞促使美國國會嚴加管制晶片出口",
+      "summary": "在 Nvidia 爆發重大安全醜聞後，美國國會跨黨派議員達成共識，已將三項晶片出口管制法案送交總統 Donald Trump 簽署。其中包含眾議院以 331 比 0 壓倒性多數通過的包含 AI OVERWATCH Act 等法案包裹。",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-21T18:05:26-05:00",
+      "keywords": [
+        "Nvidia",
+        "Congress",
+        "AI OVERWATCH Act",
+        "Donald Trump"
+      ],
+      "related": []
+    },
+    {
+      "title": "「免洗應用程式」時代將至？從 Microsoft「Copilot Code」解讀產業轉折點",
+      "summary": "本文探討美國 Gartner 所關注的「免洗應用程式」概念，並以微軟推出的應用程式開發功能「Copilot Code」為切入點進行解析。文章說明了這項轉變背后的背景，以及企業因應此趨勢所需採取的對應措施。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004183/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T08:00:00+09:00",
+      "keywords": [
+        "Microsoft",
+        "Copilot Code",
+        "Gartner"
+      ],
+      "related": []
+    },
     {
       "title": "我不害怕數學的未來",
       "summary": "探討 AI 快速解決數學難題對人類數學界的影響，認為人類對數學的探索欲不會消失。隨著 OpenAI 在難題上取得進展，將開啟探索物理模型與特異點的新道路。",
@@ -7886,54 +7917,6 @@
         "security"
       ],
       "related": []
-    },
-    {
-      "title": "Intel 次世代筆電 CPU「Nova Lake」輪廓曝光，搭載 70 TOPS NPU",
-      "summary": "HP 在美國的「Amplify 2026」活動中，提前揭露了搭載 Intel 次世代處理器 Core Ultra 系列 4（Nova Lake）的企業用筆電規格。資料顯示該處理器將具備最高 70 TOPS 的 NPU AI 處理效能。",
-      "url": "https://zdnet.co.kr/view/?no=20261218170458",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T08:21:27+09:00",
-      "keywords": [
-        "Intel",
-        "Nova Lake",
-        "NPU",
-        "HP"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 經過驗證的 Rattle 解析器中發現三個錯誤",
-      "summary": "Anthropic 的 Rattle 解析器被發現存在三個錯誤。這項發現有助於開發者了解並修復該解析器潛在的安全或邏輯漏洞。",
-      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-18T23:17:24+00:00",
-      "keywords": [
-        "Anthropic",
-        "Rattle",
-        "parser",
-        "bugs"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 的 Skydive 語音控制功能現已登陸 Windows",
-      "summary": "OpenAI 繼本週稍早在 macOS 推出電腦端 Skydive 語音控制模式後，今日宣布該功能也正式支援 Windows 的 ChatGPT 桌面應用程式。同時，OpenAI 也暫時向更多平價的 ChatGPT 方案開放 Skydive 的存取權限。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-18T18:04:08-05:00",
-      "keywords": [
-        "ChatGPT",
-        "OpenAI",
-        "Windows",
-        "Skydive"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7970,7 +7953,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -8026,7 +8009,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 32,
       "error": null
     },
     "inside_tw": {
