@@ -14,6 +14,7 @@ from typing import Any
 from urllib.parse import urljoin, urlparse
 from xml.sax.saxutils import escape as xml_escape
 
+from core.lang_check import foreign_sentences, phrase_fits_lang, strip_foreign_sentences
 from core.podcast_files import podcast_files
 from core.score import importance
 
@@ -453,6 +454,24 @@ SHOW_NOTES_LABELS: dict[str, dict[str, str]] = {
 }
 
 
+OTHER_LANGUAGES = {
+    "zh-TW": ("其他語言收聽", {"ja": "日文", "ko": "韓文", "en": "英文"}),
+    "ja": ("他の言語で聴く", {"zh-TW": "中国語", "ko": "韓国語", "en": "英語"}),
+    "ko": ("다른 언어로 듣기", {"zh-TW": "중국어", "ja": "일본어", "en": "영어"}),
+    "en": ("Listen in other languages", {"zh-TW": "Chinese", "ja": "Japanese", "ko": "Korean"}),
+}
+
+
+def _note_text(item: dict[str, Any], field: str, lang: str) -> str:
+    if lang == "zh-TW":
+        return str(item.get(field) or "").strip()
+    for key in (f"{field}_{lang}", field, f"original_{field}", f"{field}_en"):
+        text = str(item.get(key) or "").strip()
+        if phrase_fits_lang(text, lang) and not foreign_sentences(text, lang):
+            return text
+    return ""
+
+
 def _build_podcast_episode_notes(
     issue_data: dict[str, Any] | None,
     meta: dict[str, Any],
@@ -462,14 +481,15 @@ def _build_podcast_episode_notes(
 ) -> str:
     labels = SHOW_NOTES_LABELS.get(lang, SHOW_NOTES_LABELS["zh-TW"])
     script = str(meta.get("script") or spec["description"]).strip()
+    script = strip_foreign_sentences(script, lang).strip() or spec["description"]
     intro = script[:200] + ("..." if len(script) > 200 else "")
     sections: list[str] = [intro]
 
     if isinstance(issue_data, dict):
         learn = issue_data.get("learn")
-        if isinstance(learn, dict) and (learn.get("title") or learn.get("url")):
-            l_title = str(learn.get("title") or "").strip()
-            l_summary = str(learn.get("summary") or "").strip()
+        if isinstance(learn, dict):
+            l_title = _note_text(learn, "title", lang)
+            l_summary = _note_text(learn, "summary", lang)
             l_url = str(learn.get("url") or "").strip()
             learn_lines = [labels["learn"]]
             if l_title:
@@ -478,11 +498,12 @@ def _build_podcast_episode_notes(
                 learn_lines.append(l_summary)
             if l_url:
                 learn_lines.append(l_url)
-            sections.append("\n".join(learn_lines))
+            if len(learn_lines) > 1:
+                sections.append("\n".join(learn_lines))
 
         raw_entries = issue_data.get("entries")
         if isinstance(raw_entries, list) and raw_entries:
-            valid = [e for e in raw_entries if isinstance(e, dict) and e.get("title")]
+            valid = [e for e in raw_entries if isinstance(e, dict) and (e.get("title") or e.get("url"))]
             picked_urls = meta.get("picked_urls")
             selected_entries: list[dict[str, Any]] = []
             if isinstance(picked_urls, list) and picked_urls:
@@ -505,13 +526,12 @@ def _build_podcast_episode_notes(
                 selected_entries = ranked[:limit]
             topic_lines = [labels["topics"]]
             for entry in selected_entries:
-                e_title = str(entry.get("title") or "").strip()
+                e_title = _note_text(entry, "title", lang)
                 e_url = str(entry.get("url") or "").strip()
-                if e_url:
-                    topic_lines.append(f"• {e_title}\n  {e_url}")
-                else:
-                    topic_lines.append(f"• {e_title}")
-            sections.append("\n".join(topic_lines))
+                if e_title or e_url:
+                    topic_lines.append("• " + "\n  ".join(filter(None, (e_title, e_url))))
+            if len(topic_lines) > 1:
+                sections.append("\n".join(topic_lines))
 
     sections.append(f"{labels['web']}：\n{link_url}")
     return "\n\n".join(sections) + spec.get("episode_footer", "")
@@ -555,6 +575,15 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
             desc = _build_podcast_episode_notes(
                 issues_by_date.get(date_slug), meta, spec, link_url, lang
             )
+            heading, names = OTHER_LANGUAGES[lang]
+            page = urlparse(link_url)._replace(scheme="https").geturl()
+            links = []
+            for code, name in names.items():
+                other_stem = date_slug + PODCAST_FEED_SPECS[code]["suffix"]
+                if podcast_dir / f"{other_stem}.mp3" in episodes:
+                    links.append(f"{name} {page}?lang={code}")
+            if links:
+                desc += "\n\n" + "\n".join([heading, *links])
             size_bytes = meta["bytes"] if meta.get("audio_url") else mp3.stat().st_size
             duration = int(meta.get("duration_sec") or 180)
             pub_date = _rfc2822(meta.get("generated_at"), now_utc)
