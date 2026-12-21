@@ -1,6 +1,176 @@
 {
-  "updated_at": "2026-12-21T09:00:49.942435+08:00",
+  "updated_at": "2026-12-21T09:31:09.654658+08:00",
   "entries": [
+    {
+      "title": "研究探討5種程式碼代理人協調模式與實戰提示詞",
+      "summary": "研究團隊針對Antigravity與Claude Code等工具中多個程式碼代理人共同協作的場景，歸納出5種協調模式與實用提示詞。研究指出，選擇何種協調模式取決於工作是否能獨立拆分，以及結果能否自動驗證。",
+      "url": "https://news.hada.io/topic?id=39396&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T10:20:02+09:00",
+      "keywords": [
+        "coding agent",
+        "Claude Code",
+        "AI 協作模式"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta開放Muse即時語音模型，語音評測與Gemini 4 Live同分且成本降低66%",
+      "summary": "開發者現可將Meta的Muse Realtime Voice整合至現有的AI代理人中，保留既有工具與工作流程。該語音服務支援11種語言（包含華語），語音評測表現與Gemini 4 Live相當，且每分鐘收費僅0.02美元。",
+      "url": "https://www.ithome.com.tw/news/181486",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T09:04:00+08:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "即時語音",
+        "Gemini 4 Live"
+      ],
+      "related": []
+    },
+    {
+      "title": "Opennol攜手六家企業共同開發防範「AI作弊」的整合解決方案",
+      "summary": "Opennol與子公司現代IT及多間上市公司與新創締結MOU，共同開發「基於AI的考試違規行為偵測與阻斷整合解決方案」。有鑑於智慧眼鏡、超小型攝影機與生成式AI結合的作弊手法日益複雜，各家企業將分工合作，從數位身分驗證、行為監控及無線通訊等多方進行防堵。",
+      "url": "https://zdnet.co.kr/view/?no=20261219210857",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T10:00:04+09:00",
+      "keywords": [
+        "Opennol",
+        "AI作弊防範",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "在AI助攻下，印度占星App下載量超越交友App",
+      "summary": "受到人工智慧技術應用的推動，印度市場上的占星App下載量在今年1月至11月期間較去年同期成長超過100%。與此同時，同期的交友App下載量則下降了15%，顯示市場趨勢的轉變。",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T01:00:00+00:00",
+      "keywords": [
+        "印度",
+        "占星App",
+        "生成式AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AgileSoDA運用AI自動化處理NH農學銀行授信與退休金文件驗證",
+      "summary": "NH農協銀行導入AgileSoDA的視覺語言模型文件辨識解決方案「Agentic OCR 2.1」，以自動化處理授信審查與退休金業務的文件驗證。該方案大幅提升了表格處理速度，並具備極高的複雜表格萃取準確率。",
+      "url": "https://zdnet.co.kr/view/?no=20261221095857",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T09:59:19+09:00",
+      "keywords": [
+        "AgileSoDA",
+        "Agentic OCR",
+        "VLM",
+        "金融AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究指出：即使大規模營運無人自駕車，初期車輛成本仍是獲利關鍵",
+      "summary": "Autonomous A2Z在國際學術會議上發表無人自駕服務的經濟效益分析研究，指出若初期車輛導入成本過高，即使部署數千輛規模也難以確保獲利。隨著南韓政府預計於明年擴大自駕實證規模，研究呼籲應自實證階段便將經濟效益納入考量。",
+      "url": "https://zdnet.co.kr/view/?no=20261221095508",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T09:55:52+09:00",
+      "keywords": [
+        "自駕車",
+        "Autonomous A2Z",
+        "經濟效益"
+      ],
+      "related": []
+    },
+    {
+      "title": "科奧隆便利將AI代理人導入智慧家庭，實現語音控制居家設備",
+      "summary": "科奧隆便利（Kolon Benit）推出自主開發的AI代理人，並將其結合至智慧物聯網服務中，應用於科奧隆全球（Kolon Global）的智慧家庭平台「Smart Haneulchae」。新服務將於明年初優先導入部分公寓社區，讓住戶能透過語音或App遠端控制燈光、空調與呼叫電梯等功能。",
+      "url": "https://zdnet.co.kr/view/?no=20261221094948",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T09:50:33+09:00",
+      "keywords": [
+        "AIoT",
+        "AI agent",
+        "智慧家庭",
+        "科奧隆便利"
+      ],
+      "related": []
+    },
+    {
+      "title": "KT與延世醫療院預計於明年上半年試點導入醫療AI代理人",
+      "summary": "南韓KT與延世醫療院共同舉辦「AI-Ready Platform」建構事業啟動式，積極推動醫療數據標準化。雙方合作旨在讓醫療人員與研究人員能安全使用各類AI服務，並計劃於明年上半年試行導入醫療AI代理人。",
+      "url": "https://zdnet.co.kr/view/?no=20261221094706",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T09:48:31+09:00",
+      "keywords": [
+        "KT",
+        "醫療AI",
+        "AI agent",
+        "微軟"
+      ],
+      "related": []
+    },
+    {
+      "title": "Polaris Office攜手Higgsfield，跨足企業級AI影片市場",
+      "summary": "Polaris Office與全球AI影片平台企業Higgsfield簽署合作夥伴協議，正式進軍南韓企業用影像與影片生成AI市場。雙方將攜手開拓南韓企業客戶，將AI影片技術應用於廣告、行銷與媒體等產業。",
+      "url": "https://zdnet.co.kr/view/?no=20261221094214",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T09:42:45+09:00",
+      "keywords": [
+        "Polaris Office",
+        "Higgsfield",
+        "AI 影片生成"
+      ],
+      "related": []
+    },
+    {
+      "title": "當AI改變軟體開發後，依然不變的核心要素",
+      "summary": "曾任Uber與Stripe工程領導者的《Staff Engineer》作者Will Larson探討，在AI開發工具普及後，其20年累積的問題解決方式在現代依然有效。他分享自己透過自動化工具大幅提升工作產出，並強調基礎工程思維的重要性。",
+      "url": "https://news.hada.io/topic?id=39388&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T09:41:02+09:00",
+      "keywords": [
+        "軟體開發",
+        "AI agent",
+        "工程管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "IBM Granite Docling V2 2B：可將韓文文件表格與公式轉換為Markdown的輕量級AI模型",
+      "summary": "IBM推出參數規模達22億的輕量級視覺語言模型Granid Docling V2 2B，能將PDF或掃描文件的圖片轉換為內容與結構兼具的Markdown格式。該模型採用XML基礎的DocLang標記語言，可精確識別雙欄文件閱讀順序、各類排版元素並完整保留表格與公式。",
+      "url": "https://news.hada.io/topic?id=39386&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T09:40:02+09:00",
+      "keywords": [
+        "IBM",
+        "Docling",
+        "VLM",
+        "Markdown"
+      ],
+      "related": []
+    },
     {
       "title": "Google 開源 SpannerCG 工具，可大幅減少 AI 編碼代理的 Token 使用量",
       "summary": "Google 推出的 SpannerCG 能將代碼結構與依賴關係以圖形儲存至 Spanner，減少 AI 代理重複的檔案探索。內部測試顯示，其能將 Token 使用量減少最高 50%、工具呼叫次數減少最高 65%，有效提升效率。",
@@ -6083,99 +6253,6 @@
         "AI model"
       ],
       "related": []
-    },
-    {
-      "title": "KTis，KT Plaza 5家分店支援 AI 口譯與換匯服務",
-      "summary": "KTis 宣佈在 5 家 KT Plaza 門市試行外國人專屬服務，將通訊服務擴展至金融與生活領域。現場結合 AI 口譯、外國人專用資費方案及換匯等生活密着型服務，提升外國旅客便利性。",
-      "url": "https://zdnet.co.kr/view/?no=20261218095607",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T10:30:58+09:00",
-      "keywords": [
-        "KTis",
-        "AI 口譯",
-        "KT Plaza"
-      ],
-      "related": []
-    },
-    {
-      "title": "Megaspeed 列黑名單時程惹議，美商務部長歸咎財長及貿易代表",
-      "summary": "針對新加坡資料中心業者 Megaspeed 涉及晶片採購爭議而被列入貿易黑名單的時程爭議，美國商務部長將責任歸咎於財政部及貿易代表。",
-      "url": "https://technews.tw/2026/12/18/megaspeed-blacklist-timeline-controversy-commerce-secretary-blames-treasury-trade/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T01:30:29+00:00",
-      "keywords": [
-        "Megaspeed",
-        "美國商務部",
-        "黑名單",
-        "晶片採購"
-      ],
-      "related": []
-    },
-    {
-      "title": "清華大學學者用 GPT-6.3 Astra 找到橢圓曲線密碼理論攻擊法，目前速度尚不足實際破解",
-      "summary": "中國清華大學學者利用 OpenAI 的 GPT-6.3 Astra 成功建構出橢圓曲線密碼的理論攻擊法。不過，目前的運算速度仍不足以實際進行密碼破解。",
-      "url": "https://infosecu.technews.tw/2026/12/18/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T01:20:15+00:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "密碼學",
-        "清華大學",
-        "橢圓曲線"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic公開數百項AI生物學猜想，提供最高1億美元研究補助",
-      "summary": "Anthropic推出了Claude Conjectures，公開由AI代理人與人類共同提出的數百項生物學猜想，並提供總額高達1億美元的研究補助。此舉旨在鼓勵全球科學家驗證這些猜想，推動AI在生物學領域的研究發展。",
-      "url": "https://www.ithome.com.tw/news/181458",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-18T09:17:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Conjectures",
-        "Biology"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 前研究員創辦 White Circle，批評尖端 AI 實驗室安全測試流於形式",
-      "summary": "Anthropic 前研究員希洛夫公開批評，當前尖端 AI 實驗室所進行的安全測試多半只是「安全劇場」。因此他選擇創辦新組織 White Circle 來改善此現象。",
-      "url": "https://technews.tw/2026/12/18/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T01:15:23+00:00",
-      "keywords": [
-        "Anthropic",
-        "White Circle",
-        "AI 安全",
-        "安全測試"
-      ],
-      "related": []
-    },
-    {
-      "title": "印度深科技雄心與創投風險胃納發生碰撞",
-      "summary": "隨著印度深科技新創在2026年獲得首次投資的數量下降了53%，反映出當地創投對於高風險科技項目的投資態度趨於保守。這凸顯了資金環境對深科技發展的重要限制。",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-18T01:02:00+00:00",
-      "keywords": [
-        "India",
-        "Deep Tech",
-        "VC"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6208,7 +6285,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "theverge_ai": {
@@ -6216,11 +6293,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "hf_papers": {
@@ -6268,7 +6345,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
