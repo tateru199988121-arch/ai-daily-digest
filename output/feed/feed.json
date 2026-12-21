@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-21T15:01:07.067749+08:00",
+  "updated_at": "2026-12-21T15:31:19.716615+08:00",
   "entries": [
+    {
+      "title": "結合AI的CCTV守護道路與工廠，Nota與DeepData進行實證",
+      "summary": "南韓企業Nota將視覺AI與CCTV結合，在首爾主要都巿高速公路部署智慧交通體系解決方案。該方案能利用電腦視覺與VLM精準辨識異常狀況，並自動生成報告以提升管理效率。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218711",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T16:23:51+09:00",
+      "keywords": [
+        "Nota",
+        "VLM",
+        "智慧交通"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府成立網路侵害應對TF，針對擁有國家核心技術企業進行集中檢查",
+      "summary": "為防範AI駭客等高階網路威脅造成技術外洩，南韓產業通商資源部與科學技術情報通信部聯合成立專門TF組織。此舉旨在應對企業數位轉型帶來的資安風險，保護國家核心技術與產業供應鏈。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218716",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T16:22:41+09:00",
+      "keywords": [
+        "南韓政府",
+        "網路安全",
+        "國家核心技術"
+      ],
+      "related": []
+    },
+    {
+      "title": "為捉駭客而造的AI「Artex」淪為全球駭客武器",
+      "summary": "中國研究員為尋找網路漏洞而開發的AI工具「Artex」遭到惡意濫用，並演變成網路犯罪組織喜愛的AI駭客武器。儘管開發者已刪除公開程式碼，但相關副本與模仿程式已在網路上流傳。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218720",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T16:18:24+09:00",
+      "keywords": [
+        "Artex",
+        "AI駭客",
+        "資訊安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "緯謙主權AI平臺WiMaaS上線，以Token儲值制提供境內AI模型服務",
+      "summary": "緯謙科技推出主權AI平臺WiMaaS，利用國網中心GPU算力以Token儲值制提供境內AI模型服務。該平臺整合模型推論、API管理與AI治理，目前已有3款模型納入政府共同供應契約。",
+      "url": "https://www.ithome.com.tw/news/181521",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T15:16:00+08:00",
+      "keywords": [
+        "WiMaaS",
+        "主權AI",
+        "Token儲值制"
+      ],
+      "related": []
+    },
     {
       "title": "明年南韓公共部門軟體與 ICT 採購需求達 7.3 兆韓元",
       "summary": "受 AI 轉型 (AX) 需求推動，南韓 2027 年公共部門軟體與 ICT 設備採購預算將增至 7.3 兆韓元。其中軟體開發佔比最高，顯示政府對數位基礎建設的投入大幅增加。",
@@ -1876,6 +1936,21 @@
       "related": []
     },
     {
+      "title": "WorldMirror 3：具備幾何感知稀疏注意力的可擴展前饋式3D重建",
+      "summary": "針對現有前饋式3D重建模型在大規模場景中準確度與效率下降的問題，本研究提出了WorldMirror 3。該模型透過幾何感知稀疏注意力機制，有效解決傳統全域注意力計算成本隨視角平方增長的問題。",
+      "url": "https://huggingface.co/papers/2612.30758",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "WorldMirror 3",
+        "3D Reconstruction",
+        "sparse attention"
+      ],
+      "related": []
+    },
+    {
       "title": "TwinEnv-Bench：透過軟體代理中反應式與主動式環境適應的反事實評估超越溫室沙盒",
       "summary": "現代軟體與終端代理程式通常在具備寬鬆預設值的「溫室」容器中進行後訓練與評估，這造成了結構上的訓練與推論環境不匹配。研究人員推出了 TwinEnv-Bench 來克服此問題，以評估模型是否能真正適應異質主機。",
       "url": "https://huggingface.co/papers/2612.28863",
@@ -2067,6 +2142,36 @@
         "TurboReflect",
         "agentic reflection",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "PrimePCB：自主代理能否實現電路板的物理設計收斂？",
+      "summary": "這篇研究探討自主代理在處理電路板實體硬體設計上的極限與挑戰。該技術要求代理同時處理離散空間佈局與連續拓樸繞線，對推動硬體自動化具備重要意義。",
+      "url": "https://huggingface.co/papers/2612.31262",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "PrimePCB",
+        "autonomous agents",
+        "hardware design"
+      ],
+      "related": []
+    },
+    {
+      "title": "Native-RUA：學習超越動作策略的機器人使用方法",
+      "summary": "機器人操作需要精確動作及在環境變更或失敗時計劃修正的能力。機器人使用代理擴展了預訓練視覺語言模型（VLM）以應對多步驟任務，提升機器人實際應變水準。",
+      "url": "https://huggingface.co/papers/2612.28879",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Native-RUA",
+        "VLA",
+        "robot manipulation"
       ],
       "related": []
     },
@@ -6928,82 +7033,6 @@
         "Mira Murati"
       ],
       "related": []
-    },
-    {
-      "title": "MarkAny 榮獲「第3屆 AI·SW 企業 ESG 經營大賞」最優秀獎",
-      "summary": "資訊安全與 AI 企業 MarkAny 在由韓國人工智慧與軟體產業協會主辦的評選中，獲得最優秀獎肯定。該獎項旨在發掘並推廣 AI 與軟體產業中表現優異的 ESG 經營典範。",
-      "url": "https://zdnet.co.kr/view/?no=20261218162616",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T16:26:16+09:00",
-      "keywords": [
-        "MarkAny",
-        "ESG",
-        "KOSA"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 首款 AI 揚聲器發布延期至明年 3-4 月，並將推進企業功能",
-      "summary": "OpenAI 的首款 AI 硬體設備發布時間由原定的明年 2 月延遲至 3 到 4 月，延期原因可能與供應鏈有關。此外，該團隊決定為原本針對個人設計的產品加入企業客戶功能。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218614",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T16:22:43+09:00",
-      "keywords": [
-        "OpenAI",
-        "AI Speaker",
-        "Hardware"
-      ],
-      "related": []
-    },
-    {
-      "title": "以音樂將小說中美麗宮殿的感動與好奇化為現實",
-      "summary": "AI音樂教育內容企業에듀클라우드닷컴發布了新曲《貝爾尼에 宮殿》，融合了伯克利音樂學院出身的音樂人及專業團隊共同製作。這首歌曲描繪了主角首次親眼見證書中夢幻宮殿時的驚嘆與純真悸動。",
-      "url": "https://zdnet.co.kr/view/?no=20261218161854",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T16:18:54+09:00",
-      "keywords": [
-        "AI音樂",
-        "에듀클라우드닷컴",
-        "베르니에 궁전"
-      ],
-      "related": []
-    },
-    {
-      "title": "llm-openai-via-codex 0.1a1 發布",
-      "summary": "Simon Willison 發布了 llm-openai-via-codex 0.1a1 外掛更新，修復了與最新 LLM 版本的相容性問題。它能利用現有的 OpenAI Codex 或 ChatGPT 工作階段來提供服務。",
-      "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-18T07:10:13+00:00",
-      "keywords": [
-        "llm-openai-via-codex",
-        "OpenAI",
-        "ChatGPT",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：Luvis – 為AI代理提供公開地址的服務",
-      "summary": "Luvis讓用戶能為自己的AI代理創建公開首頁與連結，方便其他使用者或代理直接聯繫。訪客無需註冊即可向AI經理詢問或洽詢專案。",
-      "url": "https://news.hada.io/topic?id=39214&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T16:09:09+09:00",
-      "keywords": [
-        "AI agent",
-        "Luvis",
-        "API"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7044,7 +7073,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -7052,7 +7081,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 15,
+      "count": 18,
       "error": null
     },
     "nvidia_dev": {
@@ -7096,7 +7125,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
