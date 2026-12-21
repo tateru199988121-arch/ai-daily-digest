@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-21T13:01:21.265746+08:00",
+  "updated_at": "2026-12-21T13:31:30.834600+08:00",
   "entries": [
+    {
+      "title": "Epic Games遊戲開發全面押注AI，但禁止用於《要塞英雄》AI訓練",
+      "summary": "Epic Games宣布全面將AI應用於遊戲開發，卻同時禁止將旗下遊戲的程式碼與內容用於生成式AI訓練。此舉遭外界批評存在雙重標準。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218701",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T14:20:22+09:00",
+      "keywords": [
+        "Epic Games",
+        "Fortnite",
+        "生成式AI",
+        "AI Training"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic限制用Claude研究LLM預訓練，Hugging Face執行長批「非常糟的決定」",
+      "summary": "Anthropic宣布從下一代Opus開始封鎖LLM預訓練研究且自家內部不受限，引發爭議。Hugging Face執行長Clement Delangue公開直言這是個非常糟的決定。",
+      "url": "https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-21T13:06:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "LLM",
+        "Hugging Face"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic下一代Opus將封鎖LLM預訓練研究，遭開發者抵制並推MITNC條款反制",
+      "summary": "Anthropic宣布下一代Claude Opus將限制用於大型語言模型（LLM）的預訓練研究，但內部研究不受限。此政策引發開發者退訂抵制，甚至有人提出MITNC授權條款將其排除在外。",
+      "url": "https://www.ithome.com.tw/news/181503",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T13:05:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus",
+        "LLM",
+        "MITNC"
+      ],
+      "related": []
+    },
+    {
+      "title": "Perplexity推出跨模型程式設計代理人，搶攻GitHub Copilot與Cursor市場",
+      "summary": "Perplexity推出名為Perplexity for Engineering的程式設計代理人，支援工程師在開發時切換AI模型，並安排不同模型分工撰寫與審查程式碼。此舉將直接與GitHub Copilot及Cursor展開競爭。",
+      "url": "https://www.ithome.com.tw/news/181507",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T13:04:00+08:00",
+      "keywords": [
+        "Perplexity",
+        "Perplexity for Engineering",
+        "GitHub Copilot",
+        "Cursor"
+      ],
+      "related": []
+    },
+    {
+      "title": "「為成為世界第一須擺脫平台依賴」物理AI聯盟聚焦明年實證",
+      "summary": "南韓科學技術情報통신부副總理裴慶勳在物理AI聯盟總會上強調，外國平台依賴會阻礙K-物理AI成為世界第一，並點出世界模型、機器人基礎模型等平台技術的開發與在地實證為成敗關鍵。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218688",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T14:03:41+09:00",
+      "keywords": [
+        "物理AI",
+        "Platform",
+        "K-AI",
+        "Robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "Atlas在現代汽車工廠零件配置成功率達98%，加速商業化進程",
+      "summary": "現代汽車集團旗下Boston Dynamics的氣動人型機器人Atlas在美國廠進行實證，汽車零件配置作業完成率達98%。新任執行長Rohit Prasad表示應學習中國的機器人製造速度並提前商業化時程。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218697",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T14:00:50+09:00",
+      "keywords": [
+        "Atlas",
+        "Boston Dynamics",
+        "現代汽車",
+        "人形機器人"
+      ],
+      "related": []
+    },
     {
       "title": "過半數 OpenAI 員工無法完全掌握 Codex 的實際操作行為",
       "summary": "調查顯示，即使在 OpenAI 內部使用 Codex，AI 代理人所做出的許多決策並未向人類完整揭露。這反映出人類目前對於複雜 AI 代理人的實際運作與決策過程，仍缺乏完全掌控的現況。",
@@ -1484,6 +1580,21 @@
         "Web2LongTraj",
         "agent",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "CAESR-Bench：評估用於可執行場景複製的編碼代理",
+      "summary": "可執行數位場景複製為資料生成、模型訓練與互動實驗提供可擴展的環境。編碼代理透過結合視覺觀察、程式碼生成等技術，為建立這些場景複製提供有前景的路徑。",
+      "url": "https://huggingface.co/papers/2612.19738",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "CAESR-Bench",
+        "Coding Agents",
+        "Scene Replication"
       ],
       "related": []
     },
@@ -6710,98 +6821,6 @@
         "global reward report"
       ],
       "related": []
-    },
-    {
-      "title": "開源且約30MB的Go語言替代OpenAI Skydive工具",
-      "summary": "推出了一款體積僅約30MB、使用Go語言開發的開源替代方案，用以取代OpenAI Skydive。這提供了輕量級且高效的網路拓撲與分析工具。",
-      "url": "https://github.com/web-casa/divemakeup",
-      "category": "開發工具",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-18T05:30:04+00:00",
-      "keywords": [
-        "Go",
-        "Open-source",
-        "Skydive"
-      ],
-      "related": []
-    },
-    {
-      "title": "背景勳副總理：「Agentic AI，現在是黃金時刻」",
-      "summary": "南韓科學技術情報通訊部部長背景勳指出，Agentic AI 是引領南韓 AI 產業的關鍵勝負處，若現在不進入與準備將錯失黃金時刻。面對全球巨頭進攻，國內企業應將技術力轉化為服務競爭力與營收。",
-      "url": "https://zdnet.co.kr/view/?no=20261218140509",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T14:27:39+09:00",
-      "keywords": [
-        "에이전틱 AI",
-        "과기정통부",
-        "배경훈"
-      ],
-      "related": []
-    },
-    {
-      "title": "政府與產業界擴大推動 Agentic AI 市場，目標明年流通 1000 個以上",
-      "summary": "南韓政府與產業界計畫於明年推出並流通 1000 個以上的 AI 代理與工具，藉此擴大 Agentic AI 市場。此舉將結合 R&D 專案進行技術開發，並實證 AI 代理自動執行商品搜尋與購買的服務。",
-      "url": "https://zdnet.co.kr/view/?no=20261218141604",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T14:26:27+09:00",
-      "keywords": [
-        "Agentic AI",
-        "NIA",
-        "과학기술정보통신부"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟 Copilot 用戶數倍增，但付費訂閱成長趨勢放緩",
-      "summary": "微軟企業級AI服務 Copilot 的用戶在一年內成長超過一倍，但付費訂閱的成長速度卻明顯放緩。截至9月底，MS 365 Copilot 的付費授權達到約3800萬席，季增幅度較前一季顯著下滑。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218613",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T14:18:07+09:00",
-      "keywords": [
-        "MS",
-        "Copilot",
-        "付費訂閱",
-        "AI 服務"
-      ],
-      "related": []
-    },
-    {
-      "title": "在招聘市場萎縮之中，僅有 AI 人才身價上漲",
-      "summary": "全球招聘市場與流動率雖見萎縮，但 AI 專門人才的需求依然強勁。根據 Deel 與 Carta 發布的報告，多國薪資增長溫和，凸顯出 AI 人才的稀缺與高價值。",
-      "url": "https://zdnet.co.kr/view/?no=20261218141359",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T14:13:59+09:00",
-      "keywords": [
-        "Deel",
-        "AI",
-        "보상 보고서"
-      ],
-      "related": []
-    },
-    {
-      "title": "分析錄音診療並自動生成記錄草案：Actimedi 與明知醫院展開 AI 醫療合作",
-      "summary": "Actimedi 與明知醫院簽署 MOU，旨在利用 AI 實現診療自動化並活用臨床數據。雙方將透過數位技術提高診療效率，並推動共同研究與患者復原支援。",
-      "url": "https://zdnet.co.kr/view/?no=20261218140225",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T14:02:25+09:00",
-      "keywords": [
-        "액티메디",
-        "명지병원",
-        "AI",
-        "MOU"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6842,7 +6861,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 9,
+      "count": 11,
       "error": null
     },
     "hn": {
@@ -6850,7 +6869,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
@@ -6894,11 +6913,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
