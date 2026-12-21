@@ -25,6 +25,7 @@ import httpx
 
 from core.lang_check import foreign_sentences, strip_foreign_sentences, title_prefix_ok
 from core.lang_check import phrase_fits_lang as _phrase_fits_lang
+from core.podcast_files import podcast_files
 from core.score import importance
 from llm.gemini import FALLBACK_GEMINI_MODELS
 
@@ -1541,9 +1542,7 @@ def prune_old_podcasts(podcast_dir: Path, keep_latest: int = 5) -> list[str]:
     if not podcast_dir.exists() or keep_latest <= 0:
         return []
     buckets: dict[str, list[Path]] = {}
-    for mp3 in podcast_dir.glob("*.mp3"):
-        if mp3.name.startswith("."):
-            continue
+    for mp3 in podcast_files(podcast_dir):
         stem = mp3.stem
         lang_key = "zh-TW"
         for code, cfg in LANG_CONFIGS.items():
@@ -1557,13 +1556,18 @@ def prune_old_podcasts(podcast_dir: Path, keep_latest: int = 5) -> list[str]:
     for lang_files in buckets.values():
         lang_files.sort(reverse=True)
         for stale in lang_files[keep_latest:]:
-            stale.unlink(missing_ok=True)
-            removed.append(stale.name)
+            if stale.exists():
+                stale.unlink()
+                removed.append(stale.name)
             meta = stale.with_suffix(".json")
             if meta.exists():
                 meta.unlink(missing_ok=True)
                 removed.append(meta.name)
     return removed
+
+
+class UploadError(RuntimeError):
+    pass
 
 
 def generate_podcast_for_issue(
@@ -1577,6 +1581,7 @@ def generate_podcast_for_issue(
     keep_latest: int = 5,
     script_fn: Callable[..., tuple[str, str]] = generate_script,
     tts_fn: Callable[..., tuple[str, float]] = default_tts_synth,
+    upload: Callable[[Path], str] | None = None,
 ) -> Path:
     """為單期日報 JSON 產出指定語言的雙人對談 MP3 與 metadata JSON。"""
     cfg = get_lang_config(lang)
@@ -1596,15 +1601,20 @@ def generate_podcast_for_issue(
     stem = _podcast_stem(issue_date, lang)
     mp3_path = podcast_dir / f"{stem}.mp3"
     meta_path = podcast_dir / f"{stem}.json"
-    if mp3_path.is_file() and meta_path.is_file() and not force:
-        existing_backend = None
+    if meta_path.is_file():
         try:
-            existing_meta = json.loads(meta_path.read_text(encoding="utf-8"))
-            if isinstance(existing_meta, dict):
-                existing_backend = existing_meta.get("backend")
+            existing = json.loads(meta_path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
-            existing_backend = None
-        if not (existing_backend == "template" and backend != "template"):
+            existing = {}
+        if not isinstance(existing, dict):
+            existing = {}
+        remote = existing.get("audio_url")
+        # 轉換當日即使強制重跑，也保留已在網站上架的舊集。
+        if upload and mp3_path.is_file() and not remote:
+            return mp3_path
+        if not force and (remote or mp3_path.is_file()) and not (
+            existing.get("backend") == "template" and backend != "template"
+        ):
             return mp3_path
 
     try:
@@ -1661,6 +1671,11 @@ def generate_podcast_for_issue(
         "generated_at": datetime.now(TAIPEI_TZ).isoformat(),
         "script": script,
     }
+    if upload:
+        try:
+            meta["audio_url"] = upload(mp3_path)
+        except Exception as exc:
+            raise UploadError(f"{mp3_path.name} 上傳失敗") from exc
     meta_path.write_text(
         json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
@@ -1697,6 +1712,7 @@ def main(argv: list[str] | None = None) -> int:
         default="auto",
         help="語音引擎（auto 優先使用 Gemini 原生真人感雙人 TTS，失敗自動降級為雙聲線 edge-tts）",
     )
+    parser.add_argument("--release-repo", help="將新音檔上傳到指定 GitHub owner/repo")
     parser.add_argument("--force", action="store_true", help="即使當天 MP3 已存在也重新生成")
     parser.add_argument("--keep-latest", type=int, default=5, help="每種語言保留最新幾期 MP3")
     args = parser.parse_args(argv)
@@ -1712,6 +1728,16 @@ def main(argv: list[str] | None = None) -> int:
         return 1
 
     langs = [token.strip() for token in args.langs.split(",") if token.strip()]
+
+    def publish(path: Path) -> str:
+        from cli.podcast_release import upload_episode
+
+        with httpx.Client(
+            headers={"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}"},
+            timeout=120,
+        ) as client:
+            return upload_episode(path, args.release_repo, client)
+
     any_ok = False
     for lang in langs:
         try:
@@ -1723,9 +1749,13 @@ def main(argv: list[str] | None = None) -> int:
                 tts_engine=args.tts,
                 force=args.force,
                 keep_latest=args.keep_latest,
+                upload=publish if args.release_repo else None,
             )
             print(mp3)
             any_ok = True
+        except UploadError as exc:
+            print(f"{exc}：{exc.__cause__}")
+            return 2
         except Exception as exc:
             print(f"警告：{lang} Podcast 產出失敗（{type(exc).__name__}: {exc}）")
     return 0 if any_ok else 1

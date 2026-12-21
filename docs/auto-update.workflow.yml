@@ -48,6 +48,7 @@ jobs:
 
       - name: Fetch AI sources (incl. optional X/Grok), summarize, build multi-lang Podcasts & site
         env:
+          GITHUB_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
           SITE_URL: "https://aidailycast.com/"
@@ -70,7 +71,11 @@ jobs:
               FORCE_FLAG="--force"
             fi
             LANGS="${{ inputs.podcast_langs || 'zh-TW,ja,ko,en' }}"
-            python -m cli.podcast --langs "$LANGS" --backend gemini --tts auto --keep-latest 5 $FORCE_FLAG || echo "⚠️ Podcast 生成略過，保留既有網站"
+            python -m cli.podcast --release-repo "$GITHUB_REPOSITORY" --langs "$LANGS" --backend gemini --tts auto --keep-latest 5 $FORCE_FLAG || {
+              status=$?
+              if [ "$status" -ne 1 ]; then exit "$status"; fi
+              echo "⚠️ Podcast 生成略過，保留既有網站"
+            }
             python -m site_builder.build --with-feeds --site-url "$SITE_URL"
           fi
           rm -f public/themes.html public/assets/themes.css
@@ -79,7 +84,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f output/
+          git add -- output/ ':(exclude)output/podcast/*.mp3'
+          # 僅記錄 keep-latest 淘汰的舊音檔
+          git ls-files --deleted -z -- 'output/podcast/*.mp3' | xargs -0 -r git rm --cached --
           if ! git diff --cached --quiet; then
             git commit -m "chore: auto update AI digest $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push origin main

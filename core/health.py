@@ -159,6 +159,21 @@ def check_script_language(lang: str, script: str) -> str | None:
     return f"{label} Podcast 腳本混入非{label}句子 {len(found)} 句（例：{found[0][:30]}…）"
 
 
+def matches_episode_url(url: str, today: str, suffix: str) -> bool:
+    parsed = urlparse(url)
+    filename = f"{today}{suffix}.mp3"
+    if parsed.path == f"/audio/{filename}":
+        return True
+    return (
+        parsed.scheme == "https"
+        and parsed.hostname == "github.com"
+        and re.fullmatch(
+            rf"/[^/]+/[^/]+/releases/download/podcast-{re.escape(today)}/{re.escape(filename)}",
+            parsed.path,
+        ) is not None
+    )
+
+
 def check_podcast_episode(
     lang: str,
     episode: EpisodeInfo | None,
@@ -167,7 +182,7 @@ def check_podcast_episode(
 ) -> list[str]:
     """檢查單一語言的 Podcast 最新一集。
 
-    若最新一集不是今天（音檔網址不符 `/audio/YYYY-MM-DD[suffix].mp3`），
+    若最新一集不是今天（網站或 Release 音檔網址不符日期與語言），
     僅回報 1 個問題，不再重複檢查長度、HEAD 與標題。
     """
     spec = PODCAST_SPECS_BY_LANG[lang]
@@ -177,8 +192,7 @@ def check_podcast_episode(
         return [f"{label} Podcast feed 沒有任何集數"]
 
     expected_path = f"/audio/{today_str}{spec.audio_suffix}.mp3"
-    actual_path = urlparse(episode.audio_url).path
-    if actual_path != expected_path:
+    if not matches_episode_url(episode.audio_url, today_str, spec.audio_suffix):
         return [f"{label} Podcast 最新一集不是今天（預期 {expected_path}，實際 {episode.audio_url or '無'}）"]
 
     issues: list[str] = []
