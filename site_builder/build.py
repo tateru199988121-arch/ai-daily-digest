@@ -11,6 +11,7 @@ import shutil
 from typing import Any
 from urllib.parse import quote, urlsplit
 
+from core.podcast_files import podcast_files
 from core.score import importance
 
 CATEGORIES: tuple[str, ...] = ("新模型", "開發工具", "研究", "產業", "應用")
@@ -202,19 +203,10 @@ def _load_podcasts(output_dir: Path) -> dict[str, list[dict[str, Any]]]:
     if not podcast_dir.is_dir():
         return {}
     by_date: dict[str, list[dict[str, Any]]] = {}
-    for mp3_path in sorted(podcast_dir.glob("*.mp3")):
-        if mp3_path.name.startswith("."):
-            continue
+    episodes = podcast_files(podcast_dir)
+    for mp3_path in sorted(episodes):
         date_slug, detected_lang = _detect_podcast_date_and_lang(mp3_path.stem)
-        meta_path = mp3_path.with_suffix(".json")
-        meta: dict[str, Any] = {}
-        if meta_path.is_file():
-            try:
-                loaded = json.loads(meta_path.read_text(encoding="utf-8"))
-                if isinstance(loaded, dict):
-                    meta = loaded
-            except (ValueError, OSError):
-                meta = {}
+        meta = episodes[mp3_path]
         lang = str(meta.get("lang") or detected_lang)
         file_stem = _safe_date_slug(mp3_path.stem)
         by_date.setdefault(date_slug, []).append(
@@ -227,6 +219,7 @@ def _load_podcasts(output_dir: Path) -> dict[str, list[dict[str, Any]]]:
                     meta.get("lang_label") or PODCAST_LANG_LABELS.get(lang, lang)
                 ),
                 "mp3_path": mp3_path,
+                "audio_url": meta.get("audio_url"),
                 "title": str(meta.get("title") or f"AI 每日日報雙人早報 {date_slug}"),
                 "voice": str(meta.get("voice") or "dual"),
                 "speakers": meta.get("speakers")
@@ -322,7 +315,7 @@ def _render_podcast_player(
     if not podcasts:
         return ""
     primary = podcasts[0]
-    audio_href = f'{asset_prefix}audio/{primary["file_stem"]}.mp3'
+    audio_href = primary.get("audio_url") or f'{asset_prefix}audio/{primary["file_stem"]}.mp3'
     title = _esc(primary["title"])
     duration_label = _format_duration_label(primary["duration_sec"])
     meta_label = _format_voice_meta(primary)
@@ -335,7 +328,7 @@ def _render_podcast_player(
     if len(podcasts) > 1:
         tab_btns: list[str] = []
         for idx, pod in enumerate(podcasts):
-            p_audio = f'{asset_prefix}audio/{pod["file_stem"]}.mp3'
+            p_audio = pod.get("audio_url") or f'{asset_prefix}audio/{pod["file_stem"]}.mp3'
             p_dur = _format_duration_label(pod["duration_sec"])
             p_meta = _format_voice_meta(pod)
             p_links = PODCAST_PLATFORM_LINKS.get(
@@ -1590,6 +1583,8 @@ def build_site(output_dir: str = "output", public_dir: str = "public") -> list[s
         audio_dir.mkdir(parents=True, exist_ok=True)
         for pod_list in podcasts.values():
             for pod in pod_list:
+                if pod["audio_url"]:
+                    continue
                 dst_mp3 = audio_dir / f'{pod["file_stem"]}.mp3'
                 shutil.copy2(pod["mp3_path"], dst_mp3)
                 generated.append(str(dst_mp3))

@@ -14,6 +14,7 @@ from typing import Any
 from urllib.parse import urljoin, urlparse
 from xml.sax.saxutils import escape as xml_escape
 
+from core.podcast_files import podcast_files
 from core.score import importance
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
@@ -526,9 +527,8 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
         issues_by_date[issue["date"]] = issue
 
     buckets: dict[str, list[Path]] = {}
-    for mp3 in sorted(podcast_dir.glob("*.mp3"), reverse=True):
-        if mp3.name.startswith("."):
-            continue
+    episodes = podcast_files(podcast_dir)
+    for mp3 in sorted(episodes, reverse=True):
         lang = "zh-TW"
         for code, spec in PODCAST_FEED_SPECS.items():
             suf = spec["suffix"]
@@ -547,23 +547,15 @@ def _render_podcast_feeds(output_dir: Path, site_url: str) -> list[tuple[str, st
         for mp3 in mp3_files[:20]:
             file_stem = mp3.stem
             date_slug = file_stem[: -len(spec["suffix"])] if spec["suffix"] else file_stem
-            meta_path = mp3.with_suffix(".json")
-            meta: dict[str, Any] = {}
-            if meta_path.is_file():
-                try:
-                    loaded = json.loads(meta_path.read_text(encoding="utf-8"))
-                    if isinstance(loaded, dict):
-                        meta = loaded
-                except (ValueError, OSError):
-                    meta = {}
+            meta = episodes[mp3]
             title = str(meta.get("title") or f"{spec['title']} {date_slug}")
-            audio_url = urljoin(site_url, f"audio/{file_stem}.mp3")
+            audio_url = meta.get("audio_url") or urljoin(site_url, f"audio/{file_stem}.mp3")
             guid_url = urljoin(guid_base_url, f"audio/{file_stem}.mp3")
             link_url = urljoin(site_url, f"daily/{date_slug}.html")
             desc = _build_podcast_episode_notes(
                 issues_by_date.get(date_slug), meta, spec, link_url, lang
             )
-            size_bytes = mp3.stat().st_size
+            size_bytes = meta["bytes"] if meta.get("audio_url") else mp3.stat().st_size
             duration = int(meta.get("duration_sec") or 180)
             pub_date = _rfc2822(meta.get("generated_at"), now_utc)
             items_xml.append(

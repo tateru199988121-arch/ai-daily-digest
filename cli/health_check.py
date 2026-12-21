@@ -21,6 +21,7 @@ from core.health import (
     check_script_language,
     check_update_job,
     format_report,
+    matches_episode_url,
     parse_latest_episode,
     should_check,
 )
@@ -35,16 +36,15 @@ Fetcher = Callable[[str, str], tuple[int, dict[str, str], str]]
 
 def default_http_fetch(url: str, method: str = "GET") -> tuple[int, dict[str, str], str]:
     """使用標準庫 urllib.request 發送 GET/HEAD 請求。"""
-    req = urllib.request.Request(
-        url,
-        method=method,
-        headers={"User-Agent": "ai-daily-health-check/1.0"},
-    )
+    headers = {"User-Agent": "ai-daily-health-check/1.0"}
+    if method == "RANGE":
+        headers["Range"] = "bytes=0-0"
+    req = urllib.request.Request(url, method="GET" if method == "RANGE" else method, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=DEFAULT_TIMEOUT) as resp:
             status = getattr(resp, "status", resp.getcode())
             headers = {k.lower(): v for k, v in resp.headers.items()}
-            body = "" if method == "HEAD" else resp.read().decode("utf-8", errors="replace")
+            body = "" if method != "GET" else resp.read().decode("utf-8", errors="replace")
             return int(status), headers, body
     except urllib.error.HTTPError as exc:
         headers = {k.lower(): v for k, v in exc.headers.items()} if exc.headers else {}
@@ -70,7 +70,7 @@ def fetch_with_retry(
         try:
             status, headers, body = fetcher(url, method)
             norm_headers = {k.lower(): v for k, v in headers.items()}
-            if status == 200:
+            if status == 200 or (method == "RANGE" and status == 206):
                 return status, norm_headers, body, None
             last_status = status
             last_headers = norm_headers
@@ -94,6 +94,25 @@ def _parse_content_length(headers: dict[str, str]) -> int | None:
         return None
     raw_str = str(raw).strip()
     return int(raw_str) if raw_str.isdigit() else None
+
+
+def probe_audio(url: str, fetcher: Fetcher, sleep_fn: Callable[[float], Any]) -> HeadResult:
+    status, headers, _, error = fetch_with_retry(
+        url, method="HEAD", fetcher=fetcher, sleep_fn=sleep_fn
+    )
+    size = _parse_content_length(headers)
+    if status in (403, 405, 501) or (status == 200 and size is None):
+        status, headers, _, error = fetch_with_retry(
+            url, method="RANGE", fetcher=fetcher, sleep_fn=sleep_fn
+        )
+        if status == 206:
+            # 部分回應的 Content-Length 只有一個位元組。
+            total = headers.get("content-range", "").partition("/")[2]
+            size = int(total) if total.isdigit() else None
+            status = 200
+        else:
+            size = _parse_content_length(headers)
+    return HeadResult(status=status, content_length=size, error=error if status is None else None)
 
 
 def run_health_check(
@@ -172,20 +191,12 @@ def run_health_check(
             continue
 
         # 若最新一集不是今天，不需再抓音檔 HEAD，直接交給純函式報 1 個問題
-        expected_path = f"/audio/{today_str}{spec.audio_suffix}.mp3"
-        if not episode.audio_url.endswith(expected_path):
+        if not matches_episode_url(episode.audio_url, today_str, spec.audio_suffix):
             issues.extend(check_podcast_episode(spec.lang, episode, today_str))
             continue
 
         durations[spec.lang] = episode.duration_sec
-        h_status, h_headers, _, h_error = fetch_with_retry(
-            episode.audio_url, method="HEAD", fetcher=fetcher, sleep_fn=sleep_fn
-        )
-        head_result = HeadResult(
-            status=h_status,
-            content_length=_parse_content_length(h_headers),
-            error=h_error if h_status is None else None,
-        )
+        head_result = probe_audio(episode.audio_url, fetcher, sleep_fn)
         issues.extend(check_podcast_episode(spec.lang, episode, today_str, head_result))
 
     # 3. 本機 checkout 的日報 JSON 檢查
