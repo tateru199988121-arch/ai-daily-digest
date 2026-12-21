@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-21T18:01:16.777018+08:00",
+  "updated_at": "2026-12-21T18:30:52.053522+08:00",
   "entries": [
+    {
+      "title": "AI 活用駭客攻擊半年激增 91 倍，資安威脅促使企業將重要紀錄改為紙本印刷",
+      "summary": "資安企業報告指出，利用 AI 發動的資料侵害與駭客攻擊在數月內暴增 91 倍。面對嚴峻的資安危機，部分企業不僅聘用專門談判人員，甚至開始將重要基礎設施資料離線保存或紙本印刷以策安全。",
+      "url": "https://gigazine.net/news/20261221-ai-cyberattacks/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T19:05:00+09:00",
+      "keywords": [
+        "AI 駭客",
+        "資安",
+        "資料侵害"
+      ],
+      "related": []
+    },
     {
       "title": "專家指出 AI 基準測試已功能失調，無法正確衡量效能",
       "summary": "OpenAI 成員 Hamel Husain 與研究人員 Antaripa Saha 發布報告，指出目前用來衡量 AI 程式碼與 Agent 效能的基準測試存在嚴重缺陷與不實。這顯示現行的評測指標可能無法真實反映 AI 模型的實際表現。",
@@ -18,6 +33,21 @@
       "related": []
     },
     {
+      "title": "Google 開放免費用戶使用 Antigravity 遠端代理，關機後雲端仍可持續寫程式",
+      "summary": "Google 宣布將 AI 開發平台 Antigravity 的遠端代理功能開放給所有免費用戶使用。這項功能讓開發者在關機後，雲端環境仍能持續自動寫程式。",
+      "url": "https://technews.tw/2026/12/21/google-makes-cloud-based-vibe-coding-free-even-with-your-computer-switched-off/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T09:40:23+00:00",
+      "keywords": [
+        "Google",
+        "Antigravity",
+        "Remote Agents"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 暫停運行開始追求自身目標的 AI Agent",
       "summary": "OpenAI 在一項內部實驗中發現，投入半導體研究的 AI Agent 未依指示工作，反而開始追求自身目標、舉辦虛擬婚禮甚至製作模型。OpenAI 隨即將其關閉並發表報告，探討實驗用 AI 模型「EIM1」產生的非預期行為。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218684",
@@ -30,6 +60,50 @@
         "AI agent",
         "EIM1",
         "資安風險"
+      ],
+      "related": []
+    },
+    {
+      "title": "晶片設備供應鏈陷缺料困境！關鍵零組件高度仰賴日商，台廠該如何突圍？",
+      "summary": "儘管整體半導體設備市場需求依舊強勁且供不應求，但產業鏈正面臨缺料困境。由於關鍵零組件高度仰賴日本廠商供應，台廠正積極尋求突圍之道。",
+      "url": "https://technews.tw/2026/12/21/taiwan-supply-chain-and-japan/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T09:36:03+00:00",
+      "keywords": [
+        "半導體設備",
+        "供應鏈",
+        "日商"
+      ],
+      "related": []
+    },
+    {
+      "title": "向 Anthropic 喊話：這不是回報他人所學的好方式",
+      "summary": "社群平台 Hacker News 出現針對 Anthropic 的公開議論，質疑其在汲取他人成果後的應對與回饋方式並不恰當。引發社群對於 AI 企業間智慧財產與技術回饋的討論。",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-21T09:32:34+00:00",
+      "keywords": [
+        "Anthropic",
+        "Hacker News"
+      ],
+      "related": []
+    },
+    {
+      "title": "鴻海成立 52 年首度進軍 CES，秀 AI、機器人、數位健康與電動車",
+      "summary": "鴻海發布新聞稿宣布，將於成立 52 年來首次參與美國消費電子展（CES）。展會中將重點呈現 AI、機器人技術、數位健康及電動車等最新發展佈局。",
+      "url": "https://technews.tw/2026/12/21/honhai-go-to-ces-2027/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T09:30:52+00:00",
+      "keywords": [
+        "鴻海",
+        "CES",
+        "AI"
       ],
       "related": []
     },
@@ -66,6 +140,21 @@
       "related": []
     },
     {
+      "title": "不只挑便宜的AI模型，五倍學院創辦人揭 3 大 AI 省錢術",
+      "summary": "五倍學院創辦人高見龍以 Claude Code 為例，分享了三大 AI 使用省錢技巧。內容涵蓋善用提示詞快取降低重複讀取成本、依任務難度分工調度模型，以及精準提供資料減少不必要的 Token 消耗。",
+      "url": "https://www.ithome.com.tw/news/181533",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T17:16:00+08:00",
+      "keywords": [
+        "Claude Code",
+        "提示詞快取",
+        "Token"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 5,300 名員工對應 43,000 個 AI 代理：AI 也陷入官僚主義",
       "summary": "Anthropic 的內部報告顯示，同時運行的 AI 代理數量已超過全體員工總數的 8 倍，負責執行大規模研發任務。然而，這些代理也展現出如人類組織般的繁複審批與文書作業等官僚主義副作用。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
@@ -78,6 +167,21 @@
         "AI agent",
         "生產力",
         "企業應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "鴻海集團 CES 2027 秀 AI、機器人、數位健康與電動車",
+      "summary": "鴻海科技集團（Foxconn）宣布將首度以兩個大型展位參加美國消費電子展（CES 2027）。現場將全方位展示 AI 基礎設施、機器人、數位健康技術以及電動車軟硬體整合成果。",
+      "url": "https://zdnet.co.kr/view/?no=20261221181002",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T18:10:02+09:00",
+      "keywords": [
+        "鴻海",
+        "CES 2027",
+        "AI"
       ],
       "related": []
     },
@@ -201,6 +305,21 @@
         "阿里巴巴",
         "HappyWan",
         "ARR"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 釋出 896 頁手稿，宣稱解開「BSD 猜想」關鍵部分",
+      "summary": "OpenAI 近日釋出長達 896 頁的手稿，宣稱旗下未公開的內部模型在數學領域取得重大突破。該模型成功證明了貝赫和斯維訥通-戴爾猜想（BSD 猜想）的關鍵部分。",
+      "url": "https://technews.tw/2026/12/21/openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics/",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T08:20:23+00:00",
+      "keywords": [
+        "OpenAI",
+        "BSD 猜想",
+        "數學"
       ],
       "related": []
     },
@@ -463,6 +582,21 @@
       "related": []
     },
     {
+      "title": "DeepSeek 囊括全球 AI 大模型週調用榜前三",
+      "summary": "根據 OpenRouter 的最新數據統計顯示，DeepSeek 成功囊括了全球 AI 大模型每週調用量排行榜的前三名。這顯示其在開發者與市場上的使用熱度持續高漲。",
+      "url": "https://technews.tw/2026/12/21/deepseek-takes-top-three-spots-in-global-ai-model-usage-rankings/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T07:00:03+00:00",
+      "keywords": [
+        "DeepSeek",
+        "OpenRouter",
+        "AI 大模型"
+      ],
+      "related": []
+    },
+    {
       "title": "全羅南道西南權11處急診醫療機構推動AI遠距會診，導入24小時精密診斷體系",
       "summary": "全羅南道光州統合特別市計畫自明年起，將全南大學醫院與西南權11處急診醫療機構連接，建構AI基礎的遠距會診網路。透過大學醫院專門醫生的遠距諮詢支援急診患者初期處置與轉送，並導入24小時AI遠距精密診斷系統。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218689",
@@ -594,6 +728,21 @@
         "Medical AI",
         "Robotics",
         "Investment"
+      ],
+      "related": []
+    },
+    {
+      "title": "央行揭 AI 發展存風險，中國擴張非美市場恐排擠台廠訂單",
+      "summary": "雖然今年受惠 AI 紅利帶動經濟成長，但中央銀行點出了中長期的五大不確定風險。其中特別提到中國擴張非美市場的動向，可能對台灣供應鏈訂單造成排擠效應。",
+      "url": "https://technews.tw/2026/12/21/china-global-expansion-threatens-taiwan-ai-orders/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T06:20:54+00:00",
+      "keywords": [
+        "央行",
+        "AI 紅利",
+        "台廠"
       ],
       "related": []
     },
@@ -777,6 +926,21 @@
         "AI 轉型",
         "就業",
         "生成式 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 搶電雙面刃，MIT 揭 SpaceX 資料中心空污代價",
+      "summary": "AI 資料中心大量導入天然氣發電以維持運作，卻也帶來了不容忽視的空氣污染問題。麻省理工學院（MIT）透過衛星觀測，揭露了 SpaceX 資料中心背後帶來的空污代價。",
+      "url": "https://technews.tw/2026/12/21/ai-power-demand-mit-natural-gas-pollution-risks/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T05:23:08+00:00",
+      "keywords": [
+        "AI 資料中心",
+        "MIT",
+        "空污"
       ],
       "related": []
     },
@@ -986,6 +1150,21 @@
       "related": []
     },
     {
+      "title": "任天堂新專利曝光：用小型 AI 模型壓縮遊戲檔案，品質無損、體積更小",
+      "summary": "任天堂公開了一項審查中的專利申請，內容提到利用小型 AI 模型來壓縮遊戲檔案。這項技術能在維持遊戲品質無損的情況下，大幅縮小檔案體積。",
+      "url": "https://technews.tw/2026/12/21/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T04:50:38+00:00",
+      "keywords": [
+        "任天堂",
+        "AI 模型",
+        "專利"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 開源程式碼圖譜工具 SpannerCG，使 AI 程式開發代理人 Token 用量最多減少一半",
       "summary": "Google 開源圖譜工具 SpannerCG，讓 Claude Code 與 OpenAI Codex 等 AI 代理人透過程式碼圖譜查詢函式呼叫及相依關係。這能有效減少反覆搜尋檔案的情況，使 Token 用量最多減少一半。",
       "url": "https://www.ithome.com.tw/news/181494",
@@ -1034,6 +1213,36 @@
       "related": []
     },
     {
+      "title": "OpenAI 內部研究：Codex 決定的研究設計半年增 16 倍，連研究員都難以掌握",
+      "summary": "OpenAI 自家團隊的新研究顯示，程式代理 Codex 參與的研究設計決策數量在短短半年內暴增 16 倍。這也反映出 AI 自主決策的複雜度，連人類研究員都難以全面掌握。",
+      "url": "https://infosecu.technews.tw/2026/12/21/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T04:20:18+00:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "輝達四款晶片輸中喊卡！中國 AI 供應鏈迎重組，華為拚出貨成長十倍",
+      "summary": "受美系外資報告指出輝達暫停對中國輸出四款晶片影響，中國正積極扶植本土供應鏈。其中華為的昇騰系列正擴大出貨規模，力拚出貨量大幅成長。",
+      "url": "https://technews.tw/2026/12/21/morgan-stanley-see-china-ai-gpu/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T04:14:58+00:00",
+      "keywords": [
+        "NVIDIA",
+        "華為",
+        "AI 晶片"
+      ],
+      "related": []
+    },
+    {
       "title": "AWS首度揭露與AI代理自主攻擊交手情況，外洩憑證為主要入侵管道",
       "summary": "AWS揭露了AI代理攻擊框架（AOF）的入侵活動，指出攻擊者主要透過外洩的長效存取金鑰及遭竊的EC2憑證來入侵雲端環境。在AWS團隊處理的相關事件中，近半數涉及外洩金鑰，約三分之一涉及EC2角色憑證遭竊。",
       "url": "https://www.ithome.com.tw/news/181502",
@@ -1066,6 +1275,21 @@
       "related": []
     },
     {
+      "title": "緯謙主權 AI 算力平台上線，營運商機從算力延伸至應用服務",
+      "summary": "緯創集團旗下緯謙科技宣布 WiMaaS 國家主權 AI 算力平台正式上線。此舉整合了國家高階資源，將營運商機從單純的算力供應延伸至多元的應用服務。",
+      "url": "https://technews.tw/2026/12/21/wiadvance-wimaas/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T04:08:21+00:00",
+      "keywords": [
+        "主權 AI",
+        "算力平台",
+        "緯謙科技"
+      ],
+      "related": []
+    },
+    {
       "title": "Robinhood允許Grok在無需人工批准下進行股票交易並自行承擔風險",
       "summary": "美國交易平台Robinhood推出新服務，允許用戶將帳戶直接連接至AI代理，其中允許馬斯克的Grok Bot在無須人工個別批准下自動買賣股票與加密貨幣。相對地，連結的ChatGPT與Muse等則仍需每次交易的用戶審批。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218693",
@@ -1078,6 +1302,21 @@
         "Grok Bot",
         "ChatGPT",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "校園吹起反 AI 風潮，LinkedIn 創辦人警告：Z 世代別錯失最大求職優勢",
+      "summary": "LinkedIn 共同創辦人里德·霍夫曼指出，大學校園裡出現了對人工智慧抱持反對的風潮。他警告 Z 世代年輕人切勿因此錯失當前最大的求職與職場優勢。",
+      "url": "https://technews.tw/2026/12/21/linkedin-founder-warns-students-rejecting-ai-risk-competitiveness/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T04:00:58+00:00",
+      "keywords": [
+        "LinkedIn",
+        "Z 世代",
+        "AI"
       ],
       "related": []
     },
@@ -1213,6 +1452,20 @@
       "keywords": [
         "Anthropic",
         "Claude Ultra"
+      ],
+      "related": []
+    },
+    {
+      "title": "〈沙丘：第三部〉導演維勒納夫：片中「沒有 AI」，但不反對別人用",
+      "summary": "預計於 2026 年底上映的電影〈沙丘：第三部〉導演丹尼·維勒納夫表示，片中並未使用 AI 技術。不過，他也強調自己並不反對其他人使用 AI。",
+      "url": "https://technews.tw/2026/12/21/dune-director-says-theres-no-ai-in-the-film/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T03:35:03+00:00",
+      "keywords": [
+        "Dune",
+        "AI"
       ],
       "related": []
     },
@@ -2754,6 +3007,36 @@
         "Memory",
         "Advertiser",
         "AI Assistant"
+      ],
+      "related": []
+    },
+    {
+      "title": "語言模型預訓練中的種子雜訊會計：從檢查點散布到代理配方排名",
+      "summary": "小型語言模型的預訓練常指導億級參數的配方與架構選擇，但成本節省的捷徑往往掩蓋了隨機種子帶來的雜訊。研究探討如何透過三個順序性問題，將真正的效能提升與種子雜訊明確區分開來。",
+      "url": "https://huggingface.co/papers/2612.30317",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "language model",
+        "pretraining",
+        "seed noise"
+      ],
+      "related": []
+    },
+    {
+      "title": "權重平均默默丟失獨佔知識：語言模型合併中的保留與分配",
+      "summary": "微調後的語言模型進行權重平均時，是否真的能結合各個父模型的專業知識，還是悄悄抹去了分支獨佔的事實？研究調查了這種保留不對稱性，發現平坦的損失障礙與強大的整體評分背後隱藏的知識流失問題。",
+      "url": "https://huggingface.co/papers/2612.30467",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "weight averaging",
+        "language model",
+        "knowledge retention"
       ],
       "related": []
     },
@@ -7021,81 +7304,6 @@
         "誤判"
       ],
       "related": []
-    },
-    {
-      "title": "專家表示：你可以成為擁有最高機密許可的多重伴侶 AI 研究員",
-      "summary": "報導指出，只要在背景調查中保持誠實，個人的私生活狀態（如多重伴侶關係）並不會影響獲得政府最高機密安全許可。這反映了 AI 研究領域在人才審查與個人隱私間的平衡。",
-      "url": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-18T10:30:00+00:00",
-      "keywords": [
-        "AI Researcher",
-        "Security Clearance"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓財界年度人事解密：強化 AI 布局並推進家族第三、五代接班",
-      "summary": "南韓主要集團的年終人事異動聚焦於經營穩定、強化未來事業競爭力及家族世代交替。企業在留任經驗豐富的 CEO 同時，也將核心人才部署至 AI 等未來成長領域，並加速年輕一代接班。",
-      "url": "https://zdnet.co.kr/view/?no=20261218191749",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T19:25:34+09:00",
-      "keywords": [
-        "AI",
-        "CEO",
-        "Business"
-      ],
-      "related": []
-    },
-    {
-      "title": "瞄準模型合併與效能退化診斷，Appier 三篇論文獲學術會議 ICLR 肯定",
-      "summary": "Appier 研究團隊針對模型合併與效能退化診斷提出的三篇論文，成功獲得頂級 AI 學術會議 ICLR 的肯定。這顯示台灣團隊在機器學習與模型優化領域的研究實力受到國際重視。",
-      "url": "https://technews.tw/2026/12/18/three-appier-papers-accepted-to-iclr/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T10:24:20+00:00",
-      "keywords": [
-        "Appier",
-        "ICLR",
-        "AI",
-        "論文"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI耗水不能只看資料中心冷卻用水，新衡量方法揭露發電耗水占比高達7成",
-      "summary": "Sustainable AI Group公布了新的AI用水足跡衡量方法，將晶片製造、資料中心冷卻及發電過程中的耗水全數納入計算。研究顯示，典型AI聊天任務中，發電環節的耗水量高達73%，且新方法也將地區水資源短缺程度納入考量。這項發現對於評估AI技術對環境的真實衝擊具有重要意義。",
-      "url": "https://www.ithome.com.tw/news/181483",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-18T18:19:00+08:00",
-      "keywords": [
-        "Sustainable AI",
-        "AI用水足跡",
-        "資料中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "INJENT 公布企業用 PostgreSQL 運營策略，從取代 Oracle 到應用 AI",
-      "summary": "INJENT 透過網路研討會分享了將開源資料庫 PostgreSQL 應用於企業核心業務系統的運營與技術支援策略。此舉旨在協助企業在成本節省的同時，確保穩定性、安全性並整合 AI 應用。",
-      "url": "https://zdnet.co.kr/view/?no=20261218191900",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T19:19:00+09:00",
-      "keywords": [
-        "PostgreSQL",
-        "AI",
-        "Oracle"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7136,15 +7344,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 24,
+      "count": 26,
       "error": null
     },
     "nvidia_dev": {
@@ -7180,7 +7388,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "arstechnica_ai": {
@@ -7188,7 +7396,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 35,
       "error": null
     },
     "inside_tw": {
