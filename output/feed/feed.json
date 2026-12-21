@@ -1,6 +1,95 @@
 {
-  "updated_at": "2026-12-22T03:31:17.176955+08:00",
+  "updated_at": "2026-12-22T04:00:47.248922+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：morluto/rea",
+      "summary": "這是 GitHub 上熱門的 TypeScript 專案 rea，旨在進行任何事物的逆向工程與重新想像。它能夠從應用程式行為一路逆向解析至原生二進位檔案。",
+      "url": "https://github.com/morluto/rea",
+      "category": "開發工具",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-21T19:58:29+00:00",
+      "keywords": [
+        "GitHub",
+        "TypeScript",
+        "逆向工程"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 AWS 上推出 Claude Opus 5.6 與 Claude Sonnet 5.6",
+      "summary": "Anthropic 的 Claude Opus 5.6 與 Claude Sonnet 5.6 現已在 Amazon Bedrock 與 AWS 上的 Claude Platform 提供。開發者可以開始在 AWS 上利用這些新模型進行建構。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-21T19:58:28+00:00",
+      "keywords": [
+        "Claude Opus 5.6",
+        "AWS",
+        "Amazon Bedrock"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "summary": "這是 GitHub 上受到高度關注的開源 AI 專案 hermes-agent。它主打是一款能與使用者一同成長的 AI agent。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-21T19:58:24+00:00",
+      "keywords": [
+        "GitHub",
+        "hermes-agent",
+        "NousResearch"
+      ],
+      "related": []
+    },
+    {
+      "title": "結合 SnapLogic 與 Amazon Bedrock AgentCore 進行舊版 ETL 遷移",
+      "summary": "SnapLogic 利用 Amazon Bedrock AgentCore 打造了具備 AI 功能的 ETL 與舊系統遷移工具 SLIM。這項託管代理執行環境協助企業大幅降低遷移成本並提升效率。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-21T19:48:44+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "SnapLogic",
+        "ETL"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 時代韓國就業市場的明暗：受惠職種中 20 歲後半就業率下降 10%",
+      "summary": "韓國發布的報告顯示，在預期與 AI 一同成長的職種中，30 至 34 歲就業人數增加，但 25 至 29 歲的年輕族群就業率卻反而下降。這突顯出生成式 AI 對不同年齡層就業結構帶來的差異化影響。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T04:42:21+09:00",
+      "keywords": [
+        "韓國",
+        "就業市場",
+        "生成式 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "我在發布前試用了 Opus 5.6，AI 能力的飛躍已十分明顯",
+      "summary": "有使用者在發布前搶先體驗了 Opus 5.6，並表示 AI 能力的飛躍已經相當明顯。測試中展現了製作新型電動遊戲、影片以及處理大量研究資料的能力。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r",
+      "category": "新模型",
+      "score": 8,
+      "source": "bluesky",
+      "published_at": "2026-12-21T19:40:50.429000+00:00",
+      "keywords": [
+        "Opus 5.6",
+        "AI 能力"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 發布具備增強 3D 技能的新款 Sonnet 與 Opus 模型",
       "summary": "Anthropic 推出了全新升級的 Sonnet 與 Opus 模型，具備增強的 3D 技能。這兩款新模型的定價將維持不變，有助於擴展開發者在 3D 領域的應用。",
@@ -14,6 +103,36 @@
         "Sonnet",
         "Opus",
         "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼生物學家預感 AI 即將帶來劇變",
+      "summary": "Anthropic 發布了超過 250 項涵蓋鯊魚基因到自體免疫疾病等領域的科學猜想。這展現出 AI 在科學研究領域的潛力，讓生物學家感受到變革即將來臨。",
+      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-21T19:26:41+00:00",
+      "keywords": [
+        "Anthropic",
+        "生物學",
+        "科學猜想"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Opus 5.6 與 Claude Sonnet 5.6 系統卡",
+      "summary": "Anthropic 發布了 Claude Opus 5.6 與 Claude Sonnet 5.6 的系統卡文件。這份資料提供了模型安全與技術細節的深入說明。",
+      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
+      "category": "新模型",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-21T19:20:53+00:00",
+      "keywords": [
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Anthropic"
       ],
       "related": []
     },
@@ -7406,37 +7525,6 @@
         "Resignation"
       ],
       "related": []
-    },
-    {
-      "title": "Show HN：使用單張 RTX 3090 執行 Mistral 5 Nano (95B) 達到每秒 107.9 個 token (chonk.cpp)",
-      "summary": "開發者分享了使用 chonk.cpp 工具，在單張 RTX 3090 顯示卡上運行 Mistral 5 Nano (95B) 模型的高效能表現。這項技術大幅提升了大模型的本地執行速度，對於硬體資源有限的開發者而言是一大突破。",
-      "url": "https://github.com/V3sr/chonk.cpp",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-18T19:57:18+00:00",
-      "keywords": [
-        "RTX 3090",
-        "Mistral 5 Nano",
-        "chonk.cpp",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hacker News 社群討論：是否應建立專屬的 /meet 交流頁面？",
-      "summary": "Hacker News 社群正討論是否應建立 /meet 頁面以促進成員間的交流。在 AI 浪潮下，社群認為透過人際互動激發創意對於尋找優質點子至關重要。",
-      "url": "https://news.hada.io/topic?id=39256&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T04:45:52+09:00",
-      "keywords": [
-        "Hacker News",
-        "Community",
-        "Networking"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7501,7 +7589,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "pytorch": {
@@ -7517,7 +7605,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "wired_ai": {
@@ -7569,7 +7657,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
