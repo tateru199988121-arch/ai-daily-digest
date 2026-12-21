@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-22T04:00:47.248922+08:00",
+  "updated_at": "2026-12-22T04:31:26.300454+08:00",
   "entries": [
+    {
+      "title": "Google 歸咎刪除關於 AI 搜尋與流量下降的部落格文章為「編輯疏失」",
+      "summary": "Google 官方表示，先前被刪除的 Google Cloud 文章其措辭過於廣泛，並未反映 Search 團隊的官方立場。此事件引起外界對 AI 搜尋如何影響網站流量的持續關注。",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T20:14:47+00:00",
+      "keywords": [
+        "Google",
+        "AI search",
+        "traffic"
+      ],
+      "related": []
+    },
+    {
+      "title": "明年還要繼續軟體開發嗎？因 AI 而離職的人、留下來轉變角色的人，以及訴說倦怠的人",
+      "summary": "探討在 AI 衝擊下開發者面臨職涯抉擇的現況，整理了離職、轉職與倦怠三種主要現象。這反映了技術變遷對軟體工程師心理與職業生涯帶來的深遠影響。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T05:00:00+09:00",
+      "keywords": [
+        "software development",
+        "AI burnout",
+        "career"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼 AI 會說「禁止販售冰淇淋」？混淆相關與因果的「AI 陷阱」",
+      "summary": "探討 AI 技術普及下，使用者不應盲目相信 AI 輸出，並以預測與原因的區別來解析 AI 的限制。這有助於大眾理解如何正確建立對 AI 應用的數學觀點。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T05:00:00+09:00",
+      "keywords": [
+        "AI limits",
+        "correlation",
+        "causality"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：morluto/rea",
       "summary": "這是 GitHub 上熱門的 TypeScript 專案 rea，旨在進行任何事物的逆向工程與重新想像。它能夠從應用程式行為一路逆向解析至原生二進位檔案。",
@@ -3943,6 +3988,36 @@
       "related": []
     },
     {
+      "title": "免除除法的結成果、全密度模子集合和以及橢圓曲線上的代數共邊",
+      "summary": "本文透過不變量門控的多模型發現與 Lean 4.37.0 驗證，在符號計算、子集和演算法和橢圓曲線等領域確立了六項成果。這對於機器檢驗定理與數學自動化研究具有重要推進意義。",
+      "url": "https://huggingface.co/papers/2612.29654",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Lean 4",
+        "symbolic computation",
+        "elliptic-curve"
+      ],
+      "related": []
+    },
+    {
+      "title": "失憶性編排：在小型 Token 預算下的多模型代理式數學發現",
+      "summary": "探討在有限的 Token 預算下，如何透過多模型代理系統進行數學發現。這項研究審視了長上下文對話與自主研究系統的設計限制。",
+      "url": "https://huggingface.co/papers/2612.29781",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Agent",
+        "mathematical discovery",
+        "token budget"
+      ],
+      "related": []
+    },
+    {
       "title": "LLMOps 到 AgentOps",
       "summary": "新書探討如何將デモ階段的代理程式轉化為可信賴的系統，提供實戰運作標準。內容涵蓋安全治理與運作檢查清單，協助開發者填補建置與控制的落差。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
@@ -7510,21 +7585,6 @@
         "Safety"
       ],
       "related": []
-    },
-    {
-      "title": "我今天從 Google 辭職了，我領導 AI 可解釋性團隊 3 年",
-      "summary": "一位領導 Google AI 可解釋性團隊長達三年的主管宣佈辭職，引發外界對大型科技公司內部 AI 研發與安全方向的關注。這反映了 AI 頂尖人才流動以及對模型可解釋性議題的重視。",
-      "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-18T20:30:37+00:00",
-      "keywords": [
-        "Google",
-        "AI interpretability",
-        "Resignation"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7557,7 +7617,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
@@ -7573,7 +7633,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 33,
+      "count": 35,
       "error": null
     },
     "nvidia_dev": {
