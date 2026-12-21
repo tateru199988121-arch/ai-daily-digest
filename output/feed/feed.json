@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-21T15:31:19.716615+08:00",
+  "updated_at": "2026-12-21T15:55:27.962150+08:00",
   "entries": [
+    {
+      "title": "借鏡晶圓代工產業分工，數發部以AI Token Factory打造臺灣主權AI生態系",
+      "summary": "數位發展部借鏡晶圓代工分工模式，推動具主權特色的小型專業SLM，並透過AI Token Factory提供維運與算力調度等五大功能。此舉讓AI新創無需自建算力中心，目前已有緯謙科技的主權AI平臺上線。",
+      "url": "https://www.ithome.com.tw/news/181525",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T15:53:00+08:00",
+      "keywords": [
+        "數發部",
+        "AI Token Factory",
+        "WiMaaS"
+      ],
+      "related": []
+    },
+    {
+      "title": "馬斯克砸800億收購Cursor，但Grok使用佔比三個月內腰斬",
+      "summary": "SpaceX以600億美元收購AI編程工具Cursor後，儘管預設模型改為自家Grok，但開發者的使用比率卻在三個月內減半。調查顯示，工程師們最終仍重新選擇了Anthropic的Claude。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218712",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T16:47:40+09:00",
+      "keywords": [
+        "Cursor",
+        "Grok",
+        "SpaceX"
+      ],
+      "related": []
+    },
     {
       "title": "結合AI的CCTV守護道路與工廠，Nota與DeepData進行實證",
       "summary": "南韓企業Nota將視覺AI與CCTV結合，在首爾主要都巿高速公路部署智慧交通體系解決方案。該方案能利用電腦視覺與VLM精準辨識異常狀況，並自動生成報告以提升管理效率。",
@@ -32,6 +62,51 @@
       "related": []
     },
     {
+      "title": "Newbility向美國大學供應50台「Newbie」外送機器人",
+      "summary": "實體AI企業Newbility向美國四所大學校園供應了50台室外自律行駛外送機器人「Newbie」。這是韓國機器人企業首次向美國校園餐飲外送實現商用化供應。",
+      "url": "https://zdnet.co.kr/view/?no=20261221162152",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:22:20+09:00",
+      "keywords": [
+        "Newbility",
+        "Autonomous Robot",
+        "Newbie"
+      ],
+      "related": []
+    },
+    {
+      "title": "ICT寶麗鐵大學培育京畿道中小企業專屬ICT人才",
+      "summary": "ICT寶麗鐵大學與當地政府及聯合會簽署合作協議，針對京畿道中小企業的需求進行調查。三方將攜手培育數位與AI轉型所需的專業人才，並協助解決企業現場技術難題。",
+      "url": "https://zdnet.co.kr/view/?no=20261221162123",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:21:23+09:00",
+      "keywords": [
+        "ICT폴리텍대학",
+        "中小企業",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "新年公部門AI專案預期翻倍成長，軟體與設備投資同步擴大",
+      "summary": "韓國新年公部門IT市場的AI相關專案預計將大幅增加，專案數量較前一年成長超過一倍。這帶動了軟體開發、雲端及運算設備等ICT基礎設施的投資需求全面擴大。",
+      "url": "https://zdnet.co.kr/view/?no=20261221161658",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:21:09+09:00",
+      "keywords": [
+        "Public AI",
+        "ICT",
+        "SW investment"
+      ],
+      "related": []
+    },
+    {
       "title": "為捉駭客而造的AI「Artex」淪為全球駭客武器",
       "summary": "中國研究員為尋找網路漏洞而開發的AI工具「Artex」遭到惡意濫用，並演變成網路犯罪組織喜愛的AI駭客武器。儘管開發者已刪除公開程式碼，但相關副本與模仿程式已在網路上流傳。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218720",
@@ -58,6 +133,51 @@
         "WiMaaS",
         "主權AI",
         "Token儲值制"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國Red Hat：AI發展使現有加密體系安全性難保，應加速轉型PQC",
+      "summary": "韓國Red Hat指出，隨著AI發展加速數學難題破解，現有加密體系的安全性受到威脅。專家呼籲在量子電腦商用化之前，應盡早將資安體系轉換為量子內性密碼（PQC）。",
+      "url": "https://zdnet.co.kr/view/?no=20261221154859",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:00:42+09:00",
+      "keywords": [
+        "Red Hat",
+        "PQC",
+        "AI security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Naver舉辦「Bud」好友邀請活動，最高發放2萬韓元獎勵",
+      "summary": "Naver為慶祝近期推出的AI代理「Bud」，推出了聖誕好友邀請活動。用戶邀請好友完成安裝與設定，雙方皆可獲得Naver Pay點數，邀請者最高可獲得2萬韓元相當的優惠。",
+      "url": "https://zdnet.co.kr/view/?no=20261221143217",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:00:40+09:00",
+      "keywords": [
+        "Naver",
+        "Bud",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nexon公開《特種部隊》全新內容「逃脫戰」，將於元旦進行試玩服務",
+      "summary": "Nexon在發表會上公開了線上FPS遊戲《特種部隊》的新內容「逃脫戰」，採用PvPvE玩法。該內容將於明年1月1日展開試玩服務，並透過玩家意見回饋來準備正式上線。",
+      "url": "https://zdnet.co.kr/view/?no=20261221154836",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T15:55:01+09:00",
+      "keywords": [
+        "Nexon",
+        "서든어택",
+        "PvPvE"
       ],
       "related": []
     },
@@ -2172,6 +2292,36 @@
         "Native-RUA",
         "VLA",
         "robot manipulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "ActionMeshV2：用於長4D生成的自監督3D形狀分解",
+      "summary": "Animating a 3D asset should change how it moves, not what it is. 提出了一種自監督3D形狀分解方法，旨在解決長4D視訊生成中形狀退化與成本過高的问题。",
+      "url": "https://huggingface.co/papers/2612.29558",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "ActionMeshV2",
+        "3D Generation",
+        "4D"
+      ],
+      "related": []
+    },
+    {
+      "title": "ExecWorld：透過任務執行回饋從具身影片進行模擬就緒的世界建模",
+      "summary": "Multimodal LLM agents offer a promising paradigm for building simulation-ready worlds. 該研究探討利用多模態大型語言模型代理，透過具身操作影片與程式碼合成來建構世界模型。",
+      "url": "https://huggingface.co/papers/2612.31059",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "ExecWorld",
+        "Multimodal LLM",
+        "World Modeling"
       ],
       "related": []
     },
@@ -6895,144 +7045,6 @@
         "솔트웨어"
       ],
       "related": []
-    },
-    {
-      "title": "機器學習的學生現在還應該學習什麼？",
-      "summary": "這是一篇關於機器學習教育與核心能力的討論議題，探討在快速變遷的 AI 時代中，學生應該掌握哪些基礎知識。文章引發了對機器學習課程規劃與未來技能需求的省思。",
-      "url": "https://arxiv.org/abs/2612.28743",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-18T07:55:04+00:00",
-      "keywords": [
-        "Machine Learning",
-        "Education",
-        "Students"
-      ],
-      "related": []
-    },
-    {
-      "title": "Tatum AI 負責人姜基웅指出：日益擴大的資安漏洞需靠「點擊」與「FinOps」阻斷",
-      "summary": "企業在全面導入 AI 轉型時，工作人員使用的 AI 工具可能因一次更新便成為駭客入侵的通道。資安專家指出，在技術發展與企業安全接收速度的落差下，必須採取適當機制防範風險。",
-      "url": "https://zdnet.co.kr/view/?no=20261218002732",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T16:54:04+09:00",
-      "keywords": [
-        "Tatum",
-        "AX",
-        "資安",
-        "AI 轉型"
-      ],
-      "related": []
-    },
-    {
-      "title": "SK Networks 以 1280 億韓元收購 FSK L&S，擴大 AI 物流業務",
-      "summary": "SK Networks 決定以 1280 億韓元全資收購綜合物流企業 FSK L&S，以因應半導體廠擴建及 AI 基礎設施帶動的龐大運輸需求。收購對象涵蓋 SK Square 與鴻海旗下子公司的持股，預計年底前完成簽約。",
-      "url": "https://zdnet.co.kr/view/?no=20261218164910",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T16:49:10+09:00",
-      "keywords": [
-        "SK Networks",
-        "FSK L&S",
-        "AI 物流",
-        "JUSDA"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral晉升全球開源模型第3名，與DeepSeek僅差1分",
-      "summary": "Mistral AI在中國以外地區開發的開源權重AI模型中獲得最高智慧指數，並推出支援100萬token上下文的「Mistral 5 Flash」與「Mistral 5 Nano」預覽版。其優秀表現使其雙雙擠入全球前五大模型之列。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218599",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T16:47:10+09:00",
-      "keywords": [
-        "Mistral AI",
-        "Mistral 5 Flash",
-        "Mistral 5 Nano"
-      ],
-      "related": []
-    },
-    {
-      "title": "個人情報保護委員會：不禁止智慧眼鏡技術，但將提高資訊銷毀與透明度",
-      "summary": "針對結合生成式 AI 與相機的智慧眼鏡引發的隱私疑慮，韓國個人情報保護委員會公開了首部全週期保護指南。官方強調不會禁止技術發展，但會嚴格規範拍攝與錄音的透明度。",
-      "url": "https://zdnet.co.kr/view/?no=20261218164033",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T16:46:58+09:00",
-      "keywords": [
-        "智慧眼鏡",
-        "生成式 AI",
-        "個人情報保護委員會",
-        "隱私"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google AI成功預測18個伊波ラ爆發地區中的15個，將數週分析縮短至數分鐘",
-      "summary": "Google利用「Google Earth AI」技術進行「Outbreak Resilience」計畫，在剛果民主共和國成功將18個新發病高風險區中的15個事前分類。這將世界衛生組織（WHO）原本需要數週的分析時間縮短至數分鐘。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218603",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T16:38:31+09:00",
-      "keywords": [
-        "Google Earth AI",
-        "Outbreak Resilience",
-        "Ebola"
-      ],
-      "related": []
-    },
-    {
-      "title": "「GPT-6.3 Astra」現已登陸Microsoft Copilot並採計量付費",
-      "summary": "微軟宣佈在Word、Excel、PowerPoint的Copilot、Copilot Cowork及Copilot Studio中，現在可以選擇使用「GPT-6.3 Astra」模型。此功能將透過計量付費方式提供給用戶。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/18/2000004186/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-18T16:33:20+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "Microsoft Copilot",
-        "Copilot Studio"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：Liquid Glass Design – 設計案例與實現資料庫",
-      "summary": "為設計師與開發者收集了213個Liquid Glass設計案例及實現方法的資料庫。多數案例附帶AI圖像生成提示詞，並整理了CSS、SVG與WebGL的實作方式。",
-      "url": "https://news.hada.io/topic?id=39217&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T16:31:50+09:00",
-      "keywords": [
-        "Liquid Glass Design",
-        "UI/UX",
-        "CSS"
-      ],
-      "related": []
-    },
-    {
-      "title": "Thinking Machines公開「Inkling Interaction」AI，支援對話同時處理多項任務",
-      "summary": "由Mira Murati領導的Thinking Machines公開了「Inkling Interaction」模型，能與用戶即時對話並同時執行網路搜尋或工具呼叫等多項任務。該模型還能自主判斷何時插話或等待。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218626",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T16:31:32+09:00",
-      "keywords": [
-        "Thinking Machines",
-        "Inkling Interaction",
-        "Mira Murati"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7073,15 +7085,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
-      "error": null
-    },
-    "hn": {
       "count": 13,
       "error": null
     },
+    "hn": {
+      "count": 12,
+      "error": null
+    },
     "hf_papers": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "nvidia_dev": {
@@ -7125,7 +7137,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
