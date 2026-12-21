@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-22T06:30:55.854617+08:00",
+  "updated_at": "2026-12-22T07:00:52.370810+08:00",
   "entries": [
+    {
+      "title": "我不害怕數學的未來",
+      "summary": "探討 AI 快速解決數學難題對人類數學界的影響，認為人類對數學的探索欲不會消失。隨著 OpenAI 在難題上取得進展，將開啟探索物理模型與特異點的新道路。",
+      "url": "https://news.hada.io/topic?id=39461&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T07:44:04+09:00",
+      "keywords": [
+        "OpenAI",
+        "Math"
+      ],
+      "related": []
+    },
+    {
+      "title": "與其取消訂閱，不如開源分享編碼代理執行記錄",
+      "summary": "文章建議公開 coding agent 的執行記錄比取消 Anthropic 訂閱更能有效縮小開源模型與領先實驗室的差距。這能幫助開源社群獲取寶貴的使用資料，突破資料短缺的瓶頸。",
+      "url": "https://news.hada.io/topic?id=39460&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T07:35:38+09:00",
+      "keywords": [
+        "coding agent",
+        "Anthropic",
+        "Open Source"
+      ],
+      "related": []
+    },
     {
       "title": "儘管發展加速，AI寫作在許多方面仍然非常薄弱",
       "summary": "儘管AI發展加速，但在許多方面AI寫作仍然非常薄弱，所有模型都仍存在心智理論（theory-of-mind）的問題，無法理解受眾知道什麼。實驗室雖然一直說這可以解決，但實際上並沒有太大改善。",
@@ -215,6 +244,21 @@
       "related": []
     },
     {
+      "title": "強化神經網路以適應太空環境",
+      "summary": "隨著 NVIDIA 與 SpaceX 等企業推動太空運算平台，確保深度學習模型在太空環境下的穩定性變得至關重要。這項研究探討了如何使神經網路適應極端的太空運算挑戰。",
+      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:bair",
+      "published_at": "2026-12-21T13:30:00-08:00",
+      "keywords": [
+        "Neural Networks",
+        "Space Computing",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
       "title": "在 Amazon Bedrock AgentCore 評估中使用資料集生成，以人類專家校準 LLM 評審",
       "summary": "開發者現在可以在 Amazon Bedrock AgentCore 評估中，透過資料集生成將 LLM-as-a-judge 評估器與人類專家評分進行對齊。這項功能允許從儲存的對話中建立校準集、捕捉 SME 的基準真相與評分，並比較候選評審與版本的差異。有助於提升自動化評估的準確度與可靠性。",
       "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
@@ -290,6 +334,20 @@
         "OpenAI",
         "Anthropic",
         "AI models"
+      ],
+      "related": []
+    },
+    {
+      "title": "從推論運算中持續學習",
+      "summary": "這篇研究探討了如何利用推論時期的運算資源來實現模型的持續學習。這能提升模型在面對新資料時的適應能力，對未來 AI 架構發展具重要意義。",
+      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:bair",
+      "published_at": "2026-12-21T12:54:00-08:00",
+      "keywords": [
+        "Continual Learning",
+        "Inference Compute"
       ],
       "related": []
     },
@@ -7876,52 +7934,6 @@
         "Skydive"
       ],
       "related": []
-    },
-    {
-      "title": "Mathocalypse Tracker - 追蹤 100 個數學難題解決現況與 AI 貢獻度的服務",
-      "summary": "根據統計，在 2026 年 1 月受關注的 100 個數學難題中，有 41 個已記錄證明公開日且其中 40 個有 AI 參與。這顯示出 AI 對於解決複雜數學難題的貢獻正逐漸增加。",
-      "url": "https://news.hada.io/topic?id=39261&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T07:40:22+09:00",
-      "keywords": [
-        "Mathocalypse Tracker",
-        "AI",
-        "math"
-      ],
-      "related": []
-    },
-    {
-      "title": "FTC 與 DOJ 宣告反向併購須接受反壟斷審查",
-      "summary": "美國聯邦貿易委員會（FTC）與司法部（DOJ）針對科技巨頭透過「反向併購」吸收新創公司人才與技術的現象發布政策聲明。這項新規旨在加強審查大型企業在 AI 等領域的壟斷與人才收購行為。",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-18T17:37:33-05:00",
-      "keywords": [
-        "FTC",
-        "DOJ",
-        "AI",
-        "反壟斷"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 發表「Gemini Helium」，以高速低成本處理複雜任務並提供給免費使用者",
-      "summary": "Google 推出了強調處理速度與成本效益的新 AI 模型「Gemini Helium」，可加速複雜任務與並行 agent 處理。該模型維持價格不變，並將開放免費版 Gemini 應用程式使用。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004199/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-19T07:33:36+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Helium",
-        "AI model"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7966,7 +7978,7 @@
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
@@ -7994,7 +8006,7 @@
       "error": null
     },
     "bair": {
-      "count": 0,
+      "count": 2,
       "error": null
     },
     "simon_willison": {
@@ -8014,7 +8026,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
