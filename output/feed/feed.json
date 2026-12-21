@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-21T16:37:10.528054+08:00",
+  "updated_at": "2026-12-21T17:01:14.263979+08:00",
   "entries": [
+    {
+      "title": "AI代理也要考「駕照」：未經授權結帳一次即判定不合格",
+      "summary": "韓國建立了一套嚴格的AI代理安全與信賴評估體系，即使AI代理100次任務中有99次成功，但只要有一次未經使用者批准擅自結帳即判定不及格。這項框架旨在嚴格驗證可能對使用者造成損害的行為。",
+      "url": "https://zdnet.co.kr/view/?no=20261221174737",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T17:59:06+09:00",
+      "keywords": [
+        "AI agent",
+        "安全驗證",
+        "評估框架"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google Gemini安全漏洞：無需登入即可即時暴露他人聊天標題",
+      "summary": "Google AI聊天機器人Gemini被發現一項安全漏洞，允許使用者在沒有Google帳號的情況下即時接收其他使用者的聊天標題。安全研究員指出，這可能導致推論出個人的興趣、隱私或工作相關資訊。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218718",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T17:42:15+09:00",
+      "keywords": [
+        "Gemini",
+        "資安漏洞",
+        "Google"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI駭客時代，11檔資安股較年初飆升超過2倍",
+      "summary": "隨著模擬駭客攻擊與資安解決方案需求增加，韓國多檔資訊安全上市公司股價持續攀升。ARTEX等AI基礎駭客工具的出現以及勒索軟體與個資外洩事故的激增成為背後主因。",
+      "url": "https://zdnet.co.kr/view/?no=20261221171443",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T17:37:44+09:00",
+      "keywords": [
+        "資安",
+        "AI",
+        "ARTEX"
+      ],
+      "related": []
+    },
+    {
+      "title": "Leopalace21等32家房地產企業AI應用案例集發布，涵蓋使用工具與效果評估條件",
+      "summary": "Kurumi Buddy開始免費提供彙整國內外32家房地產仲介與租賃管理公司AI導入案例的資料。內容包含所使用的工具、效果測量條件以及AI與負責人的角色分工。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T17:30:00+09:00",
+      "keywords": [
+        "AI",
+        "房地產",
+        "導入案例"
+      ],
+      "related": []
+    },
+    {
+      "title": "阿里巴巴AI年化營收突破6兆韓元，影片生成模型帶動成長",
+      "summary": "阿里巴巴的AI模型與應用業務年化重複營收突破45億美元，自5月以來在短短7個月內成長近4倍。其中本月推出的影片生成模型「HappyWan」加速了營收增長，提前達成財年目標。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218722",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T17:21:51+09:00",
+      "keywords": [
+        "阿里巴巴",
+        "HappyWan",
+        "ARR"
+      ],
+      "related": []
+    },
     {
       "title": "中國製 AI 駭客工具「Artex」遭全球駭客濫用，攻擊日本企業等目標",
       "summary": "原本用於尋找資安問題的中國製 AI 駭客工具「Artex」遭到全球駭客惡意濫用。該工具已被用於針對金融、政府及科技企業（包含日本企業）的網路攻擊中。",
@@ -50,6 +125,21 @@
       "related": []
     },
     {
+      "title": "EasteastSoft公開可讀取表情與環境的即時AI化身Demo",
+      "summary": "EasteastSoft公開了能基於視覺與聽覺資訊與使用者進行即時互動的AI化身「Perso Live Avatar Duplex」展示。這項技術展現了更自然且具備環境感知能力的即時互動表現。",
+      "url": "https://zdnet.co.kr/view/?no=20261221165632",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:57:04+09:00",
+      "keywords": [
+        "AI avatar",
+        "EasteastSoft",
+        "Perso Live Avatar Duplex"
+      ],
+      "related": []
+    },
+    {
       "title": "借鏡晶圓代工產業分工，數發部以AI Token Factory打造臺灣主權AI生態系",
       "summary": "數位發展部借鏡晶圓代工分工模式，推動具主權特色的小型專業SLM，並透過AI Token Factory提供維運與算力調度等五大功能。此舉讓AI新創無需自建算力中心，目前已有緯謙科技的主權AI平臺上線。",
       "url": "https://www.ithome.com.tw/news/181525",
@@ -76,6 +166,36 @@
         "Cursor",
         "Grok",
         "SpaceX"
+      ],
+      "related": []
+    },
+    {
+      "title": "Appier三篇論文獲ICLR 2027接受：提升AI模型合併與驗證效率",
+      "summary": "Appier AI研究團隊的三篇論文獲國際表現學習學會（ICLR）2027接受。這些研究橫跨模型開發、整合至部署前驗證，旨在降低企業的AI開發與驗證成本。",
+      "url": "https://zdnet.co.kr/view/?no=20261221163818",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:38:18+09:00",
+      "keywords": [
+        "Appier",
+        "ICLR 2027",
+        "AI model"
+      ],
+      "related": []
+    },
+    {
+      "title": "CSRee獲得治安特化AI技術力認證，獲頒科學技術情報通信部長官表彰",
+      "summary": "CSRee因開發出對應警察民生業務特化的AI代理獲得肯定。該公司將現職警察的業務經驗與判斷流程反映至AI中，旨在強化治安與司法領域的AI競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261221162941",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T16:30:25+09:00",
+      "keywords": [
+        "AI agent",
+        "CSRee",
+        "公部門AX"
       ],
       "related": []
     },
@@ -211,6 +331,21 @@
         "Naver",
         "Bud",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "全羅南道西南權11處急診醫療機構推動AI遠距會診，導入24小時精密診斷體系",
+      "summary": "全羅南道光州統合特別市計畫自明年起，將全南大學醫院與西南權11處急診醫療機構連接，建構AI基礎的遠距會診網路。透過大學醫院專門醫生的遠距諮詢支援急診患者初期處置與轉送，並導入24小時AI遠距精密診斷系統。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218689",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T16:00:00+09:00",
+      "keywords": [
+        "AI",
+        "遠距會診",
+        "急診醫療"
       ],
       "related": []
     },
@@ -2385,6 +2520,36 @@
         "ExecWorld",
         "Multimodal LLM",
         "World Modeling"
+      ],
+      "related": []
+    },
+    {
+      "title": "複製Atari世界：在權重中學習遊戲",
+      "summary": "本研究探討世界模型是否能忠實地在自身權重中複製Atari遊戲以取代原始模擬器。這項名為Claws的新技術能將互動資料轉化為可重複使用的環境，供持續遊戲與策略學習使用。",
+      "url": "https://huggingface.co/papers/2612.13841",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Claws",
+        "Atari",
+        "world model"
+      ],
+      "related": []
+    },
+    {
+      "title": "影片生成模型真的能學會推理嗎？",
+      "summary": "近期研究指出預訓練影片生成模型已具備視覺推理潛力，並透過後訓練來發展通用推理能力。然而核心問題仍在於，這些模型究竟是真正學會推理，還是僅僅模仿表面特徵。",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "video generation",
+        "reasoning",
+        "post-training"
       ],
       "related": []
     },
@@ -6866,81 +7031,6 @@
         "資料中心"
       ],
       "related": []
-    },
-    {
-      "title": "AI趨勢周報第296期：從100天縮短至數天！華納兄弟集團靠共用架構加速AI代理開發",
-      "summary": "華納兄弟探索透過共用架構將 AI 代理開發時間大幅縮短。本期周報同時涵蓋 OpenAI 新模型、Google 與 Nvidia 動態以及勞動部職場 AI 應用指引。",
-      "url": "https://www.ithome.com.tw/news/181480",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-18T16:53:00+08:00",
-      "keywords": [
-        "AI代理",
-        "OpenAI",
-        "Google",
-        "Nvidia"
-      ],
-      "related": []
-    },
-    {
-      "title": "如果 AI 有意識，該不該給它權利？Anthropic 討論 Claude 的道德地位",
-      "summary": "Anthropic 內部正討論一項前沿且敏感的議題，探討未來若 AI 具備真實意識時，旗下的聊天機器人 Claude 是否應享有相應的道德地位與權利。",
-      "url": "https://technews.tw/2026/12/18/anthropic-debates-whether-ai-chatbot-might-deserve-rights/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T08:50:58+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI 意識"
-      ],
-      "related": []
-    },
-    {
-      "title": "調查顯示十成中有七成上班族計畫在新年學習 AI 應用技巧",
-      "summary": "一項針對 950 名上班族的調查指出，受訪者計畫在明年投入預算進行自我提升與管理。其中，學習領域成為熱門選項，顯示職場人士對掌握 AI 應用方法的強烈需求。",
-      "url": "https://zdnet.co.kr/view/?no=20261218174953",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T17:49:53+09:00",
-      "keywords": [
-        "上班族",
-        "自我提升",
-        "AI 應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "謊言、該死的謊言與 AI 基準測試",
-      "summary": "本文探討了 AI 基準測試（Benchmarks）中存在的數據偏差與誤導性，強調了評估指標在衡量 AI 真實能力時的局限性。這對於開發者理解模型效能的真實含義具有警示意義。",
-      "url": "https://hamel.dev/blog/posts/benchmarks/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-18T08:44:07+00:00",
-      "keywords": [
-        "AI Benchmarks",
-        "Evaluation"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 首款 Apple Watch 版 ChatGPT App 登場，手腕上直接語音呼叫 Dots",
-      "summary": "OpenAI 宣布推出首款專為 Apple Watch 設計的 ChatGPT 應用程式。使用者可以直接在手腕上透過語音呼叫互動。",
-      "url": "https://technews.tw/2026/12/18/openai-first-apple-watch-app-live/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T08:40:29+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Apple Watch"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6989,7 +7079,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 20,
+      "count": 22,
       "error": null
     },
     "nvidia_dev": {
@@ -7033,7 +7123,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
