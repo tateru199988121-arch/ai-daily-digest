@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-21T20:31:33.654063+08:00",
+  "updated_at": "2026-12-21T21:01:18.491564+08:00",
   "entries": [
+    {
+      "title": "報導指Anthropic內部正討論「具備意識的AI是否應被承認道德權利」",
+      "summary": "根據相關人員證言，AI企業Anthropic正嚴肅討論「若AI未來具備意識，公司對旗下聊天機器人Claude需負擔何種道德義務」等議題。這涉及是否應給予Claude權利及福利相關考量。這顯示業界開始正視AI意識與道德權利的未來挑戰。",
+      "url": "https://gigazine.net/news/20261221-anthropic-ai-moral-rights/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T22:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI意識"
+      ],
+      "related": []
+    },
     {
       "title": "美國民眾投票反對資料中心後，未來將走向何方？",
       "summary": "隨著美國民眾陸續投票反對在當地建立資料中心，大型 AI 發展面臨了新的阻礙與挑戰。這引發了外界對 2027 年大型 AI 基礎設施佈局的廣泛擔憂與討論。地方民意與科技巨頭對算力基礎設施的需求正產生劇烈衝突。",
@@ -58,6 +73,21 @@
         "AI",
         "Mark Zuckerberg",
         "Sam Altman"
+      ],
+      "related": []
+    },
+    {
+      "title": "Upstage遭駭客攻擊，部分客戶付款紀錄與卡號外洩",
+      "summary": "Upstage發生外部駭客攻擊事件，導致約1%的開發者入口網站Console用戶個資外洩。駭客於11日入侵內部系統，並無端查詢了客戶在註冊與付款過程中的個人資訊。這起事件影響了使用AI模型與文件處理API測試的用戶安全。",
+      "url": "https://zdnet.co.kr/view/?no=20261221204251",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T20:45:22+09:00",
+      "keywords": [
+        "Upstage",
+        "資安",
+        "API"
       ],
       "related": []
     },
@@ -7315,37 +7345,6 @@
         "職場"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 邀請科學家驗證 Claude 在生物學領域的數萬項發現",
-      "summary": "Anthropic 宣稱其 Claude AI 模型已產生數萬項生物學潛在發現，目前正尋求人類科學家協助進行實體實驗驗證。公司為此提供高達 1 億美元的補助金，旨在推動 AI 生成假設的科學實證。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-18T08:00:03-05:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "生物學",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "鴻海子公司因涉嫌將 NVIDIA 晶片轉賣至香港與中國，解僱全體員工",
-      "summary": "鴻海科技集團旗下子公司發生價值超過 2000 萬台幣的 NVIDIA 晶片失竊事件，調查顯示至少 10 名員工涉嫌將晶片轉賣至香港與中國。為此，鴻海已將該子公司全體員工解僱，此事件凸顯了高階晶片供應鏈的安全風險。",
-      "url": "https://gigazine.net/news/20261218-hon-hai-dismiss-subsidiary-employees/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-18T22:00:00+09:00",
-      "keywords": [
-        "Foxconn",
-        "NVIDIA",
-        "供應鏈"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7390,7 +7389,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
