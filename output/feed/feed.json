@@ -1,6 +1,147 @@
 {
-  "updated_at": "2026-12-21T22:31:16.666301+08:00",
+  "updated_at": "2026-12-22T00:30:51.536500+08:00",
   "entries": [
+    {
+      "title": "yubikey-agent v0.2.0 發布，開始支援量子抗性 SSH 金鑰",
+      "summary": "yubikey-agent v0.2.0 新增支援在現有與未來推出的 YubiKey 硬體上生成量子抗性 SSH 金鑰。工具會自動引導伺服器選擇最安全的金鑰類型，並透過混合金鑰機制維持相容性。",
+      "url": "https://news.hada.io/topic?id=39439&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T00:51:41+09:00",
+      "keywords": [
+        "YubiKey",
+        "SSH",
+        "Quantum Resistance",
+        "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 開始讓用戶窺探 Muse 記錄的個人對話與興趣",
+      "summary": "Meta 引入 Interests 連接器，將用戶與 AI 服務 Muse 對話中所了解的興趣分享至 Instagram 和 Facebook。此舉旨在提供個人化內容與購物推薦，並顯示相關的自定義廣告。",
+      "url": "https://news.hada.io/topic?id=39438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T00:48:40+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI",
+        "Personalization"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 發表 Voyager：透過最新 AI 模型協助企業與研究機構解決難題的合作計劃",
+      "summary": "OpenAI 啟動 Voyager 計劃，與少數企業和研究機構合作將先進 AI 應用於研發，並提供首款模型 GPT-Ada。實驗顯示，由其設計的 64 位元 RISC-V CPU 核心平均吞吐量達到基準的 5 倍。",
+      "url": "https://news.hada.io/topic?id=39437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T00:45:41+09:00",
+      "keywords": [
+        "OpenAI",
+        "Voyager",
+        "GPT-Ada",
+        "RISC-V"
+      ],
+      "related": []
+    },
+    {
+      "title": "JetBrains 發表後繼 IDE 產品群「JetBrains Focus」，基本免費並內建 AI 代理",
+      "summary": "JetBrains 宣佈推出旨在取代現有 IDE 產品線的新工具「JetBrains Focus」。該產品基本免費，支援所有主流程式語言，並標準內建 AI 代理功能。",
+      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_publickey",
+      "published_at": "2026-12-21T15:05:17+00:00",
+      "keywords": [
+        "JetBrains",
+        "Focus",
+        "IDE",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nilay Patel 解答聽眾關於比爾蓋茲、伊隆馬斯克與 AI 的提問",
+      "summary": "在 Decoder 節目中，製作團隊與主持人 Nilay Patel 針對聽眾提出的關於科技巨頭及人工智慧發展的大哉問進行深入解答。內容探討了當前科技趨勢與未來挑戰。",
+      "url": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "category": "產業",
+      "score": 3,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-21T10:00:00-05:00",
+      "keywords": [
+        "Decoder",
+        "Nilay Patel",
+        "AI Interview"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理 Instinct 現已支援瀏覽亞馬遜，但結帳仍需透過 Alexa",
+      "summary": "亞馬遜與 Instinct 攜手合作推進代理式商務（Agentic commerce），允許代理協助用戶瀏覽與推薦商品。不過根據合作協議，結帳流程仍需透過亞馬遜自身的 Alexa 來完成。",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T14:52:36+00:00",
+      "keywords": [
+        "Instinct",
+        "Amazon",
+        "Alexa",
+        "Agentic Commerce"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 試圖終結人類的好運氣",
+      "summary": "外媒報導探討了 Anthropic 限制使用其模型來訓練或研究其他 AI 的舉措，引發外界對 AI 安全政策與封閉性發展的討論。這項策略旨在防範潛在的安全風險。",
+      "url": "https://simmsreeve.com/blog/lucky/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-21T14:47:45+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI Safety",
+        "Ethics"
+      ],
+      "related": []
+    },
+    {
+      "title": "Vok：將編譯器、libc、DB 與 GPU 核心以 TypeScript 語法整合的原生語言",
+      "summary": "開發者運用多個編碼代理，花費兩個半月將五個技術棧重構為單一原生語言與工具鏈 Vok，並包含推論引擎與資料庫。目前該專案已將整體儲存庫以 Apache-2.0 授權開源釋出。",
+      "url": "https://news.hada.io/topic?id=39435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T23:46:37+09:00",
+      "keywords": [
+        "Vok",
+        "TypeScript",
+        "Compiler",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 認為「困惑度」有助於為 AI 發展踩剎車，研究人員則發現盲點",
+      "summary": "困惑度（Perplexity）提供了一種準確衡量前沿 AI 模型能力的方法，但實際操作並不如想像中單純。研究人員對此提出了不同的見解與應注意的盲點。",
+      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T14:34:10+00:00",
+      "keywords": [
+        "OpenAI",
+        "Perplexity",
+        "AI Evaluation"
+      ],
+      "related": []
+    },
     {
       "title": "為受管理的軟體堆疊自訂 PyTorch Linux Wheels",
       "summary": "PyTorch 現在透過使用者提供的 Hook 支援自訂下游 Linux wheels 的執行時期依賴套件封裝。這讓分發商能夠為獨立管理的加速器軟體堆疊部署捆綁選定的函式庫。",
@@ -44,6 +185,51 @@
         "AI coding agent",
         "Windows",
         "Rust"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理 Instinct 成為首個獲准存取亞馬遜商品清單的 AI 助理",
+      "summary": "Instinct 與亞馬遜達成合作，使其 AI 代理能夠將亞馬遜商品清單納入產品推薦中。這使其成為首個獲得官方授權整合亞馬遜購物的第三方個人 AI 助理。",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-21T09:00:00-05:00",
+      "keywords": [
+        "Instinct",
+        "Amazon",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國人工智慧法學會向科學技術情報通信部實長嚴烈等人頒發功勞獎",
+      "summary": "韓國人工智慧法學會向韓國科學技術情報通信部人工智慧정책실長嚴烈及法官等人頒發功勞獎，以表揚其在推動韓國 AI 政策、產業發展及確保 AI 安全性與信賴性上的貢獻。",
+      "url": "https://zdnet.co.kr/view/?no=20261221224324",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T22:43:24+09:00",
+      "keywords": [
+        "AI Policy",
+        "Korea",
+        "Award"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 宣佈限制使用 Claude 進行其他 AI 研究",
+      "summary": "Anthropic 表示將從下一代 Opus 模型開始，禁止使用 Claude 來研究其他 AI，以防止脫獄或繞過安全機制並確保安全擴展。這項限制主要針對模型初次訓練的底層工作，一般編碼支援則不受影響。",
+      "url": "https://zdnet.co.kr/view/?no=20261221093543",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T22:43:19+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Safety"
       ],
       "related": []
     },
@@ -3285,6 +3471,37 @@
       "related": []
     },
     {
+      "title": "GenMap：利用影片生成先驗擴展前饋式 3D 重建",
+      "summary": "多數多視角前饋式 3D 重建模型採用基於自蒸餾的圖像編碼器，而本研究顯示影片擴散模型能為 3D 重建擴展提供更強大的基礎。這能在幾何精度上帶來更大的提升，展現出影片生成先驗的強大潛力。",
+      "url": "https://huggingface.co/papers/2612.22925",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "GenMap",
+        "3D Reconstruction",
+        "Video Diffusion"
+      ],
+      "related": []
+    },
+    {
+      "title": "RankGPO：透過列表排序對影片流模型進行高效獎勵對齊",
+      "summary": "群體相對策略優化（GRPO）推動了大語言模型的對齊進展，但將其擴展到影片擴散模型仍是一大瓶頸。本研究針對基於確定性 ODE 生成機制的流匹配模型，提出更高效的排序對齊方法。",
+      "url": "https://huggingface.co/papers/2612.29448",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "RankGPO",
+        "GRPO",
+        "Video Diffusion",
+        "Flow-Matching"
+      ],
+      "related": []
+    },
+    {
       "title": "LLMOps 到 AgentOps",
       "summary": "新書探討如何將デモ階段的代理程式轉化為可信賴的系統，提供實戰運作標準。內容涵蓋安全治理與運作檢查清單，協助開發者填補建置與控制的落差。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218561",
@@ -3356,6 +3573,21 @@
         "weight averaging",
         "language model",
         "knowledge retention"
+      ],
+      "related": []
+    },
+    {
+      "title": "化草為金：少量合成衍生數據即可提升指令微調模型的推理能力",
+      "summary": "合成指令微調數據通常由其他大語言模型編寫，本研究則探討由簡短程式編寫的多跳演繹問題與解答。實驗表明，替換指令微調數據中一小部分此類合規數據，有助於改善模型的推理能力。",
+      "url": "https://huggingface.co/papers/2612.04365",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Instruction-Tuning",
+        "Synthetic Data",
+        "Reasoning"
       ],
       "related": []
     },
@@ -7253,206 +7485,6 @@
         "LLM"
       ],
       "related": []
-    },
-    {
-      "title": "Gemini Helium 模型發布",
-      "summary": "Google 推出了 Gemini Helium，專為平行子代理執行與複雜多步驟任務優化。該模型在保持與 Gemini Hydrogen 同等推理能力的同時，能顯著降低 40% 以上的輸出 Token 消耗。",
-      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "category": "新模型",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-18T16:24:46+00:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "AI Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 的 Rattle 語言",
-      "summary": "Anthropic 推出了名為 Rattle 的程式語言。此工具旨在優化 AI 模型的開發與互動流程。",
-      "url": "https://github.com/anthropics/rattle",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-18T16:15:01+00:00",
-      "keywords": [
-        "Anthropic",
-        "Rattle",
-        "Programming Language"
-      ],
-      "related": []
-    },
-    {
-      "title": "Offpunk - 離線優先的命令列瀏覽器",
-      "summary": "Offpunk 是一款讓使用者不必離開終端機就能瀏覽網頁、Gemini 與 Gopher 的工具，並支援離線閱讀與內容同步。它同時具備管理書籤、凍結清單以及訂閱 RSS 頻道的強大功能。",
-      "url": "https://news.hada.io/topic?id=39234&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T01:01:09+09:00",
-      "keywords": [
-        "Offpunk",
-        "命令列",
-        "RSS",
-        "Gemini"
-      ],
-      "related": []
-    },
-    {
-      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
-      "summary": "根據美國西北大學醫學團隊的研究顯示，市面上十款 AI 皮膚癌檢測 App 在實測中沒有一款能同時通過準確度門檻。這突顯出醫療類 AI 應用在實際臨床與消費市場上的準確度仍有待加強。",
-      "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T16:00:59+00:00",
-      "keywords": [
-        "AI",
-        "醫療",
-        "App",
-        "皮膚癌"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 2026 年度回顧：代理時代的研究突破",
-      "summary": "Google 回顧了 2026 年在 AI 代理領域的研究成果，展示了包括 Gemini Neon 與 Gemma 4 在內的新技術。這些進展標誌著 AI 正從單純的生成式模型轉向具備實際操作能力的代理時代。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "keywords": [
-        "Google",
-        "Gemini Neon",
-        "Gemma 4",
-        "Agentic Era"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 為 ChatGPT 增加即時視訊聊天功能",
-      "summary": "OpenAI 在 ChatGPT 中推出了全新的即時視訊聊天功能，此功能由名為 GPT-Live-1.2 的新模型驅動。這項更新讓使用者能夠透過視訊與 AI 進行更自然、即時的互動。",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "GPT-Live-1.2",
-        "視訊聊天"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 晶片的終止開關是資安惡夢",
-      "summary": "美國政府正在考慮一項強制規定，若 AI 晶片進入遭黑名单禁運的地區，將使其失效如同磚塊（brick）。資安專家與 Nvidia 皆強烈反對這項構想。",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-18T16:00:00+00:00",
-      "keywords": [
-        "AI 晶片",
-        "Nvidia",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN: Onttle - 透過說明讓 AI 建立管理者與 REST API 的無頭 CMS",
-      "summary": "Onttle 是一個無頭 CMS，只要定義好資料表，就會自動產生內容輸入發布畫面與 REST API。使用者不需要額外建置 Supabase 或設計 API，就能省去繁瑣的後端與管理畫面開發流程。",
-      "url": "https://news.hada.io/topic?id=39233&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T00:34:33+09:00",
-      "keywords": [
-        "Onttle",
-        "CMS",
-        "REST API",
-        "Supabase"
-      ],
-      "related": []
-    },
-    {
-      "title": "線上圖書館 Anna's Archive 無期限停止營運",
-      "summary": "由於打擊盜版行動導致營運團隊無法存取伺服器，Anna's Archive 宣佈無期限停止營運。文章並批評相關法規限制大眾取得圖書，卻對 AI 企業大規模用於訓練的行為過於寬容。",
-      "url": "https://news.hada.io/topic?id=39232&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T00:32:26+09:00",
-      "keywords": [
-        "Anna's Archive",
-        "Anthropic",
-        "AI 訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 平穩的利潤率值得更多審查",
-      "summary": "這則新聞探討了 Nvidia 的利潤率表現，認為其平穩的數據背後值得外界更多的審查與關注。這有助於投資人與產業分析師更深入了解其財務結構與市場主導地位。",
-      "url": "https://www.wsj.com/finance/investing/nvidias-smooth-profit-margins-deserve-more-scrutiny-3e3d8138",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-18T15:26:17+00:00",
-      "keywords": [
-        "Nvidia",
-        "Profit Margins",
-        "Financials"
-      ],
-      "related": []
-    },
-    {
-      "title": "謊言、彌天大謊，以及 AI benchmark",
-      "summary": "公開的 AI benchmark 雖有助於初步評估模型，但在選擇實際產品模型時卻有明顯限制。透過檢視 5 個 benchmark 的エージェント執行記錄，研究發現了評分機制不清或覆蓋任務等重大缺陷。這提醒開發者在挑選模型時不能僅依賴表面跑分。",
-      "url": "https://news.hada.io/topic?id=39231&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T23:54:41+09:00",
-      "keywords": [
-        "AI benchmark",
-        "Agent",
-        "Evaluation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN：現在全都是垃圾——記錄大型科技公司服務惡化案例的網站",
-      "summary": "「The Enshittification Index」是一個記錄大型科技服務如何變差的網站，包含了日期與佐證資料。自 2005 年起，該網站收集了 157 個服務共 478 個變更案例。這有助於大眾追蹤價格上漲、廣告引入及功能刪除等科技服務劣化現象。",
-      "url": "https://news.hada.io/topic?id=39229&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T23:48:41+09:00",
-      "keywords": [
-        "The Enshittification Index",
-        "Big Tech",
-        "Show HN"
-      ],
-      "related": []
-    },
-    {
-      "title": "卡片新聞：需要等到更好的 AI 出現再開始嗎？",
-      "summary": "專家討論指出，與其等待更好的 AI 出現，不如現在就開始使用。實際上 AI 已經在職場上運作，例如韓國水力原子力公司在建設現場使用 AI 로봇進行安全訓練。",
-      "url": "https://zdnet.co.kr/view/?no=20261218102114",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T23:39:29+09:00",
-      "keywords": [
-        "AI",
-        "應用",
-        "職場"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7485,11 +7517,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "theverge_ai": {
-      "count": 2,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -7497,11 +7529,11 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
-      "count": 28,
+      "count": 31,
       "error": null
     },
     "nvidia_dev": {
@@ -7557,7 +7589,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_gigazine": {
