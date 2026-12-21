@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T18:30:52.053522+08:00",
+  "updated_at": "2026-12-21T19:01:25.671465+08:00",
   "entries": [
+    {
+      "title": "我看到了華為的奇特 AI 機器對抗 Nvidia，它最終或許真的行得通",
+      "summary": "華為的 Atlas 950 是中國在 AI 競賽中追趕的重要嘗試，華為也開發了自定義 AI 模型來幫助企業使用它。這項硬體與模型的結合展現了其在市場上的潛力。",
+      "url": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-21T10:45:00+00:00",
+      "keywords": [
+        "Huawei",
+        "Atlas 950",
+        "Nvidia",
+        "AI hardware"
+      ],
+      "related": []
+    },
     {
       "title": "AI 活用駭客攻擊半年激增 91 倍，資安威脅促使企業將重要紀錄改為紙本印刷",
       "summary": "資安企業報告指出，利用 AI 發動的資料侵害與駭客攻擊在數月內暴增 91 倍。面對嚴峻的資安危機，部分企業不僅聘用專門談判人員，甚至開始將重要基礎設施資料離線保存或紙本印刷以策安全。",
@@ -548,6 +564,22 @@
         "WiMaaS",
         "主權AI",
         "Token儲值制"
+      ],
+      "related": []
+    },
+    {
+      "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+      "summary": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
+      "url": "https://www.ithome.com.tw/news/181523",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T15:11:00+08:00",
+      "keywords": [
+        "資安",
+        "國泰世華",
+        "網銀",
+        "駭客攻擊"
       ],
       "related": []
     },
@@ -2962,6 +2994,22 @@
         "Activation Oracles",
         "Chain-of-Thought",
         "AI Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "權重空間編程能取代 GRPO 來進行 LLM 後訓練嗎？",
+      "summary": "Weight-space programming (WSP) 近期備受關注，能讓前端 LLM agent 直接編輯模型權重而不需透過梯度。這引發了它是否能取代強化學習進行後訓練的討論，研究人員對此展開了評估。",
+      "url": "https://huggingface.co/papers/2612.25872",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Weight-space programming",
+        "LLM",
+        "GRPO",
+        "post-training"
       ],
       "related": []
     },
@@ -7212,98 +7260,6 @@
         "human oversight"
       ],
       "related": []
-    },
-    {
-      "title": "國防創新技術保安協會將於明年首次開設「K-RMF 實務教育」",
-      "summary": "國防創新技術保安協會將與世宗大學國防AI網路融合研究所合作，於明年2月開設首期「K-RMF 實務教育課程」以培養國防網路安全人才。K-RMF 是一項涵蓋國防資訊系統與武器系統全生命週期的網路安全風險管理制度。這有助於強化國防資訊系統從規劃到廢棄各階段的安全性與風險管控。",
-      "url": "https://zdnet.co.kr/view/?no=20261218200114",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T20:01:14+09:00",
-      "keywords": [
-        "K-RMF",
-        "網路安全",
-        "國防AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "利用 AI Agent 成功發現莎士比亞因債務被起訴的未知法庭記錄",
-      "summary": "歷史學家 Benjamin Breen 利用 Claude Code 與 Codex 等 AI Agent，成功從大量資料中挖掘出莎士比亞過去未知的債務訴訟記錄。此案例展示了 AI Agent 在歷史研究與資料分析中的強大潛力。",
-      "url": "https://gigazine.net/news/20261218-ai-finding-shakespeare/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-18T20:00:00+09:00",
-      "keywords": [
-        "AI Agent",
-        "Claude Code",
-        "Shakespeare"
-      ],
-      "related": []
-    },
-    {
-      "title": "WIRED 編輯精選 20 本關於科技、AI 與科幻的最佳書籍",
-      "summary": "WIRED 編輯團隊精選了 20 本探討科技、AI 與科幻的小說和書籍。這些作品促使讀者正視現實世界的權力衝突並尋找解決方案。",
-      "url": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
-      "category": "應用",
-      "score": 3,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-18T11:00:00+00:00",
-      "keywords": [
-        "WIRED",
-        "AI",
-        "科技書籍",
-        "科幻"
-      ],
-      "related": []
-    },
-    {
-      "title": "TeamT5 解析 2026 亞太資安威脅：AI 加快攻擊，IT 與電信供應鏈成跳板",
-      "summary": "臺灣資安情資公司 TeamT5 指出攻擊者正借用供應商權限觸及客戶，並利用雲端服務傳送惡意程式，臺灣在追蹤樣本中最常遭鎖定。企業因此必須一併盤點外部連線、內部帳號權限與事件應變流程。",
-      "url": "https://www.ithome.com.tw/news/181485",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-18T18:55:00+08:00",
-      "keywords": [
-        "TeamT5",
-        "資安威脅",
-        "供應鏈攻擊",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "創泓科技攜手奧義維度搶攻低空安全市場，推出 DDaaS 無人機偵測服務",
-      "summary": "創泓科技與奧義維度合作，整合 AI 指揮管制平臺與無人機偵測技術，推出「無人機偵測即服務」（DDaaS）。此服務旨在透過訂閱模式，為關鍵基礎設施與高科技園區提供低空安全防護。",
-      "url": "https://www.ithome.com.tw/news/181481",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-18T18:51:00+08:00",
-      "keywords": [
-        "DDaaS",
-        "Drone Detection",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Pangram 公布 AI 文字偵測器誤判懸賞得主",
-      "summary": "匿名參與者因找出 Pangram 將成人催眠劇本誤判為 AI 產生的案例而獲得 2,500 美元懸賞。該案例是一篇 2021 年前公開、超過 750 字的人工撰寫文章，卻被 Pangram 判定具有 75% 以上的 AI 撰寫或輔助分數。",
-      "url": "https://news.hada.io/topic?id=39224&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T19:38:15+09:00",
-      "keywords": [
-        "Pangram",
-        "AI 偵測",
-        "誤判"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7344,7 +7300,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "hn": {
@@ -7352,7 +7308,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 26,
+      "count": 27,
       "error": null
     },
     "nvidia_dev": {
@@ -7388,7 +7344,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -7396,7 +7352,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 35,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
