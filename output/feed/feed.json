@@ -1,6 +1,68 @@
 {
-  "updated_at": "2026-12-21T21:01:18.491564+08:00",
+  "updated_at": "2026-12-21T22:31:16.666301+08:00",
   "entries": [
+    {
+      "title": "為受管理的軟體堆疊自訂 PyTorch Linux Wheels",
+      "summary": "PyTorch 現在透過使用者提供的 Hook 支援自訂下游 Linux wheels 的執行時期依賴套件封裝。這讓分發商能夠為獨立管理的加速器軟體堆疊部署捆綁選定的函式庫。",
+      "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-21T14:03:10+00:00",
+      "keywords": [
+        "PyTorch",
+        "Linux wheels",
+        "software stack"
+      ],
+      "related": []
+    },
+    {
+      "title": "介紹 OpenAI Voyager",
+      "summary": "OpenAI Voyager 是一項新計畫，旨在讓企業與研究人員能夠接觸到 AI 能力的下一個重大飛躍，以解決長期的問題並達成以往不可能實現的成果。",
+      "url": "https://openai.com/index/voyager",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:openai",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "keywords": [
+        "OpenAI Voyager",
+        "AI capabilities",
+        "research"
+      ],
+      "related": []
+    },
+    {
+      "title": "免費開源的 AI 程式碼代理「omp」，內建相當於 IDE 的程式碼解析與除錯功能，且可在無需 WSL 的 Windows 原生環境下運行",
+      "summary": "「omp」是一款以 Rust 打造、不需依賴 WSL 即可在 Windows 原生運作的免費開源 AI 程式碼代理。它內建了搜尋工具、自訂 Bash 5.3 引擎以及等同於 IDE 的程式碼解析與除錯功能。",
+      "url": "https://gigazine.net/news/20261221-omp/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T23:00:00+09:00",
+      "keywords": [
+        "omp",
+        "AI coding agent",
+        "Windows",
+        "Rust"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mixture-of-Loops Transformer (MoLT)：透過重複使用迴圈間 KV 記憶體來提升推論效率的 Transformer",
+      "summary": "MoLT 是一種在重複執行共享層的迴圈型 Transformer 中，利用 KV 記憶體來選擇性重用不同層與迴圈資訊的新架構。它能有效提升推論效率，並在解碼時減少重複運算的負擔。",
+      "url": "https://news.hada.io/topic?id=39431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T22:32:15+09:00",
+      "keywords": [
+        "MoLT",
+        "Transformer",
+        "KV memory",
+        "inference efficiency"
+      ],
+      "related": []
+    },
     {
       "title": "報導指Anthropic內部正討論「具備意識的AI是否應被承認道德權利」",
       "summary": "根據相關人員證言，AI企業Anthropic正嚴肅討論「若AI未來具備意識，公司對旗下聊天機器人Claude需負擔何種道德義務」等議題。這涉及是否應給予Claude權利及福利相關考量。這顯示業界開始正視AI意識與道德權利的未來挑戰。",
@@ -1062,6 +1124,21 @@
       "related": []
     },
     {
+      "title": "GPT-Ada 協助物理學家推進數十年未解的難題",
+      "summary": "在兩篇預印本論文中，物理學家描述了 GPT-Ada 如何協助他們對加速宇宙進行建模，並更接近實時模擬標準模型。這顯示了 AI 在突破長期科學難題上的重要價值。",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:openai",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "keywords": [
+        "GPT-Ada",
+        "physics",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
       "title": "日本 IBM 社長談 AI 時代的 IT 成本與客戶關係轉變",
       "summary": "日本 IBM 社長村田將輝探討了 AI 代理如何為供應商帶來新的客戶獲取機會。他指出，隨著 AI 應用改變 IT 成本的投入方式，「新客戶」的定義與用戶企業和供應商之間的關係也隨之改變。",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
@@ -1073,6 +1150,21 @@
         "日本 IBM",
         "AI 代理",
         "IT 成本"
+      ],
+      "related": []
+    },
+    {
+      "title": "遊戲開發的新世代",
+      "summary": "OpenAI 利用 GPT-Ada 在兩週內開發了兩款遊戲，並與電影製作者合作改編了 CRITTERZ 以及從頭打造 Bite Size Town。這展現了 AI 在加速遊戲創作流程上的強大應用潛力。",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:openai",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "keywords": [
+        "GPT-Ada",
+        "OpenAI",
+        "game development"
       ],
       "related": []
     },
@@ -3173,6 +3265,22 @@
         "LLM",
         "GRPO",
         "post-training"
+      ],
+      "related": []
+    },
+    {
+      "title": "SOLO：來自離線代理互動的自我監督線上強化學習",
+      "summary": "線上強化學習推動了大語言模型代理的進展，但建立模擬真實世界工作流程的環境卻成了瓶頸。研究團隊因此提出 SOLO 框架，旨在利用記錄下來的互動進行線上強化學習。",
+      "url": "https://huggingface.co/papers/2612.31328",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "SOLO",
+        "LLM",
+        "RL",
+        "agent"
       ],
       "related": []
     },
@@ -7349,7 +7457,7 @@
   ],
   "sources": {
     "openai": {
-      "count": 0,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -7389,11 +7497,11 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 27,
+      "count": 28,
       "error": null
     },
     "nvidia_dev": {
@@ -7413,7 +7521,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "bair": {
@@ -7449,7 +7557,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_gigazine": {
