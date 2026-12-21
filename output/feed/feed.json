@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-21T20:00:56.326614+08:00",
+  "updated_at": "2026-12-21T20:31:33.654063+08:00",
   "entries": [
+    {
+      "title": "美國民眾投票反對資料中心後，未來將走向何方？",
+      "summary": "隨著美國民眾陸續投票反對在當地建立資料中心，大型 AI 發展面臨了新的阻礙與挑戰。這引發了外界對 2027 年大型 AI 基礎設施佈局的廣泛擔憂與討論。地方民意與科技巨頭對算力基礎設施的需求正產生劇烈衝突。",
+      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-21T12:00:51+00:00",
+      "keywords": [
+        "資料中心",
+        "AI",
+        "基礎設施"
+      ],
+      "related": []
+    },
     {
       "title": "內部舉報者證實：美國聯邦航空局導入 AI 工具造成航空管制員混亂並威脅飛航安全",
       "summary": "美國聯邦航空局（FAA）的內部職員指出，現場新導入的 AI 工具引發了混亂，並對航空機的安全性造成威脅。這起事件突顯出在關鍵安全領域盲目導入 AI 所帶來的風險。",
@@ -17,6 +32,21 @@
       "related": []
     },
     {
+      "title": "電影《Artificial》嘲諷 AI 創作者並對其危險性發出黑暗警告",
+      "summary": "新電影《Artificial》毫不留情地諷刺了 OpenAI CEO Sam Altman 等 AI 產業重要推手，展現出對他們怪異舉止與科技發展魯莽態度的輕蔑。同時，該片也向大眾發出了關於人工智慧潛在危險的嚴肅警告。這部作品反映了社會對急速擴張的 AI 浪潮的焦慮與反思。",
+      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "keywords": [
+        "Artificial",
+        "OpenAI",
+        "Sam Altman"
+      ],
+      "related": []
+    },
+    {
       "title": "當我們審視 AI 時，我們看到的其實只有自己",
       "summary": "本文探討人們在談論 AI 時往往投射了自身的欲望與想像，例如科技領袖們各自將 AI 視為自動化個人生活的工具或造神機。這種現象反映出人類對 AI 的期待多半源於自身的權力與生活需求。",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
@@ -28,6 +58,21 @@
         "AI",
         "Mark Zuckerberg",
         "Sam Altman"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral AI 執行長 Arthur Mensch 在 X 上公開批評 Anthropic",
+      "summary": "Mistral AI 執行長 Arthur Mensch 在社群平台 X 上分享論文連結，公開批評 Anthropic 回饋社群的方式不當。他甚至語帶嘲諷地表示將會培養出對抗他們的「貓們」。這顯示出當前各大 AI 實驗室之間的競爭日益白熱化。",
+      "url": "https://news.hada.io/topic?id=39427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T20:32:07+09:00",
+      "keywords": [
+        "Mistral AI",
+        "Anthropic",
+        "Arthur Mensch"
       ],
       "related": []
     },
@@ -133,6 +178,21 @@
         "Google",
         "Antigravity",
         "Remote Agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "Epic Games 禁止 AI 模型使用其內容進行訓練",
+      "summary": "Epic Games 官方發布政策，禁止任何 AI 模型利用其平台內容進行訓練。這項舉措反映了內容創作者與遊戲公司對於智慧財產權保護的重視，旨在防止數據被未授權濫用。此規定對於依賴網路公開數據的 AI 開發商將帶來進一步的限制。",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-21T09:38:13+00:00",
+      "keywords": [
+        "Epic Games",
+        "AI 模型",
+        "智慧財產權"
       ],
       "related": []
     },
@@ -7330,7 +7390,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -7370,11 +7430,11 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
