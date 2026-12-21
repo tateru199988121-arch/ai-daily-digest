@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-22T04:31:26.300454+08:00",
+  "updated_at": "2026-12-22T05:01:04.303230+08:00",
   "entries": [
+    {
+      "title": "Anthropic 開發類似 Rust 的程式語言 rattle，目標實現 10 倍高速的除錯建構",
+      "summary": "Anthropic 開發了一款名為 rattle 的全新程式語言，具備類似 Rust 的語法與相依型別系統。該語言旨在確保程式的端到端強固性，同時追求極高的編譯速度。",
+      "url": "https://gigazine.net/news/20261222-anthropic-rattle/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T06:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "rattle",
+        "Rust",
+        "programming language"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 推出 Opus 與 Sonnet 5.6，提升性能且價格維持不變",
+      "summary": "Anthropic 發布了強化程式碼與科學研究能力的新一代 AI 模型，性能超越頂級的 Fable 5.2。新版本維持前作價格，並提供具備頂級水準的中階模型供免費使用，全面搶佔企業與個人市場。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T05:56:20+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google、OpenAI 與 Anthropic 以更快速度推出優秀模型",
+      "summary": "Google、OpenAI 與 Anthropic 三大巨頭目前正以不斷加快的節奏，持續發表令人驚豔的 AI 模型。這反映出生成式 AI 領域的技術競賽正在白熱化。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57ges5ets2u",
+      "category": "產業",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-21T20:55:55.827000+00:00",
+      "keywords": [
+        "Google",
+        "OpenAI",
+        "Anthropic",
+        "AI models"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Opus 5.6 與 Sonnet 5.6 登場，改善程式碼、分析與空間感知能力",
+      "summary": "Anthropic 推出了 Claude Opus 5.6 與 Sonnet 5.6，維持原本的價格並將 Sonnet 5.6 設為免費方案預設模型。Opus 5.6 在視覺與空間感知能力上有顯著提升，特別適合應用於模擬、3D 模型與前端開發。",
+      "url": "https://news.hada.io/topic?id=39453&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T05:42:02+09:00",
+      "keywords": [
+        "Claude Opus 5.6",
+        "Sonnet 5.6",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "機器人協助建造太陽能電廠以應對美國勞動力短缺",
+      "summary": "面對美國太陽能成長面臨的勞動力短缺問題，機器人開始派上用場。現在單一機器人能與人類同事合作，每天安裝高達 600 片太陽能板。",
+      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-21T20:29:59+00:00",
+      "keywords": [
+        "robots",
+        "solar farms",
+        "labor shortage"
+      ],
+      "related": []
+    },
     {
       "title": "Google 歸咎刪除關於 AI 搜尋與流量下降的部落格文章為「編輯疏失」",
       "summary": "Google 官方表示，先前被刪除的 Google Cloud 文章其措辭過於廣泛，並未反映 Search 團隊的官方立場。此事件引起外界對 AI 搜尋如何影響網站流量的持續關注。",
@@ -13,6 +90,37 @@
         "Google",
         "AI search",
         "traffic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：所以，到底有什麼改善了？",
+      "summary": "社群討論指出，內部在導入 Claude Code 等工具後，寫程式與除錯效率大增，但一般人日常使用的軟體在過去一年中卻沒有明顯的變革。這可能是因為企業仍在開發未公開的功能，或是受限於與現有系統的相容性問題。",
+      "url": "https://news.hada.io/topic?id=39452&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T05:04:07+09:00",
+      "keywords": [
+        "Claude Code",
+        "Ask HN",
+        "coding AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "反特異點：AI 讓 M 理論研究僅增加複雜性",
+      "summary": "Peter Woit 批評 AI 將理論物理學的一部分引向繁複卻缺乏科學價值的方向。儘管 OpenAI 宣佈其模型完成了 BSD 猜想的證明，並可能應用於 M 理論的 de Sitter 模型研究，但部分領域的實質價值仍受到質疑。",
+      "url": "https://news.hada.io/topic?id=39451&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T05:01:07+09:00",
+      "keywords": [
+        "Peter Woit",
+        "OpenAI",
+        "BSD conjecture",
+        "M theory"
       ],
       "related": []
     },
@@ -88,6 +196,37 @@
         "GitHub",
         "hermes-agent",
         "NousResearch"
+      ],
+      "related": []
+    },
+    {
+      "title": "蛋白質摺疊專家給數學家們的建議",
+      "summary": "結構生物學家 Mohammed AlQuraishi 分享了 AlphaFold 改變研究領域的經驗，建議數學家在 AI 時代應思考如何在新規環境下進行科學研究。他指出 AI 雖然強大，但科學家仍可專注於解決 AI 尚未克服的更艱難問題。",
+      "url": "https://news.hada.io/topic?id=39450&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T04:58:07+09:00",
+      "keywords": [
+        "AlphaFold",
+        "Mohammed AlQuraishi",
+        "structural biology"
+      ],
+      "related": []
+    },
+    {
+      "title": "目前沒有理由使用 Fable 5.2 或 Opus 5.5",
+      "summary": "根據 Agent Duel 領導榜顯示，Fable 5.2 與 Opus 5.5 在品質、成本與耗時三項指標上均落後於其他模型。例如 Gemini 4 Neon 的 Elo 分數高於 Opus 5.5 且成本更低，顯示舊版本模型已失去競爭優勢。",
+      "url": "https://news.hada.io/topic?id=39448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T04:52:06+09:00",
+      "keywords": [
+        "Fable 5.2",
+        "Opus 5.5",
+        "Gemini 4 Neon",
+        "GPT-6.3 Astra"
       ],
       "related": []
     },
@@ -178,6 +317,21 @@
         "Claude Opus 5.6",
         "Claude Sonnet 5.6",
         "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia 與 SpaceXSI 加入 Frontier Model Forum",
+      "summary": "Nvidia 與 SpaceXSI 宣佈加入 Frontier Model Forum（前沿模型論壇）。此舉將加強產業界在先進 AI 模型安全性與發展上的合作與交流。",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-21T19:10:16+00:00",
+      "keywords": [
+        "Nvidia",
+        "SpaceXSI",
+        "Frontier Model Forum"
       ],
       "related": []
     },
@@ -438,6 +592,21 @@
         "Anthropic",
         "LLM",
         "Transformer"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 2026 年 70 個最具幫助的技巧與提示",
+      "summary": "Google 發布了 2026 年的 70 個實用技巧與提示彙整，橫跨九個不同主題。搭配 3D 日常物品的動畫橫幅展示了這些內容，旨在幫助用戶更有效地運用各項工具。",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:google_ai",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "keywords": [
+        "Google",
+        "tips",
+        "prompts"
       ],
       "related": []
     },
@@ -3590,6 +3759,22 @@
         "jina-embeddings",
         "embedding",
         "omni-modal"
+      ],
+      "related": []
+    },
+    {
+      "title": "Daybreak 推出 GPT‑6.2 Cyber 與網路關鍵模型",
+      "summary": "OpenAI 推出了全新網路安全模型 GPT‑6.2 Cyber，專門用於漏洞研究與二進位逆向工程，並透過 Daybreak Red 提供早期存取。這項新工具旨在協助資安研究人員進行漏洞挖掘與分析。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:openai",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "GPT-6.2 Cyber",
+        "OpenAI",
+        "Daybreak Red",
+        "cybersecurity"
       ],
       "related": []
     },
@@ -7569,27 +7754,11 @@
         "Gemini Agent"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 希望放慢 AI 開發步伐，華爾街則押注加速發展",
-      "summary": "華爾街預測 Anthropic 的營收將達到數兆美元，儘管該公司、安全研究人員和議員紛紛呼籲限制強大 AI 模型的開發速度。這凸顯了商業利益與 AI 安全監管之間的張力。",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-18T20:48:26+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI development",
-        "Wall Street",
-        "Safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "deepmind": {
@@ -7597,7 +7766,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "microsoft_ai": {
@@ -7629,7 +7798,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
@@ -7673,11 +7842,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 22,
+      "count": 35,
       "error": null
     },
     "inside_tw": {
@@ -7717,7 +7886,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
