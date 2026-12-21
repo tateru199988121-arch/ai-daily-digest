@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-21T12:36:50.360433+08:00",
+  "updated_at": "2026-12-21T13:01:21.265746+08:00",
   "entries": [
+    {
+      "title": "過半數 OpenAI 員工無法完全掌握 Codex 的實際操作行為",
+      "summary": "調查顯示，即使在 OpenAI 內部使用 Codex，AI 代理人所做出的許多決策並未向人類完整揭露。這反映出人類目前對於複雜 AI 代理人的實際運作與決策過程，仍缺乏完全掌控的現況。",
+      "url": "https://gigazine.net/news/20261221-codex-ai-oversight/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T14:00:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 開源程式碼圖譜工具 SpannerCG，使 AI 程式開發代理人 Token 用量最多減少一半",
+      "summary": "Google 開源圖譜工具 SpannerCG，讓 Claude Code 與 OpenAI Codex 等 AI 代理人透過程式碼圖譜查詢函式呼叫及相依關係。這能有效減少反覆搜尋檔案的情況，使 Token 用量最多減少一半。",
+      "url": "https://www.ithome.com.tw/news/181494",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T12:49:00+08:00",
+      "keywords": [
+        "Google",
+        "SpannerCG",
+        "Claude Code",
+        "OpenAI Codex"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI揭露AI動態漏洞利用新手法，記憶體安全漏洞面臨更高風險",
       "summary": "OpenAI針對NGINX的Heap溢位漏洞進行實驗，發現AI推理模型能在漏洞利用過程中，依據目標系統即時狀態動態調整攻擊手法以克服傳統限制。防禦方因此被呼籲應重新評估記憶體安全漏洞的可利用性及修補優先順序。",
@@ -143,6 +174,36 @@
       "related": []
     },
     {
+      "title": "Anthropic 禁止在新的 AI 模型預訓練中使用 Claude",
+      "summary": "Anthropic 的次世代 Opus 將在預訓練相關作業中阻斷使用 LLM 進行輔助，以防範演算法改善技術擴散帶來的風險。他們認為這類能提升模型效率的技術若失控，可能增加具備生物武器或網路攻擊能力模型的出現機率。",
+      "url": "https://news.hada.io/topic?id=39408&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T12:48:04+09:00",
+      "keywords": [
+        "Anthropic",
+        "Opus",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 的最終目標：以法律強制並用密碼學驗證的 AI 護欄",
+      "summary": "Anthropic 試圖建立一項技術與制度，讓外部能獨立驗證運行了什麼模型及是否遵守安全規定。其中的 FlashProve 技術利用零知識證明，在不公開模型權重與結構的情況下證明已執行必要的安全檢查。",
+      "url": "https://news.hada.io/topic?id=39407&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T12:45:04+09:00",
+      "keywords": [
+        "Anthropic",
+        "FlashProve",
+        "AI safety"
+      ],
+      "related": []
+    },
+    {
       "title": "不浪費 AI Token 的「常時稼動」是什麼？解析支援無期限、無監控運作代理的 5 個基本構成要素",
       "summary": "Anthropic 在官方部落格中解析了「常時稼動型代理」的運作循環、架構與主要基本構成要素。文章說明了這些要素如何相互配合，以支援無期限且無須監控的自動化代理運作。",
       "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
@@ -169,6 +230,20 @@
         "Microsoft",
         "Satya Nadella",
         "AI security"
+      ],
+      "related": []
+    },
+    {
+      "title": "再見，Anthropic - 我取消所有 Claude Ultra 訂閱的原因",
+      "summary": "一名曾花費大量金錢使用 Claude 的用戶，因 Anthropic 最近的發布決定取消所有 Claude Ultra 訂閱並刪除應用程式。這反映出部分資深用戶對 AI 企業政策的強烈不滿與 거부감（抗拒感）。",
+      "url": "https://news.hada.io/topic?id=39406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T12:42:04+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Ultra"
       ],
       "related": []
     },
@@ -1394,6 +1469,21 @@
         "Uni-MapX",
         "robot",
         "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Web2LongTraj：從自然網路語料庫擴展長視角 Agent 軌跡以進行中期訓練",
+      "summary": "長視角 agent 軌跡的取得成本高昂，因為多數現有管線是在手動設計的可執行環境中進行合成。本研究提出 Web2LongTraj，這是一個以語料庫為先的管線，能從自然網路語料庫中挖掘真實的多步驟問題解決記錄。",
+      "url": "https://huggingface.co/papers/2612.29491",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Web2LongTraj",
+        "agent",
+        "LLM"
       ],
       "related": []
     },
@@ -6712,52 +6802,6 @@
         "MOU"
       ],
       "related": []
-    },
-    {
-      "title": "使用 NVIDIA Nemotron 3.5 Transcribe 進行阿拉伯語 ASR：為什麼提示詞語言很重要",
-      "summary": "探討在使用 NVIDIA Nemotron 3.5 Transcribe 進行阿拉伯語自動語音識別（ASR）時，提示詞語言所扮演的重要角色與影響。這有助於開發者在處理多語言語音辨識任務時提升準確度。",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-18T05:00:13+00:00",
-      "keywords": [
-        "NVIDIA Nemotron",
-        "ASR",
-        "Arabic"
-      ],
-      "related": []
-    },
-    {
-      "title": "LG電子舉行擴大經營會議，由柳載철 CEO 主持審視業務",
-      "summary": "LG電子於18日舉行全公司擴大經營會議，由CEO柳載철主持並檢查整體經營現況與中長期策略方向。會中預計討論家電、TV、車用、空調等主力業務以及機器人和AI轉型等成長業務的競爭力強化方案。",
-      "url": "https://zdnet.co.kr/view/?no=20261218135659",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T13:56:59+09:00",
-      "keywords": [
-        "LG전자",
-        "류재철",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國商務部長：推動強制實施遠端切斷中國走私 AI 晶片的「殺戮開關」",
-      "summary": "美國政府計畫強制要求對中國走私的AI半導體引入能遠端終止運作的「殺戮開關」。針對輝達半導體的走私問題，美國商務部長在參議院聽證會上表示，計畫強制半導體製造商在軟體中加入類似GPS的位置追蹤功能。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218610",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T13:37:21+09:00",
-      "keywords": [
-        "AI 芯片",
-        "Kill Switch",
-        "商務部長",
-        "NVIDIA"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6798,7 +6842,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "hn": {
@@ -6806,7 +6850,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "nvidia_dev": {
@@ -6850,7 +6894,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 30,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
