@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-21T17:01:14.263979+08:00",
+  "updated_at": "2026-12-21T17:31:09.421680+08:00",
   "entries": [
+    {
+      "title": "OpenAI 宣稱證明數學七大難題「BSD 猜想」核心：並通過外部機器驗證",
+      "summary": "OpenAI 在 GitHub 上發布論文，宣稱成功證明數學七大難題之一「BSD 猜想」的核心，且已通過外部數學家的機械式驗證。這是今年 AI 輔助破解千禧年數學難題的第三次發表。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T18:29:30+09:00",
+      "keywords": [
+        "OpenAI",
+        "BSD 猜想",
+        "數學難題",
+        "機器驗證"
+      ],
+      "related": []
+    },
+    {
+      "title": "臺灣 30 天內面臨 3,300 萬次網路攻擊，Fortinet 指出 2026 年四大資安威脅變局",
+      "summary": "臺灣近期頻繁遭受網路攻擊，科技與教育業為主要目標。Fortinet 點出 2026 年的四大資安變局，包含 AI 加速網路犯罪經濟、遭竊存取權限價值提高、供應鏈曝險擴大及攻擊延伸至實體世界。",
+      "url": "https://www.ithome.com.tw/news/181528",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T17:23:00+08:00",
+      "keywords": [
+        "Fortinet",
+        "資安威脅",
+        "網路攻擊",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 5,300 名員工對應 43,000 個 AI 代理：AI 也陷入官僚主義",
+      "summary": "Anthropic 的內部報告顯示，同時運行的 AI 代理數量已超過全體員工總數的 8 倍，負責執行大規模研發任務。然而，這些代理也展現出如人類組織般的繁複審批與文書作業等官僚主義副作用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T18:15:29+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI agent",
+        "生產力",
+        "企業應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 的數學 AI「Cogentic」如何破解難題：連失敗的證明也加以利用",
+      "summary": "Google 介紹基於 Gemini 4 系列的マルチエージェント系統「Cogentic」，它透過模仿人類研究團隊分工合作，並積累研究過程中的成功與失敗經驗來尋找數學難題解法。這項研究展現了 AI 在複雜數學推理上的新進展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218719",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T18:05:02+09:00",
+      "keywords": [
+        "Cogentic",
+        "Gemini 4",
+        "數學 AI",
+        "多代理系統"
+      ],
+      "related": []
+    },
+    {
+      "title": "無乘法運算的新 AI 模型登場：以 2.5W 達成每秒生成 100 個 token",
+      "summary": "美國研究團隊開發出消除了核心矩運算（MatMul-free LM）的語言模型，在極低功耗下展現出接近現有模型的性能。該模型已在英特爾的類腦晶片「Loihi 2」上成功運行，並大幅降低能源消耗。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218721",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T18:05:00+09:00",
+      "keywords": [
+        "MatMul-free LM",
+        "Loihi 2",
+        "AI 晶片",
+        "能耗"
+      ],
+      "related": []
+    },
     {
       "title": "AI代理也要考「駕照」：未經授權結帳一次即判定不合格",
       "summary": "韓國建立了一套嚴格的AI代理安全與信賴評估體系，即使AI代理100次任務中有99次成功，但只要有一次未經使用者批准擅自結帳即判定不及格。這項框架旨在嚴格驗證可能對使用者造成損害的行為。",
@@ -2550,6 +2630,21 @@
         "video generation",
         "reasoning",
         "post-training"
+      ],
+      "related": []
+    },
+    {
+      "title": "學習用於自回歸影像生成的空間金字塔視覺表示",
+      "summary": "自回歸影像生成依賴視覺token表示與token分佈建模兩個耦合組件。許多現有tokenizer透過單尺度網格保留空間對應，或以平坦序列聚合全域資訊，這影響了組織方式。",
+      "url": "https://huggingface.co/papers/2612.30465",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Autoregressive",
+        "Image Generation",
+        "Visual Representations"
       ],
       "related": []
     },
@@ -6983,54 +7078,6 @@
         "Apple"
       ],
       "related": []
-    },
-    {
-      "title": "央行：美資料中心建置趨緩但不致停擺，AI 風險三管道牽動股市",
-      "summary": "台灣央行指出美國資料中心建置雖趨緩但不會停擺，並點出 AI 風險透過三個管道牽動國際股市。這反映出市場對 AI 基礎設施發展與地緣政治因素的敏感度正在升高。",
-      "url": "https://finance.technews.tw/2026/12/18/central-bank-us-datacenter-slowdown-ai-risks-stock-market/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T09:20:37+00:00",
-      "keywords": [
-        "AI",
-        "Nvidia",
-        "資料中心",
-        "股市"
-      ],
-      "related": []
-    },
-    {
-      "title": "【資安週報】微軟 IIS 重大漏洞攻擊波及多國政府，臺灣運用先進 AI 找出逾 2 千個風險漏洞",
-      "summary": "微軟 IIS 重大漏洞 NemesIIS 導致全球多國政府及企業遭駭，自主 AI 代理攻擊規模持續擴大。臺灣已運用先進 AI 模型找出逾兩千個嚴重及高風險漏洞，並積極調整資安防禦策略。",
-      "url": "https://www.ithome.com.tw/news/181476",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-18T17:16:00+08:00",
-      "keywords": [
-        "資安週報",
-        "NemesIIS",
-        "AI",
-        "微軟IIS"
-      ],
-      "related": []
-    },
-    {
-      "title": "CIELAB 加入直流電力 AI 資料中心協議會，負責 GPU 供應",
-      "summary": "AI 基礎設施軟體公司 CIELAB 參與南韓電力技術控股推動的直流電力 AI 資料中心協議會，將負責 GPU 基礎設施領域。直流配電能減少電力轉換步驟，被視為提升 AI 資料中心效率的重要方案。",
-      "url": "https://zdnet.co.kr/view/?no=20261218181443",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T18:14:43+09:00",
-      "keywords": [
-        "CIELAB",
-        "AI",
-        "GPU",
-        "資料中心"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7071,7 +7118,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -7079,7 +7126,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 22,
+      "count": 23,
       "error": null
     },
     "nvidia_dev": {
@@ -7123,7 +7170,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
