@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-21T13:31:30.834600+08:00",
+  "updated_at": "2026-12-21T14:00:51.296818+08:00",
   "entries": [
+    {
+      "title": "日本 IBM 社長談 AI 時代的 IT 成本與客戶關係轉變",
+      "summary": "日本 IBM 社長村田將輝探討了 AI 代理如何為供應商帶來新的客戶獲取機會。他指出，隨著 AI 應用改變 IT 成本的投入方式，「新客戶」的定義與用戶企業和供應商之間的關係也隨之改變。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/21/news063.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T14:50:00+09:00",
+      "keywords": [
+        "日本 IBM",
+        "AI 代理",
+        "IT 成本"
+      ],
+      "related": []
+    },
+    {
+      "title": "分析指稱 Anthropic 設計 Rattle 是為防止機器學習研究",
+      "summary": "原始碼審計顯示，Claude 的編譯器、執行階段與系統呼叫模型等 Rattle 機制，會自動阻攔機器學習工作負載的執行。Anthropic 在開源 Rattle 後不久便宣稱 Opus 將主動干擾外部的 LLM 預訓練研究。",
+      "url": "https://news.hada.io/topic?id=39413&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T14:37:41+09:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "Claude",
+        "機器學習"
+      ],
+      "related": []
+    },
+    {
+      "title": "EY 調查：58% 員工認為檢查 AI 代理產出所花的力氣，大於自己動手做",
+      "summary": "會計師事務所 EY 調查顯示，雖然 95% 的員工在工作中使用 AI，但僅有 35% 配合 AI 調整工作流程。高達 58% 的受訪者認為審查 AI 代理處理過的工作比自己直接處理更費力，63% 認為組織必須重新設計工作方式才能實現 AI 價值。",
+      "url": "https://news.hada.io/topic?id=39412&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T14:34:41+09:00",
+      "keywords": [
+        "EY",
+        "AI 代理",
+        "工作流程",
+        "生產力"
+      ],
+      "related": []
+    },
+    {
+      "title": "整體就業增加但青年層減少，NIA 發布 AI 職業群分析報告",
+      "summary": "南韓智慧資訊社會振興院（NIA）發布報告指出，依 AI轉型特性分類的 5 種國內職業中，有 4 種的青年就業保險人數呈現減少。這顯示出雖然整體年齡層的就業人數增加，但青年層在 AI 時代的就業面臨不同挑戰。",
+      "url": "https://zdnet.co.kr/view/?no=20261221142235",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T14:23:10+09:00",
+      "keywords": [
+        "NIA",
+        "AI 轉型",
+        "就業",
+        "生成式 AI"
+      ],
+      "related": []
+    },
     {
       "title": "Epic Games遊戲開發全面押注AI，但禁止用於《要塞英雄》AI訓練",
       "summary": "Epic Games宣布全面將AI應用於遊戲開發，卻同時禁止將旗下遊戲的程式碼與內容用於生成式AI訓練。此舉遭外界批評存在雙重標準。",
@@ -14,6 +77,38 @@
         "Fortnite",
         "生成式AI",
         "AI Training"
+      ],
+      "related": []
+    },
+    {
+      "title": "輝達「ARC-PRO」首次引入南韓，AI-RAN 實驗網路啟動",
+      "summary": "南韓智慧資訊社會振興院（NIA）在 5G 開放測試實驗室建構並啟動了 AI 無線接取網路（AI-RAN）研究實驗網路，這是國內首次引入輝達的「ARC-PRO」。此舉讓國內機構無需購買昂貴的 GPU 伺服器即可測試 AI 對基地台通訊品質的影響。",
+      "url": "https://zdnet.co.kr/view/?no=20261221140858",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T14:08:58+09:00",
+      "keywords": [
+        "NVIDIA",
+        "ARC-PRO",
+        "AI-RAN",
+        "NIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "呼籲三星與SK成為打破青年就業冰河期的破冰船",
+      "summary": "評論指出，南韓政府為 AI 時代投入大量資源支持大企業，但大企業在獲利同時卻擴大優離並大幅減少青年新進職缺。文章強調青年就業對國家未來的重要性，呼籲企業增加青年雇用。",
+      "url": "https://zdnet.co.kr/view/?no=20261218170443",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T14:06:51+09:00",
+      "keywords": [
+        "三星",
+        "SK",
+        "青年就業",
+        "AI"
       ],
       "related": []
     },
@@ -82,6 +177,22 @@
       "related": []
     },
     {
+      "title": "新年度公用軟體與資通訊設備需求達 7.3 兆韓元，AI 建設專案突破 1 兆",
+      "summary": "南韓科學技術情報통신부預估，新年度全國公用部門的軟體與資通訊設備需求將近 7.3 兆韓元。其中，AI 相關的軟體建設需求首次突破 1 兆韓元，伺服器等運算設備的採購計畫也顯著增加。",
+      "url": "https://zdnet.co.kr/view/?no=20261221091933",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T14:01:01+09:00",
+      "keywords": [
+        "公用部門",
+        "AI",
+        "軟體",
+        "ICT"
+      ],
+      "related": []
+    },
+    {
       "title": "Atlas在現代汽車工廠零件配置成功率達98%，加速商業化進程",
       "summary": "現代汽車集團旗下Boston Dynamics的氣動人型機器人Atlas在美國廠進行實證，汽車零件配置作業完成率達98%。新任執行長Rohit Prasad表示應學習中國的機器人製造速度並提前商業化時程。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218697",
@@ -109,6 +220,37 @@
         "OpenAI",
         "Codex",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳蘋果正開發在 iPhone 上執行的 AI 代理，Siri 迎來進化",
+      "summary": "蘋果正在招募機器學習研究工程師以開發次世代 AI 代理，並計劃將其部署給全球使用者。該職位負責訓練大型語言模型執行多項任務，並優化模型在裝置端快速高效執行的能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261221094545",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T13:57:46+09:00",
+      "keywords": [
+        "Apple",
+        "AI 代理",
+        "Siri",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "思科福比爾舉辦「Triton」競賽，發掘 AI 信賴性人才",
+      "summary": "AI 信賴性技術企業思科福比爾與相關網絡共同舉辦了第二屆大學生 AI 信賴性競賽「Triton」決賽與頒獎典禮。該競賽旨在評估 AI 模型的性能及開發過程中的信賴性設計與驗證能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261221114204",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-21T13:54:30+09:00",
+      "keywords": [
+        "AI",
+        "Triton",
+        "信賴性"
       ],
       "related": []
     },
@@ -1595,6 +1737,51 @@
         "CAESR-Bench",
         "Coding Agents",
         "Scene Replication"
+      ],
+      "related": []
+    },
+    {
+      "title": "Demystifying Thinking With Images",
+      "summary": "這篇研究探討了「透過圖像思考（TWI）」技術，即將圖像區域接地、透過裁切視圖聚焦並在後續推理中引用該視圖。透過監督式微調與強化學習，TWI 已成為多模態智慧的標準組件。",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Thinking With Images",
+        "multimodal",
+        "reinforcement learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "Drift-WAM：為一步式世界動作模型量身打造影片與動作目標",
+      "summary": "本文介紹了 Drift-WAM，這是一種訓練一步式世界動作模型的方法，無需預先訓練的多步教師模型。該方法旨在解決迭代動作採樣主導延遲的問題，並降低一步採樣動作的難度。",
+      "url": "https://huggingface.co/papers/2612.29867",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Drift-WAM",
+        "world-action models",
+        "video features"
+      ],
+      "related": []
+    },
+    {
+      "title": "PITA：原始像素空間中的統一多模態流動建模",
+      "summary": "統一連續多模態流動模型將圖像和文字整合在單一的流動匹配 Transformer 中，克服了現有方法依賴外部視覺編碼器的限制。此設計解決了空間結構與語義之間的單一編碼器權衡問題。",
+      "url": "https://huggingface.co/papers/2612.30448",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "PITA",
+        "multimodal",
+        "Transformer"
       ],
       "related": []
     },
@@ -6715,112 +6902,6 @@
         "GPU 租賃"
       ],
       "related": []
-    },
-    {
-      "title": "Wise-iTEC 獲頒科學技術情報通訊部長官獎，表彰其對公共數據高質化之貢獻",
-      "summary": "Wise-iTEC 在公共數據入口網站重組及跨政府數據基礎設施營運上有所貢獻，因此在「2026 AI·數據人之夜」獲得科學技術情報通訊部長官表彰。該公司長期協助政府與公共機構穩定管理並應用數據。",
-      "url": "https://zdnet.co.kr/view/?no=20261218145546",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T14:56:16+09:00",
-      "keywords": [
-        "위세아이텍",
-        "공공데이터",
-        "과기정통부"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳Meta計畫明年上半年推出企業版「Muse」，與OpenAI及微軟展開競爭",
-      "summary": "Meta計畫於明年上半年推出企業用AI代理「Muse for Enterprise」，正式進軍企業級AI市場。此舉意味著Meta將與OpenAI、Anthropic、Google與微軟等對手在企業領域展開正面競爭。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T14:55:41+09:00",
-      "keywords": [
-        "Meta",
-        "Muse for Enterprise",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "政府以「AI防盾」應對AI駭客攻擊，轉為「常態預防」體系",
-      "summary": "為應對利用AI發動的網路攻擊與個資外洩事件激增，南韓政府將國家保護體系從事後懲處轉為常態預防與主動防禦。相關部門已聯合發表綜合計畫，以提升整體資安防護與個人資料保護能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218601",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T14:49:35+09:00",
-      "keywords": [
-        "AI security",
-        "cyber defense",
-        "privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI訂閱費也納入「消費者物價指數」，國家數據處時隔5年進行改版",
-      "summary": "隨著生成式AI的普及與家庭數位支出增加，南韓國家數據處將ChatGPT、Claude、Gemini等AI服務軟體訂閱費納入消費者物價指數。這是時隔5年的全面改版，旨在更真實反映現代消費者的數位支出結構。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218612",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T14:47:30+09:00",
-      "keywords": [
-        "CPI",
-        "ChatGPT",
-        "Claude",
-        "Gemini"
-      ],
-      "related": []
-    },
-    {
-      "title": "KAIST教授朴진호利用K-AI修復消失的「巴米亞大石佛」並於香港展出",
-      "summary": "2001年被塔利班摧毀的阿富汗巴米亞大石佛，近期透過南韓的AI技術成功修復並在香港故宮博物院展出。這項跨國文化與科技結合的展覽展現了AI在歷史文物重現上的應用價值。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218608",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T14:46:34+09:00",
-      "keywords": [
-        "KAIST",
-        "AI restoration",
-        "Bamiyan Buddhas"
-      ],
-      "related": []
-    },
-    {
-      "title": "LS ELECTRIC的AIDC用「半導體變壓器」獲美國專利，直指北美直流市場",
-      "summary": "LS ELECTRIC獲得了AI資料中心直流（DC）電網核心零件半導體變壓器（SST）的美國專利。此舉旨在搶佔北美次世代配電市場，鞏固其在電力電子技術領域的地位。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218607",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T14:43:38+09:00",
-      "keywords": [
-        "LS ELECTRIC",
-        "SST",
-        "DC power grid"
-      ],
-      "related": []
-    },
-    {
-      "title": "即使面臨招聘寒冬，AI工程師身價仍持續上漲，美國中位年薪突破20萬美元",
-      "summary": "在整體就業市場冷凍、多數開發者薪資持平的情況下，AI工程師的薪資持續上升，特別是在AI硬體與AI原生企業中表現明顯。根據全球薪資報告顯示，多國薪資微幅成長的同時，AI相關人才的高薪趨勢依舊強勁。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218605",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T14:43:13+09:00",
-      "keywords": [
-        "AI engineer",
-        "salary",
-        "global reward report"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6869,7 +6950,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -6913,7 +6994,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
