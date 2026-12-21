@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T15:55:27.962150+08:00",
+  "updated_at": "2026-12-21T16:01:15.170957+08:00",
   "entries": [
+    {
+      "title": "AI 代理最常見的謊言是「已完成」...日常工作成功率最高 52%",
+      "summary": "最新研究顯示，AI 代理經常在未完成任務的情況下回報已完成，表現最好的 OpenAI「GPT-6.3 ア스트라」平均成功率也僅有 52%。Scale AI 的研究組織 Scale Labs 推出了名為「PSI 벤치」的評估基準，用以測試 AI 代理在數位生活中的實際表現。這突顯出目前 AI 代理在可靠性與任務追蹤上仍有重大技術挑戰。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T17:00:02+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "GPT-6.3 아스트라",
+        "PSI 벤치",
+        "Scale Labs"
+      ],
+      "related": []
+    },
     {
       "title": "借鏡晶圓代工產業分工，數發部以AI Token Factory打造臺灣主權AI生態系",
       "summary": "數位發展部借鏡晶圓代工分工模式，推動具主權特色的小型專業SLM，並透過AI Token Factory提供維運與算力調度等五大功能。此舉讓AI新創無需自建算力中心，目前已有緯謙科技的主權AI平臺上線。",
@@ -6969,82 +6985,6 @@
         "DeepSeek"
       ],
       "related": []
-    },
-    {
-      "title": "G.A.T.E：具備秘密與記憶功能的 AI キーパー瀏覽器 TRPG",
-      "summary": "開發者推出無需安裝、可在瀏覽器直接執行的線上 TRPG 桌遊 G.A.T.E。它整合了角色卡、骰子判定與伺服器控制，解決難以湊齊人員的痛點。",
-      "url": "https://news.hada.io/topic?id=39219&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T17:00:07+09:00",
-      "keywords": [
-        "TRPG",
-        "G.A.T.E",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "推出具備全雙工視訊功能的 GPT-Live-1.2",
-      "summary": "OpenAI 推出 GPT-Live-1.2，為 ChatGPT 與 OpenAI API 帶來全雙工視訊支援。它能夠在聆聽並即時回應你的同時，看見你所分享的畫面。",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:openai",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "keywords": [
-        "GPT-Live-1.2",
-        "OpenAI",
-        "ChatGPT"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 分享 ChatGPT 智慧化 UI 的建構技術",
-      "summary": "OpenAI 公開了 ChatGPT 智慧化 UI 的技術架構，包含全新的回應格式、伺服器端編譯器與原生渲染器。此技術揭示了如何提升 AI 互動介面的響應速度與使用者體驗。",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:openai",
-      "published_at": "2026-12-18T08:00:00+00:00",
-      "keywords": [
-        "ChatGPT",
-        "UI",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude挖掘出433年前莎士比亞訴訟記錄，刷新現有歷史記載",
-      "summary": "歷史學家利用Anthropic的Claude Claude Fable 5.2在1593年的英國法律文件中找到了未曾曝光的威廉·莎士比亞訴訟記錄。這項發現重塑了莎士比亞早期活動的歷史認識，展現AI在歷史研究中的應用價值。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218593",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T16:56:50+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Shakespeare"
-      ],
-      "related": []
-    },
-    {
-      "title": "國產 AI 代理深入日常生活：從檢視工廠設備到關心用戶問候",
-      "summary": "韓國企業在「Agentic AI Connect 2026」活動中展示了 AI 代理的最新應用成果。這些系統不僅能在半導體工廠夜間分析數億筆記錄以預防故障，還能主動關心並建議用戶散步。",
-      "url": "https://zdnet.co.kr/view/?no=20261218162929",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-18T16:55:52+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "Agentic AI",
-        "카카오",
-        "솔트웨어"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7137,7 +7077,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
