@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T01:31:45.190586+08:00",
+  "updated_at": "2026-12-22T01:55:04.919095+08:00",
   "entries": [
+    {
+      "title": "Proton 推出注重隱私的翻譯服務以對抗 Google 翻譯",
+      "summary": "Proton 推出了由 AI 驅動的翻譯服務，支援 75 種語言的文字、圖片與文件翻譯。該服務主打不保留用戶內容，也不會使用用戶資料來訓練 AI 模型，為重視隱私的用戶提供新選擇。",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T17:42:29+00:00",
+      "keywords": [
+        "Proton",
+        "Google Translate",
+        "AI Translation",
+        "Privacy"
+      ],
+      "related": []
+    },
     {
       "title": "從提示到行動：在 Isaac Sim 與 Jetson Orin Nano 中對 Microduck 進行 Agent 控制",
       "summary": "介紹了如何透過 Agent 控制技術，在 NVIDIA Isaac Sim 與 Jetson Orin Nano 環境中實現從自然語言提示到實際硬體行動的轉換。這對於邊緣運算與機器人具身智慧的整合具有重要意義。",
@@ -3590,6 +3606,21 @@
         "GRPO",
         "Video Diffusion",
         "Flow-Matching"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用小型視覺語言模型進行隱私保護的影片理解",
+      "summary": "這項研究探討如何利用小型視覺語言模型（VLMs）來理解人類活動，並透過協同推論將原始影片保留在本地端。然而，研究發現傳送的特徵嵌入仍可能洩露身分與位置等隱私資訊。這對於智慧家庭系統在兼顧便利性與資料安全方面具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.08468",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Vision-Language Models",
+        "Privacy",
+        "Video Understanding"
       ],
       "related": []
     },
@@ -7392,53 +7423,6 @@
         "軍事通訊"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：obra/superpowers",
-      "summary": "這是一個結合 agentic 技能框架與軟體開發方法的熱門專案。它能協助開發者在軟體開發過程中更有效率地運用 AI 代理。",
-      "url": "https://github.com/obra/superpowers",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-18T17:52:18+00:00",
-      "keywords": [
-        "GitHub",
-        "agent",
-        "framework"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI Skydive的Go語言開源替代方案，記憶體使用量約30MB",
-      "summary": "Dive Makeup是一款能在桌面上即時繪製註解、以語音引導操作並在獲得授權後直接操作電腦的AI助理。該工具採用純Go與MyGo原生GPU實作，不需Electron或WebView，常駐記憶體僅約30MB，支援多種作業系統。",
-      "url": "https://news.hada.io/topic?id=39246&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T02:47:27+09:00",
-      "keywords": [
-        "Dive Makeup",
-        "Go",
-        "開源",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "在深圳與AI合作，15天內打造首款硬體空氣品質測量儀 Piaf",
-      "summary": "一名初次接觸PCB設計與CAD的開發者，在中國深圳透過Gemini協助，在15天內成功打造出空氣質測量儀Piaf。藉由讓AI處理電路設計與審查，並讓所有agent參考Git管理的同一個設計檔，大幅加速了硬體開發流程。",
-      "url": "https://news.hada.io/topic?id=39245&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T02:44:27+09:00",
-      "keywords": [
-        "Gemini",
-        "硬體開發",
-        "Piaf",
-        "PCB"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7471,7 +7455,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
@@ -7483,11 +7467,11 @@
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
-      "count": 32,
+      "count": 33,
       "error": null
     },
     "nvidia_dev": {
@@ -7531,7 +7515,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 22,
+      "count": 35,
       "error": null
     },
     "inside_tw": {
@@ -7571,7 +7555,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
