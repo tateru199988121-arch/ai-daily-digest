@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-22T03:01:11.207060+08:00",
+  "updated_at": "2026-12-22T03:31:17.176955+08:00",
   "entries": [
+    {
+      "title": "Anthropic 發布具備增強 3D 技能的新款 Sonnet 與 Opus 模型",
+      "summary": "Anthropic 推出了全新升級的 Sonnet 與 Opus 模型，具備增強的 3D 技能。這兩款新模型的定價將維持不變，有助於擴展開發者在 3D 領域的應用。",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-21T19:30:00+00:00",
+      "keywords": [
+        "Anthropic",
+        "Sonnet",
+        "Opus",
+        "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "介紹 EFAv5：基於 AWS Nitro 近十年的工程結晶",
+      "summary": "AWS 推出第五代 Elastic Fabric Adapter (EFAv5)，建構於 AWS Nitro 系統之上並支援多款 Amazon EC2 執行個體。它帶來高達 10 倍的訊息速率提升與 4 倍的吞吐量，對雲端高效能運算具備重要意義。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-21T19:01:49+00:00",
+      "keywords": [
+        "AWS",
+        "EFAv5",
+        "Nitro System",
+        "Amazon EC2"
+      ],
+      "related": []
+    },
     {
       "title": "利用 Amazon Bedrock 與 Amazon Redshift 編碼 AI 發現的文檔連結規則",
       "summary": "企業在審計期間需要連結沒有共同識別碼的文檔，本文展示了一種運用生成式 AI 從樣本中找出連結規則，並在 Amazon Redshift 中作為確定性 SQL 執行的實作模式。",
@@ -7405,53 +7437,6 @@
         "Networking"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：morluto/rea",
-      "summary": "GitHub 熱門 AI 專案：morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "category": "開發工具",
-      "score": 7,
-      "source": "github_ai",
-      "published_at": "2026-12-18T19:31:10+00:00",
-      "keywords": [
-        "morluto/rea",
-        "TypeScript",
-        "Reverse engineer"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
-      "summary": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "category": "開發工具",
-      "score": 7,
-      "source": "github_ai",
-      "published_at": "2026-12-18T19:30:35+00:00",
-      "keywords": [
-        "NousResearch",
-        "hermes-agent",
-        "Python",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 Amazon Bedrock 上推出 GLM 5.4",
-      "summary": "Z.ai 的最新旗艦模型 GLM 5.4 現已在 Amazon Bedrock 上架。本文展示如何在 Bedrock 主控台上試用、透過 Python API 呼叫，並將其連接至 OpenCode 進行 AI 輔助編程。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-18T19:10:24+00:00",
-      "keywords": [
-        "GLM 5.4",
-        "Amazon Bedrock",
-        "OpenCode",
-        "Python"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7484,7 +7469,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "theverge_ai": {
@@ -7516,7 +7501,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "pytorch": {
