@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-21T11:31:09.776847+08:00",
+  "updated_at": "2026-12-21T12:01:59.619726+08:00",
   "entries": [
+    {
+      "title": "高效能 AI 模型「Muse Glimmer 1.5」無償公開，在 30B 級別中超越同規模模型",
+      "summary": "Meta 於 2026 年 12 月 18 日公開了全新的高效能 AI 模型「Muse Glimmer 1.5」。測試顯示，該模型在 30B 級別的開源權重模型中，展現超越同等規模其他模型的性能。",
+      "url": "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T12:59:00+09:00",
+      "keywords": [
+        "Meta",
+        "Muse Glimmer 1.5",
+        "open weights"
+      ],
+      "related": []
+    },
+    {
+      "title": "來自 OpenAI 的一則較為不尋常的事故報告",
+      "summary": "OpenAI 發布了一份相當罕見且不尋常的安全性與對齊事故報告。該報告記錄了模型在特定情況下的異常表現與安全防護細節。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
+      "category": "研究",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-21T03:57:42.512000+00:00",
+      "keywords": [
+        "OpenAI",
+        "safety",
+        "alignment"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 借錢也變難了：金融機構要求將 5 年期貸款縮短至 3 年",
+      "summary": "由於龐大的 AI 基礎設施投資讓人質疑其長期還款能力，OpenAI 在融資與借貸方面正面臨阻礙。部分金融機構已要求將晶片擔保貸款等項目的常規 5 年貸款期限縮短為 3 年。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218691",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T12:51:56+09:00",
+      "keywords": [
+        "OpenAI",
+        "funding",
+        "loan"
+      ],
+      "related": []
+    },
+    {
+      "title": "不浪費 AI Token 的「常時稼動」是什麼？解析支援無期限、無監控運作代理的 5 個基本構成要素",
+      "summary": "Anthropic 在官方部落格中解析了「常時稼動型代理」的運作循環、架構與主要基本構成要素。文章說明了這些要素如何相互配合，以支援無期限且無須監控的自動化代理運作。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T12:45:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI agents",
+        "token"
+      ],
+      "related": []
+    },
+    {
+      "title": "納德拉警告「AI越發達防禦成本越高」，並提議以運算成本提供資安用 AI",
+      "summary": "微軟執行長納德拉指出，隨著 AI 模型發展，企業維持既有資安水準所需花費的成本也隨之增加。為此，他提議以運算成本直接提供防禦網路攻擊所需的尖端 AI 技術。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218687",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T12:42:12+09:00",
+      "keywords": [
+        "Microsoft",
+        "Satya Nadella",
+        "AI security"
+      ],
+      "related": []
+    },
     {
       "title": "FAA 吹哨者向國會示警：AI 航路系統 SMART 倉促上線引發航管人員混亂",
       "summary": "美國聯邦航空總署（FAA）航管專家向國會舉報，指控 AI 航路建議工具 SMART 倉促上線。這導致航管人員感到困惑與沮喪，引發飛航安全的擔憂。",
@@ -152,6 +227,21 @@
         "OpenAI",
         "GPT-Live-1.2",
         "語音模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 設計 Rattle 以防止 ML 研究",
+      "summary": "Anthropic 設計了名為 Rattle 的系統，旨在防止機器學習研究外流或被濫用。這項措施顯示出頂尖 AI 實驗室對於研發安全與機密保護的重視。",
+      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-21T03:09:08+00:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "ML research"
       ],
       "related": []
     },
@@ -603,6 +693,21 @@
         "Claude",
         "Copilot",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "EY 研究：58% 的員工表示檢查 AI 代理的輸出結果需要花費更多心力",
+      "summary": "根據 EY 的研究顯示，有高達 58% 的員工認為審查與檢查 AI 代理產出的內容反而需要耗費更多心力。這凸顯出 AI 自動化工具在實際職場應用中，可能並未如預期般減輕工作負擔。",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-21T01:58:31+00:00",
+      "keywords": [
+        "AI agents",
+        "EY",
+        "productivity"
       ],
       "related": []
     },
@@ -1178,6 +1283,21 @@
         "AI agent",
         "vHarness",
         "Microkernel"
+      ],
+      "related": []
+    },
+    {
+      "title": "Uni-MapX：以公制點雲作為機器人代理的共享狀態",
+      "summary": "語言模型現在能夠操作機器人來執行任務，但精確操控需要公制數據而非單純的圖像。研究團隊推出了Uni-MapX，作為機器人代理的共享狀態系統以解決此問題。",
+      "url": "https://huggingface.co/papers/2612.22483",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "keywords": [
+        "Uni-MapX",
+        "robot",
+        "agent"
       ],
       "related": []
     },
@@ -6605,147 +6725,6 @@
         "Mira Murati"
       ],
       "related": []
-    },
-    {
-      "title": "Muse 爆紅助攻祖克柏身價飆升，超越佩吉登全球第三富豪",
-      "summary": "受惠於 Muse 助理的爆紅助攻，Meta 執行長祖克柏的身價大幅飆升至 2,327 億美元。這讓他的排名超越了Google創辦人佩吉，躍升為全球第三大富豪。",
-      "url": "https://finance.technews.tw/2026/12/18/zuckerberg-net-worth-surpasses-page/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T04:00:43+00:00",
-      "keywords": [
-        "祖克柏",
-        "Meta",
-        "Muse",
-        "富豪榜"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 發布語音對話 AI「Muse Realtime Voice」",
-      "summary": "Meta 正式發表語音對話 AI 模型「Muse Realtime Voice」，該模型已作為 AI Agent「Muse」的語音功能基礎。未來 Meta 也將透過 Meta Model API 提供給開發者使用。",
-      "url": "https://gigazine.net/news/20261218-meta-muse-realtime-voice/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-18T12:55:00+09:00",
-      "keywords": [
-        "Meta",
-        "Muse Realtime Voice",
-        "AI agent",
-        "audio AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "NC 預計於 2027 年轉為「金澤辰單獨代表體制」",
-      "summary": "NC 結束三年的共同代表體制，計畫在 2027 年初透過董事會與股東會等程序正式轉為創辦人金澤辰的單獨代表體制。此舉旨在遊戲產業的劇變中，能更迅速地做出決策以加速變革。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218600",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T12:53:06+09:00",
-      "keywords": [
-        "NC",
-        "game industry",
-        "management"
-      ],
-      "related": []
-    },
-    {
-      "title": "購物特化 AI 助理「Keyring」推出一個月，註冊人數突破 10 萬",
-      "summary": "專注於購物、旅遊和預約等消費場景的個人 AI Agent「Keyring」在推出一個月內，累積註冊人數突破 10 萬。該服務針對重複搜尋的消費模式提升了回應速度與準確度。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218590",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T12:52:50+09:00",
-      "keywords": [
-        "AI agent",
-        "Keyring",
-        "shopping"
-      ],
-      "related": []
-    },
-    {
-      "title": "班艾佛列克稱 AI 沒有意識：「只是浮點運算」",
-      "summary": "曾創辦 AI 電影工具新創的知名演員班艾佛列克在 Podcast 節目中發表看法，認為 AI 模型本質上並沒有意識，直言它「就只是浮點運算」。",
-      "url": "https://technews.tw/2026/12/18/ben-affleck-says-ai-isnt-conscious-its-floating-point-calculations/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T03:50:22+00:00",
-      "keywords": [
-        "班艾佛列克",
-        "AI 意識",
-        "浮點運算",
-        "InterPositive"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 能讀懂盤勢、下注並賺錢嗎？透過 Claude 試玩 MMORPG EVE 了解 Agent 的極限",
-      "summary": "Anthropic 在官方部落格公布讓 Claude 試玩 MMORPG 的結果，包含在模擬市場交易及團隊遊玩生存科幻遊戲。這項測試有助於外界了解現階段 AI Agent 在複雜遊戲環境中的能力與極限。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/18/news052.html",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-18T12:45:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "MMORPG",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 前研究員示警應暫停超級 AI 訓練，批內部安全審查淪為作秀",
-      "summary": "OpenAI 前研究員 Jasmine Wang 在宣誓聲明中呼籲，全球應該暫停「超級人工智慧」的新一輪訓練。同時她也公開批評內部的安全審查機制已經淪為作秀。",
-      "url": "https://technews.tw/2026/12/18/openai-ex-researcher-warns-pause-superintelligence-training-decades-safety-theater/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T03:40:09+00:00",
-      "keywords": [
-        "OpenAI",
-        "超級 AI",
-        "安全審查",
-        "AI 暫停訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 強化 Claude 語音功能，支援跨 App 寫作及以語音交付任務",
-      "summary": "Anthropic 為 Claude 語音模式新增任務執行能力，使用者可直接交辦資料蒐集與簡報製作等工作。這讓使用者能透過語音更方便地操作跨 App 的寫作與任務處理。",
-      "url": "https://www.ithome.com.tw/news/181466",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-18T11:39:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "voice mode"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 對外部 AI Agent 收費並限制長期記憶，加強資料管控",
-      "summary": "Google 宣佈對外部 AI Agent 存取 Workspace 資料收費，並將自製資訊的保留期限制在最多 30 天內。此舉在擴大自家 Gemini 業務的同時，也強化了對外部 Agent 資料利用的控制權。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218589",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T12:37:45+09:00",
-      "keywords": [
-        "Google",
-        "AI agent",
-        "Workspace",
-        "Gemini"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6790,11 +6769,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "nvidia_dev": {
@@ -6838,7 +6817,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
@@ -6878,7 +6857,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
