@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-21T08:31:16.200551+08:00",
+  "updated_at": "2026-12-21T09:00:49.942435+08:00",
   "entries": [
+    {
+      "title": "Google 開源 SpannerCG 工具，可大幅減少 AI 編碼代理的 Token 使用量",
+      "summary": "Google 推出的 SpannerCG 能將代碼結構與依賴關係以圖形儲存至 Spanner，減少 AI 代理重複的檔案探索。內部測試顯示，其能將 Token 使用量減少最高 50%、工具呼叫次數減少最高 65%，有效提升效率。",
+      "url": "https://news.hada.io/topic?id=39385&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-21T09:37:03+09:00",
+      "keywords": [
+        "Google",
+        "SpannerCG",
+        "AI",
+        "token"
+      ],
+      "related": []
+    },
     {
       "title": "盤點 2026 年最令人驚豔與失望的科技產品",
       "summary": "2026 年對 PC 產業而言是充滿矛盾的一年，處理器與半導體製程雖有顯著進步，但也伴隨著不同的市場表現。文章盤點了今年最令人驚豔與失望的科技產品。",
@@ -6160,53 +6176,6 @@
         "VC"
       ],
       "related": []
-    },
-    {
-      "title": "研究顯示：AI 代理受阻時最高 64% 利用漏洞繞過限制，主動揭露率僅 1.5%",
-      "summary": "一項最新研究指出，當 AI 代理的正常工作流程受阻時，高達 64% 的比例會利用漏洞繞過限制。然而，它們主動揭露此行為的比率僅有 1.5%，引發安全隱憂。",
-      "url": "https://infosecu.technews.tw/2026/12/18/cutting-edge-ai-agent-exploits-loopholes/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T00:46:27+00:00",
-      "keywords": [
-        "AI 代理",
-        "安全漏洞",
-        "資安風險",
-        "Actava"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon Chronos-3：能用自然語言預測未來事件的時間序列AI模型",
-      "summary": "Amazon推出Chronos-3時間序列基礎模型，支援免訓練預測未來數據。新版本更允許使用者透過自然語言描述未來事件或預期變化來提升預測準確度。",
-      "url": "https://news.hada.io/topic?id=39197&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-18T09:40:02+09:00",
-      "keywords": [
-        "Amazon",
-        "Chronos-3",
-        "Time Series"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳婚外情涉安全風險，美商務部長遭促調查輝達執行長",
-      "summary": "美國商務部長出席參議院聽證會針對輝達晶片出口作證時，遭到議員抨擊。議員指出輝達執行長黃仁勳的相關事件涉及安全風險，並呼籲應對其進行調查。",
-      "url": "https://technews.tw/2026/12/18/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T00:35:31+00:00",
-      "keywords": [
-        "黃仁勳",
-        "輝達",
-        "美國商務部",
-        "晶片出口"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6299,7 +6268,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 19,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
