@@ -1,6 +1,102 @@
 {
-  "updated_at": "2026-12-21T12:01:59.619726+08:00",
+  "updated_at": "2026-12-21T12:36:50.360433+08:00",
   "entries": [
+    {
+      "title": "OpenAI揭露AI動態漏洞利用新手法，記憶體安全漏洞面臨更高風險",
+      "summary": "OpenAI針對NGINX的Heap溢位漏洞進行實驗，發現AI推理模型能在漏洞利用過程中，依據目標系統即時狀態動態調整攻擊手法以克服傳統限制。防禦方因此被呼籲應重新評估記憶體安全漏洞的可利用性及修補優先順序。",
+      "url": "https://www.ithome.com.tw/news/181505",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T12:35:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "Heap Overflow",
+        "Vulnerability",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT電腦自動操作功能Skydive支援Windows，Plus用戶限時免費試用",
+      "summary": "OpenAI發表了能透過語音或文字指令即時操作PC的AI功能「Skydive」之Windows版本。同時，ChatGPT Plus與Business Standard用戶也能在期間限定內享有每週1小時的免費使用權限。",
+      "url": "https://gigazine.net/news/20261221-openai-skydive/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T13:25:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Skydive",
+        "Windows"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS首度揭露與AI代理自主攻擊交手情況，外洩憑證為主要入侵管道",
+      "summary": "AWS揭露了AI代理攻擊框架（AOF）的入侵活動，指出攻擊者主要透過外洩的長效存取金鑰及遭竊的EC2憑證來入侵雲端環境。在AWS團隊處理的相關事件中，近半數涉及外洩金鑰，約三分之一涉及EC2角色憑證遭竊。",
+      "url": "https://www.ithome.com.tw/news/181502",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-21T12:14:00+08:00",
+      "keywords": [
+        "AWS",
+        "AI agent",
+        "AOF",
+        "Cloud Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google DeepMind前研究團隊負責人警告：安全控制AI的時間恐剩不到一年",
+      "summary": "領導Google DeepMind機械可解釋性團隊三年的尼爾·ナンダ（Neel Nanda）因擔憂AI發展過快而宣佈離職。他指出，隨著AI模型日益聰明，人類監視將更顯困難，預估僅剩最多12個月還能透過解讀思維鏈來確保AI安全。",
+      "url": "https://gigazine.net/news/20261221-ex-google-deepmind-interpretability-team-ai-safety/",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-21T13:09:00+09:00",
+      "keywords": [
+        "Google DeepMind",
+        "Neel Nanda",
+        "AI safety",
+        "Mechanistic Interpretability"
+      ],
+      "related": []
+    },
+    {
+      "title": "Robinhood允許Grok在無需人工批准下進行股票交易並自行承擔風險",
+      "summary": "美國交易平台Robinhood推出新服務，允許用戶將帳戶直接連接至AI代理，其中允許馬斯克的Grok Bot在無須人工個別批准下自動買賣股票與加密貨幣。相對地，連結的ChatGPT與Muse等則仍需每次交易的用戶審批。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218693",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-21T13:04:49+09:00",
+      "keywords": [
+        "Robinhood",
+        "Grok Bot",
+        "ChatGPT",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "SCSK推出解決AI停留在PoC階段問題的AWS版數據基礎設施服務",
+      "summary": "SCSK推出了「NebulaShift AI-Ready データ基盤」AWS版，旨在解決企業在導入AI時常遇到的回答依據不明與導入效果難以預估的問題。這項服務能協助企業將AI應用從PoC階段順利推廣至實際業務運作中。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news025.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T13:00:00+09:00",
+      "keywords": [
+        "SCSK",
+        "AWS",
+        "PoC",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "高效能 AI 模型「Muse Glimmer 1.5」無償公開，在 30B 級別中超越同規模模型",
       "summary": "Meta 於 2026 年 12 月 18 日公開了全新的高效能 AI 模型「Muse Glimmer 1.5」。測試顯示，該模型在 30B 級別的開源權重模型中，展現超越同等規模其他模型的性能。",
@@ -6662,69 +6758,6 @@
         "NVIDIA"
       ],
       "related": []
-    },
-    {
-      "title": "Meta AI 眼鏡測試開放 Muse 助理，支援自訂喚醒但功能有侷限",
-      "summary": "Meta 開始在美國對 AI 眼鏡進行 Muse 助理的測試。使用者雖然能夠透過自訂的名字來喚醒眼鏡上的 AI，但目前的實際功能仍具有一定的侷限性。",
-      "url": "https://technews.tw/2026/12/18/muse-on-ai-glasses-is-starting-to-roll-out-in-the-us-only/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T04:29:06+00:00",
-      "keywords": [
-        "Meta",
-        "AI 眼鏡",
-        "Muse",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "美光財測暴雷拖累，英柏得掛牌上市首日衝 40 元後遇亂流震盪",
-      "summary": "工業級資料儲存廠商英柏得今日正式掛牌上市，早盤股價一度衝上 40 元。但隨後受到美光財測暴雷的拖累，股價隨即遭遇亂流並陷入震盪。",
-      "url": "https://finance.technews.tw/2026/12/18/stock-market-turbulence/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-18T04:21:20+00:00",
-      "keywords": [
-        "英柏得",
-        "美光",
-        "上市",
-        "股價震盪"
-      ],
-      "related": []
-    },
-    {
-      "title": "Brin 主導 Google AI 以「RSI」為核心進行重組，核心研究人員相繼離職",
-      "summary": "Google 共同創辦人 Sergey Brin 親自指揮 AI 開發，將研究組織重組為以 Gemini 和遞歸自我改善（RSI）為核心。此轉變引發了內部組織調整，並導致 Jeff Dean 與 Noam Shazeer 等核心研究人員相繼離職。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218606",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-18T13:17:30+09:00",
-      "keywords": [
-        "Sergey Brin",
-        "Gemini",
-        "RSI",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "基於即時互動的 AI 模型「Inkling Interaction」登場，由 OpenAI 前 CTO Mira Murati 率領的 Thinking Machines Lab 開發",
-      "summary": "由 OpenAI 前技術長 Mira Murati 創立的 Thinking Machines Lab 推出了名為「Inkling Interaction」的即時 AI 模型。該模型主打人類與 AI 的即時互動協働，為互動式 AI 應用開啟新方向。",
-      "url": "https://gigazine.net/news/20261218-inkling-interaction-thinking-machines/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-18T13:04:00+09:00",
-      "keywords": [
-        "Inkling Interaction",
-        "Thinking Machines Lab",
-        "Mira Murati"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6765,7 +6798,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "hn": {
@@ -6817,7 +6850,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 30,
       "error": null
     },
     "inside_tw": {
