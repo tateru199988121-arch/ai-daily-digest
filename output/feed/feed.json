@@ -1,6 +1,49 @@
 {
-  "updated_at": "2026-12-21T19:01:25.671465+08:00",
+  "updated_at": "2026-12-21T19:31:12.492572+08:00",
   "entries": [
+    {
+      "title": "為什麼這次人們開始討厭資料中心",
+      "summary": "過去兩年來，人們反對資料中心主要是因為它們消耗大量的水和電力。然而到了 2026 年，反對者迎來了新的抗拒對象：由資料中心賦能、代表 AI 權威的力量。",
+      "url": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "keywords": [
+        "data centers",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026 年是「大到不能開除」的一年",
+      "summary": "過去科技執行長在犯錯後辭職通常就真的離開了，但現在情況不再如此，看看 Jensen Huang 的例子便可知曉。這反映出當前科技巨頭領導人在產業中的地位已經穩固到難以被革職。",
+      "url": "https://www.wired.com/story/expired-tired-wired-too-big-to-fire-ceo/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-21T11:00:00+00:00",
+      "keywords": [
+        "Jensen Huang",
+        "tech CEO"
+      ],
+      "related": []
+    },
+    {
+      "title": "Third Intelligence 公開宣稱具備國內最高水準性能的 AI 模型，並支援商用",
+      "summary": "AI 開發企業 Third Intelligence 推出了名為「edama-petit-0.1」的 AI 模型。該公司表示，這是日本國內開發的完全從頭訓練（full-scratch）語言模型中，具備最高水準綜合性能的產品，且開放商用。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004261/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-21T19:59:24+09:00",
+      "keywords": [
+        "Third Intelligence",
+        "edama-petit-0.1",
+        "AI model"
+      ],
+      "related": []
+    },
     {
       "title": "我看到了華為的奇特 AI 機器對抗 Nvidia，它最終或許真的行得通",
       "summary": "華為的 Atlas 950 是中國在 AI 競賽中追趕的重要嘗試，華為也開發了自定義 AI 模型來幫助企業使用它。這項硬體與模型的結合展現了其在市場上的潛力。",
@@ -7244,22 +7287,6 @@
         "Browser Extension"
       ],
       "related": []
-    },
-    {
-      "title": "保持聯繫：衡量 agent 輔助 AI 研究中的人類監督",
-      "summary": "OpenAI 正在衡量 AI 研究中的人類監督，追蹤 Codex 在設計實驗時所做出的決策，以及研究人員能識別這些決策的頻率。這項研究有助於了解在 AI 輔助研究過程中人類介入與監督的實際運作情況。",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:openai",
-      "published_at": "2026-12-18T11:30:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "AI research",
-        "human oversight"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7344,7 +7371,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
@@ -7352,7 +7379,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 22,
       "error": null
     },
     "inside_tw": {
