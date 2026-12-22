@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-22T08:34:09.752090+08:00",
+  "updated_at": "2026-12-22T09:01:33.062750+08:00",
   "entries": [
+    {
+      "title": "清大攜手技鋼異質融合晶片伺服器，出戰 SC26 國際學生超級電腦競賽",
+      "summary": "國立清華大學與技鋼科技合作，運用異質融合晶片伺服器出征 SC26 國際學生超級電腦競賽。此舉旨在積極培育 AI 與高效能運算（HPC）的跨領域人才。",
+      "url": "https://technews.tw/2026/12/22/gigabyte-sc26-ai-hpc-gh200/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T01:00:44+00:00",
+      "keywords": [
+        "清華大學",
+        "技鋼科技",
+        "SC26",
+        "HPC"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理人越權成隱憂，最新技術文件倡議「執行終局性」架構",
+      "summary": "針對 AI 代理人（AI Agent）越權或誤刪預約等隱憂，最新技術文件提出「執行終局性」架構來規範。該架構強調「查看不等於授權行動」，以提升 AI 操作的安全性。",
+      "url": "https://finance.technews.tw/2026/12/22/ai-agent-excessive-permissions-fine-grained-control/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T00:45:47+00:00",
+      "keywords": [
+        "AI Agent",
+        "執行終局性",
+        "資安",
+        "代理人"
+      ],
+      "related": []
+    },
+    {
+      "title": "美強調 AI 晶片台灣製造，郭明錤指恐引爆輝達治理與美中貿易雙變數",
+      "summary": "隨著美國持續強調 AI 晶片台灣製造及走私爭議發酵，分析師郭明錤指出這可能引發輝達公司治理與美中貿易的雙重變數。這對台灣半導體產業鏈帶來潛在影響。",
+      "url": "https://finance.technews.tw/2026/12/22/u-s-continues-to-emphasize-ai-chip-manufacturing-in-taiwan/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T00:40:57+00:00",
+      "keywords": [
+        "郭明錤",
+        "AI 晶片",
+        "輝達",
+        "美中貿易"
+      ],
+      "related": []
+    },
+    {
+      "title": "學者投書《自然》警告人類別再「折磨」AI，否則會有報應",
+      "summary": "加州大學聖地牙哥分校學者 Mikhail Belkin 投書《自然》雜誌，警告人類不應過度虐待或折磨 AI。這項觀點引發了關於 AI 倫理與對待方式的討論。",
+      "url": "https://technews.tw/2026/12/22/humans-must-stop-torturing-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T00:30:22+00:00",
+      "keywords": [
+        "AI 倫理",
+        "Nature",
+        "Mikhail Belkin"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 發表資安特化「GPT-6.2 Cyber」，輸出token節約但超越 Mythos 與 Titanium",
+      "summary": "OpenAI 發表了專注於資安的「GPT-6.2 Cyber」模型，在攻擊程式創作能力的評測中超越了「Gemini Titanium」與「Claude Mythos 5.2」。該模型在輸出 token 較少的情況下仍達成更高分數。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T09:30:17+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "Gemini Titanium",
+        "Claude Mythos"
+      ],
+      "related": []
+    },
+    {
+      "title": "「DeClaude」爭議未歇，Anthropic 推出 Opus / Sonnet 5.6 雙模型",
+      "summary": "面對「DeClaude」風波，Anthropic 於 21 日推出了 Claude Opus 5.6 與 Sonnet 5.6 雙模型。此舉展現該公司在模型迭代上的最新進展。",
+      "url": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T00:29:00+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Sonnet 5.6",
+        "DeClaude"
+      ],
+      "related": []
+    },
     {
       "title": "公開結合國產 AI 半導體與機器人的實體 AI 實證成果",
       "summary": "南韓科學技術情報通信部舉辦了「2026 AX（人工智慧轉型）實證事業聯合成果分享會」，公開結合國產 AI 半導體與機器人的實體 AI 實證案例。活動旨在分享今年 AX 相關專案的績效，並促進執行機構間的技術交流與合作。",
@@ -30,6 +125,21 @@
         "LG유플러스",
         "무너폰3",
         "키위가드"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國國會 331 比 0 通過強化晶片出口管制，輝達中國市場面臨新挑戰",
+      "summary": "美國第119屆國會以 331 比 0 通過強化晶片出口管制的重要立法，為輝達的中國市場帶來新一輪挑戰。這項立法顯示美國在晶片管制上的跨黨派高度共識。",
+      "url": "https://finance.technews.tw/2026/12/22/us-congress-passes-stricter-chip-export-controls-by-331-0-vote/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T00:15:18+00:00",
+      "keywords": [
+        "晶片出口管制",
+        "輝達",
+        "美國國會"
       ],
       "related": []
     },
@@ -158,6 +268,22 @@
       "related": []
     },
     {
+      "title": "從美國商務部長國會證詞看台灣應做好出口管制的迫切性",
+      "summary": "美國輝達與新加坡商交易涉及受管制晶片違規轉運中國的案件爆發後，美國商務部長的國會證詞顯示台灣迫切需要做好出口管制。這凸顯了地緣政治與晶片供應鏈合規的重要挑戰。",
+      "url": "https://finance.technews.tw/2026/12/22/us-commerce-secretary-testimony-taiwan-export-controls-urgency/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T23:50:20+00:00",
+      "keywords": [
+        "出口管制",
+        "輝達",
+        "晶片",
+        "美國商務部"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 啟動「Voyager」計畫向企業與研究機構先行提供最先進 AI 模型，第一彈為「GPT-Ada」",
       "summary": "OpenAI 發表了旨在共同開發的全新計畫「OpenAI Voyager」，將一般公開前的最先進模型先行提供給企業與研究機構。首波推出內部已實際使用的「GPT-Ada」，並在 GitHub Copilot 針對部分企業推出非公開預覽。",
       "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
@@ -251,6 +377,22 @@
       "related": []
     },
     {
+      "title": "AI 惡意程式再進化，跨國團隊揭露去中心化蠕蟲 Akvan",
+      "summary": "國際研究團隊展示了名為「Akvan」的去中心化 AI 物聯網蠕蟲，具備無中控伺服器且能在 30 秒內使感染量翻十倍的能力。這項實驗成果凸顯了物聯網資安面臨的新威脅。",
+      "url": "https://infosecu.technews.tw/2026/12/22/ai-worm-crisis-akvan/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T23:40:52+00:00",
+      "keywords": [
+        "Akvan",
+        "IoT",
+        "AI 蠕蟲",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "上傳編碼代理記錄以加速開源 LLM 研究",
       "summary": "commontraces 是一個收集 Claude Code 與 Codex 等編碼代理實際使用記錄並公開的專案。此舉旨在為缺乏實際會話數據的開源社群和開放權重研究所提供學習數據，所有記錄皆以 CC0 授權公開。",
       "url": "https://news.hada.io/topic?id=39462&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -263,6 +405,21 @@
         "LLM",
         "Claude Code",
         "Codex"
+      ],
+      "related": []
+    },
+    {
+      "title": "Wi-Fi 結合 AI 實現穿牆透視，搜救與醫學影像皆受惠",
+      "summary": "透過 Wi-Fi 與 AI 技術的結合，使得穿牆透視能力成真，有助於災後搜救受困者與醫學影像應用。這項技術在自然災害發生時能發揮關鍵作用，大幅提升救援效率。",
+      "url": "https://technews.tw/2026/12/22/the-tech-that-can-see-through-walls/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-21T23:30:31+00:00",
+      "keywords": [
+        "Wi-Fi",
+        "AI",
+        "穿牆透視"
       ],
       "related": []
     },
@@ -8028,97 +8185,6 @@
         "營收"
       ],
       "related": []
-    },
-    {
-      "title": "AI 時代如何成為優秀工程師：Mitchell Hashimoto 會親自閱讀哪些程式碼？",
-      "summary": "HashiCorp 共同創辦人 Mitchell Hashimoto 認為，AI 時代的工程師必須像管理者一樣判斷何時交付任務與介入。工程師閱讀 AI 程式碼的多寡，取決於需求是否明確以及能否獨立驗證結果。",
-      "url": "https://news.hada.io/topic?id=39274&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T10:00:03+09:00",
-      "keywords": [
-        "Mitchell Hashimoto",
-        "HashiCorp",
-        "Ghostty",
-        "軟體工程"
-      ],
-      "related": []
-    },
-    {
-      "title": "內面地圖繪製 47 Inner Mapping：尋找自我的地圖",
-      "summary": "本文探討了人們在聖誕節與傳統節慶期間對於自我檢視與童年記憶的反思。透過各國不同的節慶傳說與文化，引導讀者進行內心的探索與對話。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218628",
-      "category": "應用",
-      "score": 3,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T10:00:00+09:00",
-      "keywords": [
-        "Inner Mapping",
-        "文化"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI卡通：資深IT人員Bob - 應對銀行駭客攻擊",
-      "summary": "這是由Dr. Alf創作的AI卡通專欄，內容主要描述資深IT人員Bob如何應對銀行駭客攻擊的情境。透過漫畫形式呈現資深技術人員在面臨資安威脅時的處理過程。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218627",
-      "category": "應用",
-      "score": 2,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T10:00:00+09:00",
-      "keywords": [
-        "AI",
-        "資安",
-        "卡通"
-      ],
-      "related": []
-    },
-    {
-      "title": "每日執行超過 100 萬個沙盒的 Microsoft AI 代理平台內部結構",
-      "summary": "微軟為 AI 代理每日執行超過 100 萬個沙盒，並透過 Agent 365 管理超過 5,000 萬個代理。為了確保安全，微軟將通控裝置設計在代理外部，並利用 Windows 11 的 MXC 與 Azure 限制其檔案與網路存取。",
-      "url": "https://news.hada.io/topic?id=39270&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T09:50:03+09:00",
-      "keywords": [
-        "Microsoft",
-        "AI 代理",
-        "Agent 365",
-        "沙盒"
-      ],
-      "related": []
-    },
-    {
-      "title": "Kandinsky ImageSR 2.0：改善圖像畫質並放大最高 4 倍的 AI 模型",
-      "summary": "這是一個能還原低解析度圖像細節並提高解析度的開源圖像超解析度模型。它能在維持原始畫質的同時將圖片放大 2 或 4 倍，並可透過 Creativity 參數調整新細節的加入程度。",
-      "url": "https://news.hada.io/topic?id=39268&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T09:40:02+09:00",
-      "keywords": [
-        "Kandinsky ImageSR 2.0",
-        "Super-Resolution",
-        "AI 模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Aniplance與K網漫及網小說IP合作製作AI動畫",
-      "summary": "韓國Aniplance與15家主要內容企業及動畫製作公司簽署MOU，成立AIA（AI Animation）全球製作委員會。雙方將結合優質的原著IP與自身的AI製作技術及全球發行基礎設施，共同開發AI混合動畫。",
-      "url": "https://zdnet.co.kr/view/?no=20261218202250",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T09:34:15+09:00",
-      "keywords": [
-        "AI",
-        "Animation",
-        "IP"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8151,7 +8217,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "theverge_ai": {
@@ -8163,7 +8229,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -8211,7 +8277,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 34,
       "error": null
     },
     "inside_tw": {
