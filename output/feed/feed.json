@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-22T22:01:58.737012+08:00",
+  "updated_at": "2026-12-22T22:31:11.386915+08:00",
   "entries": [
+    {
+      "title": "為 AI agents 帶來即時安全監督",
+      "summary": "Google DeepMind 推出了內建安全監督 agent 的早期評估。這項技術旨在為 AI agents 提供即時的安全審查與監督，以提升運作時的安全性。對於防範 AI 運行風險與確保行為合規具有重要意義。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "keywords": [
+        "Google DeepMind",
+        "AI agents",
+        "security oversight"
+      ],
+      "related": []
+    },
     {
       "title": "印度非營利組織要求競爭監管機構阻止 WhatsApp 上的 Muse，除非允許競爭對手 AI 助理",
       "summary": "Meta 的 Muse 在推出幾天後，就在印度面臨了反壟斷挑戰。當地非營利組織要求監管機構介入，除非平台允許其他競爭對手的 AI 助理加入。",
@@ -10797,20 +10812,6 @@
         "chatbots"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 正在成為科學自由的最大威脅之一",
-      "summary": "評論指出 Anthropic 的某些做法可能對科學自由構成威脅。這突顯了 AI 企業的政策與限制對學術與科學研究領域帶來的潛在負面影響。",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-19T14:06:24+00:00",
-      "keywords": [
-        "Anthropic",
-        "scientific freedom"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10819,7 +10820,7 @@
       "error": null
     },
     "deepmind": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "google_ai": {
@@ -10879,7 +10880,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "bair": {
@@ -10903,7 +10904,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 19,
       "error": null
     },
     "inside_tw": {
