@@ -1,6 +1,99 @@
 {
-  "updated_at": "2026-12-22T15:31:31.081904+08:00",
+  "updated_at": "2026-12-22T16:01:30.901650+08:00",
   "entries": [
+    {
+      "title": "KT Nasmedia 預測：2027 年 AI 代理將包辦購物結算與廣告互動",
+      "summary": "KT 集團旗下的數位行銷企業 Nasmedia 發布 2027 年數位與行銷趨勢報告，預測 AI 代理未來將不只負責搜尋，還能直接代為完成購物結算。同時，廣告形式也將更深入融入 AI 的對話與回答內容中。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218771",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T16:59:06+09:00",
+      "keywords": [
+        "KT Nasmedia",
+        "AI Agent",
+        "Digital Marketing"
+      ],
+      "related": []
+    },
+    {
+      "title": "可在瀏覽器本地執行的語音辨識 AI「chibi-asr」登場",
+      "summary": "全新的語音識別模型「chibi-asr」問世，支援直接在網頁瀏覽器中進行本地執行。搭配「chibi-tts」等語音合成模型，開發者就能在網站中輕鬆實現本地運作的語音互動 AI 角色。",
+      "url": "https://gigazine.net/news/20261222-chibi-asr-llm/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T16:56:00+09:00",
+      "keywords": [
+        "chibi-asr",
+        "chibi-tts",
+        "Local AI",
+        "Browser"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral AI CEO 嚴厲批評 Anthropic 限制自家 AI 用於 AI 開發的政策",
+      "summary": "針對 Anthropic 限制在 AI 研發中使用 Claude 的政策，法國 AI 公司 Mistral AI 的執行長 Arthur Mensch 在 X 上發文批評此舉不符合「從他人身上學習」的開源精神。這凸顯了各大 AI 實驗室在模型使用規範與開放性上的理念衝突。",
+      "url": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T16:40:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Mistral AI",
+        "Arthur Mensch"
+      ],
+      "related": []
+    },
+    {
+      "title": "Perplex 獲 Altos Ventures 等投資，累計融資達 1000 億韓元",
+      "summary": "AI 代理「Perplex」的營運商宣佈獲得 Altos Ventures 等國內外投資機構的資金注入，初期 seed 投資後的累計融資額達到約 7300 萬美元（約 1000 億韓元）。該資金將用於推動能跨網站與應用程式執行日常任務的 AI 服務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218765",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T16:33:46+09:00",
+      "keywords": [
+        "Perplex",
+        "Altos Ventures",
+        "Funding",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Perplex 陸續與 KT、LGU+ 結盟，擴大電信合作",
+      "summary": "個人 AI 代理新創 Perplex 在同一天內宣佈與韓國電信巨頭 LG Uplus 及 KT 簽署業務合作備忘錄（MOU）。透過結合 KT 的 AI 平台，雙方將進一步擴大 AI 基礎設施並降低營運成本。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218764",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T16:33:12+09:00",
+      "keywords": [
+        "Perplex",
+        "KT",
+        "LG Uplus",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic Opus 5.6 用戶在調查家譜時遭安全機制中斷回應",
+      "summary": "一名 Hacker News 用戶在執行公開的提示詞調查家譜時，被 Anthropic 的 Opus 5.6 安全機制觸發並中斷了回應。這顯示出 AI 模型在處理特定個人資料或特定提示詞時，安全防護機制的誤判或嚴格限制。",
+      "url": "https://news.hada.io/topic?id=39492&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T16:31:08+09:00",
+      "keywords": [
+        "Anthropic",
+        "Opus 5.6",
+        "Safety"
+      ],
+      "related": []
+    },
     {
       "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
       "summary": "Google推出Antigravity行動版，讓開發者能用手機遠端指揮電腦上的AI代理人寫程式與審查程式碼。任務也能交由雲端環境執行，即使個人電腦關機開發工作仍可持續進行。",
@@ -28,6 +121,21 @@
         "Amazon",
         "Instinct",
         "AI購物代理人"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：你從 Claude Code 搬到了哪裡？",
+      "summary": "有開發者在 Hacker News 發起討論，詢問大家在離開 Claude Code 後都換到了哪些替代工具。這反映了開發者社群對於 AI 輔助編碼工具的多樣化選擇與比較趨勢。",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-22T07:21:28+00:00",
+      "keywords": [
+        "Claude Code",
+        "Hacker News",
+        "AI Coding"
       ],
       "related": []
     },
@@ -681,6 +789,22 @@
         "Office Guard",
         "生物識別",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN：Pi、Claude Code 與 OpenCode 插件可在遭遇拒絕時自動切換",
+      "summary": "開發者分享了一個名為 Pi 的 Show HN 專案，結合 Claude Code 與 OpenCode 插件，能在遇到拒絕回應時自動切換工具。這有助於維持開發流程的順暢，減少手動處理中斷的時間。",
+      "url": "https://github.com/day50-dev/unrefuse",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-22T03:39:25+00:00",
+      "keywords": [
+        "Claude Code",
+        "OpenCode",
+        "Pi",
+        "Developer Tool"
       ],
       "related": []
     },
@@ -1981,6 +2105,21 @@
         "SwiftWAM",
         "robot",
         "world-action models"
+      ],
+      "related": []
+    },
+    {
+      "title": "將 GUI Grounding 重新構想為意圖層級物件偵測",
+      "summary": "目前的 VLM 型 GUI agent 將 grounding 視為座標預測，迫使模型在沒有明確空間監督下學習。這項研究重新審視 GUI grounding 並提出新的改善方向，有助於提升多模態模型在操作介面時的準確度。",
+      "url": "https://huggingface.co/papers/2612.32063",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "GUI Grounding",
+        "VLM",
+        "Object Detection"
       ],
       "related": []
     },
@@ -9476,38 +9615,6 @@
         "FT"
       ],
       "related": []
-    },
-    {
-      "title": "NVIDIA 董事會：「Jensen Huang 回歸是為了公司與股東的決定」，對川普介入保持沉默",
-      "summary": "NVIDIA 董事會表示，將辭職僅 12 天的 CEO Jensen Huang 迎回是為了公司與股東利益的最佳考量。面對美國總統川普聲稱是自己說服董事會讓黃仁勳復職的主張，董事會則未予置評。這反映出在缺乏明顯接替人選的情況下，創辦人的去留對公司未來至關重要。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218640",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T16:58:18+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Jensen Huang",
-        "CEO",
-        "川普"
-      ],
-      "related": []
-    },
-    {
-      "title": "同問題換個語言問 AI，耗電量可能差上百倍",
-      "summary": "美國密西根大學的研究發現，當使用者以不同的語言向同一個 AI 模型詢問相同問題時，其背後的運算與耗電量竟然可能相差上百倍。這為 AI 的永續與效率議題帶來新的省思。",
-      "url": "https://technews.tw/2026/12/19/ask-ai-the-same-question-in-another-language-and-its-energy-use-can-soar/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T07:55:48+00:00",
-      "keywords": [
-        "AI 耗電",
-        "語言差異",
-        "密西根大學",
-        "永續"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9548,15 +9655,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 19,
       "error": null
     },
     "hf_papers": {
-      "count": 18,
+      "count": 19,
       "error": null
     },
     "nvidia_dev": {
@@ -9600,7 +9707,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
