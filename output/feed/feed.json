@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T15:01:07.585988+08:00",
+  "updated_at": "2026-12-22T15:04:09.327935+08:00",
   "entries": [
     {
       "title": "強化 AI 晶片對中輸出管制的法案獲美國國會兩院通過",
@@ -73,6 +73,21 @@
         "AI education",
         "L&D",
         "enterprise"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國 533 名聯邦議員中，有 459 名出現在 Anthropic 相關網路紀錄中",
+      "summary": "截至 2026 年 11 月 26 日的統計顯示，美國 533 名聯邦議員中有 459 名的紀錄與 Anthropic 及其投資者、AI 安全贊助者或相關說客有關。其中部分議員涉及外部政治團體的選舉支出或說客贊助，甚至包含針對特定議員的落選支出。這反映出 AI 企業與政策遊說團體在美國政壇的影響力正持續擴大。",
+      "url": "https://news.hada.io/topic?id=39491&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T15:33:25+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI 安全",
+        "政治遊說"
       ],
       "related": []
     },
@@ -1890,6 +1905,22 @@
         "deep research",
         "medical AI",
         "agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "證據不在像素中：程式碼渲染的 AI 影片與基於人工痕跡檢測和標記的極限",
+      "summary": "研究指出，越來越多的 AI 生成影片是透過 LLM 編寫程式碼並由無權重的確定性引擎（如 Manim、Remotion、Blender）在本地渲染，而非直接由視覺生成模型採樣像素。這項發現挑戰了現行基於人工痕跡的影片檢測與標記方法，突顯出新型生成技術帶來的偵測極限。這對於未來辨識 AI 偽造內容與確保媒體真實性具有重要影響。",
+      "url": "https://huggingface.co/papers/2612.32296",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "AI Video",
+        "LLM",
+        "Manim",
+        "Blender"
       ],
       "related": []
     },
@@ -9528,7 +9559,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "nvidia_dev": {
@@ -9572,7 +9603,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
