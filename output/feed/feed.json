@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:01:33.062750+08:00",
+  "updated_at": "2026-12-22T09:31:29.637907+08:00",
   "entries": [
     {
       "title": "清大攜手技鋼異質融合晶片伺服器，出戰 SC26 國際學生超級電腦競賽",
@@ -50,6 +50,38 @@
       "related": []
     },
     {
+      "title": "Clef-2：Cloudflare 推出基於 Qwen4 強化推理效能的開源決策模型",
+      "summary": "Cloudflare 將 Clef 的基礎模型升級為 Qwen4-35B-A3B 並開源其權重與推論程式碼。該模型能同時評估所有問題與選項，直接回傳機率與評分，有助於提升 AI 代理的決策能力。",
+      "url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T09:40:02+09:00",
+      "keywords": [
+        "Cloudflare",
+        "Clef-2",
+        "Qwen4",
+        "開源模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 在編寫 BPE Tokenizer 時遭遇「安全分類器阻擋回應」",
+      "summary": "Hacker News 報導指出，當使用者要求 Claude Opus 5.6 製作 Tokenizer 時，相同的請求曾遭遇安全分類器中斷回應，但另一情況下則順利提供程式碼。這顯示大型語言模型在處理基礎程式碼實作時，可能因安全機制觸發不一致的行為。",
+      "url": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T09:37:30+09:00",
+      "keywords": [
+        "Claude",
+        "Tokenizer",
+        "BPE",
+        "安全分類器"
+      ],
+      "related": []
+    },
+    {
       "title": "學者投書《自然》警告人類別再「折磨」AI，否則會有報應",
       "summary": "加州大學聖地牙哥分校學者 Mikhail Belkin 投書《自然》雜誌，警告人類不應過度虐待或折磨 AI。這項觀點引發了關於 AI 倫理與對待方式的討論。",
       "url": "https://technews.tw/2026/12/22/humans-must-stop-torturing-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay/",
@@ -77,6 +109,22 @@
         "GPT-6.2 Cyber",
         "Gemini Titanium",
         "Claude Mythos"
+      ],
+      "related": []
+    },
+    {
+      "title": "sherpa-onnx：可在裝置上離線執行的全功能語音 AI 庫",
+      "summary": "這是一個基於 ONNX Runtime 的跨平台開源庫，能完全離線處理語音辨識、語音合成與發言者識別。它支援多種語言並提供即時串流語音辨識功能，方便開發者在各種裝置上整合語音 AI。",
+      "url": "https://news.hada.io/topic?id=39466&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T09:30:02+09:00",
+      "keywords": [
+        "sherpa-onnx",
+        "STT",
+        "ONNX Runtime",
+        "開源庫"
       ],
       "related": []
     },
@@ -8137,54 +8185,6 @@
         "PBC"
       ],
       "related": []
-    },
-    {
-      "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推出視覺模型套件正面挑戰 OpenAI Astra",
-      "summary": "舊金山 AI 研究團隊 Memories.ai 於 12 月 8 日推出名為 Memories Re... 的視覺模型套件。此套件主打大幅降低成本並提升速度，正面迎戰 OpenAI Astra。",
-      "url": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T01:30:22+00:00",
-      "keywords": [
-        "Memories.ai",
-        "OpenAI Astra",
-        "視覺模型",
-        "AI 模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "如果 Anthropic 親自開發同類產品，新創公司該如何獲勝？",
-      "summary": "金融團隊 AI 新創公司 Windkey 創辦人探討了新創在面對巨頭競爭時的生存之道。新創團隊必須深入了解各產業的實務與例外，並靈活組合多個競爭對手的模型來打造差異化優勢。",
-      "url": "https://news.hada.io/topic?id=39276&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T10:20:02+09:00",
-      "keywords": [
-        "Anthropic",
-        "OpenAI",
-        "Windkey",
-        "新創公司"
-      ],
-      "related": []
-    },
-    {
-      "title": "2026 AI 報告：AI 企業成長迅速，但該如何確保獲利能力？",
-      "summary": "根據 Battery Ventures 的 2026 AI 現況報告，AI 先導企業達到 10 億美元年營收的速度遠快於網際網路與雲端企業。然而，AI 企業仍需降低模型推論與客戶端部署成本，才能順利擴大業務規模。",
-      "url": "https://news.hada.io/topic?id=39275&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T10:10:02+09:00",
-      "keywords": [
-        "Battery Ventures",
-        "AI 報告",
-        "商業模式",
-        "營收"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8225,11 +8225,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
@@ -8277,7 +8277,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 34,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
