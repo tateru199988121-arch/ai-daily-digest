@@ -1,6 +1,69 @@
 {
-  "updated_at": "2026-12-23T02:01:34.264960+08:00",
+  "updated_at": "2026-12-23T02:31:09.686583+08:00",
   "entries": [
+    {
+      "title": "Anthropic 最新開源修補報告中的好消息與壞消息",
+      "summary": "Anthropic 的 Claude 模型在為軟體漏洞撰寫合適的修補程式方面表現得更好，不僅限於發現錯誤。然而，最新的數據也表明防守方仍然被大量的漏洞所淹沒。",
+      "url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-22T18:00:43+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Security",
+        "Vulnerabilities"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 的新語言 Rattle：70% 來自開源，淨新增程式碼不到 6%？",
+      "summary": "分析了 Anthropic 新語言 Rattle 的程式碼組成比例，指出其高比例源自現有開源專案。這引發了外界對於 AI 輔助或自動生成程式碼來源構成的討論。",
+      "url": "https://www.garygitton.com/notes/rattle-lineage-audit",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T17:56:45+00:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "Astra 拒絕將 SAT 求解器 MARK 的實驗程式碼進行整合",
+      "summary": "SAT 求解器 MARK 的開發者在與 ChatGPT 等工具合作4個月後，帶著新想法與預試驗結果向 Astra 提出代碼整合請求卻遭到拒絕。這展現了開發者利用 AI 進行數學與演算法實驗的最新嘗試。",
+      "url": "https://news.hada.io/topic?id=39516&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T02:43:29+09:00",
+      "keywords": [
+        "Astra",
+        "MARK",
+        "SAT",
+        "ChatGPT"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral 成立 Mistral Discovery，專注於科學研究公開 AI 與模擬工具",
+      "summary": "Mistral AI 宣布成立 Mistral Discovery，集結科學家與工程師來解決基礎科學難題並開發次世代開源模型。該團隊將公開模型權重、研究方法論與資料集，讓研究人員不受預算限制使用先進 AI。",
+      "url": "https://news.hada.io/topic?id=39514&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T02:37:29+09:00",
+      "keywords": [
+        "Mistral",
+        "Mistral Discovery",
+        "AI Models",
+        "Open Source"
+      ],
+      "related": []
+    },
     {
       "title": "Claude Opus 5.6 預設要求資料保留",
       "summary": "根據最新報導，Claude Opus 5.6 在預設情況下會要求保留使用者資料。這項設定對於重視隱私與資料安全的企業和個人使用者而言至關重要，可能會影響其採用意願。",
@@ -105,6 +168,21 @@
         "AI labs",
         "cryptanalysis",
         "encryption"
+      ],
+      "related": []
+    },
+    {
+      "title": "請不要再用 AI 跟和我對話了",
+      "summary": "反映了當前人們對於過度使用 AI 自動化回覆或對話的反感。這類討論凸顯了人際溝通中對真實性與真誠互動的需求。",
+      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
+      "category": "應用",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-22T14:13:17+00:00",
+      "keywords": [
+        "AI",
+        "Communication",
+        "Social"
       ],
       "related": []
     },
@@ -442,6 +520,21 @@
         "日本",
         "美國",
         "半導體"
+      ],
+      "related": []
+    },
+    {
+      "title": "當 AI 撰寫所有程式碼時，軟體架構還重要嗎？",
+      "summary": "探討在 AI 逐漸接管程式碼撰寫工作的時代背景下，傳統軟體架構的角色與重要性是否依然存在。這篇文章引發了開發者對於未來軟體工程本質的思考與討論。",
+      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T10:00:52+00:00",
+      "keywords": [
+        "Software Architecture",
+        "AI",
+        "Code"
       ],
       "related": []
     },
@@ -10924,7 +11017,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "mistral": {
@@ -10932,7 +11025,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
@@ -10944,7 +11037,7 @@
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 22,
       "error": null
     },
     "hf_papers": {
@@ -10984,7 +11077,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
@@ -10992,7 +11085,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
