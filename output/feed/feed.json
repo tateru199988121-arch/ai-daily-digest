@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T06:01:05.978761+08:00",
+  "updated_at": "2026-12-23T06:31:38.740820+08:00",
   "entries": [
+    {
+      "title": "Anthropic 試行 AI 自我改善的“速度限制”，新模型 14 天內不用於能力提升研究",
+      "summary": "Anthropic 針對遞歸自我改善 (RSI) 實施速度限制，讓新模型「Model 8」在 14 天內不參與能力提升研究。相關利用率降至約 0.3%，但外界對開發減速的實效性仍抱持疑問。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T07:01:37+09:00",
+      "keywords": [
+        "Anthropic",
+        "Model 8",
+        "RSI"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 涉嫌透過已關閉的海賊版網站 Anna's Archive 共享 82TiB 的海賊版書籍",
       "summary": "一項針對 Meta 的略式判決申し立て（動議）主張，開發 LLaMA 與 Muse 的 Meta 曾透過已關閉的海賊版網站 Anna's Archive 共享高達 82TiB 的海賊版書籍。此事件引發了關於 AI 訓練資料來源與智慧財產權的法律爭議。",
@@ -14,6 +29,81 @@
         "Anna's Archive",
         "LLaMA",
         "AWS"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 推翻 27 年前假說後，電腦科學界發生的事",
+      "summary": "美國 MIT 教授致電另一位教授，告知 OpenAI 的 AI 模型反證了他於 27 年前提出的「指數時間假說 (ETH)」。隨後 OpenAI 與 Anthropic 分別獨立公開了相關研究結果。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218740",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T07:00:00+09:00",
+      "keywords": [
+        "ETH",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "鴻池組利用語音 AI 將完工檢查時間縮短 33%",
+      "summary": "日本準大型建設公司鴻池組共同開發了一款語音輸入 AI 功能，可在說話的同時記錄完工檢查的缺失事項。透過將內部累積的術語製成字典，AI 能吸收說話方式的習慣，實證實驗將檢查時間平均縮短了 33%。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T07:00:00+09:00",
+      "keywords": [
+        "語音AI",
+        "鴻池組",
+        "建築檢查"
+      ],
+      "related": []
+    },
+    {
+      "title": "“AI 臥底調查員”探索網路罪犯交易：橫濱國大安全研究揭露地下市場實態",
+      "summary": "橫濱國立大學的研究團隊在水利、水壩及醫院等重要設施中，發現超過 1000 處管理畫面從外部可見的案例。同時，該團隊觀察到的犯罪者社群網路上，企業入侵管道與外洩資料也正在被買賣。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T07:00:00+09:00",
+      "keywords": [
+        "網路安全",
+        "橫濱國大",
+        "地下市場"
+      ],
+      "related": []
+    },
+    {
+      "title": "出現「禁止人類作業」的企業：除了三項工作外，其餘全交給 AI",
+      "summary": "日本 AI 開發企業 Metatrial 對該公司與 Rosetta 的全體員工導入「作業禁止令」。人類的工作僅限於三項，其餘所有作業皆交由 AI 處理。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T07:00:00+09:00",
+      "keywords": [
+        "Metatrial",
+        "Rosetta",
+        "AI automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "為了資料中心建造「人工太陽」？細田守導演與核融合新創 CEO 描繪人類的下一個章節",
+      "summary": "隨著生成式 AI 普及導致全球資料中心電力消耗預計在 2030 年倍增，核融合技術備受關注。Helical Fusion CEO 與動畫導演細田守共同探討了 AI 時代下企業家的決策以及產業與人類的未來。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T07:00:00+09:00",
+      "keywords": [
+        "核融合",
+        "資料中心",
+        "細田守"
       ],
       "related": []
     },
@@ -166,6 +256,21 @@
         "Harvey",
         "Legal AI",
         "agentic workflows"
+      ],
+      "related": []
+    },
+    {
+      "title": "我不同意受 AI 企業統治",
+      "summary": "這是一篇關於反對受人工智慧企業治理與統治的議論性文章。它表達了對當前科技巨頭在 AI 領域過度擴張與影響力的擔憂。",
+      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-22T19:28:08+00:00",
+      "keywords": [
+        "AI corporations",
+        "governance",
+        "society"
       ],
       "related": []
     },
@@ -4300,6 +4405,21 @@
         "Audio language models",
         "Accent Bias",
         "NLP"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rosace：為圖像生成與編輯提供許多少步數擴散模型",
+      "summary": "Model-as-a-service 平台提供不斷成長的圖像生成與編輯模型目錄，其中許多模型已從 50-100 個去噪步驟蒸餾至 4-8 個。在共享 GPU 上提供此類目錄需要調適 GPU 分配，以應對跨模型的突發需求。",
+      "url": "https://huggingface.co/papers/2612.32299",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Diffusion Models",
+        "GPU",
+        "Model-as-a-service"
       ],
       "related": []
     },
@@ -11157,68 +11277,6 @@
         "Claude Opus"
       ],
       "related": []
-    },
-    {
-      "title": "是時候離開 Claude 了",
-      "summary": "Meta 首席科學家 Yann LeCun在 X 上表示同意「離開 Claude」的言論，並引用了「declaude」一詞。這反映出部分業界人士對 Claude 的態度轉變與相關討論。",
-      "url": "https://news.hada.io/topic?id=39326&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T07:30:40+09:00",
-      "keywords": [
-        "Claude",
-        "Yann LeCun",
-        "declaude"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 限制外部 Claude 的 AI 開發能力，引發馬斯克等業界反彈",
-      "summary": "Anthropic 決定限制外部開發者利用最新 Claude 模型來開發更強大的 LLM，但自身研究用模型卻不受此限。此舉引發了伊隆·馬斯克等業界人士的反彈，並引發了關於技術獨佔的爭議。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218649",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T07:28:20+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "LLM",
-        "Elon Musk"
-      ],
-      "related": []
-    },
-    {
-      "title": "SSHush：具備政策感知能力的 SSH agent",
-      "summary": "這是一個全新的 SSH agent 工具，能讓使用者在連線時執行政策檢查與管理。它的出現有助於提升遠端連線與金鑰管理的安全性，適合需要嚴格存取控制的開發環境。",
-      "url": "https://sshu.sh/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-19T22:27:57+00:00",
-      "keywords": [
-        "SSH",
-        "SSH agent",
-        "security",
-        "policy"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：AutoGPT",
-      "summary": "AutoGPT 提供一組 AI 專家團隊來協助研究、內容、銷售與營運等工作。使用者可以選擇使用受管理的平台，或是透過自己的基礎設施與模型存取權限來自行架設。",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-19T22:07:44+00:00",
-      "keywords": [
-        "AutoGPT",
-        "Python",
-        "AI agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11263,11 +11321,11 @@
       "error": null
     },
     "hn": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "hf_papers": {
-      "count": 51,
+      "count": 52,
       "error": null
     },
     "nvidia_dev": {
@@ -11351,7 +11409,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 3,
       "error": null
     }
   }
