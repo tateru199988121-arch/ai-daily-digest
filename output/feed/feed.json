@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-22T11:31:43.952999+08:00",
+  "updated_at": "2026-12-22T11:50:52.169386+08:00",
   "entries": [
+    {
+      "title": "臺灣受網路威脅影響居亞太之首，微軟呼籲政府預先劃定AI應變權限",
+      "summary": "微軟亞太區資安專家指出，臺灣受網路威脅影響為亞太地區之首，單一雲端應用被入侵恐波及數千個租用戶。微軟呼籲政府機關必須預先決定哪些服務可暫停及停機時間，以便正式授權AI代理在面臨攻擊時能即時採取處置措施。這強調了在資安防護中賦予AI自動化應變權限與政策規範的重要性。",
+      "url": "https://www.ithome.com.tw/news/181547",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T11:47:00+08:00",
+      "keywords": [
+        "微軟",
+        "AI agent",
+        "資安",
+        "雲端安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google刪除承認「AI搜尋導致原始文章點擊數大幅下降」文章，稱主因是編輯失誤",
+      "summary": "Google先前在官方部落格刊登文章，承認AI搜尋功能的導入導致網站原始文章的點擊數大幅減少，但隨後將該文章刪除。Google官方表示刪除原因是「編輯上的失誤」，此前高層仍堅稱AI功能推出後的總體搜尋點擊量保持穩定。這引發了外界對於AI搜尋如何影響網路流量與內容創作者生計的持續關注。",
+      "url": "https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T12:43:00+09:00",
+      "keywords": [
+        "Google",
+        "AI search",
+        "traffic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google推出「Antigravity」行動應用程式，可用智慧型手機控制AI編碼",
+      "summary": "Google推出了AI編碼代理「Antigravity」的行動專屬應用程式，支援Android與iOS系統並在南韓等地免費提供。使用者不需要打開PC，就能直接在智慧型手機上指揮雲端編碼任務並追蹤執行進度。這項工具大幅提升了開發者隨時隨地進行AI協作與控制的便利性。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218742",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T12:37:13+09:00",
+      "keywords": [
+        "Google",
+        "Antigravity",
+        "AI coding",
+        "mobile app"
+      ],
+      "related": []
+    },
     {
       "title": "華爾街日報：輝達透過東南亞業者大賺中國算力商機",
       "summary": "根據《華爾街日報》報導，輝達透過向東南亞地區的客戶銷售晶片，間接為中國市場提供遠端算力商機。這項獲利豐厚的商業模式在當前的出口管制背景下引發關注。",
@@ -28,6 +75,21 @@
         "OpenAI",
         "Voyager",
         "GPT-Ada"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI擴大推動「價值共享」業務，超越AI使用費走向成果分潤",
+      "summary": "OpenAI正計劃擴大依據客戶企業利用AI獲得的經濟成果來分配收益的商業模式。總裁Greg Brockman表示，針對「Voyager」等專屬AI專案，正在評估除現行依使用量計費外，加入利潤共享與達成特定目標的獎勵機制。這項策略有助於深化與企業客戶的合作夥伴關係，並開拓多元的營收來源。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218731",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T12:15:01+09:00",
+      "keywords": [
+        "OpenAI",
+        "value sharing",
+        "Voyager"
       ],
       "related": []
     },
@@ -8726,22 +8788,6 @@
         "截圖力"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 市值突破 2 兆美元！納入那斯達克 100 指數再添成長動能",
-      "summary": "人工智慧公司 Anthropic 的股價近日大漲 12%，推動市值首次突破 2 兆美元大關。隨著被納入那斯達克 100 指數，預期將為其未來發展帶來更多成長動能。",
-      "url": "https://finance.technews.tw/2026/12/19/anthropics-market-cap-surpasses-2-trillion/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T03:45:47+00:00",
-      "keywords": [
-        "Anthropic",
-        "市值",
-        "那斯達克 100",
-        "股價"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8782,7 +8828,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -8834,7 +8880,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
