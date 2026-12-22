@@ -1,6 +1,84 @@
 {
-  "updated_at": "2026-12-22T08:01:03.274673+08:00",
+  "updated_at": "2026-12-22T08:34:09.752090+08:00",
   "entries": [
+    {
+      "title": "公開結合國產 AI 半導體與機器人的實體 AI 實證成果",
+      "summary": "南韓科學技術情報通信部舉辦了「2026 AX（人工智慧轉型）實證事業聯合成果分享會」，公開結合國產 AI 半導體與機器人的實體 AI 實證案例。活動旨在分享今年 AX 相關專案的績效，並促進執行機構間的技術交流與合作。",
+      "url": "https://zdnet.co.kr/view/?no=20261222091951",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T09:25:22+09:00",
+      "keywords": [
+        "AI",
+        "피지컬 AI",
+        "AX",
+        "반도체"
+      ],
+      "related": []
+    },
+    {
+      "title": "LGU+ 推出具備 AI 有害照片偵測功能的「MuNoo Phone 3」兒童手機",
+      "summary": "LG Uplus 推出了兒童專用智慧型手機「U+Kids Phone MuNoo Phone 3」，內建能透過 AI 偵測兒童拍攝或儲存照片中是否有有害嫌疑影像的功能。當偵測到疑慮時，父母與孩子將會同時收到通知以便進行應對。",
+      "url": "https://zdnet.co.kr/view/?no=20261222092500",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T09:25:00+09:00",
+      "keywords": [
+        "AI",
+        "LG유플러스",
+        "무너폰3",
+        "키위가드"
+      ],
+      "related": []
+    },
+    {
+      "title": "依賴 AI 的上班族：過半數甚至忘記了基本業務能力",
+      "summary": "隨著職場 AI 應用普及，美國一項針對 2000 名上班族的調查顯示，超過一半（52%）的受訪者花在與 AI 互動的時間，等於或超過與同事溝通的時間。這導致上班族對 AI 的依賴度升高，同時也伴隨著基礎實務能力的減弱及錯誤修正的負擔。",
+      "url": "https://zdnet.co.kr/view/?no=20261222091244",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T09:14:09+09:00",
+      "keywords": [
+        "AI",
+        "토커리서치"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google「Antigravity」推出手機版：支援雲端執行 Agent 與遠端控制本地機器",
+      "summary": "Google 針對 AI 代理工具「Google Antigravity」推出 Android 與 iOS 應用程式。使用者可藉此在雲端環境中將任務交給 Agent 執行，並透過智慧型手機遠端操控本地端機器。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T09:05:35+09:00",
+      "keywords": [
+        "Google",
+        "Google Antigravity",
+        "Agent",
+        "Android"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國眾議院全票通過半導體出口管制法案，僅剩川普簽署",
+      "summary": "美國聯邦眾議院全票通過旨在加強對中國 AI 半導體及相關製造設備出口管制規範的「出口管制現代化法案」。此法案若經總統唐納·川普簽署生效，預計將對三星電子與 SK 海力士等南韓半導體產業產生重大影響。",
+      "url": "https://zdnet.co.kr/view/?no=20261222083728",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T09:03:28+09:00",
+      "keywords": [
+        "AI",
+        "반도체",
+        "미국 하원",
+        "수출통제"
+      ],
+      "related": []
+    },
     {
       "title": "試用「StyleDocx」，能輕鬆統一 ChatGPT 或 Claude 產出資料中零散的設計",
       "summary": "有限公司テクノスタイル開發的 Windows 文件製作軟體「StyleDocx」能統一生成式 AI 產出文件的格式與排版。它具備 117 種設計パーツ與豐富的主題，讓使用者無需 HTML 或 CSS 知識即可編輯。",
@@ -14,6 +92,52 @@
         "ChatGPT",
         "Claude",
         "文書作成"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 領導者的書架：《實體 AI - 看懂並移動的 AI》",
+      "summary": "新書《實體 AI》系統性地說明了從感測器辨識到動作執行的實體 AI 循環結構。該書旨在協助習慣聊天室與影像模型的開發人員，理解跨入機器人與裝置控制領域所需的新感測與安全知識。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218562",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "keywords": [
+        "AI",
+        "피지컬 AI",
+        "로봇"
+      ],
+      "related": []
+    },
+    {
+      "title": "引用 Artificial Analysis 關於 Claude 新版本的數據",
+      "summary": "Anthropic 發布了 Claude Opus 5.6 與 Claude Sonnet 5.6，其中 Opus 5.6 在 Artificial Analysis Intelligence Index 奪下第一名。其任務成本不到 Fable 5.2 的一半。",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-21T23:59:32+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus",
+        "Claude Sonnet",
+        "Artificial Analysis"
+      ],
+      "related": []
+    },
+    {
+      "title": "CU 超商以不追求店數比拼、強化外國人與 AI 服務尋求成長突破口",
+      "summary": "韓國超商 CU 宣布 2027 年發展關鍵字為「BOUNCE」，將於明年針對外國遊客增加商品與服務，並強化自有 App「口袋CU」的 AI 購物功能。同時，門市也將擴大烹飪設備與體驗內容以提升來客需求。",
+      "url": "https://zdnet.co.kr/view/?no=20261222084530",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T08:57:39+09:00",
+      "keywords": [
+        "CU",
+        "AI",
+        "포켓CU"
       ],
       "related": []
     },
@@ -91,6 +215,54 @@
         "Notta",
         "AI文字起こし",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "LS Sauter 將 AI 冷卻優化技術應用於 NAVER 數據中心",
+      "summary": "LS일렉트릭子公司 LS Sauter 與 NAVER Cloud 合作，將 AI 驅動的冷卻設備運作優化技術實際應用於營運現場。雙方已完成概念驗證（PoC），並計畫導入 NAVER Cloud 的超大型資料中心「閣 世宗」。",
+      "url": "https://zdnet.co.kr/view/?no=20261222084256",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T08:44:23+09:00",
+      "keywords": [
+        "AI",
+        "NAVER Cloud",
+        "LS Sauter",
+        "PoC"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：artifact-renderer - 讓 AI 使用 JSON 規格而非 HTML 的本地構件渲染器",
+      "summary": "開發者為了解決雲端平台綁定與 Local LLM 無法使用的問題，推出了 artifact-renderer。該工具讓 AI 僅編寫宣告式的 JSON 規格，並透過本地 19 個元件目錄進行渲染呈現。",
+      "url": "https://news.hada.io/topic?id=39463&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T08:44:12+09:00",
+      "keywords": [
+        "LLM",
+        "JSON",
+        "HTML",
+        "Local LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "上傳編碼代理記錄以加速開源 LLM 研究",
+      "summary": "commontraces 是一個收集 Claude Code 與 Codex 等編碼代理實際使用記錄並公開的專案。此舉旨在為缺乏實際會話數據的開源社群和開放權重研究所提供學習數據，所有記錄皆以 CC0 授權公開。",
+      "url": "https://news.hada.io/topic?id=39462&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T08:32:14+09:00",
+      "keywords": [
+        "commontraces",
+        "LLM",
+        "Claude Code",
+        "Codex"
       ],
       "related": []
     },
@@ -7947,52 +8119,6 @@
         "IP"
       ],
       "related": []
-    },
-    {
-      "title": "ICEYE 雷達衛星結合 LUMI 超級電腦，加速洪災野火應變",
-      "summary": "芬蘭衛星業者 ICEYE 利用火箭再次發射三顆合成孔徑雷達（SAR）衛星來擴充星系。這項技術結合超級電腦，能有效加速洪災與野火等災害的應變速度。",
-      "url": "https://technews.tw/2026/12/19/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-18/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T00:30:09+00:00",
-      "keywords": [
-        "ICEYE",
-        "LUMI",
-        "SAR",
-        "SpaceX"
-      ],
-      "related": []
-    },
-    {
-      "title": "因應AI資料中心電力需求 韓國能源工大推動無需增設輸電線的100MW級容量擴充技術",
-      "summary": "為因應AI資料中心與半導體產業等大增的用電需求，韓國能源工科大學（KENTECH）團隊獲選主導虛擬輸電線路（VPL）研究計畫。該研究目標是在不額外新建輸電線路的情況下，增加100百瓦（MW）級以上的額外輸電容量。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218584",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T09:10:00+09:00",
-      "keywords": [
-        "AI",
-        "資料中心",
-        "KENTECH"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國第三季度太陽能發電量增加20% 佔再生能源發電比例創歷史新高",
-      "summary": "英國今年第三季度太陽能發電量較去年同期增長20%，推動整體再生能源發電佔比達到56.3%的歷史新高。英國能源安保暨淨零部在能源動態報告中公佈了這項數據，顯示整體發電量與再生能源產出皆有所成長。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218598",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T09:05:00+09:00",
-      "keywords": [
-        "太陽能",
-        "再生能源",
-        "英國"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8069,7 +8195,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "mit_tr_ai": {
@@ -8085,7 +8211,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 16,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
