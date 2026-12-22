@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T11:50:52.169386+08:00",
+  "updated_at": "2026-12-22T12:01:15.488679+08:00",
   "entries": [
+    {
+      "title": "黃仁勳再次向員工道歉，股東要求加強董事會監督",
+      "summary": "NVIDIA執行長黃仁勳因私生活爭議與晶片流向中國的疑雲引發公司混亂，在年終訊息中再次向員工道歉並承諾重塑信任。同時，部分股東要求放寬董事會成員解職條件並公開遊說支出，質疑董事會的監督責任。這顯示公司內部正同時面對領導層信賴危機與投資人的治理壓力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218743",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T12:56:37+09:00",
+      "keywords": [
+        "NVIDIA",
+        "黃仁勳",
+        "股東",
+        "董事會"
+      ],
+      "related": []
+    },
     {
       "title": "臺灣受網路威脅影響居亞太之首，微軟呼籲政府預先劃定AI應變權限",
       "summary": "微軟亞太區資安專家指出，臺灣受網路威脅影響為亞太地區之首，單一雲端應用被入侵恐波及數千個租用戶。微軟呼籲政府機關必須預先決定哪些服務可暫停及停機時間，以便正式授權AI代理在面臨攻擊時能即時採取處置措施。這強調了在資安防護中賦予AI自動化應變權限與政策規範的重要性。",
@@ -8773,21 +8789,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "AI時代所需的「截圖力」：透過具備橫向滾動功能的「FMV Mouse X」重新審視滑鼠角色",
-      "summary": "在AI時代中，使用者面對錯誤畫面時，越來越常直接將畫面提供給AI查看。重量約70g的「FMV Mouse X」滑鼠不僅配備橫向滾動側輪，其按鍵配置更能有效支援與AI協作時的操作需求。這顯示出硬體設備的快速截圖與操作設計對於提升AI工作效率的重要性。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004164/",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-19T13:00:00+09:00",
-      "keywords": [
-        "FMV Mouse X",
-        "AI協作",
-        "截圖力"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8880,7 +8881,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 30,
       "error": null
     },
     "inside_tw": {
@@ -8920,7 +8921,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 5,
+      "count": 4,
       "error": null
     }
   }
