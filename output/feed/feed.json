@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-22T21:00:51.153772+08:00",
+  "updated_at": "2026-12-22T21:31:26.948091+08:00",
   "entries": [
+    {
+      "title": "中國計畫在內蒙古自治區部署規模達 34GW 的資料中心",
+      "summary": "根據 SemiAnalysis 的報告，中國正計畫在內蒙古自治區大規模擴建資料中心。目前運作規模約 4GW，另有 4GW 建設中，預計到 2028 年整體運作量將成長三倍。",
+      "url": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T22:30:00+09:00",
+      "keywords": [
+        "內蒙古",
+        "data center",
+        "SemiAnalysis"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 坦承 AI 搜尋正導致「遠少於以往的人數」造訪網站",
+      "summary": "Google 承認其 AI 搜尋功能正在主動減少引導至來源發布者與網站的流量。這項訊息先前被發布在一篇隨後遭到刪除的 Google Cloud 部落格文章中。",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-22T08:27:18-05:00",
+      "keywords": [
+        "Google",
+        "AI search",
+        "web traffic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 推出 Antigravity 手機版，iOS 與 Android 可管理 AI 代理，Remote Agents 同步開放",
+      "summary": "Google 推出 Antigravity 原生 App，讓使用者能在 Android 與 iOS 裝置上追蹤、指揮 AI 代理並核准變更，同時雲端 Remote Agents 也同步開放。這讓用戶不必一直開著電腦也能在遠端執行 AI 任務。",
+      "url": "https://www.inside.com.tw/article/43230-google-antigravity-mobile-app-android-ios-remote-agents-remote-control-push-approval",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-22T21:01:00+08:00",
+      "keywords": [
+        "Google",
+        "Antigravity",
+        "AI agents",
+        "Remote Agents"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "這是一個基於 TypeScript 開發、在 GitHub 上獲得極高星標的熱門 AI 專案。它主打能在任何作業系統與平台上執行各種實際任務。",
@@ -3573,6 +3619,21 @@
       "related": []
     },
     {
+      "title": "大型語言模型根據使用者明示與推斷的信念量身打造政治資訊",
+      "summary": "隨著 LLM 取代搜尋引擎成為資訊入口，它們越來越能塑造人們接觸到的事實。本研究評估了 LLM 作為潛在回音室的可能，即提供符合使用者觀點的事實與意見的資訊環境。",
+      "url": "https://huggingface.co/papers/2612.29217",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "echo chambers",
+        "search engines"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -3749,6 +3810,21 @@
       "keywords": [
         "UniMixer-V2",
         "recommender systems"
+      ],
+      "related": []
+    },
+    {
+      "title": "Flash4DGS：用於動態場景渲染的快速且緊湊 4D Gaussian Splatting",
+      "summary": "使用明確的 Gaussian 模型捕捉視角和時間相依的外觀成本可能很高，因為每個圖元都接收完整的角度-時間基底。Gaussians 對渲染圖像的貢獻不均，其對方向和時間變化的需求也不同。",
+      "url": "https://huggingface.co/papers/2612.30011",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "4D Gaussian Splatting",
+        "Dynamic Scene",
+        "Rendering"
       ],
       "related": []
     },
@@ -10797,22 +10873,6 @@
         "AI safety"
       ],
       "related": []
-    },
-    {
-      "title": "Hunetion 共同開發基於 AI Foundation 的醫療網路威脅檢測平台",
-      "summary": "資訊安全企業 Hunetion 攜手 CHA University 與 Miso Information Technology，共同開發結合 AI 基礎模型威脅檢測與生成式 AI 技術的醫療網路威脅檢測平台，並已在實際醫院環境中驗證成功。此項成果為科學技術情報通訊부與 IITP 支援的 AIM 研究專案的一部分。",
-      "url": "https://zdnet.co.kr/view/?no=20261219220316",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T22:03:16+09:00",
-      "keywords": [
-        "Hunetion",
-        "生成式 AI",
-        "AI Foundation",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10849,7 +10909,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -10861,7 +10921,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 39,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -10905,11 +10965,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 19,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "jp_itmedia_ai": {
