@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T21:31:26.948091+08:00",
+  "updated_at": "2026-12-22T22:01:58.737012+08:00",
   "entries": [
+    {
+      "title": "印度非營利組織要求競爭監管機構阻止 WhatsApp 上的 Muse，除非允許競爭對手 AI 助理",
+      "summary": "Meta 的 Muse 在推出幾天後，就在印度面臨了反壟斷挑戰。當地非營利組織要求監管機構介入，除非平台允許其他競爭對手的 AI 助理加入。",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-22T13:33:18+00:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "WhatsApp",
+        "Antitrust"
+      ],
+      "related": []
+    },
     {
       "title": "中國計畫在內蒙古自治區部署規模達 34GW 的資料中心",
       "summary": "根據 SemiAnalysis 的報告，中國正計畫在內蒙古自治區大規模擴建資料中心。目前運作規模約 4GW，另有 4GW 建設中，預計到 2028 年整體運作量將成長三倍。",
@@ -3630,6 +3646,21 @@
         "LLM",
         "echo chambers",
         "search engines"
+      ],
+      "related": []
+    },
+    {
+      "title": "思想與世界的交會：具身代理框架的剖析",
+      "summary": "基礎模型大幅擴展了機器人系統的能力，但將模型預測轉化為可靠的實體操作，仍取決於周邊的運行系統架構。這篇研究深入探討了具身代理（Embodied Agent）框架的組成與運作機制。",
+      "url": "https://huggingface.co/papers/2612.33998",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Foundation models",
+        "Embodied Agent",
+        "Robotics"
       ],
       "related": []
     },
@@ -10780,104 +10811,11 @@
         "scientific freedom"
       ],
       "related": []
-    },
-    {
-      "title": "當然，AI 無法製作 GTA VI",
-      "summary": "今年最具影響力的文化作品之一《GTA VI》之所以引人注目，主要是因為它是由人類精心打造的技術成就。這突顯出目前大型遊戲仍高度依賴人類的精心創作，而非完全由 AI 生成。",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-19T09:00:00-05:00",
-      "keywords": [
-        "GTA VI",
-        "AI",
-        "遊戲開發"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI親手製作的App如同SNS貼文般分享的時代",
-      "summary": "中國螞蟻集團推出「靈光圈」，讓使用者能透過AI助理直接用口語打造迷你App，並像社群貼文一樣發布、分享與執行。這改變了過去分享測驗或遊戲分數的習慣，讓任何人都能輕鬆創作並與他人共同修改應用程式。",
-      "url": "https://news.hada.io/topic?id=39307&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T22:53:51+09:00",
-      "keywords": [
-        "螞蟻集團",
-        "靈光圈",
-        "AI助理",
-        "App"
-      ],
-      "related": []
-    },
-    {
-      "title": "Reid Hoffman：AI 將如何擴散至整體經濟",
-      "summary": "Reid Hoffman 認為 AI 將先改變能透過軟體處理的業務，且不同產業的擴散速度差異顯著。目前多數企業的 AI エージェント（Agent）應用仍停留在個人層級，尚未全面普及至團隊。",
-      "url": "https://news.hada.io/topic?id=39306&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T22:52:17+09:00",
-      "keywords": [
-        "Reid Hoffman",
-        "agent",
-        "AI adoption"
-      ],
-      "related": []
-    },
-    {
-      "title": "大型科技公司互相導入模型，AI 影片市場進入「競爭與合作」時代",
-      "summary": "隨著 AI 影片模型成熟，市場競爭焦點已從單一模型效能轉向支援整體創作過程的平台。字節跳動、阿里巴巴與騰訊等企業開始導入競爭對手的模型，並透過基於代理的工作流程整合從企劃到後製的完整環節。獨立平台也逐漸成為新模型的主要分發管道，提升了對模型供應商的談判籌碼。",
-      "url": "https://news.hada.io/topic?id=39305&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T22:47:19+09:00",
-      "keywords": [
-        "AI video",
-        "位元組跳動",
-        "阿里巴巴",
-        "騰訊"
-      ],
-      "related": []
-    },
-    {
-      "title": "Igloo 開發實現自主式 SOC 的 Agentic AI 平台原型",
-      "summary": "Igloo Corporation 透過韓國網際網路安全局（KISA）的專案，完成名為「AiR works」的網路安全 Agentic AI 平台原型開發並推進商業化。該平台旨在實現「自主式安全運營中心（Autonomous SOC）」，應對日益高階的 AI 網路攻擊。",
-      "url": "https://zdnet.co.kr/view/?no=20261219224040",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T22:40:40+09:00",
-      "keywords": [
-        "Igloo Corporation",
-        "Agentic AI",
-        "Autonomous SOC",
-        "AiR works"
-      ],
-      "related": []
-    },
-    {
-      "title": "前員工稱 OpenAI 與 Anthropic 優先考慮獲勝而非安全",
-      "summary": "報導指出前員工認為 OpenAI 和 Anthropic 在發展過程中，將贏得競爭置於安全考量之上。這反映出頂尖 AI 實驗室在追求技術領先時面臨的內部治理與倫理爭議。",
-      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-19T13:39:22+00:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "AI safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "deepmind": {
@@ -10905,11 +10843,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -10917,11 +10855,11 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 19,
       "error": null
     },
     "hf_papers": {
-      "count": 41,
+      "count": 42,
       "error": null
     },
     "nvidia_dev": {
@@ -10965,7 +10903,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
