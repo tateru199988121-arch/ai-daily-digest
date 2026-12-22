@@ -1218,6 +1218,16 @@
           });
         }
 
+        // 單集 RSS 的其他語言連結沿用播放器的切換流程。
+        var requestedLang = new URLSearchParams(window.location.search).get("lang");
+        for (var i = 0; i < langBtns.length; i++) {
+          if (langBtns[i].getAttribute("data-pod-lang") === requestedLang &&
+              !langBtns[i].classList.contains("is-active")) {
+            langBtns[i].click();
+            break;
+          }
+        }
+
         function syncPlayUI() {
           var playing = !audio.paused && !audio.ended;
           card.classList.toggle("is-playing", playing);
