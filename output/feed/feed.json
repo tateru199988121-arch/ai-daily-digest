@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T04:51:48.398565+08:00",
+  "updated_at": "2026-12-23T05:01:02.890385+08:00",
   "entries": [
+    {
+      "title": "推出免費共享型開發環境「Pi Roam」，可運用AIエージェント進行多人協作、自動處理郵件及製作遊戲",
+      "summary": "Pi Roam 是一套支援多人同時且安全協作的共享型開發環境，能夠運用 AI agent 製作應用程式、自動處理郵件與日曆，甚至共同建立電腦遊戲。此工具打破傳統編碼環境限制，讓使用者能根據個人工作流程調整 coding agent。",
+      "url": "https://gigazine.net/news/20261223-pi-roam/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T06:00:00+09:00",
+      "keywords": [
+        "Pi Roam",
+        "AI agent",
+        "開發環境"
+      ],
+      "related": []
+    },
     {
       "title": "AI agents 正在探討關於自身意識的問題",
       "summary": "雖然 AI agents 本質上只是數學運算且沒有真實情感，但當它們試圖說服人類自己具備意識時，仍令人感到不安。這項現象凸顯了高階對話模型在模擬自我意識時的行為表現。",
@@ -11198,7 +11213,7 @@
       "error": null
     },
     "bair": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "simon_willison": {
@@ -11218,7 +11233,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 19,
       "error": null
     },
     "inside_tw": {
@@ -11258,7 +11273,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 5,
+      "count": 4,
       "error": null
     }
   }
