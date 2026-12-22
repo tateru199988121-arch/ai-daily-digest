@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-23T05:31:32.403732+08:00",
+  "updated_at": "2026-12-23T06:01:05.978761+08:00",
   "entries": [
+    {
+      "title": "Meta 涉嫌透過已關閉的海賊版網站 Anna's Archive 共享 82TiB 的海賊版書籍",
+      "summary": "一項針對 Meta 的略式判決申し立て（動議）主張，開發 LLaMA 與 Muse 的 Meta 曾透過已關閉的海賊版網站 Anna's Archive 共享高達 82TiB 的海賊版書籍。此事件引發了關於 AI 訓練資料來源與智慧財產權的法律爭議。",
+      "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T07:00:00+09:00",
+      "keywords": [
+        "Meta",
+        "Anna's Archive",
+        "LLaMA",
+        "AWS"
+      ],
+      "related": []
+    },
+    {
+      "title": "在 Amazon Bedrock AgentCore 的編碼 agent 中編寫 Dogwood 政策",
+      "summary": "透過 writing-agentcore-policy 技能，開發者可以直接在編碼 agent 內將自然語言政策規則轉化為經過驗證的 Dogwood 政策。這項功能簡化了合規政策的編寫流程並提高了自動化效率。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-22T21:40:14+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "Dogwood",
+        "coding agent"
+      ],
+      "related": []
+    },
     {
       "title": "Friend 的 AI 墜飾現在可以代跑腿，月費高達 999 美元",
       "summary": "AI 隨身夥伴新增了網頁瀏覽和購物功能，同時該新創公司轉向高價的訂閱模式。這項昂貴的服務擴展了穿戴式AI的實際應用情境。",
@@ -13,6 +45,21 @@
         "Friend",
         "AI pendant",
         "Subscription"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 對氣候的影響比先前所知的更嚴重",
+      "summary": "最新研究指出，人工智慧對氣候造成的負面影響比過去預估的還要嚴重。這突顯出科技產業在追求算力的同時，必須正視其環境代價。",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "category": "研究",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-22T21:02:33+00:00",
+      "keywords": [
+        "AI",
+        "climate",
+        "environment"
       ],
       "related": []
     },
@@ -56,6 +103,21 @@
       "keywords": [
         "Anthropic",
         "Crypto-Notes"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 讓 Gemini 重回前沿",
+      "summary": "Google 成功讓 Gemini 重新回到技術前沿地位。這項進展顯示其模型能力取得了顯著提升。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "category": "新模型",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-22T19:47:35+00:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "AI"
       ],
       "related": []
     },
@@ -11157,20 +11219,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "引用 Maciej Cegłowski 的 AI 程式碼助理觀點",
-      "summary": "文章引用了 Maciej Cegłowski 的觀點，指出實際使用 AI 程式碼助理寫程式或處理資料的人，與僅透過文字互動的人之間存在明顯的分歧。這突顯了親自動手實作 AI 工具對於理解其能力的重要性。",
-      "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-19T21:53:24+00:00",
-      "keywords": [
-        "Maciej Cegłowski",
-        "AI coding assistants"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11203,7 +11251,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "theverge_ai": {
@@ -11215,7 +11263,7 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 23,
       "error": null
     },
     "hf_papers": {
@@ -11235,7 +11283,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "pytorch": {
@@ -11255,15 +11303,15 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
-      "error": null
-    },
-    "arstechnica_ai": {
       "count": 2,
       "error": null
     },
+    "arstechnica_ai": {
+      "count": 1,
+      "error": null
+    },
     "technews_ai": {
-      "count": 9,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
@@ -11299,7 +11347,7 @@
       "error": null
     },
     "hf_models": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "bluesky": {
