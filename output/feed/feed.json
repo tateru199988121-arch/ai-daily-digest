@@ -1,6 +1,159 @@
 {
-  "updated_at": "2026-12-22T12:30:55.477683+08:00",
+  "updated_at": "2026-12-22T13:00:52.700596+08:00",
   "entries": [
+    {
+      "title": "Anthropic 修改 Claude「憲法」：新增「不對 Anthropic 偏心」、「向人類舉報其他 AI 不正行為」等條款",
+      "summary": "開發 Claude 的 Anthropic 修改了定義 AI 行動指針與價值觀的「Claude's constitution」。新版本除了讓文件更為精簡易懂外，也明確規範了「與其他 AI 代理共同作業」等特定領域的應對方式。",
+      "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T14:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Safety",
+        "憲法"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟提供引導學習的 Copilot Study and Learn 代理人",
+      "summary": "微軟推出專為學習設計的 Copilot Study and Learn 代理人工具。該工具主打引導學生進行自主思考，而非直接提供答案或代寫作業。",
+      "url": "https://www.ithome.com.tw/news/181557",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T12:55:00+08:00",
+      "keywords": [
+        "Microsoft",
+        "Copilot",
+        "AI Agent",
+        "教育"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI Agent 也能互相加好友？Meta 推出 Muse Network，讓使用者的 Muse 助理彼此連線協作",
+      "summary": "Meta 推出 Muse Network 與共享空間，讓使用者的 Muse 助理能夠與親朋好友或同事的 Muse 互相連線。這項功能可協助協調行程與待辦事項，且連線對象與分享內容完全由使用者自主決定。",
+      "url": "https://www.inside.com.tw/article/43232-meta-muse-network-shared-spaces-muse-to-muse-agents-whatsapp-secure-vm",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-22T12:49:00+08:00",
+      "keywords": [
+        "Meta",
+        "Muse Network",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國會萬里一致通過加強半導體出口管制法案，僅剩川普簽署",
+      "summary": "美國國會透過「出口管制現代化法案」，旨在阻止中國取得先進 AI 半導體。法案加強了國會對先進半導體出口的監督權、強制製造商追蹤產品，並強化同盟國的半導體製造設備出口管制。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218741",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T13:48:10+09:00",
+      "keywords": [
+        "半導體出口管制",
+        "AI 晶片",
+        "美國國會"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 推出 GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
+      "summary": "OpenAI 推出新一代資安模型 GPT-6.2 Cyber，讓 AI 在更少人為介入的情況下，能夠自行探索漏洞、開發修補程式並驗證修補成效。",
+      "url": "https://www.ithome.com.tw/news/181555",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T12:47:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "資安",
+        "漏洞修補"
+      ],
+      "related": []
+    },
+    {
+      "title": "挑戰 Google 翻譯！Proton 推出隱私翻譯工具，支援 75 種語言、不拿資料訓練 AI",
+      "summary": "以隱私網路服務聞名的瑞士公司 Proton 推出線上翻譯工具「Proton Translate」，支援包含繁體中文在內的 75 種語言。該服務主打敏感工作內容也能安心處理，且不拿用戶資料來訓練 AI。",
+      "url": "https://www.inside.com.tw/article/43233-proton-translate",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-22T12:45:00+08:00",
+      "keywords": [
+        "Proton Translate",
+        "隱私",
+        "翻譯工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "法國 ANSSI 提出 PQC轉型過渡建議：ECC 至少 384 位元、RSA 至少 3072 位元",
+      "summary": "因應 AI 輔助密碼學分析技術的快速發展，法國國家資訊系統安全局（ANSSI）提出預防性過渡措施。建議橢圓曲線密碼學（ECC）至少採用 384 位元，RSA 至少採用 3072 位元的金鑰，並將修訂主要密碼學指引。",
+      "url": "https://www.ithome.com.tw/news/181554",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T12:44:00+08:00",
+      "keywords": [
+        "PQC",
+        "ANSSI",
+        "密碼學"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國 AI「Kimi K3.2 Flash」登場，兼顧成本效益與 Kimi K3.1 Pro 同等效能且將開源",
+      "summary": "中國企業 Moonshot AI 發表了 AI 模型「Kimi K3.2 Flash」，這是 Kimi 系列中首款重視成本效益的 Flash 模型。官方表示其具備與 Kimi K3.1 Pro 同等的效能，並預計於近期以開源權重（Open-weight）模型形式公開。",
+      "url": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T13:32:00+09:00",
+      "keywords": [
+        "Moonshot AI",
+        "Kimi K3.2 Flash",
+        "開放權重"
+      ],
+      "related": []
+    },
+    {
+      "title": "全球 AI 代理進軍加速，支付生態系統建立亦進入「速度戰」",
+      "summary": "隨著全球 AI 代理服務陸續進軍國內，南韓正加速建立對應的支付生態系統。南韓正由金融結算院主導建構「K-Agent 支付」標準，國際網路 Visa 也正加快與國內企業合作打造相關基礎設施。",
+      "url": "https://zdnet.co.kr/view/?no=20261222123502",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T13:28:33+09:00",
+      "keywords": [
+        "AI Agent",
+        "Visa",
+        "K-Agent 支付"
+      ],
+      "related": []
+    },
+    {
+      "title": "Studio Metacell 擴大生成式 AI 在節目製作中的應用：從企劃案到正式播出影片",
+      "summary": "Studio Metacell 正在擴大生成式 AI 在廣播節目製作現場的應用範圍。從拍攝前的視覺化企劃案，到海外難以進行空拍的廣闊全景畫面，皆已透過 AI 進行製作。",
+      "url": "https://zdnet.co.kr/view/?no=20261222132040",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T13:20:53+09:00",
+      "keywords": [
+        "生成式AI",
+        "Studio Metacell",
+        "K-콘텐츠"
+      ],
+      "related": []
+    },
     {
       "title": "日本政府警告 2027 新年長假資安風險，若無法及時因應漏洞可預防性暫停非必要系統運作",
       "summary": "鑑於 AI 輔助攻擊可能改變威脅態勢，日本官方聯合發布資安防護建議，提醒企業重新檢視長假應變能力。若無法及時修補漏洞，官方甚至建議將暫停非必要系統運作列為經營決策選項。",
@@ -79,6 +232,21 @@
       "related": []
     },
     {
+      "title": "Union Biometrics 將於 1 月推出基於生物識別的出入與登入「Office Guard」",
+      "summary": "Union Biometrics 推出整合實體安全與資訊安全的解決方案「Office Guard」以減少安全死角。該產品基於人臉與指紋等生物識別技術，綜合管理出入紀錄與 PC 使用歷史。",
+      "url": "https://zdnet.co.kr/view/?no=20261222123631",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T12:40:06+09:00",
+      "keywords": [
+        "Office Guard",
+        "生物識別",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "Google推出「Antigravity」行動應用程式，可用智慧型手機控制AI編碼",
       "summary": "Google推出了AI編碼代理「Antigravity」的行動專屬應用程式，支援Android與iOS系統並在南韓等地免費提供。使用者不需要打開PC，就能直接在智慧型手機上指揮雲端編碼任務並追蹤執行進度。這項工具大幅提升了開發者隨時隨地進行AI協作與控制的便利性。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218742",
@@ -141,6 +309,37 @@
       "related": []
     },
     {
+      "title": "高麗大學免費公開漏洞探測 AI「VulFinder」",
+      "summary": "南韓高麗大學資訊保護대학원與 AI 保安研究所發表了基於 Agentic AI 的軟體漏洞自動探測技術「VulFinder」。該工具能根據安全漏洞說明找出軟體漏洞，並實際產生輸入值進行驗證，計畫在聖誕節前於 GitHub 開放原始碼。",
+      "url": "https://zdnet.co.kr/view/?no=20261222121308",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T12:30:24+09:00",
+      "keywords": [
+        "VulFinder",
+        "Agentic AI",
+        "GitHub",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI「陸續」進軍銀行業務",
+      "summary": "하나금융티아이自主開發了金融專用 AI 整合平台「Hana AX Hub」，將優先導入 하나은행，隨後在整個하나금융그룹推廣。該平台提供單一系統環境，可開發與營運機器學習模型、生成式 AI 及 AI 代理。",
+      "url": "https://zdnet.co.kr/view/?no=20261222104457",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T12:29:30+09:00",
+      "keywords": [
+        "Agentic AI",
+        "Hana AX Hub",
+        "金融AI"
+      ],
+      "related": []
+    },
+    {
       "title": "華爾街日報：輝達透過東南亞業者大賺中國算力商機",
       "summary": "根據《華爾街日報》報導，輝達透過向東南亞地區的客戶銷售晶片，間接為中國市場提供遠端算力商機。這項獲利豐厚的商業模式在當前的出口管制背景下引發關注。",
       "url": "https://technews.tw/2026/12/22/wsj-nvidia-southeast-asia-china-computing-power/",
@@ -152,6 +351,21 @@
         "Nvidia",
         "東南亞",
         "算力"
+      ],
+      "related": []
+    },
+    {
+      "title": "Naru Security入選「全球TIPS」，開發AI駭客防禦自律系統",
+      "summary": "網絡威脅管理專門企業 Naru Security 入選南韓中小企業部舉辦的「2026 全球 TIPS」一般型專案。該公司將加速開發應對 AI 駭客攻擊的自律防禦體系「Agentic-AI SOC」技術，並加快進軍海外市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261222121915",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T12:19:15+09:00",
+      "keywords": [
+        "Agentic-AI",
+        "Global TIPS",
+        "Naru Security"
       ],
       "related": []
     },
@@ -1197,6 +1411,36 @@
       "related": []
     },
     {
+      "title": "從失敗到演化：自我演化代理 harness 的行為準則",
+      "summary": "大型語言模型代理日益依賴外部代理 harness 來管理上下文、工具與執行策略。自動化 harness 演化為自我演化代理的遞歸自我改進提供了實用的途徑。",
+      "url": "https://huggingface.co/papers/2612.33053",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "self-improvement"
+      ],
+      "related": []
+    },
+    {
+      "title": "Pixel Perceiver：將潛在影片擴散 Transformers 轉化為像素空間生成器",
+      "summary": "影片擴散模型通常在獨立訓練的自動編碼器所產生的潛在空間中進行生成，導致其輸出無法比自動編碼器重建的畫面更清晰。雖然生成原始像素可以消除此上限，但像素空間模型的語義學習速度較慢。",
+      "url": "https://huggingface.co/papers/2612.32684",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "video diffusion",
+        "transformers",
+        "Pixel-Space"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -1238,6 +1482,21 @@
         "coding agents",
         "SpaghettiCodeBench",
         "maintainability"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sys0.5：將動作生成與具體物理執行解耦以實現靈巧操作",
+      "summary": "遠端機器人 API 可以將通用基礎模型帶給板載計算能力較弱的機器人，但其回應時間較長且變異性大。這種時間不匹配在富含接觸的靈巧操作中尤其重要。",
+      "url": "https://huggingface.co/papers/2612.19876",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "robotics",
+        "foundation models",
+        "API"
       ],
       "related": []
     },
@@ -8919,7 +9178,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -8927,12 +9186,12 @@
       "error": null
     },
     "hf_papers": {
-      "count": 5,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
       "count": 0,
-      "error": null
+      "error": "ConnectTimeout: _ssl.c:994: The handshake operation timed out"
     },
     "ms_research": {
       "count": 0,
@@ -8971,11 +9230,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -9003,8 +9262,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-21&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
