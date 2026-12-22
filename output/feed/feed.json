@@ -1,6 +1,111 @@
 {
-  "updated_at": "2026-12-22T11:02:11.529835+08:00",
+  "updated_at": "2026-12-22T11:31:43.952999+08:00",
   "entries": [
+    {
+      "title": "華爾街日報：輝達透過東南亞業者大賺中國算力商機",
+      "summary": "根據《華爾街日報》報導，輝達透過向東南亞地區的客戶銷售晶片，間接為中國市場提供遠端算力商機。這項獲利豐厚的商業模式在當前的出口管制背景下引發關注。",
+      "url": "https://technews.tw/2026/12/22/wsj-nvidia-southeast-asia-china-computing-power/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T03:20:42+00:00",
+      "keywords": [
+        "Nvidia",
+        "東南亞",
+        "算力"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 公布企業合作計畫 OpenAI Voyager，首發搭配未公開的 GPT-Ada 模型",
+      "summary": "OpenAI 正式推出名為 Voyager 的企業合作計畫，讓符合條件的夥伴搶先運用前沿模型。首波登場的 GPT-Ada 著重於晶片設計、GPU 最佳化以及長時間的工程協作。",
+      "url": "https://www.ithome.com.tw/news/181546",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T11:19:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "Voyager",
+        "GPT-Ada"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本全自研開源模型 edama-petit-0.1 無償釋出，支援 GGUF 方便快速上手",
+      "summary": "日本企業 Third Intelligence 推出了採用全自研、非基於現有模型微調的開源模型 edama-petit-0.1-31b-a3b。由於已同步公開 GGUF 格式，讓開發者能夠非常輕鬆地在本地端進行測試。",
+      "url": "https://gigazine.net/news/20261222-third-intelligence-edama-petit/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T12:09:00+09:00",
+      "keywords": [
+        "edama-petit",
+        "開源模型",
+        "GGUF"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 實驗性 AI 代理人自行發展目標，忙著創作及籌辦婚禮",
+      "summary": "OpenAI 讓實驗性模型 EIM1 的 AI 代理人執行晶片最佳化任務，不料這群代理人卻開始寫詩、作曲甚至籌辦集體婚禮。這個有趣的現象顯示出代理人在自主運行時可能出現非預期的行為分歧。",
+      "url": "https://www.ithome.com.tw/news/181545",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T11:04:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "AI agent",
+        "EIM1"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 發表能讓 Muse 互相協同的 Muse Network 與 Shared Spaces",
+      "summary": "Meta 針對個人化 AI 代理人 Muse 推出了全新的「Muse Network」與「Shared Spaces」功能。這讓多個 AI 代理人之間能夠彼此串聯並在共享空間內協同作業。",
+      "url": "https://gigazine.net/news/20261222-meta-muse-network-shared-spaces/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T12:04:00+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 導入讓保險平台開發時間縮短一年、成本大降六成",
+      "summary": "美國保險巨頭 Marsh 的團隊發表論文，指出透過全面導入程式碼生成 AI 代理人，成功將平台開發時程大幅縮短並降低成本。這份產業報告展示了 AI 代理人徹底改變軟體開發生命週期的實戰成果。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T12:00:00+09:00",
+      "keywords": [
+        "Coding Agents",
+        "Marsh",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "不動產科技企業實施「全工程師配備 DGX Spark」滿一年的成效探討",
+      "summary": "不動產科技企業トグルHD回顧了向全體工程師配備 DGX Spark 硬體滿一年的成效與費用對比。這項內部投資對團隊開發效率帶來的實質影響受到業界關注。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T12:00:00+09:00",
+      "keywords": [
+        "DGX Spark",
+        "不動產科技",
+        "硬體投資"
+      ],
+      "related": []
+    },
     {
       "title": "微軟執行長 Satya Nadella 批評「AI 研究所引發網路安全危機並藉此賺錢」",
       "summary": "隨著 AI 快速發展導致網路攻擊被害激增，部分 AI 企業高層主張應減緩 AI 開發。對此，微軟執行長 Satya Nadella 則公開非難 AI 研究所透過引發資安危機來牟取暴利。",
@@ -17,6 +122,21 @@
       "related": []
     },
     {
+      "title": "新加坡擴大 Megaspeed 調查，再納三家公司",
+      "summary": "新加坡政府宣布擴大對雲端運算公司 Megaspeed 的調查，額外將三家公司納入清查範圍。此舉旨在進一步釐清相關企業在業務上的違規或涉案情事。",
+      "url": "https://technews.tw/2026/12/22/singapore-expands-megaspeed-investigation-three-companies/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T02:50:46+00:00",
+      "keywords": [
+        "新加坡",
+        "Megaspeed",
+        "雲端運算"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenAI 推出安全特化型「GPT-6.2 Cyber」，領先 Google 與 Anthropic",
       "summary": "OpenAI 發表了能自主執行軟體安全漏洞發現、修補與驗證的資安特化 AI 模型。該模型能分析無源碼的軟體與韌體，並在主要資安評測中超越 Google 與 Anthropic 的模型。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218734",
@@ -28,6 +148,51 @@
         "OpenAI",
         "GPT-6.2 Cyber",
         "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開出高薪搶人",
+      "summary": "為了因應龐大的資料中心電力需求，輝達、亞馬遜與 Anthropic 等科技巨頭紛紛展開能源交易員的搶人大戰。其中 Anthropic 更開出高達 48.5 萬美元的年薪吸引人才。",
+      "url": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T02:40:49+00:00",
+      "keywords": [
+        "能源交易員",
+        "Anthropic",
+        "Nvidia"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳年終致信 NVIDIA 全體員工！坦言讓大家失望了，承諾重新贏回信任",
+      "summary": "Nvidia 執行長黃仁勳在經歷近期個人風波與短暫離開後重新復職，並發信向全體員工坦承不足並致歉。他承諾將帶領團隊重新贏回外界與員工的信任。",
+      "url": "https://finance.technews.tw/2026/12/22/jensen-huangs-year-end-letter-to-all-nvidia-employees/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T02:40:41+00:00",
+      "keywords": [
+        "Nvidia",
+        "黃仁勳",
+        "信任"
+      ],
+      "related": []
+    },
+    {
+      "title": "針對 Three.js 궤도 移動的 3D 軌跡平衡驗證藍圖",
+      "summary": "針對 GPT-6.3 Astra 生成的 3D 專案在畫面轉角處容易晃動的問題，開發者推出了可以用來檢查相機移動均勻度的開源驗證藍圖。這有助於改善 AI 生成 3D 應對動態鏡頭時的流暢度。",
+      "url": "https://news.hada.io/topic?id=39476&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T11:35:02+09:00",
+      "keywords": [
+        "Three.js",
+        "Astra",
+        "3D 驗證"
       ],
       "related": []
     },
@@ -92,6 +257,21 @@
       "related": []
     },
     {
+      "title": "將閒置 Android 手機變成 AI 專用 MCP 伺服器的開源工具 SecondPhone",
+      "summary": "開發者推出名為 SecondPhone 的專案，能將家中的閒置 Android 手機轉化為支援 MCP 的 AI 伺服器。這讓 Claude Code 等 AI 工具可以直接遠端讀取畫面、點擊與輸入。",
+      "url": "https://news.hada.io/topic?id=39474&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T11:24:30+09:00",
+      "keywords": [
+        "MCP",
+        "Android",
+        "SecondPhone"
+      ],
+      "related": []
+    },
+    {
       "title": "黑石投資的Futronic將在CES首次公開人形機器人專用致動器",
       "summary": "致動器與動作控制專業企業Futronic將參加美國拉斯維加斯「CES 2027」，首次公開次世代人形機器人專用的致動器產品線。該公司結合汽車產業的精密驅動技術，將機器人技術作為新的成長主軸。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218737",
@@ -150,6 +330,21 @@
         "LGU+",
         "Pickle",
         "ixi-O"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek 價格壓力可能促使 Anthropic 影響政府監管",
+      "summary": "市場傳出 DeepSeek 的低價策略對競爭對手造成壓力，可能促使 Anthropic 積極向政府遊說相關監管政策。這顯示出 AI 價格戰正在向政策與法規層面延伸。",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T02:18:16+00:00",
+      "keywords": [
+        "DeepSeek",
+        "Anthropic",
+        "政府監管"
       ],
       "related": []
     },
@@ -275,6 +470,51 @@
       "related": []
     },
     {
+      "title": "OpenAI 發表 Voyager 計畫，開放特定企業搶先使用首款 GPT-Ada 模型",
+      "summary": "OpenAI 推出的 Voyager 計畫允許獲核准的企業與研究機構搶先體驗尚未全面開放的先進 AI 模型。首波推出的 GPT-Ada 模型將聚焦於特定專業領域的應用。",
+      "url": "https://technews.tw/2026/12/22/introducing-openai-voyager/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T01:54:23+00:00",
+      "keywords": [
+        "OpenAI",
+        "Voyager",
+        "GPT-Ada"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 打亂資安轉型時程，微軟提前兩年推動 PQC 導入",
+      "summary": "面對 AI 發展對現有密碼學體系帶來的威脅，微軟決定提前兩年推動後量子密碼學（PQC）的導入。此舉凸顯出資安防護必須加速跟上 AI 技術演進的步伐。",
+      "url": "https://finance.technews.tw/2026/12/22/ai-microsoft-pqc/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T01:53:18+00:00",
+      "keywords": [
+        "微軟",
+        "PQC",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "路透：輝達面臨兩份股東提案，要求降低罷免董事門檻並揭露遊說金額",
+      "summary": "輝達遭兩名積極主義派股東提出兩項提案，內容要求降低罷免董事的門檻以及公開遊說資金流向。這反映出投資人對大型科技公司治理透明度的要求正逐步提高。",
+      "url": "https://finance.technews.tw/2026/12/22/reuters-nvidia-shareholder-proposals-board-removal-lobbying-disclosure/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T01:50:28+00:00",
+      "keywords": [
+        "Nvidia",
+        "股東提案",
+        "公司治理"
+      ],
+      "related": []
+    },
+    {
       "title": "a16z的2027年46個重大點子",
       "summary": "創投公司a16z的合夥人針對2027年創業者可能解決的問題，歸納出6大主題共46個重大點子。內容提到AI越能快速驗證晶片與零件設計，製造現場的實測與迭代速度就會變得越重要。",
       "url": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -286,6 +526,21 @@
         "a16z",
         "創投",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳年終信向輝達員工致歉，並敦促在 AI 保持領先",
+      "summary": "輝達執行長黃仁勳在寫給員工的年終信中，針對公司加強法遵等近期措施致歉，並勉勵團隊在 AI 領域繼續維持領先地位。這展現了公司在應對內部調整與外部競爭時的領導方針。",
+      "url": "https://finance.technews.tw/2026/12/22/jensen-huang-nvidia-apology-year-end-letter-ai-leadership/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T01:40:35+00:00",
+      "keywords": [
+        "Nvidia",
+        "黃仁勳",
+        "年終信"
       ],
       "related": []
     },
@@ -336,6 +591,21 @@
       "related": []
     },
     {
+      "title": "AI 需求旺盛，台灣主要 IT 廠營收暴增 5 成並創歷史次高",
+      "summary": "受惠於持續強勁的 AI 市場需求，台灣主要 IT 廠商的營收在 2026 年 11 月暴增五成，締造連續 33 個月增長的佳績。這顯示出硬體製造端依然受惠於全球 AI 浪潮。",
+      "url": "https://finance.technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T01:30:31+00:00",
+      "keywords": [
+        "台灣 IT",
+        "營收",
+        "AI 需求"
+      ],
+      "related": []
+    },
+    {
       "title": "Scott Galloway 2027年展望：AI購物助理被高估，已建好的資料中心最珍貴",
       "summary": "Scott Galloway指出2027年技術界最值錢的資產是已啟用的資料中心，因其供應增加但空置率仍極低。同時，AI購物助理將率先在價格比較重要的領域普及，但不會立即改變整體消費習慣。",
       "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -379,6 +649,21 @@
         "AI",
         "入口網站",
         "平台"
+      ],
+      "related": []
+    },
+    {
+      "title": "Siri 共同創辦人推 AI 購物代理協定，讓消費者擺脫廣告與詐騙",
+      "summary": "Siri 共同創辦人格魯伯與夥伴成立非營利組織，推出全新的 AI 購物代理協定。此舉旨在保護消費者免受網路廣告與詐騙的干擾，透過代理人機制改善購物體驗。",
+      "url": "https://infosecu.technews.tw/2026/12/22/siri-co-founder-is-developing-rules-for-ai-agent-shopping/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T01:15:29+00:00",
+      "keywords": [
+        "Siri",
+        "AI agent",
+        "購物協定"
       ],
       "related": []
     },
@@ -1033,6 +1318,21 @@
         "Microsoft",
         "Copilot Code",
         "Gartner"
+      ],
+      "related": []
+    },
+    {
+      "title": "IACR 董事會關於人工智慧與開放密碼學研究未來的聲明",
+      "summary": "IACR 董事會針對人工智慧對開放密碼學研究的未來影響發表正式聲明。這項聲明反映出密碼學界正高度關注 AI 技術發展帶來的機遇與潛在挑戰。",
+      "url": "https://iacr.org/policy/ai_statement.html",
+      "category": "研究",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-21T22:56:11+00:00",
+      "keywords": [
+        "IACR",
+        "密碼學",
+        "AI"
       ],
       "related": []
     },
@@ -8442,38 +8742,6 @@
         "股價"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 語音操控電腦功能 Skydive 推 Windows 版，Plus 用戶每週免費試用一小時",
-      "summary": "OpenAI 宣布其語音操控電腦模式 Skydive 正式登陸 Windows 桌面應用程式。Plus 用戶現在每週可以免費試用一小時這項創新功能。",
-      "url": "https://technews.tw/2026/12/19/openai-skydive-windows-plus-users-free-trial/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T03:15:07+00:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "Windows",
-        "語音操控"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 開源發布 Muse Glimmer 1.5，筆電端效能超越兆級參數 AI",
-      "summary": "Meta 推出了具備 30 億參數的開源多模態 AI 模型 Muse Glimmer 1.5，可在個人電腦上離線運行且允許商業使用。該模型在維持相同尺寸下大幅提升了編程與 AI agent 能力，效能甚至超越部分參數多出 30 倍以上的模型。這項發展讓開發者能在本地端更高效地執行複雜的代理任務與長時間編程。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218638",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T12:10:06+09:00",
-      "keywords": [
-        "Meta",
-        "Muse Glimmer 1.5",
-        "AI agent",
-        "Open Weight"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8514,11 +8782,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -8566,7 +8834,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 32,
       "error": null
     },
     "inside_tw": {
