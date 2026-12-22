@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T01:31:18.678041+08:00",
+  "updated_at": "2026-12-23T02:01:34.264960+08:00",
   "entries": [
+    {
+      "title": "Claude Opus 5.6 預設要求資料保留",
+      "summary": "根據最新報導，Claude Opus 5.6 在預設情況下會要求保留使用者資料。這項設定對於重視隱私與資料安全的企業和個人使用者而言至關重要，可能會影響其採用意願。",
+      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T17:21:32+00:00",
+      "keywords": [
+        "Claude Opus",
+        "data retention",
+        "AI 隱私"
+      ],
+      "related": []
+    },
     {
       "title": "美國國會讓川普更難維持與中國的貿易休戰",
       "summary": "美國國會通過了被稱為史上最強力的出口管制法案，而中國則稱此舉為「脅迫」。這項政治動態對美中貿易關係帶來了新的變數。",
@@ -10885,54 +10900,6 @@
         "安全機制"
       ],
       "related": []
-    },
-    {
-      "title": "Manifold 開源 Chicane 以協助抵禦 AI 驅動的攻擊",
-      "summary": "Manifold 推出了開源工具 Chicane，旨在協助防禦由 AI 驅動的各種攻擊。這項技術對於提升系統安全性與應對現代資安威脅至關重要。",
-      "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-19T17:41:33+00:00",
-      "keywords": [
-        "Manifold",
-        "Chicane",
-        "AI security",
-        "open-source"
-      ],
-      "related": []
-    },
-    {
-      "title": "前員工指稱：OpenAI與Anthropic將贏得競爭置於安全之上",
-      "summary": "在美國四州法務長對AI企業的訴訟中，前員工透過宣誓書揭露管理階層放寬安全承諾的過程。證詞指出Anthropic在模型上市前刪除了防範高階攻擊者的標準，OpenAI前安全研究員也指出安全團隊受到排擠。",
-      "url": "https://news.hada.io/topic?id=39314&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T02:37:56+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "AI安全",
-        "法律訴訟"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mitnc：除了Anthropic之外所有人的MIT風格授權條款",
-      "summary": "MITNC-1.0允許以類似MIT的條件複製、修改與銷售軟體和研究資料，但明確排除授予Anthropic任何權利。這是為了反制Anthropic限制一般使用者的大型語言模型預訓練研究、卻對自身內部模型網開一面的作法。",
-      "url": "https://news.hada.io/topic?id=39313&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T02:34:56+09:00",
-      "keywords": [
-        "MITNC-1.0",
-        "Anthropic",
-        "開源授權",
-        "LLM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10965,7 +10932,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "theverge_ai": {
@@ -10977,7 +10944,7 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 19,
       "error": null
     },
     "hf_papers": {
