@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-22T20:01:35.897262+08:00",
+  "updated_at": "2026-12-22T20:32:12.428931+08:00",
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
+      "summary": "這是一個基於 TypeScript 開發、在 GitHub 上獲得極高星標的熱門 AI 專案。它主打能在任何作業系統與平台上執行各種實際任務。",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-22T12:32:02+00:00",
+      "keywords": [
+        "GitHub",
+        "TypeScript",
+        "openclaw"
+      ],
+      "related": []
+    },
     {
       "title": "發現即時獲取所有用戶 Gemini 聊天標題的方法",
       "summary": "資安研究員回報了一項漏洞，可藉此取得未知用戶的 Gemini 聊天標題。此問題已回報給 Google 並完成修復。",
@@ -13,6 +28,21 @@
         "Gemini",
         "security",
         "leak"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hacker News 討論：能否建立一個過濾掉 AI 相關內容的首頁？",
+      "summary": "有用戶在 Hacker News 發起討論，希望能過濾掉所有 AI 相關的討論串。這反映出部分社群成員希望重溫以往多元主題的網路討論氛圍。",
+      "url": "https://news.hada.io/topic?id=39504&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T20:35:08+09:00",
+      "keywords": [
+        "Hacker News",
+        "Ask HN",
+        "AI"
       ],
       "related": []
     },
@@ -3479,6 +3509,21 @@
       "keywords": [
         "Embodied AI",
         "autonomous experimentation"
+      ],
+      "related": []
+    },
+    {
+      "title": "SciDet-Bench：學術寫作中 AI 生成文本檢測的基準測試",
+      "summary": "研究人員在學術寫作中廣泛使用大型語言模型來起草與修改文章，這模糊了人類與 AI 寫作的界線。此研究推出了 SciDet-Bench，旨在改善學術寫作中 AI 生成文本的檢測難題。",
+      "url": "https://huggingface.co/papers/2612.35160",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "SciDet-Bench",
+        "AI detection",
+        "academic writing"
       ],
       "related": []
     },
@@ -10848,7 +10893,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 36,
+      "count": 37,
       "error": null
     },
     "nvidia_dev": {
@@ -10892,7 +10937,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
