@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-22T14:31:55.294093+08:00",
+  "updated_at": "2026-12-22T15:01:07.585988+08:00",
   "entries": [
+    {
+      "title": "強化 AI 晶片對中輸出管制的法案獲美國國會兩院通過",
+      "summary": "美國參眾兩院皆全票通過了旨在強化人工智慧晶片對中國出口管制的「2026 年出口管制現代化法案」。該法案隨後將提交給美國總統簽署正式生效。這將進一步收緊先進半導體技術流向中國的管道。",
+      "url": "https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T15:54:00+09:00",
+      "keywords": [
+        "export controls",
+        "AI chips",
+        "US China"
+      ],
+      "related": []
+    },
+    {
+      "title": "ARTEX 駭客將網路入侵流程化，並量化管理憑證竊取成效",
+      "summary": "資安業者 Rapid7 分析駭客組織 ARTEX 的工作紀錄後發現，攻擊者不僅將網路入侵流程標準化，還以每小時取得的憑證數量等指標來衡量攻擊成效。資安公司認為，防禦方也應建立相對應的量化指標，特別是衡量從偵測異常到撤銷憑證所需的時間。這有助於加速阻斷遭竊憑證的濫用風險。",
+      "url": "https://www.ithome.com.tw/news/181562",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T14:50:00+08:00",
+      "keywords": [
+        "ARTEX",
+        "Rapid7",
+        "credential theft"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用 AI 判定牛隻受精卵等級：全南大學農家實事實證使受孕率提升 11.8%",
+      "summary": "全南大學研究團隊開發出能透過 AI 自動判定牛隻受精卵發育階段與品質等級的技術，並在全國農場進行實際應用。實證結果顯示，韓牛受精卵移植的受孕率獲得了約 11.8% 的顯著改善。這項技術有助於提升畜牧業的生產效率與優良品種繁殖率。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218729",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T15:42:05+09:00",
+      "keywords": [
+        "AI",
+        "agriculture",
+        "embryo grading"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 自動規劃資安威脅應對流程：KISA 實現 130 億韓元規模商業化成果",
+      "summary": "南韓網路安全振興院（KISA）開發了一項能透過學習資安人員應對紀錄，自動生成並執行威脅應對流程的 AI 技術。該技術已移轉給多家資安企業，並在全球市場創造約 130 億韓元的商業化成果。這項研究成果也入選了南韓國家研究開發的優秀成果。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218730",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T15:40:27+09:00",
+      "keywords": [
+        "KISA",
+        "cybersecurity",
+        "automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "預計 2027 年企業教育預算與今年持平，但將擴大 AI 教育投資",
+      "summary": "根據南韓企業教育專門機構休內特的調查顯示，多數企業在 2027 年將維持原有的教育預算水準，但有超過半數傾向增加 AI 相關教育的投資。這顯示出企業在面臨技術轉型時，正加速推動員工的 AI 職能培訓。整體企業對於 AI 人才培育的重視程度正持續升高。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218759",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T15:37:49+09:00",
+      "keywords": [
+        "AI education",
+        "L&D",
+        "enterprise"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 推出「Muse Network」，可連接個人 AI 助理並推動 AI 之間的電子商務",
       "summary": "Meta 推出個人 AI 助理「Muse」的協作功能「Muse Network」，能讓不同使用者的 AI 助理直接對話以協調行程與共同任務。該功能初期將從親友間的 AI 連結開始，未來更計畫支援個人與企業 AI 助理之間的商業交易。",
@@ -14,6 +89,51 @@
         "Muse",
         "Muse Network",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "在廣播中看到 AI 生成內容的觀眾中，每 10 人就有 6 人「誤認為實際拍攝」",
+      "summary": "一項針對南韓民眾的 AI 認知調查顯示，高達 83.6% 的受訪者曾在廣播節目中接觸過 AI 生成內容，其中有 60.5% 曾將其誤認為實際拍攝的畫面。同時，有高達 95.6% 的受訪者認為有必要對 AI 生成物進行明確標示。這凸顯了加強 AI 內容規範與識別標示的迫切性。",
+      "url": "https://zdnet.co.kr/view/?no=20261222152130",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T15:21:30+09:00",
+      "keywords": [
+        "AI generated",
+        "ethics",
+        "survey"
+      ],
+      "related": []
+    },
+    {
+      "title": "羽球版「Alphaogo 震撼」：AI 機器人以 21-4 輕鬆擊敗世界冠軍",
+      "summary": "中國機器人企業開發的 AI 羽球機器人「玉龍一號」與男子單式世界冠軍西偉奇進行了公開對決，並在第一局以 21 比 4 的懸殊比分獲勝。這展現了具備 AI 控制與四輪移動能力的機器人在動態實體運動上的突破。該場比賽在網路上引發了高度關注。",
+      "url": "https://zdnet.co.kr/view/?no=20261222133549",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T15:09:08+09:00",
+      "keywords": [
+        "AI robot",
+        "Yulong One",
+        "badminton"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 在沒有「Defense Access」的情況下無法完成我個人網站的 XSS 審計",
+      "summary": "開發者指出 AI 助手 Claude 在未獲得特定「Defense Access」授權前，拒絕完成其個人網站的跨站腳本攻擊審計。這反映出 AI 工具在資安檢測與防護機制上的限制與安全考量。使用者在進行網站安全測試時可能會遭遇額外的權限阻礙。",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "category": "開發工具",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-22T06:05:14+00:00",
+      "keywords": [
+        "Claude",
+        "XSS",
+        "security audit"
       ],
       "related": []
     },
@@ -119,6 +239,67 @@
       "keywords": [
         "BlueSky",
         "AI demos"
+      ],
+      "related": []
+    },
+    {
+      "title": "SKB 分割許可完成，專門經營 AIDC 的「SK Horizon」即將誕生",
+      "summary": "隨著南韓放送미디어통신위원회與科學技術情報通信部相繼批准，SK Broadband 的資料中心與海底電纜業務分拆已完成政府審批程序。專注於 AI 基礎設施的全新法人「SK Horizon」預計將於明年 2 月正式出海。這將有助於推動當地的 AI 基礎設施發展。",
+      "url": "https://zdnet.co.kr/view/?no=20261222145102",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T14:52:12+09:00",
+      "keywords": [
+        "SK Broadband",
+        "SK Horizon",
+        "AIDC"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS 與 NVIDIA 攜手培育實體 AI 新創，支援機器人商業化",
+      "summary": "亞馬遜網路服務與 NVIDIA 共同合作推動全球機器人與實體 AI 新創的培育計畫。雙方將提供從 AI 模型訓練、模擬到實際產業現場部署的技術開發支援，藉此加速機器人的商業化進程。相關的「實體 AI 펠로우십」3 期計畫已開始接受申請。",
+      "url": "https://zdnet.co.kr/view/?no=20261222144923",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T14:49:41+09:00",
+      "keywords": [
+        "AWS",
+        "Nvidia",
+        "Physical AI",
+        "robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳發布年末員工訊息：對個人過失深感後悔",
+      "summary": "NVIDIA 執行長黃仁勳在發給員工的年末訊息中，針對近期引發的個人爭議公開致歉。他坦言過去幾週帶給員工艱難時刻，並對自己的錯誤及員工所受痛苦深感後悔，強調未來將致力於維持 AI 技術競爭力與強化內部控管。",
+      "url": "https://zdnet.co.kr/view/?no=20261222092842",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T14:39:32+09:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓科學技術情報通信部有條件批准 SK Broadband 拆分 AIDC 法人",
+      "summary": "南韓政府有條件批准了 SK Broadband 的資料中心與海底電纜業務分拆計畫。為了確保成長業務分離後現有通訊業務投資不受影響，官方賦予其在 5 年內投資超過 4 兆 1700 韓元的義務。此舉旨在成立專門的 AI 基礎設施企業 SK Horizon。",
+      "url": "https://zdnet.co.kr/view/?no=20261222142151",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T14:21:51+09:00",
+      "keywords": [
+        "SK Broadband",
+        "SK Horizon",
+        "AIDC"
       ],
       "related": []
     },
@@ -1683,6 +1864,36 @@
       "related": []
     },
     {
+      "title": "CoSiT：用於現實至模擬至現實機器人操作的建構、模擬與轉移框架",
+      "summary": "現實世界的試錯成本高昂，限制了機器人累積經驗的機會。研究團隊提出了 CoSiT 框架，讓智能體政策透過多樣化的模擬試驗進行演進，並利用試驗記錄來操作真實機器人。這有助於降低真實環境訓練的成本並提升機器人操作能力。",
+      "url": "https://huggingface.co/papers/2612.34071",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "CoSiT",
+        "robot manipulation",
+        "simulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ichnia：從通用到醫療深度研究的代理",
+      "summary": "深度研究代理透過反覆搜尋來回答事實性問題，或將多個來源的證據綜合整理成報告。在醫療領域中，這些代理必須評估證據的強度與適用性，並判斷新發現何時需要修訂科學理解。這項研究推進了醫療專業領域的 AI 深度研究能力。",
+      "url": "https://huggingface.co/papers/2612.34550",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "deep research",
+        "medical AI",
+        "agents"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -1754,6 +1965,21 @@
         "world model",
         "StateFlow",
         "video generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Embodied Studio：以代理驅動的任務生成來評測機器人使用代理",
+      "summary": "前沿的多模態大型語言模型越來越常被用作機器人使用代理，但其快速進展使固定的評估套件迅速飽和。為保持評估領先，該研究推出了以代理驅動任務生成的基準測試。這有助於持續提供新任務以評測最新的機器人政策。",
+      "url": "https://huggingface.co/papers/2612.33569",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Embodied Studio",
+        "MLLMs",
+        "benchmarking"
       ],
       "related": []
     },
@@ -9254,22 +9480,6 @@
         "風險管理"
       ],
       "related": []
-    },
-    {
-      "title": "HackerOne：結合AI與全球最大安全社群是最大優勢",
-      "summary": "HackerOne高管表示，結合AI與全球最大安全研究員社群是其核心差異化優勢。其目標是實現可衡量的安全風險降低，並強調南韓對其而言是非常重要的市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261219153725",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T15:37:25+09:00",
-      "keywords": [
-        "HackerOne",
-        "AI",
-        "CTEM",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9310,15 +9520,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
-      "count": 11,
+      "count": 14,
       "error": null
     },
     "nvidia_dev": {
@@ -9362,7 +9572,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
