@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-22T23:31:16.873558+08:00",
+  "updated_at": "2026-12-23T00:01:57.844300+08:00",
   "entries": [
+    {
+      "title": "讓你的 Muse 與我的 Muse 對話，我們來敲定行事曆",
+      "summary": "Meta 對社交網路未來的願景，是讓你的 AI agent 與朋友及家人的 AI agent 互相連結並處理社交事務。這項發展預示著 AI 將在日常社交與協調中扮演更主動的角色。",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-22T15:45:15+00:00",
+      "keywords": [
+        "Meta",
+        "AI agent",
+        "social networking"
+      ],
+      "related": []
+    },
     {
       "title": "我們正處於下一場密碼學戰爭的中心嗎？",
       "summary": "主要 AI 實驗室近期對密碼分析（cryptanalysis）施加的限制，已引起美國密碼學界的強烈不滿。許多人認為這是關於誰來掌控加密技術之長期抗爭的最新發展。",
@@ -135,6 +150,21 @@
         "GitHub",
         "TypeScript",
         "openclaw"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral Discovery：將前沿 AI 交給科學家",
+      "summary": "Mistral 成立了全新的科學研究團隊 Mistral Discovery，致力於為物理、化學和數學領域的科學家打造開源模型、資料集與工具。這項舉措旨在推動科學研究與前沿人工智慧的結合。",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:mistral",
+      "published_at": "2026-12-22T12:00:42+00:00",
+      "keywords": [
+        "Mistral Discovery",
+        "Open models",
+        "science"
       ],
       "related": []
     },
@@ -10857,21 +10887,6 @@
         "LLM"
       ],
       "related": []
-    },
-    {
-      "title": "Ask HN：在 AI 時代，授權條款還有什麼意義嗎？",
-      "summary": "作者在 Hacker News 上提問，質疑在人人皆使用 AI 的時代是否仍需遵守授權條款。他指出多數 AI 研究機構在收集資料、藝術品與程式碼時，往往忽略了人類創作的授權規範。這引發了關於社會大眾是否應繼續尊重智慧財產權授權的討論。",
-      "url": "https://news.hada.io/topic?id=39309&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T00:43:30+09:00",
-      "keywords": [
-        "AI",
-        "license",
-        "Hacker News"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10884,12 +10899,12 @@
       "error": null
     },
     "google_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "microsoft_ai": {
       "count": 0,
-      "error": "TooManyRedirects: Exceeded maximum allowed redirects."
+      "error": null
     },
     "nvidia": {
       "count": 0,
@@ -10900,11 +10915,11 @@
       "error": null
     },
     "mistral": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "techcrunch_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "theverge_ai": {
@@ -10916,7 +10931,7 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
@@ -10964,7 +10979,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
