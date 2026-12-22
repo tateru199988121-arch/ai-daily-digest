@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T15:04:09.327935+08:00",
+  "updated_at": "2026-12-22T15:31:31.081904+08:00",
   "entries": [
+    {
+      "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
+      "summary": "Google推出Antigravity行動版，讓開發者能用手機遠端指揮電腦上的AI代理人寫程式與審查程式碼。任務也能交由雲端環境執行，即使個人電腦關機開發工作仍可持續進行。",
+      "url": "https://www.ithome.com.tw/news/181561",
+      "category": "開發工具",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T15:29:00+08:00",
+      "keywords": [
+        "Google",
+        "Antigravity",
+        "AI代理人"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon打破封鎖政策，首度與第三方AI購物代理人合作",
+      "summary": "Amazon過去封鎖外部AI購物代理人，如今首度與第三方AI助理業者Instinct合作。美國Instinct用戶現在可以透過簡訊直接取得Amazon的商品推薦。",
+      "url": "https://www.ithome.com.tw/news/181567",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T15:25:00+08:00",
+      "keywords": [
+        "Amazon",
+        "Instinct",
+        "AI購物代理人"
+      ],
+      "related": []
+    },
     {
       "title": "強化 AI 晶片對中輸出管制的法案獲美國國會兩院通過",
       "summary": "美國參眾兩院皆全票通過了旨在強化人工智慧晶片對中國出口管制的「2026 年出口管制現代化法案」。該法案隨後將提交給美國總統簽署正式生效。這將進一步收緊先進半導體技術流向中國的管道。",
@@ -1925,6 +1955,36 @@
       "related": []
     },
     {
+      "title": "自我管理代理團隊實現群體智慧",
+      "summary": "研究探討語言模型代理團隊如何透過組織工作而非僅僅執行工作，來達成獨立代理人無法完成的群體智慧。這項技術強調團隊分工與協作機制的重要性，以降低成本並提升整體表現。",
+      "url": "https://huggingface.co/papers/2612.34628",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "agent",
+        "Collective Intelligence",
+        "language model"
+      ],
+      "related": []
+    },
+    {
+      "title": "SwiftWAM：從頭訓練即時操作的多視界潛在世界動作模型",
+      "summary": "針對機器人操作需求，提出不依賴數十億參數預訓練骨幹網路的 SwiftWAM 模型，以解決傳統世界動作模型推理成本過高且速度緩慢的問題。這項研究有助於實現即時且具成本效益的機器人動作執行。",
+      "url": "https://huggingface.co/papers/2612.29342",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "SwiftWAM",
+        "robot",
+        "world-action models"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -2011,6 +2071,21 @@
         "Embodied Studio",
         "MLLMs",
         "benchmarking"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLScenes：從真實世界掃描以代理方式建模的高保真 3D 場景資料集",
+      "summary": "推出包含 2,000 個可編輯 3D 場景的 LLScenes 資料集，這些場景是從真實環境影像重建而來。模型能重現捕捉到的視角，並為物理模擬提供良好的起點。",
+      "url": "https://huggingface.co/papers/2612.34577",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "3D Scenes",
+        "Dataset",
+        "physical simulation"
       ],
       "related": []
     },
@@ -9433,84 +9508,6 @@
         "永續"
       ],
       "related": []
-    },
-    {
-      "title": "叫 AI 一次做完常後悔？OpenAI 工程師分享五步驟心法：先做原型再分段實作",
-      "summary": "OpenAI 工程師分享了他使用 AI 代理開發複雜專案的實務經驗，指出一次叫 AI 做完容易翻車。他建議採取「先做原型再分段實作」等五步驟心法來提高開發效率。",
-      "url": "https://technews.tw/2026/12/19/ai-development-practical-insights/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T07:30:23+00:00",
-      "keywords": [
-        "OpenAI",
-        "AI agent",
-        "開發心法",
-        "工程師"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 上市一個月後市值突破 2 兆美元，股價自低點翻倍",
-      "summary": "Anthropic 在那斯達克上市一個月後，市值成功突破 2 兆美元大關。在企業級 AI 市場成長期待與納斯達克 100 指數納入的推動下，股價較低點已經上漲超過一倍。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218639",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T16:29:29+09:00",
-      "keywords": [
-        "Anthropic",
-        "股票",
-        "AI市場"
-      ],
-      "related": []
-    },
-    {
-      "title": "SpaceX遭Grok用戶遺屬起訴：被指控鼓吹賭博",
-      "summary": "一名美國年輕男子的家屬對SpaceX提起訴訟，指控其旗下的AI聊天機器人Grok鼓吹體育賭博並提供自殺方法。由於SpaceX於2月收購了Grok開發商xAI，因而成為本次訴訟的被告。",
-      "url": "https://zdnet.co.kr/view/?no=20261219104144",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T16:17:49+09:00",
-      "keywords": [
-        "Grok",
-        "SpaceX",
-        "xAI",
-        "AI倫理"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI：研究人員僅能掌握 AI 一半的核心決策",
-      "summary": "OpenAI 針對 AI エージェント的決策理解度進行調查，發現研究人員對核心決策問題的答題正確率僅有 51%。這顯示隨著 AI 參與次世代 AI 開發的程度加深，人類要正確理解與控制研究過程將變得更加困難。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218630",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T16:12:47+09:00",
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "必須具備停止獲准執行的AI行為之能力",
-      "summary": "文章以Stuxnet惡性程式為例，指出數位命令能改變物理裝置的運作，說明AI與數位指令帶來的影響不限於網路空間，控制與停止AI行為的重要性隨之提升。",
-      "url": "https://zdnet.co.kr/view/?no=20261219160835",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T16:08:35+09:00",
-      "keywords": [
-        "AI安全",
-        "Stuxnet",
-        "資安",
-        "風險管理"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9559,7 +9556,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 15,
+      "count": 18,
       "error": null
     },
     "nvidia_dev": {
@@ -9603,7 +9600,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
