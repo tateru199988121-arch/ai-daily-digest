@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T23:07:56.264719+08:00",
+  "updated_at": "2026-12-22T23:31:16.873558+08:00",
   "entries": [
     {
       "title": "我們正處於下一場密碼學戰爭的中心嗎？",
@@ -74,6 +74,36 @@
         "Google",
         "AI search",
         "web traffic"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國南部發電成功實施 AI 自主運轉與物理 AI 現場實證",
+      "summary": "韓國南部發電在江原特別自治道永越빛드림본부舉辦發表會，成功展示 AI 驅動的發電廠自主運轉與 4 隻腳步行機器人設備點檢技術。此舉驗證了「AI 第一」經營方針下的現場應用可行性，推動發電廠朝智慧化與自動化轉型。",
+      "url": "https://zdnet.co.kr/view/?no=20261222222116",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T22:21:16+09:00",
+      "keywords": [
+        "物理 AI",
+        "自動化",
+        "智慧發電"
+      ],
+      "related": []
+    },
+    {
+      "title": "華為與國家電網陝西公司共同開發 AI 員工 Qin Xiaozhi，革新電網營運",
+      "summary": "華為與國家電網陝西省電力公司共同發表 AI 數位同仁 Qin Xiaozhi 1.0.0 版本。該系統建構於內部網路並基於華為 Atlas 運算叢集驅動，旨在直接於內網支援並優化日常電網營運。這項應用展現了大型語言模型在電力產業實體業務中的深度整合。",
+      "url": "https://zdnet.co.kr/view/?no=20261222221004",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T22:10:04+09:00",
+      "keywords": [
+        "Huawei",
+        "Qin Xiaozhi",
+        "Atlas"
       ],
       "related": []
     },
@@ -4345,6 +4375,21 @@
         "微軟",
         "資安危機",
         "AI 實驗室"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hugging Face 熱門開源模型：ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "summary": "Hugging Face上近期受到關注的開源模型 ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF 具備 image-text-to-text 功能與 GGUF 格式。此模型在開源社群中獲得一定熱度與下載量，有助於支援多模態文字與圖像處理任務。",
+      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
+      "category": "新模型",
+      "score": 6,
+      "source": "hf_models",
+      "published_at": "2026-12-21T21:54:26+00:00",
+      "keywords": [
+        "Hugging Face",
+        "GGUF",
+        "image-text-to-text"
       ],
       "related": []
     },
@@ -10955,7 +11000,7 @@
       "error": null
     },
     "hf_models": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "bluesky": {
