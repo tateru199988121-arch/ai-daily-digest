@@ -1,6 +1,117 @@
 {
-  "updated_at": "2026-12-22T09:31:29.637907+08:00",
+  "updated_at": "2026-12-22T10:01:45.549181+08:00",
   "entries": [
+    {
+      "title": "「Claude Opus 5.6」與「Claude Sonnet 5.6」登場，性能超越Fable與Gemini並具備3D製作功能",
+      "summary": "Anthropic於2026年12月21日推出全新的「Claude Opus 5.6」與「Claude Sonnet 5.6」AI模型，除了提升編程、分析與設計能力外，還推出可用自然語言指示設計3D模型的測試版新功能「Claude 3D Builds」。",
+      "url": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T10:56:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "Claude 3D Builds"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI發表資安防禦AI「GPT-6.2 Cyber」，可對未公開原始碼的已編譯二進位檔發動攻擊並找出漏洞",
+      "summary": "OpenAI於2026年12月21日發表了專為網路安全防禦打造的AI模型「GPT-6.2 Cyber」。該模型具備強大能力，甚至能針對原始碼未公開的已編譯二進位檔執行攻擊以找出弱點。",
+      "url": "https://gigazine.net/news/20261222-openai-gpt-6-2-cyber/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T10:37:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "資安",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta發表「Muse Network」，個人AI代理可互聯代辦行程與協作",
+      "summary": "Meta發表了全新功能「Muse Network」，能將親友或同事的AI代理「Muse」互相連結，代為處理日程安排與共同協作。此功能支援包含日本在內的所有提供地區，使用者可與臉書好友或Instagram互粉對象連結，並針對不同對象設定細緻的共享規則。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T10:31:26+09:00",
+      "keywords": [
+        "Meta",
+        "Muse Network",
+        "AI 에이전트"
+      ],
+      "related": []
+    },
+    {
+      "title": "KT與Pickle攜手合作，標示AI代撥電話身份以利識別",
+      "summary": "南韓電信商KT與個人AI新創Pickle簽署AI轉型合作備忘錄，將推動建立AI代理發起通話的認證與顯示機制。這能讓收話者在AI代理代表用戶打電話時，清楚確認其為AI發送的通話。",
+      "url": "https://zdnet.co.kr/view/?no=20261222101905",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T10:30:01+09:00",
+      "keywords": [
+        "KT",
+        "Pickle",
+        "AI 에이전트",
+        "AX"
+      ],
+      "related": []
+    },
+    {
+      "title": "消失的即時熱搜回歸：能奪回被AI搶走的「點擊」嗎？",
+      "summary": "南韓多個入口網站與金融平台近期相繼重啟「即時熱門搜尋關鍵字」服務。這篇報導深入探討了在AI時代下，這些平台重新推出熱搜榜背後的產業動機與現象。",
+      "url": "https://zdnet.co.kr/view/?no=20261222093534",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T10:18:11+09:00",
+      "keywords": [
+        "即時熱搜",
+        "AI",
+        "入口網站",
+        "平台"
+      ],
+      "related": []
+    },
+    {
+      "title": "NetApp首登南韓外型儲存市場冠軍，市佔率達31.7%",
+      "summary": "NetApp憑藉AI所需的資料管理與保護技術，在南韓外型儲存市場首次奪下銷售額第一名，市佔率達31.7%。其第三季外型儲存銷售額較去年同期大幅增長419%。",
+      "url": "https://zdnet.co.kr/view/?no=20261222100940",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T10:10:39+09:00",
+      "keywords": [
+        "NetApp",
+        "儲存市場",
+        "AI",
+        "IDC"
+      ],
+      "related": []
+    },
+    {
+      "title": "Innogrid擴展量子雲端業務，跨越CPU與GPU邁向QPU",
+      "summary": "Innogrid正利用其雲端平台技術加速進軍量子運算市場。公司策略性地開發能在單一雲端環境中整合運營QPU、CPU及GPU等多種運算資源的技術，並擴大服務供應基礎。",
+      "url": "https://zdnet.co.kr/view/?no=20261222100332",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T10:03:48+09:00",
+      "keywords": [
+        "Innogrid",
+        "QPU",
+        "量子雲端",
+        "GPU"
+      ],
+      "related": []
+    },
     {
       "title": "清大攜手技鋼異質融合晶片伺服器，出戰 SC26 國際學生超級電腦競賽",
       "summary": "國立清華大學與技鋼科技合作，運用異質融合晶片伺服器出征 SC26 國際學生超級電腦競賽。此舉旨在積極培育 AI 與高效能運算（HPC）的跨領域人才。",
@@ -14,6 +125,37 @@
         "技鋼科技",
         "SC26",
         "HPC"
+      ],
+      "related": []
+    },
+    {
+      "title": "G마켓舉辦員工「AI會議」，推動組織文化創新",
+      "summary": "G마켓於21日起舉辦為期3天的員工「AI會議」，旨在透過與OpenAI、Meta等科技巨頭合作來應對AI電子商務市場。活動包含最新技術趨勢、實務應用及生活AI應用等16場講座，全面提升員工的技術應用能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261222092726",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T09:57:24+09:00",
+      "keywords": [
+        "G마켓",
+        "AI",
+        "組織文化"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic推出兩款新模型，與OpenAI競爭白熱化",
+      "summary": "Anthropic於21日推出提升複雜任務執行能力的新AI模型Claude Opus 5.6與平價模型Sonnet 5.6。這些模型在編程、寫作、醫療等領域表現出色，且能根據提示詞生成更好的模擬與視覺化資料。",
+      "url": "https://zdnet.co.kr/view/?no=20261222094537",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T09:50:37+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "Claude Sonnet 5.6",
+        "OpenAI"
       ],
       "related": []
     },
@@ -8047,144 +8189,6 @@
         "Naver"
       ],
       "related": []
-    },
-    {
-      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
-      "summary": "技嘉旗下專攻 AI 伺服器的技鋼科技啟用了位於土城的 AI 算力中心，由子公司「技算力」負責營運。董事長葉培城對轉運風波正面回應，並指出 GB300 新機台與商用算力需求強勁、目前處於滿載狀態。",
-      "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T02:00:54+00:00",
-      "keywords": [
-        "技嘉",
-        "AI 算力中心",
-        "GB300",
-        "伺服器"
-      ],
-      "related": []
-    },
-    {
-      "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
-      "summary": "受到美國出口管制與輝達合規晶片影響，華為 AI 晶片擴產面臨高頻寬記憶體（HBM）短缺的嚴重瓶頸。為了維持生產，華為已開始要求客戶自行準備記憶體來配合晶片出貨。這顯示出供應鏈在地緣政治壓力下的應變與挑戰。",
-      "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T02:00:19+00:00",
-      "keywords": [
-        "華為",
-        "HBM",
-        "AI 晶片",
-        "供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本發表首個自主AI開發成果 性能超越OpenAI「GPT-OSS」與阿里巴巴「Qwen 3」",
-      "summary": "日本政府與企業推動的「FRONTia」專案發表了首批兩款大型語言模型，參數規模分別為1100億與2260億。根據其綜合評估，這兩款模型在開發5個月後已超越OpenAI的GPT-OSS與阿里巴巴的Qwen 3。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218634",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T10:51:57+09:00",
-      "keywords": [
-        "LLM",
-        "OpenAI",
-        "Qwen",
-        "日本"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN：單張 RTX 3090 在 Mistral 5 Nano (95B) 上實現每秒 107.9 個 Token 生成",
-      "summary": "chonk.cpp 透過修改 llama.cpp，將大型模型的大部分專家權重放在系統記憶體、並在 GPU 快取所需專家來進行高效推論。在特定測試條件下，解碼速度達到了每秒 107.92 個 Token。",
-      "url": "https://news.hada.io/topic?id=39283&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T10:50:38+09:00",
-      "keywords": [
-        "chonk.cpp",
-        "RTX 3090",
-        "Mistral",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 基準測試分數只是冰山一角，該讓模型處理什麼工作？",
-      "summary": "講者在 NeurIPS 2026 建議評估 AI 時應關注任務的穩定成功率與人工檢查成本，而不僅是平均跑分。數據顯示，平均成功率較高的模型，在全數 20 次測試皆成功的穩定任務數量上可能反而落後。",
-      "url": "https://news.hada.io/topic?id=39282&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T10:50:02+09:00",
-      "keywords": [
-        "AI 評測",
-        "GPT",
-        "Benchmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "CockroachDB 自新版本起將原始碼轉為不公開",
-      "summary": "Cockroach Labs 將 CockroachDB 與儲存引擎 Pebble 的開發轉至私有儲存庫，並停止公開新版本的原始碼。此舉是由於擔憂 AI 加速了公開程式碼漏洞的挖掘與軟體功能的複製。",
-      "url": "https://news.hada.io/topic?id=39281&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T10:47:38+09:00",
-      "keywords": [
-        "CockroachDB",
-        "Pebble",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "擴展我們的 AI 研究防護措施",
-      "summary": "微軟或其他機構宣布擴展其在 AI 研究上的安全防護措施。這項舉措旨在確保人工智慧技術的安全性與負責任的發展。隨著技術演進，加強安全防護對防範潛在風險至關重要。",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-19T01:45:19+00:00",
-      "keywords": [
-        "AI research",
-        "safeguards"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 形式驗證 Rattle 解析器的 3 個錯誤",
-      "summary": "Anthropic 的 Rattle 語言雖然驗證了解析器與語法規格的一致性，但規格本身與設計意圖不符，導致會拒絕三種類型的程式。透過分析發現，特定語法與合約子句會造成不正確的條件判斷與拒絕。",
-      "url": "https://news.hada.io/topic?id=39280&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T10:44:38+09:00",
-      "keywords": [
-        "Anthropic",
-        "Rattle",
-        "Rust"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI轉型為公眾利益公司後首次發布公眾利益影響報告",
-      "summary": "OpenAI轉型為PBC（公眾利益公司）後，首次公開2026年公眾利益影響報告，說明在AI發展、安全性、社會貢獻及環境影響的成果。報告指出其每週活躍用戶已突破12億人，且超過九成用戶免費使用服務。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218633",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T10:40:23+09:00",
-      "keywords": [
-        "OpenAI",
-        "AGI",
-        "PBC"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8229,7 +8233,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -8277,7 +8281,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 32,
       "error": null
     },
     "inside_tw": {
