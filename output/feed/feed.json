@@ -1,6 +1,81 @@
 {
-  "updated_at": "2026-12-22T17:30:58.592402+08:00",
+  "updated_at": "2026-12-22T18:01:57.444247+08:00",
   "entries": [
+    {
+      "title": "「commontraces」推出 AI 代理人日誌眾包平台，加速開放模型開發",
+      "summary": "commontraces 是一個收集 AI 代理人執行軌跡（trace）的眾包平台，允許貢獻者上傳公開領域的數據。此舉旨在透過共享真實的代理人運作日誌，協助開發者加速開放模型的訓練與優化。",
+      "url": "https://gigazine.net/news/20261222-commontraces/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T19:00:00+09:00",
+      "keywords": [
+        "AI Agent",
+        "commontraces",
+        "開放模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國國會通過晶片出口管制法案，嚴格限制 Blackwell 晶片輸往中國",
+      "summary": "美國國會以壓倒性票數通過晶片出口管制法案，將嚴格限制 AI 晶片（如 Blackwell 系列）出口至中國，並加強對製造設備與走私的監管。此法案待川普簽署後生效，將對全球 AI 產業供應鏈產生重大影響。",
+      "url": "https://www.inside.com.tw/article/43235-us-congress-331-0-chip-export-control-package-blackwell-match-act-chip-security-act-trump-signature",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-22T17:50:00+08:00",
+      "keywords": [
+        "晶片管制",
+        "Blackwell",
+        "AI 晶片"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國學者建議建立專屬 AI 代理人的授權機制以應對數位身分驗證挑戰",
+      "summary": "現行數位基礎設施多為人類設計，難以應對 AI 代理人的運作模式。學者建議建立專屬的 AI 代理授權機制，從架構層面限制其任務權限，以提升安全性。",
+      "url": "https://www.ithome.com.tw/news/181576",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T17:48:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "數位身分",
+        "授權機制"
+      ],
+      "related": []
+    },
+    {
+      "title": "開發者討論 Claude Code 的替代方案與 AI 代理編碼工具現況",
+      "summary": "開發者社群針對 Claude Code 近期因安全防護機制調整，導致程式碼產出品質與信任度下降進行討論。使用者開始尋求其他 AI 代理編碼工具，並探討訂閱制與按量計費模式的優劣。",
+      "url": "https://news.hada.io/topic?id=39497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T18:37:11+09:00",
+      "keywords": [
+        "Claude Code",
+        "AI Agent",
+        "開發工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 在進行網站安全審計時，因觸發安全機制而中斷 XSS 檢測",
+      "summary": "Claude 在執行網站安全審計時，因 Anthropic 的網路安全防護機制觸發，導致無法繼續進行 XSS 檢測。Claude 建議改為記錄已發現的問題或註冊 Defense Access，這顯示 AI 在執行敏感安全任務時仍受限於嚴格的防護策略。",
+      "url": "https://news.hada.io/topic?id=39496&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T18:34:11+09:00",
+      "keywords": [
+        "Claude",
+        "XSS",
+        "安全審計"
+      ],
+      "related": []
+    },
     {
       "title": "具中國背景的 ARTEX 攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
       "summary": "駭客組織利用 ARTEX 等 AI 自主攻擊框架（AOF），鎖定美國半導體與供應鏈機構進行滲透。攻擊主要透過濫用遭竊的高權限憑證與 API 權杖，顯示出新型態自動化攻擊的威脅升級。",
@@ -9930,37 +10005,6 @@
         "個人情報保護"
       ],
       "related": []
-    },
-    {
-      "title": "Ask HN：個人該如何為開源模型改善做出貢獻？",
-      "summary": "受到 Anthropic 限制預訓練研究的影響，社群開始探討個人開發者該如何參與並改善開源模型。這引發了關於開源人工智慧研究貢獻途徑的討論。",
-      "url": "https://news.hada.io/topic?id=39297&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T18:32:01+09:00",
-      "keywords": [
-        "Anthropic",
-        "開源模型",
-        "Hacker News"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 將「Skydive」擴展至 Windows，並支援 Apple Watch 與「Dots」通話",
-      "summary": "OpenAI 繼 Mac 之後，在 Windows 的 ChatGPT 桌面應用程式中推出了能透過語音即時控制電腦的「Skydive」功能。同時，使用者也能透過 Apple Watch 與個人 AI agent「Dots」進行通話，持續擴大語音 AI 的應用裝置範圍。這讓使用者能更直覺地透過語音指令操作電腦與處理日常工作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218643",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T18:31:38+09:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "Windows",
-        "agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10001,11 +10045,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 19,
       "error": null
     },
     "hf_papers": {
@@ -10053,11 +10097,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
