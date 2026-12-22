@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-22T16:01:30.901650+08:00",
+  "updated_at": "2026-12-22T16:31:59.381151+08:00",
   "entries": [
+    {
+      "title": "Reflection AI向企業提供預先訓練模型，支援客製化AI開發",
+      "summary": "美國AI新創Reflection AI開始向企業提供高達8390億參數的預訓練大模型「Beam 2.0 Base」。此舉旨在讓具備研究能力的企業省去高昂的預訓練成本，並直接掌握模型權重以開發客製化AI。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218763",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T17:22:36+09:00",
+      "keywords": [
+        "Reflection AI",
+        "Beam 2.0 Base",
+        "預訓練模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI代理平台發現近9000個假技能：駭客藉操縱熱門排行散布惡意程式",
+      "summary": "資安公司發現AI編碼代理的技能分享平台「skills.sh」上充斥著近9000個夾帶惡意程式碼的假技能。攻擊者透過灌水安裝次數來拉高熱門排名，藉此誘騙用戶下載安裝。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T17:15:25+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "skills.sh",
+        "惡意程式"
+      ],
+      "related": []
+    },
+    {
+      "title": "Upstage遭遇駭客攻擊導致客戶資訊外洩，已完成阻斷並承諾防止再發",
+      "summary": "南韓AI企業Upstage因外部駭客攻擊發生部分客戶個人資訊外洩事件，目前已完成防堵與阻斷。受影響的主要是開發者測試與結帳的Console平台用戶，約佔總數的1%。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218762",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T17:07:12+09:00",
+      "keywords": [
+        "Upstage",
+        "資安",
+        "API Key"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek推動聊天機器人付費制：改採按實際使用量計費而非月費",
+      "summary": "DeepSeek計畫在其網頁與行動端聊天機器人首次引入付費服務。不同於同業的月費訂閱制，該服務將維持免費基本額度，並針對超出限制的使用量採取按量計費的模式。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218752",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T17:04:02+09:00",
+      "keywords": [
+        "DeepSeek",
+        "API",
+        "付費制"
+      ],
+      "related": []
+    },
     {
       "title": "KT Nasmedia 預測：2027 年 AI 代理將包辦購物結算與廣告互動",
       "summary": "KT 集團旗下的數位行銷企業 Nasmedia 發布 2027 年數位與行銷趨勢報告，預測 AI 代理未來將不只負責搜尋，還能直接代為完成購物結算。同時，廣告形式也將更深入融入 AI 的對話與回答內容中。",
@@ -13,6 +73,21 @@
         "KT Nasmedia",
         "AI Agent",
         "Digital Marketing"
+      ],
+      "related": []
+    },
+    {
+      "title": "專家指出：南韓AI資料中心若要獲利，勝負關鍵在於「Token出口」",
+      "summary": "專家指出，若南韓單純引進海外大型科技公司的AI資料中心，可能僅能獲取建設與租賃收益，無法實質帶動國內產業。南韓必須提升在設備供應、雲端運營以及「Token出口」上的參與度。",
+      "url": "https://zdnet.co.kr/view/?no=20261222162832",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T16:57:27+09:00",
+      "keywords": [
+        "AI 데이터센터",
+        "Token",
+        "클라우드"
       ],
       "related": []
     },
@@ -33,6 +108,51 @@
       "related": []
     },
     {
+      "title": "K-AI夥伴關係締造192項合作成果，擴大南韓全端AI出口",
+      "summary": "南韓產官學合作組織「K-AI夥伴關係」今年取得了192項合作成果，並正積極擴大南韓自主AI技術的海外市場進軍。相關部門與企業代表齊聚一堂，共同總結成果並規劃明年的營運方向。",
+      "url": "https://zdnet.co.kr/view/?no=20261222164956",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T16:50:36+09:00",
+      "keywords": [
+        "K-AI",
+        "全端AI",
+        "海外出口"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek公開低成本AI服務祕訣：每日處理100兆個Token",
+      "summary": "DeepSeek公開了其日均處理超過100兆個Token的AI基礎設施運營現狀。透過儲存並重複使用已處理數據的運算結果，該公司成功降低了GPU使用量與推理成本。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218757",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T16:50:00+09:00",
+      "keywords": [
+        "DeepSeek",
+        "3FS",
+        "Token"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓議員崔炯두呼籲擴大資安投資以支撐AI產業",
+      "summary": "南韓議員指出，發展AI產業若缺乏足夠的資安防護，即使擁有GPU、電力與軟體也將功虧一簣。同時，他也提及製造業AI研發預算在審查過程中遭到刪減的隱憂。",
+      "url": "https://zdnet.co.kr/view/?no=20261222164204",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T16:49:26+09:00",
+      "keywords": [
+        "AI",
+        "GPU",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "Mistral AI CEO 嚴厲批評 Anthropic 限制自家 AI 用於 AI 開發的政策",
       "summary": "針對 Anthropic 限制在 AI 研發中使用 Claude 的政策，法國 AI 公司 Mistral AI 的執行長 Arthur Mensch 在 X 上發文批評此舉不符合「從他人身上學習」的開源精神。這凸顯了各大 AI 實驗室在模型使用規範與開放性上的理念衝突。",
       "url": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
@@ -44,6 +164,20 @@
         "Anthropic",
         "Mistral AI",
         "Arthur Mensch"
+      ],
+      "related": []
+    },
+    {
+      "title": "我正在取消我的 Anthropic Max 訂閱",
+      "summary": "有用戶在社群平台上發文表示，自己正在取消 Anthropic 的 Max 訂閱服務。這反映出部分開發者或進階用戶在服務使用體驗與成本考量上的動態變化。",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "category": "產業",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-22T07:34:38+00:00",
+      "keywords": [
+        "Anthropic",
+        "Max subscription"
       ],
       "related": []
     },
@@ -136,6 +270,51 @@
         "Claude Code",
         "Hacker News",
         "AI Coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "營收創新高卻面臨挑戰，NVIDIA年末陷入美國國會與出口調查",
+      "summary": "NVIDIA今年憑藉爆炸性的AI需求打破多項營業利益紀錄，然而其執行長黃仁勳卻面臨美國國會對中國GPU繞道出口及出口管制責任的調查。這使得該公司在亮眼財報背後，面臨嚴峻的政治與法律審查壓力。",
+      "url": "https://zdnet.co.kr/view/?no=20261222153118",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T16:20:17+09:00",
+      "keywords": [
+        "NVIDIA",
+        "GPU",
+        "CEO"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓ICT產業迎接AI大轉型，聚焦美規ESS與全固態電池",
+      "summary": "2026年南韓ICT產業迎來AI走出實驗室、重塑產業現場與日常的關鍵一年。在AI半導體與實體AI快速崛起下，各領域正圍繞AI代理與端側AI重新設計商業模式。",
+      "url": "https://zdnet.co.kr/view/?no=20261221173246",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T16:12:46+09:00",
+      "keywords": [
+        "ICT",
+        "AI 에이전트",
+        "온디바이스 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "政府24 AI國民祕書服務擴大，對話即可辦理發證與查詢",
+      "summary": "南韓行政安全部宣布自23日起，在「政府24」平台試辦擴大AI國民祕書的對話式服務。民眾透過與AI對話即可直接發放住民등록等本或查詢個人通關代碼，並獲得家族政府福利的客製化指引。",
+      "url": "https://zdnet.co.kr/view/?no=20261222161102",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T16:11:33+09:00",
+      "keywords": [
+        "政府24",
+        "AI國民祕書",
+        "對話式服務"
       ],
       "related": []
     },
@@ -2120,6 +2299,21 @@
         "GUI Grounding",
         "VLM",
         "Object Detection"
+      ],
+      "related": []
+    },
+    {
+      "title": "權重空間程式設計並不能取代思考，但它可以決定何時思考：可引導的啟動微調解碼",
+      "summary": "混合推理模型允許在推理成本與準確性之間進行權衡，但額外的推理往往會消耗大量資源。這項研究探討如何透過權重空間程式設計來決定何時需要進行思考。",
+      "url": "https://huggingface.co/papers/2612.35187",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "reasoning models",
+        "inference cost",
+        "activation nudge decoding"
       ],
       "related": []
     },
@@ -9567,54 +9761,6 @@
         "蒸餾"
       ],
       "related": []
-    },
-    {
-      "title": "AI 比價成購物新常態，零售商面臨顧客跳槽危機",
-      "summary": "最新研究指出，越來越多消費者在購物時利用 AI 進行比價與當購物助手，這使 AI 成為影響零售商顧客黏著度的關鍵變數。零售業者正面臨前所未有的顧客跳槽危機。",
-      "url": "https://technews.tw/2026/12/19/ai-shopping-threatens-retail-loyalty-as-customers-hunt-deals/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T08:30:31+00:00",
-      "keywords": [
-        "AI 購物",
-        "比價",
-        "零售商",
-        "消費者行為"
-      ],
-      "related": []
-    },
-    {
-      "title": "인세리브로, 퀀티뉴엄과 신약 분야 응용 연구 MOU",
-      "summary": "南韓物聯網與量子 AI 新創 Insehibro 與量子運算巨頭 Quantinuum 簽署 MOU，將合作把量子運算應用於新藥開發。雙方計劃利用 Quantinuum 的 Nexus 平台與 H2 量子電腦進行相關研究。",
-      "url": "https://zdnet.co.kr/view/?no=20261219161105",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T17:23:20+09:00",
-      "keywords": [
-        "Quantinuum",
-        "量子運算",
-        "新藥開發",
-        "MOU"
-      ],
-      "related": []
-    },
-    {
-      "title": "FT選出Anthropic創辦人阿莫데이兄妹為「年度人物」",
-      "summary": "Anthropic共同創辦人Dario Amodei與Daniela Amodei兄妹獲選為英國《金融時報》（FT）的「年度人物」。FT指出他們在決定我們時代最重要的技術發展方向上發揮了主導作用。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218641",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T17:16:46+09:00",
-      "keywords": [
-        "Anthropic",
-        "Dario Amodei",
-        "Daniela Amodei",
-        "FT"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9659,11 +9805,11 @@
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
-      "count": 19,
+      "count": 20,
       "error": null
     },
     "nvidia_dev": {
@@ -9707,7 +9853,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
