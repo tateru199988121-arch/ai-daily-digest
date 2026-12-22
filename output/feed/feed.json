@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-22T19:00:53.179685+08:00",
+  "updated_at": "2026-12-22T19:30:51.931723+08:00",
   "entries": [
+    {
+      "title": "AI 自動銷售機經營基準測試「Vending-Bench 3」：GPT-6.3 Astra 壓倒性勝出",
+      "summary": "Andon Labs 推出的「Vending-Bench 3」讓 19 種 AI 代理在虛擬空間中經營自動銷售機一年以評估經營能力。測試結果顯示，OpenAI 的 GPT-6.3 Astra 取得巨大優勢，營利達到第二名 Claude Fable 5.2 的 5 倍以上。",
+      "url": "https://gigazine.net/news/20261222-vending-bench-3/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T20:00:00+09:00",
+      "keywords": [
+        "Vending-Bench 3",
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "觀眾不想要 AI，好萊塢應該傾聽他們的聲音",
       "summary": "2026 年票房最好的幾部電影證明了觀眾並不想看充滿社交媒體上的 AI 生成內容。電影製片人應該注意到這個現象，重視原創與真人創作的價值。這反映了當前大眾對影視產業中濫用 AI 的抵觸情緒。",
@@ -17,6 +33,22 @@
       "related": []
     },
     {
+      "title": "Show GN: MUMU – 讓 coding agent 透過 MCP 繪圖、人類在畫面修改的工作流程圖",
+      "summary": "這是一個結合 WebAssembly 與 Rust 的開源編輯器，支援編寫流程圖並能雙向同步修改。它內建 MCP 服務器，可讓 Claude Code 或 Codex 等 coding agent 在修改程式碼的同時更新工作資料夾的圖表。",
+      "url": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T19:55:35+09:00",
+      "keywords": [
+        "MUMU",
+        "MCP",
+        "coding agent",
+        "Rust"
+      ],
+      "related": []
+    },
+    {
       "title": "Meta Muses AI 代理現在可以互相對話",
       "summary": "Meta 讓 Muse 代理具備了在共同目標上互相溝通與協作的能力。新推出的 Muse Network 允許個人 Muse 與親友及同事的 Muse 連線，在背景協調並完成任務。這項功能推進了多代理人協同工作的應用場景。",
       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
@@ -28,6 +60,21 @@
         "Meta",
         "Muse Network",
         "AI agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "我取消訂閱了 Anthropic Max",
+      "summary": "有開發者因 Anthropic 最近在數學、研究、生物學和安全領域引入了更多限制，決定取消 Anthropic Max 訂閱。這反映出部分用戶對模型功能限制增加的不滿，進而影響訂閱意願。",
+      "url": "https://news.hada.io/topic?id=39501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T19:30:58+09:00",
+      "keywords": [
+        "Anthropic",
+        "Max",
+        "subscription"
       ],
       "related": []
     },
@@ -3298,6 +3345,21 @@
         "DragAV",
         "Audio-Video Generation",
         "Motion Control"
+      ],
+      "related": []
+    },
+    {
+      "title": "在限制下做對：評估與提升 LLM 的創造力",
+      "summary": "本研究探討將心理學中「在限制下解決問題」的框架應用於大型語言模型（LLM）的創造力評估。這有助於理解模型在面臨壓力、機會與原型等情境因素時的表現，對未來優化模型創意生成能力至關重要。",
+      "url": "https://huggingface.co/papers/2612.35267",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "creativity",
+        "benchmark"
       ],
       "related": []
     },
@@ -10620,36 +10682,6 @@
         "openclaw"
       ],
       "related": []
-    },
-    {
-      "title": "因應 AI 威脅，微軟將抗量子密碼轉換時程提前兩年",
-      "summary": "由於 AI 不斷發現現有密碼體系的漏洞，微軟將核心產品與服務轉向抗量子密碼（PQC）的時間點提前兩年。微軟宣佈將在 2027 年底前套用結合傳統與量子內性密碼的混合體系，凸顯大型科技公司正加速調整資安防護。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218646",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T20:22:01+09:00",
-      "keywords": [
-        "Microsoft",
-        "PQC",
-        "Azure"
-      ],
-      "related": []
-    },
-    {
-      "title": "馬斯克引入「Looped Transformer」，預告下個月將推出 Grok 4.9",
-      "summary": "馬斯克的 xAI 在次世代 AI 模型中採用了與 OpenAI 類似的「Looped Transformer」技術。透過重複使用相同神經網路來提升推論能力，預計在推出 Grok 4.8 的 3 到 4 週後發布參數達 1.8 兆的 Grok 4.9。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218647",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T20:05:35+09:00",
-      "keywords": [
-        "Looped Transformer",
-        "Grok",
-        "xAI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10698,7 +10730,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 30,
+      "count": 31,
       "error": null
     },
     "nvidia_dev": {
@@ -10742,7 +10774,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
