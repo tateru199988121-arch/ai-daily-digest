@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-22T18:01:57.444247+08:00",
+  "updated_at": "2026-12-22T18:31:46.997023+08:00",
   "entries": [
+    {
+      "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
+      "summary": "知情人士透露，英特爾已在中國市場獲得龐大的 AI 晶片採購承諾，其中包括字節跳動等企業，潛在訂單規模高達 220 億美元。這顯示在出口管制壓力下，中國市場對於替代晶片的需求依然強勁。",
+      "url": "https://technews.tw/2026/12/22/intel-secures-2-million-ai-chip-orders-china/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T10:20:44+00:00",
+      "keywords": [
+        "英特爾",
+        "Intel",
+        "AI 晶片",
+        "中國市場"
+      ],
+      "related": []
+    },
+    {
+      "title": "美晶片管制從直接出口延伸海外，中企所受衝擊一次看",
+      "summary": "美國國會通過的新晶片出口管制法案將限制範圍進一步擴大。這使得阿里巴巴、騰訊與字節跳動等中國科技巨擘取得先進 AI 晶片的難度大增，面臨全面性衝擊。",
+      "url": "https://technews.tw/2026/12/22/us-chip-controls-extend-overseas-impact-chinese-enterprises/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T10:15:59+00:00",
+      "keywords": [
+        "晶片管制",
+        "中國企業",
+        "阿里巴巴",
+        "字節跳動"
+      ],
+      "related": []
+    },
+    {
+      "title": "美通過晶片出口管制法案，日本憂損害各國自主決定權",
+      "summary": "針對美國為限制中國獲取 AI 晶片而推出的新出口管制措施，日本經濟產業大臣赤澤亮正表達憂慮。日方認為此舉可能損害各國在科技發展上的自主決定權。",
+      "url": "https://technews.tw/2026/12/22/us-chip-export-control-bill-japan-fears-national-autonomy/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T10:05:51+00:00",
+      "keywords": [
+        "晶片管制",
+        "日本",
+        "美國",
+        "半導體"
+      ],
+      "related": []
+    },
     {
       "title": "「commontraces」推出 AI 代理人日誌眾包平台，加速開放模型開發",
       "summary": "commontraces 是一個收集 AI 代理人執行軌跡（trace）的眾包平台，允許貢獻者上傳公開領域的數據。此舉旨在透過共享真實的代理人運作日誌，協助開發者加速開放模型的訓練與優化。",
@@ -13,6 +61,38 @@
         "AI Agent",
         "commontraces",
         "開放模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "科學中的 AI：五個存在主義問題與解答",
+      "summary": "本文探討了人工智慧在科學研究應用中的五個核心哲學與存在主義問題。從早期全自動化科學機器人 Adam 的誕生，到如今 AI 對科學研究方法的深遠變革，引發各界對科學本質的思考。",
+      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-22T10:00:00+00:00",
+      "keywords": [
+        "AI in science",
+        "科學研究",
+        "Adam",
+        "機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google AI 搜尋衝擊廣告金雞母，擬測試對話式新廣告",
+      "summary": "Google 將搜尋引擎轉型為 AI 答案產生器以對抗 ChatGPT，卻同時動搖了核心的廣告營收模式。為此，Google 正在計畫測試全新的對話式廣告格式以尋求平衡。",
+      "url": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T09:50:42+00:00",
+      "keywords": [
+        "Google",
+        "AI 搜尋",
+        "廣告",
+        "ChatGPT"
       ],
       "related": []
     },
@@ -47,6 +127,38 @@
       "related": []
     },
     {
+      "title": "亞馬遜結盟 AI 新創 Instinct，掌控 AI 購物主導權",
+      "summary": "電商巨頭亞馬遜宣布與 AI 新創公司 Instinct 合作，將其 AI 購物助理技術整合至第三方平台。此舉有助於亞馬遜在未來 AI 導向的消費模式中持續掌控主導權。",
+      "url": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T09:45:12+00:00",
+      "keywords": [
+        "亞馬遜",
+        "Instinct",
+        "AI 購物",
+        "電商"
+      ],
+      "related": []
+    },
+    {
+      "title": "美企「國安許可大軍」浮上檯面，黃仁勳案例突顯科技高層資安與合法風險",
+      "summary": "美國私部門中擁有政府機密許可的龐大員工群體逐漸受到關注。透過黃仁勳等案例，突顯出當前科技高層在面對國家安全、資安規範時所面臨的合法風險。",
+      "url": "https://technews.tw/2026/12/22/us-ai-national-security-crisis/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T09:40:43+00:00",
+      "keywords": [
+        "黃仁勳",
+        "國家安全",
+        "資安風險",
+        "美國企業"
+      ],
+      "related": []
+    },
+    {
       "title": "開發者討論 Claude Code 的替代方案與 AI 代理編碼工具現況",
       "summary": "開發者社群針對 Claude Code 近期因安全防護機制調整，導致程式碼產出品質與信任度下降進行討論。使用者開始尋求其他 AI 代理編碼工具，並探討訂閱制與按量計費模式的優劣。",
       "url": "https://news.hada.io/topic?id=39497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -58,6 +170,21 @@
         "Claude Code",
         "AI Agent",
         "開發工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hacker News 問答：是否有辦法提供額外的非 AI 首頁？",
+      "summary": "有社群成員在 Hacker News 上發起討論，探討是否有可能提供一個額外且完全不包含 AI 相關內容的新聞首頁。這反映出部分技術社群對於鋪天蓋地的 AI 話題產生了資訊疲勞。",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "category": "產業",
+      "score": 3,
+      "source": "hn",
+      "published_at": "2026-12-22T09:36:14+00:00",
+      "keywords": [
+        "Hacker News",
+        "Ask HN",
+        "非 AI 首頁"
       ],
       "related": []
     },
@@ -77,6 +204,22 @@
       "related": []
     },
     {
+      "title": "三星 2027 年全面導入代理式 AI，串聯 4.8 億 SmartThings 用戶橫跨電視、家電與手機",
+      "summary": "三星電子宣布將自 2027 年起全面導入代理式 AI，將旗下高達 4.8 億的 SmartThings 用戶生態系串聯起來。此舉讓 AI 服務得以無縫橫跨電視、智慧家電與手機等多元裝置。",
+      "url": "https://infosecu.technews.tw/2026/12/22/samsung-agentic-ai-2027-smartthings/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T09:30:00+00:00",
+      "keywords": [
+        "三星",
+        "SmartThings",
+        "代理式 AI",
+        "agent"
+      ],
+      "related": []
+    },
+    {
       "title": "具中國背景的 ARTEX 攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
       "summary": "駭客組織利用 ARTEX 等 AI 自主攻擊框架（AOF），鎖定美國半導體與供應鏈機構進行滲透。攻擊主要透過濫用遭竊的高權限憑證與 API 權杖，顯示出新型態自動化攻擊的威脅升級。",
       "url": "https://www.ithome.com.tw/news/181575",
@@ -88,6 +231,53 @@
         "ARTEX",
         "AOF",
         "Okta"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國會通過晶片管制法案，中：若一意孤行必反制",
+      "summary": "美國國會正式審議通過《2026 年出口管制現代化法案》，強化對先進硬體與晶片的限制。中國官方對此表達強烈不滿，並警告若美方一意孤行必將採取反制措施。",
+      "url": "https://technews.tw/2026/12/22/us-congress-chip-control-bill-china-countermeasures/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T09:15:51+00:00",
+      "keywords": [
+        "晶片管制",
+        "出口管制",
+        "美國國會",
+        "中國反制"
+      ],
+      "related": []
+    },
+    {
+      "title": "Lightmatter 揭 2027 三大趨勢預測！雷射、光纖成供應新瓶頸",
+      "summary": "隨著生成式 AI 轉向代理型 AI，資料中心效能將高度仰賴加速器之間的互連效率。Lightmatter 預測雷射與光纖將成為 2027 年供應鏈的重要瓶頸。",
+      "url": "https://technews.tw/2026/12/22/lightmatter-2027-ai-trend/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T09:14:15+00:00",
+      "keywords": [
+        "Lightmatter",
+        "資料中心",
+        "光纖",
+        "AI 趨勢"
+      ],
+      "related": []
+    },
+    {
+      "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
+      "summary": "外媒引述知情人士報導指出，AI 新創 Anthropic 內部評估認為，具備無人介入、能大幅自我改進能力的 AI 系統最快將於明年夏天問世。這顯示 AI 自主迭代的速度正超乎預期。",
+      "url": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T09:10:47+00:00",
+      "keywords": [
+        "Anthropic",
+        "自我改進",
+        "AI 發展"
       ],
       "related": []
     },
@@ -186,6 +376,38 @@
       "related": []
     },
     {
+      "title": "你的 AI 認識我的 AI，「Muse 網路」解鎖助理協作新模式",
+      "summary": "Meta 建立了名為 Muse 網路的新系統，能夠讓使用者個人的 Muse 助理與信任之人的 Muse 相互連結。這項功能解鎖了 AI 助理之間跨人際協作的全新模式。",
+      "url": "https://technews.tw/2026/12/22/meta-introduces-muse-network/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T08:34:34+00:00",
+      "keywords": [
+        "Meta",
+        "Muse 網路",
+        "AI 助理",
+        "協作"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
+      "summary": "韓國積極推動自主 AI 服務以實現全民普及。韓國總統李在明強調，過度依賴海外 AI 服務形同放棄國家的數位主權。",
+      "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T08:30:00+00:00",
+      "keywords": [
+        "韓國",
+        "自主 AI",
+        "數位主權",
+        "李在明"
+      ],
+      "related": []
+    },
+    {
       "title": "Integrity 以低功耗邊緣 AI 模組加速四足機器人商業化",
       "summary": "Integrity 透過開發機器人專用邊緣 AI 運算模組與資料管理軟體，將「Airpass」模組應用於四足機器人以實現長時間運行。這項技術利用高能效晶片提升邊緣運算能力，有助於推動機器人的實際商用落地。",
       "url": "https://zdnet.co.kr/view/?no=20261222172543",
@@ -247,6 +469,38 @@
       "related": []
     },
     {
+      "title": "PQC、零信任成資安新重點，中華電明年擴編人力",
+      "summary": "AI 技術的快速發展降低了駭客攻擊門檻，並加速現有密碼學體系面臨安全威脅。因應後量子密碼學與零信任架構的需求，中華電信計畫於明年擴編相關資安人力。",
+      "url": "https://finance.technews.tw/2026/12/22/cht-pqc-zero-trust/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T08:14:21+00:00",
+      "keywords": [
+        "PQC",
+        "零信任",
+        "中華電信",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
+      "summary": "美國參眾兩院通過嚴格的晶片出口管制法案，引發歐洲嚴正譴責。這項法案可能威脅歐洲科技產業的自主權與發展。",
+      "url": "https://finance.technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T08:10:42+00:00",
+      "keywords": [
+        "晶片管制",
+        "美國",
+        "歐洲",
+        "半導體"
+      ],
+      "related": []
+    },
+    {
       "title": "Upstage遭遇駭客攻擊導致客戶資訊外洩，已完成阻斷並承諾防止再發",
       "summary": "南韓AI企業Upstage因外部駭客攻擊發生部分客戶個人資訊外洩事件，目前已完成防堵與阻斷。受影響的主要是開發者測試與結帳的Console平台用戶，約佔總數的1%。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218762",
@@ -274,6 +528,22 @@
         "ITSM",
         "AI attack",
         "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 資料商 Micro1 砸逾 1 億美元併購 OpenHands，估值飆至 80 億美元擴大資料版圖",
+      "summary": "AI 資料商 Micro1 宣布以超過 1 億美元收購代理式 AI 程式開發新創 OpenHands。這筆交易將助其擴大資料版圖，並推動公司估值大幅飆升至 80 億美元。",
+      "url": "https://technews.tw/2026/12/22/micro1-acquires-openhands-over-100m/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T08:05:35+00:00",
+      "keywords": [
+        "Micro1",
+        "OpenHands",
+        "AI 併購",
+        "agent"
       ],
       "related": []
     },
@@ -339,6 +609,22 @@
       "related": []
     },
     {
+      "title": "鴻海子公司攜川崎重工在台成立 AI 機器人公司，首攻製造與醫療",
+      "summary": "鴻海集團旗下廣宇科技宣佈與日本川崎重工簽署合作備忘錄，雙方將在台成立 AI 機器人公司。此舉旨在加速佈局實體 AI 市場，首波將主攻製造業與醫療領域的應用。",
+      "url": "https://finance.technews.tw/2026/12/22/foxconn-panpi-physical-ai/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T07:53:27+00:00",
+      "keywords": [
+        "鴻海",
+        "川崎重工",
+        "AI 機器人",
+        "Physical AI"
+      ],
+      "related": []
+    },
+    {
       "title": "Show GN：Snowpost - 在朋友樹上掛信就會生長的聖誕遊戲",
       "summary": "這是一個在聖誕節給朋友留信的趣味服務，並加入了豐富的遊戲元素。開發者在 AI 的協助下即時獲得回饋並迅速修正，打造出可愛的角色與服裝。",
       "url": "https://news.hada.io/topic?id=39494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -395,6 +681,36 @@
         "AI",
         "GPU",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "主打高 CP 值！月之暗面推 Kimi K3.2 Flash，每百萬 Token 輸入不到 10 元",
+      "summary": "中國 AI 新創月之暗面推出主打速度與低成本的新模型 Kimi K3.2 Flash。根據外媒報導，該模型的每百萬 Token 輸入價格不到 10 元人民幣。",
+      "url": "https://technews.tw/2026/12/22/moonshot-tencent-ai-models/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T07:41:12+00:00",
+      "keywords": [
+        "Moonshot AI",
+        "Kimi",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini 可匯入 ChatGPT 與 Claude 聊天紀錄，單檔上限 5GB",
+      "summary": "Google 為了積極爭取其他 AI 服務的使用者轉換平台，在 X 發文宣傳 Gemini 新增支援匯入 ChatGPT 與 Claude 的聊天紀錄，單一檔案大小上限為 5GB。",
+      "url": "https://technews.tw/2026/12/22/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T07:40:47+00:00",
+      "keywords": [
+        "Gemini",
+        "ChatGPT",
+        "Claude"
       ],
       "related": []
     },
@@ -475,6 +791,21 @@
       "related": []
     },
     {
+      "title": "貝瑞：AI 泡沫已破，Anthropic 幾可空、保險業不妙",
+      "summary": "電影《大賣空》主角原型麥可貝瑞認為人工智慧泡沫已經破裂，並點名 Anthropic 幾乎可以放空，同時警告保險業狀況不妙。這番言論對市場敲響了對 AI 估值的警鐘。",
+      "url": "https://finance.technews.tw/2026/12/22/michael-burry-says-the-ai-bubble-has-burst/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T07:30:42+00:00",
+      "keywords": [
+        "AI 泡沫",
+        "Anthropic",
+        "麥可貝瑞"
+      ],
+      "related": []
+    },
+    {
       "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
       "summary": "Google推出Antigravity行動版，讓開發者能用手機遠端指揮電腦上的AI代理人寫程式與審查程式碼。任務也能交由雲端環境執行，即使個人電腦關機開發工作仍可持續進行。",
       "url": "https://www.ithome.com.tw/news/181561",
@@ -516,6 +847,21 @@
         "Claude Code",
         "Hacker News",
         "AI Coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "免回電腦也能管 AI 代理，Google 推出 Android 與 iOS 版 Antigravity 原生 App",
+      "summary": "Google 宣布旗下 Antigravity 正式推出 Android 與 iOS 原生行動應用程式。讓使用者即使不在電腦前，也能透過手機直接管理 AI 代理。",
+      "url": "https://technews.tw/2026/12/22/google-antigravity-mobile-remote-ai-agents/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T07:20:51+00:00",
+      "keywords": [
+        "Google",
+        "Antigravity",
+        "AI Agents"
       ],
       "related": []
     },
@@ -565,6 +911,36 @@
       "related": []
     },
     {
+      "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
+      "summary": "輝達執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司。他強調，嚴格遵守法律與出口管制只是確保國家安全的第一步。",
+      "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T07:10:49+00:00",
+      "keywords": [
+        "NVIDIA",
+        "黃仁勳",
+        "出口管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "Citadel 看淡 AI 應驗、今逆勢翻多：AI 代理看大好",
+      "summary": "造市商 Citadel Securities 觀察發現，隨著多款新一代 AI 模型問世，Token 價格呈現下跌趨勢。基於此現象，他們對 AI 代理的發展前景轉為非常樂觀。",
+      "url": "https://finance.technews.tw/2026/12/22/citadel-%e7%9c%8b%e6%b7%a1-ai-%e6%87%89%e9%a9%97%e3%80%81%e4%bb%8a%e9%80%86%e5%8b%a2%e7%bf%bb%e5%a4%9a%ef%bc%9aai-%e4%bb%a3%e7%90%86%e7%9c%8b%e5%a4%a7%e5%a5%bd/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T07:00:07+00:00",
+      "keywords": [
+        "Citadel Securities",
+        "AI 代理",
+        "Token"
+      ],
+      "related": []
+    },
+    {
       "title": "強化 AI 晶片對中輸出管制的法案獲美國國會兩院通過",
       "summary": "美國參眾兩院皆全票通過了旨在強化人工智慧晶片對中國出口管制的「2026 年出口管制現代化法案」。該法案隨後將提交給美國總統簽署正式生效。這將進一步收緊先進半導體技術流向中國的管道。",
       "url": "https://gigazine.net/news/20261222-house-passes-export-controls-modernization-act/",
@@ -576,6 +952,21 @@
         "export controls",
         "AI chips",
         "US China"
+      ],
+      "related": []
+    },
+    {
+      "title": "【資安日報】12月22日，Samba存在重大漏洞，攻擊者無須帳號就可能取得敏感資料或執行任意程式碼",
+      "summary": "Samba 的 Windows 服務控制管理員 RPC 介面及 Active Directory 網域控制站 LDAP 伺服器存在兩項重大漏洞。這可能讓未經驗證的攻擊者讀取伺服器敏感資料或以 root 權限執行程式碼。",
+      "url": "https://www.ithome.com.tw/news/181565",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T14:54:00+08:00",
+      "keywords": [
+        "Samba",
+        "資安漏洞",
+        "RPC"
       ],
       "related": []
     },
@@ -625,6 +1016,21 @@
       "related": []
     },
     {
+      "title": "黃仁勳籲用免費 AI 防駭，CPO 出貨、Vera Rubin 量產",
+      "summary": "輝達執行長黃仁勳在復職後首度專訪中，強調企業 99% 的網路安全工作可藉由免費 AI 工具防範。同時他也透露了 CPO 出貨與 Vera Rubin 量產的最新進展。",
+      "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-urges-use-of-free-ai-tools-for-cybersecurity/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T06:40:00+00:00",
+      "keywords": [
+        "NVIDIA",
+        "黃仁勳",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "預計 2027 年企業教育預算與今年持平，但將擴大 AI 教育投資",
       "summary": "根據南韓企業教育專門機構休內特的調查顯示，多數企業在 2027 年將維持原有的教育預算水準，但有超過半數傾向增加 AI 相關教育的投資。這顯示出企業在面臨技術轉型時，正加速推動員工的 AI 職能培訓。整體企業對於 AI 人才培育的重視程度正持續升高。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218759",
@@ -636,6 +1042,21 @@
         "AI education",
         "L&D",
         "enterprise"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 網路升級推動網通 ASIC Chiplet 化，高速互連、先進封裝需求升溫",
+      "summary": "隨著 AI 資料中心持續擴建，帶動網通晶片朝高頻寬、低延遲及低功耗方向發展。這股趨勢推動了網通 ASIC 走向 Chiplet 化，並使高速互連與先進封裝需求大幅升溫。",
+      "url": "https://technews.tw/2026/12/22/ai-network-upgrade-networking-asic-chiplet-high-speed-interconnect-advanced-packaging/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T06:35:33+00:00",
+      "keywords": [
+        "ASIC",
+        "Chiplet",
+        "先進封裝"
       ],
       "related": []
     },
@@ -682,6 +1103,36 @@
         "AI generated",
         "ethics",
         "survey"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國會通過最嚴晶片管制法案，重點一次看",
+      "summary": "攸關 AI 研發所需半導體晶片的出口管制包裹法案，已先後獲美國參、眾兩院通過並將送交總統簽署。這項立法反映出美國對關鍵半導體技術的最嚴格防堵態度。",
+      "url": "https://finance.technews.tw/2026/12/22/us-congress-passes-strictest-chip-control-bill/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T06:20:05+00:00",
+      "keywords": [
+        "美國國會",
+        "晶片管制",
+        "半導體"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 雲端發文認 AI 搜尋侵蝕點擊遭急刪，官方歸咎編輯疏失滅火",
+      "summary": "Google 雲端部落格曾發文承認 AI 搜尋侵蝕了網站點擊率，但該文章隨後遭到緊急刪除。官方對此滅火，將文章下架歸咎於編輯疏失。",
+      "url": "https://technews.tw/2026/12/22/google-admits-ai-search-traffic-decline/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T06:10:30+00:00",
+      "keywords": [
+        "Google Cloud",
+        "AI 搜尋",
+        "點擊率"
       ],
       "related": []
     },
@@ -792,6 +1243,21 @@
       "related": []
     },
     {
+      "title": "EFF 推出免費開源擴充功能「Just the Links」，移除搜尋頂端 AI 摘要並保留實用功能",
+      "summary": "電子前線基金會推出名為「Just the Links」的免費開源瀏覽器擴充功能。該工具主打讓使用者能移除搜尋引擎頂端的 AI 摘要，同時保留實用的搜尋連結功能。",
+      "url": "https://technews.tw/2026/12/22/eff-open-source-extension-google-bing-pure-link-search/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T06:00:45+00:00",
+      "keywords": [
+        "EFF",
+        "Just the Links",
+        "擴充功能"
+      ],
+      "related": []
+    },
+    {
       "title": "Epic Games 將禁止他人使用自家產品進行 AI 訓練，適用於 Fortnite 等產品",
       "summary": "開發《Fortnite》的 Epic Games 更新服務條款，禁止將自家授權產品用於 AI 訓練。此舉引發雙重標準的質疑，但執行長對此進行了反論與解釋。",
       "url": "https://gigazine.net/news/20261222-epic-games-ai-training-tos/",
@@ -836,6 +1302,21 @@
       "related": []
     },
     {
+      "title": "OpenAI 今年發表 51 款模型近每週一款，最新兩款僅限申請獲選客戶",
+      "summary": "OpenAI 向媒體透露今年已發表 51 款模型，頻率接近每週一款。其中 21 日登場的 GPT-6.2 Cyber 等最新模型僅限申請獲選的客戶使用。",
+      "url": "https://technews.tw/2026/12/22/openai-released-51-ai-models-this-year-nearly-one-a-week/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T05:50:13+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "模型發表"
+      ],
+      "related": []
+    },
+    {
       "title": "AWS 與 NVIDIA 攜手培育實體 AI 新創，支援機器人商業化",
       "summary": "亞馬遜網路服務與 NVIDIA 共同合作推動全球機器人與實體 AI 新創的培育計畫。雙方將提供從 AI 模型訓練、模擬到實際產業現場部署的技術開發支援，藉此加速機器人的商業化進程。相關的「實體 AI 펠로우십」3 期計畫已開始接受申請。",
       "url": "https://zdnet.co.kr/view/?no=20261222144923",
@@ -867,6 +1348,36 @@
       "related": []
     },
     {
+      "title": "輝達 130 億美元併購 Hugging Face 添變數，美重量級參議員籲司法部出手阻擋",
+      "summary": "美國參議院四名民主黨重量級議員呼籲司法部，針對輝達擬以 130 億美元收購開源 AI 平台 Hugging Face 的交易採取行動阻擋。這項指標性併購案因此增添了濃厚變數。",
+      "url": "https://technews.tw/2026/12/22/nvidia-hugging-face-acquisition-blocked-us-senators/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T05:30:25+00:00",
+      "keywords": [
+        "NVIDIA",
+        "Hugging Face",
+        "併購"
+      ],
+      "related": []
+    },
+    {
+      "title": "防堵自家漏洞！美商務部擬祭新規，禁止中企使用美國雲端服務",
+      "summary": "美國持續收緊對中國人工智慧運算資源的管制，除了限制高階 AI 晶片出口外，也將進一步把管制範圍擴大至雲端服務。此舉旨在防堵現有出口管制的漏洞。",
+      "url": "https://technews.tw/2026/12/22/ai-us-cloud-access/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T05:25:15+00:00",
+      "keywords": [
+        "美商務部",
+        "雲端服務",
+        "晶片管制"
+      ],
+      "related": []
+    },
+    {
       "title": "南韓科學技術情報通信部有條件批准 SK Broadband 拆分 AIDC 法人",
       "summary": "南韓政府有條件批准了 SK Broadband 的資料中心與海底電纜業務分拆計畫。為了確保成長業務分離後現有通訊業務投資不受影響，官方賦予其在 5 年內投資超過 4 兆 1700 韓元的義務。此舉旨在成立專門的 AI 基礎設施企業 SK Horizon。",
       "url": "https://zdnet.co.kr/view/?no=20261222142151",
@@ -878,6 +1389,21 @@
         "SK Broadband",
         "SK Horizon",
         "AIDC"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公布",
+      "summary": "OpenAI 開放部分通過審核的資安團隊存取 GPT-6.2 Cyber，同時減少旗下模型對資安任務的拒絕情況。這項針對資安領域的更新尚未公布具體費用。",
+      "url": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T05:20:18+00:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "資安"
       ],
       "related": []
     },
@@ -897,6 +1423,21 @@
       "related": []
     },
     {
+      "title": "Google 密集推 AI 新產品，Alphabet 股價添動能",
+      "summary": "Google 近期密集推出人工智慧新模型及個人 AI 助理，有助於扭轉市場對其在 AI 競賽中落後的疑慮。這項產品攻勢也為母公司 Alphabet 的股價增添了上漲動能。",
+      "url": "https://finance.technews.tw/2026/12/22/google-unveils-new-ai-products-boosting-alphabet-shares/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T05:10:02+00:00",
+      "keywords": [
+        "Google",
+        "Alphabet",
+        "AI 助理"
+      ],
+      "related": []
+    },
+    {
       "title": "透過 AI「Muse」直接上架 Mercari 商品：新增專用連接器",
       "summary": "使用者現在可以在 Muse 的連接器設定畫面中登入 Mercari 並授予存取權限。這讓使用者能直接透過 Muse 進行商品上架與管理已上架的商品。",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
@@ -908,6 +1449,21 @@
         "Muse",
         "Mercari",
         "connector"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國 AI 業獲利上半年飆漲下半年暴跌，德媒：官方投資不縮水",
+      "summary": "儘管中國經濟受到房地產低迷與消費疲軟拖累，布局人工智慧的投資者在今年初享有一波獲利飆漲，但隨後下半年出現暴跌。德國之聲報導指出，官方對 AI 的投資力道並未因此縮水。",
+      "url": "https://technews.tw/2026/12/22/china-ai-profits-surge-then-plunge-german-media-investment-steady/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T05:00:06+00:00",
+      "keywords": [
+        "中國",
+        "AI 投資",
+        "獲利"
       ],
       "related": []
     },
@@ -1081,6 +1637,21 @@
       "related": []
     },
     {
+      "title": "惡意技能攻占 skills.sh 熱門榜，Windows 使用者密碼恐遭竊",
+      "summary": "供 Agent 使用的各項技能由於容易安裝與信任，遭到惡意程式入侵熱門榜單。當使用者不慎加入這些技能時，Windows 使用者的密碼恐面臨遭竊風險。",
+      "url": "https://infosecu.technews.tw/2026/12/22/massive-campaign-on-skills-sh-uses-over-8000-top-rated-malicious-skills-to-deliver-a-windows-infostealer/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T04:34:36+00:00",
+      "keywords": [
+        "AI Agents",
+        "skills.sh",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "中國 AI「Kimi K3.2 Flash」登場，兼顧成本效益與 Kimi K3.1 Pro 同等效能且將開源",
       "summary": "中國企業 Moonshot AI 發表了 AI 模型「Kimi K3.2 Flash」，這是 Kimi 系列中首款重視成本效益的 Flash 模型。官方表示其具備與 Kimi K3.1 Pro 同等的效能，並預計於近期以開源權重（Open-weight）模型形式公開。",
       "url": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
@@ -1092,6 +1663,21 @@
         "Moonshot AI",
         "Kimi K3.2 Flash",
         "開放權重"
+      ],
+      "related": []
+    },
+    {
+      "title": "記憶體占平價手機物料成本近六成，低價 Android 機型面臨消失危機",
+      "summary": "AI 熱潮造成的記憶體短缺正衝擊低價電子產品，記憶體已占平價手機物料成本近 60%。這使得低價 Android 機型正面臨可能消失的嚴峻危機。",
+      "url": "https://technews.tw/2026/12/22/how-the-ram-crisis-is-destroying-budget-friendly-tech/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T04:30:40+00:00",
+      "keywords": [
+        "記憶體",
+        "Android",
+        "物料成本"
       ],
       "related": []
     },
@@ -1122,6 +1708,36 @@
         "生成式AI",
         "Studio Metacell",
         "K-콘텐츠"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳 DeepSeek 將首次向一般用戶收費，按用量計費",
+      "summary": "中國人工智慧公司 DeepSeek 傳出將首次向一般用戶收取費用，並採取按實際用量計費的方式。這項動態反映出 AI 服務在營運成本壓力下，逐步轉向商業化變現。",
+      "url": "https://technews.tw/2026/12/22/deepseek-reportedly-plans-first-paid-service-for-general-users/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T04:20:03+00:00",
+      "keywords": [
+        "DeepSeek",
+        "收費",
+        "用量計費"
+      ],
+      "related": []
+    },
+    {
+      "title": "資料中心建置遇阻，OpenAI、甲骨文天然氣管線再延 3 個月",
+      "summary": "AI 資料中心業者為加速取得電力轉向現地發電，但自建電力也面臨基礎設施建置瓶頸。根據外電報導，甲骨文與 OpenAI 的天然氣管線建置工程再度延遲 3 個月。",
+      "url": "https://technews.tw/2026/12/22/openai-oracle-gas-pipeline-delayed-data-center/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-22T04:05:03+00:00",
+      "keywords": [
+        "OpenAI",
+        "Oracle",
+        "資料中心"
       ],
       "related": []
     },
@@ -2626,6 +3242,21 @@
       "related": []
     },
     {
+      "title": "SyncStream：隱式雙視角影片串流",
+      "summary": "介紹 SyncStream 這種隱式少步驟模型，能以每個分塊四個去噪步驟共同生成動態場景的雙視角影片。這項技術能串流文字轉雙視角生成，第一張畫格在大約一秒內即可準備就緒。",
+      "url": "https://huggingface.co/papers/2612.35477",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "SyncStream",
+        "video streaming",
+        "denoising"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -2758,6 +3389,36 @@
         "Coding agents",
         "ProgramBench Pro",
         "GUI applications"
+      ],
+      "related": []
+    },
+    {
+      "title": "錨定你的資料：具備端對端檢索增強生成獨特支援的基礎合成監督",
+      "summary": "檢索增強生成（RAG）的合成訓練資料通常只檢查生成的答案是否被對應段落回答，卻忽略語料庫中相鄰段落是否也能完美回答。當相鄰段落也能回答時，會對檢索器造成不良影響。",
+      "url": "https://huggingface.co/papers/2612.32148",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "RAG",
+        "synthetic data",
+        "retriever"
+      ],
+      "related": []
+    },
+    {
+      "title": "RealQ-Bench：評估 AI 代理在自主量子實驗室核心任務上的表現",
+      "summary": "為了讓 AI 代理自主執行量子實驗，必須評估其設計電路、適應硬體限制及利用噪聲測量來決定下一步測試的能力。現有基準很少評估擅長電路設計的代理是否也能從中推斷物理參數。",
+      "url": "https://huggingface.co/papers/2612.34082",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "RealQ-Bench",
+        "quantum laboratories"
       ],
       "related": []
     },
@@ -9958,53 +10619,6 @@
         "AI weapons"
       ],
       "related": []
-    },
-    {
-      "title": "NVIDIA 要求確認「客戶的客戶」，美國將 MegaSpeed 相關企業列入制裁",
-      "summary": "NVIDIA 要求 AI 雲端業者必須確認使用其晶片之「客戶的客戶」，以防止中國透過轉租管道繞過 AI 晶片限制。同時，美國政府也將 MegaSpeed 相關企業新增至出口管制名單中。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218645",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T19:25:56+09:00",
-      "keywords": [
-        "NVIDIA",
-        "出口管制",
-        "AI 晶片",
-        "雲端"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 與 Anthropic 前研究員指控：安全驗證僅為模型上市的過場程序",
-      "summary": "美國 4 個州的法務長官提起訴訟，要求暫停高風險 AI 開發並實施獨立安全驗證。公開的內部證言指出，OpenAI 與 Anthropic 為避免在競爭中落後，放寬了安全標準並包裝驗證結果。這顯示安全驗證在這些企業中已淪為確保模型能順利推出的制式流程。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218648",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T19:20:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "AI safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-6.3 Astra 僅花 20 分鐘成功還原被碎紙機絞碎的文件",
-      "summary": "OpenAI 的最新模型「GPT-6.3 Astra」透過拍攝被碎紙機絞碎的紙張照片，成功還原了原始文件。這項展現 AI 強大視覺能力的實驗引發了外界對個人情報保護的新擔憂。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218644",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T19:02:40+09:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "電腦視覺",
-        "個人情報保護"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10045,15 +10659,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
-      "count": 26,
+      "count": 29,
       "error": null
     },
     "nvidia_dev": {
@@ -10085,7 +10699,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "wired_ai": {
@@ -10097,7 +10711,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
