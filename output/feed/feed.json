@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-22T17:01:27.125565+08:00",
+  "updated_at": "2026-12-22T17:30:58.592402+08:00",
   "entries": [
+    {
+      "title": "具中國背景的 ARTEX 攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
+      "summary": "駭客組織利用 ARTEX 等 AI 自主攻擊框架（AOF），鎖定美國半導體與供應鏈機構進行滲透。攻擊主要透過濫用遭竊的高權限憑證與 API 權杖，顯示出新型態自動化攻擊的威脅升級。",
+      "url": "https://www.ithome.com.tw/news/181575",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T17:25:00+08:00",
+      "keywords": [
+        "ARTEX",
+        "AOF",
+        "Okta"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 遭遇開發人員反彈：刪除程式碼提案獲史上最多迴響",
+      "summary": "Anthropic 日前公開新程式語言 Rattle 後，其 GitHub 儲存庫出現了要求刪除全部 1327 萬行程式碼的提案並創下歷史最多回應紀錄。這反映出開發者對於 AI 相關研究限制政策與軟體使用權限的不滿與爭議。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T18:08:06+09:00",
+      "keywords": [
+        "Anthropic",
+        "Rattle",
+        "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 預期明年夏天 RSI 將全面展開：AI 自我改進「速度限制」首次試驗",
+      "summary": "Anthropic 內部預期最快明年夏天 AI 將具備相當程度的「遞歸自我改進（RSI）」能力，同時首度公開新模型投入次世代 AI 開發前的 14 天等待期試驗。這象徵著 AI 自主迭代能力正朝向經濟價值任務邁進，備受業界關注。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218769",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T18:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "RSI",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "亞馬遜首次允許外部 AI 代理進行商品搜尋，結帳仍在自家平臺進行",
       "summary": "過去封閉外部 AI 訪問的亞馬遜，首次與個人 AI 助手「Instinct」合作，允許其提供商品搜尋與推薦服務。不過，實際的購買與結帳動作依然必須在亞馬遜自身的平臺上進行。",
@@ -66,6 +111,22 @@
       "related": []
     },
     {
+      "title": "Integrity 以低功耗邊緣 AI 模組加速四足機器人商業化",
+      "summary": "Integrity 透過開發機器人專用邊緣 AI 運算模組與資料管理軟體，將「Airpass」模組應用於四足機器人以實現長時間運行。這項技術利用高能效晶片提升邊緣運算能力，有助於推動機器人的實際商用落地。",
+      "url": "https://zdnet.co.kr/view/?no=20261222172543",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T17:29:24+09:00",
+      "keywords": [
+        "Integrity",
+        "邊緣 AI",
+        "Airpass",
+        "Qualcomm"
+      ],
+      "related": []
+    },
+    {
       "title": "Reflection AI向企業提供預先訓練模型，支援客製化AI開發",
       "summary": "美國AI新創Reflection AI開始向企業提供高達8390億參數的預訓練大模型「Beam 2.0 Base」。此舉旨在讓具備研究能力的企業省去高昂的預訓練成本，並直接掌握模型權重以開發客製化AI。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218763",
@@ -77,6 +138,21 @@
         "Reflection AI",
         "Beam 2.0 Base",
         "預訓練模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "[ZD SW 今日] NIA 檢視數位包容法實施第一年成果",
+      "summary": "韓國智慧資訊社會振興院（NIA）舉辦了「2026年數位包容論壇會議」，檢視數位包容法實施首年的政策成果並討論改善 AI 無障礙性。此舉有助於推動社會各群體對人工智慧技術的公平使用。",
+      "url": "https://zdnet.co.kr/view/?no=20261222171939",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T17:19:52+09:00",
+      "keywords": [
+        "NIA",
+        "AI",
+        "數位包容法"
       ],
       "related": []
     },
@@ -2445,6 +2521,36 @@
       "related": []
     },
     {
+      "title": "GameCrafter：用於多玩法遊戲世界生成的代理框架",
+      "summary": "這項研究提出了 GameCrafter 代理框架，旨在解決自動化遊戲創作中多數系統僅能產生孤立素材或單一玩法且往往無法遊玩的問題。這對於推進生成式模型在互動式娛樂應用的發展具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.31544",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "GameCrafter",
+        "generative models",
+        "agentic workflows"
+      ],
+      "related": []
+    },
+    {
+      "title": "點擊過去：螢幕歷史紀錄何時會誤導電腦使用代理",
+      "summary": "研究發現，當電腦使用代理（CUAs）將螢幕歷史紀錄前置到當前畫標格時，會將點擊拉向移動目標過去的位置。這項發現揭示了串流影音與靜態截圖在代理操作上的盲點，對提升操作準確性至關重要。",
+      "url": "https://huggingface.co/papers/2612.33907",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Computer-use agents",
+        "OpenAI",
+        "Skydive"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -2562,6 +2668,21 @@
         "diffusion models",
         "image morphing",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "ProgramBench Pro：編碼代理能重建真實世界的 GUI 應用程式嗎？",
+      "summary": "文章探討了編碼代理在獨立建構完整、真實世界軟體方面的能力尚未獲得充分評估的問題。這有助於未來更準確地衡量 AI 代理在實際軟體開發中的表現與侷限性。",
+      "url": "https://huggingface.co/papers/2612.33947",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Coding agents",
+        "ProgramBench Pro",
+        "GUI applications"
       ],
       "related": []
     },
@@ -9840,22 +9961,6 @@
         "agent"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 發表 GPT-Live-1.2，支援影音同步處理並應用於 dot 通話",
-      "summary": "OpenAI 發表全二重語音 AI 模型 GPT-Live-1.2，能同時處理聽覺、發話與即時影像辨識。該功能已陸續向付費訂閱用戶推出，並整合至 iOS、Android 及 dot 語音通話中。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-19T18:13:57+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-Live-1.2",
-        "即時影像",
-        "語音模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9896,7 +10001,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hn": {
@@ -9904,7 +10009,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 23,
+      "count": 26,
       "error": null
     },
     "nvidia_dev": {
@@ -9948,7 +10053,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
