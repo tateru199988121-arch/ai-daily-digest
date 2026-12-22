@@ -2,7 +2,9 @@
 set -euo pipefail
 
 TEST_CMD="${TEST_CMD:-python -m pytest -q}"
-PIP_CMD="${PIP_CMD:-pip install -r requirements.txt}"
+PIP_CMD="${PIP_CMD:-}"
+BASE_PYTHON="$(command -v python || command -v python3)"
+BASE_PATH="$PATH"
 
 write_output() {
   if [ -n "${GITHUB_OUTPUT:-}" ]; then
@@ -17,7 +19,8 @@ if bash -c "$TEST_CMD" </dev/null; then
 fi
 
 TMP_DIR="$(mktemp -d)"
-trap 'rm -rf "$TMP_DIR"' EXIT
+CANDIDATE_ENV=""
+trap 'rm -rf "$TMP_DIR"; if [ -n "$CANDIDATE_ENV" ]; then rm -rf "$CANDIDATE_ENV"; fi' EXIT
 
 MANAGED_FILE="$TMP_DIR/managed_files.txt"
 COMMITS_FILE="$TMP_DIR/commits.txt"
@@ -81,12 +84,40 @@ while IFS= read -r commit; do
 
   restore_tree "$commit"
 
-  if bash -c "$TEST_CMD" </dev/null; then
-    # 若採用版本的 requirements.txt 與目前 HEAD 不同，重新安裝依賴
-    if ! git diff --quiet HEAD "$commit" -- requirements.txt 2>/dev/null; then
-      if [ -f requirements.txt ]; then
-        bash -c "$PIP_CMD" </dev/null
+  export PATH="$BASE_PATH"
+  if [ -n "$CANDIDATE_ENV" ]; then
+    rm -rf "$CANDIDATE_ENV"
+    CANDIDATE_ENV=""
+  fi
+
+  dependency_file=""
+  if [ -f requirements.lock ]; then
+    dependency_file=requirements.lock
+  elif [ -f requirements.txt ]; then
+    dependency_file=requirements.txt
+  fi
+
+  if [ -n "$dependency_file" ]; then
+    CANDIDATE_ENV="$(mktemp -d "${RUNNER_TEMP:-${TMPDIR:-/tmp}}/digest-fallback.XXXXXXXX")"
+    if ! "$BASE_PYTHON" -m venv "$CANDIDATE_ENV" </dev/null; then
+      echo "::warning::無法建立候選版本的 Python 環境。"
+      continue
+    fi
+    export PATH="$CANDIDATE_ENV/bin:$BASE_PATH"
+    if [ -n "$PIP_CMD" ]; then
+      if ! bash -c "$PIP_CMD" </dev/null; then
+        continue
       fi
+    elif ! python -m pip install -r "$dependency_file" </dev/null; then
+      echo "::warning::候選版本依賴安裝失敗，繼續測試更早的版本。"
+      continue
+    fi
+  fi
+
+  if bash -c "$TEST_CMD" </dev/null; then
+    if [ -n "$CANDIDATE_ENV" ] && [ -n "${GITHUB_PATH:-}" ]; then
+      printf '%s\n' "$CANDIDATE_ENV/bin" >> "$GITHUB_PATH"
+      CANDIDATE_ENV=""
     fi
 
     short_sha="$(git rev-parse --short "$commit")"

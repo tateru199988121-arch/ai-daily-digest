@@ -1,21 +1,31 @@
-name: Auto Update AI Daily Digest
+name: Podcast 自動更新與每日檢查
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    # 避開 GitHub Actions :00 / :30 尖峰負載，改在每小時 :13 與 :43 執行（每 30 分鐘一次）
+    - cron: "13,43 * * * *"
+    # 台灣時間 07:07 專屬早報與 4 國 Podcast 備援排程（UTC 23:07）
+    - cron: "7 23 * * *"
   workflow_dispatch:
     inputs:
       force_podcast:
         description: "是否強制重新生成今日 Podcast MP3"
         required: false
-        default: "false"
+        type: boolean
+        default: false
       podcast_langs:
         description: "要產出的語言（預設 zh-TW,ja,ko,en）"
         required: false
+        type: string
         default: "zh-TW,ja,ko,en"
+      test_alert:
+        description: "測試失敗通知（略過更新，直接讓每日檢查失敗）"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
-  contents: write
+  contents: read
 
 concurrency:
   group: "ai-daily-auto-update"
@@ -23,34 +33,48 @@ concurrency:
 
 jobs:
   update-and-publish:
+    if: ${{ !inputs.test_alert }}
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    outputs:
+      code: ${{ steps.code-guard.outputs.code }}
+      good_commit: ${{ steps.code-guard.outputs.good_commit }}
+      refresh_status: ${{ steps.refresh.outputs.status }}
     steps:
       - name: Checkout main branch
         uses: actions/checkout@v4
         with:
           # 兩次執行排隊時，後一次要從最新的 main 開始，否則會重做節目且推送被拒
           ref: main
+          persist-credentials: false
           fetch-depth: 0
 
-      - name: Set up Python 3.12
+      - name: Set up Python 3.12.16
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.12.16"
           cache: "pip"
+          cache-dependency-path: requirements.lock
 
       - name: Install dependencies
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install -r requirements.txt
+          python -m pip install -r requirements.lock
 
       - name: Run unit tests guard
-        run: pytest -q
+        id: code-guard
+        run: bash .github/scripts/use_good_code.sh
 
-      - name: Fetch AI sources (incl. optional X/Grok), summarize, build multi-lang Podcasts & site
+      - name: Fetch AI sources and update digests
+        id: refresh
         env:
-          GITHUB_TOKEN: ${{ github.token }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          GEMINI_PRICED_MODEL: ${{ vars.GEMINI_PRICED_MODEL }}
+          GEMINI_INPUT_USD_PER_MILLION: ${{ vars.GEMINI_INPUT_USD_PER_MILLION }}
+          GEMINI_OUTPUT_USD_PER_MILLION: ${{ vars.GEMINI_OUTPUT_USD_PER_MILLION }}
+          GEMINI_REQUEST_WARN_USD: ${{ vars.GEMINI_REQUEST_WARN_USD }}
           SITE_URL: "https://aidailycast.com/"
           X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
           X_LIST_ID: ${{ secrets.X_LIST_ID }}
@@ -63,24 +87,51 @@ jobs:
         run: |
           if [ -z "$GEMINI_API_KEY" ]; then
             echo "⚠️ 尚未設定 GEMINI_API_KEY Secret，僅重建現有靜態網站。"
-            python -m site_builder.build --with-feeds --site-url "$SITE_URL"
+            echo "status=skipped" >> "$GITHUB_OUTPUT"
+          elif python -m cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL"; then
+            echo "status=success" >> "$GITHUB_OUTPUT"
           else
-            python -m cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL"
-            FORCE_FLAG=""
-            if [ "${{ inputs.force_podcast }}" = "true" ]; then
-              FORCE_FLAG="--force"
-            fi
-            LANGS="${{ inputs.podcast_langs || 'zh-TW,ja,ko,en' }}"
-            python -m cli.podcast --release-repo "$GITHUB_REPOSITORY" --langs "$LANGS" --backend gemini --tts auto --keep-latest 5 $FORCE_FLAG || {
-              status=$?
-              if [ "$status" -ne 1 ]; then exit "$status"; fi
-              echo "⚠️ Podcast 生成略過，保留既有網站"
-            }
-            python -m site_builder.build --with-feeds --site-url "$SITE_URL"
+            echo "status=degraded" >> "$GITHUB_OUTPUT"
+            echo "::warning::cli.update 部分步驟遇暫時錯誤，繼續檢查 Podcast 與重建網站"
           fi
+
+      - name: Generate and upload multilingual Podcasts
+        if: steps.refresh.outputs.status != 'skipped'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          FORCE_PODCAST: ${{ inputs.force_podcast }}
+          PODCAST_LANGS: ${{ inputs.podcast_langs || 'zh-TW,ja,ko,en' }}
+        run: |
+          force_args=()
+          if [ "$FORCE_PODCAST" = "true" ]; then
+            force_args+=(--force)
+          fi
+          python -m cli.podcast --release-repo "$GITHUB_REPOSITORY" --langs "$PODCAST_LANGS" --backend gemini --tts auto --keep-latest 5 "${force_args[@]}" || {
+            status=$?
+            if [ "$status" -ne 1 ]; then exit "$status"; fi
+            echo "⚠️ Podcast 生成略過，保留既有網站"
+          }
+
+      - name: Build static site
+        env:
+          SITE_URL: "https://aidailycast.com/"
+        run: |
+          python -m site_builder.build --with-feeds --site-url "$SITE_URL"
           rm -f public/themes.html public/assets/themes.css
 
+      - name: Post published episode links to Bluesky
+        if: steps.refresh.outputs.status != 'skipped'
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          PODCAST_LANGS: ${{ inputs.podcast_langs || 'zh-TW,ja,ko,en' }}
+        run: python -m cli.social --langs "$PODCAST_LANGS" || echo "⚠️ Bluesky 自動推播略過"
+
       - name: Commit updated output state to main
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -89,10 +140,15 @@ jobs:
           git ls-files --deleted -z -- 'output/podcast/*.mp3' | xargs -0 -r git rm --cached --
           if ! git diff --cached --quiet; then
             git commit -m "chore: auto update AI digest $(date -u '+%Y-%m-%d %H:%M UTC')"
+            GIT_CONFIG_COUNT=1 \
+            GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
+            GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')" \
             git push origin main
           fi
 
       - name: Deploy static site to gh-pages branch
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           TMP_DIR="$(mktemp -d)"
           cp -R public/. "$TMP_DIR/"
@@ -103,5 +159,72 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "deploy: $(date -u '+%Y-%m-%d %H:%M UTC')"
-          git remote add origin "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git"
-          git push --force origin gh-pages
+          git remote add origin "https://github.com/$GITHUB_REPOSITORY.git"
+          GIT_CONFIG_COUNT=1 \
+            GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
+            GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')" \
+            git push --force origin gh-pages
+
+  daily-check:
+    name: 每日節目檢查
+    needs: update-and-publish
+    if: always()
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Test alert notification
+        if: ${{ inputs.test_alert }}
+        run: |
+          echo "這是測試通知，節目沒有問題"
+          echo "這是測試通知，節目沒有問題" >> "$GITHUB_STEP_SUMMARY"
+          echo "::error title=每日節目檢查::這是測試通知，節目沒有問題"
+          exit 1
+
+      - name: Get Taipei date
+        id: taipei-date
+        if: ${{ !inputs.test_alert }}
+        run: echo "date=$(TZ=Asia/Taipei date +%F)" >> "$GITHUB_OUTPUT"
+
+      - name: Look up today's daily check
+        id: daily-check-cache
+        if: ${{ !inputs.test_alert }}
+        uses: actions/cache/restore@v4
+        with:
+          path: ${{ runner.temp }}/daily-check.marker
+          key: daily-check-${{ steps.taipei-date.outputs.date }}
+          lookup-only: true
+
+      - name: Checkout main branch
+        if: ${{ !inputs.test_alert && steps.daily-check-cache.outputs.cache-hit != 'true' }}
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - name: Set up Python 3.12.16
+        if: ${{ !inputs.test_alert && steps.daily-check-cache.outputs.cache-hit != 'true' }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12.16"
+
+      - name: Run daily health check
+        id: health-check
+        if: ${{ !inputs.test_alert && steps.daily-check-cache.outputs.cache-hit != 'true' }}
+        env:
+          UPDATE_RESULT: ${{ needs.update-and-publish.result }}
+          CODE_STATUS: ${{ needs.update-and-publish.outputs.code }}
+          GOOD_COMMIT: ${{ needs.update-and-publish.outputs.good_commit }}
+          REFRESH_STATUS: ${{ needs.update-and-publish.outputs.refresh_status }}
+        run: python -m cli.health_check --wait-seconds 90 --check-feed
+
+      - name: Mark today's daily check
+        if: ${{ always() && steps.health-check.outputs.checked == 'true' }}
+        run: touch "$RUNNER_TEMP/daily-check.marker"
+
+      - name: Save today's daily check
+        if: ${{ always() && steps.health-check.outputs.checked == 'true' }}
+        uses: actions/cache/save@v4
+        with:
+          path: ${{ runner.temp }}/daily-check.marker
+          key: daily-check-${{ steps.taipei-date.outputs.date }}

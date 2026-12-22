@@ -242,3 +242,23 @@ def test_test_cmd_reading_stdin_does_not_consume_commit_list(tmp_path):
     assert outputs.get("code") == "fallback"
     assert outputs.get("good_commit") == sha_a
     assert (repo / "a.txt").read_text(encoding="utf-8") == "GOOD\n"
+
+
+def test_fallback_installs_candidate_dependencies_before_tests(tmp_path):
+    """候選測試須在該版依賴安裝後執行，才可被選為發布程式。"""
+    repo = _init_repo(tmp_path)
+    (repo / "requirements.txt").write_text("pkg==1.0\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-m", "candidate declares v1")
+    (repo / "requirements.txt").write_text("pkg==2.0\n")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-m", "head declares v2")
+
+    (repo / "installed").write_text("pkg==2.0\n")
+    proc, outputs = _run_script(
+        repo,
+        "grep -q 'pkg==1.0' installed && cmp requirements.txt installed",
+        extra_env={"PIP_CMD": "cp requirements.txt installed"},
+    )
+    assert proc.returncode == 0, proc.stdout + proc.stderr
+    assert outputs.get("code") == "fallback"
