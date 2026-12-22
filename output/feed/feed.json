@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-22T16:31:59.381151+08:00",
+  "updated_at": "2026-12-22T17:01:27.125565+08:00",
   "entries": [
+    {
+      "title": "亞馬遜首次允許外部 AI 代理進行商品搜尋，結帳仍在自家平臺進行",
+      "summary": "過去封閉外部 AI 訪問的亞馬遜，首次與個人 AI 助手「Instinct」合作，允許其提供商品搜尋與推薦服務。不過，實際的購買與結帳動作依然必須在亞馬遜自身的平臺上進行。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218748",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T17:47:31+09:00",
+      "keywords": [
+        "Amazon",
+        "Instinct",
+        "AI agent",
+        "e-commerce"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 透過對話設計 3D 物體，支援從模擬到實際製作",
+      "summary": "Anthropic 推出了全新 Artifacts 功能「Claude 3D Builds」預覽版，讓使用者僅透過自然對話就能設計 3D 物體。該功能支援物理模擬、修改及 3D 列印檔案生成，不需專業 CAD 知識即可操作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T17:43:33+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "3D Builds",
+        "CAD"
+      ],
+      "related": []
+    },
+    {
+      "title": "為促使銀行加大資安投資，波蘭祭出 2027 年盈餘分配新指引，建議保留至少年度淨利 10% 作為資安支出準備",
+      "summary": "波蘭金融監理機關將資安資金準備與銀行獲利掛鉤，在新公布的 2027 年金融業股利分配政策指引中，建議銀行保留至少相當於 2026 年度稅後淨利 10% 的資金作為資安支出準備。此舉旨在確保銀行投入足夠的資安經費來應對風險。",
+      "url": "https://www.ithome.com.tw/news/181572",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T16:38:00+08:00",
+      "keywords": [
+        "Poland",
+        "banking",
+        "cybersecurity",
+        "budget"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral AI 推出語音模型「Voxtral 3.1」，提升效能並維持價格",
+      "summary": "Mistral AI 推出了多語種語音辨識與生成模型「Voxtral 3.1」，提供比擬 ElevenLabs 最新模型的效能，價格卻僅約六分之一。此系列包含支援 54 種語言並能區分發言者的轉錄模型與語音生成模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218768",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T17:37:26+09:00",
+      "keywords": [
+        "Mistral AI",
+        "Voxtral 3.1",
+        "voice model",
+        "multilingual"
+      ],
+      "related": []
+    },
     {
       "title": "Reflection AI向企業提供預先訓練模型，支援客製化AI開發",
       "summary": "美國AI新創Reflection AI開始向企業提供高達8390億參數的預訓練大模型「Beam 2.0 Base」。此舉旨在讓具備研究能力的企業省去高昂的預訓練成本，並直接掌握模型權重以開發客製化AI。",
@@ -43,6 +107,22 @@
         "Upstage",
         "資安",
         "API Key"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ivanti ITSM 雲端服務遭 AI 攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
+      "summary": "Ivanti 證實旗下雲端 IT 服務管理平臺遭到由 AI 工具發動的自動化攻擊，駭客藉此存取儲存客戶整合服務憑證的資料庫。由於部分憑證已遭竊並用於登入客戶環境，Ivanti 已暫停所有 ITSM 雲端服務以策安全。",
+      "url": "https://www.ithome.com.tw/news/181570",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T16:06:00+08:00",
+      "keywords": [
+        "Ivanti",
+        "ITSM",
+        "AI attack",
+        "cybersecurity"
       ],
       "related": []
     },
@@ -104,6 +184,21 @@
         "chibi-tts",
         "Local AI",
         "Browser"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：Snowpost - 在朋友樹上掛信就會生長的聖誕遊戲",
+      "summary": "這是一個在聖誕節給朋友留信的趣味服務，並加入了豐富的遊戲元素。開發者在 AI 的協助下即時獲得回饋並迅速修正，打造出可愛的角色與服裝。",
+      "url": "https://news.hada.io/topic?id=39494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T16:51:44+09:00",
+      "keywords": [
+        "Snowpost",
+        "Christmas game",
+        "AI development"
       ],
       "related": []
     },
@@ -2318,6 +2413,38 @@
       "related": []
     },
     {
+      "title": "Datum：用於原生機器人代理的簡單且驚人強大的基準",
+      "summary": "本文研究瞭如何將開源視覺語言模型後訓練為原生機器人代理（RUA），直接從圖像、機器人狀態與指令生成文字指令。PEAR 透過模擬環境中的線上強化學習（RL）訓練了一個 27B 的視覺語言模型。",
+      "url": "https://huggingface.co/papers/2612.35146",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Datum",
+        "vision-language models",
+        "reinforcement learning",
+        "robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "保持移動，機器人",
+      "summary": "視覺語言模型（VLM）已成為原生的機器人代理（RUA），能根據相機視角、機器人狀態與語言指令在每次推論中直接生成末端執行器（EEF）指令。在典型的同步迴圈中，機器人會觀察動作帶來的影響並持續調整。",
+      "url": "https://huggingface.co/papers/2612.35234",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "vision-language models",
+        "robotics",
+        "RUA",
+        "EEF"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -2419,6 +2546,22 @@
         "3D Scenes",
         "Dataset",
         "physical simulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "DNPMorph：用於流暢且一致擴散形態轉換的直接雜訊路徑最佳化",
+      "summary": "文字轉圖像擴散模型擁有豐富的視覺世界知識，但將此先驗知識應用於影像形態轉換（morphing）仍是一大挑戰。本文推出了 DNPMorph，這是一種利用預訓練擴散模型進行形態轉換的方法。",
+      "url": "https://huggingface.co/papers/2612.33102",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "DNPMorph",
+        "diffusion models",
+        "image morphing",
+        "AI"
       ],
       "related": []
     },
@@ -9713,54 +9856,6 @@
         "語音模型"
       ],
       "related": []
-    },
-    {
-      "title": "Google 發布 Model Specializer，透過對話即可完成 AI 微調",
-      "summary": "Google 推出名為 Model Specializer 的自動化代理，讓非技術背景的專業人士僅需透過幾次對話，即可完成數據分析、模型選擇與微調。此工具大幅降低了開發門檻，平均能在 90 分鐘內完成特定領域的 AI 模型客製化。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218632",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T17:51:30+09:00",
-      "keywords": [
-        "Google",
-        "Model Specializer",
-        "微調",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出 LiteRT 加速器，提升 Gemma 4 在桌面端的執行效能",
-      "summary": "Google 為 LiteRT 推論引擎新增了 NVIDIA TensorRT、Apple Core AI 及 Intel OpenVINO 加速後端。實測顯示在 GeForce RTX 5080 上執行 Gemma 4 26B 模型，其處理速度較 llama.cpp 有顯著提升，並支援高達 256k 的上下文長度。",
-      "url": "https://news.hada.io/topic?id=39296&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T17:40:11+09:00",
-      "keywords": [
-        "LiteRT",
-        "Gemma 4",
-        "GPU加速",
-        "推論"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究顯示中國 Kimi 與 GLM 模型疑似透過蒸餾技術模仿 Claude",
-      "summary": "AI 研究機構 Epoch AI 分析 131 個 AI 模型後發現，中國的 Kimi K3 與 GLM-5.3 在文體上與 Anthropic 的 Claude 3.5 Sonnet 高度相似。此研究結果引發外界對於中國企業是否透過模型蒸餾技術，未經授權複製美國頂尖 AI 模型能力的質疑。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218631",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T17:34:39+09:00",
-      "keywords": [
-        "Kimi",
-        "GLM",
-        "Claude",
-        "蒸餾"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9801,7 +9896,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -9809,7 +9904,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 20,
+      "count": 23,
       "error": null
     },
     "nvidia_dev": {
@@ -9853,7 +9948,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
