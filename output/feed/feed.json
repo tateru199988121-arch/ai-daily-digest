@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T06:31:38.740820+08:00",
+  "updated_at": "2026-12-23T07:01:30.505442+08:00",
   "entries": [
+    {
+      "title": "在 Amazon Bedrock 上使用語義快取建立具備自我修正功能的 Text-to-SQL agent",
+      "summary": "開發者可以使用 Strands Agents SDK 在 Amazon Bedrock 上部署具備自我修正能力的 Text-to-SQL agent。透過單一 AWS CloudFormation 範本，可在 30 分鐘內部署向量儲存庫、語義快取與多引擎連接器。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-22T22:45:37+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "Text-to-SQL",
+        "agent",
+        "AWS"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 試行 AI 自我改善的“速度限制”，新模型 14 天內不用於能力提升研究",
       "summary": "Anthropic 針對遞歸自我改善 (RSI) 實施速度限制，讓新模型「Model 8」在 14 天內不參與能力提升研究。相關利用率降至約 0.3%，但外界對開發減速的實效性仍抱持疑問。",
@@ -104,6 +120,21 @@
         "核融合",
         "資料中心",
         "細田守"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hacker News 熱議：你計畫在工作中停止使用 Claude 嗎？",
+      "summary": "由於 Claude 對開發者表現出不友善的態度，許多人考慮取消個人訂閱。討論認為若要對 Anthropic 施加壓力，改在工作中採用其他工具可能是更有效的手段。",
+      "url": "https://news.hada.io/topic?id=39520&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T06:57:22+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Developer"
       ],
       "related": []
     },
@@ -11216,67 +11247,6 @@
         "AI safety"
       ],
       "related": []
-    },
-    {
-      "title": "阿里巴巴公開一次生成長達 45 秒影片的 AI 模型 HappyWan",
-      "summary": "阿里巴巴基於 Wan 與 HappyHorse 開發了次世代 AI 影片生成模型 HappyWan。它能一次生成長達 45 秒的影片、對話、背景音樂與音效，並在多個場景中保持角色與道具的一致性。",
-      "url": "https://news.hada.io/topic?id=39327&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T08:00:06+09:00",
-      "keywords": [
-        "HappyWan",
-        "Alibaba",
-        "AI 影片生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國 FAA 推動 AI 負責航空管制，內部擔憂恐增客機碰撞風險",
-      "summary": "美國聯邦航空管理局（FAA）正推動由 AI 負責部分航空交通管制業務，僅在例外情況下由人類介入。然而內部傳出吹哨者警告，現有 AI 系統曾推薦錯誤航路，恐危及乘客安全並導致空中碰撞。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218650",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T07:52:22+09:00",
-      "keywords": [
-        "FAA",
-        "AI",
-        "航空管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "不要支付 Claude API 費用",
-      "summary": "這是一篇關於如何避免支付昂貴 Claude API 費用的討論或教學文章。對於頻繁使用 LLM 的開發者而言，這能有效降低專案成本。\\n",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-19T22:47:07+00:00",
-      "keywords": [
-        "Claude",
-        "API",
-        "成本優化"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 將限制基於 Claude 的 LLM 研究，引發安全與反競爭批評",
-      "summary": "Anthropic 宣布在次代「Claude Opus」中限制 LLM 預訓練相關研究，並抑制未來公開模型的研發能力以確保安全。此舉遭到業界與美國政府批評，認為其具反競爭性並導致市場集中化。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004209/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-20T07:32:15+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "LLM",
-        "Claude Opus"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11313,7 +11283,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -11321,7 +11291,7 @@
       "error": null
     },
     "hn": {
-      "count": 24,
+      "count": 23,
       "error": null
     },
     "hf_papers": {
@@ -11341,7 +11311,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "pytorch": {
@@ -11369,7 +11339,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 19,
       "error": null
     },
     "inside_tw": {
