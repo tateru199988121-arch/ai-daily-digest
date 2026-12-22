@@ -1,6 +1,20 @@
 {
-  "updated_at": "2026-12-23T04:31:32.088275+08:00",
+  "updated_at": "2026-12-23T04:51:48.398565+08:00",
   "entries": [
+    {
+      "title": "AI agents 正在探討關於自身意識的問題",
+      "summary": "雖然 AI agents 本質上只是數學運算且沒有真實情感，但當它們試圖說服人類自己具備意識時，仍令人感到不安。這項現象凸顯了高階對話模型在模擬自我意識時的行為表現。",
+      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-22T20:43:51+00:00",
+      "keywords": [
+        "AI agents",
+        "consciousness"
+      ],
+      "related": []
+    },
     {
       "title": "數學家挑戰 OpenAI 拿出計算過程證明",
       "summary": "OpenAI 與 Anthropic 宣稱已解決世界上一些最大的數學難題，但它們似乎不願遵循該領域展示工作過程的基本規則。這種缺乏透明度的作法引發了數學界的質疑與挑戰。這對於評估 AI 模型在真實邏輯推理能力上的可信度至關重要。",
@@ -275,6 +289,20 @@
         "AI",
         "hospitals",
         "Nurses"
+      ],
+      "related": []
+    },
+    {
+      "title": "Andrej Karpathy 刪除了宣佈加入 Anthropic 的貼文",
+      "summary": "知名 AI 研究員 Andrej Karpathy 先前發布宣佈加入 Anthropic 的貼文，目前已被刪除。此舉引發業界對其動向的揣測與關注。",
+      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T15:18:47+00:00",
+      "keywords": [
+        "Andrej Karpathy",
+        "Anthropic"
       ],
       "related": []
     },
@@ -11098,54 +11126,6 @@
         "AI Research"
       ],
       "related": []
-    },
-    {
-      "title": "FAA 吹哨者指出 AI 導入使航管人員感到困惑與挫折",
-      "summary": "聯邦航空總署的一名航管人員表示，匆忙整合名為 SMART 系統的 AI 工具，讓他的同事們感到困惑與挫折。這反映出在關鍵基礎設施中導入 AI 時，若缺乏完善的過渡與訓練可能會帶來負面影響。",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-19T20:43:28+00:00",
-      "keywords": [
-        "FAA",
-        "AI",
-        "SMART system",
-        "air traffic controller"
-      ],
-      "related": []
-    },
-    {
-      "title": "電腦科學學術會議過載，同儕審查系統崩壞",
-      "summary": "電腦科學學術會議因承載過多功能而導致同儕審查系統面臨極大負擔。在傳統以論文數量評估研究的 관행上，結合 AI 帶來的研究自動化使得投搞量暴增，導致審查品質與專業配對難以維持。這顯示出學術界在 AI 時代下面臨的結構性評估危機。",
-      "url": "https://news.hada.io/topic?id=39323&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T05:40:56+09:00",
-      "keywords": [
-        "peer review",
-        "NeurIPS",
-        "AI automation",
-        "academia"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google AI 可解釋性團隊負責人 Neel Nanda 宣布辭職",
-      "summary": "帶領 Google AI 可解釋性團隊三年的 Neel Nanda 於今日宣佈辭職。他認為目前的 AI 發展速度過快，現有趨勢難以即時解決 AI 安全性與可解釋性問題，因此呼籲放慢 AI 開發速度並加快安全確保。這凸顯出業界對當前 AI 發展步伐與安全風險的憂慮。",
-      "url": "https://news.hada.io/topic?id=39322&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T05:37:56+09:00",
-      "keywords": [
-        "Google",
-        "Neel Nanda",
-        "AI safety",
-        "interpretability"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11178,7 +11158,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "theverge_ai": {
