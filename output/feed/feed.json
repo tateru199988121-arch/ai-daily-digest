@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-23T03:31:42.516154+08:00",
+  "updated_at": "2026-12-23T04:01:18.879058+08:00",
   "entries": [
+    {
+      "title": "SAP 如何利用 Amazon Nova Forge 為 ABAP 與企業專有程式碼進行 Amazon Nova 後訓練",
+      "summary": "公開程式碼常見的語言表現良好，但罕見語言則不然。本文介紹 AWS 與 SAP 合作，使用兩階段持續預訓練與監督式微調方案，為 ABAP 及 SAP Ariba 程式碼庫後訓練 Amazon Nova 2 Lite 的經驗。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-22T19:42:53+00:00",
+      "keywords": [
+        "SAP",
+        "Amazon Nova",
+        "ABAP",
+        "Amazon Nova Forge"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 AWS Quick 與 Harvey 為內部法務團隊建構 Agent 工作流程",
+      "summary": "本文介紹內部法務團隊如何利用 AWS Quick 中的 Harvey Legal AI 連接器，從 Harvey Vaults 及研究知識來源獲取引用的回應，並結合商業資料。文章透過跨國稅務備忘錄與條款審查兩個案例，詳細解說相關的 Agent 工作流程。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-22T19:38:45+00:00",
+      "keywords": [
+        "AWS Quick",
+        "Harvey",
+        "Legal AI",
+        "agentic workflows"
+      ],
+      "related": []
+    },
     {
       "title": "使用 Opus 5.6 進行的研究探索與開源資料",
       "summary": "作者使用 Opus 5.6 進行了一項實用的領域研究，透過創建與評判任務來繪製崎嶇前沿的形狀。相關成果已部署至網站並在 GitHub 開源，展現 AI 在非典型科學研究中的應用價值。",
@@ -74,6 +106,20 @@
         "Claude",
         "Security",
         "Vulnerabilities"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 正在快速經歷「信任」問題",
+      "summary": "Anthropic 目前正快速地面臨並處理關於信任的各種挑戰。這反映出 AI 公司在快速發展時，建立大眾與企業信任的重要性與急迫性。",
+      "url": "https://news.ycombinator.com/item?id=51010557",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T18:00:00+00:00",
+      "keywords": [
+        "Anthropic",
+        "信任問題"
       ],
       "related": []
     },
@@ -11082,22 +11128,6 @@
         "employment"
       ],
       "related": []
-    },
-    {
-      "title": "HN討論：Opus 5.5拒絕所有與生物學相關的程式碼工作",
-      "summary": "有開發者指出 Opus 5.5 開始拒絕所有生物學相關的機器學習程式碼工作，並顯示安全防護攔截訊息。其研究團隊僅使用健康捐贈者的正常狀態人類血細胞資料進行電腦分析，卻遭到全面封鎖。這反映出 AI 安全過濾機制在科研場景中可能帶來誤判與不便。",
-      "url": "https://news.hada.io/topic?id=39320&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T04:37:09+09:00",
-      "keywords": [
-        "Opus 5.5",
-        "bio",
-        "machine learning",
-        "安全機制"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11190,7 +11220,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
@@ -11230,7 +11260,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 6,
+      "count": 5,
       "error": null
     }
   }
