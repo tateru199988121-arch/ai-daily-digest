@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T18:31:46.997023+08:00",
+  "updated_at": "2026-12-22T19:00:53.179685+08:00",
   "entries": [
+    {
+      "title": "觀眾不想要 AI，好萊塢應該傾聽他們的聲音",
+      "summary": "2026 年票房最好的幾部電影證明了觀眾並不想看充滿社交媒體上的 AI 生成內容。電影製片人應該注意到這個現象，重視原創與真人創作的價值。這反映了當前大眾對影視產業中濫用 AI 的抵觸情緒。",
+      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-22T11:00:00+00:00",
+      "keywords": [
+        "Hollywood",
+        "AI",
+        "Box Office"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta Muses AI 代理現在可以互相對話",
+      "summary": "Meta 讓 Muse 代理具備了在共同目標上互相溝通與協作的能力。新推出的 Muse Network 允許個人 Muse 與親友及同事的 Muse 連線，在背景協調並完成任務。這項功能推進了多代理人協同工作的應用場景。",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-22T05:41:22-05:00",
+      "keywords": [
+        "Meta",
+        "Muse Network",
+        "AI agents"
+      ],
+      "related": []
+    },
     {
       "title": "英特爾傳取得中國逾 200 萬顆 AI 晶片採購承諾，潛在規模上看 220 億美元",
       "summary": "知情人士透露，英特爾已在中國市場獲得龐大的 AI 晶片採購承諾，其中包括字節跳動等企業，潛在訂單規模高達 220 億美元。這顯示在出口管制壓力下，中國市場對於替代晶片的需求依然強勁。",
@@ -3253,6 +3283,21 @@
         "SyncStream",
         "video streaming",
         "denoising"
+      ],
+      "related": []
+    },
+    {
+      "title": "DragAV：具備動作控制的影音同步生成框架",
+      "summary": "本研究提出 DragAV 框架，旨在解決現有聯合影音生成模型中音訊時序常與指定動作不一致的問題。透過將動作條件直接對齊，能更精準地控制影音同步生成。這對於提升多媒體生成內容的品質與互動性有重要意義。",
+      "url": "https://huggingface.co/papers/2612.34078",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "DragAV",
+        "Audio-Video Generation",
+        "Motion Control"
       ],
       "related": []
     },
@@ -10605,20 +10650,6 @@
         "xAI"
       ],
       "related": []
-    },
-    {
-      "title": "《沙丘》宇宙排斥 AI 武器，21 世紀的人類也該如此",
-      "summary": "法蘭克·赫伯特的《沙丘》小說系列設定在一個全面禁止「思考機器」的宇宙中。本文藉此探討當前 21 世紀人類對於 AI 發展與武器化應該保持的警惕與反思。",
-      "url": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-19T11:00:00+00:00",
-      "keywords": [
-        "Dune",
-        "AI weapons"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10655,7 +10686,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -10667,7 +10698,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 29,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
@@ -10703,7 +10734,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
@@ -10711,7 +10742,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
