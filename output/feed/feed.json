@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T02:31:09.686583+08:00",
+  "updated_at": "2026-12-23T03:01:45.377314+08:00",
   "entries": [
+    {
+      "title": "使用 Opus 5.6 進行的研究探索與開源資料",
+      "summary": "作者使用 Opus 5.6 進行了一項實用的領域研究，透過創建與評判任務來繪製崎嶇前沿的形狀。相關成果已部署至網站並在 GitHub 開源，展現 AI 在非典型科學研究中的應用價值。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5bqeyhjmk2t",
+      "category": "應用",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-22T19:00:19.346000+00:00",
+      "keywords": [
+        "Opus 5.6",
+        "Open Data",
+        "Research"
+      ],
+      "related": []
+    },
+    {
+      "title": "問 HN：你打算停止在工作中使用 Claude 嗎？",
+      "summary": "這是一則 Hacker News 的討論發起，詢問大家是否計畫停止在工作中使用 Claude。這反映了開發者與職場工作者對 AI 工具選用與黏著度的討論與交流。",
+      "url": "https://news.ycombinator.com/item?id=51010756",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-22T18:13:58+00:00",
+      "keywords": [
+        "Claude",
+        "Ask HN",
+        "AI Workflow"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 最新開源修補報告中的好消息與壞消息",
       "summary": "Anthropic 的 Claude 模型在為軟體漏洞撰寫合適的修補程式方面表現得更好，不僅限於發現錯誤。然而，最新的數據也表明防守方仍然被大量的漏洞所淹沒。",
@@ -3971,6 +4001,21 @@
       "related": []
     },
     {
+      "title": "數學的形式語言與自然語言表示之共同點：透過柏拉圖表示假說進行 Lean 驗證分析",
+      "summary": "這項研究探討了在 Lean 中具備相似表示的定理，其英文描述是否也具有相似的表示。分析使用了 8,000 個樣本，檢視這種一致性對數學常數名稱與命題邏輯結構的依賴程度。這有助於理解數學在形式化與自然語言之間的底層關聯。",
+      "url": "https://huggingface.co/papers/2612.31683",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Lean",
+        "Platonic Representation Hypothesis",
+        "Mathematics"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -4192,6 +4237,21 @@
         "Diffusion",
         "Transformer",
         "Language Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "HistoDelta：僅透過學習變化來預測連續組織學",
+      "summary": "病理學家會切割連續切片以進行額外染色，但切片切割前其樣貌未知。本研究提出世界模型，能從當前切片預測下一個切片如何變化，藉此在切割前進行預覽。這項技術有助於改善病理學的檢驗流程與效率。",
+      "url": "https://huggingface.co/papers/2612.31846",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "HistoDelta",
+        "Pathology",
+        "World Model"
       ],
       "related": []
     },
@@ -11029,7 +11089,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -11041,7 +11101,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 46,
+      "count": 48,
       "error": null
     },
     "nvidia_dev": {
@@ -11057,7 +11117,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 8,
+      "count": 5,
       "error": null
     },
     "pytorch": {
@@ -11117,15 +11177,15 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-21&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 1,
       "error": null
     },
     "bluesky": {
-      "count": 5,
+      "count": 6,
       "error": null
     }
   }
