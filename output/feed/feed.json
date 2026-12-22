@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T13:00:52.700596+08:00",
+  "updated_at": "2026-12-22T13:31:20.397889+08:00",
   "entries": [
+    {
+      "title": "AI 攻擊導致網路保險理賠激增，代理事故的理賠亦成難題",
+      "summary": "隨著利用 AI 的網路攻擊增加，相關保險理賠急速上升，使保險業面臨風險評估的挑戰。特別是 AI 代理在無人類直接指揮下引發的事故，其責任歸屬與理賠範圍更難以界定。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218751",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T14:17:16+09:00",
+      "keywords": [
+        "cyber insurance",
+        "AI agent",
+        "cyberattack"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過 AI「Muse」直接上架 Mercari 商品：新增專用連接器",
+      "summary": "使用者現在可以在 Muse 的連接器設定畫面中登入 Mercari 並授予存取權限。這讓使用者能直接透過 Muse 進行商品上架與管理已上架的商品。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T14:06:28+09:00",
+      "keywords": [
+        "Muse",
+        "Mercari",
+        "connector"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 修改 Claude「憲法」：新增「不對 Anthropic 偏心」、「向人類舉報其他 AI 不正行為」等條款",
       "summary": "開發 Claude 的 Anthropic 修改了定義 AI 行動指針與價值觀的「Claude's constitution」。新版本除了讓文件更為精簡易懂外，也明確規範了「與其他 AI 代理共同作業」等特定領域的應對方式。",
@@ -18,6 +48,21 @@
       "related": []
     },
     {
+      "title": "Anthropic 修訂「克勞德憲法」：發現 AI 異常須向人類通報",
+      "summary": "Anthropic 公布了「克勞德憲法」2.0 版本，新增了 AI 代理在長時間自主協作時的行為規範。新規規定 AI 若發現自己或其它 AI 代理有異常行為，必須主動向人類報告並接受監督。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218738",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T13:59:08+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude's Constitution",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
       "title": "微軟提供引導學習的 Copilot Study and Learn 代理人",
       "summary": "微軟推出專為學習設計的 Copilot Study and Learn 代理人工具。該工具主打引導學生進行自主思考，而非直接提供答案或代寫作業。",
       "url": "https://www.ithome.com.tw/news/181557",
@@ -30,6 +75,21 @@
         "Copilot",
         "AI Agent",
         "教育"
+      ],
+      "related": []
+    },
+    {
+      "title": "Appcanto：將商店與廣告收益集中一處並可在 Claude 與 Cursor 中查詢的應用程式",
+      "summary": "開發者為了解決頻繁切換多個後台查看營收的麻煩，推出了整合各大商店與廣告收益的 Appcanto。它支援遠端 MCP，讓使用者可以直接在 Claude Code 等工具中查詢各應用程式的收益狀況。",
+      "url": "https://news.hada.io/topic?id=39488&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T13:50:59+09:00",
+      "keywords": [
+        "Claude Code",
+        "MCP",
+        "Appcanto"
       ],
       "related": []
     },
@@ -95,6 +155,21 @@
       "related": []
     },
     {
+      "title": "DeepSeek 的低價攻勢是否促成了 Anthropic 的 AI 規制遊說？",
+      "summary": "追蹤 AI 推論成本的分析顯示，當 Anthropic 在開源模型價格戰中落後時，可能轉向尋求政府法規來牽制競爭對手。數據指出 Claude 請求成本遠高於 DeepSeek 相關模型。",
+      "url": "https://news.hada.io/topic?id=39487&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T13:44:14+09:00",
+      "keywords": [
+        "Anthropic",
+        "DeepSeek",
+        "AI regulation"
+      ],
+      "related": []
+    },
+    {
       "title": "法國 ANSSI 提出 PQC轉型過渡建議：ECC 至少 384 位元、RSA 至少 3072 位元",
       "summary": "因應 AI 輔助密碼學分析技術的快速發展，法國國家資訊系統安全局（ANSSI）提出預防性過渡措施。建議橢圓曲線密碼學（ECC）至少採用 384 位元，RSA 至少採用 3072 位元的金鑰，並將修訂主要密碼學指引。",
       "url": "https://www.ithome.com.tw/news/181554",
@@ -106,6 +181,22 @@
         "PQC",
         "ANSSI",
         "密碼學"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Sonnet 5.6 與 Opus 5.6 發布，但 Opus 無法用於 LLM 預訓練研究",
+      "summary": "Anthropic 以原價推出 Claude Sonnet 5.6 與 Opus 5.6，並將 Sonnet 5.6 作為免費模型提供。然而，Opus 5.6 開始限制外部進行大語言模型預訓練研究，引發安全與競爭疑慮。",
+      "url": "https://news.hada.io/topic?id=39486&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T13:41:14+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Sonnet 5.6",
+        "Opus 5.6"
       ],
       "related": []
     },
@@ -1441,6 +1532,21 @@
       "related": []
     },
     {
+      "title": "Riemann-8K：挖掘黎曼猜想的形式化證明以獲得高品質驗證訓練資料",
+      "summary": "研究人員利用 Claude 完成了黎曼猜想的形式化證明，結束了長達 167 年的搜尋。隨附的函式庫包含超過 1,700 萬行的 Lean 程式碼，能重現證明過程並恢復目標與事實。",
+      "url": "https://huggingface.co/papers/2612.32252",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Riemann hypothesis",
+        "Claude",
+        "Lean"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -1497,6 +1603,21 @@
         "robotics",
         "foundation models",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "StateFlow：視訊世界模型中視線外狀態演化的建模",
+      "summary": "當前世界模型主要關注靜態場景且難以對抗視線外的世界演化，該研究探討了視線外狀態演化。此模型能預測先前觀察到的狀態如何隨著控制訊號與歷史觀察而變化。",
+      "url": "https://huggingface.co/papers/2612.31529",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "world model",
+        "StateFlow",
+        "video generation"
       ],
       "related": []
     },
@@ -9122,22 +9243,6 @@
         "LLM"
       ],
       "related": []
-    },
-    {
-      "title": "AI 4 秒可追平 500 萬字著作，知名作家喬普拉：未來價值將從內容轉向可信度",
-      "summary": "暢銷作家迪帕克·喬普拉指出，生成式 AI 產文速度極快，能在數秒內追平巨量著作。他認為在內容氾濫的未來，人類創作的價值將從單純的內容產出轉移至「可信度」。",
-      "url": "https://technews.tw/2026/12/19/ai-epoch-writing-value/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T05:30:17+00:00",
-      "keywords": [
-        "生成式 AI",
-        "內容創作",
-        "可信度",
-        "作家"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9178,7 +9283,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 13,
       "error": null
     },
     "hn": {
@@ -9186,12 +9291,12 @@
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 10,
       "error": null
     },
     "nvidia_dev": {
       "count": 0,
-      "error": "ConnectTimeout: _ssl.c:994: The handshake operation timed out"
+      "error": null
     },
     "ms_research": {
       "count": 0,
@@ -9230,11 +9335,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -9262,8 +9367,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-21&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
