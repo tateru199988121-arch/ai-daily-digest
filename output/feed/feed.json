@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-22T22:59:47.752274+08:00",
+  "updated_at": "2026-12-22T23:07:56.264719+08:00",
   "entries": [
+    {
+      "title": "我們正處於下一場密碼學戰爭的中心嗎？",
+      "summary": "主要 AI 實驗室近期對密碼分析（cryptanalysis）施加的限制，已引起美國密碼學界的強烈不滿。許多人認為這是關於誰來掌控加密技術之長期抗爭的最新發展。",
+      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-22T15:00:00+00:00",
+      "keywords": [
+        "AI labs",
+        "cryptanalysis",
+        "encryption"
+      ],
+      "related": []
+    },
     {
       "title": "為 AI agents 帶來即時安全監督",
       "summary": "Google DeepMind 推出了內建安全監督 agent 的早期評估。這項技術旨在為 AI agents 提供即時的安全審查與監督，以提升運作時的安全性。對於防範 AI 運行風險與確保行為合規具有重要意義。",
@@ -10812,21 +10827,6 @@
         "Hacker News"
       ],
       "related": []
-    },
-    {
-      "title": "AI技術進步顯著與隨之加劇的反彈之年",
-      "summary": "本篇文章回顧了過去一年中AI從聊天機器人演進為agent的重大轉變，模型能力大幅提升。同時，社會大眾對AI的反彈聲浪也隨之加劇，引發了廣泛的討論。",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-19T10:00:00-05:00",
-      "keywords": [
-        "AI",
-        "agent",
-        "chatbots"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10859,11 +10859,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -10931,7 +10931,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "jp_gigazine": {
