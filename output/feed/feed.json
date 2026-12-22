@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T01:04:06.383058+08:00",
+  "updated_at": "2026-12-23T01:31:18.678041+08:00",
   "entries": [
+    {
+      "title": "美國國會讓川普更難維持與中國的貿易休戰",
+      "summary": "美國國會通過了被稱為史上最強力的出口管制法案，而中國則稱此舉為「脅迫」。這項政治動態對美中貿易關係帶來了新的變數。",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-22T17:20:26+00:00",
+      "keywords": [
+        "Congress",
+        "China",
+        "export controls"
+      ],
+      "related": []
+    },
     {
       "title": "AWS 推出 migrating-evaluators-to-agentcore 技能",
       "summary": "AWS 的 Agent Toolkit 新增 migrating-evaluators-to-agentcore 技能，可自動將現有的自定義評估器遷移至 Amazon Bedrock AgentCore Evaluations。它能對應部署路徑、產生處理常式、透過 AWS CDK 打包並驗證遷移結果。",
@@ -3818,6 +3833,36 @@
       "related": []
     },
     {
+      "title": "ITDRBench：瓷器店裡的 Agent",
+      "summary": "在真實資安事件中，防禦 Agent 必須在快速遏止攻擊與維持生產工作負載之間取得平衡。這項研究探討了在依賴關係不明確時，Agent 面臨的處境與應對挑戰。",
+      "url": "https://huggingface.co/papers/2612.18871",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Agent",
+        "ITDRBench",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "OmegaLoop：邁向語言模型的可擴展深度迴圈",
+      "summary": "迴圈 Transformers 在不增加參數的情況下提升了大語言模型（LLMs）的有效深度。然而，先前的研究顯示迴圈深度尚未被證明是 LLMs 可靠且高效的擴展軸向，此研究正試圖解決此問題。",
+      "url": "https://huggingface.co/papers/2612.35519",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "LLMs",
+        "Transformers",
+        "OmegaLoop"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -4024,6 +4069,21 @@
         "OpenAI",
         "Canada",
         "Toronto"
+      ],
+      "related": []
+    },
+    {
+      "title": "不要重啟迴圈：在迴圈擴散語言模型中攜帶狀態",
+      "summary": "迴圈擴散語言模型結合了遮罩擴散與迴圈 Transformer，並在去噪步驟與迴圈疊代兩個軸向上進行迭代。這項技術有助於在模型推理過程中更好地攜帶與處理狀態。",
+      "url": "https://huggingface.co/papers/2612.24815",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Diffusion",
+        "Transformer",
+        "Language Models"
       ],
       "related": []
     },
@@ -10897,7 +10957,7 @@
       "error": null
     },
     "huggingface": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "mistral": {
@@ -10921,7 +10981,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 43,
+      "count": 46,
       "error": null
     },
     "nvidia_dev": {
@@ -10961,7 +11021,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "technews_ai": {
