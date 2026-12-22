@@ -1,6 +1,96 @@
 {
-  "updated_at": "2026-12-22T10:30:52.929689+08:00",
+  "updated_at": "2026-12-22T11:02:11.529835+08:00",
   "entries": [
+    {
+      "title": "微軟執行長 Satya Nadella 批評「AI 研究所引發網路安全危機並藉此賺錢」",
+      "summary": "隨著 AI 快速發展導致網路攻擊被害激增，部分 AI 企業高層主張應減緩 AI 開發。對此，微軟執行長 Satya Nadella 則公開非難 AI 研究所透過引發資安危機來牟取暴利。",
+      "url": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T11:52:00+09:00",
+      "keywords": [
+        "Microsoft",
+        "Satya Nadella",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 推出安全特化型「GPT-6.2 Cyber」，領先 Google 與 Anthropic",
+      "summary": "OpenAI 發表了能自主執行軟體安全漏洞發現、修補與驗證的資安特化 AI 模型。該模型能分析無源碼的軟體與韌體，並在主要資安評測中超越 Google 與 Anthropic 的模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218734",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T11:42:08+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.2 Cyber",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 智慧體平臺「Google Antigravity」推出 Android 與 iOS 手機應用程式",
+      "summary": "用於透過 AI 進行軟體開發的平臺「Google Antigravity」正式推出行動裝置專用 App。這讓開發者能透過 Android 與 iOS 手機隨時使用該平臺。",
+      "url": "https://gigazine.net/news/20261222-google-anticravity-mobile/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T11:31:00+09:00",
+      "keywords": [
+        "Google Antigravity",
+        "AI agent",
+        "mobile app"
+      ],
+      "related": []
+    },
+    {
+      "title": "跨年期間「Claude」使用額度加倍，付費版用戶盡情享受 Opus 5.6",
+      "summary": "美國 Anthropic 針對付費版用戶舉辦限時活動，將 AI 服務「Claude」的使用額度直接加倍。官方鼓勵用戶趁此機會好好體驗服務。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T11:28:52+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Opus 5.6"
+      ],
+      "related": []
+    },
+    {
+      "title": "72% 的組織在智慧體 AI 上預算超支，常被忽略的「推論以外」成本有哪些",
+      "summary": "根據 IDC 指出，過去 12 個月內在智慧體 AI 支出超出預算的組織高達 72%。許多組織在編列預算時計劃不周，忽略了品質評估、紅隊測試與人才確保所需的費用。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T11:28:00+09:00",
+      "keywords": [
+        "agentic AI",
+        "IDC",
+        "budget"
+      ],
+      "related": []
+    },
+    {
+      "title": "大塚商會將 AI 智慧體融入「AI員工」，日處理百封以上郵件並自動化通話分析",
+      "summary": "大塚商會的營業支援中心將 RPA 等工具分配員工編號作為「AI員工」來承擔部分業務。目前正推進第四階段的 AI 智慧體開發，並整備現有系統連動與 AI 員工管理方法。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T11:25:00+09:00",
+      "keywords": [
+        "AI agent",
+        "RPA",
+        "automation"
+      ],
+      "related": []
+    },
     {
       "title": "黑石投資的Futronic將在CES首次公開人形機器人專用致動器",
       "summary": "致動器與動作控制專業企業Futronic將參加美國拉斯維加斯「CES 2027」，首次公開次世代人形機器人專用的致動器產品線。該公司結合汽車產業的精密驅動技術，將機器人技術作為新的成長主軸。",
@@ -33,6 +123,22 @@
       "related": []
     },
     {
+      "title": "LGU+ 評估在其 AI 通話服務「IXIO」中連動 Pickle",
+      "summary": "南韓 LG Uplus 與個人 AI 智慧體企業 Pickle 簽署了 AI 事業合作備忘錄，雙方正評估將 Pickle 連動至 AI 通話服務「IXIO」。LG Uplus 將透過自家主權雲端與資料中心提供 GPU 支援服務運營。",
+      "url": "https://zdnet.co.kr/view/?no=20261222112101",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T11:21:01+09:00",
+      "keywords": [
+        "LG Uplus",
+        "IXIO",
+        "Pickle",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
       "title": "LGU+推進AI助理「Pickle」連動及基礎設施支援",
       "summary": "LG優福仕（LGU+）與個人AI代理企業Pickle簽署業務協議，推動在其客戶服務中連動「Pickle」，並提供GPU等AI基礎設施支援。雙方未來將在AI技術、通話代理「ixi-O」及AI商務等領域進行合作。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218735",
@@ -44,6 +150,21 @@
         "LGU+",
         "Pickle",
         "ixi-O"
+      ],
+      "related": []
+    },
+    {
+      "title": "用句子尋找免稅商品：新世界免稅店套用 Buzzni 多語自然語言搜尋",
+      "summary": "Buzzni 已將旗下的 APlus AI 搜尋與推薦 AI 技術供應給新世界免稅店線上商城。經過約 7 個月的實際服務環境驗證後，該技術透過分析商品名與客戶行為數據，有效提升了搜尋準確度。",
+      "url": "https://zdnet.co.kr/view/?no=20261222111639",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T11:16:39+09:00",
+      "keywords": [
+        "Buzzni",
+        "AI search",
+        "e-commerce"
       ],
       "related": []
     },
@@ -74,6 +195,66 @@
         "OpenAI",
         "GPT-Ada",
         "OpenAI Voyager"
+      ],
+      "related": []
+    },
+    {
+      "title": "李總統：「大家的AI」是國家安全資產，必須不計一切代價確保自主性",
+      "summary": "南韓總統李大統領將國產 AI 服務「大家的AI」定義為國家安全資產，強調必須確保獨自的 AI 服務成功。他警告對海外 AI 服務的過度依賴可能導致數位主權喪失與國家間的控制手段。",
+      "url": "https://zdnet.co.kr/view/?no=20261222111023",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T11:12:30+09:00",
+      "keywords": [
+        "大家的AI",
+        "AI",
+        "digital sovereignty"
+      ],
+      "related": []
+    },
+    {
+      "title": "「大家的AI」有用嗎？AI元老與現場專家們回答",
+      "summary": "針對陷入效能不足與浪費預算爭議的南韓全民免費 AI 服務「大家的AI」，國內專家認為不應僅憑初期效能判斷其商業價值。產學界強調，持續挑戰國產 AI 技術開發是避免全面失敗的必要舉措。",
+      "url": "https://zdnet.co.kr/view/?no=20261222104309",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T11:10:19+09:00",
+      "keywords": [
+        "大家的AI",
+        "AI",
+        "South Korea"
+      ],
+      "related": []
+    },
+    {
+      "title": "以AI開啟K珠寶的未來：珠寶產業聯合會邁出第一步",
+      "summary": "南韓隨著《珠寶產業基礎營造及振興相關法律》訂定並將於 2027 年施行，業界正積極探討如何透過人工智慧技術開創產業的新未來。近日舉辦的論壇成為這項變革與未來 10 年發展的起點。",
+      "url": "https://zdnet.co.kr/view/?no=20261222110916",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T11:09:37+09:00",
+      "keywords": [
+        "AI",
+        "jewelry industry",
+        "South Korea"
+      ],
+      "related": []
+    },
+    {
+      "title": "政府因應AI失去控制權擔憂：擴充國家AI安全基礎設施",
+      "summary": "南韓政府為應對前沿人工智慧發展帶來的網路威脅與人類控制權喪失的擔憂，正加速建構國家級 AI 安全管理體系。相關部門將擴充 AI 安全基礎設施，並使明年的研發預算增加約兩倍。",
+      "url": "https://zdnet.co.kr/view/?no=20261222105905",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T11:09:33+09:00",
+      "keywords": [
+        "AI",
+        "safety",
+        "infrastructure"
       ],
       "related": []
     },
@@ -513,6 +694,81 @@
         "ChatGPT",
         "Claude",
         "文書作成"
+      ],
+      "related": []
+    },
+    {
+      "title": "CyberPlayground：用於儲存庫級智慧體漏洞發現的可控基準測試",
+      "summary": "LLM 智慧體正日益被用於審計軟體儲存庫，但現有基準測試常面臨已知 CVE 預訓練污染或缺乏真實感的問題。研究人員為此推出可控基準測試，以更準確評估智慧體的漏洞挖掘能力。",
+      "url": "https://huggingface.co/papers/2612.18102",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "vulnerability"
+      ],
+      "related": []
+    },
+    {
+      "title": "超級視覺生成：擴展擴散強化學習的觀察、見解與配方",
+      "summary": "強化學習正在成為推動視覺生成超越預訓練能力的重要途徑。然而，擴展擴散強化學習仍具挑戰性，因為訓練可能效率低下且對超參數高度敏感。",
+      "url": "https://huggingface.co/papers/2612.26994",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "reinforcement learning",
+        "diffusion",
+        "visual generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
+      "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
+      "url": "https://huggingface.co/papers/2612.19105",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Omni models",
+        "cross-modal",
+        "OEABench"
+      ],
+      "related": []
+    },
+    {
+      "title": "Waifu2D：為您將插圖動畫化",
+      "summary": "在 VTubing 和 2D 遊戲中，插圖角色通常需要經由藝術家手動切割圖層與設定關鍵影格來製作動畫。這項研究提出了 Waifu2D，試圖解決傳統圖生影片模型產出的片段無法與輸入互動的痛點。",
+      "url": "https://huggingface.co/papers/2612.20310",
+      "category": "應用",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Waifu2D",
+        "animation",
+        "image-to-video"
+      ],
+      "related": []
+    },
+    {
+      "title": "解決任務還是打造義大利麵條儲存庫？SpaghettiCodeBench 評估超越任務完成度的儲存庫可維護性",
+      "summary": "編碼智慧體經常建立會成為未來工作基礎的程式碼庫，但現有基準測試通常只評分即時測試是否通過。這忽略了冗長、重複或糾纏的程式碼，直到未來的維護人員必須理解或擴展它時才顯現問題。",
+      "url": "https://huggingface.co/papers/2612.25624",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "coding agents",
+        "SpaghettiCodeBench",
+        "maintainability"
       ],
       "related": []
     },
@@ -8218,37 +8474,6 @@
         "Open Weight"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 也推出能看、聽、說的 AI：與 Google 展開「即時 AI 助理」競爭",
-      "summary": "OpenAI 推出了支援即時視訊與畫面共享的語音模型「GPT-Live-1.2」。該模型具備同時聽與說的「全雙工」技術並擴展至視訊，顯示雙方在即時 AI 助理領域的競爭白熱化。這將使使用者能獲得更即時且主動的 AI 協助。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218637",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T11:46:13+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-Live-1.2",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推 GPT-Live-1.2，ChatGPT 語音可邊說話邊看即時影像與分享螢幕",
-      "summary": "OpenAI 更新了 ChatGPT 的語音功能，推出 GPT-Live-1.2。該模型支援全二重語音，能在聆聽與說話的同時處理即時相機畫面或螢幕分享，帶來更流暢的互動體驗。",
-      "url": "https://technews.tw/2026/12/19/openai-gpt-live-1-2-chatgpt-voice-real-time-video-screen-sharing/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T02:38:54+00:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-Live-1.2",
-        "ChatGPT",
-        "語音互動"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8289,7 +8514,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -8297,7 +8522,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 5,
       "error": null
     },
     "nvidia_dev": {
@@ -8341,11 +8566,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "jp_itmedia_ai": {
