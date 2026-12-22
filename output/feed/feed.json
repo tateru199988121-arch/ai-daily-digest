@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-23T00:31:55.680494+08:00",
+  "updated_at": "2026-12-23T01:04:06.383058+08:00",
   "entries": [
+    {
+      "title": "AWS 推出 migrating-evaluators-to-agentcore 技能",
+      "summary": "AWS 的 Agent Toolkit 新增 migrating-evaluators-to-agentcore 技能，可自動將現有的自定義評估器遷移至 Amazon Bedrock AgentCore Evaluations。它能對應部署路徑、產生處理常式、透過 AWS CDK 打包並驗證遷移結果。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-22T16:48:34+00:00",
+      "keywords": [
+        "AWS",
+        "AgentCore",
+        "Bedrock",
+        "CDK"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cognition 將 AI 程式碼 agent Devin 帶入 iPhone 與 iPad",
+      "summary": "開發者現在可以直接在 iPhone 和 iPad 上指派程式碼任務、審查 Pull Requests 以及合併程式碼，無須坐在電腦前。這項更新讓行動裝置也能輕鬆進行日常的 AI 輔助開發工作。",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-22T16:41:50+00:00",
+      "keywords": [
+        "Cognition",
+        "Devin",
+        "iPhone",
+        "iPad"
+      ],
+      "related": []
+    },
     {
       "title": "讓你的 Muse 與我的 Muse 對話，我們來敲定行事曆",
       "summary": "Meta 對社交網路未來的願景，是讓你的 AI agent 與朋友及家人的 AI agent 互相連結並處理社交事務。這項發展預示著 AI 將在日常社交與協調中扮演更主動的角色。",
@@ -3358,6 +3390,22 @@
         "LoRA",
         "fine-tuning",
         "weight-space"
+      ],
+      "related": []
+    },
+    {
+      "title": "Intellect-4 開放權重新模型發表",
+      "summary": "INTELLECT-4 是一個擁有 284B 參數的 Mixture-of-Experts 模型，由 DeepSeek-V4 進行後訓練。此模型透過共同設計後訓練資料、環境與強化學習基礎設施，以提升開放權重模型處理長時間 agent 工作任務的能力。",
+      "url": "https://huggingface.co/papers/2612.35428",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Intellect-4",
+        "Mixture-of-Experts",
+        "DeepSeek-V4",
+        "RL"
       ],
       "related": []
     },
@@ -10825,53 +10873,6 @@
         "LLM"
       ],
       "related": []
-    },
-    {
-      "title": "Google 發布開源工具以減少 coding agent 的 token 使用量",
-      "summary": "Google 推出了一款旨在降低程式碼編寫 agent 的 token 消耗的開源工具。這項工具對於優化 AI 開發流程、降低成本與提升效率至關重要。",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "category": "開發工具",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-19T16:58:16+00:00",
-      "keywords": [
-        "Google",
-        "coding agent",
-        "open-source",
-        "token"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 正在成為科學研究自由的最大威脅之一",
-      "summary": "批評指出 Anthropic 基於多年公開 AI 研究成長，卻刻意限制大眾模型的強大功能以阻止他人創新。同時，他們將遞歸自我改進視為生存威脅，卻在自家內部研究模型中豁免這些限制。這引發了外界對於大型 AI 公司雙重標準與阻礙科學開放性的擔憂。",
-      "url": "https://news.hada.io/topic?id=39310&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T01:43:30+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI 研究",
-        "開源",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "為什麼 Anthropic 現在陷入恐慌",
-      "summary": "這是一篇關於 Anthropic 當前情勢與危機感的討論報導。探討了該公司在競爭激烈的 AI 市場中面臨的壓力與挑戰。",
-      "url": "https://twitter.com/AryehDubois/status/2134304218479788331",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-19T16:39:31+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI",
-        "panic"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10904,7 +10905,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "theverge_ai": {
@@ -10920,7 +10921,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 42,
+      "count": 43,
       "error": null
     },
     "nvidia_dev": {
@@ -10936,7 +10937,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "pytorch": {
@@ -10964,7 +10965,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
