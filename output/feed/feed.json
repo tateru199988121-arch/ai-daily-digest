@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-22T12:01:15.488679+08:00",
+  "updated_at": "2026-12-22T12:30:55.477683+08:00",
   "entries": [
+    {
+      "title": "日本政府警告 2027 新年長假資安風險，若無法及時因應漏洞可預防性暫停非必要系統運作",
+      "summary": "鑑於 AI 輔助攻擊可能改變威脅態勢，日本官方聯合發布資安防護建議，提醒企業重新檢視長假應變能力。若無法及時修補漏洞，官方甚至建議將暫停非必要系統運作列為經營決策選項。",
+      "url": "https://www.ithome.com.tw/news/181550",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-22T12:04:00+08:00",
+      "keywords": [
+        "cybersecurity",
+        "Japan",
+        "AI-assisted attacks"
+      ],
+      "related": []
+    },
+    {
+      "title": "如何培養「善用 Claude Code 的內部 FDE」？彙整具體對策的免費資料",
+      "summary": "針對資訊部門難以獨力滿足各部門 AI 業務改善需求的現狀，日本企業推出了一份免費資料，探討如何將現場員工培養成開發主力。這有助於企業在導入如 Claude Code 等工具時推動內部數位轉型。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T13:00:00+09:00",
+      "keywords": [
+        "Claude Code",
+        "FDE",
+        "AI tools"
+      ],
+      "related": []
+    },
     {
       "title": "黃仁勳再次向員工道歉，股東要求加強董事會監督",
       "summary": "NVIDIA執行長黃仁勳因私生活爭議與晶片流向中國的疑雲引發公司混亂，在年終訊息中再次向員工道歉並承諾重塑信任。同時，部分股東要求放寬董事會成員解職條件並公開遊說支出，質疑董事會的監督責任。這顯示公司內部正同時面對領導層信賴危機與投資人的治理壓力。",
@@ -61,6 +91,52 @@
         "Antigravity",
         "AI coding",
         "mobile app"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 涉嫌透過 Torrent 重新分發從 Anna’s Archive 取得的 82TiB 盜版書籍",
+      "summary": "出版商與作家對 Meta 提起訴訟，指控其為訓練 Llama 而從 Anna’s Archive 下載大量資料，並透過 Torrent 上傳分享了約 82TiB 的盜版書籍。此訴訟再度引發業界對 AI 模型訓練資料版權合法性的強烈關注。",
+      "url": "https://news.hada.io/topic?id=39481&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T12:36:54+09:00",
+      "keywords": [
+        "Meta",
+        "Llama",
+        "Anna’s Archive",
+        "copyright"
+      ],
+      "related": []
+    },
+    {
+      "title": "Daniel Litt：向 Opus 5.6 詢問算術幾何問題後，模型隨即被降級至 5.5",
+      "summary": "學者 Daniel Litt 在社群平臺表示，當他向 Opus 5.6 詢問算術幾何問題時，系統隨即將模型降級為 5.5 版本。他對此經驗表示不滿並提出批評，儘管具體觸發原因尚待釐清。",
+      "url": "https://news.hada.io/topic?id=39480&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T12:33:56+09:00",
+      "keywords": [
+        "Daniel Litt",
+        "Opus 5.6",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "現任國會議員與 Anthropic 建立聯繫",
+      "summary": "報導指出美國現任國會議員與 AI 公司 Anthropic 存在政治或利益上的聯繫。這突顯了隨著 AI 技術影響力擴大，政治人物與頂尖 AI 企業之間的互動正受到外界關注。",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-22T03:33:41+00:00",
+      "keywords": [
+        "Anthropic",
+        "Congress",
+        "policy"
       ],
       "related": []
     },
@@ -290,6 +366,21 @@
       "related": []
     },
     {
+      "title": "AI 代理平臺「Google Antigravity」推出 Android 與 iOS 手機應用程式",
+      "summary": "用於進行 AI 軟體開發的平臺「Google Antigravity」推出了對應 Android 與 iOS 的行動版應用程式。這讓開發者能更便利地透過手機使用平臺功能，推動行動端 AI 開發的發展。",
+      "url": "https://gigazine.net/news/20261222-google-antigravity-mobile/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T11:31:00+09:00",
+      "keywords": [
+        "Google Antigravity",
+        "AI agent",
+        "mobile app"
+      ],
+      "related": []
+    },
+    {
       "title": "跨年期間「Claude」使用額度加倍，付費版用戶盡情享受 Opus 5.6",
       "summary": "美國 Anthropic 針對付費版用戶舉辦限時活動，將 AI 服務「Claude」的使用額度直接加倍。官方鼓勵用戶趁此機會好好體驗服務。",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
@@ -316,6 +407,21 @@
         "agentic AI",
         "IDC",
         "budget"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 與 Opus 5.6 的安全機制阻礙了家族樹的研究",
+      "summary": "Anthropic 的 Opus 5.6 模型安全防護機制在使用者試圖研究自身家族樹時遭到阻擋。這項限制反映出 AI 模型在隱私與個資保護上的管控過於嚴格，導致正常查詢受阻。",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "category": "應用",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-22T02:25:42+00:00",
+      "keywords": [
+        "Anthropic",
+        "Opus 5.6",
+        "safeguards"
       ],
       "related": []
     },
@@ -8773,22 +8879,6 @@
         "作家"
       ],
       "related": []
-    },
-    {
-      "title": "AI 揭露密碼學弱點、NSA 催促後量子遷移，EE Times：晶片硬體信任根恐成瓶頸",
-      "summary": "美國國家安全局（NSA）要求國安系統加速轉換至後量子密碼學（PQC）。然而 EE Times 指出，隨著 AI 揭露密碼學弱點，晶片硬體信任根可能成為遷移過程中的一大瓶頸。",
-      "url": "https://infosecu.technews.tw/2026/12/19/ai-crypto-vulnerabilities-nsa-post-quantum-migration-ee-times-hardware-root-trust-bottleneck/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T04:30:48+00:00",
-      "keywords": [
-        "NSA",
-        "後量子密碼學",
-        "AI",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8833,7 +8923,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -8881,7 +8971,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 30,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
