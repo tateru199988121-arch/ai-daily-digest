@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:31:11.386915+08:00",
+  "updated_at": "2026-12-22T22:59:47.752274+08:00",
   "entries": [
     {
       "title": "為 AI agents 帶來即時安全監督",
@@ -3871,6 +3871,21 @@
         "4D Gaussian Splatting",
         "Dynamic Scene",
         "Rendering"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 將在加拿大設立辦公室",
+      "summary": "OpenAI 宣佈將在多倫多開設新辦公室並進行在地招聘。此舉旨在展示加拿大企業如何利用 AI 來管理庫存與審查財務文件。",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:openai",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "Canada",
+        "Toronto"
       ],
       "related": []
     },
@@ -10816,7 +10831,7 @@
   ],
   "sources": {
     "openai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "deepmind": {
@@ -10844,7 +10859,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 12,
+      "count": 10,
       "error": null
     },
     "theverge_ai": {
@@ -10856,7 +10871,7 @@
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
@@ -10904,7 +10919,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 19,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
