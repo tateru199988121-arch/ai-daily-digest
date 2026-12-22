@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T04:01:18.879058+08:00",
+  "updated_at": "2026-12-23T04:31:32.088275+08:00",
   "entries": [
+    {
+      "title": "數學家挑戰 OpenAI 拿出計算過程證明",
+      "summary": "OpenAI 與 Anthropic 宣稱已解決世界上一些最大的數學難題，但它們似乎不願遵循該領域展示工作過程的基本規則。這種缺乏透明度的作法引發了數學界的質疑與挑戰。這對於評估 AI 模型在真實邏輯推理能力上的可信度至關重要。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-22T14:43:10-05:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Mathematics",
+        "AI transparency"
+      ],
+      "related": []
+    },
     {
       "title": "SAP 如何利用 Amazon Nova Forge 為 ABAP 與企業專有程式碼進行 Amazon Nova 後訓練",
       "summary": "公開程式碼常見的語言表現良好，但罕見語言則不然。本文介紹 AWS 與 SAP 合作，使用兩階段持續預訓練與監督式微調方案，為 ABAP 及 SAP Ariba 程式碼庫後訓練 Amazon Nova 2 Lite 的經驗。",
@@ -4103,6 +4119,38 @@
         "Lean",
         "Platonic Representation Hypothesis",
         "Mathematics"
+      ],
+      "related": []
+    },
+    {
+      "title": "Turath-Nusantara：針對東南亞伊斯蘭文本遺產的 Unicode 16.0 基準與神經符號工具包",
+      "summary": "這項研究推出了針對東南亞伊斯蘭文本遺產（如 Kitab Kuning、Pegon、Jawi 與 Makna Gandul）的基準與神經符號工具包。這些傳統文字在現代大型語言模型中長期受到忽視，此工具包旨在填補這項空白。它對於保存與研究東南亞多元宗教文化遺產具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.34617",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Turath-Nusantara",
+        "Unicode 16.0",
+        "NLP",
+        "Islamic textual heritage"
+      ],
+      "related": []
+    },
+    {
+      "title": "NusaStack：開放且無 PyTorch 的主權印尼 AI 套件與 NusaBench 1.0 零洩漏基準",
+      "summary": "印尼在生產環境中的 AI 部署常因以英文為中心的模型而遭遇失敗，無法滿足在地需求。NusaStack 與 NusaBench 1.0 的推出旨在解決這個問題，提供符合主權需求的本地化 AI 套件。這有助於改善印尼在教育、醫療、法律與政府科技等領域的 AI 應用表現。",
+      "url": "https://huggingface.co/papers/2612.31735",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "NusaStack",
+        "NusaBench",
+        "Indonesian AI",
+        "Sovereign AI"
       ],
       "related": []
     },
@@ -11098,36 +11146,6 @@
         "interpretability"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 限制 AI 研究是為了安全，還是為了壓制競爭對手？",
-      "summary": "Anthropic 近期採取了可能引發爭議的限制措施來管理 AI 研究。外界質疑此舉究竟是基於安全考量，還是為了削弱競爭對手的實力。官方對此表示預期這種作法不會太受歡迎。",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-19T20:05:57+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI research",
-        "safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "年輕人擔憂 AI 會搶走工作，越來越多證據顯示他們是對的",
-      "summary": "年輕人對於 AI 奪走工作的恐慌正在加劇，且有越來越多的證據表明這種擔憂並非空穴來風。這反映出勞動市場正面臨結構性轉變，對年輕求職者造成實質壓力。",
-      "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-19T20:04:52+00:00",
-      "keywords": [
-        "AI",
-        "jobs",
-        "employment"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11160,11 +11178,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -11176,7 +11194,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 48,
+      "count": 50,
       "error": null
     },
     "nvidia_dev": {
@@ -11216,7 +11234,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "technews_ai": {
