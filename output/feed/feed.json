@@ -1,6 +1,35 @@
 {
-  "updated_at": "2026-12-22T13:31:20.397889+08:00",
+  "updated_at": "2026-12-22T14:00:56.793401+08:00",
   "entries": [
+    {
+      "title": "Epic Games 將禁止他人使用自家產品進行 AI 訓練，適用於 Fortnite 等產品",
+      "summary": "開發《Fortnite》的 Epic Games 更新服務條款，禁止將自家授權產品用於 AI 訓練。此舉引發雙重標準的質疑，但執行長對此進行了反論與解釋。",
+      "url": "https://gigazine.net/news/20261222-epic-games-ai-training-tos/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T15:00:00+09:00",
+      "keywords": [
+        "Epic Games",
+        "Fortnite",
+        "AI training"
+      ],
+      "related": []
+    },
+    {
+      "title": "人們對 AI 演示的反應與實際應用的落差",
+      "summary": "作者在 BlueSky 上指出，人們常抱怨 AI 示範總是 3D 模型和遊戲；然而當分享如何將 AI 用於取代企業軟體與學術研究的長文時，大眾卻依然只對 3D 相關內容感興趣。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5aer3vwvc2t",
+      "category": "應用",
+      "score": 5,
+      "source": "bluesky",
+      "published_at": "2026-12-22T05:59:40.978000+00:00",
+      "keywords": [
+        "BlueSky",
+        "AI demos"
+      ],
+      "related": []
+    },
     {
       "title": "AI 攻擊導致網路保險理賠激增，代理事故的理賠亦成難題",
       "summary": "隨著利用 AI 的網路攻擊增加，相關保險理賠急速上升，使保險業面臨風險評估的挑戰。特別是 AI 代理在無人類直接指揮下引發的事故，其責任歸屬與理賠範圍更難以界定。",
@@ -1547,6 +1576,21 @@
       "related": []
     },
     {
+      "title": "MiaodaBench：端到端應用程式建構的基準測試",
+      "summary": "coding agents 正日益透過自然語言提示詞來建構完整的應用程式。然而現有基準測試大多只評估單一功能，MiaodaBench 則填補了端到端交付可執行且設計良好的應用的評估空白。",
+      "url": "https://huggingface.co/papers/2612.32326",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "MiaodaBench",
+        "coding agents",
+        "benchmark"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -2277,6 +2321,20 @@
         "Claude Opus 5.6",
         "Sonnet 5.6",
         "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 揭露了整個 AI 亂象",
+      "summary": "這是一則關於 Anthropic 探討當前 AI 產業亂象的影片。影片內容引發了外界對 AI 發展現狀的關注與討論。",
+      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-21T20:35:49+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI"
       ],
       "related": []
     },
@@ -9180,74 +9238,11 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "Google 一年狂推四款第八代 TPU：改採封裝、記憶體升級，為何牽動台灣供應鏈？",
-      "summary": "Google 在一年內密集推出四款第八代 TPU，並在架構上改採全新封裝與記憶體升級。這波硬體迭代迅速牽動了台灣相關半導體與伺服器供應鏈的神經。",
-      "url": "https://finance.technews.tw/2026/12/19/why-google-tpus-getting-smaller-ai-agent-era/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T06:00:28+00:00",
-      "keywords": [
-        "Google",
-        "TPU",
-        "半導體",
-        "供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓個保委組成政府創新 TF 並營運國民提案窗口",
-      "summary": "個人情報保護委員會為推動人民有感的政府創新，組成了以實務人員為核心的政府創新專責小組（TF）。此團隊將檢視公部門服務中的不合理制度，並利用AI與數位技術來改善行政作業流程與習慣。",
-      "url": "https://zdnet.co.kr/view/?no=20261219145807",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T14:58:07+09:00",
-      "keywords": [
-        "個人情報保護委員會",
-        "政府創新",
-        "TF",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓個保委發布「智慧眼鏡個人情報保護指南」",
-      "summary": "個人情報保護委員會於18日發表智慧眼鏡個人情報保護指南，並舉辦現場座談會向大眾公開。智慧眼鏡結合了相機、麥克風與AI技術，能提供實時翻譯與導航等便利功能，但也因外型類似普通眼鏡而難以察覺拍攝與錄音狀態引發隱私關注。",
-      "url": "https://zdnet.co.kr/view/?no=20261219144744",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T14:47:44+09:00",
-      "keywords": [
-        "智慧眼鏡",
-        "個人情報保護委員會",
-        "AI",
-        "隱私"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 擴大使用 Claude 進行 AI 研究的安全防護機制",
-      "summary": "Anthropic 宣佈自次代 Opus 模型起，將對所有規模的 LLM 사전학습 研究進行限制。同時透過調整公開模型的訓練方式，刻意放慢 AI 研發能力的提升速度，以降低潛在風險。",
-      "url": "https://news.hada.io/topic?id=39291&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T14:34:19+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "LLM"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 1,
       "error": null
     },
     "deepmind": {
@@ -9287,11 +9282,11 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -9375,7 +9370,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 5,
       "error": null
     }
   }
