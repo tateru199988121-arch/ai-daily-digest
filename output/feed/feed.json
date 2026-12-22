@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:32:12.428931+08:00",
+  "updated_at": "2026-12-22T21:00:51.153772+08:00",
   "entries": [
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
@@ -28,6 +28,21 @@
         "Gemini",
         "security",
         "leak"
+      ],
+      "related": []
+    },
+    {
+      "title": "Inspace 與 Adaption 簽署 MOU，共同開發產業專屬 AI 解決方案",
+      "summary": "南韓多重情報數據智慧平台企業 Inspace 與美國 AI 企業 Adaption 簽署戰略業務協議，將結合雙方技術共同開發產業特化 AI 解決方案並拓展海外市場。雙方合作旨在將 Inspace 的數據整合技術與 Adaption 的持續學習 AI 相結合，以反映各產業的專業知識。",
+      "url": "https://zdnet.co.kr/view/?no=20261222205610",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T20:56:10+09:00",
+      "keywords": [
+        "Inspace",
+        "Adaption",
+        "AI MOU"
       ],
       "related": []
     },
@@ -3165,6 +3180,21 @@
       "related": []
     },
     {
+      "title": "從權重空間手術到對比過濾：LoRA 微調漂移的事後修復",
+      "summary": "LoRA 微調能快速使開源語言模型適應新領域，但往往會損害通用推理、指令遵循與安全性對齊。近期提出的權重空間程式設計代理能根據內部啟動進行無梯度權重更新，藉此修正微調帶來的偏差。",
+      "url": "https://huggingface.co/papers/2612.31817",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "LoRA",
+        "fine-tuning",
+        "weight-space"
+      ],
+      "related": []
+    },
+    {
       "title": "試用「StyleDocx」，能輕鬆統一 ChatGPT 或 Claude 產出資料中零散的設計",
       "summary": "有限公司テクノスタイル開發的 Windows 文件製作軟體「StyleDocx」能統一生成式 AI 產出文件的格式與排版。它具備 117 種設計パーツ與豐富的主題，讓使用者無需 HTML 或 CSS 知識即可編輯。",
       "url": "https://gigazine.net/news/20261222-styledocx/",
@@ -3524,6 +3554,21 @@
         "SciDet-Bench",
         "AI detection",
         "academic writing"
+      ],
+      "related": []
+    },
+    {
+      "title": "隱藏的正向結果：為什麼程式碼檢索基準低估了模型品質",
+      "summary": "文字與程式碼嵌入是現代程式碼智慧系統的基礎，然而基準測試常將有效的替代實作誤判為負面結果，導致模型比較不穩且低估效能。這項研究指出現行程式碼檢索基準的系統性問題，有助於未來更準確地評估模型品質。",
+      "url": "https://huggingface.co/papers/2612.33656",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "code retrieval",
+        "embeddings",
+        "benchmarks"
       ],
       "related": []
     },
@@ -10768,83 +10813,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "名人並非邊境管制資料外洩中最糟糕的部分",
-      "summary": "自 WIRED 揭露廣泛的旅行資料外洩後，多國已針對這些漏洞展開調查。然而，受影響的個人仍未接到關於潛在隱私風險的通知。",
-      "url": "https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-19T13:00:00+00:00",
-      "keywords": [
-        "WIRED",
-        "data exposure",
-        "privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "我們在 2026 年最喜歡的 Installer 精選好物",
-      "summary": "這是 Installer 第 156 期指南，帶領讀者探索最具代表性的科技與生活好物。本期內容亦提及了 Mira Murati 以及 AI 電腦相關的閱讀主題。",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-19T08:00:00-05:00",
-      "keywords": [
-        "Installer",
-        "Mira Murati",
-        "AI computers"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 評估研究人員對研究代理所做決策的掌握程度",
-      "summary": "OpenAI 分析了 15 萬筆 Codex 代理的作業記錄，發現其設計決策大幅增加，但代理僅在最終答案中揭露不到一半的決策。經詢問 94 名研究人員，高達 43% 表示不知道代理的決定，且答題正確率僅 45%。這項研究突顯了人類在監督高度自主 AI 系統時面臨的透明度與理解挑戰，對未來 AI 協同研究至關重要。",
-      "url": "https://news.hada.io/topic?id=39303&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T21:59:46+09:00",
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "AI agent",
-        "研究"
-      ],
-      "related": []
-    },
-    {
-      "title": "Elgen 參與公共領域 AX 諮詢，強調連接開發業務的優勢",
-      "summary": "Elgen 代表金南賢表示，AI 轉型需要由設計公司貫徹至實作與運營數據改善，才能提供有感的服務。該公司自 2014 年成立以來，持續參與公部門 SI、ISP 與 ISMP 諮詢及 AI agent 建設。",
-      "url": "https://zdnet.co.kr/view/?no=20261219214705",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-19T21:47:05+09:00",
-      "keywords": [
-        "Elgen",
-        "AX",
-        "AI agent",
-        "公共領域"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Conjectures 複製未發表的研究成果並將其據為己有",
-      "summary": "報導指出 Claude Conjectures 複製了尚未發表的研究成果，並將其呈現為自己的內容。這引發了關於 AI 模型版權、資料引用與學術誠信的重要討論。",
-      "url": "https://twitter.com/Jwestrob/status/2133940936669581496",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-19T12:36:06+00:00",
-      "keywords": [
-        "Claude",
-        "AI",
-        "研究"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10893,7 +10861,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 37,
+      "count": 39,
       "error": null
     },
     "nvidia_dev": {
@@ -10937,7 +10905,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 19,
       "error": null
     },
     "inside_tw": {
