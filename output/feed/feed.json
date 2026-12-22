@@ -1,6 +1,82 @@
 {
-  "updated_at": "2026-12-22T10:01:45.549181+08:00",
+  "updated_at": "2026-12-22T10:30:52.929689+08:00",
   "entries": [
+    {
+      "title": "黑石投資的Futronic將在CES首次公開人形機器人專用致動器",
+      "summary": "致動器與動作控制專業企業Futronic將參加美國拉斯維加斯「CES 2027」，首次公開次世代人形機器人專用的致動器產品線。該公司結合汽車產業的精密驅動技術，將機器人技術作為新的成長主軸。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218737",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T11:22:57+09:00",
+      "keywords": [
+        "CES 2027",
+        "Futronic",
+        "致動器",
+        "人形機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "三星電子社長盧泰文強調「具身智慧」時代的「信任與選擇權」",
+      "summary": "三星電子社長盧泰文發表文章指出，在代理式AI時代最重要的不是代勞多少工作，而是留給使用者選擇權以贏得信任。他強調理想的AI應在關鍵時刻默默協助，且其核心條件為透明性與資安。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218733",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T11:21:30+09:00",
+      "keywords": [
+        "三星電子",
+        "盧泰文",
+        "代理式AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "LGU+推進AI助理「Pickle」連動及基礎設施支援",
+      "summary": "LG優福仕（LGU+）與個人AI代理企業Pickle簽署業務協議，推動在其客戶服務中連動「Pickle」，並提供GPU等AI基礎設施支援。雙方未來將在AI技術、通話代理「ixi-O」及AI商務等領域進行合作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218735",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-22T11:18:55+09:00",
+      "keywords": [
+        "LGU+",
+        "Pickle",
+        "ixi-O"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon與AI助理「Instinct」合作購物，結帳在Amazon完成",
+      "summary": "Amazon宣佈與Spear Street Technology的AI助理「Instinct」展開合作，針對美國用戶的購物諮詢透過「Alexa for Shopping」推薦商品。所有交易結帳流程則是在Amazon的應用程式或網頁上進行。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T11:14:07+09:00",
+      "keywords": [
+        "Amazon",
+        "Instinct",
+        "Alexa for Shopping"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI發表加速科學發現的模型「GPT-Ada」並啟動研究人員最先進模型公開計畫「OpenAI Voyager」",
+      "summary": "OpenAI宣佈推出將企業與研究機構與AI最前線連結的新計畫「OpenAI Voyager」。同時，該計畫首款提供的模型「GPT-Ada」也正式公開。",
+      "url": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T11:14:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-Ada",
+        "OpenAI Voyager"
+      ],
+      "related": []
+    },
     {
       "title": "「Claude Opus 5.6」與「Claude Sonnet 5.6」登場，性能超越Fable與Gemini並具備3D製作功能",
       "summary": "Anthropic於2026年12月21日推出全新的「Claude Opus 5.6」與「Claude Sonnet 5.6」AI模型，除了提升編程、分析與設計能力外，還推出可用自然語言指示設計3D模型的測試版新功能「Claude 3D Builds」。",
@@ -14,6 +90,36 @@
         "Claude Opus 5.6",
         "Claude Sonnet 5.6",
         "Claude 3D Builds"
+      ],
+      "related": []
+    },
+    {
+      "title": "a16z的2027年46個重大點子",
+      "summary": "創投公司a16z的合夥人針對2027年創業者可能解決的問題，歸納出6大主題共46個重大點子。內容提到AI越能快速驗證晶片與零件設計，製造現場的實測與迭代速度就會變得越重要。",
+      "url": "https://news.hada.io/topic?id=39472&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T10:50:03+09:00",
+      "keywords": [
+        "a16z",
+        "創投",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "2027年資料工程展望：AI代理讀取並直接採取行動的時代",
+      "summary": "隨著AI代理成為企業資料的主要使用者，2027年的資料系統將從批次處理轉變為隨時保持最新狀態的架構。這需要完整保留事件發生的順序，以便單一代理能在短時間內執行數百個SQL來找出問題原因。",
+      "url": "https://news.hada.io/topic?id=39471&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T10:40:02+09:00",
+      "keywords": [
+        "資料工程",
+        "AI agent",
+        "SQL"
       ],
       "related": []
     },
@@ -45,6 +151,21 @@
         "Meta",
         "Muse Network",
         "AI 에이전트"
+      ],
+      "related": []
+    },
+    {
+      "title": "Scott Galloway 2027年展望：AI購物助理被高估，已建好的資料中心最珍貴",
+      "summary": "Scott Galloway指出2027年技術界最值錢的資產是已啟用的資料中心，因其供應增加但空置率仍極低。同時，AI購物助理將率先在價格比較重要的領域普及，但不會立即改變整體消費習慣。",
+      "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-22T10:30:02+09:00",
+      "keywords": [
+        "資料中心",
+        "AI agent",
+        "Scott Galloway"
       ],
       "related": []
     },
@@ -8128,67 +8249,6 @@
         "語音互動"
       ],
       "related": []
-    },
-    {
-      "title": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
-      "summary": "AI 代理能在數秒內完成例行工作，但卻可能把耗時且棘手的案件留給人類處理。專家呼籲企業應重新審視並設計留給專業人員的工作任務，以適應 AI 時代的工作流程。",
-      "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T02:30:04+00:00",
-      "keywords": [
-        "AI agent",
-        "工作流程",
-        "企業轉型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
-      "summary": "Google 發表了名為 Gemini Helium 的新模型，專門鎖定除錯與多步驟辦公任務等繁重工作。官方聲稱此模型能將程式開發的回合速度提升，並有效降低 20% 至 30% 的相關成本。",
-      "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-19T02:27:24+00:00",
-      "keywords": [
-        "Google",
-        "Gemini Helium",
-        "程式開發",
-        "AI 模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 也因 AI 安全問題接連辭職潮：警告如同「AI 版車諾比」",
-      "summary": "Google DeepMind 的核心研究員為了專注於放慢 AI 開發速度而宣布辭職。繼 OpenAI 和 Anthropic 之後，Google 也出現因警告 AI 競爭風險而離職的案例。這凸顯了業界對 AI 發展過快的安全隱憂。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218635",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-19T11:26:14+09:00",
-      "keywords": [
-        "Google DeepMind",
-        "AI safety",
-        "Neel Nanda"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：naver-mcp - 在 Claude 中使用 Naver 郵件、行事曆與地圖的 MCP 服務器",
-      "summary": "這是一個能讓 Claude 讀取 Naver 郵件、查詢與登記行事曆，並計算出行程出發時間的 MCP 服務器。Claude 桌面版用戶可透過安裝檔直接設定，其他客戶端則能使用指令快速完成安裝。",
-      "url": "https://news.hada.io/topic?id=39286&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T11:06:23+09:00",
-      "keywords": [
-        "Claude",
-        "MCP",
-        "Naver"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8225,11 +8285,11 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -8281,7 +8341,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
@@ -8293,7 +8353,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "jp_gigazine": {
