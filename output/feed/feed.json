@@ -1,6 +1,114 @@
 {
-  "updated_at": "2026-12-22T07:31:15.425684+08:00",
+  "updated_at": "2026-12-22T08:01:03.274673+08:00",
   "entries": [
+    {
+      "title": "試用「StyleDocx」，能輕鬆統一 ChatGPT 或 Claude 產出資料中零散的設計",
+      "summary": "有限公司テクノスタイル開發的 Windows 文件製作軟體「StyleDocx」能統一生成式 AI 產出文件的格式與排版。它具備 117 種設計パーツ與豐富的主題，讓使用者無需 HTML 或 CSS 知識即可編輯。",
+      "url": "https://gigazine.net/news/20261222-styledocx/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T09:00:00+09:00",
+      "keywords": [
+        "StyleDocx",
+        "ChatGPT",
+        "Claude",
+        "文書作成"
+      ],
+      "related": []
+    },
+    {
+      "title": "我的 Claude Opus 與 Sonnet 5.6 評測：Opus 在影片創作上似乎追上了 GPT-6.3 Astra",
+      "summary": "作者評測了 Claude Opus 與 Sonnet 5.6，認為 Opus 在影片創作上似乎追上了 GPT-6.3 Astra。不過，這些新模型的光芒卻被 Anthropic 的新使用政策給掩蓋了。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n57q5663m22m",
+      "category": "新模型",
+      "score": 8,
+      "source": "bluesky",
+      "published_at": "2026-12-21T23:50:37.414000+00:00",
+      "keywords": [
+        "Claude",
+        "Opus",
+        "Sonnet 5.6",
+        "GPT-6.3 Astra"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 啟動「Voyager」計畫向企業與研究機構先行提供最先進 AI 模型，第一彈為「GPT-Ada」",
+      "summary": "OpenAI 發表了旨在共同開發的全新計畫「OpenAI Voyager」，將一般公開前的最先進模型先行提供給企業與研究機構。首波推出內部已實際使用的「GPT-Ada」，並在 GitHub Copilot 針對部分企業推出非公開預覽。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004267/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T08:50:14+09:00",
+      "keywords": [
+        "OpenAI",
+        "Voyager",
+        "GPT-Ada"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 發表新 AI 模型「GPT-Ada」，涵蓋半導體設計、宇宙物理學到 3D 遊戲開發",
+      "summary": "OpenAI 發表了「OpenAI Voyager」計畫的第一彈新 AI 模型「GPT-Ada」。該模型在半導體設計、軟體開發、機器人控制等領域展現高度效能，並在多個領域超越「GPT-6.3 Astra」，目前僅限審查通過的企業與研究機構使用。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004269/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T08:48:55+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-Ada",
+        "OpenAI Voyager"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 5.6 Sonnet 與 Opus 發布，前提是 Anthropic 願意讓它們為你工作",
+      "summary": "Anthropic 於今日發布了兩款新模型 Claude Sonnet 5.6 與 Claude Opus 5.6。它們的定價與前一代相同，但在效能上有重大升級。",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-21T23:47:39+00:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Sonnet 5.6",
+        "Opus 5.6"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 語音轉文字服務「Notta」中斷 2 天後修復，因偵測到攻擊而暫停，客戶數據影響「調查中」",
+      "summary": "因偵測到外部攻擊而自 20 日起暫停服務的 AI 語音轉文字服務「Notta」，已於 22 日上午 5 時 24 分恢復正常使用。目前對於客戶數據的影響仍在調查中。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004268/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T08:47:14+09:00",
+      "keywords": [
+        "Notta",
+        "AI文字起こし",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "行政業務能用 Claude 做到什麼程度？全國 12 個自治體試驗的 9 項業務",
+      "summary": "アンドドット公佈了全國 12 個自治體參與 Claude 業務應用實證事業的成果。其中報告了議會記錄全數取得以及試作議事錄 App 等 9 個事例。",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-22T08:30:00+09:00",
+      "keywords": [
+        "Claude",
+        "行政業務",
+        "自治體"
+      ],
+      "related": []
+    },
     {
       "title": "Nvidia 醜聞促使美國國會嚴加管制晶片出口",
       "summary": "在 Nvidia 爆發重大安全醜聞後，美國國會跨黨派議員達成共識，已將三項晶片出口管制法案送交總統 Donald Trump 簽署。其中包含眾議院以 331 比 0 壓倒性多數通過的包含 AI OVERWATCH Act 等法案包裹。",
@@ -7885,43 +7993,11 @@
         "英國"
       ],
       "related": []
-    },
-    {
-      "title": "a16z 明星合伙人 Martin Casado 談為何我們不該害怕 AI 資安末日",
-      "summary": "知名創投 Andreessen Horowitz 的 AI 投資人 Martin Casado 表示，在眾多讓他擔憂的 AI 議題中，網路安全反而是他最不害怕的一項。這為當前的 AI 資安恐慌提供了不同的產業視角。",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-18T23:43:27+00:00",
-      "keywords": [
-        "a16z",
-        "Martin Casado",
-        "cybersecurity",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "在機器碼層級對 Signal 的安全性進行形式化驗證",
-      "summary": "Google DeepMind 的 AlphaProof Code 成功證明了 Signal 協定參考實作 libsignal 的編譯機器碼符合主要的安全與正確性需求。驗證範圍包含順방향 비밀성、訊息機密性以及抵禦未來量子攻擊的能力。",
-      "url": "https://news.hada.io/topic?id=39262&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-19T08:33:21+09:00",
-      "keywords": [
-        "AlphaProof Code",
-        "Signal",
-        "Google DeepMind",
-        "security"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "deepmind": {
@@ -7961,11 +8037,11 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
-      "count": 35,
+      "count": 0,
       "error": null
     },
     "nvidia_dev": {
@@ -7993,7 +8069,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -8009,7 +8085,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 16,
       "error": null
     },
     "inside_tw": {
@@ -8049,7 +8125,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 5,
       "error": null
     }
   }
