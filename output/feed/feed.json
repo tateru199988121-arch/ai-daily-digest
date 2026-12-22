@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:01:57.844300+08:00",
+  "updated_at": "2026-12-23T00:31:55.680494+08:00",
   "entries": [
     {
       "title": "讓你的 Muse 與我的 Muse 對話，我們來敲定行事曆",
@@ -13,6 +13,21 @@
         "Meta",
         "AI agent",
         "social networking"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國醫院大力推動 AI，護理師表示這讓事情變得更糟",
+      "summary": "美國醫院正積極在醫療流程中導入 AI 技術，然而護理師卻反映這些工具反而增加了工作負擔並讓情況惡化。這顯示了醫療產業在導入 AI 時，臨床實務與技術應用之間存在著嚴重的落差。",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T15:33:22+00:00",
+      "keywords": [
+        "AI",
+        "hospitals",
+        "Nurses"
       ],
       "related": []
     },
@@ -10857,36 +10872,6 @@
         "panic"
       ],
       "related": []
-    },
-    {
-      "title": "Mitnc – 適用於所有人的 MIT 授權，但 Anthropic 除外",
-      "summary": "這是一個基於 MIT 授權衍生出的新開源授權條款，特別排除了 Anthropic 公司使用。此舉反映了部分開發者與社群對於特定 AI 企業使用開源程式碼的限制與抗議。這項授權條款的合法性與實際影響仍有待觀察。",
-      "url": "https://github.com/the-shop/mitnc",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-19T16:14:51+00:00",
-      "keywords": [
-        "Mitnc",
-        "Anthropic",
-        "license",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "LLM 時代的 Linux",
-      "summary": "探討在大型語言模型（LLM）普及的時代下，Linux 系統所面臨的變化與挑戰。這對於理解 AI 技術如何影響底層作業系統與開發環境具有重要意義。",
-      "url": "https://www.youtube.com/watch?v=YGoV73qx12c",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-19T16:08:32+00:00",
-      "keywords": [
-        "Linux",
-        "LLM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10931,7 +10916,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
