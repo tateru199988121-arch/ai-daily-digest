@@ -1,5 +1,7 @@
 """同一事件合併的純計算模組。"""
 
+from typing import TypeGuard
+
 from core.models import DigestEntry, Item
 
 OFFICIAL_SOURCES = frozenset({
@@ -13,7 +15,7 @@ OFFICIAL_SOURCES = frozenset({
 })
 
 
-def _valid_index(value, n: int) -> bool:
+def _valid_index(value: object, n: int) -> TypeGuard[int]:
     return type(value) is int and 0 <= value < n
 
 

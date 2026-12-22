@@ -1,4 +1,4 @@
-.venv/
+.venv
 .env
 __pycache__/
 *.pyc
@@ -7,3 +7,5 @@ __pycache__/
 public/
 logs/
 output/podcast/*.mp3
+# 中斷記號可跨排程保留，僅排除日報暫存目錄
+output/.digest-stage-*/

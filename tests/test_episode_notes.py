@@ -28,7 +28,7 @@ def descriptions(tmp_path):
         ],
     }
     for day in (19, 20, 21):
-        (tmp_path / f"2026-12-{day}.json").write_text(json.dumps(issue))
+        (tmp_path / f"2026-12-{day}.json").write_text(json.dumps({**issue, "date": f"2026-12-{day}"}))
     return {
         name: [item.findtext("description") for item in ET.fromstring(xml).findall("channel/item")]
         for name, xml in _render_podcast_feeds(tmp_path, "http://example.org/site/")

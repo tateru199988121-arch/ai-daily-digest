@@ -6,7 +6,7 @@ import argparse
 import asyncio
 import base64
 from collections.abc import Callable
-from datetime import datetime
+from datetime import date, datetime
 import io
 import json
 import os
@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 import httpx
 
+from store.digests import read_digest
 from core.lang_check import foreign_sentences, strip_foreign_sentences, title_prefix_ok
 from core.lang_check import phrase_fits_lang as _phrase_fits_lang
 from core.podcast_files import podcast_files
@@ -1684,11 +1685,12 @@ def generate_podcast_for_issue(
 
 
 def _find_latest_issue_json(output_dir: Path) -> Path | None:
-    candidates = sorted(
-        [p for p in output_dir.glob("*.json") if p.name != "feed.json"],
-        reverse=True,
+    return next(
+        (path for path in sorted(output_dir.glob("*.json"), reverse=True)
+         if read_digest(path) is not None),
+        None,
     )
-    return candidates[0] if candidates else None
+
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -1716,18 +1718,30 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--force", action="store_true", help="即使當天 MP3 已存在也重新生成")
     parser.add_argument("--keep-latest", type=int, default=5, help="每種語言保留最新幾期 MP3")
     args = parser.parse_args(argv)
+    langs = [token.strip() for token in args.langs.split(",") if token.strip()]
+    if not langs:
+        parser.error("--langs 至少需要一種語言")
+    for lang in langs:
+        try:
+            get_lang_config(lang)
+        except ValueError as exc:
+            parser.error(str(exc))
 
+    if args.date:
+        try:
+            if date.fromisoformat(args.date).isoformat() != args.date:
+                raise ValueError
+        except ValueError:
+            parser.error("--date 必須是 YYYY-MM-DD")
     out_dir = Path(args.output_dir)
     issue_path = (
         out_dir / f"{args.date}.json"
         if args.date
         else _find_latest_issue_json(out_dir)
     )
-    if issue_path is None or not issue_path.is_file():
+    if issue_path is None or (args.date is not None and read_digest(issue_path) is None):
         print("找不到可生成 Podcast 的日報 JSON。")
         return 1
-
-    langs = [token.strip() for token in args.langs.split(",") if token.strip()]
 
     def publish(path: Path) -> str:
         from cli.podcast_release import upload_episode

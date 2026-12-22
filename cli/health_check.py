@@ -16,6 +16,7 @@ from core.health import (
     TAIPEI_TZ,
     HeadResult,
     check_daily_json,
+    check_feed_health,
     check_html_scores,
     check_podcast_episode,
     check_script_language,
@@ -128,6 +129,8 @@ def run_health_check(
     sleep_fn: Callable[[float], Any] = time.sleep,
     wait_seconds: float = 0.0,
     force: bool = False,
+    check_feed: bool = False,
+    refresh_status: str | None = None,
 ) -> tuple[int, str, list[str]]:
     """執行完整健康檢查並回傳 (exit_code, summary_text, error_annotations)。"""
     current = now if now is not None else datetime.now(timezone.utc)
@@ -157,6 +160,23 @@ def run_health_check(
 
     # 1. 更新 job 狀態與回退檢查
     issues.extend(check_update_job(update_result, code_status, good_commit))
+
+    if refresh_status == "degraded":
+        issues.append("自動更新有降級步驟，請檢查當次排程紀錄")
+
+    if check_feed:
+        status, _, body, error = fetch_with_retry(
+            f"{root_url}/feed.json", method="GET", fetcher=fetcher, sleep_fn=sleep_fn
+        )
+        if error is not None or status != 200:
+            issues.append(f"公開快訊 feed 無法取得（{error or status}）")
+        else:
+            try:
+                data = json.loads(body)
+            except ValueError:
+                data = None
+            metadata = data.get("_ai_daily") if isinstance(data, dict) else None
+            issues.extend(check_feed_health(metadata, tw_now))
 
     # 2. Podcast 腳本、feed 與音檔檢查
     for spec in PODCAST_FEEDS:
@@ -253,6 +273,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--code-status", default=os.environ.get("CODE_STATUS", ""))
     parser.add_argument("--good-commit", default=os.environ.get("GOOD_COMMIT", ""))
     parser.add_argument("--force", action="store_true")
+    parser.add_argument("--check-feed", action="store_true", help="檢查公開快訊的同步狀態")
+    parser.add_argument("--refresh-status", default=os.environ.get("REFRESH_STATUS", ""))
     args = parser.parse_args(argv)
 
     exit_code, summary, annotations = run_health_check(
@@ -264,6 +286,8 @@ def main(argv: list[str] | None = None) -> int:
         good_commit=args.good_commit or None,
         wait_seconds=args.wait_seconds,
         force=args.force,
+        check_feed=args.check_feed,
+        refresh_status=args.refresh_status or None,
     )
 
     if summary:

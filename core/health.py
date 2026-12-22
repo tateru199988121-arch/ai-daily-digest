@@ -227,6 +227,35 @@ def check_podcast_episode(
     return issues
 
 
+MAX_FEED_AGE = timedelta(minutes=90)
+
+
+def check_feed_health(data: object, now: datetime) -> list[str]:
+    """以成功同步時間（非嘗試時間）和來源結果檢查公開快訊。"""
+    if not isinstance(data, dict):
+        return ["快訊 feed 缺少同步狀態"]
+
+    issues: list[str] = []
+    updated = data.get("updated_at")
+    try:
+        last_success = datetime.fromisoformat(updated) if isinstance(updated, str) else None
+    except ValueError:
+        last_success = None
+    if last_success is None or last_success.utcoffset() is None:
+        issues.append("快訊 feed 尚無有效的成功同步時間")
+    elif not -timedelta(minutes=5) <= now - last_success <= MAX_FEED_AGE:
+        issues.append("快訊 feed 成功同步時間過期或超前")
+
+    successful = data.get("successful_sources")
+    sources = data.get("sources")
+    if successful is None and isinstance(sources, dict):
+        successful = sum(isinstance(source, dict) and source.get("error") is None
+                         for source in sources.values())
+    if type(successful) is not int or successful <= 0:
+        issues.append("快訊 feed 最近一次成功來源為 0 或數量無效")
+    return issues
+
+
 def check_daily_json(data: dict[str, Any] | None, today_str: str) -> list[str]:
     """檢查 output/YYYY-MM-DD.json 是否存在、summarizer 非 fake、且至少 90% 標題有漢字。"""
     if not isinstance(data, dict):

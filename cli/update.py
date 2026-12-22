@@ -1,7 +1,6 @@
 """每 30 分鐘排程主入口：更新快訊、必要時產日報、重建網站。"""
 
 import argparse
-import json
 import os
 from datetime import date, datetime
 from pathlib import Path
@@ -11,32 +10,22 @@ import cli.digest as digest_cli
 from cli.feed import FEED_PATH, update_feed
 from core.schedule import daily_due
 from llm.agy import AgySummarizer
-from llm.gemini import GeminiSummarizer
+from llm.gemini import GeminiSummarizer, configure_logging
 import site_builder.build as site_build
 import site_builder.feeds as site_feeds
+from store.digests import read_digest
 from sources import http
-from sources.registry import build_all_sources, build_sources
+from sources.registry import ALL_SOURCE_COUNT, CORE_SOURCE_COUNT, build_all_sources, build_sources
 
 TAIPEI_TZ = ZoneInfo("Asia/Taipei")
 
 
 def _existing_digest_dates(output_dir: Path, *, summarizer: str = "agy") -> set[date]:
-    if not output_dir.exists():
-        return set()
     dates: set[date] = set()
     for json_path in output_dir.glob("*.json"):
-        try:
-            d = date.fromisoformat(json_path.stem)
-        except ValueError:
-            continue
-        if summarizer != "fake":
-            try:
-                data = json.loads(json_path.read_text(encoding="utf-8"))
-                if isinstance(data, dict) and data.get("summarizer") == "fake":
-                    continue
-            except (OSError, ValueError):
-                pass
-        dates.add(d)
+        data = read_digest(json_path)
+        if data is not None and (summarizer == "fake" or data.get("summarizer") != "fake"):
+            dates.add(date.fromisoformat(data["date"]))
     return dates
 
 
@@ -83,7 +72,7 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument(
         "--all-sources",
         action="store_true",
-        help="啟用全部 26 個 AI 資訊來源（含擴充 RSS、GitHub AI、HF 熱門模型）",
+        help=f"啟用全部 {ALL_SOURCE_COUNT} 個免費 AI 資訊來源（預設為核心 {CORE_SOURCE_COUNT} 個）",
     )
     parser.add_argument(
         "--with-feeds",
@@ -102,6 +91,8 @@ def main(argv: list[str] | None = None) -> int:
         help="公開網站根網址（搭配 --with-feeds 使用，預設讀 SITE_URL 環境變數）",
     )
     args = parser.parse_args(argv)
+    if args.summarizer == "gemini":
+        configure_logging()
 
     now = datetime.now(TAIPEI_TZ)
 

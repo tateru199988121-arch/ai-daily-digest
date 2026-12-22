@@ -441,7 +441,9 @@ def test_run_update_d1_d2_d3_d4(tmp_path, capsys):
     # D2
     out2 = tmp_path / "d2"
     out2.mkdir()
-    (out2 / "2026-12-09.json").write_text("{}", encoding="utf-8")
+    (out2 / "2026-12-09.json").write_text(
+        '{"date":"2026-12-09","entries":[]}', encoding="utf-8"
+    )
     calls2: list[str] = []
     rc2 = update_cli.run_update(
         now,

@@ -399,7 +399,7 @@ def test_update_redoes_today_fake_digest_and_skips_gemini_or_legacy(tmp_path):
     today_json = output_dir / "2026-12-17.json"
 
     # summarizer: fake → digest 呼叫 1 次
-    today_json.write_text(json.dumps({"date": "2026-12-17", "summarizer": "fake"}), encoding="utf-8")
+    today_json.write_text(json.dumps({"date": "2026-12-17", "entries": [], "summarizer": "fake"}), encoding="utf-8")
     calls: list[tuple] = []
     rc = update_cli.run_update(
         now,
@@ -413,7 +413,7 @@ def test_update_redoes_today_fake_digest_and_skips_gemini_or_legacy(tmp_path):
     assert calls == [("feed", now), ("digest", date(2026, 12, 17)), ("build",)]
 
     # summarizer: gemini → digest 呼叫 0 次
-    today_json.write_text(json.dumps({"date": "2026-12-17", "summarizer": "gemini"}), encoding="utf-8")
+    today_json.write_text(json.dumps({"date": "2026-12-17", "entries": [], "summarizer": "gemini"}), encoding="utf-8")
     calls.clear()
     rc = update_cli.run_update(
         now,
@@ -427,7 +427,7 @@ def test_update_redoes_today_fake_digest_and_skips_gemini_or_legacy(tmp_path):
     assert calls == [("feed", now), ("build",)]
 
     # 沒有 summarizer 欄位的舊檔 → digest 呼叫 0 次
-    today_json.write_text(json.dumps({"date": "2026-12-17"}), encoding="utf-8")
+    today_json.write_text(json.dumps({"date": "2026-12-17", "entries": []}), encoding="utf-8")
     calls.clear()
     rc = update_cli.run_update(
         now,

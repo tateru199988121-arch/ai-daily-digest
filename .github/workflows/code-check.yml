@@ -1,6 +1,7 @@
 name: 程式檢查（沒過就不會上線）
 
 on:
+  pull_request:
   push:
     branches:
       - main
@@ -16,15 +17,24 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          persist-credentials: false
 
-      - name: Set up Python 3.12
+      - name: Set up Python 3.12.16
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: "3.12.16"
           cache: "pip"
+          cache-dependency-path: "requirements*.lock"
 
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: python -m pip install -r requirements.lock -r requirements-dev.lock
+
+      - name: Run lint
+        run: python -m ruff check cli core llm site_builder sources store
+
+      - name: Check core types
+        run: python -m mypy core
 
       - name: Run unit tests
         run: python -m pytest -q
