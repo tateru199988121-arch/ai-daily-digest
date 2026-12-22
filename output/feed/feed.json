@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T05:01:02.890385+08:00",
+  "updated_at": "2026-12-23T05:31:32.403732+08:00",
   "entries": [
+    {
+      "title": "Friend 的 AI 墜飾現在可以代跑腿，月費高達 999 美元",
+      "summary": "AI 隨身夥伴新增了網頁瀏覽和購物功能，同時該新創公司轉向高價的訂閱模式。這項昂貴的服務擴展了穿戴式AI的實際應用情境。",
+      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-22T21:13:30+00:00",
+      "keywords": [
+        "Friend",
+        "AI pendant",
+        "Subscription"
+      ],
+      "related": []
+    },
     {
       "title": "推出免費共享型開發環境「Pi Roam」，可運用AIエージェント進行多人協作、自動處理郵件及製作遊戲",
       "summary": "Pi Roam 是一套支援多人同時且安全協作的共享型開發環境，能夠運用 AI agent 製作應用程式、自動處理郵件與日曆，甚至共同建立電腦遊戲。此工具打破傳統編碼環境限制，讓使用者能根據個人工作流程調整 coding agent。",
@@ -27,6 +42,20 @@
       "keywords": [
         "AI agents",
         "consciousness"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 的加密筆記",
+      "summary": "Anthropic 發布了關於加密貨幣相關主題的筆記內容。這篇文章探討了加密技術在特定領域的應用與觀點。對於關注該公司動態與區塊鏈技術發展的讀者具備參考價值。",
+      "url": "https://github.com/anthropics/crypto-notes",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-22T19:56:29+00:00",
+      "keywords": [
+        "Anthropic",
+        "Crypto-Notes"
       ],
       "related": []
     },
@@ -4194,6 +4223,21 @@
         "NusaBench",
         "Indonesian AI",
         "Sovereign AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "聲音不同的代價：語音語言模型中的口音偏見",
+      "summary": "語音語言模型現已整合至招聘和口試等高風險的決策場景中。先前研究主要關注模型對文字變異的回應，本研究則探討語音語言模型中的口音偏見。這對於確保AI評估的公平性與準確性至關重要。",
+      "url": "https://huggingface.co/papers/2612.35377",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Audio language models",
+        "Accent Bias",
+        "NLP"
       ],
       "related": []
     },
@@ -11127,20 +11171,6 @@
         "AI coding assistants"
       ],
       "related": []
-    },
-    {
-      "title": "取消訂閱 Claude 並保持 AI 研究開放",
-      "summary": "這是一篇關於呼籲取消訂閱 Claude 並維持人工智慧研究保持開放的討論。此議題反映了開發者與研究社群對於 AI 工具封閉性與開放研究權衡的關注。",
-      "url": "https://dumpclaude.com/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-19T21:29:21+00:00",
-      "keywords": [
-        "Claude",
-        "AI Research"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11173,7 +11203,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "theverge_ai": {
@@ -11185,11 +11215,11 @@
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
-      "count": 50,
+      "count": 51,
       "error": null
     },
     "nvidia_dev": {
@@ -11205,7 +11235,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "pytorch": {
@@ -11213,7 +11243,7 @@
       "error": null
     },
     "bair": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "simon_willison": {
@@ -11229,11 +11259,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 19,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
