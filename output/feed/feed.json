@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-22T19:30:51.931723+08:00",
+  "updated_at": "2026-12-22T20:01:35.897262+08:00",
   "entries": [
+    {
+      "title": "發現即時獲取所有用戶 Gemini 聊天標題的方法",
+      "summary": "資安研究員回報了一項漏洞，可藉此取得未知用戶的 Gemini 聊天標題。此問題已回報給 Google 並完成修復。",
+      "url": "https://gigazine.net/news/20261222-gemini-chat-title-leak/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-22T21:00:00+09:00",
+      "keywords": [
+        "Gemini",
+        "security",
+        "leak"
+      ],
+      "related": []
+    },
     {
       "title": "AI 自動銷售機經營基準測試「Vending-Bench 3」：GPT-6.3 Astra 壓倒性勝出",
       "summary": "Andon Labs 推出的「Vending-Bench 3」讓 19 種 AI 代理在虛擬空間中經營自動銷售機一年以評估經營能力。測試結果顯示，OpenAI 的 GPT-6.3 Astra 取得巨大優勢，營利達到第二名 Claude Fable 5.2 的 5 倍以上。",
@@ -95,6 +110,21 @@
       "related": []
     },
     {
+      "title": "消失的實時搜尋為什麼又回來了？",
+      "summary": "隨著 AI 摘要導致「零點擊」現象，用戶只讀摘要而不點擊連結，各大平台與應用程式紛紛重新引入即時搜尋排行。這是為了吸引用戶在應用內停留而採取的策略。",
+      "url": "https://zdnet.co.kr/view/?no=20261222093858",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T19:18:31+09:00",
+      "keywords": [
+        "AI summary",
+        "search",
+        "zero-click"
+      ],
+      "related": []
+    },
+    {
       "title": "美晶片管制從直接出口延伸海外，中企所受衝擊一次看",
       "summary": "美國國會通過的新晶片出口管制法案將限制範圍進一步擴大。這使得阿里巴巴、騰訊與字節跳動等中國科技巨擘取得先進 AI 晶片的難度大增，面臨全面性衝擊。",
       "url": "https://technews.tw/2026/12/22/us-chip-controls-extend-overseas-impact-chinese-enterprises/",
@@ -107,6 +137,21 @@
         "中國企業",
         "阿里巴巴",
         "字節跳動"
+      ],
+      "related": []
+    },
+    {
+      "title": "LG 電子社長柳載哲：實體 AI 必須在實際現場中運作",
+      "summary": "LG 電子社長柳載哲表示，實體 AI 的成功取決於能否穩定解決實際客戶的問題，並強調 LG 豐富的製造經驗是上雲與商業化的資產。相比受控環境，在繁忙的製造現場重複任務要困難得多。",
+      "url": "https://zdnet.co.kr/view/?no=20261222191323",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-22T19:15:30+09:00",
+      "keywords": [
+        "LG",
+        "Physical AI",
+        "robotics"
       ],
       "related": []
     },
@@ -2715,6 +2760,21 @@
       "related": []
     },
     {
+      "title": "在 Claude 5.5 之後的模型中，結構化輸出可能永遠無法完全符合 schema",
+      "summary": "有討論指出，隨著 Claude 後續版本的發展，模型產生的結構化輸出在嚴格符合 Schema 上可能會遇到限制與挑戰。這對需要精確資料格式的開發者來說是一個值得關注的現象。",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T01:24:01+00:00",
+      "keywords": [
+        "Claude",
+        "structured outputs",
+        "schema"
+      ],
+      "related": []
+    },
+    {
       "title": "消失的即時熱搜回歸：能奪回被AI搶走的「點擊」嗎？",
       "summary": "南韓多個入口網站與金融平台近期相繼重啟「即時熱門搜尋關鍵字」服務。這篇報導深入探討了在AI時代下，這些平台重新推出熱搜榜背後的產業動機與現象。",
       "url": "https://zdnet.co.kr/view/?no=20261222093534",
@@ -3045,6 +3105,36 @@
       "related": []
     },
     {
+      "title": "空間智慧：通往 AGI 道路上的基礎、架構、方法、應用與挑戰",
+      "summary": "追求空間智慧（即讓代理在複雜環境中感知、表示、推理和行動）是通往人工通用智慧（AGI）的基礎支柱。內容涵蓋從具身感知到多模態理解與互動。",
+      "url": "https://huggingface.co/papers/2612.31362",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Spatial Intelligence",
+        "AGI",
+        "embodied perception"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hy World 3：邁向高解析度、大規模且可編輯的 3D 世界生成",
+      "summary": "團隊推出了多模態世界模型 Hy-World 3，系統性地推進 3D 世界生成技術。生成此類世界需要將視覺合成、精確的空間表示以及目標導向的操作結合起來。",
+      "url": "https://huggingface.co/papers/2612.34622",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Hy World 3",
+        "3D Worlds",
+        "multimodal world model"
+      ],
+      "related": []
+    },
+    {
       "title": "試用「StyleDocx」，能輕鬆統一 ChatGPT 或 Claude 產出資料中零散的設計",
       "summary": "有限公司テクノスタイル開發的 Windows 文件製作軟體「StyleDocx」能統一生成式 AI 產出文件的格式與排版。它具備 117 種設計パーツ與豐富的主題，讓使用者無需 HTML 或 CSS 知識即可編輯。",
       "url": "https://gigazine.net/news/20261222-styledocx/",
@@ -3364,6 +3454,35 @@
       "related": []
     },
     {
+      "title": "LiveAct：輕量級代理式全雙工語音對話框架",
+      "summary": "端到端全雙工語音模型能持續處理音訊並自主決定何時聆聽與發言，實現比輪流互動更自然的體驗。然而，全雙工對話需要秒級的即時性，而代理式任務則需要更長時間的處理。",
+      "url": "https://huggingface.co/papers/2612.32383",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "LiveAct",
+        "Speech-to-Speech",
+        "Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "衡量具身 AI 在自主科學實驗上的進展",
+      "summary": "人工智慧透過計算科學家與自駕實驗室兩條獨立軌跡推動科學發現。具身代理能否執行規定的實驗並產生實證，是當前探討的重要課題。",
+      "url": "https://huggingface.co/papers/2612.35038",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "Embodied AI",
+        "autonomous experimentation"
+      ],
+      "related": []
+    },
+    {
       "title": "Mind the Gap：解構全能模型的跨模態干擾與證據歸因",
       "summary": "全能模型擁有多元的感知能力，但它們能否正確結合問題所需的證據並區分跨模態干擾仍有不足。研究團隊為此引入了細粒度證據歸因基準測試 OEABench 來評估這項能力。",
       "url": "https://huggingface.co/papers/2612.19105",
@@ -3526,6 +3645,20 @@
         "AI Agents",
         "RealQ-Bench",
         "quantum laboratories"
+      ],
+      "related": []
+    },
+    {
+      "title": "UniMixer-V2：推薦系統中特徵互動與序列建模的共同擴展",
+      "summary": "推薦系統中的排序模型長期沿著特徵互動與序列建模兩個主要方向發展，但多半各自獨立。這種分離使得它們的聯合優化變得困難。",
+      "url": "https://huggingface.co/papers/2612.34300",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "keywords": [
+        "UniMixer-V2",
+        "recommender systems"
       ],
       "related": []
     },
@@ -10667,21 +10800,6 @@
         "研究"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
-      "summary": "這是一個在 GitHub 上獲得近 40 萬顆星、以 TypeScript 開發的熱門 AI 專案。它主打能在各種作業系統與平台上執行、真正能處理實際任務的 AI 工具。",
-      "url": "https://github.com/openclaw/openclaw",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-19T11:31:02+00:00",
-      "keywords": [
-        "GitHub",
-        "TypeScript",
-        "openclaw"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10718,7 +10836,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -10726,11 +10844,11 @@
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
-      "count": 31,
+      "count": 36,
       "error": null
     },
     "nvidia_dev": {
@@ -10766,11 +10884,11 @@
       "error": null
     },
     "wired_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "technews_ai": {
