@@ -1,6 +1,97 @@
 {
-  "updated_at": "2026-12-23T17:01:05.757037+08:00",
+  "updated_at": "2026-12-23T17:31:01.684927+08:00",
   "entries": [
+    {
+      "title": "OpenRouter 新增零資料留存驗證機制，持續監控逾千個 AI 推論端點",
+      "summary": "為應對提示詞外洩風險，OpenRouter 引入第三方稽核驗證零資料留存承諾。並透過金絲雀測試持續監控 1,436 個推論端點，以確保提示詞未遭挪用。",
+      "url": "https://www.ithome.com.tw/news/181623",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T17:28:00+08:00",
+      "keywords": [
+        "OpenRouter",
+        "資訊安全",
+        "提示詞"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hololive 母公司 Cover 疑似發生資訊外洩，起因於 Notion AI 功能",
+      "summary": "營運 Hololive 的 Cover 公司宣布，因使用 Notion AI 功能導致部分內部資訊疑似外洩。該公司同時針對為何在事件發生後延遲公佈進行了說明。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T18:22:23+09:00",
+      "keywords": [
+        "Cover",
+        "Notion AI",
+        "資訊安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Liquid AI 推出 LFM3-DFlash2，實現手機端每秒 200 token 以上的推論速度",
+      "summary": "Liquid AI 發布用於投機解碼的草稿模型 LFM3-DFlash2，能顯著加速 LFM3 系列模型。在 Galaxy S26 Ultra 上運行時，推論速度可突破每秒 200 token。",
+      "url": "https://gigazine.net/news/20261223-lfm3-dflash2/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T18:18:00+09:00",
+      "keywords": [
+        "Liquid AI",
+        "LFM3",
+        "投機解碼"
+      ],
+      "related": []
+    },
+    {
+      "title": "預測明年客製化 AI 晶片出貨量將超越 GPU，Google HBM 需求逼近 NVIDIA",
+      "summary": "市場研究指出，隨著大型雲端業者擴大自研晶片，明年客製化 AI 加速器出貨量將首度超越 GPU。其中 Google 對 HBM 的需求成長顯著，正快速拉近與 NVIDIA 的差距。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T18:17:58+09:00",
+      "keywords": [
+        "AI 晶片",
+        "GPU",
+        "HBM",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 發布 Claude Opus 5.6 使用指南，建議以目標導向取代指令導向",
+      "summary": "Anthropic 針對 Claude Opus 5.6 發布使用建議，強調應給予 AI 明確的目標與評估標準，而非繁瑣的操作步驟。這反映了 AI 自主解決問題能力提升後，人機協作模式的轉變。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218794",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T17:59:27+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "AI 協作"
+      ],
+      "related": []
+    },
+    {
+      "title": "EDION 難波本店導入人形機器人進行接待，探討非賣品機器人的商業價值",
+      "summary": "日本家電量販店 EDION 在難波本店導入人形機器人進行客戶接待。此舉旨在探索非賣品機器人在實體零售場景中的實際應用與服務價值。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T17:50:00+09:00",
+      "keywords": [
+        "EDION",
+        "人形機器人",
+        "零售"
+      ],
+      "related": []
+    },
     {
       "title": "Google開發監督AI代理的工具，使提示詞注入成功率降至三分之一",
       "summary": "Google 딥마인드 開發了一款能即時監督自律型 AI 代理行為的安全防護 AI，可在代理執行指令前判斷風險並進行攔截。這項技術在不影響正常作業的情況下，將提示詞注入攻擊的成功率大幅降低至三分之一，並已導入 Gemini 應用程式中。",
@@ -13454,38 +13545,6 @@
         "內部 갈등"
       ],
       "related": []
-    },
-    {
-      "title": "中國主導世界AI合作組織正式啟動，王毅反對「矽簾」",
-      "summary": "由中國主導、38個國參與的世界人工智慧合作組織（WAICO）正式投入運作，中國外長王毅在會中表示反對設立技術壁壘的「矽簾」。該組織旨在成為全球首個 AI 專門政府間國際組織，並將支援會員國開發獨自的 AI 模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T18:16:44+09:00",
-      "keywords": [
-        "WAICO",
-        "中國",
-        "AI 合作組織",
-        "王毅"
-      ],
-      "related": []
-    },
-    {
-      "title": "「國家 AI 數據中心」對企業成長有很大幫助",
-      "summary": "科學技術情報通信部與情報通信產業振興院舉辦了「國家 AI 數據中心升級事業」成果報告會。該事業為國內 AI 企業、大學與研究機構提供高效能 GPU 計算資源，支持 AI 模型開發、學習與商業化。這讓相關單位無需自行購買昂貴伺服器或建置大型數據中心即可獲得基礎設施支援。",
-      "url": "https://zdnet.co.kr/view/?no=20261220181326",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T18:13:26+09:00",
-      "keywords": [
-        "AI",
-        "GPU",
-        "NIPA",
-        "AI데이터센터"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13578,7 +13637,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
