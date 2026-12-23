@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T21:31:18.018734+08:00",
+  "updated_at": "2026-12-23T22:02:35.468280+08:00",
   "entries": [
+    {
+      "title": "開源 CLI 工具「Gauge」：免費驗證與分析 AI 編碼代理的運作",
+      "summary": "Gauge 是一款開源 CLI 工具，旨在協助開發者透過 Docker 虛擬環境測試與分析 AI 編碼代理的行為。該工具無需帳號即可使用，能有效幫助開發者識別 AI 在執行任務時的問題並進行反覆測試。",
+      "url": "https://gigazine.net/news/20261223-gauge/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T23:00:00+09:00",
+      "keywords": [
+        "Gauge",
+        "AI Coding Agent",
+        "Docker",
+        "CLI"
+      ],
+      "related": []
+    },
     {
       "title": "臺灣保險大語言模型專案正式啟動，30多家保險業者聯手明年底釋出第一版 InsurLLM",
       "summary": "臺灣保險大語言模型專案已正式啟動，由超過 30 家保險業者聯手推動。預計於明年底釋出第一版 InsurLLM，並在 2027 年第 4 季進入模型交付與迭代改善，提供參與保險公司導入運用。這象徵臺灣金融保險業正加速推動在地化 AI 應用。",
@@ -3500,6 +3516,22 @@
         "NeuraTensor",
         "state-space layer",
         "sequence models"
+      ],
+      "related": []
+    },
+    {
+      "title": "計算書籍而非字數：物理領域神經 PDE 代理模型的縮放定律",
+      "summary": "研究團隊探討了語言模型中著名的「Chinchilla-optimal」縮放定律是否適用於物理領域的偏微分方程（PDE）代理模型。透過在 ISLA Transformer 模型上進行實驗，驗證了模型參數與模擬數據量之間的擴展關係，對科學計算領域的模型訓練具有重要參考價值。",
+      "url": "https://huggingface.co/papers/2612.25545",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "PDE",
+        "Scaling Laws",
+        "ISLA",
+        "Transformer"
       ],
       "related": []
     },
@@ -13902,22 +13934,6 @@
         "Future of AI"
       ],
       "related": []
-    },
-    {
-      "title": "阻擋網站上的 Anthropic 流量",
-      "summary": "Robotic 是一個能基於 Anthropic 的 ASN、爬蟲與 IP 地址來阻擋其流量的工具。此工具是為了抗議 Anthropic 對外部使用者限制 AI 研發、卻對自身研究模型無限制的政策而開發。它利用 nftables 規則來阻擋來自指定地址的所有流量。",
-      "url": "https://news.hada.io/topic?id=39354&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T22:33:17+09:00",
-      "keywords": [
-        "Anthropic",
-        "Robotic",
-        "nftables",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13950,7 +13966,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "theverge_ai": {
@@ -13966,7 +13982,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 43,
+      "count": 44,
       "error": null
     },
     "nvidia_dev": {
@@ -14010,7 +14026,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
@@ -14022,7 +14038,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "jp_gigazine": {
