@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-23T19:30:55.209012+08:00",
+  "updated_at": "2026-12-23T20:00:56.679074+08:00",
   "entries": [
+    {
+      "title": "200個AI代理直接「填寫」1億參數，在無需訓練下成功構建語言模型，僅花費73小時",
+      "summary": "Vals AI 運用 200 個在 OpenAI「GPT-Ada」上運作的 Codex 代理，在完全不經訓練的情況下成功構建出 1 億參數規模的語言模型「Loch Ericht」。此過程僅耗時 73 小時，且該模型已能處理 120 位數加法與數學應用題。",
+      "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T21:00:00+09:00",
+      "keywords": [
+        "AI agents",
+        "Loch Ericht",
+        "Codex",
+        "Vals AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "無人在迴圈中",
+      "summary": "報導介紹了一款被創辦人譽為四十年來最佳產品的 Timeback，以及聲稱極度先進的 Alpha School 教育模式。這些案例探討了高度自動化與無人工介入在產品或教育場景中的應用與影響。",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-23T07:00:00-05:00",
+      "keywords": [
+        "Timeback",
+        "Alpha School",
+        "automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "告訴 HN：Claude 阻礙了我所做的一切",
+      "summary": "一名開發者抱怨在嘗試對自製協議與電路板進行模糊測試時，Claude 的所有模型都拒絕請求。這讓他感到憤怒並決定放棄使用 Claude，轉而尋找開源或加權公開的模型來進行基本工作。",
+      "url": "https://news.hada.io/topic?id=39559&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T20:34:49+09:00",
+      "keywords": [
+        "Claude",
+        "fuzzing",
+        "AI safety"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA CEO 黃仁勳談開源對 AI 資安的重要性",
       "summary": "黃仁勳在訪談中強調開源對於 AI 資安的價值，並分享了關於國家安全與個人經驗的見解。這反映了 NVIDIA 對 AI 生態系統安全性的重視。",
@@ -3379,6 +3425,35 @@
         "LLM",
         "Prompt Engineering",
         "Decision Support"
+      ],
+      "related": []
+    },
+    {
+      "title": "行動操作中的全身協調：何時、如何以及為了什麼目的？",
+      "summary": "本文探討行動操作中的核心問題—全身協調，分析身體運動如何影響雙手觸及與施力範圍。這項研究有助於理解物理互動如何限制身體移動，對於機器人操作技術的發展具有重要參考價值。",
+      "url": "https://huggingface.co/papers/2612.37522",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "mobile manipulation",
+        "whole-body coordination"
+      ],
+      "related": []
+    },
+    {
+      "title": "計畫而非位置：離散步驟代碼作為精簡、可編輯的文字潛在變數",
+      "summary": "概念模型會先寫出一個精簡的潛在變數來決定回答內容，然後再解碼成文字。本研究將潛在變數與預測文字的生成器分開進行評估，藉此找出潛在的失敗環節。",
+      "url": "https://huggingface.co/papers/2612.34680",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "latent",
+        "text decoding",
+        "concept models"
       ],
       "related": []
     },
@@ -13841,27 +13916,11 @@
         "websites"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 宣稱解決另一個數學界的千禧年大獎難題",
-      "summary": "OpenAI 表示已解決數學界最棘手的開放性難題之一，克服了數十年來困擾頂尖數學家的挑戰。若此成就獲得證實，將為 AI 在科學研究領域的突破再添一筆重要紀錄。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-20T06:59:15-05:00",
-      "keywords": [
-        "OpenAI",
-        "數學",
-        "Millennium Prize",
-        "AI 突破"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "deepmind": {
@@ -13885,7 +13944,7 @@
       "error": null
     },
     "mistral": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "techcrunch_ai": {
@@ -13893,7 +13952,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -13905,7 +13964,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 40,
+      "count": 42,
       "error": null
     },
     "nvidia_dev": {
@@ -13949,7 +14008,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 35,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
