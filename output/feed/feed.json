@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T14:01:01.707556+08:00",
+  "updated_at": "2026-12-23T14:31:18.473560+08:00",
   "entries": [
+    {
+      "title": "一臺家電出貨前，得過哪些資安關卡？走進 Panasonic 臺灣實驗室",
+      "summary": "本文介紹了臺灣松下電器研究員如何將日本總部的資安規範落地，轉化為研發人員可驗證、主管可決策的測試流程。這展示了智慧家電在出貨前必須通過的嚴格資安把關機制。",
+      "url": "https://www.ithome.com.tw/news/181616",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T14:15:00+08:00",
+      "keywords": [
+        "Panasonic",
+        "資安",
+        "IoT"
+      ],
+      "related": []
+    },
+    {
+      "title": "隨著 AI 駭客攻擊激增，資安企業達到應對能力極限並開始拒絕新客戶",
+      "summary": "隨著 AI 技術演進，AI 輔助的網路攻擊在短時間內急劇增加，導致資安事件通報應接不暇。這使許多網路安全企業達到應對極限，甚至陷入不得不拒絕接受新客戶的困境。",
+      "url": "https://gigazine.net/news/20261223-ai-cyberattacks-overwhelming-cyber-defense-firms/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T15:05:00+09:00",
+      "keywords": [
+        "AI",
+        "cyberattacks",
+        "cybersecurity"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA AI晶片走私出現「偽裝成廢棄物」手法，傳涉及南韓伺服器交易",
       "summary": "為了將NVIDIA的高效能AI晶片走私至中國，出現了將正常運作的伺服器偽裝成電子廢棄物的新手法。報導指出，安裝在南韓的NVIDIA伺服器也曾被列為此類走私交易的目標。",
@@ -88,6 +118,21 @@
         "OpenAI",
         "AI agents",
         "Safety Case"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare 從負責任 AI 頁面中刪除「不使用客戶資料訓練 LLM」的字句",
+      "summary": "根據網路檔案館的記錄，Cloudflare 網站上原本強調「不直接訓練大型語言模型（LLM），讓客戶不必擔心資料被用於訓練」的字句已被悄悄刪除。這項變動引發外界對客戶資料隱私與 AI 訓練政策的關注。",
+      "url": "https://news.hada.io/topic?id=39548&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T14:31:09+09:00",
+      "keywords": [
+        "Cloudflare",
+        "LLM",
+        "Responsible AI"
       ],
       "related": []
     },
@@ -1805,6 +1850,21 @@
       "related": []
     },
     {
+      "title": "Mira-Action：機器人世界模型的規範化視覺動作地圖",
+      "summary": "研究人員推出了 Mira-Action，這是一種視覺動作表示方法，旨在解決預訓練影片擴散模型的視覺表示與機器人低維度指令之間難以直接對齊的問題。這項技術利用影片擴散模型豐富的動作與互動先驗，有助於推動機器人世界模型的發展。",
+      "url": "https://huggingface.co/papers/2612.36781",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Mira-Action",
+        "Robotic World Models",
+        "video diffusion models"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -1892,6 +1952,21 @@
         "LLM",
         "Reranking",
         "Attention"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用互補項目資訊進行生成式推薦",
+      "summary": "這篇論文探討了生成式推薦中語意 ID（Semantic IDs, SIDs）的限制，指出單一 SID 空間難以捕捉多樣的項目關係。透過利用互補的項目資訊，能改善生成式推薦系統的預測能力。",
+      "url": "https://huggingface.co/papers/2612.35385",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Generative Recommendation",
+        "Semantic IDs",
+        "Item Information"
       ],
       "related": []
     },
@@ -12759,36 +12834,6 @@
         "AI 偵測"
       ],
       "related": []
-    },
-    {
-      "title": "講話1分鐘就夠...AI助陣找出失智症風險信號",
-      "summary": "美國研究人員開發出能透過分析1分鐘發話數據來找出認知功能下降徵兆的AI技術。這項技術有望縮短現行失智症篩檢的時間，並讓人在日常生活中也能檢視認知功能的變化。",
-      "url": "https://zdnet.co.kr/view/?no=20261219224921",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T15:10:01+09:00",
-      "keywords": [
-        "AI",
-        "認知功能",
-        "失智症"
-      ],
-      "related": []
-    },
-    {
-      "title": "為目前的 Gemini 4 模型製作記憶法",
-      "summary": "用戶向 Carbon 請求為目前所有的 Gemini 4 模型製作一組記憶法，Carbon 隨即表示理解並確認。這展現了 AI 在日常創意與輔助記憶上的應用互動。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n53eekj7ic2z",
-      "category": "應用",
-      "score": 5,
-      "source": "bluesky",
-      "published_at": "2026-12-20T06:09:21.386000+00:00",
-      "keywords": [
-        "Gemini",
-        "Carbon",
-        "mnemonic"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12829,15 +12874,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "hn": {
-      "count": 23,
+      "count": 22,
       "error": null
     },
     "hf_papers": {
-      "count": 20,
+      "count": 22,
       "error": null
     },
     "nvidia_dev": {
@@ -12881,7 +12926,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
