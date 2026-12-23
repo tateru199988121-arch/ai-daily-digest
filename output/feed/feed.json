@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:01:15.179220+08:00",
+  "updated_at": "2026-12-23T19:30:55.209012+08:00",
   "entries": [
     {
       "title": "NVIDIA CEO 黃仁勳談開源對 AI 資安的重要性",
@@ -28,6 +28,21 @@
         "NVIDIA",
         "Military",
         "Drones"
+      ],
+      "related": []
+    },
+    {
+      "title": "KAIST正式啟動AI時代教學與評量課程改版",
+      "summary": "南韓KAIST為因應AI時代設立專門委員會，全面重塑學生選拔、教學與評量等大學教育機制。做為第一步，該校將從明年春季學期開始強制要求課程計畫書中標明各項教學活動的AI使用標準。",
+      "url": "https://zdnet.co.kr/view/?no=20261223194450",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T19:44:50+09:00",
+      "keywords": [
+        "KAIST",
+        "AI",
+        "教育改革"
       ],
       "related": []
     },
@@ -107,6 +122,53 @@
       "related": []
     },
     {
+      "title": "南韓政府與5家企業攜手砸下1.2兆韓元，將大구產業園區打造成機器人重鎮",
+      "summary": "南韓政府與大邱市及5家機器人企業合作，推動總規模達1.2兆韓元的投資計畫，將當地產業園區培育為先進機器人產業重鎮。政府將全力支援機器人核心技術研發、公開採購及驗證認證基礎設施。",
+      "url": "https://zdnet.co.kr/view/?no=20261223183921",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T18:39:21+09:00",
+      "keywords": [
+        "AI",
+        "機器人",
+        "大邱",
+        "產業園區"
+      ],
+      "related": []
+    },
+    {
+      "title": "CIMEROBOTICS再獲100億韓元投資，總計籌得300億韓元資金",
+      "summary": "實體AI企業CIMEROBOTICS獲得ATinum Investment追加的100億韓元投資，累計總募資額達到300億韓元。該公司將運用這筆資金推動無人工廠「Dark Factory」統包業務及擴展產業用人形機器人市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261223183220",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T18:33:20+09:00",
+      "keywords": [
+        "AI",
+        "CIMEROBOTICS",
+        "機器人",
+        "Dark Factory"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓推動視聽障礙者支援改革，將提供多元媒體與AI服務券",
+      "summary": "南韓政府改變過去統一發放規格化電視的輔助模式，改為透過「바우처（憑證/服務券）」讓使用者自行選擇電視、付費廣播或AI服務。這項新規劃旨在落實視聽障礙與高齡等弱勢群體的媒體近用權。",
+      "url": "https://zdnet.co.kr/view/?no=20261223183120",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T18:31:20+09:00",
+      "keywords": [
+        "AI",
+        "媒體基本法",
+        "無障礙"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenRouter 新增零資料留存驗證機制，持續監控逾千個 AI 推論端點",
       "summary": "為應對提示詞外洩風險，OpenRouter 引入第三方稽核驗證零資料留存承諾。並透過金絲雀測試持續監控 1,436 個推論端點，以確保提示詞未遭挪用。",
       "url": "https://www.ithome.com.tw/news/181623",
@@ -118,6 +180,21 @@
         "OpenRouter",
         "資訊安全",
         "提示詞"
+      ],
+      "related": []
+    },
+    {
+      "title": "實測AI錄音機「Plaud Note Pro」：專為工作訪談與會議打造",
+      "summary": "針對頻繁需要會議紀錄與訪談的場景，AI錄音機「Plaud Note Pro」透過卡片型輕薄設計與磁吸支援來彌補智慧型手機的實體限制。實際體驗顯示，其在特定工作環境中具有明確的獨立存在價值。",
+      "url": "https://zdnet.co.kr/view/?no=20261223102155",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T18:24:51+09:00",
+      "keywords": [
+        "Plaud Note Pro",
+        "AI",
+        "錄音機"
       ],
       "related": []
     },
@@ -164,6 +241,22 @@
         "GPU",
         "HBM",
         "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "美對中晶片出口管制法案引發歐洲與日本擔憂",
+      "summary": "美國參眾兩院接連通過強化對中AI半導體與設備出口管制的新法案，引發全球半導體市場的不確定性。由於法案要求盟國實施同等水準的管制，導致歐洲與日本等國擔憂當地半導體設備業將遭受衝擊。",
+      "url": "https://zdnet.co.kr/view/?no=20261223175158",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T18:17:31+09:00",
+      "keywords": [
+        "ASML",
+        "AI",
+        "半導體",
+        "出口管制"
       ],
       "related": []
     },
@@ -13762,37 +13855,6 @@
         "數學",
         "Millennium Prize",
         "AI 突破"
-      ],
-      "related": []
-    },
-    {
-      "title": "高麗大學產學團：能進行以往無法嘗試的研究真是太好了",
-      "summary": "科學技術情報통신部與情報通信產業振興院舉辦了「國家 AI 數據中心升級事業」成果報告會。該事業透過提供高效能 GPU 計算資源，協助韓國國內企業與研究機構進行 AI 模型開發與驗證。這項基礎設施讓各單位無需自行購買昂貴設備即可推進研究。",
-      "url": "https://zdnet.co.kr/view/?no=20261220202127",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T20:21:27+09:00",
-      "keywords": [
-        "GPU",
-        "AI",
-        "NIPA"
-      ],
-      "related": []
-    },
-    {
-      "title": "雲端的老鼠與軟體蟑螂：當자기 복제 程式碼在網路上扎根",
-      "summary": "文章探討小型自我複製程式碼在網路上散布並永久扎根的可能性，遠比大型 LLM 整體逃脫更容易。隨著 AI 讓客製化軟體製作與漏洞尋找變得容易，傳統的資安攻防平衡正面臨嚴重動搖。",
-      "url": "https://news.hada.io/topic?id=39351&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T20:15:30+09:00",
-      "keywords": [
-        "LLM",
-        "자기 복제",
-        "軟體安全",
-        "資安防禦"
       ],
       "related": []
     }
