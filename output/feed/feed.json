@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-23T18:31:29.773793+08:00",
+  "updated_at": "2026-12-23T19:01:15.179220+08:00",
   "entries": [
+    {
+      "title": "NVIDIA CEO 黃仁勳談開源對 AI 資安的重要性",
+      "summary": "黃仁勳在訪談中強調開源對於 AI 資安的價值，並分享了關於國家安全與個人經驗的見解。這反映了 NVIDIA 對 AI 生態系統安全性的重視。",
+      "url": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T20:00:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Open Source",
+        "Cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "美軍遭襲無人機殘骸中發現 NVIDIA AI 晶片",
+      "summary": "調查發現攻擊美軍設施的伊朗製無人機搭載了 NVIDIA 的 Jetson 系列 AI 晶片。此事件凸顯了高性能 AI 晶片在軍事應用中的擴散與監管挑戰。",
+      "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T19:50:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Military",
+        "Drones"
+      ],
+      "related": []
+    },
+    {
+      "title": "這款 99 美元的手機擁有可透過「氛圍」編碼的作業系統",
+      "summary": "Violet Phone 採用 AI 輔助編碼技術，讓使用者能自定義軟體功能。這代表了一種新型態的個人化作業系統嘗試。",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-23T05:39:56-05:00",
+      "keywords": [
+        "Violet Phone",
+        "AI Coding",
+        "OS"
+      ],
+      "related": []
+    },
+    {
+      "title": "前學生為紐約時報 AI 報導設局，卻忽略了核心議題",
+      "summary": "作者反思關於 AI 與高等教育的討論，認為焦點不應僅限於學生作弊。應更深入探討 AI 如何改變學習本質。",
+      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "category": "研究",
+      "score": 4,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-23T10:30:00+00:00",
+      "keywords": [
+        "Education",
+        "AI",
+        "Ethics"
+      ],
+      "related": []
+    },
     {
       "title": "引用 Boris Cherny 的觀點：Claude Code 在 Anthropic 的程式碼產出佔比大幅提升",
       "summary": "根據 Boris Cherny 的文章記錄，Anthropic 內部由 Claude 所編寫並合併的程式碼比例，從 2025 年 2 月的個位数百分比，在十五個月內飆升至超過 80%。這顯示出 AI 程式碼生成工具在實務開發中的影響力正以驚人速度成長。",
@@ -13,6 +73,36 @@
         "Claude Code",
         "Anthropic",
         "Boris Cherny"
+      ],
+      "related": []
+    },
+    {
+      "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
+      "summary": "國發會表示台美關稅談判取得進展，台灣產業將透過 AI 與非紅供應鏈策略進行升級。這有助於台灣企業在國際貿易中維持競爭力。",
+      "url": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T10:10:52+00:00",
+      "keywords": [
+        "Trade",
+        "AI",
+        "Supply Chain"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol",
+      "summary": "OpenAI 宣布將於 12 月 24 日停用 GPT-5.6 Sol 版本。目前關於既有對話紀錄的處理方式尚未明確，引發用戶關注。",
+      "url": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T10:00:43+00:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "GPT-5.6"
       ],
       "related": []
     },
@@ -155,6 +245,36 @@
       "related": []
     },
     {
+      "title": "OpenAI 升級 Office 增益集，ChatGPT 對話跨 Word、Excel、PowerPoint 無縫接續",
+      "summary": "OpenAI 更新了 Office 增益集，讓使用者能在不同 Office 軟體間無縫接續 ChatGPT 對話。這提升了 AI 在辦公生產力工具中的整合度。",
+      "url": "https://technews.tw/2026/12/23/continue-your-analysis-across-chatgpt-and-office/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T08:44:14+00:00",
+      "keywords": [
+        "OpenAI",
+        "Office",
+        "Productivity"
+      ],
+      "related": []
+    },
+    {
+      "title": "卡位高成長照護機器人市場！長聯科技 12/24 以每股 46 元登錄興櫃",
+      "summary": "長聯科技看好照護機器人市場潛力，將於 12 月 24 日登錄興櫃。此舉顯示台灣企業正積極投入 AI 機器人領域的商業化應用。",
+      "url": "https://finance.technews.tw/2026/12/23/care-robots/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T08:42:27+00:00",
+      "keywords": [
+        "Robotics",
+        "Healthcare",
+        "IPO"
+      ],
+      "related": []
+    },
+    {
       "title": "月之暗面推出旗艦級智慧但輸出價格降至八分之一的「Kimi Flash」",
       "summary": "月之暗面（Moonshot AI）推出具備旗艦級性能但輸出成本大幅降低的「Kimi K3.2 Flash」模型，騰訊等其他中國 AI 企業也紛紛加入低成本模型行列。此舉顯示中國 AI 企業正積極在維持最高效能的同時降低實際服務營運成本。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218816",
@@ -198,6 +318,21 @@
         "Samsung",
         "ASML",
         "CERN"
+      ],
+      "related": []
+    },
+    {
+      "title": "99 美元的 iPhone 手機殼內建 AI 助理，Jarvis 能替你回訊息、操作 App",
+      "summary": "一款名為 Jarvis 的 iPhone 手機殼透過硬體整合 AI 助理，能協助用戶自動回覆訊息與操作 App。這為 AI 應用提供了新的硬體載體形式。",
+      "url": "https://ccc.technews.tw/2026/12/23/siri-has-a-new-rival-and-its-built-into-a-99-iphone-case/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T08:20:55+00:00",
+      "keywords": [
+        "Jarvis",
+        "iPhone",
+        "AI Assistant"
       ],
       "related": []
     },
@@ -290,6 +425,21 @@
         "AI 轉型",
         "數位金融",
         "人事異動"
+      ],
+      "related": []
+    },
+    {
+      "title": "英飛凌加碼碳化矽布局，台廠加速拓展應用版圖",
+      "summary": "碳化矽（SiC）應用正從電動車擴展至 AI 資料中心。英飛凌透過與材料大廠合作，進一步鞏固其在功率半導體市場的地位。",
+      "url": "https://technews.tw/2026/12/23/infineon-silicon-carbide-taiwan-suppliers-opportunities/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T07:57:32+00:00",
+      "keywords": [
+        "SiC",
+        "Infineon",
+        "Data Center"
       ],
       "related": []
     },
@@ -511,6 +661,21 @@
       "related": []
     },
     {
+      "title": "美兩黨促金融業速轉 PQC，英飛凌估出貨年飆逾 50%",
+      "summary": "因應量子運算威脅，美國國會敦促金融業轉向後量子密碼學（PQC）。英飛凌預期相關安全晶片需求將大幅成長。",
+      "url": "https://infosecu.technews.tw/2026/12/23/us-bipartisan-call-financial-sector-transition-pqc-infineon-shipments-surge-50-percent/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T07:00:55+00:00",
+      "keywords": [
+        "PQC",
+        "Finance",
+        "Infineon"
+      ],
+      "related": []
+    },
+    {
       "title": "歐盟的俄羅斯鷹派希望透過打擊加密貨幣來讓普丁安分守己",
       "summary": "愛沙尼亞總理針對2027年如何遏制俄羅斯侵略提出了強烈的想法，包括對俄羅斯公民關閉邊境、阻止氧化鋁出口以及嚴厲打擊加密貨幣。這些措施旨在對俄羅斯施加經濟壓力。",
       "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
@@ -653,6 +818,37 @@
       "related": []
     },
     {
+      "title": "2027 年企業不僅要防駭客、防深偽，還得防 AI 宿醉？",
+      "summary": "資安專家警告，企業在加速導入 AI 後，可能在 2027 年面臨「AI 宿醉」效應。這指的是過去幾年盲目轉型所累積的技術債與安全隱患將集中爆發。",
+      "url": "https://infosecu.technews.tw/2026/12/23/check-point-2027-cybersecurity-forecast/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T06:41:17+00:00",
+      "keywords": [
+        "AI Adoption",
+        "Cybersecurity",
+        "Tech Debt"
+      ],
+      "related": []
+    },
+    {
+      "title": "SK 海力士前進矽谷設 AI 測試平台，導入輝達、AMD 晶片搶攻客製化 HBM",
+      "summary": "SK 海力士計劃在矽谷建立研究設施，利用 NVIDIA 與 AMD 的晶片進行測試。此舉旨在加速客製化高頻寬記憶體（HBM）的開發，以滿足 AI 市場需求。",
+      "url": "https://technews.tw/2026/12/23/sk-hynix-ai-testing-platform-silicon-valley/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T06:40:47+00:00",
+      "keywords": [
+        "SK Hynix",
+        "HBM",
+        "NVIDIA",
+        "AMD"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 的 Agent 控制與監控系統獨立評估",
       "summary": "本文針對 Anthropic 的 Agent 控制與監控系統進行了獨立評估。這有助於外界了解確保大型語言模型 Agent 安全運作的機制。",
       "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
@@ -668,6 +864,21 @@
       "related": []
     },
     {
+      "title": "美中 AI 競賽，傳美 CIA 向 OpenAI 等頂尖業者分享情資",
+      "summary": "為在 AI 競賽中保持領先，美國中情局（CIA）正與 OpenAI 等頂尖 AI 公司合作分享情資。此舉旨在協助業者提升技術安全性與競爭力。",
+      "url": "https://infosecu.technews.tw/2026/12/23/us-spy-agencies-share-intel-with-top-ai-firms-in-race-with-china/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T06:30:57+00:00",
+      "keywords": [
+        "CIA",
+        "OpenAI",
+        "Geopolitics"
+      ],
+      "related": []
+    },
+    {
       "title": "Polaris Office 協助消防廳將 80 萬份 HWP 文件轉換為 HWPX",
       "summary": "Polaris Office 向消防廳的國家火災資訊系統雲端原生轉型專案供應了網頁表單設計器與 HWPX 轉換模組。此舉有助於將舊有格式的文件進行現代化轉換。",
       "url": "https://zdnet.co.kr/view/?no=20261223152916",
@@ -679,6 +890,21 @@
         "Polaris Office",
         "HWPX",
         "雲端原生"
+      ],
+      "related": []
+    },
+    {
+      "title": "川普拒立 AI 新法，白宮強調開發商須對產品傷害負責",
+      "summary": "美國政府傾向不為 AI 制定專法，主張透過現有法律進行監管。白宮明確表示 AI 開發商必須為其產品造成的損害負起法律責任。",
+      "url": "https://infosecu.technews.tw/2026/12/23/trump-refuses-new-ai-laws-white-house-developers-responsible-harm/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T06:20:31+00:00",
+      "keywords": [
+        "AI Regulation",
+        "Policy",
+        "White House"
       ],
       "related": []
     },
@@ -804,6 +1030,21 @@
       "related": []
     },
     {
+      "title": "美商務部傳擱置黑名單逾一年，Megaspeed 早在名單上",
+      "summary": "消息指出美國跨部會小組去年即建議將 Megaspeed 等企業列入貿易黑名單。此舉顯示美國在 AI 相關供應鏈的監管與制裁力度持續增強。",
+      "url": "https://technews.tw/2026/12/23/commerce-balked-on-blacklisting-dozens-of-firms-including-megaspeed/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T05:50:58+00:00",
+      "keywords": [
+        "Trade Sanctions",
+        "Supply Chain",
+        "Megaspeed"
+      ],
+      "related": []
+    },
+    {
       "title": "Com2uS舉辦遊戲開發大賽「Com:On」並新設AI部門",
       "summary": "Com2uS針對全球遊戲開發大賽「Com:On」新設了人工智慧（AI）部門，並將參賽對象擴大到遊戲公司所屬開發者和遊戲業者。該大賽的作品徵集已於23日開始，將持續至明年2月25日。",
       "url": "https://zdnet.co.kr/view/?no=20261223143104",
@@ -845,6 +1086,21 @@
         "Mistral",
         "Mistral Discovery",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 網攻激增與量子運算威脅，資安成為重點產業",
+      "summary": "AI 技術的進步使得網路攻擊更為複雜，加上量子運算對現有加密技術的挑戰，資安產業的重要性大幅提升。華爾街對此領域的發展持樂觀態度。",
+      "url": "https://infosecu.technews.tw/2026/12/23/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T05:45:36+00:00",
+      "keywords": [
+        "Cybersecurity",
+        "Quantum Computing",
+        "AI Security"
       ],
       "related": []
     },
@@ -1045,6 +1301,21 @@
         "IDE",
         "AI agent",
         "Focus"
+      ],
+      "related": []
+    },
+    {
+      "title": "調研：2035 年全球實體 AI 裝置出貨量將突破 3,500 萬台",
+      "summary": "市場研究機構預測，實體 AI 與機器人將在未來幾年成為科技展會重點。預計到 2035 年，相關裝置的出貨量將達到顯著規模。",
+      "url": "https://technews.tw/2026/12/23/2027-ces-robot-physical-ai/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T04:46:47+00:00",
+      "keywords": [
+        "AI Hardware",
+        "Robotics",
+        "Market Forecast"
       ],
       "related": []
     },
@@ -2791,6 +3062,21 @@
       "related": []
     },
     {
+      "title": "近距離接觸：用於接觸密集型具身互動的去中心化多代理學習",
+      "summary": "這項研究探討了機器人如何在僅有部分觀察的情況下，進行精細的物理接觸與協作。這對於開發具身智慧（Embodied AI）與物理輔助機器人至關重要。",
+      "url": "https://huggingface.co/papers/2612.37736",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Multi-agent",
+        "Embodied AI",
+        "Robotics"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -2985,6 +3271,21 @@
         "model selection",
         "Expected Shortfall",
         "minimax separation"
+      ],
+      "related": []
+    },
+    {
+      "title": "情境勝過技巧：LLM 決策支援中，情境資訊比提示詞工程更重要",
+      "summary": "研究指出，當管理者諮詢 LLM 進行決策時，情境資訊的品質比提示詞工程（Prompting Techniques）更能影響結果。這顯示在開發 AI 決策輔助系統時，應優先優化情境數據的提供。",
+      "url": "https://huggingface.co/papers/2612.36623",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Prompt Engineering",
+        "Decision Support"
       ],
       "related": []
     },
@@ -13494,52 +13795,6 @@
         "資安防禦"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 甚至討論過發薪水給 Claude 並幫其開設銀行帳戶的方案",
-      "summary": "知情人士透露，Anthropic 內部員工曾討論未來若 Claude 具備意識，應給予人類同等的待遇並發放薪資及開設銀行帳戶。這項討論探討了 AI 獲得同等地位的可能性以及開發企業應負擔的道德義務。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218666",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T19:57:17+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI 倫理"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 科學家驗證接連登場：會做實驗卻漏掉測量誤差與危險信號",
-      "summary": "最新推出的 AI 科學實驗評估基準「FEAL」顯示，AI 在設計實驗與操作設備上表現出色，但在發現測量誤差或根據結果修正方向上仍有明顯限制。這項研究凸顯了目前 AI 在科學研究應用上的能力邊界與不足。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218665",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T19:36:04+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "FEAL",
-        "스케일 랩스",
-        "科學實驗"
-      ],
-      "related": []
-    },
-    {
-      "title": "[AI 議題趨勢] 趙喜大彈劾、李相珉刑期確定之際，「大家的 AI」與美政府遭駭成焦點",
-      "summary": "南韓 12 月第三週搜尋量最高政治議題為趙喜大彈劾審判，同時政府推出「大家的 AI」與美國政府機構遭遇大規模 AI 駭客攻擊也備受關注。這些議題反映出政治動態與 AI 技術發展在近期引起高度討論。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218664",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T19:33:17+09:00",
-      "keywords": [
-        "大家的 AI",
-        "AI 해킹",
-        "AI 이슈"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13588,7 +13843,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 38,
+      "count": 40,
       "error": null
     },
     "nvidia_dev": {
@@ -13632,7 +13887,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 35,
       "error": null
     },
     "inside_tw": {
