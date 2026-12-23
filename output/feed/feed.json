@@ -1,6 +1,70 @@
 {
-  "updated_at": "2026-12-23T08:01:02.532119+08:00",
+  "updated_at": "2026-12-23T08:31:03.199408+08:00",
   "entries": [
+    {
+      "title": "樂天與みずほ分享 AI 時代的資料基盤與代理管理實踐",
+      "summary": "在 Databricks 的活動中，樂天與みずほ的關鍵人物登台分享 AI 專用資料基盤的建構全貌。內容涵蓋樂天跨越約 100 個 DWH 實現免 SQL 資料活用，以及みずほ管理數千個 AI agent 的經驗。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004311/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "keywords": [
+        "Databricks",
+        "樂天",
+        "みずほ",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "富士通的「脫人月」宣言：AI 時代的 IT 採購與計價變革",
+      "summary": "隨著 AI 的興起，傳統以人月計算的 IT 服務估價模式正在改變，企業開始轉向按成果或實際使用量付費。本文探討了 2027 年前 IT 採購的現實解方，以及供應商與用戶如何應對價格模型的轉型。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "keywords": [
+        "富士通",
+        "IT調達",
+        "AI",
+        "商業模式"
+      ],
+      "related": []
+    },
+    {
+      "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
+      "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T09:00:00+09:00",
+      "keywords": [
+        "資料庫",
+        "系統設計",
+        "分散式系統",
+        "書籍"
+      ],
+      "related": []
+    },
+    {
+      "title": "llm-anthropic 0.32 發布",
+      "summary": "llm-anthropic 0.32 版本已正式釋出，此次更新新增支援 claude-opus-5.6 與 claude-sonnet-5.6 兩款模型。這讓開發者能透過該工具直接調用 Anthropic 的最新模型，提升開發靈活性。",
+      "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-22T23:53:09+00:00",
+      "keywords": [
+        "llm-anthropic",
+        "claude-opus-5.6",
+        "claude-sonnet-5.6",
+        "GitHub"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 強制規定所有具備 AI 推論之內部研究皆需進行安全性審查並公開運作實態",
       "summary": "OpenAI 公開實態指出，所有內部 AI 研究作業皆強制要求進行名為「safety case」的事前安全性審查。該公司透露曾為此暫停大型代理實驗約 6 週並多次停止模型輸出，同時也公開了未發布模型「IM2」去識別化後的審查文件。",
@@ -11234,82 +11298,6 @@
         "Artificial Analysis"
       ],
       "related": []
-    },
-    {
-      "title": "Joytel 創辦人推新創 SNX，宣稱以 AI 打造去中心化軌道網路並自建兩座美國地面站",
-      "summary": "網路與光纖業者 Joytel 創辦人 Mark Marques 公布新事業 SNX，計畫結合 AI 技術打造去中心化軌道網路。該公司並已在美國自建兩座地面站，積極拓展通訊新版圖。",
-      "url": "https://technews.tw/2026/12/20/joytel-founder-launches-snx-ai-satellite-constellations/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T00:30:23+00:00",
-      "keywords": [
-        "Joytel",
-        "SNX",
-        "AI",
-        "地面站"
-      ],
-      "related": []
-    },
-    {
-      "title": "雲端也不再無限：AI 熱潮加劇容量短缺危機",
-      "summary": "在 AI 基礎設施需求暴增的情況下，過往隨需擴展的公有雲「無限擴展」神話正面臨挑戰。市場研究機構 Gartner 報告指出，特定地區與服務的雲端容量不足風險正在升高，凸顯 AI 運算資源短缺的嚴峻現實。",
-      "url": "https://zdnet.co.kr/view/?no=20261219114438",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T09:27:00+09:00",
-      "keywords": [
-        "클라우드",
-        "GPU",
-        "가트너"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理支付缺乏單一標準，美國巨頭加速生態系綁定",
-      "summary": "隨著 AI 代理開始替用戶進行商品搜尋與支付，全球科技巨頭與信用卡公司正積極爭奪下一代支付基礎設施的主導權。目前市場尚未出現統一標準，但美國企業已率先在認證、商業交易與結算等三個層面推出初期規範，加速綁定生態系。",
-      "url": "https://zdnet.co.kr/view/?no=20261220090353",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T09:26:03+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "결제",
-        "빅테크"
-      ],
-      "related": []
-    },
-    {
-      "title": "光州擴大 AI 自動駕駛實證，無人車變更運行區域須新增 1500 公里驗證",
-      "summary": "韓國國土交通部發布自動駕駛 AI 實證與商業化藍圖，預計明年將光州的 AI 自駕實證車輛擴大至 1000 台。新規劃指出，若要變更無人自駕車的運行區域，必須在該地區累積至少 1500 公里的適應性駕駛實績。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218588",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T09:25:00+09:00",
-      "keywords": [
-        "自動駕駛",
-        "AI",
-        "韓國"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本最高補助 50% 支援廢太陽能板回收實證成本",
-      "summary": "日本政府為因應 2030 年代後半急遽增加的廢太陽能板，針對相關回收與處理體系實證計畫提供最高 50% 的經費補助。此舉旨在推動國內資源循環，建立完善的廢棄物處理機制。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218595",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T09:15:00+09:00",
-      "keywords": [
-        "太陽能",
-        "回收",
-        "日本"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11354,7 +11342,7 @@
       "error": null
     },
     "hn": {
-      "count": 24,
+      "count": 23,
       "error": null
     },
     "hf_papers": {
@@ -11386,7 +11374,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -11402,7 +11390,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 16,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
