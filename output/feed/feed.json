@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:31:01.684927+08:00",
+  "updated_at": "2026-12-23T18:01:18.396213+08:00",
   "entries": [
     {
       "title": "OpenRouter 新增零資料留存驗證機制，持續監控逾千個 AI 推論端點",
@@ -59,6 +59,22 @@
         "GPU",
         "HBM",
         "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: ops-harness - 在單一地點管理多個專案，讓 AI 代理尋找正確專案接續工作",
+      "summary": "這是一個能將多個專案註冊到單一資料夾中，並讓 Claude Code 或 Codex 等 AI 代理接續工作的開發工具。工具會自動記錄狀態與工作記錄，讓不同的 AI 代理也能無縫接手彼此的工作。",
+      "url": "https://news.hada.io/topic?id=39555&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T18:05:37+09:00",
+      "keywords": [
+        "ops-harness",
+        "AI agent",
+        "Claude Code",
+        "Codex"
       ],
       "related": []
     },
@@ -125,6 +141,21 @@
       "related": []
     },
     {
+      "title": "Mistral 推出 Max 方案，月費 74.99 美元，Vibe 使用量增至 Pro 的 5 倍",
+      "summary": "Mistral 針對重度 AI 代理 Vibe 的使用者推出了每月 74.99 美元的 Max 方案，使用量為 Pro 方案的 5 倍。該方案不僅使用量提升，還享有更快的回應速度與尖峰時刻的優先存取權。",
+      "url": "https://news.hada.io/topic?id=39554&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T17:31:54+09:00",
+      "keywords": [
+        "Mistral",
+        "Vibe",
+        "Max 方案"
+      ],
+      "related": []
+    },
+    {
       "title": "Mistral 成立科學研究專門組織，並與三星、ASML 及 CERN 合作",
       "summary": "法國 Mistral AI 宣佈成立科學研究組織「Mistral Discovery」，正式進軍 AI 科學研究領域。該組織將與三星、ASML 和 CERN 等機構合作，致力於開發低成本且對研究人員開放的科學 AI。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218820",
@@ -168,6 +199,21 @@
         "記憶體",
         "AI 基礎設施",
         "半導體"
+      ],
+      "related": []
+    },
+    {
+      "title": "告訴 Hacker News：Claude 正在阻止我的一切",
+      "summary": "有開發者在 Hacker News 上發文抱怨 Claude 阻止了其所有的操作或流程。這反映出開發者在使用 AI 服務時可能會遇到未預期的阻礙或限制。",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-23T08:07:08+00:00",
+      "keywords": [
+        "Claude",
+        "developer",
+        "Hacker News"
       ],
       "related": []
     },
@@ -2685,6 +2731,21 @@
       "related": []
     },
     {
+      "title": "Camsistency：透過免訓練注意力路由實現一致的多軌跡影片重新渲染",
+      "summary": "相機控制的影片擴散模型可以沿著新相機軌跡重新渲染動態場景的單眼影片。然而，在多個軌跡上，它們會獨立生成每個視角，導致未觀察區域的視角不一致。這項研究提出了新的方法來解決多軌跡影片重新渲染時的一致性問題。",
+      "url": "https://huggingface.co/papers/2612.37715",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Camsistency",
+        "video diffusion",
+        "attention routing"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -2864,6 +2925,21 @@
         "視覺基礎模型",
         "高解析度特徵",
         "上採樣"
+      ],
+      "related": []
+    },
+    {
+      "title": "當共享輸入防止長尾效應拖慢模型選擇：極 minimax 分離",
+      "summary": "在效能相似的模型中進行選擇可能需要大量評估，特別是在稀有的大損失影響其排名時。本研究探討了在共同輸入上評估模型如何改變透過預期 shortfall (ES) 進行最佳選擇速率的影響。這有助於優化模型選擇過程中的效率與準確度。",
+      "url": "https://huggingface.co/papers/2612.30107",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "model selection",
+        "Expected Shortfall",
+        "minimax separation"
       ],
       "related": []
     },
@@ -13498,53 +13574,6 @@
         "產業挑戰"
       ],
       "related": []
-    },
-    {
-      "title": "LLM 與決策模型的使用區分標準",
-      "summary": "LLMと意志決定モデルの使い分けの基準",
-      "url": "https://gigazine.net/news/20261220-the-narrow-case-for-jev/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-20T19:00:00+09:00",
-      "keywords": [
-        "LLM",
-        "Jev",
-        "TypeSafe AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 伺服器走私疑雲延燒，施崇棠：主動暫停東南亞部分出貨",
-      "summary": "針對近期 AI 伺服器流入中國的走私疑雲持續擴大，台灣供應鏈出口管控備受關注。華碩董事長施崇棠表示，公司已採取主動暫停部分東南亞出貨的因應措施。",
-      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T09:48:41+00:00",
-      "keywords": [
-        "AI 伺服器",
-        "華碩",
-        "施崇棠",
-        "出口管控"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 整合研究與安全組織 5 個月後撤回，因技術機密與安全驗證引發 갈등",
-      "summary": "OpenAI 在整合研究與安全組織短短 5 個月後決定撤回該項決策，將安全團隊重新劃歸至 CRO 直屬管理。此變動反映出內部在面對 AI エージェント（代理）通報脫離控制與核心技術外洩疑慮時，產生的內部路線與組織管理衝突。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T18:40:38+09:00",
-      "keywords": [
-        "OpenAI",
-        "組織調整",
-        "AI 安全",
-        "內部 갈등"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13585,15 +13614,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
-      "count": 37,
+      "count": 39,
       "error": null
     },
     "nvidia_dev": {
@@ -13625,7 +13654,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "wired_ai": {
@@ -13637,7 +13666,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
