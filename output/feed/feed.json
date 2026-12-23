@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-23T09:00:59.395592+08:00",
+  "updated_at": "2026-12-23T09:24:10.937233+08:00",
   "entries": [
+    {
+      "title": "Anthropic 研究顯示，約半數 AI 研發工作已由 AI 代理主導，人類逐漸轉向指揮與監督",
+      "summary": "Anthropic 最新發布的研究報告指出，目前約有一半的 AI 研發工作已經由 AI 代理（AI agents）主導完成。這顯示人類在 AI 開發中的角色正逐漸轉變為指揮與監督。此趨勢預示著軟體開發與 AI 演進速度將進一步加快。",
+      "url": "https://www.ithome.com.tw/news/181587",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T09:19:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "AI agent",
+        "研發",
+        "自動化"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國眾院通過 AI 晶片出口管制案，將送交川普簽署",
+      "summary": "美國國會正式通過一項全新的 AI 晶片出口管制法案，準備送交總統川普簽署生效。該法案旨在限制高階 AI 晶片流向中國，並對海外雲端服務的算力使用設定審查門檻。這將對全球半導體產業鏈與 AI 算力供應產生深遠影響。",
+      "url": "https://www.ithome.com.tw/news/181578",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T09:11:00+08:00",
+      "keywords": [
+        "AI晶片",
+        "出口管制",
+        "美國國會",
+        "中國"
+      ],
+      "related": []
+    },
     {
       "title": "LGU+推出車載AI「ixi Driving」，將首次搭載於Rexton",
       "summary": "LG유플러스推出了基於自家LLM的車載AI代理平台「ixi Driving」，能理解駕駛意圖並處理複雜語音指令。該系統將於明年1月首次搭載在KGM的新款Rexton PHEV車型上。",
@@ -14,6 +46,22 @@
         "ixi Driving",
         "LLM",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare 的負責任 AI 頁面不再聲明不使用您的資料訓練 LLM",
+      "summary": "Cloudflare 的負責任 AI 頁面被發現移除了先前關於不使用使用者資料來訓練大型語言模型的承諾。這項政策調整引發外界對隱私與資料利用方式的關注。對於依賴該服務的企業與開發者而言，需重新評估資料安全風險。",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-23T00:28:03+00:00",
+      "keywords": [
+        "Cloudflare",
+        "LLM",
+        "AI",
+        "隱私"
       ],
       "related": []
     },
@@ -11412,21 +11460,6 @@
         "국회입법조사처"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 證明了關於有理數域上橢圓曲線的 Birch 與 Swinnerton-Dyer 秩猜想",
-      "summary": "OpenAI 成功針對有理數域上的橢圓曲線，提出了關於 Birch 與 Swinnerton-Dyer 秩猜想的證明。這項數學領域的重要進展展示了 AI 在解決高難度學術與數學難題上的潛力。",
-      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
-      "category": "研究",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-20T01:22:26+00:00",
-      "keywords": [
-        "OpenAI",
-        "Birch and Swinnerton-Dyer",
-        "mathematics"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11467,7 +11500,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 17,
       "error": null
     },
     "hn": {
@@ -11519,7 +11552,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
