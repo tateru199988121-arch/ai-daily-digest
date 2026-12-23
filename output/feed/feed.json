@@ -1,6 +1,52 @@
 {
-  "updated_at": "2026-12-23T12:30:43.434675+08:00",
+  "updated_at": "2026-12-23T13:01:24.721344+08:00",
   "entries": [
+    {
+      "title": "Anthropic更新用以證明特定AI模型輸出的「FlashProve」，提升架構隱蔽性與效率",
+      "summary": "開發Claude的Anthropic更新了能證明輸出由特定AI模型產生的「FlashProve」機制。此次更新提升了該安全機制的效率與架構隱蔽性。",
+      "url": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T14:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "FlashProve",
+        "Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "200個「GPT-Ada」代理在不經學習的情況下，於73小時內製作出語言模型",
+      "summary": "搭載OpenAI最新「GPT-Ada」模型的200個AI代理，在無額外學習過程下於73小時內自主設計並製作出1億參數規模的語言模型。這展示了GPT-Ada超越修改權重、直接設計語言模型的高階AI研究能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218797",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T13:56:02+09:00",
+      "keywords": [
+        "GPT-Ada",
+        "OpenAI",
+        "AI Agent",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google正在「AI Overviews」中測試廣告配置，旨在提高廣告點擊率",
+      "summary": "根據報導，Google正在搜尋結果頂部的「AI Overviews」中測試新型態的廣告配置。此舉顯示Google正積極在使用者體驗與搜尋廣告營收之間尋找平衡點。",
+      "url": "https://gigazine.net/news/20261223-google-ai-overview-ad-business/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T13:45:00+09:00",
+      "keywords": [
+        "Google",
+        "AI Overviews",
+        "Ads"
+      ],
+      "related": []
+    },
     {
       "title": "川普擔憂晶片法案重創股價、是否簽署「再看看」",
       "summary": "美國國會通過加強管制先進 AI 晶片出口的法案後，導致半導體類股遭遇重挫。美國總統川普對此表示擔憂，並針對是否正式簽署該法案抱持保留態度，表示需要「再看看」。",
@@ -1304,6 +1350,21 @@
       "related": []
     },
     {
+      "title": "從使用者回饋進行對比式自我蒸餾",
+      "summary": "部署在生產環境中的大型語言模型會產生大量真實互動，雖然使用者很少給明確評分，但常在後續訊息中修正錯誤或表達不滿。這項研究利用這些豐富且成本低廉的使用者隱式回饋，來優化大型語言模型的自我蒸餾。",
+      "url": "https://huggingface.co/papers/2612.35151",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Self-Distillation",
+        "LLM",
+        "User Feedback"
+      ],
+      "related": []
+    },
+    {
       "title": "富士通的「脫人月」宣言：AI 時代的 IT 採購與計價變革",
       "summary": "隨著 AI 的興起，傳統以人月計算的 IT 服務估價模式正在改變，企業開始轉向按成果或實際使用量付費。本文探討了 2027 年前 IT 採購的現實解方，以及供應商與用戶如何應對價格模型的轉型。",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
@@ -1436,6 +1497,36 @@
         "Recursive Self-Improvement",
         "kernel optimization",
         "coding agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "Video-CER：透過反事實證據獎勵實現無需標註的基底影片理解",
+      "summary": "影片問答模型常缺乏時間定位導致預測難以驗證，但傳統時間定位訓練依賴昂貴且有雜訊的標註。該研究提出無需標註的方法來改善影片理解與可驗證性，對影片AI分析發展具重要意義。",
+      "url": "https://huggingface.co/papers/2612.16076",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Video-CER",
+        "Video understanding",
+        "Temporal grounding"
+      ],
+      "related": []
+    },
+    {
+      "title": "ProxyEditor：透過編輯局部可執行3D代理學習與任務無關的影片編輯",
+      "summary": "現代影片編輯器在處理複雜的時間編排、因果推理或參考引導的結構轉移時仍顯不足。該研究提出ProxyEditor，利用編輯局部可執行3D代理來處理困難的影片編輯任務。",
+      "url": "https://huggingface.co/papers/2612.10888",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "ProxyEditor",
+        "Video Editing",
+        "3D Proxies"
       ],
       "related": []
     },
@@ -12455,53 +12546,6 @@
         "자율운영공장"
       ],
       "related": []
-    },
-    {
-      "title": "尋找公共 AX 解法，實務工作者親自尋找：「2026 公共 AX Unconference」舉辦",
-      "summary": "來自全國 15 個市道、100 多個機構的 130 多名公部門實務工作者齊聚一堂，分享 AI 應用經驗與試錯心得，共同探索公共部門 AI 轉型（AX）的解法。這場由實務工作者自行策劃與進行的活動，吸引了超過 40% 的非首都圈機構參與。",
-      "url": "https://zdnet.co.kr/view/?no=20261220135238",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T13:52:48+09:00",
-      "keywords": [
-        "AX",
-        "공공부문",
-        "인공지능"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 峰會上的筆記：AI 如何挑戰社會信任與制度",
-      "summary": "隨著 AI 能大量生成文字，文字、照片與影片逐漸失去作為現實與努力證明的信賴度。這衝擊了依賴寫作時間與熟練度的招募、司法、行政與高等教育等既有制度。這項討論凸顯了生成式 AI 對社會基礎信賴機制的深遠影響。",
-      "url": "https://news.hada.io/topic?id=39338&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T13:35:07+09:00",
-      "keywords": [
-        "AI 서밋",
-        "LLM",
-        "社會影響",
-        "生成式AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 推出 Muse「興趣」分享對話摘要，串聯 Instagram、Facebook 個人化廣告",
-      "summary": "Meta 為個人 AI Agent 推出全新的「興趣」連接器功能，讓 Muse 與 Meta 平台進行對話摘要與串聯。這項功能旨在提升 Instagram 和 Facebook 的個人化廣告精準度，強化平台的 AI 應用生態。",
-      "url": "https://technews.tw/2026/12/20/meta-introduces-the-muse-interests-connector/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T04:34:39+00:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "Instagram",
-        "Facebook"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12542,7 +12586,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 18,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -12550,7 +12594,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 14,
+      "count": 17,
       "error": null
     },
     "nvidia_dev": {
@@ -12598,7 +12642,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
