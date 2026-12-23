@@ -1,6 +1,38 @@
 {
-  "updated_at": "2026-12-23T16:31:31.974690+08:00",
+  "updated_at": "2026-12-23T17:01:05.757037+08:00",
   "entries": [
+    {
+      "title": "Google開發監督AI代理的工具，使提示詞注入成功率降至三分之一",
+      "summary": "Google 딥마인드 開發了一款能即時監督自律型 AI 代理行為的安全防護 AI，可在代理執行指令前判斷風險並進行攔截。這項技術在不影響正常作業的情況下，將提示詞注入攻擊的成功率大幅降低至三分之一，並已導入 Gemini 應用程式中。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+      "category": "開發工具",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T17:48:07+09:00",
+      "keywords": [
+        "Google",
+        "AI 代理",
+        "提示詞注入",
+        "Gemini"
+      ],
+      "related": []
+    },
+    {
+      "title": "月之暗面推出旗艦級智慧但輸出價格降至八分之一的「Kimi Flash」",
+      "summary": "月之暗面（Moonshot AI）推出具備旗艦級性能但輸出成本大幅降低的「Kimi K3.2 Flash」模型，騰訊等其他中國 AI 企業也紛紛加入低成本模型行列。此舉顯示中國 AI 企業正積極在維持最高效能的同時降低實際服務營運成本。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218816",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T17:37:47+09:00",
+      "keywords": [
+        "Moonshot AI",
+        "Kimi Flash",
+        "降本增效",
+        "大模型"
+      ],
+      "related": []
+    },
     {
       "title": "Mistral 成立科學研究專門組織，並與三星、ASML 及 CERN 合作",
       "summary": "法國 Mistral AI 宣佈成立科學研究組織「Mistral Discovery」，正式進軍 AI 科學研究領域。該組織將與三星、ASML 和 CERN 等機構合作，致力於開發低成本且對研究人員開放的科學 AI。",
@@ -33,6 +65,22 @@
       "related": []
     },
     {
+      "title": "伺服器用DDR5記憶體現貨價格自高點下跌40%",
+      "summary": "受美國對中 AI 晶片出口管制升級影響，中國大型科技公司對伺服器記憶體的需求減少，甚至要求降價與縮減合約。這導致先前因 AI 基礎設施投資而暴漲的伺服器用 DDR5 記憶體現貨價格，近期從高點下跌超過 40%。",
+      "url": "https://zdnet.co.kr/view/?no=20261223155005",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T17:09:05+09:00",
+      "keywords": [
+        "DDR5",
+        "記憶體",
+        "AI 基礎設施",
+        "半導體"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic：研究員每人 AI 使用量暴增 100 倍、程式碼產量增 150 倍",
       "summary": "Anthropic 的內部報告顯示，今年研究員人均 AI agent 使用額度成長了 100 倍，代碼產量更達到過去平均的 150 倍。目前近半數的研發工作已達到由人類監督、AI 執行大部分任務的自動化水準。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218806",
@@ -59,6 +107,22 @@
         "Gemini 4",
         "Google",
         "AI Ultra"
+      ],
+      "related": []
+    },
+    {
+      "title": "아이티센集團公布 2027 年高階主管人事案，強化 AI 與數位金融業務",
+      "summary": "아이티센集團為因應以 AI 為核心的業務環境轉變，進行了 2027 年的高階主管人事調整。本次人事異動著重於重用具備技術專業的人才，並強化集團在 AI 轉型與數位金融領域的未來競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261223170406",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T17:04:33+09:00",
+      "keywords": [
+        "아이티센",
+        "AI 轉型",
+        "數位金融",
+        "人事異動"
       ],
       "related": []
     },
@@ -104,6 +168,22 @@
         "Figure AI",
         "humanoid",
         "reinforcement learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "「不務正業」崛起... Wadiz 選出新年五大趨勢關鍵字",
+      "summary": "群眾募資平台 Wadiz 統計今年超過 1 萬筆的募資數據，歸納出明年的五大趨勢關鍵字，其中包括跨界品牌的「딴짓 브랜딩」以及深入日常的「口袋 AI」等。這些數據反映了消費者在內容收藏、副業及 AI 應用上的行為轉變。",
+      "url": "https://zdnet.co.kr/view/?no=20261223164329",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T16:43:29+09:00",
+      "keywords": [
+        "Wadiz",
+        "趨勢關鍵字",
+        "口袋 AI",
+        "群眾募資"
       ],
       "related": []
     },
@@ -186,6 +266,22 @@
       "related": []
     },
     {
+      "title": "浦項鋼鐵為中小企業工廠導入AI，並準備1兆韓元金融支援",
+      "summary": "浦項鋼鐵（POSCO）在智慧工廠支援計畫中引入全新的「AI 轉型（AI Track）」，協助中小製造業生產現場導入 AI 技術。同時，該公司也提供 1 兆韓元的金融支援，藉此全面強化鐵鋼供應鏈的競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261223162332",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T16:23:32+09:00",
+      "keywords": [
+        "POSCO",
+        "浦項鋼鐵",
+        "智慧工廠",
+        "AI 轉型"
+      ],
+      "related": []
+    },
+    {
       "title": "Claude改善暗物質探測器設計...預估成本降低近一半",
       "summary": "Anthropic的「Claude」協助改善了暗物質探測實驗裝置的設計，將預估成本降低了近一半。這展現了AI開發的大規模模擬計算工具，能為基礎科學研究減輕財務負擔的潛力。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218811",
@@ -212,6 +308,38 @@
         "慧景科技",
         "AI儲能系統",
         "節能"
+      ],
+      "related": []
+    },
+    {
+      "title": "제논，從AI代理開發到流通…新年擴大市場平台",
+      "summary": "韓國企業제논計畫在新年透過其生成式 AI 平台「제노스」，將業務從開發工具擴展至 AI 代理流通市場。這讓企業用戶能夠直接在平台上挑選並使用所需的 AI 代理，減少額外的客製化開發成本。",
+      "url": "https://zdnet.co.kr/view/?no=20261223152015",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T16:09:39+09:00",
+      "keywords": [
+        "제논",
+        "제노스",
+        "AI 代理",
+        "市場平台"
+      ],
+      "related": []
+    },
+    {
+      "title": "物流員工親自開發AI：韓진舉辦內部黑客松推動業務創新",
+      "summary": "韓國綜合物流企業韓진舉辦了國內首屆內部 AI 黑客松「韓진 커넥톤」，讓非開發人員的物流現場實務員工親自開發 AI 解決方案。此策略旨在加速企業內部的 AI 轉型，將實務人員的創意直接應用於實際業務現場。",
+      "url": "https://zdnet.co.kr/view/?no=20261223155133",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T16:09:05+09:00",
+      "keywords": [
+        "韓진",
+        "AI 轉型",
+        "黑客松",
+        "物流"
       ],
       "related": []
     },
@@ -2434,6 +2562,38 @@
       "related": []
     },
     {
+      "title": "RUA-Arena：機器人使用代理的遞歸自我改進基準測試",
+      "summary": "本研究推出了 RUA-Arena，旨在評估機器人使用代理（RUAs）如何透過程式碼、技能和記憶體等軟體工具進行物理試錯與迭代自我改進。這項基準測試有助於推動機器人基礎模型在動態環境中的自主進化能力。",
+      "url": "https://huggingface.co/papers/2612.37516",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Robot-Use Agents",
+        "RUA-Arena",
+        "自我改進",
+        "機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "MedTrace：醫療影像推理的步驟可驗證資料與強化學習",
+      "summary": "為了解決醫療視覺語言模型（Med-VLMs）缺乏中間推理監督的問題，研究團隊提出了 MedTrace。此方法透過步驟可驗證的資料與強化學習，確保模型在臨床診斷結論出爐前，能維持嚴謹的視覺推理軌跡。",
+      "url": "https://huggingface.co/papers/2612.36561",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "MedTrace",
+        "強化學習",
+        "醫療影像",
+        "Med-VLMs"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -2581,6 +2741,38 @@
         "VOVR",
         "video restoration",
         "diffusion model"
+      ],
+      "related": []
+    },
+    {
+      "title": "THIRD-ARC：在未知規則的互動式遊戲中診斷 LLM 代理的感知瓶頸",
+      "summary": "研究團隊推出了 THIRD-ARC 框架，利用 ARC-AGI-3 的文字整數網格觀察來評估 LLM 代理在未知規則遊戲中的感知能力。此系統能自動標記畫面變更，藉此深入診斷語言模型代理在互動任務中的表現。",
+      "url": "https://huggingface.co/papers/2612.30616",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM agents",
+        "THIRD-ARC",
+        "ARC-AGI-3",
+        "感知瓶頸"
+      ],
+      "related": []
+    },
+    {
+      "title": "RwR：在無重建損失下重建高解析度特徵",
+      "summary": "這項研究提出一種通用的特徵上採樣器 RwR，能在不依賴重建損失的情況下，從任意視覺基礎模型中恢復高解析度特徵。它透過預測核心來聚合低解析度特徵，成為提升視覺模型效能的關鍵技術。",
+      "url": "https://huggingface.co/papers/2612.36271",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "RwR",
+        "視覺基礎模型",
+        "高解析度特徵",
+        "上採樣"
       ],
       "related": []
     },
@@ -13294,38 +13486,6 @@
         "AI데이터센터"
       ],
       "related": []
-    },
-    {
-      "title": "免費開源視覺化 UI 設計工具 Onlook 支援 AI 代理人，可在畫布上即時顯示實際應用程式",
-      "summary": "開源開發工具「Onlook」結合了 AI 代理人功能，能在畫布上即時顯示實際運作的應用程式，方便使用者比較多種設計方案。它支援使用本地字體與資產來製作網站、海報及網頁設計。",
-      "url": "https://gigazine.net/news/20261220-onlook/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-20T18:00:00+09:00",
-      "keywords": [
-        "Onlook",
-        "UI設計",
-        "AI agent",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "Perplexity 推出多代理人研究 AI 等 5 款新模型",
-      "summary": "Perplexity 推出了名為「Hydra 1 Flash」的開源權重模型，基於 321B 參數的 GLM-5.3 Flash 進行大規模強化學習。此模型讓多個 AI 代理人透過分工合作執行複雜調查任務，並在研究能力評估中展現優異表現。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218661",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T17:51:56+09:00",
-      "keywords": [
-        "Perplexity",
-        "Hydra 1 Flash",
-        "GLM-5.3 Flash",
-        "AI agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13366,7 +13526,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hn": {
@@ -13374,7 +13534,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 33,
+      "count": 37,
       "error": null
     },
     "nvidia_dev": {
@@ -13418,7 +13578,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
