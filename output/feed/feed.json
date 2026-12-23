@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T22:02:35.468280+08:00",
+  "updated_at": "2026-12-23T22:31:34.593541+08:00",
   "entries": [
+    {
+      "title": "Friend 的 AI 墜飾現在每個月要價 999 美元",
+      "summary": "新創公司 Friend 推出的 AI 陪伴墜飾將訂閱費用調高至每月 999 美元，創下 AI 穿戴裝置昂貴訂閱的新紀錄。這類利基市場的 AI 穿戴硬體及其服務價格通常不低。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-23T09:03:21-05:00",
+      "keywords": [
+        "Friend",
+        "AI wearables",
+        "subscription"
+      ],
+      "related": []
+    },
     {
       "title": "開源 CLI 工具「Gauge」：免費驗證與分析 AI 編碼代理的運作",
       "summary": "Gauge 是一款開源 CLI 工具，旨在協助開發者透過 Docker 虛擬環境測試與分析 AI 編碼代理的行為。該工具無需帳號即可使用，能有效幫助開發者識別 AI 在執行任務時的問題並進行反覆測試。",
@@ -14,6 +29,21 @@
         "AI Coding Agent",
         "Docker",
         "CLI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 5.6 取消保證 JSON 輸出並在失敗時向您收費",
+      "summary": "Claude 5.6 移除了保證輸出 JSON 的機制，並且在輸出失敗時仍然會向用戶收費。這項改變可能會影響依賴結構化輸出開發者的工作流程與成本控制。",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "category": "開發工具",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-23T13:19:20+00:00",
+      "keywords": [
+        "Claude",
+        "JSON",
+        "API"
       ],
       "related": []
     },
@@ -3258,6 +3288,21 @@
         "Multi-agent",
         "Embodied AI",
         "Robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "SAFARI：針對零樣本物件導航之功能區域目標自適應搜尋",
+      "summary": "物件導航要求 agent 在未知環境中尋找目標物件。現有的零樣本方法主要引導探索未探索區域，而視角優化通常僅在偵測到目標候選者後才應用。",
+      "url": "https://huggingface.co/papers/2612.18237",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "ObjectNav",
+        "Zero-Shot",
+        "SAFARI"
       ],
       "related": []
     },
@@ -13920,20 +13965,6 @@
         "web book"
       ],
       "related": []
-    },
-    {
-      "title": "AI 的未來",
-      "summary": "探討人工智慧未來的發展方向與趨勢。這篇文章關注 AI 技術在各領域可能帶來的深遠影響。",
-      "url": "https://news.ycombinator.com/item?id=50977135",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-20T14:12:38+00:00",
-      "keywords": [
-        "AI",
-        "Future of AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13942,7 +13973,7 @@
       "error": null
     },
     "deepmind": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "google_ai": {
@@ -13970,7 +14001,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -13982,7 +14013,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 44,
+      "count": 45,
       "error": null
     },
     "nvidia_dev": {
@@ -14026,7 +14057,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
