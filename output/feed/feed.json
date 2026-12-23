@@ -1,6 +1,101 @@
 {
-  "updated_at": "2026-12-23T07:01:30.505442+08:00",
+  "updated_at": "2026-12-23T08:01:02.532119+08:00",
   "entries": [
+    {
+      "title": "OpenAI 強制規定所有具備 AI 推論之內部研究皆需進行安全性審查並公開運作實態",
+      "summary": "OpenAI 公開實態指出，所有內部 AI 研究作業皆強制要求進行名為「safety case」的事前安全性審查。該公司透露曾為此暫停大型代理實驗約 6 週並多次停止模型輸出，同時也公開了未發布模型「IM2」去識別化後的審查文件。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004319/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T08:39:45+09:00",
+      "keywords": [
+        "OpenAI",
+        "safety case",
+        "IM2",
+        "安全性審查"
+      ],
+      "related": []
+    },
+    {
+      "title": "Zuora 閉環代理優化：透過 Amazon Bedrock AgentCore 與 SageMaker AI 利用生產追蹤進行代理式強化學習",
+      "summary": "Zuora 僅使用生產追蹤資料（production traces），將其值班事件分流代理從 Claude Sonnet 4.5 遷移至開源的 Qwen3.6-27B 模型。透過 Amazon Bedrock AgentCore 優化與 Amazon SageMaker AI 多輪強化學習，大幅提升了 P2 事件的召回率。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-22T23:26:22+00:00",
+      "keywords": [
+        "Zuora",
+        "Amazon Bedrock",
+        "Amazon SageMaker",
+        "Qwen"
+      ],
+      "related": []
+    },
+    {
+      "title": "從關鍵字到意圖：Nice One 如何在 Amazon Bedrock 上建立 AI 驅動的阿拉伯語產品搜尋",
+      "summary": "沙烏地阿拉伯的美妝電商平台 Nice One 將關鍵字搜尋替換為基於 Amazon Bedrock 與 Amazon OpenSearch Service 的 AI 語意搜尋。該團隊成功打造出具備意圖理解能力的阿拉伯語搜尋功能，並分享了其實用工程選擇。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-22T23:03:22+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "Amazon OpenSearch",
+        "Nice One",
+        "semantic search"
+      ],
+      "related": []
+    },
+    {
+      "title": "大和總研創設由課長到課員皆為 AI 的「Quality-AI 課」，品質管理部門如何運用 AI？",
+      "summary": "大和總研在品質管理部門新設了由 AI 代理組成的「Quality-AI 課」，負責系統開發的進捗評估。此舉成功將開發部門的初回報告時間提前了 9 個營業日，展示了人機分工的新型態組織應用。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news024.html",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T08:00:00+09:00",
+      "keywords": [
+        "大和總研",
+        "AI agent",
+        "Quality-AI課",
+        "品質管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "AWS 幹部於年會談エージェント（Agent）活用：該問的不是「能否信任 AI」，而是心態轉變",
+      "summary": "AWS 幹部在年度活動「AWS re:Invent 2026」中探討了企業如何安全地應用 AI エージェント（Agent）。他們指出，關鍵不在於盲目追問是否能信任 AI，而在於企業內部在發想與應用上的根本轉變。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004304/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T08:00:00+09:00",
+      "keywords": [
+        "AWS",
+        "AWS re:Invent",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Grammarly 就 AI「專家審查」功能的作家訴訟案達成和解",
+      "summary": "Grammarly 母公司 Superhuman 同意支付 300 萬至 350 萬美元，以和解關於其 AI「專家審查」功能在未經許可下使用記者與專家姓名的集體訴訟。這起由記者 Julia Angwin 提出的訴訟凸顯了 AI 產品在未授權使用真實姓名與內容上面臨的法律風險。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-22T17:54:35-05:00",
+      "keywords": [
+        "Grammarly",
+        "Superhuman",
+        "AI expert review",
+        "lawsuit"
+      ],
+      "related": []
+    },
     {
       "title": "在 Amazon Bedrock 上使用語義快取建立具備自我修正功能的 Text-to-SQL agent",
       "summary": "開發者可以使用 Strands Agents SDK 在 Amazon Bedrock 上部署具備自我修正能力的 Text-to-SQL agent。透過單一 AWS CloudFormation 範本，可在 30 分鐘內部署向量儲存庫、語義快取與多引擎連接器。",
@@ -14,6 +109,21 @@
         "Text-to-SQL",
         "agent",
         "AWS"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral 推出全新 Max-Tier 方案：包含 1,800 美元的 Vibe 使用額度",
+      "summary": "Mistral 推出了全新的 Max-Tier 服務方案，並提供高達 1,800 美元的 Vibe 使用額度。這項新方案旨在滿足高用量用戶的需求，提供更多元的進階功能與資源。",
+      "url": "https://mistral.ai/pricing/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-22T22:02:33+00:00",
+      "keywords": [
+        "Mistral",
+        "Max-Tier",
+        "Vibe"
       ],
       "related": []
     },
@@ -11200,58 +11310,11 @@
         "日本"
       ],
       "related": []
-    },
-    {
-      "title": "取消訂閱 Claude 以捍衛 AI 研究開放性",
-      "summary": "「Dump Claude」是一項發起取消訂閱 Anthropic 服務的運動，旨在抗議其 AI 模型開發限制。此舉凸顯了開發者對於 AI 企業限制模型預訓練與研究開放性的擔憂。",
-      "url": "https://news.hada.io/topic?id=39328&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T08:34:21+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Dump Claude"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓「全民 AI」服務獲海外好評，英國與荷蘭專家建議引入",
-      "summary": "南韓科學技術情報통신부與三大企業コンソシ엄推出的免費 AI 服務「모두の AI」雖在國內引發性能爭議，但在英國和荷蘭等國受到技術專家的好評，並建議將其納入自國產業與公部門應用。這項發展凸顯了南韓 AI 普及模式在全球受到關注的重要性。",
-      "url": "https://zdnet.co.kr/view/?no=20261220034315",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T08:32:51+09:00",
-      "keywords": [
-        "모두의 AI",
-        "SK텔레콤",
-        "카카오",
-        "KT"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google DeepMind AI 安全性研究負責人離職，警告「AI 版車諾比」並呼籲放慢開發速度",
-      "summary": "Google DeepMind 負責 AI 內部動作解明團隊的 Neven Nanda 宣布離職，並指出安全研究跟不上 AI 高度化的腳步。他呼籲業界放慢開發速度以防止「AI 版車諾比」，未來將加入非營利組織 METR 參與 AI 風險評估。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-20T08:17:45+09:00",
-      "keywords": [
-        "Google DeepMind",
-        "Neven Nanda",
-        "METR",
-        "AI safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "deepmind": {
@@ -11283,7 +11346,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -11291,11 +11354,11 @@
       "error": null
     },
     "hn": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "hf_papers": {
-      "count": 52,
+      "count": 0,
       "error": null
     },
     "nvidia_dev": {
@@ -11311,7 +11374,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 7,
       "error": null
     },
     "pytorch": {
@@ -11323,7 +11386,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "mit_tr_ai": {
@@ -11339,7 +11402,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 19,
+      "count": 16,
       "error": null
     },
     "inside_tw": {
@@ -11379,7 +11442,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 2,
       "error": null
     }
   }
