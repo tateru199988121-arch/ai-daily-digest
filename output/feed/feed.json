@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-24T00:01:48.977153+08:00",
+  "updated_at": "2026-12-24T00:31:02.007401+08:00",
   "entries": [
+    {
+      "title": "透過智慧型 BI 遷移在 AWS Quick 中集中管理儀表板",
+      "summary": "AWS Quick 透過對話介面將現有的 Tableau 或 Power BI 儀表板重建為 AWS Quick Sight 分析。使用者只需上傳檔案並核准遷移計畫，即可獲得可用的分析報表。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-23T16:21:50+00:00",
+      "keywords": [
+        "AWS Quick",
+        "BI migration",
+        "Tableau",
+        "Power BI"
+      ],
+      "related": []
+    },
+    {
+      "title": "我讓 OpenAI 的 SkyDive 挑選並遊玩我的 Steam 遊戲庫",
+      "summary": "使用者讓 OpenAI 的 SkyDive 檢視 Steam 遊戲庫並選擇一款自動戰鬥遊戲，AI 隨後便與真人對戰並進行戰術旁白。這展示了 AI 在遊戲娛樂與即時策略應用上的新突破。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
+      "category": "應用",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-23T16:14:59.951000+00:00",
+      "keywords": [
+        "OpenAI",
+        "SkyDive",
+        "Steam",
+        "AI gaming"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國 AI 監管：從原則到（缺乏）實際行動",
+      "summary": "Dr. Alondra Nelson 探討了美國未來可能如何應對 AI 監管的挑戰。這篇文章分析了政策原則與實際落實之間的落差。與現狀發展息息相關。",
+      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-23T16:01:07+00:00",
+      "keywords": [
+        "AI regulations",
+        "US policy",
+        "Alondra Nelson"
+      ],
+      "related": []
+    },
     {
       "title": "日本國內企業生成AI全社活用率達30%，部分部署佔40%",
       "summary": "根據矢野經濟研究所針對日本法人的生成AI與AIエージェント利用實態調查，2026年全社使用的企業比例為30.4%，另有40%在部分部署中活用。這顯示生成AI在日本企業中的普及率正逐步擴大。",
@@ -14068,22 +14115,6 @@
         "SNL"
       ],
       "related": []
-    },
-    {
-      "title": "a16z 的 Martin Casado 投入 AI 熱潮，正在打造屬於自己的 Westworld",
-      "summary": "創投人 Martin Casado 全面投入 AI 領域，不僅打造受 Westworld 啟發的持久世界，還讓 Grokbot 接管他的家並建構充滿實驗性質的空間。這顯示出業界領袖正將 AI 實驗融入實際生活環境中。",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-20T16:10:00+00:00",
-      "keywords": [
-        "Martin Casado",
-        "a16z",
-        "Grokbot",
-        "Westworld"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -14120,7 +14151,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -14148,7 +14179,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "pytorch": {
@@ -14172,7 +14203,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
@@ -14216,7 +14247,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 4,
       "error": null
     }
   }
