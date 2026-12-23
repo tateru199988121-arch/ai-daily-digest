@@ -13,6 +13,7 @@ from urllib.parse import quote, urlsplit
 
 from core.podcast_files import podcast_files
 from core.score import importance
+from store.digests import read_digest
 
 CATEGORIES: tuple[str, ...] = ("新模型", "開發工具", "研究", "產業", "應用")
 
@@ -154,14 +155,11 @@ def _load_issues(output_dir: Path) -> list[dict[str, Any]]:
         return []
     issues: list[dict[str, Any]] = []
     for json_path in sorted(output_dir.glob("*.json")):
-        if json_path.name == "feed.json":
+        data = read_digest(json_path)
+        if data is None:
             continue
-        raw_text = json_path.read_text(encoding="utf-8")
-        data = json.loads(raw_text)
-        if not isinstance(data, dict):
-            continue
-        issue_date = str(data.get("date") or json_path.stem).strip()
-        raw_entries = data.get("entries") if isinstance(data.get("entries"), list) else []
+        issue_date = data["date"]
+        raw_entries = data["entries"]
         entries = sorted(
             (e for e in raw_entries if isinstance(e, dict)),
             key=lambda e: importance(e.get("score")),

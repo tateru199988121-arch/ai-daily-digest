@@ -1,0 +1,10 @@
+[tool.ruff]
+target-version = "py312"
+src = ["cli", "core", "llm", "site_builder", "sources", "store", "tests"]
+
+[tool.ruff.lint]
+# Python syntax and Pyflakes checks, including undefined names and unused imports.
+select = ["E9", "F"]
+
+[tool.mypy]
+python_version = "3.12"

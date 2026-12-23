@@ -17,10 +17,11 @@ from core.models import Item
 from core.timewindow import digest_window, in_window
 from core.trending import count_keywords, rising_keywords
 from llm.agy import AgySummarizer
-from llm.gemini import GeminiSummarizer
+from llm.gemini import GeminiSummarizer, configure_logging
 from llm.summarizer import FakeSummarizer
+from store.digests import write_digest
 from sources import http
-from sources.registry import build_all_sources, build_sources
+from sources.registry import ALL_SOURCE_COUNT, CORE_SOURCE_COUNT, build_all_sources, build_sources
 
 
 def _analyze_items(
@@ -113,9 +114,11 @@ def main(
     parser.add_argument(
         "--all-sources",
         action="store_true",
-        help="使用全部 26 個 AI 資訊來源（含擴充 RSS、GitHub AI、HF 熱門模型）",
+        help=f"啟用全部 {ALL_SOURCE_COUNT} 個免費 AI 資訊來源（預設為核心 {CORE_SOURCE_COUNT} 個）",
     )
     args = parser.parse_args(argv)
+    if args.summarizer == "gemini":
+        configure_logging()
 
     raw_now = now_fn() if now_fn is not None else datetime.now(TAIPEI_TZ)
     if raw_now.tzinfo is None:
@@ -173,11 +176,8 @@ def main(
         issue_date, *result, sources_status, current_now
     )
     document["summarizer"] = used_summarizer
-    out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / f"{issue_date.isoformat()}.md"
-    out_path.write_text(content, encoding="utf-8")
-    print(out_path)
-    json_path.write_text(json.dumps(document, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    write_digest(json_path, content, document)
+    print(json_path.with_suffix(".md"))
     print(json_path)
     return 0
 

@@ -48,6 +48,12 @@ EXTRA_RSS_FEEDS: list[tuple[str, str, str | None, bool, int | None]] = [
 ]
 
 
+CORE_JSON_SOURCES = (HnSource, HfPapersSource)
+EXTRA_JSON_SOURCES = (GitHubAiSource, HfModelsSource, BlueskyAiSource)
+CORE_SOURCE_COUNT = len(RSS_FEEDS) + len(CORE_JSON_SOURCES)
+ALL_SOURCE_COUNT = CORE_SOURCE_COUNT + len(EXTRA_RSS_FEEDS) + len(EXTRA_JSON_SOURCES)
+
+
 def build_sources(
     http_get_text: Callable[[str], str],
     http_get_json: Callable[[str, dict], dict | list],
@@ -57,8 +63,7 @@ def build_sources(
         name, url = entry[0], entry[1]
         naive_tz = entry[2] if len(entry) > 2 else None
         sources.append(RssSource(name, url, http_get_text, naive_tz=naive_tz))
-    sources.append(HnSource(http_get_json))
-    sources.append(HfPapersSource(http_get_json))
+    sources.extend(factory(http_get_json) for factory in CORE_JSON_SOURCES)
     return sources
 
 
@@ -79,9 +84,7 @@ def build_all_sources(
                 max_items=max_items,
             )
         )
-    sources.append(GitHubAiSource(http_get_json))
-    sources.append(HfModelsSource(http_get_json))
-    sources.append(BlueskyAiSource(http_get_json))
+    sources.extend(factory(http_get_json) for factory in EXTRA_JSON_SOURCES)
     x_source = build_x_source_from_env()
     if x_source is not None:
         sources.append(x_source)

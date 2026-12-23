@@ -17,6 +17,7 @@ from xml.sax.saxutils import escape as xml_escape
 from core.lang_check import foreign_sentences, phrase_fits_lang, strip_foreign_sentences
 from core.podcast_files import podcast_files
 from core.score import importance
+from store.digests import read_digest
 
 TAIPEI_TZ = timezone(timedelta(hours=8))
 STATIC_DIR = Path(__file__).resolve().parent / "static"
@@ -91,13 +92,11 @@ def _load_issues(output_dir: Path) -> list[dict[str, Any]]:
         return []
     issues: list[dict[str, Any]] = []
     for json_path in sorted(output_dir.glob("*.json")):
-        if json_path.name == "feed.json":
+        data = read_digest(json_path)
+        if data is None:
             continue
-        data = json.loads(json_path.read_text(encoding="utf-8"))
-        if not isinstance(data, dict):
-            continue
-        issue_date = str(data.get("date") or json_path.stem).strip()
-        raw_entries = data.get("entries") if isinstance(data.get("entries"), list) else []
+        issue_date = data["date"]
+        raw_entries = data["entries"]
         entries = sorted(
             (e for e in raw_entries if isinstance(e, dict)),
             key=lambda e: importance(e.get("score")),
@@ -127,6 +126,8 @@ def _load_feed(output_dir: Path) -> dict[str, Any] | None:
         return None
     return {
         "updated_at": str(data.get("updated_at") or "").strip(),
+        "attempted_at": data.get("attempted_at"),
+        "successful_sources": data.get("successful_sources"),
         "entries": data.get("entries") if isinstance(data.get("entries"), list) else [],
         "sources": data.get("sources") if isinstance(data.get("sources"), dict) else {},
     }
@@ -165,8 +166,11 @@ def _render_rss_feed(
     updated_at: str,
     items_xml: list[str],
 ) -> str:
-    now_utc = datetime.now(timezone.utc)
-    last_build = _rfc2822(updated_at, now_utc)
+    last_build_at = _parse_iso(updated_at)
+    last_build = (
+        f"    <lastBuildDate>{format_datetime(last_build_at.astimezone(timezone.utc))}</lastBuildDate>\n"
+        if last_build_at is not None else ""
+    )
     joined_items = "\n".join(items_xml)
     return (
         '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -177,7 +181,7 @@ def _render_rss_feed(
         f'    <atom:link href="{xml_escape(self_url)}" rel="self" type="application/rss+xml" />\n'
         f"    <description>{xml_escape(description)}</description>\n"
         "    <language>zh-Hant</language>\n"
-        f"    <lastBuildDate>{xml_escape(last_build)}</lastBuildDate>\n"
+        f"{last_build}"
         "    <ttl>30</ttl>\n"
         f"{joined_items}\n"
         "  </channel>\n"
@@ -299,6 +303,7 @@ def _render_json_feed(
     updated_at: str,
     site_url: str,
     sources_status: dict[str, Any],
+    sync_metadata: dict[str, Any],
 ) -> str:
     items: list[dict[str, Any]] = []
     for entry in entries[:120]:
@@ -337,6 +342,7 @@ def _render_json_feed(
         "language": "zh-Hant",
         "_ai_daily": {
             "updated_at": updated_at,
+            **sync_metadata,
             "total_items": len(items),
             "sources": sources_status,
         },
@@ -780,10 +786,16 @@ def build_public_feeds(
         else (issues[0]["sources"] if issues else {})
     )
 
+    sync_metadata = (
+        {key: feed_data[key] for key in ("attempted_at", "successful_sources")
+         if feed_data[key] is not None}
+        if feed_data is not None else {}
+    )
+
     outputs: list[tuple[str, str]] = [
         ("rss.xml", _render_stream_rss(entries, updated_at, normalized_url)),
         ("daily.xml", _render_daily_rss(issues, normalized_url)),
-        ("feed.json", _render_json_feed(entries, updated_at, normalized_url, sources_status)),
+        ("feed.json", _render_json_feed(entries, updated_at, normalized_url, sources_status, sync_metadata)),
         ("sitemap.xml", _render_sitemap(issues, normalized_url)),
         ("robots.txt", _render_robots(normalized_url)),
     ]

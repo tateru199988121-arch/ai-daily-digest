@@ -44,7 +44,9 @@ def test_d2_existing_today_skips_digest(output_dir):
     """依據：規格第 5 輪 D2；手算：12/9.json 已存在，07:30 也不重產，只呼叫 feed、build，無錯回 0。"""
     from cli.update import run_update
 
-    (output_dir / "2026-12-09.json").write_text("{}", encoding="utf-8")
+    (output_dir / "2026-12-09.json").write_text(
+        '{"date":"2026-12-09","entries":[]}', encoding="utf-8"
+    )
     now = datetime.fromisoformat("2026-12-09T07:30:00+08:00")
     calls = []
 

@@ -21,19 +21,24 @@ def _valid_id(value, count: int) -> bool:
 
 
 def apply_llm_result(
-    items: list[Item], raw: dict
+    items: list[Item], raw: dict, *, quality: dict[str, int | float] | None = None
 ) -> tuple[list[Analysis], DigestEntry | None]:
     by_id = {}
+    duplicate_ids = 0
     rows = raw.get("items", [])
     if isinstance(rows, list):
         for row in rows:
             if not isinstance(row, dict):
                 continue
             index = row.get("id")
-            if _valid_id(index, len(items)) and index not in by_id:
-                by_id[index] = row
+            if _valid_id(index, len(items)):
+                if index in by_id:
+                    duplicate_ids += 1
+                else:
+                    by_id[index] = row
 
     analyses = []
+    degraded_rows = len(items) - len(by_id)
     for index, item in enumerate(items):
         row = by_id.get(index)
         if row is None:
@@ -44,10 +49,10 @@ def apply_llm_result(
         importance = row.get("importance")
         score = max(1, min(10, importance)) if type(importance) is int else 5
         category = row.get("category")
-        keywords = row.get("keywords", [])
+        raw_keywords = row.get("keywords")
         keywords = (
-            [word.strip() for word in keywords if isinstance(word, str) and word.strip()][:4]
-            if isinstance(keywords, list) else []
+            [word.strip() for word in raw_keywords if isinstance(word, str) and word.strip()][:4]
+            if isinstance(raw_keywords, list) else []
         )
         raw_same_event = row.get("same_event_as")
         same_event_as = (
@@ -55,6 +60,15 @@ def apply_llm_result(
             if _valid_id(raw_same_event, len(items)) and raw_same_event != index
             else None
         )
+        if quality is not None and (
+            not _text(row.get("title_zh"), "")
+            or not _text(row.get("summary_zh"), "")
+            or type(importance) is not int or score != importance
+            or category not in CATEGORIES
+            or not isinstance(raw_keywords, list) or len(raw_keywords) != len(keywords)
+            or (raw_same_event is not None and same_event_as is None)
+        ):
+            degraded_rows += 1
         analyses.append(Analysis(
             DigestEntry(
                 title=_text(row.get("title_zh"), item.title),
@@ -66,6 +80,15 @@ def apply_llm_result(
             keywords,
             same_event_as,
         ))
+
+    if quality is not None:
+        quality.update(
+            expected_rows=len(items),
+            missing_rows=len(items) - len(by_id),
+            duplicate_ids=duplicate_ids,
+            degraded_rows=degraded_rows,
+            degraded_ratio=degraded_rows / len(items) if items else 0.0,
+        )
 
     learn = raw.get("learn")
     if not isinstance(learn, dict) or not _valid_id(learn.get("id"), len(items)):
