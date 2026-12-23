@@ -1,6 +1,66 @@
 {
-  "updated_at": "2026-12-23T10:31:00.993994+08:00",
+  "updated_at": "2026-12-23T11:01:47.744450+08:00",
   "entries": [
+    {
+      "title": "ElevenLabs 公布語音輸入與會議記錄整合桌面應用程式「ElevenAI」",
+      "summary": "ElevenLabs 推出桌面 App「ElevenAI」，整合了全域語音輸入與會議記錄功能。該應用程式能自動生成會議摘要與行動項目，並透過 MCP 讓 Claude、ChatGPT 等 AI 工具讀取參考。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218777",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T11:54:55+09:00",
+      "keywords": [
+        "ElevenLabs",
+        "ElevenAI",
+        "MCP"
+      ],
+      "related": []
+    },
+    {
+      "title": "KT Investment 成立 800 億韓元基金，進軍半導體等 AI 供應鏈投資",
+      "summary": "KT Investment 宣佈成立公司史上最大規模達 800 億韓元的「KT科學技術創新投資組合」。此基金將擴大投資半導體、顯示器等 AI 產業鏈的相關新創企業。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218779",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T11:36:42+09:00",
+      "keywords": [
+        "KT Investment",
+        "AI 밸류체인",
+        "과학기술혁신펀드"
+      ],
+      "related": []
+    },
+    {
+      "title": "LGU+ 推出車用 AI Agent「ixi Driving」",
+      "summary": "LG Uplus 推出車用 AI Agent「ixi Driving」，首發搭載於 KG Mobility 的新型 Rexton PHEV 車款。該系統能透過對話理解駕駛意圖與上下文，一次執行車輛控制與生活資訊搜尋等多重指令。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T11:34:02+09:00",
+      "keywords": [
+        "LG Uplus",
+        "ixi Driving",
+        "KGM"
+      ],
+      "related": []
+    },
+    {
+      "title": "爆發大規模攻擊：AI Agent 技能熱門排行榜遭惡意技能佔據並竊取 Windows 密碼",
+      "summary": "安全企業 JFrog 指出，AI Agent 技能搜尋服務「skills.sh」遭到大規模攻擊，攻擊者透過註冊約 1 萬個惡意技能佔據排行榜上位。此攻擊名為 LeaderboardCoup，會導致用戶電腦感染惡意軟體並竊取資料。",
+      "url": "https://gigazine.net/news/20261223-skills-sh-leaderboard-infostealer/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T11:34:00+09:00",
+      "keywords": [
+        "skills.sh",
+        "LeaderboardCoup",
+        "infostealer"
+      ],
+      "related": []
+    },
     {
       "title": "Pat Gelsinger 籲美國全面升級 AI 出口管制，力推三道防線缺一不可",
       "summary": "英特爾前執行長 Pat Gelsinger 針對美國對中國的 AI 技術出口管制提出建言，呼籲應全面升級管制力道，並強調推動三道防線缺一不可。",
@@ -13,6 +73,21 @@
         "Pat Gelsinger",
         "出口管制",
         "AI 技術"
+      ],
+      "related": []
+    },
+    {
+      "title": "Imweb 加入 OpenAI 닷츠 合作夥伴，擴大支援 Agentic Commerce",
+      "summary": "Imweb 宣布加入 OpenAI 聊天機器人 닷츠(Dots) 的合作夥伴計畫。這項合作將協助品牌自利商店商品在用戶的購物探索過程中被發現，開拓 Agentic Commerce 的新銷售機會。",
+      "url": "https://zdnet.co.kr/view/?no=20261223112353",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T11:23:53+09:00",
+      "keywords": [
+        "Imweb",
+        "OpenAI",
+        "Agentic Commerce"
       ],
       "related": []
     },
@@ -96,6 +171,21 @@
       "related": []
     },
     {
+      "title": "南韓副總理背景勳：「打造全球 AI 應用最普及的國家」",
+      "summary": "南韓政府為達成全球 AI 應用最強國家的目標，將擴大推動全民 AI 教育。官方將利用新推出的 AI 服務「모두의 AI」來加強國民教育，並串聯服務開發與創業機會。",
+      "url": "https://zdnet.co.kr/view/?no=20261223104207",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T11:06:13+09:00",
+      "keywords": [
+        "AI 교육",
+        "모두의 AI",
+        "배경훈"
+      ],
+      "related": []
+    },
+    {
       "title": "黃仁勳再喊美國晶片稱霸全球，盼 AI 技術市占高達 9 成",
       "summary": "在美國國會收緊晶片出口管制之際，輝達執行長黃仁勳公開呼籲美國應掌握全球 AI 主導權。他並期盼美國晶片與 AI 技術的市占率能高達 9 成。",
       "url": "https://technews.tw/2026/12/23/jensen-huang-us-chip-supremacy-ai-market-share-90-percent/",
@@ -107,6 +197,21 @@
         "黃仁勳",
         "輝達",
         "晶片霸權"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rebellions 將於「CES 2027」公開 AI Agent 資安技術",
+      "summary": "AI 基礎設施軟體企業 Rebellions 宣布將連續 5 年參加 CES 2027 展覽。本次展覽主題聚焦於 AI Agent 的資安策略與安全執行技術。",
+      "url": "https://zdnet.co.kr/view/?no=20261223105757",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:58:33+09:00",
+      "keywords": [
+        "Rebellions",
+        "CES 2027",
+        "Backend.AI"
       ],
       "related": []
     },
@@ -139,6 +244,51 @@
         "Muse",
         "AI 亞軍",
         "音樂 Natalie"
+      ],
+      "related": []
+    },
+    {
+      "title": "CJ CheilJedang 為官方購物網 CJ The Market 導入 AI 應用",
+      "summary": "CJ CheilJedang 正全面升級其官方電商平台 CJ The Market，導入自家的設計系統以統一介面。同時，該公司將擴大在服務營運與內容企劃中應用 AI，提升用戶體驗與工作效率。",
+      "url": "https://zdnet.co.kr/view/?no=20261223101603",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:52:09+09:00",
+      "keywords": [
+        "CJ CheilJedang",
+        "CJ The Market",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "HP 韓國推出入門級筆電「OmniBook 5 Air 14 AI」",
+      "summary": "HP 韓國推出針對辦公與學習市場的入門級 AI 筆電 OmniBook 5 Air 14 AI。該筆電內建支援 Windows AI 功能的處理器，並強調輕薄便攜與高性價比。",
+      "url": "https://zdnet.co.kr/view/?no=20261223104904",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:49:23+09:00",
+      "keywords": [
+        "HP",
+        "OmniBook 5 Air 14 AI",
+        "NPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 助理 App 週用戶排行：Pickle 達 268 萬、Meta Muse 141 萬",
+      "summary": "根據韓國行動數據調查，AI Agent App「Pickle」的一週活躍用戶超過 268 萬名居冠。同期間 Meta 的「Muse」與其他多款 AI 助理 App 也獲得顯著的用戶數統計。",
+      "url": "https://zdnet.co.kr/view/?no=20261223104426",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:44:26+09:00",
+      "keywords": [
+        "Pickle",
+        "Meta Muse",
+        "AI 에이전트"
       ],
       "related": []
     },
@@ -627,6 +777,21 @@
       "related": []
     },
     {
+      "title": "當模型手握手術刀：在權重空間中破壞與鎖定 LLM 對齊",
+      "summary": "研究發現，當前沿模型作為互動式權重空間程式設計師（WSP）時，透過程式碼檢查啟動並直接重寫神經網路權重，能繞過強化學習對靜態一次性權重攻擊建立的安全防禦。",
+      "url": "https://huggingface.co/papers/2612.35476",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM alignment",
+        "weight space",
+        "reinforcement learning"
+      ],
+      "related": []
+    },
+    {
       "title": "富士通的「脫人月」宣言：AI 時代的 IT 採購與計價變革",
       "summary": "隨著 AI 的興起，傳統以人月計算的 IT 服務估價模式正在改變，企業開始轉向按成果或實際使用量付費。本文探討了 2027 年前 IT 採購的現實解方，以及供應商與用戶如何應對價格模型的轉型。",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news039.html",
@@ -643,6 +808,66 @@
       "related": []
     },
     {
+      "title": "像素之前：表示空間中的大規模文字轉影片生成",
+      "summary": "這項研究探討利用視覺基礎模型學習影片表示，以編碼場景語意與動態。表示空間中的影片生成有助於突破傳統像素級別生成的限制，開啟更有效率的生成方式。",
+      "url": "https://huggingface.co/papers/2612.35523",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "Text-to-Video",
+        "vision foundation models",
+        "representation space"
+      ],
+      "related": []
+    },
+    {
+      "title": "MiniSkydive：探索用於即時電腦使用與互動的開源全雙工 Agent",
+      "summary": "電腦使用 Agent (CUA) 正朝向即時人機協作發展，但現有開源 CUA 多為輪流互動且依賴笨重的推理。本研究探討開源全雙工 Agent 以滿足即時互動需求。",
+      "url": "https://huggingface.co/papers/2612.35593",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "MiniSkydive",
+        "Computer-use agents",
+        "full-duplex"
+      ],
+      "related": []
+    },
+    {
+      "title": "聽從 SIMON 的指令：人形機器人的 Agent 式自我改進動作合成",
+      "summary": "本研究探討透過自我改進動作合成來實現 Agent 式人形機器人學習，利用編碼 Agent 的推理與持續學習能力。此方法能透過可編輯程式碼產生高自由度全身動作。",
+      "url": "https://huggingface.co/papers/2612.35514",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "humanoid robots",
+        "motion synthesis",
+        "agentic learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "AstraBrain-Agent：用於並行人類互動與常駐角色的即時 Agent 機器人",
+      "summary": "Agent 機器人結合基礎模型與結構化執行環境，無需針對特定任務重新訓練即可規劃與恢復錯誤。現有系統通常針對單一情節操作，而 AstraBrain 致力於即時互動與常駐角色。",
+      "url": "https://huggingface.co/papers/2612.30173",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "agentic robotics",
+        "foundation models",
+        "real-time"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -655,6 +880,21 @@
         "系統設計",
         "分散式系統",
         "書籍"
+      ],
+      "related": []
+    },
+    {
+      "title": "RenderWeave：透過以物件為中心的神經渲染實現無材質遊戲",
+      "summary": "本研究提出 RenderWeave 神經渲染器，結合各物件的視覺參考與引擎深度，朝著無材質遊戲的方向邁進。這項技術有望減少傳統遊戲中每個物件必須個別製作材質繁複流程。",
+      "url": "https://huggingface.co/papers/2612.35623",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "RenderWeave",
+        "neural rendering",
+        "texture-free games"
       ],
       "related": []
     },
@@ -11750,69 +11990,6 @@
         "CES 2027"
       ],
       "related": []
-    },
-    {
-      "title": "LG Innotek 將在 CES 首度公開機器人相機與手勢解決方案",
-      "summary": "LG Innotek 宣布將在美國 CES 2027 展出 40 多項結合機器人視覺與邊緣 AI 的實體 AI 創新解決方案。此舉旨在積極搶占全球機器人與自動駕駛市場商機。",
-      "url": "https://zdnet.co.kr/view/?no=20261220093941",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T12:01:44+09:00",
-      "keywords": [
-        "LG Innotek",
-        "CES 2027",
-        "Physical AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI：「現有回答格式是AI應用的阻礙」，公開UI生成技術",
-      "summary": "OpenAI公開了「智慧型UI（Intelligent UI）」的運作原理，旨在讓AI根據使用者問題直接設計回答畫面。此舉是為了打破傳統文字中心回答方式的限制，充分發揮先進AI模型的潛能。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218657",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T12:00:49+09:00",
-      "keywords": [
-        "OpenAI",
-        "Intelligent UI",
-        "GPT-6",
-        "ChatGPT"
-      ],
-      "related": []
-    },
-    {
-      "title": "替 AI 打造一個 Google，新創 Exa 靠「不賣廣告、預測下一個連結」搶占搜尋新戰場",
-      "summary": "AI 搜尋新創 Exa Labs 宣布完成 5 億美元融資，主打不賣廣告並以預測下一個連結的方式改變搜尋體驗。這項創新正逐步搶占 AI 時代的搜尋引擎新戰場。",
-      "url": "https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T03:00:07+00:00",
-      "keywords": [
-        "Exa",
-        "AI 搜尋",
-        "融資",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google公開AI編碼Token最多減少50%技術，支援Claude Code與Codex",
-      "summary": "Google推出了名為「SpannerCG」的開源技術，旨在提升AI編碼代理的程式碼搜尋效率。這項技術解決了大型軟體專案中代理常耗費大量Token尋找與分析程式碼的問題，並支援Claude Code與Codex等模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218653",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T11:36:25+09:00",
-      "keywords": [
-        "SpannerCG",
-        "Claude Code",
-        "Codex",
-        "Google Cloud"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11861,7 +12038,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 6,
       "error": null
     },
     "nvidia_dev": {
@@ -11905,7 +12082,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
