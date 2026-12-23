@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T18:01:18.396213+08:00",
+  "updated_at": "2026-12-23T18:31:29.773793+08:00",
   "entries": [
+    {
+      "title": "引用 Boris Cherny 的觀點：Claude Code 在 Anthropic 的程式碼產出佔比大幅提升",
+      "summary": "根據 Boris Cherny 的文章記錄，Anthropic 內部由 Claude 所編寫並合併的程式碼比例，從 2025 年 2 月的個位数百分比，在十五個月內飆升至超過 80%。這顯示出 AI 程式碼生成工具在實務開發中的影響力正以驚人速度成長。",
+      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-23T10:29:47+00:00",
+      "keywords": [
+        "Claude Code",
+        "Anthropic",
+        "Boris Cherny"
+      ],
+      "related": []
+    },
     {
       "title": "OpenRouter 新增零資料留存驗證機制，持續監控逾千個 AI 推論端點",
       "summary": "為應對提示詞外洩風險，OpenRouter 引入第三方稽核驗證零資料留存承諾。並透過金絲雀測試持續監控 1,436 個推論端點，以確保提示詞未遭挪用。",
@@ -90,6 +105,21 @@
         "Anthropic",
         "Claude Opus 5.6",
         "AI 協作"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hacker News 論壇發問：AI 安全與護欄最終是否會帶領我們走向反烏托邦？",
+      "summary": "HN 用戶在平台上發起討論，探討過度的 AI 安全機制與護欄政策，最終是否會對科技發展或社會造成反烏托邦的負面影響。這反映出開發者社群對於 AI 監管與自由度之間的矛盾與擔憂。",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-23T08:57:45+00:00",
+      "keywords": [
+        "AI Safety",
+        "Hacker News",
+        "Guardrails"
       ],
       "related": []
     },
@@ -556,6 +586,21 @@
         "KAIST",
         "world model",
         "robot"
+      ],
+      "related": []
+    },
+    {
+      "title": "資安日報：W3C 網站遭駭客入侵 32 小時，洩漏帳號密碼雜湊值與內部郵件",
+      "summary": "全球網頁標準組織 W3C 於 12 月 21 日揭露，駭客利用 Nu HTML Checker 的重大漏洞入侵內部網路。攻擊持續了 32 小時，導致伺服器權限外洩並被竊取帳號密碼雜湊值、會員資料及員工郵件。",
+      "url": "https://www.ithome.com.tw/news/181618",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T14:47:00+08:00",
+      "keywords": [
+        "W3C",
+        "資安",
+        "Nu HTML Checker"
       ],
       "related": []
     },
@@ -13495,85 +13540,6 @@
         "AI 이슈"
       ],
       "related": []
-    },
-    {
-      "title": "我讓 OpenAI 的 Skydive 在 iPhone 上狂飆，簡直快得跟不上",
-      "summary": "OpenAI 的桌面代理程式能玩 Candy Crush、回覆 TikTok 私訊並幫忙殺價。它的速度極快，甚至成功幫忙折價 20 美元。",
-      "url": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-20T10:30:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "agent",
-        "iPhone"
-      ],
-      "related": []
-    },
-    {
-      "title": "施崇棠為黃仁勳抱屈：水能載舟，也能覆舟",
-      "summary": "針對 Nvidia 近期深陷 AI 晶片出口管制及商業模式轉型等爭議，華碩董事長施崇棠受訪時罕見公開談及此事，並為 Nvidia 執行長黃仁勳抱屈。這反映出硬體巨頭在當前地緣政治下的經營壓力。",
-      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T10:20:08+00:00",
-      "keywords": [
-        "Nvidia",
-        "黃仁勳",
-        "施崇棠",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "告別如廁尷尬？GPT-6.3 Astra 出奇招挑戰廁所難題",
-      "summary": "OpenAI 旗艦模型 GPT-6.3 Astra 在程式碼編寫、視覺設計及專業工作等領域開創全新境界。近期它更展現了意想不到的新能力，嘗試解決日常生活中的廁所難題。",
-      "url": "https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T10:04:05+00:00",
-      "keywords": [
-        "GPT-6.3 Astra",
-        "OpenAI",
-        "旗艦模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Superb AI 取得「即時動作基礎模型」之成果",
-      "summary": "韓國科學技術情報通信部與情報通信產業振興院舉辦了國家 AI 數據中心升級事業成果報告會。此事業旨在提供高效能 GPU 計算資源以支援 AI 模型的開發與實證。Superb AI 在會中展現了取得即時動作基礎模型的相關成果。",
-      "url": "https://zdnet.co.kr/view/?no=20261220190235",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T19:02:35+09:00",
-      "keywords": [
-        "Superb AI",
-        "AI",
-        "GPU",
-        "파운데이션 모델"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 趨勢不可逆，施崇棠揭華碩兩大因應策略",
-      "summary": "華碩董事長施崇棠表示，儘管 AI 產業面臨投資回報與地緣政治等多重挑戰，但 AI 發展趨勢不可逆。華碩已提出兩大因應策略來應對當前的市場變局與零組件價格波動。",
-      "url": "https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T10:01:29+00:00",
-      "keywords": [
-        "AI 趨勢",
-        "華碩",
-        "施崇棠",
-        "產業挑戰"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13614,15 +13580,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
-      "count": 39,
+      "count": 38,
       "error": null
     },
     "nvidia_dev": {
@@ -13650,7 +13616,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "mit_tr_ai": {
@@ -13666,7 +13632,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
