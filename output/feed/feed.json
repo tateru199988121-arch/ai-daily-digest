@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T23:31:28.259134+08:00",
+  "updated_at": "2026-12-23T23:47:50.190234+08:00",
   "entries": [
+    {
+      "title": "日本國內企業生成AI全社活用率達30%，部分部署佔40%",
+      "summary": "根據矢野經濟研究所針對日本法人的生成AI與AIエージェント利用實態調查，2026年全社使用的企業比例為30.4%，另有40%在部分部署中活用。這顯示生成AI在日本企業中的普及率正逐步擴大。",
+      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_publickey",
+      "published_at": "2026-12-23T15:37:03+00:00",
+      "keywords": [
+        "生成AI",
+        "AIエージェント",
+        "矢野経済研究所"
+      ],
+      "related": []
+    },
+    {
+      "title": "「苦澀的教訓」在AI時代的延續與エージェント的挑戰",
+      "summary": "隨著AI模型快速發展，為補強現今弱點而設計的エージェント工作流程，可能會限制下一代模型的效能。OpenAI與Anthropic的測量顯示2026年預訓練損失縮減更快，神經網路權重恢復能力也陸續出現。",
+      "url": "https://news.hada.io/topic?id=39567&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T00:35:19+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "エージェント"
+      ],
+      "related": []
+    },
     {
       "title": "Claude 現在開始拒絕處理大量數學問題",
       "summary": "Anthropic 發布了強大的 Claude Opus 5.6 與 Sonnet 5.6 模型，但公司卻對其進行了節流限制，甚至封鎖 Claude 協助預訓練的相關任務。這顯示出高智能模型在實際應用與能力控管上面臨新的調整。",
@@ -14070,21 +14100,6 @@
         "模型"
       ],
       "related": []
-    },
-    {
-      "title": "「State of JavaScript 2026」發表：在 AI 編碼時代，選擇框架的意義變薄弱了嗎？",
-      "summary": "匯集全球 2627 名 IT 技術人員問卷調查結果的「State of JavaScript 2026」正式公開。這項調查反映了當 AI 開始協助編碼時，開發者對於 JavaScript 框架選擇的最新看法與趨勢。",
-      "url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_publickey",
-      "published_at": "2026-12-20T15:34:00+00:00",
-      "keywords": [
-        "JavaScript",
-        "State of JavaScript",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -14117,7 +14132,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -14129,7 +14144,7 @@
       "error": null
     },
     "hn": {
-      "count": 23,
+      "count": 22,
       "error": null
     },
     "hf_papers": {
