@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-23T11:16:45.350199+08:00",
+  "updated_at": "2026-12-23T11:31:27.209842+08:00",
   "entries": [
+    {
+      "title": "NVIDIA 執行長黃仁勳為自身緊急事態預做準備，制定事業維持計畫",
+      "summary": "NVIDIA 執行長黃仁勳透露，為了預防自身可能發生的緊急狀況，已經建立了一套即使他卸任也能讓組織正常運轉的接班與維持體制。",
+      "url": "https://gigazine.net/news/20261223-jensen-huang-succession-plan/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T12:23:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "黃仁勳",
+        "事業維持計畫"
+      ],
+      "related": []
+    },
     {
       "title": "Mobiltech 透過 AI 建立印尼爪哇都市地區地圖",
       "summary": "Mobiltech 獲得印尼國家基本地圖建設專案的爪哇第一區標案，將負責雅加達、萬丹及爪哇各地區的測繪。該公司運用 AI 與 LiDAR 數據，參與這項由世界銀行資助的龐大空間規劃事業。",
@@ -30,6 +45,36 @@
         "Lucy Guo",
         "GiveSpree",
         "慈善"
+      ],
+      "related": []
+    },
+    {
+      "title": "71% 受訪 CEO 盼 1 到 3 年看見 AI 投資回報，企業怎麼算這筆帳？",
+      "summary": "KPMG 調查發現多數 CEO 將 AI 列為未來 3 年投資重點。安侯建業營運長指出，雖然全員配發工具，但任務成本與覆核機制會影響 AI 代理的實際部署。",
+      "url": "https://www.ithome.com.tw/news/181600",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T11:07:00+08:00",
+      "keywords": [
+        "KPMG",
+        "CEO",
+        "AI代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "即使 AI 變得聰明，使用的人未必會變聰明——外行「全部丟給 AI」造成的悲劇與對策",
+      "summary": "本文透過架空故事探討外行將任務全部丟給 AI 所帶來的弊端。同時分析了如何在運用 AI 的同時，產出良好的實際成果。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T12:00:00+09:00",
+      "keywords": [
+        "AI應用",
+        "生產力",
+        "工作方法"
       ],
       "related": []
     },
@@ -168,6 +213,21 @@
         "Opus 5.6",
         "安全機制",
         "家系圖"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟執行長 Nadella 籲 AI 資安防禦改按運算成本計價，降低企業防護支出",
+      "summary": "微軟執行長 Satya Nadella 指出，隨著 AI 模型變強，企業防護支出可能不斷增加。他呼籲改按實際運算成本計價來取代 Token 計費，並建立跨模型防禦平臺以降低成本。",
+      "url": "https://www.ithome.com.tw/news/181599",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T10:17:00+08:00",
+      "keywords": [
+        "Microsoft",
+        "Satya Nadella",
+        "AI資安"
       ],
       "related": []
     },
@@ -11993,21 +12053,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "議員黃正아推動白帽駭客進行漏洞檢查時承認存取權限",
-      "summary": "韓國國會議員擬發起「AI白帽駭客制度化法」，針對事先向 KISA 申報並遵循規範的 AI 漏洞測試給予合法存取權限。法案同時包含對配合補修漏洞的企業減免罰款的激勵措施。",
-      "url": "https://zdnet.co.kr/view/?no=20261220121818",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T12:28:55+09:00",
-      "keywords": [
-        "White Hacker",
-        "AI",
-        "KISA"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12048,7 +12093,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 18,
+      "count": 19,
       "error": null
     },
     "hn": {
@@ -12100,7 +12145,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 38,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
