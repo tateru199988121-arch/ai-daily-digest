@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T15:31:28.683952+08:00",
+  "updated_at": "2026-12-23T15:52:09.108541+08:00",
   "entries": [
+    {
+      "title": "Figure 公開 400 台人形機器人同步學習設施，每 5 分鐘更新一次 AI",
+      "summary": "Figure AI 公開了名為「The Loop」的世界最大規模研究設施，讓 400 台人形機器人「F.03」在模擬家庭廚房中同步進行強化學習。個別機器人的經驗會被收集並重新訓練 AI 模型，僅需 5 分鐘就能將改善後的模型部署至所有機器人。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218809",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T16:46:25+09:00",
+      "keywords": [
+        "Figure AI",
+        "humanoid",
+        "reinforcement learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "Crit Ventures 今年向 AI 投資 529 億韓元，佔總投資額 72%",
+      "summary": "創投公司 Crit Ventures 今年對 17 家 AI 企業總計投資 529 億韓元，佔其總投資額的 72% 左右。投資領域涵蓋 AI 基礎設施、物理 AI、AI 原生內容、產業特化 AI 以及醫療保健等五大領域。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218817",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T16:34:18+09:00",
+      "keywords": [
+        "Crit Ventures",
+        "investment",
+        "AI infrastructure"
+      ],
+      "related": []
+    },
     {
       "title": "支援400萬token的低成本推論模型「SubQ Savant 1.5」登場",
       "summary": "美國AI研究企業Subquadratic於2026年12月21日發表了具備400萬token超長上下文視窗的低成本推論模型「SubQ Savant 1.5」。該模型為處理超長文本提供了高效且經濟的新選擇。",
@@ -111,6 +141,38 @@
       "related": []
     },
     {
+      "title": "ETRI 虛擬重現價值逾 400 億韓元之 EUV 光罩檢驗設備並生成 AI 訓練數據",
+      "summary": "南韓電子通信研究院（ETRI）開發出「EUV 坯料光罩缺陷模擬器」，在電腦上重現價值 400 億韓元以上半導體檢驗設備的物理運作原理。這能生成包含真實環境難以取得的稀有缺陷在內等 21 種檢驗影像與正確答案數據，供 AI 學習使用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218814",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T15:50:00+09:00",
+      "keywords": [
+        "ETRI",
+        "EUV",
+        "simulation",
+        "AI training data"
+      ],
+      "related": []
+    },
+    {
+      "title": "POSTECH 與 KAIST 將影片壓縮為 8 個 Token，使機器人路徑規劃加速約 40 倍",
+      "summary": "南韓研究團隊開發出將機器人移動路徑規劃所需影像資訊壓縮為 8 個 Token 的 AI 技術，使運算速度較傳統模型提升約 40 倍。這項名為「Compact」的影片壓縮技術保留了物體位置與空間關係等關鍵資訊，大幅降低運算負擔。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218810",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T15:49:00+09:00",
+      "keywords": [
+        "POSTECH",
+        "KAIST",
+        "world model",
+        "robot"
+      ],
+      "related": []
+    },
+    {
       "title": "Claude Code 之父指出正邁入「軟體奇異點」，AI 開發速度超越計畫速度",
       "summary": "Anthropic 旗下 AI コーディング工具 Claude Code 的建立者指出，軟體開發速度正在超越規劃速度，正式邁入「軟體奇異點」。這項見解反映出 AI 正在根本性地改變軟體工程的發展節奏。",
       "url": "https://gigazine.net/news/20261223-software-singularity/",
@@ -155,6 +217,21 @@
         "AI 半導體",
         "人命救助",
         "無人機"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 的 Agent 控制與監控系統獨立評估",
+      "summary": "本文針對 Anthropic 的 Agent 控制與監控系統進行了獨立評估。這有助於外界了解確保大型語言模型 Agent 安全運作的機制。",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-23T06:40:37+00:00",
+      "keywords": [
+        "Anthropic",
+        "agent",
+        "safety"
       ],
       "related": []
     },
@@ -2190,6 +2267,51 @@
       "related": []
     },
     {
+      "title": "透過保留狀態信用分配強化基於記憶的搜尋 Agent",
+      "summary": "這篇研究探討基於記憶的搜尋 Agent 如何將互動歷史壓縮成緊湊記憶以限制上下文增長。然而記憶更新常導致有用證據遺失或扭曲，因此單靠成功檢索無法確保後續回合能正確使用它。",
+      "url": "https://huggingface.co/papers/2612.34425",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "agent",
+        "memory",
+        "search"
+      ],
+      "related": []
+    },
+    {
+      "title": "EgoUniVerse：透過視訊般的具身表徵實現統一的第一人稱視角世界模型",
+      "summary": "本文提出 EgoUniVerse，一個能共同建模影片、公制頭戴相機軌跡與全身動作的第一人稱視角世界模型。該模型利用穿戴者的運動自然耦合相機軌跡與視覺觀察，解決第一人稱視角下的複雜具身表示問題。",
+      "url": "https://huggingface.co/papers/2612.37754",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "EgoUniVerse",
+        "world model",
+        "embodied AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AuroRUA：透過反思微調將 VLM 訓練成開源機器人操作 Agent",
+      "summary": "雖然專有視覺語言模型在機器人操作展現出色效能，但訓練開源機器人 Agent 的祕訣仍是未知。研究團隊因此推出 AuroRUA，透過適當的反思微調來訓練開源機器人操作 Agent。",
+      "url": "https://huggingface.co/papers/2612.31345",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "VLM",
+        "robot",
+        "agent"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -2322,6 +2444,21 @@
         "VAgentX",
         "Video Agent",
         "Benchmarks"
+      ],
+      "related": []
+    },
+    {
+      "title": "VOVR：高效的純視覺影片修復技術",
+      "summary": "現有的大多數生成式影片超解析度或修復方法，多數改編自預訓練的大規模文字視覺擴散模型。然而，這些模型經常面臨時間一致性不足的問題，該研究因此提出純視覺的影片修復方案。",
+      "url": "https://huggingface.co/papers/2612.37737",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "VOVR",
+        "video restoration",
+        "diffusion model"
       ],
       "related": []
     },
@@ -13113,67 +13250,6 @@
         "數學證明"
       ],
       "related": []
-    },
-    {
-      "title": "在 AI 時代檔案館還能保持開放嗎？",
-      "summary": "本文探討了在人工智慧迅速發展的時代背景下，傳統檔案館面臨的開放性挑戰與未來存續問題。這項議題對於數位資料保存及資訊公開政策具有深遠的影響。",
-      "url": "https://publicseminar.org/2026/12/archives-in-the-age-of-ai/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-20T07:51:46+00:00",
-      "keywords": [
-        "AI",
-        "Archives"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 下一代 Claude Opus 封鎖預訓練研究，防範 AI 研發失控",
-      "summary": "Anthropic 宣布收緊旗下 Claude 模型在 AI 研究上的使用限制，並將從下一代 Claude Opus 開始封鎖預訓練研究。此舉旨在防範 AI 自我研發失控，確保先進模型的安全性與可控性。",
-      "url": "https://infosecu.technews.tw/2026/12/20/anthropic-expands-its-safeguards-for-ai-research/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T07:39:39+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "Arto AI實現語音對話進行飛機維修，模型訓練縮短5個月",
-      "summary": "在科學技術情報通訊部與資訊通信產業振興院推動的「國家AI數據中心高階化事業」成果報告會上，Arto AI展示了透過語音對話進行航空器維修的成果，並將模型訓練時間縮短了5個月。這項計畫透過提供國內AI企業與研究機構高效能GPU運算資源，大幅降低了AI模型開發與應用的門檻。不論是企業或學研單位，都能在不自行購買昂貴GPU伺服器的情況下，利用政府支援的基礎設施進行AI研發與實證。",
-      "url": "https://zdnet.co.kr/view/?no=20261220163421",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T16:34:21+09:00",
-      "keywords": [
-        "Arto AI",
-        "GPU",
-        "AI",
-        "模型訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 宣稱已證明關於有理數體上橢圓曲線的 Birch-Swinnerton-Dyer 秩猜想",
-      "summary": "OpenAI 宣稱已證明對於有理數體上的所有橢圓曲線，其有理點群的秩與 L 函數的零點階數相符。這項進展有助於判別方程式的有理數解是有限還是無限，對數學界具有重大意義。",
-      "url": "https://news.hada.io/topic?id=39342&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T16:32:57+09:00",
-      "keywords": [
-        "OpenAI",
-        "橢圓曲線",
-        "Birch-Swinnerton-Dyer 猜想",
-        "L-函數"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13222,7 +13298,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 29,
+      "count": 33,
       "error": null
     },
     "nvidia_dev": {
@@ -13266,7 +13342,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 30,
+      "count": 37,
       "error": null
     },
     "inside_tw": {
