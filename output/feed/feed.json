@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T20:00:56.679074+08:00",
+  "updated_at": "2026-12-23T21:01:58.160739+08:00",
   "entries": [
+    {
+      "title": "臺灣保險大語言模型專案正式啟動，30多家保險業者聯手明年底釋出第一版 InsurLLM",
+      "summary": "臺灣保險大語言模型專案已正式啟動，由超過 30 家保險業者聯手推動。預計於明年底釋出第一版 InsurLLM，並在 2027 年第 4 季進入模型交付與迭代改善，提供參與保險公司導入運用。這象徵臺灣金融保險業正加速推動在地化 AI 應用。",
+      "url": "https://www.ithome.com.tw/news/181629",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T20:48:00+08:00",
+      "keywords": [
+        "InsurLLM",
+        "大語言模型",
+        "臺灣保險"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 被指責在智慧眼鏡隱私問題上誤導大眾",
+      "summary": "作者收到來自 Meta 發言人的奇怪信件，聲稱該公司多年來在其智慧眼鏡上包含了一項獨特的隱私功能。這項原本應能緩解隱私倡議者與消費者擔憂的功能，卻引發了關於溝通與透明度的爭議。這突顯了穿戴式 AI 裝置在隱私保護上面臨的持續挑戰。",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-23T07:30:00-05:00",
+      "keywords": [
+        "Meta",
+        "smart glasses",
+        "privacy"
+      ],
+      "related": []
+    },
     {
       "title": "200個AI代理直接「填寫」1億參數，在無需訓練下成功構建語言模型，僅花費73小時",
       "summary": "Vals AI 運用 200 個在 OpenAI「GPT-Ada」上運作的 Codex 代理，在完全不經訓練的情況下成功構建出 1 億參數規模的語言模型「Loch Ericht」。此過程僅耗時 73 小時，且該模型已能處理 120 位數加法與數學應用題。",
@@ -3454,6 +3484,22 @@
         "latent",
         "text decoding",
         "concept models"
+      ],
+      "related": []
+    },
+    {
+      "title": "NeuraTensor：以二進位脈衝作為選擇性狀態空間層輸入的開源 PyTorch 庫",
+      "summary": "NeuraTensor 是一個用於序列模型的開源 PyTorch 庫，結合了漏電整合放電神經元與選擇性狀態空間層。此架構利用二進位脈衝向量作為該層的唯一輸入，並以此設定其步長與投影。這項研究提出了新的神經網路序列模型建構方式。",
+      "url": "https://huggingface.co/papers/2612.36984",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "PyTorch",
+        "NeuraTensor",
+        "state-space layer",
+        "sequence models"
       ],
       "related": []
     },
@@ -13886,36 +13932,6 @@
         "Crab Bucket Syndrome"
       ],
       "related": []
-    },
-    {
-      "title": "CCK Solution：利用國家支援的 GPU 進行技術開發並守住國庫補助金",
-      "summary": "科學技術情報統信部與情報通信產業振興院舉辦了「國家 AI 數據中心升級事業」成果報告會。此事業旨在向國內 AI 企業與大學提供高效能 GPU 資源以支援模型開發與商用化。這項措施大幅降低了研究機構購置大規模數據中心硬體的成本負擔。",
-      "url": "https://zdnet.co.kr/view/?no=20261220215820",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T21:58:20+09:00",
-      "keywords": [
-        "GPU",
-        "AI",
-        "CCK솔루션"
-      ],
-      "related": []
-    },
-    {
-      "title": "阻擋 Anthropic 的流量訪問您的網站",
-      "summary": "有開發者或網站管理員開始探討如何封鎖來自 Anthropic 的網路流量。這反映出網站擁有者對於 AI 爬蟲或自動化工具抓取內容的防範意識正在提升。",
-      "url": "https://github.com/LEXUGE/robotic",
-      "category": "開發工具",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-20T12:37:23+00:00",
-      "keywords": [
-        "Anthropic",
-        "traffic",
-        "websites"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13952,11 +13968,11 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -13964,7 +13980,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 42,
+      "count": 43,
       "error": null
     },
     "nvidia_dev": {
@@ -14008,7 +14024,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
