@@ -1,6 +1,67 @@
 {
-  "updated_at": "2026-12-23T16:00:57.992148+08:00",
+  "updated_at": "2026-12-23T16:31:31.974690+08:00",
   "entries": [
+    {
+      "title": "Mistral 成立科學研究專門組織，並與三星、ASML 及 CERN 合作",
+      "summary": "法國 Mistral AI 宣佈成立科學研究組織「Mistral Discovery」，正式進軍 AI 科學研究領域。該組織將與三星、ASML 和 CERN 等機構合作，致力於開發低成本且對研究人員開放的科學 AI。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218820",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T17:21:35+09:00",
+      "keywords": [
+        "Mistral Discovery",
+        "Samsung",
+        "ASML",
+        "CERN"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeepSeek V4.1 Flash 奪下網路攻擊評測第一，開源模型攻擊能力急遽上升",
+      "summary": "根據最新的 CyberWarBench 評測，DeepSeek 的「V4.1 플래시 1214」在網路攻擊能力評估中獲得第一名。這顯示出即使是公開可下載的開源模型，也已經具備相當強大的攻擊能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218818",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T17:09:52+09:00",
+      "keywords": [
+        "DeepSeek",
+        "CyberWarBench",
+        "오픈 모델"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic：研究員每人 AI 使用量暴增 100 倍、程式碼產量增 150 倍",
+      "summary": "Anthropic 的內部報告顯示，今年研究員人均 AI agent 使用額度成長了 100 倍，代碼產量更達到過去平均的 150 倍。目前近半數的研發工作已達到由人類監督、AI 執行大部分任務的自動化水準。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218806",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T17:05:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "AI agent",
+        "R&D"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 稱「Gemini 4」推出後 Ultra 用戶訂閱數成長超過兩倍",
+      "summary": "Google 表示自推出 Gemini 4 系列模型後，最高級的 AI Ultra 訂閱數與 App 使用量皆創下歷史新高。這顯示出模型效能的顯著提升，成功帶動了付費訂閱用戶的成長。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218812",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T17:05:00+09:00",
+      "keywords": [
+        "Gemini 4",
+        "Google",
+        "AI Ultra"
+      ],
+      "related": []
+    },
     {
       "title": "從雞蛋採集到滅火：公開國產 AI 半導體應用機器人實證成果",
       "summary": "科學技術情報資訊部舉辦成果發表會，公開了利用國產 AI 半導體進行雞蛋辨識採集的養雞管理機器人及四足步行滅火機器人等成果。活動展示了今年推動的多項實證計畫與代表性產品，凸顯地端 AI 裝置的實際應用。",
@@ -73,6 +134,22 @@
         "Meta",
         "Muse",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Rotoscoper：測量並重現網站動態的開源 Agent 技能",
+      "summary": "為了解決coding agent無法準確複製網站滾動與互動等動態細節的問題，開發者推出了開源的 Rotoscoper 技能。它透過實際瀏覽器測量原始與重現網頁的佈局及差異並生成表格，讓 Claude Code、Cursor 等工具進行修復。",
+      "url": "https://news.hada.io/topic?id=39551&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T16:30:53+09:00",
+      "keywords": [
+        "Rotoscoper",
+        "Claude Code",
+        "Cursor",
+        "agent"
       ],
       "related": []
     },
@@ -13249,21 +13326,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "美團隊開發不到 15 克 AI 生物貼片，即時預警戶外工作者高溫腎損傷",
-      "summary": "美國艾默里大學與喬治亞理工學院團隊共同開發出一款不到 15 克的 AI 生物貼片，能即時預警戶外工作者的致命高溫腎損傷風險。這項創新應用有助於保護高風險環境下的勞工健康。",
-      "url": "https://technews.tw/2026/12/20/ai-patch-warns-outdoor-workers-kidney-injury-heat/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T08:30:04+00:00",
-      "keywords": [
-        "AI 生物貼片",
-        "腎損傷",
-        "健康醫療"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13304,7 +13366,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -13356,7 +13418,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
