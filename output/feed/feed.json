@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T15:52:09.108541+08:00",
+  "updated_at": "2026-12-23T16:00:57.992148+08:00",
   "entries": [
+    {
+      "title": "從雞蛋採集到滅火：公開國產 AI 半導體應用機器人實證成果",
+      "summary": "科學技術情報資訊部舉辦成果發表會，公開了利用國產 AI 半導體進行雞蛋辨識採集的養雞管理機器人及四足步行滅火機器人等成果。活動展示了今年推動的多項實證計畫與代表性產品，凸顯地端 AI 裝置的實際應用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218798",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T16:55:00+09:00",
+      "keywords": [
+        "AI 반도체",
+        "機器人",
+        "온디바이스 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國疾病管制廳運用 AI 即時監控海外傳染病，推進 41 項疾病管理 AI轉型任務",
+      "summary": "韓國疾病管制廳建立新系統，利用 AI 即時蒐集並分析全球傳染病資訊以早期掌握國內移入風險。該機構審議通過中長期戰略，將於未來五年內推動 41 項細部任務以升級防疫與醫療應對。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218796",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T16:53:27+09:00",
+      "keywords": [
+        "AI",
+        "疾病管制廳",
+        "傳染病監控"
+      ],
+      "related": []
+    },
     {
       "title": "Figure 公開 400 台人形機器人同步學習設施，每 5 分鐘更新一次 AI",
       "summary": "Figure AI 公開了名為「The Loop」的世界最大規模研究設施，讓 400 台人形機器人「F.03」在模擬家庭廚房中同步進行強化學習。個別機器人的經驗會被收集並重新訓練 AI 模型，僅需 5 分鐘就能將改善後的模型部署至所有機器人。",
@@ -28,6 +58,21 @@
         "Crit Ventures",
         "investment",
         "AI infrastructure"
+      ],
+      "related": []
+    },
+    {
+      "title": "個人 AI「Muse」在日本的用途是什麼？揭曉前三大應用",
+      "summary": "Meta 的 AI 代理「Muse」在日本被用於哪些領域，已由日本分公司代表對外說明。這有助於了解生成式 AI 代理在當地市場的實際落地情況與熱門需求。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T16:33:44+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI agent"
       ],
       "related": []
     },
@@ -13219,37 +13264,6 @@
         "健康醫療"
       ],
       "related": []
-    },
-    {
-      "title": "售價逾36萬日圓的摺疊手機「iPhone Duo」效能是否能與iPhone 18 Pro匹敵？實測處理效能、發熱與續航力",
-      "summary": "蘋果的摺疊式智慧型手機「iPhone Duo」搭載了與iPhone 18 Pro相同的A20 Pro晶片。然而，由於機身形狀與散熱設計不同，實際的處理效能、發熱狀況以及雙螢幕帶來的續航力差異備受關注。本文透過各種基準測試應用程式，比較了iPhone Duo與前代機型的CPU、GPU及AI處理表現。",
-      "url": "https://gigazine.net/news/20261220-apple-iphone-duo-benchmark/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-20T17:00:00+09:00",
-      "keywords": [
-        "iPhone Duo",
-        "iPhone 18 Pro",
-        "Apple",
-        "摺疊手機"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude的1450萬行數學證明引發學界反彈、遭呼籲抵制，Anthropic研究員致歉",
-      "summary": "Anthropic的Claude雖接連解決數學難題，但因公開的證明過程讓人類難以理解，引發數學家呼籲抵制。主導研究的Anthropic研究員Levent Alpoge對此發文致歉，並解釋是因安全機制導致在整理證明時遇到困難。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218660",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T16:57:37+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "數學證明"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13342,11 +13356,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 37,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
