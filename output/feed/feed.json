@@ -1,6 +1,83 @@
 {
-  "updated_at": "2026-12-23T15:01:16.153571+08:00",
+  "updated_at": "2026-12-23T15:31:28.683952+08:00",
   "entries": [
+    {
+      "title": "支援400萬token的低成本推論模型「SubQ Savant 1.5」登場",
+      "summary": "美國AI研究企業Subquadratic於2026年12月21日發表了具備400萬token超長上下文視窗的低成本推論模型「SubQ Savant 1.5」。該模型為處理超長文本提供了高效且經濟的新選擇。",
+      "url": "https://gigazine.net/news/20261223-subq-savant-1-5/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T16:24:00+09:00",
+      "keywords": [
+        "SubQ Savant 1.5",
+        "Subquadratic",
+        "Long Context",
+        "推論模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "個人化AI「Muse」拓展日本商業利用，與freee等7家公司合作",
+      "summary": "美國 Meta 日本分公司 Facebook Japan 於 12 月 23 日宣佈，個人化 AI 代理「Muse」將與另外 7 家公司的服務進行整合與合作。此舉將進一步擴大該AI在商業市場的應用場景。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T16:23:43+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "freee",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude改善暗物質探測器設計...預估成本降低近一半",
+      "summary": "Anthropic的「Claude」協助改善了暗物質探測實驗裝置的設計，將預估成本降低了近一半。這展現了AI開發的大規模模擬計算工具，能為基礎科學研究減輕財務負擔的潛力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218811",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T16:18:57+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "暗物質探測"
+      ],
+      "related": []
+    },
+    {
+      "title": "慧景科技攜手陽光花園助製造業節電 鋁合金廠年省 50 萬、電池延壽 20%",
+      "summary": "慧景科技與陽光花園合作，為製造廠導入 AI 儲能系統以進行削峰填谷與電價套利。此方案成功協助鋁合金廠年省約 50 萬電費，並延長電池壽命約 20%。",
+      "url": "https://www.inside.com.tw/article/43242-EnMS",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-23T15:15:00+08:00",
+      "keywords": [
+        "慧景科技",
+        "AI儲能系統",
+        "節能"
+      ],
+      "related": []
+    },
+    {
+      "title": "歐盟的俄羅斯鷹派希望透過打擊加密貨幣來讓普丁安分守己",
+      "summary": "愛沙尼亞總理針對2027年如何遏制俄羅斯侵略提出了強烈的想法，包括對俄羅斯公民關閉邊境、阻止氧化鋁出口以及嚴厲打擊加密貨幣。這些措施旨在對俄羅斯施加經濟壓力。",
+      "url": "https://www.wired.com/story/meet-the-eus-russia-hawk-who-wants-to-target-crypto-to-put-putin-in-his-place/",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-23T07:00:00+00:00",
+      "keywords": [
+        "Crypto",
+        "Estonia",
+        "Russia"
+      ],
+      "related": []
+    },
     {
       "title": "推出可作為代理使用的本地 AI「Bionic」iPhone App 版本，支援遠端存取家中模型",
       "summary": "允許在本地執行開源權重模型並作為代理應用的 Bionic 推出了 iOS App 版本。這讓使用者能夠在外出時，隨時存取家中運作中的 AI 模型。",
@@ -82,6 +159,36 @@
       "related": []
     },
     {
+      "title": "Polaris Office 協助消防廳將 80 萬份 HWP 文件轉換為 HWPX",
+      "summary": "Polaris Office 向消防廳的國家火災資訊系統雲端原生轉型專案供應了網頁表單設計器與 HWPX 轉換模組。此舉有助於將舊有格式的文件進行現代化轉換。",
+      "url": "https://zdnet.co.kr/view/?no=20261223152916",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T15:29:27+09:00",
+      "keywords": [
+        "Polaris Office",
+        "HWPX",
+        "雲端原生"
+      ],
+      "related": []
+    },
+    {
+      "title": "「用AI製作童話書」...TilonSoft在「Kstory.ai」舉辦公會賽",
+      "summary": "TilonSoft在其AI童話書製作服務「Kstory.ai」上舉辦了以「溫暖的年終歲末故事」為主題的AI童話書製作公會賽，徵集作品將持續至31日。優秀得獎者將可獲得HP筆記型電腦一台。",
+      "url": "https://zdnet.co.kr/view/?no=20261223151711",
+      "category": "應用",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T15:17:11+09:00",
+      "keywords": [
+        "TilonSoft",
+        "Kstory.ai",
+        "AI童話書"
+      ],
+      "related": []
+    },
+    {
       "title": "一臺家電出貨前，得過哪些資安關卡？走進 Panasonic 臺灣實驗室",
       "summary": "本文介紹了臺灣松下電器研究員如何將日本總部的資安規範落地，轉化為研發人員可驗證、主管可決策的測試流程。這展示了智慧家電在出貨前必須通過的嚴格資安把關機制。",
       "url": "https://www.ithome.com.tw/news/181616",
@@ -97,6 +204,36 @@
       "related": []
     },
     {
+      "title": "ElevenLabs公開AI桌面應用程式：從會議記錄到文件撰寫",
+      "summary": "ElevenLabs推出了能夠自動記錄會議內容，並僅透過語音就能撰寫文件和電子郵件的 AI 桌面應用程式「ElevenAI」。該應用程式支援包括韓語在內的90多種語言，並率先提供 Mac 版的免費搶先體驗版本。",
+      "url": "https://zdnet.co.kr/view/?no=20261223150935",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T15:09:45+09:00",
+      "keywords": [
+        "ElevenLabs",
+        "ElevenAI",
+        "Desktop App"
+      ],
+      "related": []
+    },
+    {
+      "title": "「支付視窗即將消失」...韓國PG業者面臨AI代理基礎設施轉型考驗",
+      "summary": "隨著「AI代理支付」迅速成為現實，跳過了線上支付視窗本身，傳統電子支付代行（PG）產業面臨著結構性轉型點。全球大型科技公司正加速推進「代理商務」的商業化，OpenAI與Meta皆推出了相關支付功能。",
+      "url": "https://zdnet.co.kr/view/?no=20261223145303",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T15:05:59+09:00",
+      "keywords": [
+        "AI Agent",
+        "PG",
+        "Agent Commerce"
+      ],
+      "related": []
+    },
+    {
       "title": "隨著 AI 駭客攻擊激增，資安企業達到應對能力極限並開始拒絕新客戶",
       "summary": "隨著 AI 技術演進，AI 輔助的網路攻擊在短時間內急劇增加，導致資安事件通報應接不暇。這使許多網路安全企業達到應對極限，甚至陷入不得不拒絕接受新客戶的困境。",
       "url": "https://gigazine.net/news/20261223-ai-cyberattacks-overwhelming-cyber-defense-firms/",
@@ -108,6 +245,22 @@
         "AI",
         "cyberattacks",
         "cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "Panmnesia與AMD合作推進資料中心CXL記憶體擴充技術",
+      "summary": "AI基礎設施連結解決方案企業 Panmnesia 將與 AMD 合作，確保適用於 AI 資料中心的 CXL 基礎記憶體擴充技術。雙方計劃結合 Panmnesia 的交換器技術與 AMD 伺服器處理器，以應對 AI 工作負載記憶體需求的急劇增長。",
+      "url": "https://zdnet.co.kr/view/?no=20261223100214",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T15:02:56+09:00",
+      "keywords": [
+        "Panmnesia",
+        "AMD",
+        "CXL",
+        "AI Data Center"
       ],
       "related": []
     },
@@ -138,6 +291,21 @@
         "英國國防部",
         "Project SPAAR",
         "AI safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "Com2uS舉辦遊戲開發大賽「Com:On」並新設AI部門",
+      "summary": "Com2uS針對全球遊戲開發大賽「Com:On」新設了人工智慧（AI）部門，並將參賽對象擴大到遊戲公司所屬開發者和遊戲業者。該大賽的作品徵集已於23日開始，將持續至明年2月25日。",
+      "url": "https://zdnet.co.kr/view/?no=20261223143104",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T14:50:01+09:00",
+      "keywords": [
+        "Com2uS",
+        "AI部門",
+        "遊戲開發大賽"
       ],
       "related": []
     },
@@ -2007,6 +2175,21 @@
       "related": []
     },
     {
+      "title": "一致性不等於對齊：衡量 LLM 裁判小組中的共享分歧",
+      "summary": "LLM 裁判小組越來越常被用來評估模型輸出，裁判之間的一致性通常被解讀為他們追蹤人類判斷的證據。我們跨越聊天機器人偏好、摘要和機器翻譯等七個基準發現，有六個裁判更常與...",
+      "url": "https://huggingface.co/papers/2612.36354",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Alignment",
+        "LLM Judge"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -2109,6 +2292,36 @@
         "Generative Recommendation",
         "Semantic IDs",
         "Item Information"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用影片生成先驗進行3D場景到場景的轉換",
+      "summary": "場景到場景轉換旨在跨視角一致地改變3D場景的外觀，然而大規模收集成對的多視角編輯數據仍然是一個瓶頸。本文提出了S2S3D，這是一個統一的框架，將用於編輯稀疏錨定視角的圖像編輯器與...結合起來。",
+      "url": "https://huggingface.co/papers/2612.36757",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "3D",
+        "Video Generative Priors",
+        "Scene Translation"
+      ],
+      "related": []
+    },
+    {
+      "title": "VAgentX：統一影片代理能力與評估",
+      "summary": "專門的影片代理透過結構化製作工作流程講述多鏡頭故事，而通用的代理 harness 現在可以將這些工作流程載入為可重複使用的技能。僅對最終影片評分的主辦基準無法判斷這些機制是否在轉移中存活，或是...",
+      "url": "https://huggingface.co/papers/2612.37373",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "VAgentX",
+        "Video Agent",
+        "Benchmarks"
       ],
       "related": []
     },
@@ -13001,15 +13214,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 13,
       "error": null
     },
     "hn": {
-      "count": 22,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
-      "count": 26,
+      "count": 29,
       "error": null
     },
     "nvidia_dev": {
@@ -13045,7 +13258,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "arstechnica_ai": {
@@ -13053,7 +13266,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 33,
+      "count": 30,
       "error": null
     },
     "inside_tw": {
