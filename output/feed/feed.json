@@ -1,6 +1,51 @@
 {
-  "updated_at": "2026-12-24T01:02:01.266985+08:00",
+  "updated_at": "2026-12-24T01:30:59.218872+08:00",
   "entries": [
+    {
+      "title": "2027 年晶片短缺恐加劇，川普警告將發動大規模貿易戰",
+      "summary": "由於川普警告可能發動貿易戰，加上中國可能對稀土實施出口管制，全球晶片生產預計在 2027 年面臨更嚴峻的短缺。此趨勢將對全球科技產業供應鏈造成重大影響。",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-23T17:22:03+00:00",
+      "keywords": [
+        "Chips",
+        "Trade War",
+        "Supply Chain"
+      ],
+      "related": []
+    },
+    {
+      "title": "MIT Technology Review 公開美墨邊境死亡調查數據",
+      "summary": "MIT Technology Review 將其針對美墨邊境死亡事件的調查數據公開，供大眾分析與研究。此舉旨在提高邊境監控技術與人道議題的透明度。",
+      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "keywords": [
+        "Data",
+        "MIT Technology Review",
+        "Border"
+      ],
+      "related": []
+    },
+    {
+      "title": "聯邦監控影像與邊境死亡真相的落差",
+      "summary": "報導指出儘管邊境部署了先進監控技術，但地方調查人員卻難以取得關鍵影像以釐清死亡真相。此事件凸顯了監控數據在司法調查中的透明度與權限問題。",
+      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:mit_tr_ai",
+      "published_at": "2026-12-23T17:00:00+00:00",
+      "keywords": [
+        "Surveillance",
+        "Border",
+        "Investigation"
+      ],
+      "related": []
+    },
     {
       "title": "Cloudflare 報告：12 月網路攻擊求助激增 3,000%，AI 駭客攻擊崛起",
       "summary": "AI 驅動的駭客工具使攻擊者能更快速地利用安全漏洞，導致 Cloudflare 的相關求助案件大幅增加。此趨勢顯示 AI 技術已被廣泛應用於網路犯罪領域。",
@@ -3577,6 +3622,21 @@
         "AdamW",
         "Triton",
         "Optimization"
+      ],
+      "related": []
+    },
+    {
+      "title": "動畫世界：AI 輔助創作新預覽",
+      "summary": "OpenAI 展示了藝術家如何利用 AI 創建並精修可完全編輯的動畫。這項技術為動畫製作流程帶來了新的可能性，讓創作者能更靈活地調整細節。",
+      "url": "https://openai.com/index/animating-worlds",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:openai",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "OpenAI",
+        "Animation",
+        "AI"
       ],
       "related": []
     },
@@ -14175,26 +14235,11 @@
         "數位生產"
       ],
       "related": []
-    },
-    {
-      "title": "Timothée Chalamet 在 SNL 結尾呼籲建立 AI 防護機制",
-      "summary": "演員 Timothée Chalamet 在主持「Saturday Night Live」節目尾聲時，表達了對人工智慧產業缺乏規範的擔憂並呼籲建立防護機制。此舉反映出影視從業人員對 AI 發展帶來的潛在衝擊日益感到不安。",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-20T17:26:34+00:00",
-      "keywords": [
-        "AI",
-        "Timothée Chalamet",
-        "SNL"
-      ],
-      "related": []
     }
   ],
   "sources": {
     "openai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "deepmind": {
@@ -14234,7 +14279,7 @@
       "error": null
     },
     "hn": {
-      "count": 22,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
@@ -14270,7 +14315,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 0,
+      "count": 2,
       "error": null
     },
     "wired_ai": {
@@ -14282,7 +14327,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
