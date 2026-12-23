@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-23T11:01:47.744450+08:00",
+  "updated_at": "2026-12-23T11:16:45.350199+08:00",
   "entries": [
+    {
+      "title": "Mobiltech 透過 AI 建立印尼爪哇都市地區地圖",
+      "summary": "Mobiltech 獲得印尼國家基本地圖建設專案的爪哇第一區標案，將負責雅加達、萬丹及爪哇各地區的測繪。該公司運用 AI 與 LiDAR 數據，參與這項由世界銀行資助的龐大空間規劃事業。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218786",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T12:14:57+09:00",
+      "keywords": [
+        "Mobiltech",
+        "AI",
+        "LiDAR",
+        "印尼"
+      ],
+      "related": []
+    },
+    {
+      "title": "Scale AI 共同創辦人 Lucy Guo 推出 GiveSpree 平台，聖誕節前每天實現陌生人願望",
+      "summary": "Scale AI 共同創辦人 Lucy Guo 推出全新贈予平台 GiveSpree，承諾在聖誕節前每天實現至少一名陌生人的願望。許願者透過短影片許願且捐款人直接轉帳，平台不僅不抽成也不會查證故事真偽。",
+      "url": "https://www.inside.com.tw/article/43234-lucy-guo-givespree-grant-strangers-christmas-wishes-daily-no-fee-scale-ai-passes",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-23T11:09:00+08:00",
+      "keywords": [
+        "Scale AI",
+        "Lucy Guo",
+        "GiveSpree",
+        "慈善"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車集團於 CES 前夕公開 Atlas 與 Robootaxi 預告影片",
+      "summary": "現代汽車集團發布結合人形機器人 Atlas 與無人 Robotaxi 的預告影片，為 CES 暖身宣傳。這項行銷活動展示了集團在未來自動駕駛與機器人領域的整合應用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218784",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T11:57:06+09:00",
+      "keywords": [
+        "現代汽車集團",
+        "Atlas",
+        "Robotaxi",
+        "CES"
+      ],
+      "related": []
+    },
     {
       "title": "ElevenLabs 公布語音輸入與會議記錄整合桌面應用程式「ElevenAI」",
       "summary": "ElevenLabs 推出桌面 App「ElevenAI」，整合了全域語音輸入與會議記錄功能。該應用程式能自動生成會議摘要與行動項目，並透過 MCP 讓 Claude、ChatGPT 等 AI 工具讀取參考。",
@@ -11960,36 +12008,6 @@
         "KISA"
       ],
       "related": []
-    },
-    {
-      "title": "LG 電子將於 CES 公開 990 克超輕量 16 吋 LG Gram Pro",
-      "summary": "LG 電子將在 CES 2027 發表重量低於 1 公斤的 16 吋高階輕薄筆電。透過採用新素材與重新設計內部結構，大幅減輕重量並預計於 1 月起陸續上市。",
-      "url": "https://zdnet.co.kr/view/?no=20261220112849",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T12:08:56+09:00",
-      "keywords": [
-        "LG",
-        "Gram Pro",
-        "CES 2027"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星將於 CES 公開 2027 年型 Bespoke AI 組合機，搭載特殊護理行程",
-      "summary": "三星電子將於 CES 2027 推出全新智慧洗烘脫洗衣機，首度加入專門針對高機能衣物與戶外用品的特殊護理行程。這項新功能將大幅擴展家庭智慧家電的日常應用範圍。",
-      "url": "https://zdnet.co.kr/view/?no=20261220112305",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T12:05:13+09:00",
-      "keywords": [
-        "Samsung",
-        "Bespoke AI",
-        "CES 2027"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12030,7 +12048,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 19,
+      "count": 18,
       "error": null
     },
     "hn": {
@@ -12082,11 +12100,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 38,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
