@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-23T23:01:20.662027+08:00",
+  "updated_at": "2026-12-23T23:31:28.259134+08:00",
   "entries": [
+    {
+      "title": "Claude 現在開始拒絕處理大量數學問題",
+      "summary": "Anthropic 發布了強大的 Claude Opus 5.6 與 Sonnet 5.6 模型，但公司卻對其進行了節流限制，甚至封鎖 Claude 協助預訓練的相關任務。這顯示出高智能模型在實際應用與能力控管上面臨新的調整。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-23T10:13:22-05:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Opus",
+        "Sonnet"
+      ],
+      "related": []
+    },
     {
       "title": "Ask HN：「AI 安全與護欄」最終會引領我們走向烏托邦還是反烏托邦？",
       "summary": "討論未來 AI 模型若成為作業系統並伴隨嚴格的安全護欄，可能導致使用者失去選擇權與自主性。這對探討未來科技治理與使用者自由具有深遠意義。",
@@ -124,6 +140,21 @@
       "related": []
     },
     {
+      "title": "解讀 Anthropic 的加密貨幣拋售",
+      "summary": "社群討論並分析了 Anthropic 近期進行加密貨幣拋售背後的脈絡與意義。這項財務動向引起了技術與金融社群的關注。",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-23T12:58:14+00:00",
+      "keywords": [
+        "Anthropic",
+        "Crypto",
+        "Market"
+      ],
+      "related": []
+    },
+    {
       "title": "臺灣保險大語言模型專案正式啟動，30多家保險業者聯手明年底釋出第一版 InsurLLM",
       "summary": "臺灣保險大語言模型專案已正式啟動，由超過 30 家保險業者聯手推動。預計於明年底釋出第一版 InsurLLM，並在 2027 年第 4 季進入模型交付與迭代改善，提供參與保險公司導入運用。這象徵臺灣金融保險業正加速推動在地化 AI 應用。",
       "url": "https://www.ithome.com.tw/news/181629",
@@ -196,6 +227,21 @@
         "Claude",
         "fuzzing",
         "AI safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Code 之父宣告邁入軟體奇點，團隊以目標取代長期產品藍圖",
+      "summary": "被稱為 Claude Code 之父的 Boris Cherny 撰文主張，AI 將想法轉化為軟體的速度已經超越人類。這促使團隊開始以具體目標來取代傳統的長期產品藍圖。",
+      "url": "https://technews.tw/2026/12/23/entering-the-software-singularity/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T11:09:02+00:00",
+      "keywords": [
+        "Claude Code",
+        "Boris Cherny",
+        "Software"
       ],
       "related": []
     },
@@ -3383,6 +3429,21 @@
       "related": []
     },
     {
+      "title": "VoxWM：一個自我演進的 Voxel 世界模型",
+      "summary": "互動式世界模型在結合空間持久性、編輯性與自主動態時面臨挑戰，現有管線常將記憶、物理和外觀糾纏在一起。本文推出了 VoxWM，旨在解決這些限制並改善自我演進能力。",
+      "url": "https://huggingface.co/papers/2612.37697",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "VoxWM",
+        "World Model",
+        "Voxel"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -3653,6 +3714,21 @@
         "Scaling Laws",
         "ISLA",
         "Transformer"
+      ],
+      "related": []
+    },
+    {
+      "title": "WAMology：世界動作模型中的關鍵要素",
+      "summary": "世界動作模型（WAMs）能共同預測未來的影片與動作，通常基於預訓練的影片模型來建立通用機器人策略。由於訓練成本高昂，其眾多設計選擇過去大多缺乏深入研究。",
+      "url": "https://huggingface.co/papers/2612.29375",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "WAMs",
+        "Robot",
+        "Video Model"
       ],
       "related": []
     },
@@ -14009,22 +14085,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "Show GN: git-ai-lens - AI 寫的程式碼，兩週後能存活百分之幾？",
-      "summary": "這是一個本機 Git 分析 CLI 工具，旨在追蹤並比較 AI 代理人所寫程式碼與人類程式碼在 14 天內的存活率。它能自動偵測 8 種 AI 工具，並分析程式碼是否在短時間內被刪除或重寫。這對於評估不同 AI 程式輔助工具的實際產出品質具有重要參考價值。",
-      "url": "https://news.hada.io/topic?id=39359&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T00:19:34+09:00",
-      "keywords": [
-        "git-ai-lens",
-        "AI agents",
-        "CLI",
-        "code survival rate"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -14061,7 +14121,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "ithome_ai": {
@@ -14073,7 +14133,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 45,
+      "count": 47,
       "error": null
     },
     "nvidia_dev": {
@@ -14117,7 +14177,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 35,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
