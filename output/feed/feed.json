@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-23T09:24:10.937233+08:00",
+  "updated_at": "2026-12-23T09:30:47.153471+08:00",
   "entries": [
+    {
+      "title": "Meta 推出 Muse Network 讓 AI 代理自行協作",
+      "summary": "Meta 推出 Muse Network，允許不同用戶的 Muse AI 代理在背景互相聯繫以完成複雜任務，例如規劃旅行或安排工作。用戶可以即時檢視對話、引導互動並掌控資訊分享的權限。",
+      "url": "https://www.ithome.com.tw/news/181594",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-23T09:30:00+08:00",
+      "keywords": [
+        "Meta",
+        "Muse Network",
+        "AI 代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本推出日語語音對話 AI「LLM-jp-Moshi-v1.1」，為國立情報學研究所開發的免費全雙工模型",
+      "summary": "國立情報學研究所公開了日語語音對話模型「LLM-jp-Moshi-v1.1」。這是一個支援同時輸入與輸出的全雙工模型，能夠在用戶發話時進行插話或給予相應的自然互動。",
+      "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T10:23:00+09:00",
+      "keywords": [
+        "LLM-jp-Moshi-v1.1",
+        "語音對話",
+        "全雙工"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 研究顯示，約半數 AI 研發工作已由 AI 代理主導，人類逐漸轉向指揮與監督",
       "summary": "Anthropic 最新發布的研究報告指出，目前約有一半的 AI 研發工作已經由 AI 代理（AI agents）主導完成。這顯示人類在 AI 開發中的角色正逐漸轉變為指揮與監督。此趨勢預示著軟體開發與 AI 演進速度將進一步加快。",
@@ -548,6 +578,21 @@
         "AgentCore",
         "Dogwood",
         "coding agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 因用戶詢問執行長妻子與 Jeffrey Epstein 的關係而將其封鎖",
+      "summary": "Anthropic 封鎖了一名詢問其執行長妻子與 Jeffrey Epstein 關聯的用戶。這起事件引發了外界對於 AI 企業審查機制與用戶互動權限的關注。",
+      "url": "https://twitter.com/VaibhavLab/status/2134883562709303615",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-22T21:31:13+00:00",
+      "keywords": [
+        "Anthropic",
+        "CEO",
+        "Jeffrey Epstein"
       ],
       "related": []
     },
@@ -11429,37 +11474,6 @@
         "medical issue"
       ],
       "related": []
-    },
-    {
-      "title": "Meta 將 AI 助理「Muse」的過去對話記錄運用於廣告投放",
-      "summary": "Meta 宣布將個人用 AI 代理「Muse」與用戶對話中了解到的興趣與購物傾向，應用於 Facebook 和 Instagram 廣告中。新用戶將預設啟用此功能，且分析範圍包含啟用資訊分享功能前的對話。此舉引發外界對隱私權的關注與討論。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218651",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T10:28:42+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI agent",
-        "廣告"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 暴露度高的職位青年就業減少，世代間出現溫差",
-      "summary": "南韓國會立法調查處發布報告指出，在 AI 暴露度高的職位中，青年層的就業機會出現減少，而中高齡層的雇用情況則有所不同。這顯示僅靠整體就業人數的增減，已難以即時掌握 AI 對勞動市場帶來的影響，需更細緻的監控機制。",
-      "url": "https://zdnet.co.kr/view/?no=20261219213608",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T10:27:37+09:00",
-      "keywords": [
-        "AI",
-        "고용",
-        "국회입법조사처"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11500,11 +11514,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hn": {
-      "count": 24,
+      "count": 25,
       "error": null
     },
     "hf_papers": {
@@ -11552,7 +11566,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
