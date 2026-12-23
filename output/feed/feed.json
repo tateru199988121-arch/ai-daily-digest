@@ -1,6 +1,37 @@
 {
-  "updated_at": "2026-12-23T22:31:34.593541+08:00",
+  "updated_at": "2026-12-23T23:01:20.662027+08:00",
   "entries": [
+    {
+      "title": "Ask HN：「AI 安全與護欄」最終會引領我們走向烏托邦還是反烏托邦？",
+      "summary": "討論未來 AI 模型若成為作業系統並伴隨嚴格的安全護欄，可能導致使用者失去選擇權與自主性。這對探討未來科技治理與使用者自由具有深遠意義。",
+      "url": "https://news.hada.io/topic?id=39566&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T23:36:28+09:00",
+      "keywords": [
+        "AI 안전",
+        "가드레일",
+        "운영체제"
+      ],
+      "related": []
+    },
+    {
+      "title": "分析微軟的 14 億筆建築物輪廓資料",
+      "summary": "透過 DuckDB 與 QGIS 分析微軟利用機器學習產出的 14 億筆全球建築物輪廓資料。此研究凸顯了全球建築物總數與現有開源地圖數據的巨大落差。",
+      "url": "https://news.hada.io/topic?id=39564&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T23:19:00+09:00",
+      "keywords": [
+        "Microsoft",
+        "DuckDB",
+        "QGIS",
+        "OpenStreetMap"
+      ],
+      "related": []
+    },
     {
       "title": "Friend 的 AI 墜飾現在每個月要價 999 美元",
       "summary": "新創公司 Friend 推出的 AI 陪伴墜飾將訂閱費用調高至每月 999 美元，創下 AI 穿戴裝置昂貴訂閱的新紀錄。這類利基市場的 AI 穿戴硬體及其服務價格通常不低。",
@@ -29,6 +60,51 @@
         "AI Coding Agent",
         "Docker",
         "CLI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show HN: Inferrax – 採用 Rust 與 Metal 4.1 的 LLM 引擎，可在 23 GiB 記憶體中運行 95B MoE 模型",
+      "summary": "開發者推出了基於 Rust 與 Metal 4.1 的大型語言模型引擎 Inferrax，能在 23 GiB 的資源下順暢運行 95B MoE 模型。這對於在特定硬體上提升大模型運行效率具有重要價值。",
+      "url": "https://github.com/erfanzar/inferrex",
+      "category": "開發工具",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-23T13:43:24+00:00",
+      "keywords": [
+        "Rust",
+        "Metal",
+        "LLM",
+        "MoE"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI探測器究竟是在區分誰寫的，還是何時寫的？",
+      "summary": "記者調查發現AI探測器Pangram會因文章內的時間年份或微小排版變動而產生極大誤判。這顯示現有AI檢測工具的準確度與運作機制仍有許多盲點與改善空間。",
+      "url": "https://news.hada.io/topic?id=39562&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T22:36:37+09:00",
+      "keywords": [
+        "AI 탐지기",
+        "Pangram",
+        "오탐"
+      ],
+      "related": []
+    },
+    {
+      "title": "巨大的人工智慧恐慌即將來臨",
+      "summary": "本文探討了即將到來的人工智慧恐慌現象。這項議題對於理解社會與技術的衝擊十分重要。",
+      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-23T13:24:42+00:00",
+      "keywords": [
+        "AI",
+        "产业趨势"
       ],
       "related": []
     },
@@ -13949,22 +14025,6 @@
         "code survival rate"
       ],
       "related": []
-    },
-    {
-      "title": "利用 AI 的一人新創研究 – 整理如何用 AI 獨自開發與營運產品的網路書籍",
-      "summary": "這是一本從開發者角度出發的網路書籍，記錄了作者如何利用 AI 程式碼代理人獨自開發與營運產品的實驗結果。書中內容會隨著模型與工具的更新而不定期修訂，專注於技術實踐而非一般創業流程。的重要性在於為個人開發者提供了實用的 AI 工作流程參考。",
-      "url": "https://news.hada.io/topic?id=39358&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-20T23:57:47+09:00",
-      "keywords": [
-        "AI",
-        "startup",
-        "coding agent",
-        "web book"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13997,7 +14057,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -14009,7 +14069,7 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 23,
       "error": null
     },
     "hf_papers": {
@@ -14057,7 +14117,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 35,
       "error": null
     },
     "inside_tw": {
