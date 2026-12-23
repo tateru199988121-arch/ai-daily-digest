@@ -1,6 +1,54 @@
 {
-  "updated_at": "2026-12-23T13:01:24.721344+08:00",
+  "updated_at": "2026-12-23T13:30:53.496107+08:00",
   "entries": [
+    {
+      "title": "Anthropic 公布完成未公開最先進 AI「模型 8」訓練，並試行 14 天利用限制以抑制 AI 自我改善",
+      "summary": "Anthropic 於 2026 年 12 月 21 日透露內部未公開的新一代 AI「模型 8」已完成訓練。同時，他們試行了一項新措施，在模型訓練完成後的 14 天內限制其用於提升次世代 AI 性能的研究，並已公布首次試驗結果。",
+      "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T14:30:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Model 8",
+        "AI安全",
+        "訓練"
+      ],
+      "related": []
+    },
+    {
+      "title": "LG Innotek 相機模組成功在太空中拍攝地球",
+      "summary": "LG Innotek 搭載於南韓「世界號」5 號發射載具超小型衛星「Ulysses」上的 500 萬畫素太空相機模組成功完成地球拍攝。這是該公司相機模組首次在太空環境中驗證其性能，象徵其太空應用技術取得實質進展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218793",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T14:21:00+09:00",
+      "keywords": [
+        "LG Innotek",
+        "相機模組",
+        "太空",
+        "衛星"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 預測自主改善型 AI 將於 2027 年夏季前問世，能由 AI 自行開發勝任白領工作的模型",
+      "summary": "根據金融時報報導，AI 企業 Anthropic 預測「遞歸自我改善（RSI）」技術最快可能在 2027 年夏季實現，屆時 AI 將能自行開發出足以勝任白領工作的更高性能模型。這項發展預示著 AI 研發速度與自動化水準將迎來重大突破。",
+      "url": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T14:14:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "RSI",
+        "AI model",
+        "自動化"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic更新用以證明特定AI模型輸出的「FlashProve」，提升架構隱蔽性與效率",
       "summary": "開發Claude的Anthropic更新了能證明輸出由特定AI模型產生的「FlashProve」機制。此次更新提升了該安全機制的效率與架構隱蔽性。",
@@ -29,6 +77,22 @@
         "OpenAI",
         "AI Agent",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "JetBrains 宣佈傳統 IDE 正在消失，發表次世代整合開發環境 Focus 與 IDE CLI",
+      "summary": "深耕 IDE 26 年的 JetBrains 宣佈全面重整產品策略，以迎合 AI 代理時代的到來。預計於 2027 年推出全新的「JetBrains Focus」，將所有程式語言、儲存庫與 AI 代理整合至單一介面中。這項轉變對於未來的軟體開發流程與工具使用習慣具有重要影響。",
+      "url": "https://news.hada.io/topic?id=39547&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T13:52:16+09:00",
+      "keywords": [
+        "JetBrains",
+        "IDE",
+        "AI agent",
+        "Focus"
       ],
       "related": []
     },
@@ -12513,37 +12577,6 @@
         "Gemini",
         "Carbon",
         "mnemonic"
-      ],
-      "related": []
-    },
-    {
-      "title": "歐美六大主流媒體評論版陷 AI 爭議，GPTZero 揭：12.5% 客座投書疑由 AI 執筆",
-      "summary": "GPTZero 的最新研究指出，歐美主流媒體的評論版面正面臨 AI 寫作滲透的爭議，其中高達 12.5% 的客座投書疑似由 AI 執筆。這引發了外界對媒體內容真實性與 AI 應用的道德討論，凸顯新聞審查面臨的新挑戰。",
-      "url": "https://technews.tw/2026/12/20/study-six-media-guest-articles-ai-traces/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T05:30:05+00:00",
-      "keywords": [
-        "GPTZero",
-        "AI 寫作",
-        "媒體",
-        "投書"
-      ],
-      "related": []
-    },
-    {
-      "title": "過去抓瑕疵的 AI，現在甚至能營運工廠…製造業迎來「自主營運」時代",
-      "summary": "製造現場的 AI 應用已從過去的檢測不良品與設備異常，擴展至工廠營運的全面管理。面對複雜的生產工藝與熟練人力短缺，企業正加速建構透過 AI 進行即時數據分析與決策的「自主營運工廠」。",
-      "url": "https://zdnet.co.kr/view/?no=20261218193721",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T14:20:01+09:00",
-      "keywords": [
-        "AI",
-        "제조업",
-        "자율운영공장"
       ],
       "related": []
     }
