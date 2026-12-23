@@ -1,6 +1,86 @@
 {
-  "updated_at": "2026-12-23T14:31:18.473560+08:00",
+  "updated_at": "2026-12-23T15:01:16.153571+08:00",
   "entries": [
+    {
+      "title": "推出可作為代理使用的本地 AI「Bionic」iPhone App 版本，支援遠端存取家中模型",
+      "summary": "允許在本地執行開源權重模型並作為代理應用的 Bionic 推出了 iOS App 版本。這讓使用者能夠在外出時，隨時存取家中運作中的 AI 模型。",
+      "url": "https://gigazine.net/news/20261223-bionic-lm-studio-iphone/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T15:53:00+09:00",
+      "keywords": [
+        "Bionic",
+        "iOS app",
+        "local AI",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "從單張圖片生成 3D 世界的 AI「Martel」登場，以立方體集合表現世界而非影片",
+      "summary": "AMD 旗下的 World Labs 發表了能夠透過單張圖片建構 3D 模型世界的「Martel」世界模型。這項技術為 3D 視覺與空間生成領域帶來了全新的表現形式。",
+      "url": "https://gigazine.net/news/20261223-martel/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T15:51:00+09:00",
+      "keywords": [
+        "Martel",
+        "World Labs",
+        "3D world model",
+        "AMD"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Code 之父指出正邁入「軟體奇異點」，AI 開發速度超越計畫速度",
+      "summary": "Anthropic 旗下 AI コーディング工具 Claude Code 的建立者指出，軟體開發速度正在超越規劃速度，正式邁入「軟體奇異點」。這項見解反映出 AI 正在根本性地改變軟體工程的發展節奏。",
+      "url": "https://gigazine.net/news/20261223-software-singularity/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T15:45:00+09:00",
+      "keywords": [
+        "Claude Code",
+        "Anthropic",
+        "software singularity",
+        "AI coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "從假設設定到論文草案... 科技部推出首座「科學 AI-Lab」",
+      "summary": "南韓科學技術情報통신部推出「科學 AI-Lab」，讓研究人員能透過 AI 代理協助完成從假設設定到論文草案寫作的研究支援環境。這項整合平台旨在善用國家級資料與算力，全面提升科研效率。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218807",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T15:42:54+09:00",
+      "keywords": [
+        "科學 AI-Lab",
+        "AI agent",
+        "研究支援",
+        "科學 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "漢江推動應用國產 AI 半導體與物理 AI 的人命救助體系",
+      "summary": "南韓科學技術情報통신부等單位在漢江舉辦物理 AI 應用服務示範會，正式實施結合 AI 音源感測與視訊來自動出動無人機的救援體系。這項實務應用展現了物理 AI 在公共安全領域的重要突破。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218808",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T15:42:02+09:00",
+      "keywords": [
+        "物理 AI",
+        "AI 半導體",
+        "人命救助",
+        "無人機"
+      ],
+      "related": []
+    },
     {
       "title": "一臺家電出貨前，得過哪些資安關卡？走進 Panasonic 臺灣實驗室",
       "summary": "本文介紹了臺灣松下電器研究員如何將日本總部的資安規範落地，轉化為研發人員可驗證、主管可決策的測試流程。這展示了智慧家電在出貨前必須通過的嚴格資安把關機制。",
@@ -1861,6 +1941,68 @@
         "Mira-Action",
         "Robotic World Models",
         "video diffusion models"
+      ],
+      "related": []
+    },
+    {
+      "title": "BeyondDRC：針對類比 IC 布局中的人類專家對 LLM 代理進行壓力測試",
+      "summary": "本研究探討以 LLM 生成的類比 IC 布局雖然能通過基本驗證，但在實際布局相依與可靠性效應下仍可能嚴重失效。這對於評估 AI 代理在硬體設計領域的極限與可靠性具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.35410",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "analog IC",
+        "agent",
+        "SPICE"
+      ],
+      "related": []
+    },
+    {
+      "title": "去中心化代理群體：代理如何進行溝通與協調？",
+      "summary": "代理群體透過平行探索與協同合作來擴展推論時期的計算能力，但目前對於群體何時能勝過單一代理以及其關鍵設計選擇尚不清楚。這項研究有助於未來建構更高效能的 AI 協同運作系統。",
+      "url": "https://huggingface.co/papers/2612.31265",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "agent",
+        "swarms",
+        "inference",
+        "collaboration"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nested-MoE：從單一預訓練 MoE 跨記憶體預算學習模型家族",
+      "summary": "傳統的 Mixture-of-experts 模型因為需要將所有路由專家保留在記憶體中，導致單一檢查點無法適應多樣化的記憶體預算。本研究提出新方法以避免訓練多個獨立檢查點的儲存成本與效能失真問題。",
+      "url": "https://huggingface.co/papers/2612.37744",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "MoE",
+        "pretrained",
+        "memory budget"
+      ],
+      "related": []
+    },
+    {
+      "title": "WorkX：注重隱私且具成本效益的 AI 助理",
+      "summary": "隨著桌面代理融入日常工作流程，雲端推論帶來的隱私與成本問題日益受到關注。本研究探討透過裝置端模型處理複雜的長期桌面任務，兼顧資料隱私與成本效益。",
+      "url": "https://huggingface.co/papers/2612.36899",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "desktop agent",
+        "privacy",
+        "on-device"
       ],
       "related": []
     },
@@ -12819,21 +12961,6 @@
         "L-函數"
       ],
       "related": []
-    },
-    {
-      "title": "AI 在百萬篇論文發現 500 篇數據造假，將亂數生成資料充當真實數據",
-      "summary": "專注於學術研究誠信的新創公司 Blacklight Science 利用 AI 技術掃描逾 100 萬篇論文，成功發現 500 篇數據造假的論文。這些論文將亂數生成的資料充當真實數據，凸顯 AI 在維護學術誠信上的重要應用。",
-      "url": "https://technews.tw/2026/12/20/blacklight-finds-500-papers-presenting-random-numbers-as-measured-data/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T07:00:50+00:00",
-      "keywords": [
-        "Blacklight Science",
-        "學術造假",
-        "AI 偵測"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12874,7 +13001,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 17,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -12882,7 +13009,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 22,
+      "count": 26,
       "error": null
     },
     "nvidia_dev": {
@@ -12926,7 +13053,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 36,
+      "count": 33,
       "error": null
     },
     "inside_tw": {
