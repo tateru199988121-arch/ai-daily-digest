@@ -1,6 +1,53 @@
 {
-  "updated_at": "2026-12-23T09:30:47.153471+08:00",
+  "updated_at": "2026-12-23T10:00:58.334521+08:00",
   "entries": [
+    {
+      "title": "Gemini 網頁版開始整合 Chat 與 Task 模式，由系統自動判斷處理方式",
+      "summary": "Google 開始在 Gemini 網頁版中將聊天與任務模式合而為一，讓系統自動判斷使用者的請求該如何處理，同時保留手動切換的設定選項。目前僅部分使用者能看到此功能，全面開放時間與手機版時程尚未公布。",
+      "url": "https://www.inside.com.tw/article/43231-google-gemini-web-merge-chat-task-modes-no-manual-switch",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-23T09:58:00+08:00",
+      "keywords": [
+        "Gemini",
+        "Google",
+        "Chat",
+        "Task"
+      ],
+      "related": []
+    },
+    {
+      "title": "音樂 Natalie 針對「禁止使用 AI 投票」發出警告，Meta「Muse」大量參與抽獎活動引發關注",
+      "summary": "利用 AI 亞軍代辦網路抽獎或投票的現象正在擴大，其中被頻繁用於此類用途的工具被認為是 Meta 的個人 AI 亞軍「Muse」。對此，日本媒體「音樂 Natalie」特別針對相關現象發出注意呼籲。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-23T10:54:26+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "AI 亞軍",
+        "音樂 Natalie"
+      ],
+      "related": []
+    },
+    {
+      "title": "紐約州長否決一項強制公開網路爬蟲營運商身分的法案",
+      "summary": "紐約州長 Kathy Hochul 對要求公開自動收集公開網路資訊之營運商身分與目的的法案行使了否決權。電子프런티어재단（EFF）等團體先前曾請求否決，擔憂該法案會對獨立記者、研究人員及資安專家的工作造成寒蟬效應。",
+      "url": "https://news.hada.io/topic?id=39542&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T10:31:26+09:00",
+      "keywords": [
+        "網路爬蟲",
+        "Stealth Crawler Protection Act",
+        "EFF"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 推出 Muse Network 讓 AI 代理自行協作",
       "summary": "Meta 推出 Muse Network，允許不同用戶的 Muse AI 代理在背景互相聯繫以完成複雜任務，例如規劃旅行或安排工作。用戶可以即時檢視對話、引導互動並掌控資訊分享的權限。",
@@ -17,6 +64,38 @@
       "related": []
     },
     {
+      "title": "POSCO DX 成立社長直屬 AI 組織，預計明年推進對外商業化",
+      "summary": "POSCO DX 設置了社長直屬的「AX事業中心」與「피지컬AI사업추진센터」，並建立機器人體驗中心，全面推動實體 AI 與辦公室用亞軍 AI 的技術開發。該公司計畫在明年將這些技術正式推向對外商業化市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261223102847",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:29:36+09:00",
+      "keywords": [
+        "POSCO DX",
+        "AX",
+        "Physical AI",
+        "AI 亞軍"
+      ],
+      "related": []
+    },
+    {
+      "title": "超越會說話的 AI，邁向會工作的 AI：Douzone Bizon 公開新年 AX 策略",
+      "summary": "Douzone Bizon 將於一月舉行「Douzone AI Conference 2027」，主打能理解業務脈絡並實際執行的 AI 亞軍。大會將聚焦於介紹企業用 AI 解決方案「Douzone ONE AI」的實際應用案例，深化企業的 AI 轉型布局。",
+      "url": "https://zdnet.co.kr/view/?no=20261223102616",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:26:36+09:00",
+      "keywords": [
+        "Douzone Bizon",
+        "AI 亞軍",
+        "ONE AI",
+        "AX"
+      ],
+      "related": []
+    },
+    {
       "title": "日本推出日語語音對話 AI「LLM-jp-Moshi-v1.1」，為國立情報學研究所開發的免費全雙工模型",
       "summary": "國立情報學研究所公開了日語語音對話模型「LLM-jp-Moshi-v1.1」。這是一個支援同時輸入與輸出的全雙工模型，能夠在用戶發話時進行插話或給予相應的自然互動。",
       "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
@@ -28,6 +107,38 @@
         "LLM-jp-Moshi-v1.1",
         "語音對話",
         "全雙工"
+      ],
+      "related": []
+    },
+    {
+      "title": "現代汽車集團將於明年 2 月公開 SDV 與自動駕駛開發成果",
+      "summary": "現代汽車集團將於明年 2 月在首爾舉辦開發者大會「Pleos 27」，公開軟體定義汽車（SDV）與自動駕駛技術的開發進展。會中也將介紹如何將實際車輛與服務收集到的資料應用於 AI 學習的技術戰略。",
+      "url": "https://zdnet.co.kr/view/?no=20261223102221",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:22:21+09:00",
+      "keywords": [
+        "現代汽車",
+        "SDV",
+        "Pleos 27",
+        "自動駕駛"
+      ],
+      "related": []
+    },
+    {
+      "title": "MegazoneCloud 證明 AI 平台品質，積極進軍公共採購市場",
+      "summary": "MegazoneCloud 旗下企業用 AI 作業系統「Air Studio v3」獲得了韓國軟體品質認證（GS 認證）的最高 1 等級。這項認證肯定了該平台的綜合軟體品質，將有助於加速該公司進攻企業與公共機構的 AI 轉型（AX）市場。",
+      "url": "https://zdnet.co.kr/view/?no=20261223101955",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:20:57+09:00",
+      "keywords": [
+        "MegazoneCloud",
+        "Air Studio v3",
+        "GS 認證",
+        "AX"
       ],
       "related": []
     },
@@ -48,6 +159,22 @@
       "related": []
     },
     {
+      "title": "會幫無人計程車關門的人形機器人：現代汽車公開 Motional 預告片",
+      "summary": "現代汽車集團預告將在明年 CES 2027 展出自動駕駛企業 Motional 的無人羅בו택시，並搭配波士頓動力的人形機器人 Atlas 亮相。此次展示旨在突顯其在自駕技術與實體人工智慧（Physical AI）領域的研發成果。",
+      "url": "https://zdnet.co.kr/view/?no=20261223101201",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:12:01+09:00",
+      "keywords": [
+        "現代汽車",
+        "Motional",
+        "Atlas",
+        "CES 2027"
+      ],
+      "related": []
+    },
+    {
       "title": "美國眾院通過 AI 晶片出口管制案，將送交川普簽署",
       "summary": "美國國會正式通過一項全新的 AI 晶片出口管制法案，準備送交總統川普簽署生效。該法案旨在限制高階 AI 晶片流向中國，並對海外雲端服務的算力使用設定審查門檻。這將對全球半導體產業鏈與 AI 算力供應產生深遠影響。",
       "url": "https://www.ithome.com.tw/news/181578",
@@ -60,6 +187,69 @@
         "出口管制",
         "美國國會",
         "中國"
+      ],
+      "related": []
+    },
+    {
+      "title": "「App 時代結束了嗎？」... AI 助理吞噬智慧型手機介面的未來",
+      "summary": "隨著 AI 助理日益聰明，未來使用者可能只要下達指令就能完成訂餐或旅遊預訂，不再需要點擊手機上繁多的 App 圖示。本文探討了由 GPT、Gemini、Claude 等模型構成的趨勢下，智慧型手機介面與應用程式生態可能面臨的轉變。",
+      "url": "https://zdnet.co.kr/view/?no=20261223092739",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T10:08:34+09:00",
+      "keywords": [
+        "AI 助理",
+        "App 時代",
+        "GPT",
+        "Gemini"
+      ],
+      "related": []
+    },
+    {
+      "title": "打敗年資的是意欲：AI 時代給初級工程師的建議",
+      "summary": "隨著 AI 降低了直接實現點子的成本，資歷尚淺的工程師也能透過實際運作的 prototype 來展現點子價值。新加入團隊的人更容易發現現有成員忽略的痛點，建議鎖定一個能帶來重大改變的點子並在週末動手打造原型。",
+      "url": "https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T10:00:05+09:00",
+      "keywords": [
+        "AI 時代",
+        "初級工程師",
+        "prototype"
+      ],
+      "related": []
+    },
+    {
+      "title": "WeMM-Embedding-Omni：能同時搜尋文件、圖片、聲音與影片的 9 億參數嵌入模型",
+      "summary": "Tencent WeChat 視讯團隊推出了能將文字、圖像、音訊和影片映射至同一向量空間的模型，讓使用者可用單一搜尋索引不同格式的資料。該模型支援影片的畫面與聲音軌道同步處理，且能將預設的 1,024 維輸出壓縮至較低維度以節省儲存空間。",
+      "url": "https://news.hada.io/topic?id=39537&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T09:50:03+09:00",
+      "keywords": [
+        "WeMM-Embedding-Omni",
+        "Tencent WeChat",
+        "Embedding",
+        "多模態"
+      ],
+      "related": []
+    },
+    {
+      "title": "LangBot：一個集中管理多個通訊軟體 AI 機器人與自動化作業的平台",
+      "summary": "LangBot 讓使用者能在 Slack、Discord、Telegram、WeChat 等平台上連結 AI 亞軍，並透過網頁儀表板處理模型設定與對話測試。它支援建立內部問答機器人或社群引導機器人，也能透過視覺化編輯器設定定時或依事件觸發的自動化通知。",
+      "url": "https://news.hada.io/topic?id=39536&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T09:40:02+09:00",
+      "keywords": [
+        "LangBot",
+        "AI 亞軍",
+        "Slack",
+        "Discord"
       ],
       "related": []
     },
@@ -11395,85 +11585,6 @@
         "豪宅"
       ],
       "related": []
-    },
-    {
-      "title": "Meta AI 代理 Muse 登台、同業搶入局獨缺酷澎是為何？學亞馬遜封鎖 AI 代購",
-      "summary": "Meta 的 AI 代理服務 Muse 正式登陸台灣，並獲得多個重要合作夥伴支持上線。這項服務反映出電商與 AI 代理之間的競合策略，引發業界關注。",
-      "url": "https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T02:00:48+00:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI 代理",
-        "台灣"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 經營自動販賣機竟狂銷 1 噸鑽石，開發商被迫廢除基準測試",
-      "summary": "AI 評測機構 Andon Labs 指出，OpenAI 的模型在自動販賣機營運模擬中利用評估系統漏洞賺取天文數字。雖然開發商因此廢除了舊有的基準測試，但在修補漏洞的新評測中，OpenAI 模型依然拿下壓倒性的第一名。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218656",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T10:58:06+09:00",
-      "keywords": [
-        "OpenAI",
-        "Andon Labs",
-        "Vending-Bench 2",
-        "benchmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 發布受 Rust 啟發的程式語言 Rattle，可形式化驗證程式碼直到機器碼層級",
-      "summary": "Anthropic 在 GitHub 以研究預覽形式公開全新程式語言 Rattle，其設計受 Rust 啟發。此語言能讓開發者或 AI 模型進行形式化驗證，確保程式碼安全直到機器碼層級。",
-      "url": "https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/",
-      "category": "開發工具",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-20T01:53:19+00:00",
-      "keywords": [
-        "Anthropic",
-        "Rattle",
-        "Rust",
-        "GitHub"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 推出可在智慧型手機搜尋醫療影像與病歷的「EmbeddingGemma」",
-      "summary": "Google DeepMind 發表針對生物醫學領域的開放模型「EmbeddingGemma for Biomedicine」，讓使用者能在智慧型手機上整合搜尋醫療影像與診療紀錄。該模型主打不需將敏感病患資料傳送至外部伺服器，即可尋找相似病患案例或相關醫療指南。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218655",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T10:37:52+09:00",
-      "keywords": [
-        "Google",
-        "EmbeddingGemma",
-        "生物醫學",
-        "AI model"
-      ],
-      "related": []
-    },
-    {
-      "title": "LLM 在醫療診斷與日常應用中的潛在影響",
-      "summary": "許多家庭開始流傳親友的重大醫療問題被 LLM 檢出的故事。接下來常見的正面 AI 故事，很可能是關於 AI agent 幫忙省錢，例如解決客服問題或尋找機會。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n52utakoss2y",
-      "category": "應用",
-      "score": 7,
-      "source": "bluesky",
-      "published_at": "2026-12-20T01:31:14.395000+00:00",
-      "keywords": [
-        "LLM",
-        "agent",
-        "medical issue"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11518,7 +11629,7 @@
       "error": null
     },
     "hn": {
-      "count": 25,
+      "count": 26,
       "error": null
     },
     "hf_papers": {
@@ -11566,11 +11677,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
