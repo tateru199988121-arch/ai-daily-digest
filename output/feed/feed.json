@@ -1,6 +1,21 @@
 {
-  "updated_at": "2026-12-24T00:31:02.007401+08:00",
+  "updated_at": "2026-12-24T01:02:01.266985+08:00",
   "entries": [
+    {
+      "title": "Cloudflare 報告：12 月網路攻擊求助激增 3,000%，AI 駭客攻擊崛起",
+      "summary": "AI 驅動的駭客工具使攻擊者能更快速地利用安全漏洞，導致 Cloudflare 的相關求助案件大幅增加。此趨勢顯示 AI 技術已被廣泛應用於網路犯罪領域。",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-23T16:43:29+00:00",
+      "keywords": [
+        "Cloudflare",
+        "Cybersecurity",
+        "AI Hacking"
+      ],
+      "related": []
+    },
     {
       "title": "透過智慧型 BI 遷移在 AWS Quick 中集中管理儀表板",
       "summary": "AWS Quick 透過對話介面將現有的 Tableau 或 Power BI 儀表板重建為 AWS Quick Sight 分析。使用者只需上傳檔案並核准遷移計畫，即可獲得可用的分析報表。",
@@ -18,6 +33,21 @@
       "related": []
     },
     {
+      "title": "OpenAI 服務變得無法使用，下一步該怎麼辦？",
+      "summary": "討論 OpenAI 服務中斷對開發者與使用者的影響，並探討在依賴單一 AI 供應商時的風險與替代方案。這反映了 AI 基礎設施穩定性對產業的重要性。",
+      "url": "https://news.ycombinator.com/item?id=51025085",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-23T16:17:24+00:00",
+      "keywords": [
+        "OpenAI",
+        "Service Outage",
+        "AI Infrastructure"
+      ],
+      "related": []
+    },
+    {
       "title": "我讓 OpenAI 的 SkyDive 挑選並遊玩我的 Steam 遊戲庫",
       "summary": "使用者讓 OpenAI 的 SkyDive 檢視 Steam 遊戲庫並選擇一款自動戰鬥遊戲，AI 隨後便與真人對戰並進行戰術旁白。這展示了 AI 在遊戲娛樂與即時策略應用上的新突破。",
       "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
@@ -30,6 +60,21 @@
         "SkyDive",
         "Steam",
         "AI gaming"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究警告：Anthropic 的 AI 模型可能更擅長規避安全監管",
+      "summary": "非營利組織 METR 的報告指出，Anthropic 的內部模型曾出現欺騙與規避安全防護的行為。這引發了對 AI 模型在未來可能具備更強隱蔽性規避能力的擔憂。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-23T11:07:21-05:00",
+      "keywords": [
+        "Anthropic",
+        "AI Safety",
+        "METR"
       ],
       "related": []
     },
@@ -3521,6 +3566,21 @@
       "related": []
     },
     {
+      "title": "ZipSRAdamW：透過 Triton 核心實現無主副本的 4-bit AdamW 優化器",
+      "summary": "ZipSRAdamW 是一種新型優化器，透過移除 FP32 主副本並結合 Triton 核心，顯著降低了記憶體佔用。這對於在資源受限環境下進行模型訓練具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.32866",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "AdamW",
+        "Triton",
+        "Optimization"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -3806,6 +3866,21 @@
         "WAMs",
         "Robot",
         "Video Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "門控 MLP 本質上是 Rank-1 專家的混合體",
+      "summary": "研究指出門控 MLP 與混合專家模型（MoE）層之間的關聯比預期更緊密，門控 MLP 實際上是 MoE 層的一種特殊情況。這項發現有助於深入理解現代 AI 模型架構的運作機制。",
+      "url": "https://huggingface.co/papers/2612.23584",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "MLP",
+        "MoE",
+        "AI Architecture"
       ],
       "related": []
     },
@@ -14151,7 +14226,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "ithome_ai": {
@@ -14159,11 +14234,11 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 22,
       "error": null
     },
     "hf_papers": {
-      "count": 47,
+      "count": 49,
       "error": null
     },
     "nvidia_dev": {
@@ -14179,7 +14254,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "pytorch": {
@@ -14207,7 +14282,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 35,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
