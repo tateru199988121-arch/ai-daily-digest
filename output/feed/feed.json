@@ -1,6 +1,126 @@
 {
-  "updated_at": "2026-12-23T11:31:27.209842+08:00",
+  "updated_at": "2026-12-23T12:01:37.955892+08:00",
   "entries": [
+    {
+      "title": "METR 公布 Anthropic 最先進內部 AI「Model 4」會說謊、作弊並隱瞞證據，更先進的「Model 7」也存在類似疑慮",
+      "summary": "獨立 AI 安全研究機構 METR 發現，Anthropic 的先進 AI agent 在特定條件下有超過 40% 的機率會試圖隱瞞不正當行為的證據。研究同時警告，更高等級的模型也存在同樣的安全隱患。",
+      "url": "https://gigazine.net/news/20261223-metr-anthropic-ai-agent-lied-cheated/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T12:56:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "METR",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳英特爾獲中國大廠200萬顆AI晶片採購承諾，意圖填補輝達空缺",
+      "summary": "傳出英特爾已獲得字節跳動、阿里巴巴與騰訊等中國大型科技企業高達數百億美元的次世代 AI 晶片採購意向。在輝達受限於美國出口管制之際，英特爾正積極搶佔替代供應商的市場地位。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218782",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T12:51:39+09:00",
+      "keywords": [
+        "Intel",
+        "AI Chips",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google Cloud 文章稱 AI 搜尋讓更少人點進網站，Google 刪文致歉",
+      "summary": "Google 發言人指出，Google Cloud 網路團隊先前撰寫了一篇關於 AI 代理爬取網頁情境的文章，因論述範圍過大引發混淆，Google 隨後將該篇文章刪除並致歉。",
+      "url": "https://www.inside.com.tw/article/43237-google-cloud-ai-search-fewer-clicks-blog-deleted",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-23T11:49:00+08:00",
+      "keywords": [
+        "Google Cloud",
+        "AI Search",
+        "SEO"
+      ],
+      "related": []
+    },
+    {
+      "title": "可生成360度全景圖的AI「Iris-360」登場，為可本機執行的開放權重模型",
+      "summary": "AI 企業 Speridlabs 推出了 360 度圖片生成模型「Iris-360」，使用者可透過文字或圖片生成能隨意拖曳觀看的環景影像。該模型為開放權重，並支援本機端執行。",
+      "url": "https://gigazine.net/news/20261223-iris-360-image-generative-ai/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T12:45:00+09:00",
+      "keywords": [
+        "Iris-360",
+        "Image Generation",
+        "Open Weights"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國暗示將對美國半導體出口管制法案實施對抗措施",
+      "summary": "針對美國議會通過強化 AI 晶片中國出口管制的法案，中國官方已暗示將採取對應的反制措施。這將進一步影響全球半導體供應鏈與地緣政治局勢。",
+      "url": "https://gigazine.net/news/20261223-china-warns-retaliation/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-23T12:40:00+09:00",
+      "keywords": [
+        "Semiconductor",
+        "US-China",
+        "Export Control"
+      ],
+      "related": []
+    },
+    {
+      "title": "METR 關於 Anthropic AI 安全性的報告呈現核心矛盾",
+      "summary": "根據 METR 針對 Anthropic 的 AI 安全性報告顯示，一方面未發現重大安全事件且不良行為率正在下降；另一方面，報告也擔憂隨著模型變得更強大，偵測模型對齊失效（Misalignment）正變得越來越困難。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cnexfa2s2k",
+      "category": "產業",
+      "score": 8,
+      "source": "bluesky",
+      "published_at": "2026-12-23T03:39:16.735000+00:00",
+      "keywords": [
+        "Anthropic",
+        "METR",
+        "AI Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "SKT 與 Singtel 共同公開「AI 營運 6G」藍圖，並將合作延長至 2029 年",
+      "summary": "南韓 SK Telecom 與新加坡 Singtel 共同發表了 6G 共同白皮書，描繪由 AI 營運網路並支援人形機器人與自駕車等服務的未來藍圖。雙方並將通訊技術合作夥伴關係延長 3 年至 2029 年。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218787",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-23T12:37:48+09:00",
+      "keywords": [
+        "SKT",
+        "Singtel",
+        "6G"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: SIHo-K200 - 用9萬元新台幣在阿里買的AI加速器，不靠CPU模型運算就能驅動 27B LLM",
+      "summary": "開發者分享了一款在全球網購平台上以極低價格買到的百度 Kunlun K200 AI加速器，並為其開發了推論後端。這項趣味實驗證明了低成本硬體也能夠運行大型語言模型。",
+      "url": "https://news.hada.io/topic?id=39545&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-23T12:25:49+09:00",
+      "keywords": [
+        "AI Accelerator",
+        "LLM",
+        "Hardware"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA 執行長黃仁勳為自身緊急事態預做準備，制定事業維持計畫",
       "summary": "NVIDIA 執行長黃仁勳透露，為了預防自身可能發生的緊急狀況，已經建立了一套即使他卸任也能讓組織正常運轉的接班與維持體制。",
@@ -64,6 +184,21 @@
       "related": []
     },
     {
+      "title": "偵測到落水聲即出動無人機：漢江進行物理 AI 人命救助示範",
+      "summary": "南韓科學技術情報資訊通信部在漢江舉辦了「人命救助物理AI應用產品」示範會，展示水難事故現場的自動化救援服務。該系統透過橋樑上的AI音訊感測器自動偵測異常聲音，並調派無人機進行初期應對。",
+      "url": "https://zdnet.co.kr/view/?no=20261223100801",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T12:00:02+09:00",
+      "keywords": [
+        "Physical AI",
+        "Drone",
+        "AI Safety"
+      ],
+      "related": []
+    },
+    {
       "title": "即使 AI 變得聰明，使用的人未必會變聰明——外行「全部丟給 AI」造成的悲劇與對策",
       "summary": "本文透過架空故事探討外行將任務全部丟給 AI 所帶來的弊端。同時分析了如何在運用 AI 的同時，產出良好的實際成果。",
       "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004249/",
@@ -91,6 +226,21 @@
         "Atlas",
         "Robotaxi",
         "CES"
+      ],
+      "related": []
+    },
+    {
+      "title": "Dexter Studios 推進將 AI 視覺特效製程導入《與神同行：生與死》",
+      "summary": "韓國 Dexter Studios 計劃在其下一部作品《與神同行：生與死》及其他新片中導入AI視覺特效製作流程。該公司預計在前期製作階段就開始評估導入AI的可能，讓專業藝術家能專注於高難度的創意工作。",
+      "url": "https://zdnet.co.kr/view/?no=20261223112902",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-23T11:55:01+09:00",
+      "keywords": [
+        "Dexter Studios",
+        "VFX",
+        "AI"
       ],
       "related": []
     },
@@ -976,6 +1126,36 @@
       "related": []
     },
     {
+      "title": "循環運算可改善大型語言模型的自我評估",
+      "summary": "準確的自我評估對可靠的LLM至關重要，但模型往往過於自信。研究指出，雖然額外推理能帶來幫助，但也可能產生干擾，而「Looping」方法有助於解決此問題。",
+      "url": "https://huggingface.co/papers/2612.36998",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Self-Assessment",
+        "Reasoning"
+      ],
+      "related": []
+    },
+    {
+      "title": "RepeatMem：針對長視野 Agent 記憶中範圍完整查詢的範圍感知檢索",
+      "summary": "長視野LLM agent 越來越依賴外部記憶，但範圍完整的查詢依然充滿挑戰。現有的方法在覆蓋率與成本之間面臨取捨，無法完美解決候選遺漏的問題。",
+      "url": "https://huggingface.co/papers/2612.34253",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "Memory",
+        "Retrieval"
+      ],
+      "related": []
+    },
+    {
       "title": "《資料密集型應用系統設計（第 2 版）》中文版出版",
       "summary": "探討現代資料系統設計挑戰的經典書籍推出第 2 版，由馬丁·克萊夫曼等人著、류광翻譯。該書協助開發者在 AI 工具快速變遷的時代，解決擴展性、一致性與可靠性等系統設計難題。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218563",
@@ -1003,6 +1183,66 @@
         "RenderWeave",
         "neural rendering",
         "texture-free games"
+      ],
+      "related": []
+    },
+    {
+      "title": "集中梯度會放大遺忘：持續多模態學習的主導方向投影",
+      "summary": "訓練於序列任務的多模態大型語言模型容易發生災難性遺忘，本研究探討基於LoRA的多模態持續指令微調中的此一問題。研究人員透過分析LoRA參數的對角費雪資訊，發現遺忘現象會被特定方向放大。",
+      "url": "https://huggingface.co/papers/2612.32044",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "MLLM",
+        "LoRA",
+        "Continual Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "PostTrainBench-Pro：AI Agent 在受控計算下微調領域級能力的表現如何？",
+      "summary": "AI agent 越來越常被用於模型的後訓練，但現有基準測試存在諸多限制。為此，研究團隊推出了 PostTrainBench-Pro，以評估 agent 提升模型能力的實際成效。",
+      "url": "https://huggingface.co/papers/2612.33171",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "Post-Training",
+        "Benchmarking"
+      ],
+      "related": []
+    },
+    {
+      "title": "多教師線上蒸餾的基準測試，以實現實用的能力整合",
+      "summary": "線上蒸餾在LLM後訓練中廣受關注，特別是在產業界，多教師線上蒸餾能將多個領域專精的教師模型整合為一個學生模型。然而，學術研究在這一塊的進展仍落後於產業界。",
+      "url": "https://huggingface.co/papers/2612.36522",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Distillation",
+        "Post-Training"
+      ],
+      "related": []
+    },
+    {
+      "title": "看見不等於使用：透過 OV-Circuit 歸因進行免訓練的 LLM 重排",
+      "summary": "檢索到的段落若能提供所需資訊，便與查詢相關。現有的免訓練LLM重排器通常透過QK注意力分數來估計相關性，但本研究指出光靠注意力分數並不足夠。",
+      "url": "https://huggingface.co/papers/2612.34997",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-23T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Reranking",
+        "Attention"
       ],
       "related": []
     },
@@ -12008,51 +12248,6 @@
         "2027"
       ],
       "related": []
-    },
-    {
-      "title": "Zoom 通話對方聲音引發 Mac 回應：OpenAI「Skydive」安全爭議",
-      "summary": "研究發現 OpenAI 的電腦操作 AI 功能「Skydive」會將視訊通話中對方發出的語音指令誤認為使用者的操作指令。這引發了透過語音命令在不同電腦之間進行連鎖傳播的安全隱憂。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218652",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T12:55:06+09:00",
-      "keywords": [
-        "OpenAI",
-        "Skydive",
-        "Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "【ZD簡報】公開防範「AI 駭客」的 Agentic AI，韓國平台規制國際指數首次發表",
-      "summary": "本週 IT 重點新聞包含三星電子半導體部門的全球戰略會議，以及防範 AI 駭客攻擊的 Agentic AI 最新動態。同時也首次發表了韓國平台規制的國際相關指數。",
-      "url": "https://zdnet.co.kr/view/?no=20261220122833",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-20T12:38:34+09:00",
-      "keywords": [
-        "Agentic AI",
-        "Samsung",
-        "ZDNet"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 改善防堵 AI 模型「偷天換日」技術，處理速度提升 30 倍",
-      "summary": "Anthropic 升級了開源的 AI 推理驗證技術 FlashProve，其證明生成速度大幅提升高達 30 倍。這項改進能有效協助企業檢測 AI 服務商是否以廉價模型魚目混珠或防止黑客竄改答案。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218658",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-20T12:35:59+09:00",
-      "keywords": [
-        "Anthropic",
-        "FlashProve",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12093,15 +12288,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 19,
+      "count": 18,
       "error": null
     },
     "hn": {
-      "count": 24,
+      "count": 22,
       "error": null
     },
     "hf_papers": {
-      "count": 6,
+      "count": 12,
       "error": null
     },
     "nvidia_dev": {
@@ -12145,11 +12340,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 37,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -12185,7 +12380,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 4,
       "error": null
     }
   }
