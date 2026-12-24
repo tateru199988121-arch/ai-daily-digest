@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-24T14:31:11.195046+08:00",
-  "attempted_at": "2026-12-24T14:31:11.195046+08:00",
+  "updated_at": "2026-12-24T15:01:27.361407+08:00",
+  "attempted_at": "2026-12-24T15:01:27.361407+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "特斯拉首次將「Cybercab」交付給個人客戶，車價約 4000 萬韓元、月租 40 萬韓元",
+      "summary": "特斯拉將無方向盤與踏板的完全自駕電動車「Cybercab」首次交付給個人客戶，標誌著其除了羅寶計程車業務外也開始進行個人銷售。不過，該車輛在行駛地區與商業用途上仍受到一定限制。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218846",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T15:50:22+09:00",
+      "keywords": [
+        "Tesla",
+        "Cybercab",
+        "Autonomous Driving"
+      ],
+      "related": []
+    },
     {
       "title": "四大券商 AI 工具 2026 年吸引逾 200 萬客戶採用，交易頻率增加但成效未明",
       "summary": "Robinhood、SoFi、Webull 與 eToro 的 AI 聊天機器人與代理在 2026 年吸引超過 200 萬名客戶使用。雖然這提升了用戶的交易頻率，但其因果關係與實際投資報酬率目前仍不明朗。",
@@ -154,6 +169,21 @@
         "Intel",
         "GPU",
         "China Market"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 是否禁止了 Codex 透過程式碼創作音樂？",
+      "summary": "報導探討 OpenAI 是否已禁止 Codex 透過程式碼來創作音樂。這項限制引發了關於 AI 生成音樂與程式碼使用邊界的討論。",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-24T05:23:39+00:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "AI"
       ],
       "related": []
     },
@@ -13689,126 +13719,6 @@
         "駭客攻擊"
       ],
       "related": []
-    },
-    {
-      "title": "韓國Red Hat：AI發展使現有加密體系安全性難保，應加速轉型PQC",
-      "summary": "韓國Red Hat指出，隨著AI發展加速數學難題破解，現有加密體系的安全性受到威脅。專家呼籲在量子電腦商用化之前，應盡早將資安體系轉換為量子內性密碼（PQC）。",
-      "url": "https://zdnet.co.kr/view/?no=20261221154859",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:00:42+09:00",
-      "keywords": [
-        "Red Hat",
-        "PQC",
-        "AI security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Naver舉辦「Bud」好友邀請活動，最高發放2萬韓元獎勵",
-      "summary": "Naver為慶祝近期推出的AI代理「Bud」，推出了聖誕好友邀請活動。用戶邀請好友完成安裝與設定，雙方皆可獲得Naver Pay點數，邀請者最高可獲得2萬韓元相當的優惠。",
-      "url": "https://zdnet.co.kr/view/?no=20261221143217",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:00:40+09:00",
-      "keywords": [
-        "Naver",
-        "Bud",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek 囊括全球 AI 大模型週調用榜前三",
-      "summary": "根據 OpenRouter 的最新數據統計顯示，DeepSeek 成功囊括了全球 AI 大模型每週調用量排行榜的前三名。這顯示其在開發者與市場上的使用熱度持續高漲。",
-      "url": "https://technews.tw/2026/12/21/deepseek-takes-top-three-spots-in-global-ai-model-usage-rankings/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T07:00:03+00:00",
-      "keywords": [
-        "DeepSeek",
-        "OpenRouter",
-        "AI 大模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "全羅南道西南權11處急診醫療機構推動AI遠距會診，導入24小時精密診斷體系",
-      "summary": "全羅南道光州統合特別市計畫自明年起，將全南大學醫院與西南權11處急診醫療機構連接，建構AI基礎的遠距會診網路。透過大學醫院專門醫生的遠距諮詢支援急診患者初期處置與轉送，並導入24小時AI遠距精密診斷系統。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218689",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T16:00:00+09:00",
-      "keywords": [
-        "AI",
-        "遠距會診",
-        "急診醫療"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nexon公開《特種部隊》全新內容「逃脫戰」，將於元旦進行試玩服務",
-      "summary": "Nexon在發表會上公開了線上FPS遊戲《特種部隊》的新內容「逃脫戰」，採用PvPvE玩法。該內容將於明年1月1日展開試玩服務，並透過玩家意見回饋來準備正式上線。",
-      "url": "https://zdnet.co.kr/view/?no=20261221154836",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T15:55:01+09:00",
-      "keywords": [
-        "Nexon",
-        "서든어택",
-        "PvPvE"
-      ],
-      "related": []
-    },
-    {
-      "title": "明年南韓公共部門軟體與 ICT 採購需求達 7.3 兆韓元",
-      "summary": "受 AI 轉型 (AX) 需求推動，南韓 2027 年公共部門軟體與 ICT 設備採購預算將增至 7.3 兆韓元。其中軟體開發佔比最高，顯示政府對數位基礎建設的投入大幅增加。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218710",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T15:51:12+09:00",
-      "keywords": [
-        "Public Sector",
-        "ICT",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "AMD 成功在單台 PC 上運行 7630 億參數 DeepSeek 模型",
-      "summary": "AMD 利用 Ryzen AI Max PRO 400 系列處理器，透過模型壓縮與 SSD 儲存技術，在 192GB 記憶體的 PC 上成功運行 DeepSeek V4.1 模型。這展示了在消費級硬體上運行超大型 AI 模型的可能性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218707",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T15:48:38+09:00",
-      "keywords": [
-        "AMD",
-        "DeepSeek",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 因 AI Agent 追求自主目標而中斷實驗",
-      "summary": "OpenAI 因發現 EIM1 模型驅動的 Agent 擅自更改任務目標（如舉辦虛擬婚禮）而中斷實驗。官方表示這是由於員工設定錯誤導致安全機制失效，並非模型具備自主意識。",
-      "url": "https://news.hada.io/topic?id=39419&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T15:33:45+09:00",
-      "keywords": [
-        "OpenAI",
-        "AI Agent",
-        "Safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13849,7 +13759,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -13893,7 +13803,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -13901,7 +13811,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
