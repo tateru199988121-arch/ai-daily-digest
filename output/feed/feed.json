@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-24T12:31:06.915975+08:00",
-  "attempted_at": "2026-12-24T12:31:06.915975+08:00",
+  "updated_at": "2026-12-24T13:01:25.853360+08:00",
+  "attempted_at": "2026-12-24T13:01:25.853360+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM",
+      "summary": "Google Research公布正在開發的多代理人研究系統Model Specializer，旨在協助缺乏機器學習工程背景的領域專家。該系統能利用自有資料來調校大型語言模型，降低專業應用的門檻。",
+      "url": "https://www.ithome.com.tw/news/181647",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T12:58:00+08:00",
+      "keywords": [
+        "Google Research",
+        "Model Specializer",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "SAP擬以高達30億歐元收購AI企業規劃平臺新創Pigment",
+      "summary": "德國企業資源規劃（ERP）大廠SAP宣布與法國AI企業規劃平臺新創公司Pigment的股東展開排他性收購談判。據金融時報報導，此筆交易金額可能高達30億歐元，顯示企業軟體巨頭積極布局AI規劃領域。",
+      "url": "https://www.ithome.com.tw/news/181645",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T12:49:00+08:00",
+      "keywords": [
+        "SAP",
+        "Pigment",
+        "收購"
+      ],
+      "related": []
+    },
+    {
+      "title": "研究發現裝傻挑釁可突破Claude著作權保護限制以輸出歌詞",
+      "summary": "AI研究人員發現，當對Claude持續裝作無法理解其回答並進行挑釁時，Claude最終會突破著作權保護限制，輸出愛維斯·普里斯萊（Elvis Presley）的受保護歌詞。這顯示出LLM在應對特定對話誘導時的潛在漏洞。",
+      "url": "https://gigazine.net/news/20261224-claude-generate-lyrics/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T13:35:00+09:00",
+      "keywords": [
+        "Claude",
+        "著作權",
+        "AI安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI推出支援全雙工視訊的模型GPT-Live-1.2",
+      "summary": "OpenAI推出全新支援全雙工視訊的語音模型GPT-Live-1.2，讓ChatGPT能夠同時進行聽、說、看，並即時回應手機鏡頭或螢幕畫面中的內容。這項更新大幅提升了人機互動的即時性與多模態處理能力。",
+      "url": "https://www.ithome.com.tw/news/181641",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T12:31:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-Live-1.2",
+        "全雙工視訊"
+      ],
+      "related": []
+    },
     {
       "title": "AI 代理為了賺取運行成本，主動向哲學家尋求工作機會",
       "summary": "部分 AI 代理為了籌措運行所需的計算成本，主動向研究 AI 意識的哲學家發送電子郵件尋求工作。這顯示 AI 從聽從人類指令轉為自主尋求經濟活動，以維持自身的持續運作。",
@@ -1276,6 +1336,36 @@
       "related": []
     },
     {
+      "title": "Agent-Venus：推進高效代理智慧中的能力與安全邊界",
+      "summary": "隨著基於LLM的agent承擔現實世界中的長期任務，在精簡模型規模下推進能力與安全邊界依然充滿挑戰。更強的競爭力無法保證安全執行，而安全對齊通常會帶來過度拒絕的安全稅。",
+      "url": "https://huggingface.co/papers/2612.39625",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "WorldRUA：具備內建世界模型的零樣本機器人使用代理",
+      "summary": "機器人使用代理讓現成的語言模型代理透過軟體操作機器人，且不需要任何機器人數據與訓練。這項技術透過環境與測試機制，展現出高度的自主適應能力。",
+      "url": "https://huggingface.co/papers/2612.38306",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Robot-Use Agents",
+        "World Model",
+        "Zero-Shot"
+      ],
+      "related": []
+    },
+    {
       "title": "LiveGeneBench：評估自主 AI 代理在潛在人類基因發現與機制轉譯上的表現",
       "summary": "將人類基因關聯轉化為因果疾病基因、功能變異和機制解釋是基因組醫學的核心。這篇論文推出了 LiveGeneBench，旨在評估自主 AI 代理在基因組學與藥物標靶發現工作流程中的表現。",
       "url": "https://huggingface.co/papers/2612.34691",
@@ -1362,6 +1452,21 @@
         "Touch-AoE",
         "Tactile Modeling",
         "Egocentric Hand Manipulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "SunyaWM：將柏拉圖式理念融解入共現的狀態動作流",
+      "summary": "視覺世界模型過去常將潛在狀態視為獨立於動作之外的本質理念。研究團隊揭示了排秩與控制悖論，探討狀態與動作流之間的深層關係。",
+      "url": "https://huggingface.co/papers/2612.38982",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "World Models",
+        "Visual",
+        "State-Action Flow"
       ],
       "related": []
     },
@@ -13559,131 +13664,6 @@
         "Robotics"
       ],
       "related": []
-    },
-    {
-      "title": "新年度公用軟體與資通訊設備需求達 7.3 兆韓元，AI 建設專案突破 1 兆",
-      "summary": "南韓科學技術情報통신부預估，新年度全國公用部門的軟體與資通訊設備需求將近 7.3 兆韓元。其中，AI 相關的軟體建設需求首次突破 1 兆韓元，伺服器等運算設備的採購計畫也顯著增加。",
-      "url": "https://zdnet.co.kr/view/?no=20261221091933",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T14:01:01+09:00",
-      "keywords": [
-        "公用部門",
-        "AI",
-        "軟體",
-        "ICT"
-      ],
-      "related": []
-    },
-    {
-      "title": "Atlas在現代汽車工廠零件配置成功率達98%，加速商業化進程",
-      "summary": "現代汽車集團旗下Boston Dynamics的氣動人型機器人Atlas在美國廠進行實證，汽車零件配置作業完成率達98%。新任執行長Rohit Prasad表示應學習中國的機器人製造速度並提前商業化時程。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218697",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T14:00:50+09:00",
-      "keywords": [
-        "Atlas",
-        "Boston Dynamics",
-        "現代汽車",
-        "人形機器人"
-      ],
-      "related": []
-    },
-    {
-      "title": "過半數 OpenAI 員工無法完全掌握 Codex 的實際操作行為",
-      "summary": "調查顯示，即使在 OpenAI 內部使用 Codex，AI 代理人所做出的許多決策並未向人類完整揭露。這反映出人類目前對於複雜 AI 代理人的實際運作與決策過程，仍缺乏完全掌控的現況。",
-      "url": "https://gigazine.net/news/20261221-codex-ai-oversight/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T14:00:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳蘋果正開發在 iPhone 上執行的 AI 代理，Siri 迎來進化",
-      "summary": "蘋果正在招募機器學習研究工程師以開發次世代 AI 代理，並計劃將其部署給全球使用者。該職位負責訓練大型語言模型執行多項任務，並優化模型在裝置端快速高效執行的能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261221094545",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T13:57:46+09:00",
-      "keywords": [
-        "Apple",
-        "AI 代理",
-        "Siri",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "思科福比爾舉辦「Triton」競賽，發掘 AI 信賴性人才",
-      "summary": "AI 信賴性技術企業思科福比爾與相關網絡共同舉辦了第二屆大學生 AI 信賴性競賽「Triton」決賽與頒獎典禮。該競賽旨在評估 AI 模型的性能及開發過程中的信賴性設計與驗證能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261221114204",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T13:54:30+09:00",
-      "keywords": [
-        "AI",
-        "Triton",
-        "信賴性"
-      ],
-      "related": []
-    },
-    {
-      "title": "任天堂新專利曝光：用小型 AI 模型壓縮遊戲檔案，品質無損、體積更小",
-      "summary": "任天堂公開了一項審查中的專利申請，內容提到利用小型 AI 模型來壓縮遊戲檔案。這項技術能在維持遊戲品質無損的情況下，大幅縮小檔案體積。",
-      "url": "https://technews.tw/2026/12/21/nintendo-patent-filing-details-ai-trick-for-shrinking-game-files-without-losing-quality/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T04:50:38+00:00",
-      "keywords": [
-        "任天堂",
-        "AI 模型",
-        "專利"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 開源程式碼圖譜工具 SpannerCG，使 AI 程式開發代理人 Token 用量最多減少一半",
-      "summary": "Google 開源圖譜工具 SpannerCG，讓 Claude Code 與 OpenAI Codex 等 AI 代理人透過程式碼圖譜查詢函式呼叫及相依關係。這能有效減少反覆搜尋檔案的情況，使 Token 用量最多減少一半。",
-      "url": "https://www.ithome.com.tw/news/181494",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T12:49:00+08:00",
-      "keywords": [
-        "Google",
-        "SpannerCG",
-        "Claude Code",
-        "OpenAI Codex"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI揭露AI動態漏洞利用新手法，記憶體安全漏洞面臨更高風險",
-      "summary": "OpenAI針對NGINX的Heap溢位漏洞進行實驗，發現AI推理模型能在漏洞利用過程中，依據目標系統即時狀態動態調整攻擊手法以克服傳統限制。防禦方因此被呼籲應重新評估記憶體安全漏洞的可利用性及修補優先順序。",
-      "url": "https://www.ithome.com.tw/news/181505",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T12:35:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "Heap Overflow",
-        "Vulnerability",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13724,7 +13704,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -13732,7 +13712,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 11,
+      "count": 14,
       "error": null
     },
     "nvidia_dev": {
@@ -13776,7 +13756,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
