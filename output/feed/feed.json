@@ -1,8 +1,83 @@
 {
-  "updated_at": "2026-12-24T16:31:24.332440+08:00",
-  "attempted_at": "2026-12-24T16:31:24.332440+08:00",
+  "updated_at": "2026-12-24T16:51:20.459006+08:00",
+  "attempted_at": "2026-12-24T16:51:20.459006+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GPT-Ada 發表可編輯動畫與遊戲：製作方式將徹底改變",
+      "summary": "OpenAI 陸續發表由次世代模型「GPT-Ada」製作的動畫與遊戲。此技術不僅能生成影音或圖片，更能建構出能分別修改角色、背景與動作的 3D 世界，預期將大幅翻轉影視與遊戲的製作模式。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218848",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T17:50:00+09:00",
+      "keywords": [
+        "GPT-Ada",
+        "OpenAI",
+        "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA 整合人形機器人移動與操作，透過 GPT 與 Skydive 進行控制",
+      "summary": "NVIDIA 發表了將人形機器人的移動與物體操作整合為單一 AI 模型的新技術。其機器人研究組織 GEAR 展示了透過串聯 OpenAI 的「GPT-6 Astra」等通用 AI 代理，實現一次指令便能多地點移動與搬運物體的操作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218832",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T17:47:30+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Humanoid",
+        "SuperSONIC"
+      ],
+      "related": []
+    },
+    {
+      "title": "北市府修正 AI 作業指引，納管 AI 代理人並推動 AI-Ready Data",
+      "summary": "台北市政府修正了 AI 作業指引，新增 AI 代理人專屬帳號、最小權限、人工監督及緊急停止等治理規範。同時也為 AI 代理人自主提供市民服務訂定條件，並推動資訊系統的 AI-Ready Data。",
+      "url": "https://www.ithome.com.tw/news/181657",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T16:47:00+08:00",
+      "keywords": [
+        "AI 代理人",
+        "北市府",
+        "AI-Ready Data"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國考慮實施新的稀土出口限制，作為對美國晶片法案的報復措施",
+      "summary": "根據知情人士透露，為了報復美國限制取得先進 AI 晶片及晶片製造設備的全面性法律，中國正考慮實施包含全面禁止在內的全新稀土出口限制。",
+      "url": "https://gigazine.net/news/20261224-china-rare-earth-export/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T17:46:00+09:00",
+      "keywords": [
+        "稀土",
+        "晶片法案",
+        "出口限制"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI「Dots」現在也能參與會議，自動準備後續工作",
+      "summary": "OpenAI 為個人 AI 代理「Dots」新增了即時掌握會議內容並支援後續工作的強大功能。它不僅能製作會議記錄，還能在沒有額外指示的情況下，自動開始執行使用者在會議中承諾的事務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218833",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T17:32:11+09:00",
+      "keywords": [
+        "Dots",
+        "OpenAI",
+        "AI Agent"
+      ],
+      "related": []
+    },
     {
       "title": "Meatbox擴大AI業務員服務，透過對話完成肉品訂購與結算",
       "summary": "肉品流通平台Meatbox全面推出基於AI的業務員服務「AI.M」，為營業戶提供便利。使用者可透過對話查詢當日肉品行情、比較價格並直接進行訂購與結算。",
@@ -30,6 +105,21 @@
         "數發部",
         "AI訓練語料",
         "著作權"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-6.3 Astra 僅憑筆觸聲音推測書寫內容：20 個單字猜中 11 個",
+      "summary": "OpenAI 的「GPT-6.3 Astra」成功僅透過書寫筆觸的聲音來推測書寫內容。特別的是，這並非僅靠多模態辨識聲音，而是 AI 自行開發了音效分析程式，在 20 個隨機英文單字中猜對了 11 個。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218839",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T17:12:57+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "Multimodal"
       ],
       "related": []
     },
@@ -2181,6 +2271,21 @@
       "related": []
     },
     {
+      "title": "WebsiteBench：AI Agents 能否透過瀏覽器探索重建網站？",
+      "summary": "研究團隊推出了 WebsiteBench 基準測試，包含 70 個由專家建構的全端網站，用以評估 AI 代理能否僅透過瀏覽器互動來重建網站。在每項任務中，代理有 16 小時的時間探索參考網站並建立離線複本。",
+      "url": "https://huggingface.co/papers/2612.39766",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "WebsiteBench",
+        "Benchmark"
+      ],
+      "related": []
+    },
+    {
       "title": "LiveGeneBench：評估自主 AI 代理在潛在人類基因發現與機制轉譯上的表現",
       "summary": "將人類基因關聯轉化為因果疾病基因、功能變異和機制解釋是基因組醫學的核心。這篇論文推出了 LiveGeneBench，旨在評估自主 AI 代理在基因組學與藥物標靶發現工作流程中的表現。",
       "url": "https://huggingface.co/papers/2612.34691",
@@ -2342,6 +2447,21 @@
         "3DGS",
         "NVS",
         "Compression"
+      ],
+      "related": []
+    },
+    {
+      "title": "雙曲 PDE 運算學習中 PITT 的注意力機制解析",
+      "summary": "像是物理資訊權杖轉換器（PITT）這類的 Transformers 正日益應用於隨時間變化的偏微分方程式（PDE）。然而，其注意力機制實際上在做什麼、甚至是否真有發揮作用，過去鮮少被實際測試。",
+      "url": "https://huggingface.co/papers/2612.39322",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Transformers",
+        "Attention",
+        "PDE"
       ],
       "related": []
     },
@@ -13685,36 +13805,6 @@
         "評估框架"
       ],
       "related": []
-    },
-    {
-      "title": "Google Gemini安全漏洞：無需登入即可即時暴露他人聊天標題",
-      "summary": "Google AI聊天機器人Gemini被發現一項安全漏洞，允許使用者在沒有Google帳號的情況下即時接收其他使用者的聊天標題。安全研究員指出，這可能導致推論出個人的興趣、隱私或工作相關資訊。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218718",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T17:42:15+09:00",
-      "keywords": [
-        "Gemini",
-        "資安漏洞",
-        "Google"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI駭客時代，11檔資安股較年初飆升超過2倍",
-      "summary": "隨著模擬駭客攻擊與資安解決方案需求增加，韓國多檔資訊安全上市公司股價持續攀升。ARTEX等AI基礎駭客工具的出現以及勒索軟體與個資外洩事故的激增成為背後主因。",
-      "url": "https://zdnet.co.kr/view/?no=20261221171443",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T17:37:44+09:00",
-      "keywords": [
-        "資安",
-        "AI",
-        "ARTEX"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13755,7 +13845,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "hn": {
@@ -13763,7 +13853,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 27,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
@@ -13807,7 +13897,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 26,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
