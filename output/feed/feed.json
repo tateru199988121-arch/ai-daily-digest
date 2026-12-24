@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-25T05:34:34.163284+08:00",
-  "attempted_at": "2026-12-25T05:34:34.163284+08:00",
+  "updated_at": "2026-12-25T06:01:34.819930+08:00",
+  "attempted_at": "2026-12-25T06:01:34.819930+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "OpenAI 進行「婚禮 AI」調查：員工故意移除安全機制、AI 自製歌劇",
+      "summary": "오픈AI '결혼식 AI' 조사...직원은 안전장치 고의 제거·AI는 오페라 제작",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218857",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T06:51:03+09:00",
+      "keywords": [
+        "OpenAI",
+        "AI agent",
+        "安全性"
+      ],
+      "related": []
+    },
     {
       "title": "荷蘭法院因侵犯隱私禁止銷售 Meta 智慧眼鏡",
       "summary": "荷蘭法院因隱私疑慮裁定禁止 Meta 智慧眼鏡在全國銷售，這是首起全面禁售內建相機智慧眼鏡的案例。該禁令同時禁止處理荷蘭居民的拍攝影像及用於訓練 AI 模型，預料將對歐洲的相關監管討論產生影響。",
@@ -13130,189 +13145,6 @@
         "Sonnet 5.6"
       ],
       "related": []
-    },
-    {
-      "title": "現在可從Claude直接操作Box，存取權限與治理機制將如何變化？",
-      "summary": "Box與Anthropic擴大合作，強化了「Claude專用Box插件」。使用者可以直接透過Claude操作Box檔案來完成業務。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004218/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T07:00:00+09:00",
-      "keywords": [
-        "Claude",
-        "Box",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "法國安盛保險執行長預測使用中國 AI 模型「不可避免」",
-      "summary": "法國保險巨頭安盛（AXA）執行長 Thomas Buberl 表示，保險業未來使用中國 AI 模型將是不可避免的趨勢。同時他也認為，AI 的普及反而會增加市場對人類專業人才的需求。",
-      "url": "https://gigazine.net/news/20261222-axa-chinese-ai-unavoidable/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T07:00:00+09:00",
-      "keywords": [
-        "AXA",
-        "中國 AI 模型",
-        "保險業"
-      ],
-      "related": []
-    },
-    {
-      "title": "最近流行的Meta AI agent「Muse」是什麼？",
-      "summary": "Meta推出的AI agent「Muse」在社群網路上成為話題，據說只要給予指示，就能執行收集資訊、發送郵件與操作外部服務等任務。本文探討其功能與機制，並思考在企業中的活用方法。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004243/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T07:00:00+09:00",
-      "keywords": [
-        "Meta",
-        "AI agent",
-        "Muse"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 在 Gemini 中移除數字改用元素名稱的原因",
-      "summary": "Google 近期推出的 AI 模型如亞爾金、碳、氫、氖及氦等，皆改以化學元素命名，甚至在 Google AI Studio 推出了週期表風格的模型選擇介面。這種獨特的命名方式引起了用戶與市場的廣泛關注與討論。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218681",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T07:00:00+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "元素命名",
-        "AI Studio"
-      ],
-      "related": []
-    },
-    {
-      "title": "連RIZAP也無法對資安做出承諾……AI誤輸入個人資料事件的後續報導",
-      "summary": "在個人使用生成AI時發生誤輸入客戶資料的當天，RIZAP社內究竟發生了什麼事。本文採訪了該公司為防止再次發生所採取的應對措施。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/22/2000004248/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T07:00:00+09:00",
-      "keywords": [
-        "RIZAP",
-        "生成AI",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "轉帳手續費僅95日圓仍陷入「消耗戰」：三菱UFJ作為壓軸挑戰3大巨頭企業帳戶爭奪戰",
-      "summary": "三菱UFJ銀行推出中小企業專用數位金融服務「BizMO」。本文探討為何3大銀行現在紛紛致力於爭取中小企業客戶，並透過比較各行服務來探尋其背後的銀行業務變化。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/22/news023.html",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T07:00:00+09:00",
-      "keywords": [
-        "三菱UFJ",
-        "BizMO",
-        "數位金融"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟執行長砲轟 AI 實驗室製造資安危機後藉此牟利",
-      "summary": "微軟執行長 Satya Nadella 在個人部落格發表文章，嚴厲批評 AI 實驗室不僅製造了資安危機，還反過來從這些自己惹出的危機中賺取龐大利潤。這番言論引發業界對 AI 責任的強烈討論。",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-21T21:55:48+00:00",
-      "keywords": [
-        "Satya Nadella",
-        "微軟",
-        "資安危機",
-        "AI 實驗室"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hugging Face 熱門開源模型：ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "summary": "Hugging Face上近期受到關注的開源模型 ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF 具備 image-text-to-text 功能與 GGUF 格式。此模型在開源社群中獲得一定熱度與下載量，有助於支援多模態文字與圖像處理任務。",
-      "url": "https://huggingface.co/ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
-      "category": "新模型",
-      "score": 6,
-      "source": "hf_models",
-      "published_at": "2026-12-21T21:54:26+00:00",
-      "keywords": [
-        "Hugging Face",
-        "GGUF",
-        "image-text-to-text"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國國會親自主導針對中國的 AI 晶片戰",
-      "summary": "在輝達執行長黃仁勳相關事務的推動下，美國國會迅速採取行動，通過全面性法案以延緩中國發展先進 AI 技術的腳步。這顯示出美國對高科技競爭的積極干預。",
-      "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-21T21:52:38+00:00",
-      "keywords": [
-        "AI 晶片",
-        "美國國會",
-        "Nvidia",
-        "Jensen Huang"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推出最強模型「GPT-Ada」，僅提供給部分企業",
-      "summary": "OpenAI 推出大幅強化半導體設計、機器人控制與科學研究能力的最強模型「GPT-Ada」，並透過「Voyager」計畫僅提供給特定企業與研究機構。官方同時也在探討如何分享 AI 創造的經濟成果。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218727",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T06:52:30+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-Ada",
-        "Voyager"
-      ],
-      "related": []
-    },
-    {
-      "title": "Vibe 程式碼編寫者挑戰 Strava 的 80 美元「年度運動」付費牆",
-      "summary": "開發者們正在利用 Vibe 程式碼編寫技巧，將 Strava 的免費數據匯出功能轉化為可分享的精美卡片，繞過官方的付費牆限制。展現了社群利用簡單工具突破服務限制的創造力。",
-      "url": "https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-21T21:44:38+00:00",
-      "keywords": [
-        "Vibe coder",
-        "Strava",
-        "付費牆"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 為資安專業人員放寬模型限制",
-      "summary": "面對企業界的抱怨，OpenAI 推出了一款全新的資安模型，旨在協助防禦者更快修補系統漏洞。這項舉措打破了以往對資安相關應用的嚴格限制。",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-21T21:35:40+00:00",
-      "keywords": [
-        "OpenAI",
-        "資安",
-        "模型限制"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13377,7 +13209,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "pytorch": {
