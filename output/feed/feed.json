@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-24T17:01:36.422440+08:00",
-  "attempted_at": "2026-12-24T17:01:36.422440+08:00",
+  "updated_at": "2026-12-24T17:31:54.307849+08:00",
+  "attempted_at": "2026-12-24T17:31:54.307849+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "台灣資安署推動政府共契廠商揭露 PSIRT 機制，以採購政策帶動產品資安",
+      "summary": "資安署訪視企業發現多數未建立漏洞揭露流程，面對 AI 加速攻擊，資安署將鼓勵共同供應契廠商導入 PSIRT 機制。未來將透過採購政策逐步提升整體產業鏈的產品資安水準。",
+      "url": "https://www.ithome.com.tw/news/181661",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T17:18:00+08:00",
+      "keywords": [
+        "資安署",
+        "PSIRT",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "【資安週報】全球金融資安事件頻傳，日本政府建議長假採取預防性停機",
+      "summary": "【資安週報】1221～1224，臺灣、印度及葡萄牙銀行接連傳出資安事件，日本政府建議長假非必要系統預防性停機",
+      "url": "https://www.ithome.com.tw/news/181655",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T17:10:00+08:00",
+      "keywords": [
+        "資安",
+        "金融",
+        "預防性停機"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國就業審判所發布指南，包含助當事人準備文件之 AI 提示詞範例",
+      "summary": "雇用関係の紛争を扱う雇用審判所が当事者が書類作成を行うときに役立つAIプロンプト例を含むガイダンスを公開",
+      "url": "https://gigazine.net/news/20261224-presidential-guidance-the-use-of-ai/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T18:05:00+09:00",
+      "keywords": [
+        "AI",
+        "就業審判所",
+        "提示詞"
+      ],
+      "related": []
+    },
     {
       "title": "PGi 樺鼎攜手 Denodo 與 Tableau 破解製造業 AI Agent 落地與資料治理難題",
       "summary": "為解決製造業導入 AI 的資料治理痛點，PGi 樺鼎推出「雙層語意層」架構。此法整合 Denodo 與 Tableau 來統一指標與權限，以遵循證交所新規並驅動 AI 安心規模化。",
@@ -2314,6 +2359,21 @@
         "AI Agents",
         "WebsiteBench",
         "Benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "Session Master Kit：執行長期自主迴圈的開源協調套件",
+      "summary": "基於大型語言模型的程式碼代理雖然能長時間工作，但常因上下文視窗填滿而中斷。這篇論文提出了 Session Master Kit，是一個能解決此問題的開源協調套件。這有助於提升 AI 代理在處理長期任務時的穩定性與效率。",
+      "url": "https://huggingface.co/papers/2612.39690",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "coding agents",
+        "Session Master Kit"
       ],
       "related": []
     },
@@ -13681,131 +13741,6 @@
         "Hacker News"
       ],
       "related": []
-    },
-    {
-      "title": "鴻海成立 52 年首度進軍 CES，秀 AI、機器人、數位健康與電動車",
-      "summary": "鴻海發布新聞稿宣布，將於成立 52 年來首次參與美國消費電子展（CES）。展會中將重點呈現 AI、機器人技術、數位健康及電動車等最新發展佈局。",
-      "url": "https://technews.tw/2026/12/21/honhai-go-to-ces-2027/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T09:30:52+00:00",
-      "keywords": [
-        "鴻海",
-        "CES",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 宣稱證明數學七大難題「BSD 猜想」核心：並通過外部機器驗證",
-      "summary": "OpenAI 在 GitHub 上發布論文，宣稱成功證明數學七大難題之一「BSD 猜想」的核心，且已通過外部數學家的機械式驗證。這是今年 AI 輔助破解千禧年數學難題的第三次發表。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218674",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T18:29:30+09:00",
-      "keywords": [
-        "OpenAI",
-        "BSD 猜想",
-        "數學難題",
-        "機器驗證"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺灣 30 天內面臨 3,300 萬次網路攻擊，Fortinet 指出 2026 年四大資安威脅變局",
-      "summary": "臺灣近期頻繁遭受網路攻擊，科技與教育業為主要目標。Fortinet 點出 2026 年的四大資安變局，包含 AI 加速網路犯罪經濟、遭竊存取權限價值提高、供應鏈曝險擴大及攻擊延伸至實體世界。",
-      "url": "https://www.ithome.com.tw/news/181528",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T17:23:00+08:00",
-      "keywords": [
-        "Fortinet",
-        "資安威脅",
-        "網路攻擊",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "不只挑便宜的AI模型，五倍學院創辦人揭 3 大 AI 省錢術",
-      "summary": "五倍學院創辦人高見龍以 Claude Code 為例，分享了三大 AI 使用省錢技巧。內容涵蓋善用提示詞快取降低重複讀取成本、依任務難度分工調度模型，以及精準提供資料減少不必要的 Token 消耗。",
-      "url": "https://www.ithome.com.tw/news/181533",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T17:16:00+08:00",
-      "keywords": [
-        "Claude Code",
-        "提示詞快取",
-        "Token"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 5,300 名員工對應 43,000 個 AI 代理：AI 也陷入官僚主義",
-      "summary": "Anthropic 的內部報告顯示，同時運行的 AI 代理數量已超過全體員工總數的 8 倍，負責執行大規模研發任務。然而，這些代理也展現出如人類組織般的繁複審批與文書作業等官僚主義副作用。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218702",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T18:15:29+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI agent",
-        "生產力",
-        "企業應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "鴻海集團 CES 2027 秀 AI、機器人、數位健康與電動車",
-      "summary": "鴻海科技集團（Foxconn）宣布將首度以兩個大型展位參加美國消費電子展（CES 2027）。現場將全方位展示 AI 基礎設施、機器人、數位健康技術以及電動車軟硬體整合成果。",
-      "url": "https://zdnet.co.kr/view/?no=20261221181002",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T18:10:02+09:00",
-      "keywords": [
-        "鴻海",
-        "CES 2027",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 的數學 AI「Cogentic」如何破解難題：連失敗的證明也加以利用",
-      "summary": "Google 介紹基於 Gemini 4 系列的マルチエージェント系統「Cogentic」，它透過模仿人類研究團隊分工合作，並積累研究過程中的成功與失敗經驗來尋找數學難題解法。這項研究展現了 AI 在複雜數學推理上的新進展。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218719",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T18:05:02+09:00",
-      "keywords": [
-        "Cogentic",
-        "Gemini 4",
-        "數學 AI",
-        "多代理系統"
-      ],
-      "related": []
-    },
-    {
-      "title": "無乘法運算的新 AI 模型登場：以 2.5W 達成每秒生成 100 個 token",
-      "summary": "美國研究團隊開發出消除了核心矩運算（MatMul-free LM）的語言模型，在極低功耗下展現出接近現有模型的性能。該模型已在英特爾的類腦晶片「Loihi 2」上成功運行，並大幅降低能源消耗。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218721",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T18:05:00+09:00",
-      "keywords": [
-        "MatMul-free LM",
-        "Loihi 2",
-        "AI 晶片",
-        "能耗"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13846,7 +13781,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "hn": {
@@ -13854,7 +13789,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 30,
+      "count": 31,
       "error": null
     },
     "nvidia_dev": {
@@ -13898,7 +13833,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 16,
       "error": null
     },
     "inside_tw": {
