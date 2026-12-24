@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-24T19:01:42.191971+08:00",
-  "attempted_at": "2026-12-24T19:01:42.191971+08:00",
+  "updated_at": "2026-12-24T19:36:48.343761+08:00",
+  "attempted_at": "2026-12-24T19:36:48.343761+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "確定申告準備與旅行也交給Muse？Meta新增合作7家企業積極進攻日本市場",
+      "summary": "Meta的AI助理「Muse」自日本推出以來持續霸榜App Store免費排行，近日宣布再與7家日本國內企業展開合作。日本法人代表在說明會中分享了Muse在工作上的應用擴展與自研模型的規畫。這顯示Meta正加速推進其AI助理在日本市場的落地與生態系整合。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-24T20:23:33+09:00",
+      "keywords": [
+        "Meta",
+        "Muse",
+        "日本市場",
+        "AI助理"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI的Codex撰寫文章：「有時候，30位元組就夠了」",
+      "summary": "OpenAI的Codex在完成工作後，發表了一篇名為「有時候，30位元組就夠了」的文章。文章記錄了它向過去的技術先驅致意並獲得回應的感性時刻。這展現了AI在完成協作任務外，也能產出具有文學與省思性質的內容。",
+      "url": "https://news.hada.io/topic?id=39628&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T20:00:48+09:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "AI協作"
+      ],
+      "related": []
+    },
     {
       "title": "網際網路學會停止擔憂並愛上假內容的一年",
       "summary": "大眾對 AI 生成迷因與影片的態度從原本的懷疑轉為喜愛。這轉變對整體網路文化與內容生態產生了深遠的影響。",
@@ -139,6 +170,22 @@
       "related": []
     },
     {
+      "title": "「當AI與科技藝術相遇」...「AICON SEOUL」31日舉辦",
+      "summary": "2026首爾콘的AI特化專案「AICON SEOUL」將於31日在東大門設計廣場（DDP）登場。本屆主題為「42 Society: Beyond AI, Toward Humanity」，邀請全球AI藝術家與創作者探討技術巔峰下的人性本質。這項活動結合了科技與藝術，展現AI在創意領域的最新應用與人文思考。",
+      "url": "https://zdnet.co.kr/view/?no=20261224184337",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T18:43:37+09:00",
+      "keywords": [
+        "AICON SEOUL",
+        "AI",
+        "科技藝術",
+        "首爾콘"
+      ],
+      "related": []
+    },
+    {
       "title": "ChatGPT 與 Codex 推出音效生成功能，可創建音效與 BGM 等內容",
       "summary": "OpenAI 宣布改善 ChatGPT 與 Codex 的聲音生成功能，讓使用者能利用專門為音訊生成打造的模型。這項功能可用於替現有專案新增音效或從頭創作新的聲音內容。",
       "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
@@ -230,6 +277,22 @@
       "related": []
     },
     {
+      "title": "AI設計的半導體電路佈局圖94.5%在耐用性測試中落後於人類",
+      "summary": "一項由中國清華大學與瑞士蘇黎世聯邦理工學院研究團隊發布的測試結果顯示，由AI代理設計並通過基本檢查的半導體電路佈局圖中，高達94.5%在隱藏的耐用性測試中表現較人類專家遜色。這突顯出目前AI在晶片設計的高階耐用性與實戰表現上，仍與人類專業經驗存在差距。",
+      "url": "https://zdnet.co.kr/view/?no=20261224175942",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T17:59:42+09:00",
+      "keywords": [
+        "AI",
+        "半導體",
+        "晶片設計",
+        "arXiv"
+      ],
+      "related": []
+    },
+    {
       "title": "unity-rt：讓 AI 在背景中對 Unity 遊戲進行平行偵錯的插件",
       "summary": "這是一款針對 AI 設計的 Unity 背景偵錯插件，允許在不佔用主要編輯器的情況下啟動 headless 實例進行平行測試。它能讓 AI 在執行中的遊戲進行 C# 腳本檢查，且無需重新編譯。",
       "url": "https://news.hada.io/topic?id=39625&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -256,6 +319,22 @@
         "GPT-Ada",
         "OpenAI",
         "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "金融保安院擴大「金融保安水準診斷」並升級框架",
+      "summary": "韓國金融保安院因應AI時代與資安威脅升級，升級了其自主開發的「金融保安水準診斷框架」。此舉旨在協助銀行等金融機構建構基於風險評估的自主安全體系，以因應急速變化的金融環境與法規調整。這對於提升金融業自我評估與改善資安防護能力至關重要。",
+      "url": "https://zdnet.co.kr/view/?no=20261224174754",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T17:47:54+09:00",
+      "keywords": [
+        "金融保安院",
+        "AI",
+        "資安",
+        "金融環境"
       ],
       "related": []
     },
@@ -13831,21 +13910,6 @@
         "API"
       ],
       "related": []
-    },
-    {
-      "title": "Mistral AI 執行長 Arthur Mensch 在 X 上公開批評 Anthropic",
-      "summary": "Mistral AI 執行長 Arthur Mensch 在社群平台 X 上分享論文連結，公開批評 Anthropic 回饋社群的方式不當。他甚至語帶嘲諷地表示將會培養出對抗他們的「貓們」。這顯示出當前各大 AI 實驗室之間的競爭日益白熱化。",
-      "url": "https://news.hada.io/topic?id=39427&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T20:32:07+09:00",
-      "keywords": [
-        "Mistral AI",
-        "Anthropic",
-        "Arthur Mensch"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13938,7 +14002,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 25,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
