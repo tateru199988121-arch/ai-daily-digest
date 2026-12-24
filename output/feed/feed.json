@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-25T04:01:42.986917+08:00",
-  "attempted_at": "2026-12-25T04:01:42.986917+08:00",
+  "updated_at": "2026-12-25T04:31:42.338788+08:00",
+  "attempted_at": "2026-12-25T04:31:42.338788+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "summary": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-24T20:30:59+00:00",
+      "keywords": [
+        "Python",
+        "agent",
+        "NousResearch"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：morluto/rea",
+      "summary": "這是一個能對任何事物進行逆向工程與重新想像的開源專案，支援從應用程式行為到原生二進位檔案的分析。它在 GitHub 上獲得了極高的關注與星標數，適合用於逆向工程與深度分析。",
+      "url": "https://github.com/morluto/rea",
+      "category": "開發工具",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-24T20:25:58+00:00",
+      "keywords": [
+        "TypeScript",
+        "Reverse engineer",
+        "Binaries"
+      ],
+      "related": []
+    },
     {
       "title": "Rabbit R1 透過 OS3 軟體大翻新迎來「重生」",
       "summary": "AI 專用硬體 Rabbit R1 推出了名為 OS3 的重大軟體更新，被官方稱為硬體的「重生」。這套被稱為「代理式作業系統」的新系統，此前已在 macOS、Windows 等平台上推出。",
@@ -13374,51 +13404,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "機器人協助建造太陽能電廠以應對美國勞動力短缺",
-      "summary": "面對美國太陽能成長面臨的勞動力短缺問題，機器人開始派上用場。現在單一機器人能與人類同事合作，每天安裝高達 600 片太陽能板。",
-      "url": "https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-21T20:29:59+00:00",
-      "keywords": [
-        "robots",
-        "solar farms",
-        "labor shortage"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 歸咎刪除關於 AI 搜尋與流量下降的部落格文章為「編輯疏失」",
-      "summary": "Google 官方表示，先前被刪除的 Google Cloud 文章其措辭過於廣泛，並未反映 Search 團隊的官方立場。此事件引起外界對 AI 搜尋如何影響網站流量的持續關注。",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-21T20:14:47+00:00",
-      "keywords": [
-        "Google",
-        "AI search",
-        "traffic"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ask HN：所以，到底有什麼改善了？",
-      "summary": "社群討論指出，內部在導入 Claude Code 等工具後，寫程式與除錯效率大增，但一般人日常使用的軟體在過去一年中卻沒有明顯的變革。這可能是因為企業仍在開發未公開的功能，或是受限於與現有系統的相容性問題。",
-      "url": "https://news.hada.io/topic?id=39452&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T05:04:07+09:00",
-      "keywords": [
-        "Claude Code",
-        "Ask HN",
-        "coding AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13463,7 +13448,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -13511,7 +13496,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
