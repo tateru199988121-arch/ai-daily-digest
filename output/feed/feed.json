@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T03:31:18.069098+08:00",
-  "attempted_at": "2026-12-25T03:31:18.069098+08:00",
+  "updated_at": "2026-12-25T04:01:42.986917+08:00",
+  "attempted_at": "2026-12-25T04:01:42.986917+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -13419,188 +13419,6 @@
         "coding AI"
       ],
       "related": []
-    },
-    {
-      "title": "反特異點：AI 讓 M 理論研究僅增加複雜性",
-      "summary": "Peter Woit 批評 AI 將理論物理學的一部分引向繁複卻缺乏科學價值的方向。儘管 OpenAI 宣佈其模型完成了 BSD 猜想的證明，並可能應用於 M 理論的 de Sitter 模型研究，但部分領域的實質價值仍受到質疑。",
-      "url": "https://news.hada.io/topic?id=39451&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T05:01:07+09:00",
-      "keywords": [
-        "Peter Woit",
-        "OpenAI",
-        "BSD conjecture",
-        "M theory"
-      ],
-      "related": []
-    },
-    {
-      "title": "明年還要繼續軟體開發嗎？因 AI 而離職的人、留下來轉變角色的人，以及訴說倦怠的人",
-      "summary": "探討在 AI 衝擊下開發者面臨職涯抉擇的現況，整理了離職、轉職與倦怠三種主要現象。這反映了技術變遷對軟體工程師心理與職業生涯帶來的深遠影響。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news014.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T05:00:00+09:00",
-      "keywords": [
-        "software development",
-        "AI burnout",
-        "career"
-      ],
-      "related": []
-    },
-    {
-      "title": "為什麼 AI 會說「禁止販售冰淇淋」？混淆相關與因果的「AI 陷阱」",
-      "summary": "探討 AI 技術普及下，使用者不應盲目相信 AI 輸出，並以預測與原因的區別來解析 AI 的限制。這有助於大眾理解如何正確建立對 AI 應用的數學觀點。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news005.html",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T05:00:00+09:00",
-      "keywords": [
-        "AI limits",
-        "correlation",
-        "causality"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：morluto/rea",
-      "summary": "這是 GitHub 上熱門的 TypeScript 專案 rea，旨在進行任何事物的逆向工程與重新想像。它能夠從應用程式行為一路逆向解析至原生二進位檔案。",
-      "url": "https://github.com/morluto/rea",
-      "category": "開發工具",
-      "score": 7,
-      "source": "github_ai",
-      "published_at": "2026-12-21T19:58:29+00:00",
-      "keywords": [
-        "GitHub",
-        "TypeScript",
-        "逆向工程"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 AWS 上推出 Claude Opus 5.6 與 Claude Sonnet 5.6",
-      "summary": "Anthropic 的 Claude Opus 5.6 與 Claude Sonnet 5.6 現已在 Amazon Bedrock 與 AWS 上的 Claude Platform 提供。開發者可以開始在 AWS 上利用這些新模型進行建構。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-21T19:58:28+00:00",
-      "keywords": [
-        "Claude Opus 5.6",
-        "AWS",
-        "Amazon Bedrock"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
-      "summary": "這是 GitHub 上受到高度關注的開源 AI 專案 hermes-agent。它主打是一款能與使用者一同成長的 AI agent。",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-21T19:58:24+00:00",
-      "keywords": [
-        "GitHub",
-        "hermes-agent",
-        "NousResearch"
-      ],
-      "related": []
-    },
-    {
-      "title": "蛋白質摺疊專家給數學家們的建議",
-      "summary": "結構生物學家 Mohammed AlQuraishi 分享了 AlphaFold 改變研究領域的經驗，建議數學家在 AI 時代應思考如何在新規環境下進行科學研究。他指出 AI 雖然強大，但科學家仍可專注於解決 AI 尚未克服的更艱難問題。",
-      "url": "https://news.hada.io/topic?id=39450&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T04:58:07+09:00",
-      "keywords": [
-        "AlphaFold",
-        "Mohammed AlQuraishi",
-        "structural biology"
-      ],
-      "related": []
-    },
-    {
-      "title": "上傳您的 agent 記錄以加速開源 LLM 研究",
-      "summary": "這是一則針對開發者的號召，鼓勵上傳 agent 記錄來協助加速開源大型語言模型的研究與發展。此舉旨在透過真實數據改善模型表現。",
-      "url": "https://commontraces.org/",
-      "category": "開發工具",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-21T19:52:37+00:00",
-      "keywords": [
-        "agent",
-        "LLM",
-        "開源",
-        "研究"
-      ],
-      "related": []
-    },
-    {
-      "title": "目前沒有理由使用 Fable 5.2 或 Opus 5.5",
-      "summary": "根據 Agent Duel 領導榜顯示，Fable 5.2 與 Opus 5.5 在品質、成本與耗時三項指標上均落後於其他模型。例如 Gemini 4 Neon 的 Elo 分數高於 Opus 5.5 且成本更低，顯示舊版本模型已失去競爭優勢。",
-      "url": "https://news.hada.io/topic?id=39448&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T04:52:06+09:00",
-      "keywords": [
-        "Fable 5.2",
-        "Opus 5.5",
-        "Gemini 4 Neon",
-        "GPT-6.3 Astra"
-      ],
-      "related": []
-    },
-    {
-      "title": "結合 SnapLogic 與 Amazon Bedrock AgentCore 進行舊版 ETL 遷移",
-      "summary": "SnapLogic 利用 Amazon Bedrock AgentCore 打造了具備 AI 功能的 ETL 與舊系統遷移工具 SLIM。這項託管代理執行環境協助企業大幅降低遷移成本並提升效率。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-21T19:48:44+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "SnapLogic",
-        "ETL"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 時代韓國就業市場的明暗：受惠職種中 20 歲後半就業率下降 10%",
-      "summary": "韓國發布的報告顯示，在預期與 AI 一同成長的職種中，30 至 34 歲就業人數增加，但 25 至 29 歲的年輕族群就業率卻反而下降。這突顯出生成式 AI 對不同年齡層就業結構帶來的差異化影響。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218725",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T04:42:21+09:00",
-      "keywords": [
-        "韓國",
-        "就業市場",
-        "生成式 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "我在發布前試用了 Opus 5.6，AI 能力的飛躍已十分明顯",
-      "summary": "有使用者在發布前搶先體驗了 Opus 5.6，並表示 AI 能力的飛躍已經相當明顯。測試中展現了製作新型電動遊戲、影片以及處理大量研究資料的能力。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57c6jhk4c2r",
-      "category": "新模型",
-      "score": 8,
-      "source": "bluesky",
-      "published_at": "2026-12-21T19:40:50.429000+00:00",
-      "keywords": [
-        "Opus 5.6",
-        "AI 能力"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13645,7 +13463,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
