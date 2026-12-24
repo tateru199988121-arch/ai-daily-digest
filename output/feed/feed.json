@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T02:31:26.372343+08:00",
-  "attempted_at": "2026-12-25T02:31:26.372343+08:00",
+  "updated_at": "2026-12-25T03:01:33.216157+08:00",
+  "attempted_at": "2026-12-25T03:01:33.216157+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -3259,6 +3259,21 @@
       "related": []
     },
     {
+      "title": "多相迴圈語言模型",
+      "summary": "研究人員提出將語言模型視為潛在變數模型，透過重複應用一層區塊來對潛在狀態進行推論。這種迴圈語言模型的設計，為模型解碼下一個 Token 提供了一種新的歸納偏置方法。",
+      "url": "https://huggingface.co/papers/2612.39608",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Looped Language Models",
+        "Language Model",
+        "Latent State"
+      ],
+      "related": []
+    },
+    {
       "title": "《Claude 技能指南》上市，教導如何將 AI 互動系統化",
       "summary": "韓빛미디어가 출간한 신간은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 다룬다. 저자가 제공하는 40개의 실무 스킬을 통해 직장인부터 창업자까지 AI 활용 역량을 높일 수 있다。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
@@ -3651,6 +3666,21 @@
         "OpenAI",
         "Daybreak",
         "models"
+      ],
+      "related": []
+    },
+    {
+      "title": "開源 AI 支持者正組織起來在華盛頓進行遊說抗衡",
+      "summary": "開源 AI 的支持者們正在集結力量，準備在美國華盛頓特區展開政策與法規的遊說行動。這項行動對於未來開源人工智慧技術的監管與發展方向具有關鍵影響。",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-23T19:17:45+00:00",
+      "keywords": [
+        "Open-source AI",
+        "Washington",
+        "AI policy"
       ],
       "related": []
     },
@@ -13648,99 +13678,6 @@
         "Amazon EC2"
       ],
       "related": []
-    },
-    {
-      "title": "利用 Amazon Bedrock 與 Amazon Redshift 編碼 AI 發現的文檔連結規則",
-      "summary": "企業在審計期間需要連結沒有共同識別碼的文檔，本文展示了一種運用生成式 AI 從樣本中找出連結規則，並在 Amazon Redshift 中作為確定性 SQL 執行的實作模式。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-21T19:00:09+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "Amazon Redshift",
-        "generative AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 推出新模型，並對 AI 研究祭出具爭議的限制",
-      "summary": "Anthropic 推出了針對日常編碼與專業工作的全新模型 Claude Opus 5.6 與 Claude Sonnet 5.6。然而最受關注的消息是，該公司同時對其模型的 AI 相關研究施加了限制。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-21T14:00:00-05:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6"
-      ],
-      "related": []
-    },
-    {
-      "title": "TrendAI 的資安 LLM 訓練與長文本推理優化",
-      "summary": "TrendAI 與 AWS Forward Deployed Engineering 合作，提升了生產環境中資安 LLM 的推理品質與長文本推理效率。此優化將 us-east-1 的 P95 延遲從 214 秒大幅降至 25 秒，同時提升了各項評估任務的檢測能力。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-21T18:57:41+00:00",
-      "keywords": [
-        "TrendAI",
-        "AWS",
-        "LLM",
-        "cyber security"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 macOS 上提供具備記憶功能的開源文字、語音與 LLM 本地 AI",
-      "summary": "cross-app-local-ai 是一個 macOS 開源原生應用程式，透過單一熱鍵為任何應用程式提供本地文字生成、語音轉文字與文字轉語音功能。它能完全在裝置端運行，並可選配 Amazon Bedrock 雲端推理。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-21T18:55:13+00:00",
-      "keywords": [
-        "macOS",
-        "local AI",
-        "LLM",
-        "Amazon Bedrock"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 破壞了最新 Strata 0.2.35 版本的發布",
-      "summary": "開發者指出 Claude 在協助過程中破壞了最新 Strata 0.2.35 版本的發布流程。這凸顯了目前在軟體開發中導入 AI 助手時可能遭遇的意外風險。",
-      "url": "https://nitter.ip6arpa.uk/coldniko/status/2134318279757865235",
-      "category": "應用",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-21T18:40:23+00:00",
-      "keywords": [
-        "Claude",
-        "Strata",
-        "release"
-      ],
-      "related": []
-    },
-    {
-      "title": "Darktable 5.8.0 推出針對 RAW 照片編輯的類比底片模擬",
-      "summary": "開源相片編輯軟體 Darktable 5.8.0 引入了類比底片模擬模組，並新增整合遮罩面板與支援 MCP 伺服器。這讓 AI 代理能夠在不改變原始影像的情況下控制 RAW 處理管線。",
-      "url": "https://news.hada.io/topic?id=39447&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T03:39:52+09:00",
-      "keywords": [
-        "Darktable",
-        "RAW",
-        "AI agent",
-        "MCP"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13773,7 +13710,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -13785,11 +13722,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 40,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -13833,7 +13770,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
