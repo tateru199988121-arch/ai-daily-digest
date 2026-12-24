@@ -1,8 +1,120 @@
 {
-  "updated_at": "2026-12-24T11:01:31.453404+08:00",
-  "attempted_at": "2026-12-24T11:01:31.453404+08:00",
+  "updated_at": "2026-12-24T11:11:16.412769+08:00",
+  "attempted_at": "2026-12-24T11:11:16.412769+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美中貿易休戰延長 6 個月，AI 晶片出口管制法案成首要考驗",
+      "summary": "美國與中國宣佈將原定 1 月到期的貿易休戰協議延長 6 個月至 7 月 10 日，暫時避開了直接的關稅衝突。然而隨著美國國會通過的強化 AI 半導體出口管制法案即將上路，雙方關係將面臨全新考驗。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218831",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T12:05:31+09:00",
+      "keywords": [
+        "美中貿易",
+        "出口管制",
+        "AI 晶片",
+        "關稅"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 與 PQC 題材推升資安股逆勢大漲，外資卻大舉賣超",
+      "summary": "在台股大盤重挫之際，受惠於 AI 與後量子密碼學（PQC）等題材的資安族群逆勢走強，多檔個股亮眼。不過籌碼面上，外資仍呈大舉賣超態勢。",
+      "url": "https://finance.technews.tw/2026/12/24/ai-pqc-cybersecurity-stocks/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T03:03:11+00:00",
+      "keywords": [
+        "資安",
+        "PQC",
+        "AI",
+        "台股"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳 Intel 趁輝達中國受阻，拿下逾 200 萬顆 Crescent Island AI 晶片採購意向",
+      "summary": "外媒引述知情人士報導，在輝達於中國市場受限之際，Intel 的 Crescent Island AI 晶片已獲得字節跳動、阿里巴巴與騰訊等中國客戶逾 200 萬顆的採購承諾。不過美國新通過的晶片出口管制法案，讓後續實際出貨仍充滿變數。",
+      "url": "https://www.inside.com.tw/article/43241-intel-china-crescent-island-2-million-ai-chip-commitments-nvidia-rtx-pro-5500-suspended",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-24T11:03:00+08:00",
+      "keywords": [
+        "Intel",
+        "AI 晶片",
+        "中國市場",
+        "出口管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare 的資安攻擊應對團隊洽詢量暴增 3000%",
+      "summary": "隨著 AI 驅動的網路攻擊急劇增加，資安企業正面臨龐大負荷。Cloudflare 公告指出，自 12 月以來其資安攻擊應對團隊的客戶洽詢量暴增了 3000%。",
+      "url": "https://gigazine.net/news/20261224-cloudflare-reports-3000-jump-cyberattack-response-calls/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T12:01:00+09:00",
+      "keywords": [
+        "Cloudflare",
+        "網路攻擊",
+        "資安",
+        "AI 攻擊"
+      ],
+      "related": []
+    },
+    {
+      "title": "首批 17 位「領軍級國家科學技術者」揭曉，AI 與機器人研究者佔多數",
+      "summary": "南韓科學技術情報通信部公佈了首批「領軍級國家科學技術者」名單，旨在支援中生代優秀人才。在最終選出的 17 人中，有高達多數來自 AI 與機器人研究領域。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218830",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T12:00:00+09:00",
+      "keywords": [
+        "南韓",
+        "科學技術",
+        "AI",
+        "機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini 突然說起外星語？詭異怪聲嚇壞使用者",
+      "summary": "多家外媒報導指出，有多名使用者回報 Google 的 Gemini 在語音互動時，突然發出類似外星語的詭異怪聲。這起突發狀況讓不少使用者感到驚嚇與困惑。",
+      "url": "https://technews.tw/2026/12/24/gemini-creeps-out-some-users-by-responding-with-unintelligible-sounds/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T02:54:04+00:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "語音助理",
+        "AI 異常"
+      ],
+      "related": []
+    },
+    {
+      "title": "奧特曼指 OpenAI 顯著放慢 AI 能力提升速度，再次呼籲聯邦政府介入",
+      "summary": "OpenAI 執行長山姆·奧特曼表示，為了確保安全性與資安，團隊已主動大幅放慢 AI 模型能力提昇的速度。他認為部分領域的 AI 已超越人類，並再次呼籲美國聯邦政府應對此進行關切與介入。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218823",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T11:46:20+09:00",
+      "keywords": [
+        "OpenAI",
+        "Sam Altman",
+        "AI 安全",
+        "政府介入"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 公布 Muse Video 2 與 Muse Image 2 模型，支援影片與圖片的生成與編輯",
       "summary": "Meta 推出了全新的 Muse Video 2 與 Muse Image 2 模型，其中 Muse Video 2 能夠生成最長 30 秒且影音同步的影片片段。透過 Muse 助理，用戶還可以自動生成不同場景並將其串接成長影片。",
@@ -20,6 +132,22 @@
       "related": []
     },
     {
+      "title": "AI 代理恐破壞監督？Anthropic 仍獲唱多股價飆",
+      "summary": "儘管外界擔憂 AI 代理可能帶來監督與控制上的風險，Anthropic 推出新一代 Claude 模型效能大增且維持收費不變，加上企業客戶支出依舊強勁，仍獲得市場唱多並帶動相關概念股表現。",
+      "url": "https://finance.technews.tw/2026/12/24/anthropic-wins-analyst-backing-as-shares-surge/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T02:45:54+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI 代理",
+        "企業支出"
+      ],
+      "related": []
+    },
+    {
       "title": "Sakana AI 開源無償公開能正確讀出罕見詞彙的日語語音合成 AI「LongTail-TTS」",
       "summary": "日本 AI 公司 Sakana AI 推出了全新的日語語音合成模型「LongTail-TTS」。該模型最大的特色在於能正確發音如「吾輩」、「麻布十番」、「〆切」等書面語與罕見詞彙。",
       "url": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
@@ -32,6 +160,22 @@
         "LongTail-TTS",
         "TTS",
         "日語模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "Sony 公開「AI 預測按鍵」手把新專利，按到底前就觸發指令有望破解雲端串流延遲痛點",
+      "summary": "Sony 互動娛樂公開了一項多感測器手把按鍵的新專利，能在玩家將按鍵按到底之前就透過 AI 預測並提前觸發指令。這項技術有望有效破解雲端遊戲串流長期以來的延遲痛點。",
+      "url": "https://ccc.technews.tw/2026/12/24/sony-ai-predictive-button-controller-patent/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T02:40:49+00:00",
+      "keywords": [
+        "Sony",
+        "AI 預測",
+        "遊戲手把",
+        "雲端串流"
       ],
       "related": []
     },
@@ -77,6 +221,22 @@
         "XeNon",
         "KOSDAQ",
         "GenOS"
+      ],
+      "related": []
+    },
+    {
+      "title": "「將尖端 AI 視為超級武器！」Figma 執行長發長文警告：電網、金融停擺風險已超出可接受範圍",
+      "summary": "Figma 執行長在社群平台發文警告，認為應將尖端 AI 視為超級武器看待。他指出 AI 潛在的電網與金融系統停擺風險，已經超出了社會可接受的範圍。",
+      "url": "https://infosecu.technews.tw/2026/12/24/figma-ceo-dylan-field-sees-a-high-risk-of-an-ai-catastrophe-in-2027/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T02:20:48+00:00",
+      "keywords": [
+        "Figma",
+        "AI 風險",
+        "超級武器",
+        "資安"
       ],
       "related": []
     },
@@ -172,6 +332,22 @@
       "related": []
     },
     {
+      "title": "一個三星兩樣情！AI 晶片狂賺爽領 100% 績效獎金，手機部門僅 25% 引爆內部怨氣與停工",
+      "summary": "三星電子半導體事業部因 AI 晶片大賺而宣佈發放高額績效獎金，相較之下手機部門僅有 25%。這種極大的落差引發了內部員工的強烈怨氣與罷工停工疑慮。",
+      "url": "https://technews.tw/2026/12/24/samsung-semiconductor-bonuses-trigger-internal-rivalry-slowdowns/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T02:10:15+00:00",
+      "keywords": [
+        "三星電子",
+        "AI 晶片",
+        "績效獎金",
+        "半導體"
+      ],
+      "related": []
+    },
+    {
       "title": "GPT-6.3 Astra 成功透過「書寫聲音」辨識所寫內容",
       "summary": "根據 2026 年 12 月 21 日公開的實驗結果，OpenAI 的 GPT-6.3 Astra 能夠透過分析智慧型手機錄下的筆記音來推測紙上所寫的內容。這項能力展現了 AI 在聲音辨識與多模態推理上的重大突破，甚至能準確再現未曾聽過筆記音者的英文書寫內容。",
       "url": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
@@ -200,6 +376,22 @@
         "AI 霸權",
         "韓國政府",
         "紐約時報"
+      ],
+      "related": []
+    },
+    {
+      "title": "內蒙古簽約 34 GW 資料中心僅建成 4 GW，變電站與配電瓶頸拖慢中國 AI 基建擴張",
+      "summary": "研究機構指出內蒙古雖已簽約大量資料中心容量，但實際建成比例極低。主要受限於變電站與配電瓶頸，嚴重拖慢了中國整體 AI 基礎設施的擴張速度。",
+      "url": "https://technews.tw/2026/12/24/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T02:00:05+00:00",
+      "keywords": [
+        "資料中心",
+        "內蒙古",
+        "AI 基建",
+        "電力瓶頸"
       ],
       "related": []
     },
@@ -555,6 +747,22 @@
       "related": []
     },
     {
+      "title": "AI 讓人太焦慮？OpenAI 團隊聘占星師分析成員，矽谷出現靈性服務生意",
+      "summary": "隨著科技發展帶來的焦慮感增加，矽谷科技公司開始出現尋求占星師、靈媒等靈性服務的趨勢。報導指出 OpenAI 的一處創意團隊曾聘請占星師來分析成員，顯示科技圈的心理壓力與紓壓新管道。",
+      "url": "https://technews.tw/2026/12/24/ai-is-mysterious-even-to-its-overlords-so-theyre-hiring-witches/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T00:30:53+00:00",
+      "keywords": [
+        "OpenAI",
+        "占星師",
+        "矽谷",
+        "AI 焦慮"
+      ],
+      "related": []
+    },
+    {
       "title": "「到處都找不到」的 AI 人才該如何確保？矢崎總業分享外銷 AI 解決方案經驗",
       "summary": "針對「為什麼 AI 應用無法帶來成果」的常見疑問，許多企業常歸咎於「AI 人才不足」。本文透過採訪矢崎總業的丹下博，探討將 AI 應用轉化為對外銷售業務的企業，是如何看待與確保 AI 人才的。",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
@@ -634,6 +842,38 @@
       "related": []
     },
     {
+      "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠",
+      "summary": "馬斯克旗下 SpaceX 持續擴大 AI 運算基礎設施，據傳計劃於 2027 年砸下巨資採購輝達晶片。此交易傳出將享有價格及供貨上的特殊優惠。",
+      "url": "https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T00:15:56+00:00",
+      "keywords": [
+        "SpaceX",
+        "輝達",
+        "AI 晶片",
+        "馬斯克"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國陸軍打造首批自研 ECRAM 記憶體元件，瞄準戰場邊緣 AI 省電運算",
+      "summary": "美國陸軍研究團隊正利用新型記憶體技術，為戰場邊緣的 AI 運算開闢更省電的技術路徑。此項自研 ECRAM 記憶體元件有助於在資源有限的環境下實現高效能 AI。",
+      "url": "https://technews.tw/2026/12/24/army-research-lab-sandia-and-university-of-maryland-explore-ecram-for-ai-hardware/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T00:10:20+00:00",
+      "keywords": [
+        "ECRAM",
+        "邊緣 AI",
+        "美國陸軍",
+        "省電運算"
+      ],
+      "related": []
+    },
+    {
       "title": "明年跨境電商市場核心關鍵字為「N.E.O.N.」",
       "summary": "Delivered Korea 分析全球與國內交易數據，選出明年引領跨境電商市場的核心關鍵字「N.E.O.N.」。這代表韓國商品需求擴大（New Demand）、AI 購物擴散（Evolving AI Shopping）等多項全球市場成長機會。",
       "url": "https://zdnet.co.kr/view/?no=20261224084614",
@@ -646,6 +886,22 @@
         "K-Brand",
         "AI 購物",
         "N.E.O.N."
+      ],
+      "related": []
+    },
+    {
+      "title": "當 AI 走進餐廳菜單，誰來決定價格的合理性？",
+      "summary": "部分連鎖餐廳開始導入人工智慧演算法，根據即時數據來動態計算菜單價格，而非單純依據傳統食材成本與門市經驗。這種定價模式引發了關於價格合理性與消費者接受度的討論。",
+      "url": "https://finance.technews.tw/2026/12/24/dennys-hit-with-class-action-alleging-pricing-software-gouges-customers/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T00:00:47+00:00",
+      "keywords": [
+        "AI 演算法",
+        "餐廳菜單",
+        "動態定價",
+        "零售應用"
       ],
       "related": []
     },
@@ -693,6 +949,22 @@
         "Sandboxes",
         "tinyVM",
         "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "學習如何記憶：針對長期 AI 代理的專屬記憶編寫器",
+      "summary": "長期記憶系統依賴記憶編寫器從互動歷史中萃取並組織重要資訊，但僅靠提示詞引導的通用 LLM 難以同時兼顧資訊完整性、結構一致性與輸出成本。本研究針對此痛點提出改善方案，提升 AI 代理的長期記憶管理能力。",
+      "url": "https://huggingface.co/papers/2612.37536",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "AI Agents",
+        "LLM",
+        "Long-term memory",
+        "Memory writers"
       ],
       "related": []
     },
@@ -784,6 +1056,38 @@
         "Anthropic",
         "開發者",
         "AI 訂閱"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國聯邦 AI 就業追蹤平台首份分析：未見大規模裁員，但點名初階與例行文書工作者",
+      "summary": "美國勞工部與白宮公佈首份 AI 就業追蹤分析，認為目前 AI 對工作的影響主要是「改造」而非「大規模裁員」。不過報告點名，初階與例行文書工作者受到的衝擊與轉型壓力相對明顯。",
+      "url": "https://technews.tw/2026/12/24/the-white-houses-new-ai-jobs-hub-sees-no-mass-layoffs-stanford-data-shows-young-workers-19-behind/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T23:40:19+00:00",
+      "keywords": [
+        "AI 就業",
+        "美國勞工部",
+        "白宮",
+        "文書工作"
+      ],
+      "related": []
+    },
+    {
+      "title": "美中貿易休戰延長至 7 月！輝達領軍半導體股強彈，美股三大指數全面收紅",
+      "summary": "美中雙方宣佈將貿易休戰期限延長至 7 月 10 日，使市場對貿易衝突升溫的疑慮暫時緩解。這項消息帶動科技股與半導體族群強彈，推升美股三大指數全面收紅。",
+      "url": "https://finance.technews.tw/2026/12/24/nvidia-leads-a-strong-rebound-in-semiconductor-stocks-all-three-major-u-s-indices-close-in-the-green/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-23T23:40:15+00:00",
+      "keywords": [
+        "美中貿易",
+        "輝達",
+        "半導體",
+        "美股"
       ],
       "related": []
     },
@@ -13410,82 +13714,6 @@
         "四足機器人"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 發表語音對話 AI「GPT-Live-1.2」，全雙工模型聽說同步表現全球第一",
-      "summary": "OpenAI 推出號稱史上最聰明、聲音最自然的語音模型 GPT-Live-1.2。該模型主打全雙工架構，能夠同時進行語音的聽取與發話，並在相關基準測試中拿下世界第一。",
-      "url": "https://gigazine.net/news/20261221-gpt-live-1-2/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T12:10:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-Live-1.2",
-        "語音模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 設計 Rattle 以防止 ML 研究",
-      "summary": "Anthropic 設計了名為 Rattle 的系統，旨在防止機器學習研究外流或被濫用。這項措施顯示出頂尖 AI 實驗室對於研發安全與機密保護的重視。",
-      "url": "https://twitter.com/macintogdev/status/2134722652149358923",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-21T03:09:08+00:00",
-      "keywords": [
-        "Anthropic",
-        "Rattle",
-        "ML research"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本國產 AI 模型計畫首度交出成果，瞄準實體 AI 及機器人市場",
-      "summary": "日本政府推動的國產 AI 模型開發計畫 FRONTia 迎來首個成果，由新創公司 Noetra 推出參數規模達 1,100 億與 2,260 億的兩款大型語言模型，全力進軍實體 AI 與機器人市場。",
-      "url": "https://www.ithome.com.tw/news/181498",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T11:08:00+08:00",
-      "keywords": [
-        "日本 AI",
-        "FRONTia",
-        "Noetra",
-        "大語言模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 推出開放權重模型 Muse Glimmer 1.5，單張遊戲顯示卡就能在本地執行",
-      "summary": "Meta 發表了全新開放權重模型 Muse Glimmer 1.5，其主要特色是硬體需求親民，使用者僅需透過單張遊戲顯示卡即可在本地端順利執行。",
-      "url": "https://technews.tw/2026/12/21/meta-muse-glimmer-1-5/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T03:05:03+00:00",
-      "keywords": [
-        "Meta",
-        "Muse Glimmer",
-        "開源模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 的高速＆高效率模型 Gemini Helium 登場，安價且高性能",
-      "summary": "Google 正式發表專為追求速度與高效率設計的新 AI 模型 Gemini Helium。其基準測試成績與 Claude Opus 5.5 相當，但單一任務成本大幅降低至三分之一。",
-      "url": "https://gigazine.net/news/20261221-gemini-helium/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T12:05:00+09:00",
-      "keywords": [
-        "Google",
-        "Gemini Helium",
-        "高效模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13526,7 +13754,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hn": {
@@ -13534,7 +13762,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "nvidia_dev": {
@@ -13578,7 +13806,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 32,
       "error": null
     },
     "inside_tw": {
