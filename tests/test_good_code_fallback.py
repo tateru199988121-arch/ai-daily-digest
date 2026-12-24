@@ -35,6 +35,9 @@ def _run_script(repo: Path, test_cmd: str, extra_env: dict[str, str] | None = No
     if gh_output.exists():
         gh_output.unlink()
     env["GITHUB_OUTPUT"] = str(gh_output)
+    # 其他 runner 檔案也一律指到暫存 repo：繼承外層的值會改到正式 workflow
+    for name in ("GITHUB_PATH", "GITHUB_ENV", "GITHUB_STATE", "GITHUB_STEP_SUMMARY"):
+        env[name] = str(repo / f".{name.lower()}_tmp")
     if extra_env:
         env.update(extra_env)
     proc = subprocess.run(

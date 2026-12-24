@@ -5,6 +5,13 @@ import pytest
 
 
 @pytest.fixture(autouse=True)
+def hide_runner_files(monkeypatch):
+    """在 GitHub Actions 裡跑測試時，任何測試都不能寫到真的 runner 檔案。"""
+    for name in ("GITHUB_PATH", "GITHUB_ENV", "GITHUB_STATE", "GITHUB_STEP_SUMMARY", "GITHUB_OUTPUT"):
+        monkeypatch.delenv(name, raising=False)
+
+
+@pytest.fixture(autouse=True)
 def guard_real_agy(request, monkeypatch):
     if request.node.get_closest_marker("real") is not None:
         return

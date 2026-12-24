@@ -12,8 +12,14 @@ write_output() {
   fi
 }
 
+# 被測的程式拿不到任何 runner 檔案：測試寫進真的 GITHUB_PATH 會換掉後續步驟的 python
+run_tests() {
+  env -u GITHUB_PATH -u GITHUB_ENV -u GITHUB_STATE -u GITHUB_STEP_SUMMARY -u GITHUB_OUTPUT \
+    bash -c "$TEST_CMD" </dev/null
+}
+
 # 1. 先在目前程式跑測試；通過就不動工作目錄直接結束
-if bash -c "$TEST_CMD" </dev/null; then
+if run_tests; then
   write_output "code=current"
   exit 0
 fi
@@ -114,7 +120,7 @@ while IFS= read -r commit; do
     fi
   fi
 
-  if bash -c "$TEST_CMD" </dev/null; then
+  if run_tests; then
     if [ -n "$CANDIDATE_ENV" ] && [ -n "${GITHUB_PATH:-}" ]; then
       printf '%s\n' "$CANDIDATE_ENV/bin" >> "$GITHUB_PATH"
       CANDIDATE_ENV=""
