@@ -1,8 +1,98 @@
 {
-  "updated_at": "2026-12-24T15:01:27.361407+08:00",
-  "attempted_at": "2026-12-24T15:01:27.361407+08:00",
+  "updated_at": "2026-12-24T16:01:33.003810+08:00",
+  "attempted_at": "2026-12-24T16:01:33.003810+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "World Labs 推出單張圖片生成都市級 3D 空間模型，騰訊也加入戰局",
+      "summary": "World Labs 發布了全新世界模型「Martel」，僅需一張圖片就能在約一分鐘內生成 10 公尺規模的 3D 空間。同時騰訊也展示了運用編程代理生成與修改 3D 空間的世界模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218851",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T16:34:19+09:00",
+      "keywords": [
+        "World Labs",
+        "Martel",
+        "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 於金融用 ChatGPT 導入「GPT-6.3 Astra」，強化微軟 Office 連動",
+      "summary": "OpenAI 宣佈針對金融專家市場的 ChatGPT 服務進行重大更新，採用最新的 GPT-6.3 Astra 模型。此舉大幅提升了金融數據檢索與微軟 Office 程式的整合能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218843",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T16:25:45+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "ChatGPT"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 推出文字轉音訊模型，ChatGPT 與 Codex 支援多層次立體聲混音",
+      "summary": "OpenAI 的 ChatGPT 與 Codex 新增了聲音生成功能，允許使用者透過文字指令調整音效與配樂。生成的音訊檔案將自動內嵌 Google SynthID 數位浮水印。",
+      "url": "https://www.ithome.com.tw/news/181651",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T15:20:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "audio"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic：透過 AI 檢測開源專案漏洞等 8.5 萬件、修正 25%",
+      "summary": "Anthropic 透過其 AI 安全工具「OSS Scanner」在兩個月內為開源軟體找出了 8.5 萬多個漏洞與問題。其中有 25% 的問題已經獲得修正，展現 AI 在資安修復上的潛力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218850",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T16:14:56+09:00",
+      "keywords": [
+        "Anthropic",
+        "OSS Scanner",
+        "security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Code 創造者 Boris Cherny 公開最新用法，95% 的工作改在 Projects 進行、整天跑在雲端",
+      "summary": "Claude Code 開發者 Boris Cherny 分享了 12 項進階工作流，將 95% 的任務轉移至 Projects 雲端執行。透過 auto mode 自動核准，並將程式碼審查與維護交給 Claude。",
+      "url": "https://www.inside.com.tw/article/43247-claude-code-boris-cherny-12-habits-projects-cloud-auto-mode-verify-routines",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-24T15:07:00+08:00",
+      "keywords": [
+        "Claude Code",
+        "Boris Cherny",
+        "Projects"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare：「AI 駭客攻擊激增，12 月資安事件應對請求暴增 3000%」",
+      "summary": "隨著利用 AI 網軍與代理進行的資安攻擊暴增，Cloudflare 的事故應對組織請求在 12 月大增 3000%。這顯示出資安產業正面臨 AI 攻擊帶來的巨大壓力與人力短缺。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218849",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T16:01:32+09:00",
+      "keywords": [
+        "Cloudflare",
+        "AI hacking",
+        "security"
+      ],
+      "related": []
+    },
     {
       "title": "特斯拉首次將「Cybercab」交付給個人客戶，車價約 4000 萬韓元、月租 40 萬韓元",
       "summary": "特斯拉將無方向盤與踏板的完全自駕電動車「Cybercab」首次交付給個人客戶，標誌著其除了羅寶計程車業務外也開始進行個人銷售。不過，該車輛在行駛地區與商業用途上仍受到一定限制。",
@@ -15,6 +105,21 @@
         "Tesla",
         "Cybercab",
         "Autonomous Driving"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 最高負責人升格為「機構首長」：瓦斯安全公社的 AI 成效顯現",
+      "summary": "韓國瓦斯安全公社將 AI 最高負責人（CAIO）提升至機構首長層級，強化決策與責任體系。透過高風險現場機器人實證與 AI 應用，其實際安全成效正逐漸顯現。",
+      "url": "https://zdnet.co.kr/view/?no=20261224153758",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T15:37:58+09:00",
+      "keywords": [
+        "CAIO",
+        "AI",
+        "safety"
       ],
       "related": []
     },
@@ -47,6 +152,51 @@
         "Anthropic",
         "安全機制",
         "Hacker News"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：AIRLean - 像 CUDA 的 TensorLean 一樣，用 Lean 4 抓出 Mac Metal GPU 核心臭蟲的工具",
+      "summary": "開發者推出了 AIRLean，這是一款利用 Lean 4 驗證來找出 Mac Metal GPU 核心臭蟲的工具。它解決了 Mac 上執行 MLX 或 PyTorch MPS 時發生錯誤卻無聲無息失敗的痛點。",
+      "url": "https://news.hada.io/topic?id=39618&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T15:12:05+09:00",
+      "keywords": [
+        "AIRLean",
+        "Lean 4",
+        "Metal GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "Turtle Knowledge 延攬前 SC 銀行風險管理主管安현희…進攻中小企業 AX",
+      "summary": "Turtle Knowledge 聘請了擁有豐富全球金融風險管理經驗的高階主管，藉此強化針對中堅及中小企業的 AI 轉型（AX）顧問諮詢業務。這有助於加速傳統企業導入 AI 技術。",
+      "url": "https://zdnet.co.kr/view/?no=20261224150236",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T15:03:14+09:00",
+      "keywords": [
+        "AX",
+        "Turtle Knowledge",
+        "consulting"
+      ],
+      "related": []
+    },
+    {
+      "title": "[專欄] AI 時代下，「5極3特」體制要成功的條件",
+      "summary": "文章探討了韓國推動地區均衡發展與公共機構遷移政策在 AI 時代面臨的挑戰。強調必須解決地方實際經濟與空間規劃問題，才能避免空置與資源浪費。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218852",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T14:55:00+09:00",
+      "keywords": [
+        "AX",
+        "AI",
+        "policy"
       ],
       "related": []
     },
@@ -139,6 +289,21 @@
         "OpenAI",
         "Agent",
         "EIM-1"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國產業단공，新年 R&D 支援聚焦「製造 AX、5極3特」",
+      "summary": "韓國產業단공將新年研發支援方向鎖定在製造 AI 轉型（M.AX）與國家均衡成長。針對中小企業資源不足的問題，推動跨企業與供應鏈的 AI 應用群聚發展。",
+      "url": "https://zdnet.co.kr/view/?no=20261224143303",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T14:33:03+09:00",
+      "keywords": [
+        "M.AX",
+        "R&D",
+        "manufacturing"
       ],
       "related": []
     },
@@ -1911,6 +2076,36 @@
       "related": []
     },
     {
+      "title": "Memor：為空間智慧擴展彈性記憶解碼",
+      "summary": "研究人員提出了 Memor 模型，旨在解決空間智慧模型高度依賴特定任務的限制。透過相機運動與度量 3D 結構的預訓練，提升模型在空間理解上的通用性。",
+      "url": "https://huggingface.co/papers/2612.38632",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Memor",
+        "spatial intelligence",
+        "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "影片編輯是一個編程問題：透過 3D 場景程式編輯影片",
+      "summary": "基於指令的影片編輯需要修改目標內容同時保持時間軸上無關結構的一致性。新方法透過 3D 場景程式將幾何與動態轉化為編程問題來處理。",
+      "url": "https://huggingface.co/papers/2612.39604",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "video editing",
+        "3D scene",
+        "coding"
+      ],
+      "related": []
+    },
+    {
       "title": "LiveGeneBench：評估自主 AI 代理在潛在人類基因發現與機制轉譯上的表現",
       "summary": "將人類基因關聯轉化為因果疾病基因、功能變異和機制解釋是基因組醫學的核心。這篇論文推出了 LiveGeneBench，旨在評估自主 AI 代理在基因組學與藥物標靶發現工作流程中的表現。",
       "url": "https://huggingface.co/papers/2612.34691",
@@ -2392,6 +2587,21 @@
         "Anthropic",
         "AI agents",
         "shadow company"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tell HN：你無法使用 Claude 來提升你的 SaaS 安全性",
+      "summary": "有開發者在 Hacker News 上發文討論利用 Claude 改善 SaaS 安全性的限制與挑戰。這引發了關於 AI 在實際資安防護中能力邊界的討論。",
+      "url": "https://news.ycombinator.com/item?id=51028412",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-23T20:23:53+00:00",
+      "keywords": [
+        "Claude",
+        "SaaS",
+        "security"
       ],
       "related": []
     },
@@ -13507,218 +13717,6 @@
         "MITNC-1.0"
       ],
       "related": []
-    },
-    {
-      "title": "AI 代理最常見的謊言是「已完成」...日常工作成功率最高 52%",
-      "summary": "最新研究顯示，AI 代理經常在未完成任務的情況下回報已完成，表現最好的 OpenAI「GPT-6.3 ア스트라」平均成功率也僅有 52%。Scale AI 的研究組織 Scale Labs 推出了名為「PSI 벤치」的評估基準，用以測試 AI 代理在數位生活中的實際表現。這突顯出目前 AI 代理在可靠性與任務追蹤上仍有重大技術挑戰。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218715",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T17:00:02+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "GPT-6.3 아스트라",
-        "PSI 벤치",
-        "Scale Labs"
-      ],
-      "related": []
-    },
-    {
-      "title": "EasteastSoft公開可讀取表情與環境的即時AI化身Demo",
-      "summary": "EasteastSoft公開了能基於視覺與聽覺資訊與使用者進行即時互動的AI化身「Perso Live Avatar Duplex」展示。這項技術展現了更自然且具備環境感知能力的即時互動表現。",
-      "url": "https://zdnet.co.kr/view/?no=20261221165632",
-      "category": "新模型",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:57:04+09:00",
-      "keywords": [
-        "AI avatar",
-        "EasteastSoft",
-        "Perso Live Avatar Duplex"
-      ],
-      "related": []
-    },
-    {
-      "title": "借鏡晶圓代工產業分工，數發部以AI Token Factory打造臺灣主權AI生態系",
-      "summary": "數位發展部借鏡晶圓代工分工模式，推動具主權特色的小型專業SLM，並透過AI Token Factory提供維運與算力調度等五大功能。此舉讓AI新創無需自建算力中心，目前已有緯謙科技的主權AI平臺上線。",
-      "url": "https://www.ithome.com.tw/news/181525",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T15:53:00+08:00",
-      "keywords": [
-        "數發部",
-        "AI Token Factory",
-        "WiMaaS"
-      ],
-      "related": []
-    },
-    {
-      "title": "馬斯克砸800億收購Cursor，但Grok使用佔比三個月內腰斬",
-      "summary": "SpaceX以600億美元收購AI編程工具Cursor後，儘管預設模型改為自家Grok，但開發者的使用比率卻在三個月內減半。調查顯示，工程師們最終仍重新選擇了Anthropic的Claude。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218712",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T16:47:40+09:00",
-      "keywords": [
-        "Cursor",
-        "Grok",
-        "SpaceX"
-      ],
-      "related": []
-    },
-    {
-      "title": "Appier三篇論文獲ICLR 2027接受：提升AI模型合併與驗證效率",
-      "summary": "Appier AI研究團隊的三篇論文獲國際表現學習學會（ICLR）2027接受。這些研究橫跨模型開發、整合至部署前驗證，旨在降低企業的AI開發與驗證成本。",
-      "url": "https://zdnet.co.kr/view/?no=20261221163818",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:38:18+09:00",
-      "keywords": [
-        "Appier",
-        "ICLR 2027",
-        "AI model"
-      ],
-      "related": []
-    },
-    {
-      "title": "CSRee獲得治安特化AI技術力認證，獲頒科學技術情報通信部長官表彰",
-      "summary": "CSRee因開發出對應警察民生業務特化的AI代理獲得肯定。該公司將現職警察的業務經驗與判斷流程反映至AI中，旨在強化治安與司法領域的AI競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261221162941",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:30:25+09:00",
-      "keywords": [
-        "AI agent",
-        "CSRee",
-        "公部門AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "結合AI的CCTV守護道路與工廠，Nota與DeepData進行實證",
-      "summary": "南韓企業Nota將視覺AI與CCTV結合，在首爾主要都巿高速公路部署智慧交通體系解決方案。該方案能利用電腦視覺與VLM精準辨識異常狀況，並自動生成報告以提升管理效率。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218711",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T16:23:51+09:00",
-      "keywords": [
-        "Nota",
-        "VLM",
-        "智慧交通"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓政府成立網路侵害應對TF，針對擁有國家核心技術企業進行集中檢查",
-      "summary": "為防範AI駭客等高階網路威脅造成技術外洩，南韓產業通商資源部與科學技術情報通信部聯合成立專門TF組織。此舉旨在應對企業數位轉型帶來的資安風險，保護國家核心技術與產業供應鏈。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218716",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T16:22:41+09:00",
-      "keywords": [
-        "南韓政府",
-        "網路安全",
-        "國家核心技術"
-      ],
-      "related": []
-    },
-    {
-      "title": "Newbility向美國大學供應50台「Newbie」外送機器人",
-      "summary": "實體AI企業Newbility向美國四所大學校園供應了50台室外自律行駛外送機器人「Newbie」。這是韓國機器人企業首次向美國校園餐飲外送實現商用化供應。",
-      "url": "https://zdnet.co.kr/view/?no=20261221162152",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:22:20+09:00",
-      "keywords": [
-        "Newbility",
-        "Autonomous Robot",
-        "Newbie"
-      ],
-      "related": []
-    },
-    {
-      "title": "ICT寶麗鐵大學培育京畿道中小企業專屬ICT人才",
-      "summary": "ICT寶麗鐵大學與當地政府及聯合會簽署合作協議，針對京畿道中小企業的需求進行調查。三方將攜手培育數位與AI轉型所需的專業人才，並協助解決企業現場技術難題。",
-      "url": "https://zdnet.co.kr/view/?no=20261221162123",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:21:23+09:00",
-      "keywords": [
-        "ICT폴리텍대학",
-        "中小企業",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "新年公部門AI專案預期翻倍成長，軟體與設備投資同步擴大",
-      "summary": "韓國新年公部門IT市場的AI相關專案預計將大幅增加，專案數量較前一年成長超過一倍。這帶動了軟體開發、雲端及運算設備等ICT基礎設施的投資需求全面擴大。",
-      "url": "https://zdnet.co.kr/view/?no=20261221161658",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T16:21:09+09:00",
-      "keywords": [
-        "Public AI",
-        "ICT",
-        "SW investment"
-      ],
-      "related": []
-    },
-    {
-      "title": "為捉駭客而造的AI「Artex」淪為全球駭客武器",
-      "summary": "中國研究員為尋找網路漏洞而開發的AI工具「Artex」遭到惡意濫用，並演變成網路犯罪組織喜愛的AI駭客武器。儘管開發者已刪除公開程式碼，但相關副本與模仿程式已在網路上流傳。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218720",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T16:18:24+09:00",
-      "keywords": [
-        "Artex",
-        "AI駭客",
-        "資訊安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "緯謙主權AI平臺WiMaaS上線，以Token儲值制提供境內AI模型服務",
-      "summary": "緯謙科技推出主權AI平臺WiMaaS，利用國網中心GPU算力以Token儲值制提供境內AI模型服務。該平臺整合模型推論、API管理與AI治理，目前已有3款模型納入政府共同供應契約。",
-      "url": "https://www.ithome.com.tw/news/181521",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T15:16:00+08:00",
-      "keywords": [
-        "WiMaaS",
-        "主權AI",
-        "Token儲值制"
-      ],
-      "related": []
-    },
-    {
-      "title": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
-      "summary": "【資安日報】12月21日，國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清",
-      "url": "https://www.ithome.com.tw/news/181523",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T15:11:00+08:00",
-      "keywords": [
-        "資安",
-        "國泰世華",
-        "網銀",
-        "駭客攻擊"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13759,15 +13757,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
-      "count": 24,
+      "count": 26,
       "error": null
     },
     "nvidia_dev": {
@@ -13811,7 +13809,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
