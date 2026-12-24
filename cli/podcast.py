@@ -227,9 +227,13 @@ def _mentioned_release(title: str) -> list[tuple[str, str, int]]:
 
 
 def _flagship_key(title: str) -> str | None:
-    """旗艦模型發表的模型鍵（如 claude 5.6、gpt-ada）；實驗室須寫在模型名之前。"""
+    """旗艦模型發表的模型鍵（如 claude 5.6、gpt-ada）。
+
+    實驗室須寫在模型名之前；模型名是子句開頭時（「GPT-7 登場，OpenAI…」），寫在哪都算。
+    """
     for key, lab, position in _mentioned_release(title):
-        if re.search(lab, title[:position], re.IGNORECASE):
+        leads = not _CLAUSE_BREAK_RE.split(title[:position])[-1].strip(" 「『【《“‘\"'")
+        if re.search(lab, title if leads else title[:position], re.IGNORECASE):
             return key
     return None
 

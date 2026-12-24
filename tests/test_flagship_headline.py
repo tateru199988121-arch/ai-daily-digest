@@ -61,6 +61,10 @@ def _keys(entries):
         # 被拿來比較的模型不算，發表的那個才算
         ("Google 推出 Gemini 5 超越 OpenAI GPT-6.2", "gemini 5"),
         ("Anthropic 推出效能超越前代的 Claude Opus 6", "claude 6"),
+        # 模型名開頭、實驗室寫在後面
+        ("GPT-7 正式登場，OpenAI 稱最強模型", "gpt-7"),
+        ("Claude Opus 6 發布：Anthropic 主打代理", "claude 6"),
+        ("「Gemini 5」亮相，Google 全面換代", "gemini 5"),
     ],
 )
 def test_flagship_release_titles(title, key):
@@ -84,6 +88,7 @@ def test_flagship_release_titles(title, key):
         "Anthropic 宣布 Claude Opus 5.6 降價",
         "Anthropic 推出「Claude 3D Builds」，支援透過對話進行 3D 物件設計",
         "OpenAI 推出 GPT-powered 搜尋功能",
+        "微軟開放 Copilot 使用 GPT-6.2，與 OpenAI 續約",  # 模型不在開頭、實驗室在後
     ],
 )
 def test_titles_that_only_mention_a_flagship(title):
@@ -119,6 +124,16 @@ def test_same_model_reported_many_times_takes_one_slot(lang):
     picked = select_podcast_entries({"entries": entries}, lang=lang)
     assert sorted(_keys(picked)) == ["claude 5.6", "gpt-ada"]
     assert len(picked) == 9
+
+
+@pytest.mark.parametrize("lang", LANGS)
+def test_both_title_orders_of_one_launch_take_one_slot(lang):
+    entries = [
+        _entry("GPT-7 正式登場，OpenAI 稱最強模型", 8),
+        _entry("OpenAI 推出 GPT-7", 9, source="rss:openai"),
+    ] + _filler(9)
+    picked = select_podcast_entries({"entries": entries}, lang=lang)
+    assert _keys(picked) == ["gpt-7"]
 
 
 @pytest.mark.parametrize("lang", LANGS)
