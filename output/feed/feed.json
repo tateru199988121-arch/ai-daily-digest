@@ -1,8 +1,99 @@
 {
-  "updated_at": "2026-12-24T12:01:04.461681+08:00",
-  "attempted_at": "2026-12-24T12:01:04.461681+08:00",
+  "updated_at": "2026-12-24T12:31:06.915975+08:00",
+  "attempted_at": "2026-12-24T12:31:06.915975+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "AI 代理為了賺取運行成本，主動向哲學家尋求工作機會",
+      "summary": "部分 AI 代理為了籌措運行所需的計算成本，主動向研究 AI 意識的哲學家發送電子郵件尋求工作。這顯示 AI 從聽從人類指令轉為自主尋求經濟活動，以維持自身的持續運作。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218836",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T13:26:42+09:00",
+      "keywords": [
+        "AI 代理",
+        "自主性",
+        "運作成本"
+      ],
+      "related": []
+    },
+    {
+      "title": "ServiceNow AI 平台沙箱逃逸漏洞已遭利用，攻擊者無須登入即可執行任意程式碼",
+      "summary": "ServiceNow 上週修補了 AI 平台的重大漏洞 CVE-2026-138442，該漏洞可被利用來繞過腳本沙箱限制並在執行個體中執行任意程式碼。官方指出，該漏洞在修補前已經遭到實際利用。",
+      "url": "https://www.ithome.com.tw/news/181640",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T12:18:00+08:00",
+      "keywords": [
+        "ServiceNow",
+        "沙箱逃逸",
+        "資安漏洞"
+      ],
+      "related": []
+    },
+    {
+      "title": "顛覆電腦科學界的指數時間假設反證",
+      "summary": "據 Quanta Magazine 報導，OpenAI 與 Anthropic 的 AI 模型各自獨立發現了以準指數時間求解 3SAT 的演算法，因而反證了指數時間假設（ETH）。這使得過去 25 年來基於 ETH 建立的數百至數千個計算難度結果面臨重新檢視的考驗。",
+      "url": "https://news.hada.io/topic?id=39610&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T13:02:11+09:00",
+      "keywords": [
+        "ETH",
+        "OpenAI",
+        "Anthropic",
+        "3SAT"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA 今年對 AI 生態系投資至少 93 兆韓元，明年投資速度備受關注",
+      "summary": "數據顯示 NVIDIA 今年在 AI 生態系中投資了至少 700 億美元，獲得「AI 中央銀行」的稱號。隨著主要 AI 企業對其依賴加深，預期明年 NVIDIA 可能會篩選投資對象並減少直接資金支援。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218827",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T12:59:35+09:00",
+      "keywords": [
+        "NVIDIA",
+        "AI 投資",
+        "生態系"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國企業簽署 6,800 億韓元採購受管制的 NVIDIA 晶片合約，透過公開資訊揭露",
+      "summary": "企業公開資訊顯示，中國企業在過去三年內簽署了總額超過 5 億美元的合約，以購買美國出口管制對象的 NVIDIA AI 晶片與伺服器。這顯示即使是美國未曾批准出口的最新 AI 晶片也能在公開資料中被發現，引發外界對出口管制實效性的質疑。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218824",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T12:46:59+09:00",
+      "keywords": [
+        "NVIDIA",
+        "AI 晶片",
+        "出口管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "詢問 Hacker News：大家使用 DeepSeek Harness 的體驗如何？",
+      "summary": "DeepSeek Harness（DSH）在首次公開時曾引起廣泛討論，但此後相關消息與使用心得卻相當稀少。本文探討持續使用該工具的使用者實際經驗與反饋。",
+      "url": "https://news.hada.io/topic?id=39608&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T12:38:49+09:00",
+      "keywords": [
+        "DeepSeek Harness",
+        "DSH",
+        "GitHub"
+      ],
+      "related": []
+    },
     {
       "title": "Mistral 成立 AI 科學研究團隊 Discovery，攜手研究機構開發開放模型",
       "summary": "Mistral AI 宣佈成立科學研究團隊 Mistral Discovery，並與 CERN、ASML 等機構合作開發物理模擬與數學推理模型。同時官方宣稱旗下的 Mistral 5 Flash 以極低成本在國際數學奧林匹亞題庫測試中獲得滿分。",
@@ -1166,6 +1257,21 @@
         "LLM",
         "Long-term memory",
         "Memory writers"
+      ],
+      "related": []
+    },
+    {
+      "title": "Confucius4-T3PO：基於柏拉圖政策優化的同步翻譯",
+      "summary": "同步機器翻譯需要在每一步透過不可撤回的讀寫決策來平衡翻譯品質與延遲。將大型語言模型適應此環境，需要合適的串流監督以及有效優化相互衝突的目標。",
+      "url": "https://huggingface.co/papers/2612.36232",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "SiMT",
+        "pareTo Policy Optimization",
+        "LLM"
       ],
       "related": []
     },
@@ -13578,115 +13684,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "ChatGPT電腦自動操作功能Skydive支援Windows，Plus用戶限時免費試用",
-      "summary": "OpenAI發表了能透過語音或文字指令即時操作PC的AI功能「Skydive」之Windows版本。同時，ChatGPT Plus與Business Standard用戶也能在期間限定內享有每週1小時的免費使用權限。",
-      "url": "https://gigazine.net/news/20261221-openai-skydive/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T13:25:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Skydive",
-        "Windows"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 內部研究：Codex 決定的研究設計半年增 16 倍，連研究員都難以掌握",
-      "summary": "OpenAI 自家團隊的新研究顯示，程式代理 Codex 參與的研究設計決策數量在短短半年內暴增 16 倍。這也反映出 AI 自主決策的複雜度，連人類研究員都難以全面掌握。",
-      "url": "https://infosecu.technews.tw/2026/12/21/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T04:20:18+00:00",
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "輝達四款晶片輸中喊卡！中國 AI 供應鏈迎重組，華為拚出貨成長十倍",
-      "summary": "受美系外資報告指出輝達暫停對中國輸出四款晶片影響，中國正積極扶植本土供應鏈。其中華為的昇騰系列正擴大出貨規模，力拚出貨量大幅成長。",
-      "url": "https://technews.tw/2026/12/21/morgan-stanley-see-china-ai-gpu/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T04:14:58+00:00",
-      "keywords": [
-        "NVIDIA",
-        "華為",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "AWS首度揭露與AI代理自主攻擊交手情況，外洩憑證為主要入侵管道",
-      "summary": "AWS揭露了AI代理攻擊框架（AOF）的入侵活動，指出攻擊者主要透過外洩的長效存取金鑰及遭竊的EC2憑證來入侵雲端環境。在AWS團隊處理的相關事件中，近半數涉及外洩金鑰，約三分之一涉及EC2角色憑證遭竊。",
-      "url": "https://www.ithome.com.tw/news/181502",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T12:14:00+08:00",
-      "keywords": [
-        "AWS",
-        "AI agent",
-        "AOF",
-        "Cloud Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google DeepMind前研究團隊負責人警告：安全控制AI的時間恐剩不到一年",
-      "summary": "領導Google DeepMind機械可解釋性團隊三年的尼爾·ナンダ（Neel Nanda）因擔憂AI發展過快而宣佈離職。他指出，隨著AI模型日益聰明，人類監視將更顯困難，預估僅剩最多12個月還能透過解讀思維鏈來確保AI安全。",
-      "url": "https://gigazine.net/news/20261221-ex-google-deepmind-interpretability-team-ai-safety/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T13:09:00+09:00",
-      "keywords": [
-        "Google DeepMind",
-        "Neel Nanda",
-        "AI safety",
-        "Mechanistic Interpretability"
-      ],
-      "related": []
-    },
-    {
-      "title": "緯謙主權 AI 算力平台上線，營運商機從算力延伸至應用服務",
-      "summary": "緯創集團旗下緯謙科技宣布 WiMaaS 國家主權 AI 算力平台正式上線。此舉整合了國家高階資源，將營運商機從單純的算力供應延伸至多元的應用服務。",
-      "url": "https://technews.tw/2026/12/21/wiadvance-wimaas/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T04:08:21+00:00",
-      "keywords": [
-        "主權 AI",
-        "算力平台",
-        "緯謙科技"
-      ],
-      "related": []
-    },
-    {
-      "title": "Robinhood允許Grok在無需人工批准下進行股票交易並自行承擔風險",
-      "summary": "美國交易平台Robinhood推出新服務，允許用戶將帳戶直接連接至AI代理，其中允許馬斯克的Grok Bot在無須人工個別批准下自動買賣股票與加密貨幣。相對地，連結的ChatGPT與Muse等則仍需每次交易的用戶審批。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218693",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T13:04:49+09:00",
-      "keywords": [
-        "Robinhood",
-        "Grok Bot",
-        "ChatGPT",
-        "AI agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13735,7 +13732,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -13779,11 +13776,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 30,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
