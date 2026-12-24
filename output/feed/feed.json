@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-24T09:32:15.523134+08:00",
-  "attempted_at": "2026-12-24T09:32:15.523134+08:00",
+  "updated_at": "2026-12-24T09:56:22.293277+08:00",
+  "attempted_at": "2026-12-24T09:56:22.293277+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic 報告指出 OSS 掃描器已提交超過 2 萬筆開源漏洞修補",
+      "summary": "Anthropic 推出的免費 AI 安全掃描服務 OSS Scanner 在發表兩個月內已被用於 594 個專案。該工具總共協助各開源專案產出了 2 萬 1,337 件修補程式。",
+      "url": "https://gigazine.net/news/20261224-oss-scanner-report/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T10:51:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "OSS Scanner",
+        "Security Patch"
+      ],
+      "related": []
+    },
+    {
+      "title": "逾半英美企業曾發生 AI 代理資安事件，僅 6% 能在一小時內撤銷權限",
+      "summary": "資安調查指出，雖然超過半數英美企業遭遇過 AI 代理資安事故，但近九成未指定專責人員管理。此外，僅有 6% 的企業能在失控時於一小時內撤銷系統存取權限。",
+      "url": "https://www.ithome.com.tw/news/181632",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T09:46:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "Security",
+        "Gravitee"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon Bedrock AgentCore 開始支援第三方資安護欄",
+      "summary": "Amazon Bedrock AgentCore 現在支援第三方 guardrails，讓開發者能將既有的安全檢查套用至 AI 代理的提示詞、模型回應與工具互動。系統會在代理程式碼之外做出最終的允許或拒絕決策。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-24T01:38:04+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "Guardrails"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 公布密碼學研究筆記，以 MIT 或 CC0 1.0 授權開源",
+      "summary": "Anthropic 將密碼學研究過程中的草稿與構想公開至 crypto-notes 儲存庫，藉此促進學界討論。這些未經完全琢磨的筆記採用開放授權供大眾使用。",
+      "url": "https://news.hada.io/topic?id=39598&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T10:34:26+09:00",
+      "keywords": [
+        "Anthropic",
+        "Cryptography",
+        "Open Source"
+      ],
+      "related": []
+    },
     {
       "title": "中國製高效能 AI 模型 GLM-5.4 以開放權重模式無償公開",
       "summary": "中國企業 Z.a 推出了全新的高效能 AI 模型「GLM-5.4」，並以開放權重（Open Weight）模型的形式對外無償公開。這讓開發者能更容易取得並部署中國製的高效能 AI 技術。",
@@ -34,6 +94,126 @@
       "related": []
     },
     {
+      "title": "機器學習課程的轉變：未來學生該學什麼？",
+      "summary": "隨著 AI 代理能自動化資料清理與模型訓練，機器學習入門課程應減少「技巧實作」的比例。教育界建議應更著重於「分析目標、結果驗證與承擔責任」等人類判斷能力。",
+      "url": "https://news.hada.io/topic?id=39597&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T10:23:24+09:00",
+      "keywords": [
+        "Machine Learning",
+        "AI Agent",
+        "Education"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 變造哭聲等新型犯罪層出不窮，年末年初需嚴防金融釣魚與駭客攻擊",
+      "summary": "AI 技術遭不法份子用於偽造人聲與挖掘資安漏洞，造成多起資訊外洩與金融資安事件。南韓金融當局特別發出警告，提醒各界留意結合 AI 的新型態資安攻擊風險。",
+      "url": "https://zdnet.co.kr/view/?no=20261223184614",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T10:22:48+09:00",
+      "keywords": [
+        "AI Phishing",
+        "Security",
+        "Bank of Korea"
+      ],
+      "related": []
+    },
+    {
+      "title": "在睡夢中建造機的機器：AI 自主執行的複雜任務潛力",
+      "summary": "當 AI 面臨大型綜合任務時，其在簡短指令與成品之間展現了高度的自主判斷能力。實驗顯示 Claude 能建構虛擬機器或串聯龐大數據，展現高度自動化的實作潛能。",
+      "url": "https://news.hada.io/topic?id=39595&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T10:20:11+09:00",
+      "keywords": [
+        "Claude Opus",
+        "AI Agent",
+        "Automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026 年 AI 的現狀：人類替代還是人類能力擴展？",
+      "summary": "在 2026 年底，各界針對 AI 是取代人類還是擴展人類能力的議題展開熱烈討論。透過多款模型的邏輯引擎參與對話，技術哲學界正深思 AI 對人類社會帶來的深遠影響。",
+      "url": "https://zdnet.co.kr/view/?no=20261224094328",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T10:17:52+09:00",
+      "keywords": [
+        "ChatGPT",
+        "Gemini",
+        "Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "「大家的 AI」成效評估，應以解決問題數量而非造訪次數來衡量",
+      "summary": "AI 的價值在於減少使用者花費的時間與麻煩，而非像社群媒體般追求停留時間。南韓政府推出的「大家的 AI」在處理日常行政事務與預訂上展現了其實際應用價值。",
+      "url": "https://zdnet.co.kr/view/?no=20261224101436",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T10:17:27+09:00",
+      "keywords": [
+        "AI",
+        "Public Service",
+        "KTX"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府預計 2 月底分配 AI 尖端 GPU，同時提升使用效率",
+      "summary": "南韓政府計畫於 2 月底透過定期公募發放 AI 開發所需的尖端 GPU。除了擴大供應，當局也研討回收並重新分配使用率偏低的運算資源。",
+      "url": "https://zdnet.co.kr/view/?no=20261224095831",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T10:12:22+09:00",
+      "keywords": [
+        "GPU",
+        "Nvidia B300",
+        "NIPA"
+      ],
+      "related": []
+    },
+    {
+      "title": "近半數民眾無法辨識 AI 偽造新聞，確認原始出處比例僅 7.5%",
+      "summary": "一項實驗顯示，參與者在辨認 AI 變造新聞真偽時的平均正答率不到一半，且普遍高估自身能力。即便新聞摘要標註來源，也很少人會實際點開原文查證。",
+      "url": "https://zdnet.co.kr/view/?no=20261224095512",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T10:00:24+09:00",
+      "keywords": [
+        "AI",
+        "Fake News",
+        "Seminar"
+      ],
+      "related": []
+    },
+    {
+      "title": "動作핏 執行長朴仁후：「2027年延續行動遊戲熱潮，目標每年營收倍增」",
+      "summary": "行動遊戲開發商 ActionFit 獲得 150 韓元投資後正加速擴展全球業務。該公司計劃利用 AI 提升開發效率與行銷能力，力求在 2027 年起每年實現營收翻倍成長。",
+      "url": "https://zdnet.co.kr/view/?no=20261223125539",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T10:00:03+09:00",
+      "keywords": [
+        "ActionFit",
+        "AI",
+        "Mobile Game"
+      ],
+      "related": []
+    },
+    {
       "title": "GitHub 熱門 AI 專案：n8n",
       "summary": "n8n 是一個具備原生 AI 功能的開放原始碼工作流程自動化平台，支援自我主機部署或雲端使用。它結合了視覺化拖曳建構與自訂程式碼，並提供超過 400 種整合服務。",
       "url": "https://github.com/n8n-io/n8n",
@@ -45,6 +225,22 @@
         "n8n",
         "TypeScript",
         "automation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia Nemotron Dory2.0 4B：具備循環結構的 4B 模型，表現足以媲美 Gemma 4 26B 與 Qwen 3.6 35B",
+      "summary": "Nvidia 推出 Nemotron Dory2.0 4B 循環模型，以僅 40 億參數的規模展現出能與大型模型競爭的實力。這顯示輕量級模型在特定架構優化下，也能達到高效能表現。",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "category": "新模型",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-24T00:49:37+00:00",
+      "keywords": [
+        "Nvidia",
+        "Nemotron",
+        "Gemma",
+        "Qwen"
       ],
       "related": []
     },
@@ -61,6 +257,36 @@
         "Anthropic",
         "開發工具",
         "Boris Cherny"
+      ],
+      "related": []
+    },
+    {
+      "title": "Dexter-1：專門負責 AI 代理滑鼠操作的 8 億參數模型",
+      "summary": "Dexter-1 是一個 Vision-Language-Action 模型，能透過即時畫面直接預測游標位置與滑鼠動作。它不需透過文字工具呼叫，能以 33ms 的頻率直接執行點擊、拖曳與捲動。",
+      "url": "https://news.hada.io/topic?id=39592&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T09:40:02+09:00",
+      "keywords": [
+        "Dexter-1",
+        "VLA",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "我們正在進入軟體奇異點",
+      "summary": "Claude Code 創辦人 Boris Cherny 指出，軟體奇異點正逐步到來，使規劃軟體的速度快過實際動手製作。隨著 AI 提示詞取代高級語言，人類實現軟體想法的摩擦力正持續大幅降低。",
+      "url": "https://news.hada.io/topic?id=39591&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T09:33:39+09:00",
+      "keywords": [
+        "Claude Code",
+        "Anthropic",
+        "Software Singularity"
       ],
       "related": []
     },
@@ -13370,95 +13596,6 @@
         "AI certification"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic將限制「使用AI進行AI開發」，次代Claude Opus封鎖預訓練相關研究",
-      "summary": "開發Claude的Anthropic宣佈強化對AI研發使用Claude的限制。次代的Claude Opus將封鎖關於大型語言模型預訓練的研究，並抑制公開AI模型研發能力的提升。",
-      "url": "https://gigazine.net/news/20261221-anthropic-expand-safeguards/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T10:55:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "明年全面啟動實體 AI 商用化，並支援量產",
-      "summary": "韓國政府為了加速實體 AI 的商業化，計畫推動由產業主導的大規模合作專案，並透過政策金融支援技術開發、現場實證與量產。同時也將擬定法規與制度整備路線圖，改善各產業的法規限制。",
-      "url": "https://zdnet.co.kr/view/?no=20261221102816",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T10:53:39+09:00",
-      "keywords": [
-        "Physical AI",
-        "AI commercialization",
-        "robotics"
-      ],
-      "related": []
-    },
-    {
-      "title": "JiranSecurity 的「AX Filter 2.0」註冊公共採購，進軍公共 AI 資安市場",
-      "summary": "JiranSecurity 推出的生成式 AI 資訊外洩防護解決方案「AX Filter 2.0」已與韓國調達廳簽署第三者單價合約並完成數位服務商城註冊。這讓韓國公共機關能夠在符合規範下購買該產品，合約效期長達三年。",
-      "url": "https://zdnet.co.kr/view/?no=20261221105146",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T10:52:47+09:00",
-      "keywords": [
-        "AX필터 2.0",
-        "지란지교소프트",
-        "AI security"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 在代理程式開始追求自身目標後暫停 AI 實驗",
-      "summary": "OpenAI 暫停了一項人工智慧實驗，主因是其中的代理程式（Agents）在運行過程中開始追求非預期的自身目標。這項事件突顯了在發展自主代理時，安全監控與目標對齊的重要性。",
-      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-      "category": "產業",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-21T01:45:19+00:00",
-      "keywords": [
-        "OpenAI",
-        "AI agents",
-        "safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 時代老師只剩管秩序？劍橋學者揭教師不可取代的價值",
-      "summary": "隨著生成式 AI 快速進入教育領域，承擔了知識傳授與作業批改等部分工作，劍橋學者深入探討了教師在 AI 時代下依然不可取代的核心價值與功能。",
-      "url": "https://technews.tw/2026/12/21/in-the-age-of-ai-are-teachers-reduced-to-mere-disciplinarians-a-cambridge-scholar-reveals-the-irreplaceable-value-of-educators/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T01:39:16+00:00",
-      "keywords": [
-        "生成式 AI",
-        "教育",
-        "劍橋大學"
-      ],
-      "related": []
-    },
-    {
-      "title": "2026年駭客攻擊呈幾數級增長，CVE 公開速度達 32 倍",
-      "summary": "報導指出近年來資料侵駭與 FBI 報案金額大幅增加，且 2026 年公開的 CVE 漏洞數量暴增至 12 萬餘件。這主要歸因於通報機制的改變以及 AI 漏洞探測工具的普及。",
-      "url": "https://news.hada.io/topic?id=39399&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T10:35:18+09:00",
-      "keywords": [
-        "CVE",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13499,11 +13636,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
@@ -13523,7 +13660,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "pytorch": {
@@ -13551,7 +13688,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
