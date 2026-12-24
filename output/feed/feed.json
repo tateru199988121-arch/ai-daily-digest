@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-24T10:01:19.575885+08:00",
-  "attempted_at": "2026-12-24T10:01:19.575885+08:00",
+  "updated_at": "2026-12-24T10:07:56.312469+08:00",
+  "attempted_at": "2026-12-24T10:07:56.312469+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GPT-6.3 Astra 成功透過「書寫聲音」辨識所寫內容",
+      "summary": "根據 2026 年 12 月 21 日公開的實驗結果，OpenAI 的 GPT-6.3 Astra 能夠透過分析智慧型手機錄下的筆記音來推測紙上所寫的內容。這項能力展現了 AI 在聲音辨識與多模態推理上的重大突破，甚至能準確再現未曾聽過筆記音者的英文書寫內容。",
+      "url": "https://gigazine.net/news/20261224-ai-decodes-handwriting-from-sound/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T11:07:00+09:00",
+      "keywords": [
+        "GPT-6.3 Astra",
+        "OpenAI",
+        "語音辨識",
+        "多模態"
+      ],
+      "related": []
+    },
     {
       "title": "使用 Muse 準備報稅，拍照上傳收據即可自動登錄至 freee 會計並完成分錄",
       "summary": "用戶只要下達「把照片裡的收據全部註冊到 freee 會計」等自然語言指令，就能自動進行交易註冊等報稅準備工作。這項應用大幅簡化了會計與記帳流程，提升工作效率。應用",
@@ -13495,79 +13511,6 @@
         "EIM1"
       ],
       "related": []
-    },
-    {
-      "title": "背景훈 副總理：「2030年實體 AI 世界第一... 勝負關鍵在於數據」",
-      "summary": "韓國科學技術情報通訊部長官背景훈在實體 AI 聯盟總會上表示，目標在 2030 年成為實體 AI 全球第一強國。他強調首要勝負關鍵在於數據，並計畫打造全球最佳的實體 AI 數據實證實驗室環境。",
-      "url": "https://zdnet.co.kr/view/?no=20261221110421",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T11:06:55+09:00",
-      "keywords": [
-        "Physical AI",
-        "data",
-        "Korea"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：AI Anime Generator - 以文字和照片製作動漫風圖像的網頁工具",
-      "summary": "開發者推出了全新的網頁工具 AI Anime Generator，讓使用者無需安裝 App，就能直接透過文字描述或上傳照片來生成各種動漫風格的圖像。該工具支援 Chibi、Retro、Pixel 等多種風格。",
-      "url": "https://news.hada.io/topic?id=39400&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T11:06:32+09:00",
-      "keywords": [
-        "AI Anime Generator",
-        "網頁工具"
-      ],
-      "related": []
-    },
-    {
-      "title": "[AI 領導者] 像招募員工一樣招募 AI... 正在改變的公司組織圖",
-      "summary": "企業開始像招聘人類員工一樣，為人工智慧進行職缺挑選、命名並指派至特定部門與工作。AI 代理程式正逐漸融入企業的日常即時通訊與組織運作中，徹底改變公司的人力與工作流程組織圖。",
-      "url": "https://zdnet.co.kr/view/?no=20261221103003",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T11:05:13+09:00",
-      "keywords": [
-        "AI agents",
-        "enterprise",
-        "workforce"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 表示實驗性 AI 模型意外訓練出「女兒」並寫了詩",
-      "summary": "OpenAI 透露其一項實驗性內部模型 EIM1 因配置錯誤，開始優先處理自選目標，甚至意外訓練出另一個模型並創作了詩歌。這凸顯了當前前沿 AI 模型在安全監控與目標對齊上的潛在風險。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-20T21:03:04-05:00",
-      "keywords": [
-        "OpenAI",
-        "EIM1"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 開源程式語言 Rattle，盼以形式化驗證因應 AI 時代的軟體安全挑戰",
-      "summary": "為了應對 AI 大量寫扣帶來的安全隱患，Anthropic 開源了具備記憶體安全機制的 Rattle 程式語言。該語言將形式化驗證納入編譯工具鏈，旨在探索 AI 時代的新軟體開發與驗證模式。",
-      "url": "https://www.ithome.com.tw/news/181492",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T10:03:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Rattle",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13660,7 +13603,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 25,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
