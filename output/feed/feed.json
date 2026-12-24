@@ -1,8 +1,83 @@
 {
-  "updated_at": "2026-12-24T13:01:25.853360+08:00",
-  "attempted_at": "2026-12-24T13:01:25.853360+08:00",
+  "updated_at": "2026-12-24T13:31:50.436040+08:00",
+  "attempted_at": "2026-12-24T13:31:50.436040+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "「只需登入 150 次」... 37 萬筆公共數據的 AI 應用性仍然不足",
+      "summary": "韓國公共數據入口網站雖註冊了 37 萬筆資料，但對 AI 的應用仍存在許多限制。專家指出，除了單純開放外，還需要重新整理資料，以實現 AI 代理的搜尋、存取、結合與重複使用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218834",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T14:21:14+09:00",
+      "keywords": [
+        "Public Data",
+        "AI Agent",
+        "NIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cloudflare 修改「不使用客戶資料進行 AI 訓練」的說法引發議論",
+      "summary": "提供網站加速與安全服務的 Cloudflare，被發現從官方說明頁面中刪除了「客戶不必擔心其資料被用於大型語言模型訓練」的相關描述。這項更動在 Hacker News 社群上引起了熱烈議論。",
+      "url": "https://gigazine.net/news/20261224-cloudflare-approach-to-responsible-ai/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T14:20:00+09:00",
+      "keywords": [
+        "Cloudflare",
+        "LLM",
+        "AI Training"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 新模型不再保證 JSON 輸出符合指定格式，規格不符仍計費",
+      "summary": "Claude Opus 5.6 與 Sonnet 5.6 調整了結構化輸出機制，即使 JSON 格式不符，API 仍可能回報成功並進行計費。這迫使開發者必須主動檢查模型停止生成的原因，以避免資料處理結果誤判。",
+      "url": "https://www.ithome.com.tw/news/181643",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T13:04:00+08:00",
+      "keywords": [
+        "Claude Opus 5.6",
+        "JSON",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 呼籲美國成立聯邦 AI 監管機構，為超級智慧設定能力上限",
+      "summary": "OpenAI 執行長 Sam Altman 呼籲美國政府成立聯邦 AI 監管機構，以制定共同的安全標準。此舉旨在為未來的超級智慧（Superintelligence）設定能力上限。",
+      "url": "https://www.ithome.com.tw/news/181648",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T13:03:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "Sam Altman",
+        "AI Regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Opus 5.6 拒絕回答一半數學評估問題，引發數學家反彈",
+      "summary": "Anthropic 的最新模型 Claude Opus 5.6 在數學基準測試中拒絕回答半數問題。為了防止密碼破解而引入的安全機制，限制了正常的數學研究，引發了密碼學家與數學家的反彈。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218838",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T13:58:07+09:00",
+      "keywords": [
+        "Claude Opus 5.6",
+        "MathArena",
+        "Anthropic"
+      ],
+      "related": []
+    },
     {
       "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM",
       "summary": "Google Research公布正在開發的多代理人研究系統Model Specializer，旨在協助缺乏機器學習工程背景的領域專家。該系統能利用自有資料來調校大型語言模型，降低專業應用的門檻。",
@@ -30,6 +105,22 @@
         "SAP",
         "Pigment",
         "收購"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：AIRLean - 使用 Lean 4 尋找 Metal GPU 核心錯誤的工具",
+      "summary": "在 Mac 上執行 MLX、PyTorch MPS 或 llama.cpp 等工具時，常遇到 GPU 核心出錯卻無報錯且結果默默損壞的情況。開發者透過 Lean 4 驗證 GPU 核心以解決此問題，提供類似 TensorLean 的驗證方法。",
+      "url": "https://news.hada.io/topic?id=39611&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T13:43:02+09:00",
+      "keywords": [
+        "AIRLean",
+        "Lean 4",
+        "Metal GPU",
+        "PyTorch MPS"
       ],
       "related": []
     },
@@ -136,6 +227,21 @@
         "NVIDIA",
         "AI 晶片",
         "出口管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "如何使用 500 筆答案資料訓練專屬的決策模型",
+      "summary": "在需要大量重複相同判斷的業務中，相較於通用 LLM，直接訓練業務專屬的決策模型更具優勢。決策模型作為一種通用分類器，能返回給定選項為正確答案的機率，而非生成自由形式的文字。",
+      "url": "https://news.hada.io/topic?id=39609&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T12:41:49+09:00",
+      "keywords": [
+        "Decision Model",
+        "LLM",
+        "OpenRouter"
       ],
       "related": []
     },
@@ -1362,6 +1468,36 @@
         "Robot-Use Agents",
         "World Model",
         "Zero-Shot"
+      ],
+      "related": []
+    },
+    {
+      "title": "Roll-JEPA：在不失控的情況下壓縮世界",
+      "summary": "研究人員推出了 Roll-JEPA，這是一種簡單且高效的聯合嵌入預測架構，用於隱式表示壓縮。這項技術旨在為機器人操作學習緊湊的表征，在抑制與任務無關的變化的同時，保留對控制至關重要的資訊。",
+      "url": "https://huggingface.co/papers/2612.37438",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Roll-JEPA",
+        "Joint-Embedding",
+        "Robot Manipulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "ALBUM：透過統一匹配進行資產定位",
+      "summary": "本文介紹了 ALBUM，這是一種前饋模型，用於從多視角 RGB 圖像、點提示和資產庫進行實例級幾何重建。每個重建的物件都透過預測的 7-DoF 姿勢放置在共享的場景坐標系中的庫資產來表示。",
+      "url": "https://huggingface.co/papers/2612.39740",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "ALBUM",
+        "Geometric Reconstruction",
+        "Multi-view RGB"
       ],
       "related": []
     },
@@ -13506,164 +13642,6 @@
         "生產力"
       ],
       "related": []
-    },
-    {
-      "title": "整體就業增加但青年層減少，NIA 發布 AI 職業群分析報告",
-      "summary": "南韓智慧資訊社會振興院（NIA）發布報告指出，依 AI轉型特性分類的 5 種國內職業中，有 4 種的青年就業保險人數呈現減少。這顯示出雖然整體年齡層的就業人數增加，但青年層在 AI 時代的就業面臨不同挑戰。",
-      "url": "https://zdnet.co.kr/view/?no=20261221142235",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T14:23:10+09:00",
-      "keywords": [
-        "NIA",
-        "AI 轉型",
-        "就業",
-        "生成式 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 搶電雙面刃，MIT 揭 SpaceX 資料中心空污代價",
-      "summary": "AI 資料中心大量導入天然氣發電以維持運作，卻也帶來了不容忽視的空氣污染問題。麻省理工學院（MIT）透過衛星觀測，揭露了 SpaceX 資料中心背後帶來的空污代價。",
-      "url": "https://technews.tw/2026/12/21/ai-power-demand-mit-natural-gas-pollution-risks/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T05:23:08+00:00",
-      "keywords": [
-        "AI 資料中心",
-        "MIT",
-        "空污"
-      ],
-      "related": []
-    },
-    {
-      "title": "KT 與延世醫療院透過醫療數據標準化建構「開放式醫療 AI 生態系」",
-      "summary": "KT 與延世醫療院合作啟動「AI-Ready 平台」建構計畫，將醫院內的醫療資料標準化。此舉旨在打造安全連結各類 AI 服務的環境，推動開放式醫療 AI 生態系。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218698",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T14:22:31+09:00",
-      "keywords": [
-        "KT",
-        "醫療 AI",
-        "AI-Ready 平台"
-      ],
-      "related": []
-    },
-    {
-      "title": "Epic Games遊戲開發全面押注AI，但禁止用於《要塞英雄》AI訓練",
-      "summary": "Epic Games宣布全面將AI應用於遊戲開發，卻同時禁止將旗下遊戲的程式碼與內容用於生成式AI訓練。此舉遭外界批評存在雙重標準。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218701",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T14:20:22+09:00",
-      "keywords": [
-        "Epic Games",
-        "Fortnite",
-        "生成式AI",
-        "AI Training"
-      ],
-      "related": []
-    },
-    {
-      "title": "輝達「ARC-PRO」首次引入南韓，AI-RAN 實驗網路啟動",
-      "summary": "南韓智慧資訊社會振興院（NIA）在 5G 開放測試實驗室建構並啟動了 AI 無線接取網路（AI-RAN）研究實驗網路，這是國內首次引入輝達的「ARC-PRO」。此舉讓國內機構無需購買昂貴的 GPU 伺服器即可測試 AI 對基地台通訊品質的影響。",
-      "url": "https://zdnet.co.kr/view/?no=20261221140858",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T14:08:58+09:00",
-      "keywords": [
-        "NVIDIA",
-        "ARC-PRO",
-        "AI-RAN",
-        "NIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "呼籲三星與SK成為打破青年就業冰河期的破冰船",
-      "summary": "評論指出，南韓政府為 AI 時代投入大量資源支持大企業，但大企業在獲利同時卻擴大優離並大幅減少青年新進職缺。文章強調青年就業對國家未來的重要性，呼籲企業增加青年雇用。",
-      "url": "https://zdnet.co.kr/view/?no=20261218170443",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T14:06:51+09:00",
-      "keywords": [
-        "三星",
-        "SK",
-        "青年就業",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic限制用Claude研究LLM預訓練，Hugging Face執行長批「非常糟的決定」",
-      "summary": "Anthropic宣布從下一代Opus開始封鎖LLM預訓練研究且自家內部不受限，引發爭議。Hugging Face執行長Clement Delangue公開直言這是個非常糟的決定。",
-      "url": "https://www.inside.com.tw/article/43223-anthropic-claude-opus-block-llm-pretraining",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-21T13:06:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "LLM",
-        "Hugging Face"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic下一代Opus將封鎖LLM預訓練研究，遭開發者抵制並推MITNC條款反制",
-      "summary": "Anthropic宣布下一代Claude Opus將限制用於大型語言模型（LLM）的預訓練研究，但內部研究不受限。此政策引發開發者退訂抵制，甚至有人提出MITNC授權條款將其排除在外。",
-      "url": "https://www.ithome.com.tw/news/181503",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T13:05:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus",
-        "LLM",
-        "MITNC"
-      ],
-      "related": []
-    },
-    {
-      "title": "Perplexity推出跨模型程式設計代理人，搶攻GitHub Copilot與Cursor市場",
-      "summary": "Perplexity推出名為Perplexity for Engineering的程式設計代理人，支援工程師在開發時切換AI模型，並安排不同模型分工撰寫與審查程式碼。此舉將直接與GitHub Copilot及Cursor展開競爭。",
-      "url": "https://www.ithome.com.tw/news/181507",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T13:04:00+08:00",
-      "keywords": [
-        "Perplexity",
-        "Perplexity for Engineering",
-        "GitHub Copilot",
-        "Cursor"
-      ],
-      "related": []
-    },
-    {
-      "title": "「為成為世界第一須擺脫平台依賴」物理AI聯盟聚焦明年實證",
-      "summary": "南韓科學技術情報통신부副總理裴慶勳在物理AI聯盟總會上強調，外國平台依賴會阻礙K-物理AI成為世界第一，並點出世界模型、機器人基礎模型等平台技術的開發與在地實證為成敗關鍵。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218688",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T14:03:41+09:00",
-      "keywords": [
-        "物理AI",
-        "Platform",
-        "K-AI",
-        "Robotics"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13704,7 +13682,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 17,
       "error": null
     },
     "hn": {
@@ -13712,7 +13690,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 14,
+      "count": 16,
       "error": null
     },
     "nvidia_dev": {
@@ -13756,7 +13734,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 13,
       "error": null
     },
     "inside_tw": {
