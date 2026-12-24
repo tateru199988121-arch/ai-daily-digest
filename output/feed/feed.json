@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-24T23:03:18.551086+08:00",
-  "attempted_at": "2026-12-24T23:03:18.551086+08:00",
+  "updated_at": "2026-12-25T00:01:19.152690+08:00",
+  "attempted_at": "2026-12-25T00:01:19.152690+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "熱門待辦事項應用程式 Things 現已支援 ChatGPT 與 Claude",
+      "summary": "使用者現在可以透過偏好的 AI 助理在 Things 中建立待辦事項、組織專案並管理日程。這項整合讓日常任務管理變得更加便利且自動化。",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "keywords": [
+        "Things",
+        "ChatGPT",
+        "Claude"
+      ],
+      "related": []
+    },
     {
       "title": "離開座位也能持續工作的 AI 編碼代理「Octomind」，透過設定檔控制解決等待批准的問題",
       "summary": "在使用 AI 編碼時，常因頻繁要求人工批准導致處理中斷，開源 AI 編碼代理「Octomind」透過設定檔與預算上限來定義控制規則，讓背景執行的常駐程式或 CI 自動完成測試與工作。這解決了開發者不在電腦前時進度停滯的痛點。",
@@ -13802,117 +13817,6 @@
         "Transformer"
       ],
       "related": []
-    },
-    {
-      "title": "Google 2026 年 70 個最具幫助的技巧與提示",
-      "summary": "Google 發布了 2026 年的 70 個實用技巧與提示彙整，橫跨九個不同主題。搭配 3D 日常物品的動畫橫幅展示了這些內容，旨在幫助用戶更有效地運用各項工具。",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:google_ai",
-      "published_at": "2026-12-21T16:00:00+00:00",
-      "keywords": [
-        "Google",
-        "tips",
-        "prompts"
-      ],
-      "related": []
-    },
-    {
-      "title": "yubikey-agent v0.2.0 發布，開始支援量子抗性 SSH 金鑰",
-      "summary": "yubikey-agent v0.2.0 新增支援在現有與未來推出的 YubiKey 硬體上生成量子抗性 SSH 金鑰。工具會自動引導伺服器選擇最安全的金鑰類型，並透過混合金鑰機制維持相容性。",
-      "url": "https://news.hada.io/topic?id=39439&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T00:51:41+09:00",
-      "keywords": [
-        "YubiKey",
-        "SSH",
-        "Quantum Resistance",
-        "Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "skills.sh 上有 4 千個帶有惡意 agent 技能的程式散布 Windows 竊密軟體",
-      "summary": "平台 skills.sh 上出現了 4 千個含有惡意程式碼的 agent 技能，會對 Windows 系統植入資訊竊取工具。這顯示了自動化 agent 相關生態系在供應鏈安全上面臨重大威脅。",
-      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-21T15:50:02+00:00",
-      "keywords": [
-        "agent",
-        "Windows",
-        "infostealer",
-        "security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 開始讓用戶窺探 Muse 記錄的個人對話與興趣",
-      "summary": "Meta 引入 Interests 連接器，將用戶與 AI 服務 Muse 對話中所了解的興趣分享至 Instagram 和 Facebook。此舉旨在提供個人化內容與購物推薦，並顯示相關的自定義廣告。",
-      "url": "https://news.hada.io/topic?id=39438&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T00:48:40+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI",
-        "Personalization"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發表 Voyager：透過最新 AI 模型協助企業與研究機構解決難題的合作計劃",
-      "summary": "OpenAI 啟動 Voyager 計劃，與少數企業和研究機構合作將先進 AI 應用於研發，並提供首款模型 GPT-Ada。實驗顯示，由其設計的 64 位元 RISC-V CPU 核心平均吞吐量達到基準的 5 倍。",
-      "url": "https://news.hada.io/topic?id=39437&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T00:45:41+09:00",
-      "keywords": [
-        "OpenAI",
-        "Voyager",
-        "GPT-Ada",
-        "RISC-V"
-      ],
-      "related": []
-    },
-    {
-      "title": "SEG 솔라，在德州建設基於AI的完全自動化4GW模組廠",
-      "summary": "美國太陽能製造商SEG 솔라宣佈在德州休斯頓建立第四座模組廠，同時也是其第一座完全自動化AI智慧工廠。該4GW設施將專門生產異質接面（HJT）模組。",
-      "url": "https://zdnet.co.kr/view/?no=20261222001004",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T00:10:04+09:00",
-      "keywords": [
-        "SEG 솔라",
-        "AI",
-        "智慧工廠",
-        "太陽能"
-      ],
-      "related": []
-    },
-    {
-      "title": "JetBrains 發表後繼 IDE 產品群「JetBrains Focus」，基本免費並內建 AI 代理",
-      "summary": "JetBrains 宣佈推出旨在取代現有 IDE 產品線的新工具「JetBrains Focus」。該產品基本免費，支援所有主流程式語言，並標準內建 AI 代理功能。",
-      "url": "https://www.publickey1.jp/blog/26/jetbrainsidejetbrains_focusai.html",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_publickey",
-      "published_at": "2026-12-21T15:05:17+00:00",
-      "keywords": [
-        "JetBrains",
-        "Focus",
-        "IDE",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13945,11 +13849,11 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -14001,11 +13905,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
@@ -14017,7 +13921,7 @@
       "error": null
     },
     "jp_publickey": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "jp_gigazine": {
