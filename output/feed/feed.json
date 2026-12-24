@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-24T16:01:33.003810+08:00",
-  "attempted_at": "2026-12-24T16:01:33.003810+08:00",
+  "updated_at": "2026-12-24T16:31:24.332440+08:00",
+  "attempted_at": "2026-12-24T16:31:24.332440+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Meatbox擴大AI業務員服務，透過對話完成肉品訂購與結算",
+      "summary": "肉品流通平台Meatbox全面推出基於AI的業務員服務「AI.M」，為營業戶提供便利。使用者可透過對話查詢當日肉品行情、比較價格並直接進行訂購與結算。",
+      "url": "https://zdnet.co.kr/view/?no=20261224170554",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T17:24:52+09:00",
+      "keywords": [
+        "Meatbox",
+        "AI.M",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "數發部徵求出版社無償提供AI訓練語料引發爭議，出版界要求付費",
+      "summary": "數發部向出版界徵求無償AI訓練語料引發出版界不滿與批評，業界要求必須付費授權。此外，著作權法的授權範圍也成為除了付費機制之外的另一道關鍵門檻。",
+      "url": "https://www.inside.com.tw/article/43249-moda-sovereign-ai-corpus-publishers-free-licensing-dispute-copyright-act-article-37-newsweek-openai",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-24T16:16:00+08:00",
+      "keywords": [
+        "數發部",
+        "AI訓練語料",
+        "著作權"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Code團隊放棄長期路線圖：打造什麼比寫扣更重要",
+      "summary": "Anthropic的Claude Code開發團隊因AI加速開發而放棄了6個月的長期產品開發藍圖。他們指出，隨著軟體開發速度超越規劃速度，開發者的核心工作已轉為決定產品方向與驗證結果。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218841",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-24T17:05:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Code",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "SK海力士買下首爾江南前美蒂恩酒店舊址，推進興建新大樓",
+      "summary": "SK海力士為了確保業務據點，正式簽約買下位於首爾江南區的前美蒂恩酒店舊址以興建新大樓。此舉有助於擴展其在首爾的辦公與研發能量，強化企業營運布局。",
+      "url": "https://zdnet.co.kr/view/?no=20261224163746",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T16:40:45+09:00",
+      "keywords": [
+        "SK하이닉스",
+        "신사옥",
+        "반도체"
+      ],
+      "related": []
+    },
     {
       "title": "World Labs 推出單張圖片生成都市級 3D 空間模型，騰訊也加入戰局",
       "summary": "World Labs 發布了全新世界模型「Martel」，僅需一張圖片就能在約一分鐘內生成 10 公尺規模的 3D 空間。同時騰訊也展示了運用編程代理生成與修改 3D 空間的世界模型。",
@@ -2102,6 +2162,21 @@
         "video editing",
         "3D scene",
         "coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "EmbodiGrade：從實驗室技能到真實世界工作的具體化泛化基準",
+      "summary": "這篇研究探討具體化人工智慧模型在泛化能力上的評估挑戰，指出目前基準過度依賴任務微調。透過將具體化泛化進行分解，有助於推動基礎模型在真實世界任務中的應用。",
+      "url": "https://huggingface.co/papers/2612.34004",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "EmbodiGrade",
+        "embodied generalization",
+        "foundation models"
       ],
       "related": []
     },
@@ -13640,83 +13715,6 @@
         "ARTEX"
       ],
       "related": []
-    },
-    {
-      "title": "Leopalace21等32家房地產企業AI應用案例集發布，涵蓋使用工具與效果評估條件",
-      "summary": "Kurumi Buddy開始免費提供彙整國內外32家房地產仲介與租賃管理公司AI導入案例的資料。內容包含所使用的工具、效果測量條件以及AI與負責人的角色分工。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news029.html",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-21T17:30:00+09:00",
-      "keywords": [
-        "AI",
-        "房地產",
-        "導入案例"
-      ],
-      "related": []
-    },
-    {
-      "title": "阿里巴巴AI年化營收突破6兆韓元，影片生成模型帶動成長",
-      "summary": "阿里巴巴的AI模型與應用業務年化重複營收突破45億美元，自5月以來在短短7個月內成長近4倍。其中本月推出的影片生成模型「HappyWan」加速了營收增長，提前達成財年目標。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218722",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T17:21:51+09:00",
-      "keywords": [
-        "阿里巴巴",
-        "HappyWan",
-        "ARR"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 釋出 896 頁手稿，宣稱解開「BSD 猜想」關鍵部分",
-      "summary": "OpenAI 近日釋出長達 896 頁的手稿，宣稱旗下未公開的內部模型在數學領域取得重大突破。該模型成功證明了貝赫和斯維訥通-戴爾猜想（BSD 猜想）的關鍵部分。",
-      "url": "https://technews.tw/2026/12/21/openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T08:20:23+00:00",
-      "keywords": [
-        "OpenAI",
-        "BSD 猜想",
-        "數學"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國製 AI 駭客工具「Artex」遭全球駭客濫用，攻擊日本企業等目標",
-      "summary": "原本用於尋找資安問題的中國製 AI 駭客工具「Artex」遭到全球駭客惡意濫用。該工具已被用於針對金融、政府及科技企業（包含日本企業）的網路攻擊中。",
-      "url": "https://gigazine.net/news/20261221-artex-weapon-for-global-hacker/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T17:15:00+09:00",
-      "keywords": [
-        "Artex",
-        "AI",
-        "資安",
-        "駭客"
-      ],
-      "related": []
-    },
-    {
-      "title": "「MIT + NO CLAUDE 授權」爆紅，抗議 Anthropic AI 研究限制",
-      "summary": "因不滿 Anthropic 限制使用 Claude 進行 LLM 事前學習研究，開發者推出了禁止 Anthropic 使用的「MIT + NO CLAUDE License」。該專案在 GitHub 公開僅兩天就獲得 1 萬 5700 個星標，引發社群熱烈反響。",
-      "url": "https://gigazine.net/news/20261221-mit-no-claude-license/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T17:02:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "GitHub",
-        "MITNC-1.0"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13761,11 +13759,11 @@
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 19,
       "error": null
     },
     "hf_papers": {
-      "count": 26,
+      "count": 27,
       "error": null
     },
     "nvidia_dev": {
@@ -13809,11 +13807,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 4,
       "error": null
     },
     "jp_itmedia_ai": {
