@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-24T11:31:01.232640+08:00",
-  "attempted_at": "2026-12-24T11:31:01.232640+08:00",
+  "updated_at": "2026-12-24T12:01:04.461681+08:00",
+  "attempted_at": "2026-12-24T12:01:04.461681+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Mistral 成立 AI 科學研究團隊 Discovery，攜手研究機構開發開放模型",
+      "summary": "Mistral AI 宣佈成立科學研究團隊 Mistral Discovery，並與 CERN、ASML 等機構合作開發物理模擬與數學推理模型。同時官方宣稱旗下的 Mistral 5 Flash 以極低成本在國際數學奧林匹亞題庫測試中獲得滿分。",
+      "url": "https://www.inside.com.tw/article/43244-mistral-discovery-ai-science-research-team-open-models-cern-asml",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-24T11:35:00+08:00",
+      "keywords": [
+        "Mistral Discovery",
+        "Mistral AI",
+        "CERN",
+        "ASML"
+      ],
+      "related": []
+    },
+    {
+      "title": "近萬項惡意 AI 技能湧入 skills.sh 平臺，攻擊者企圖搶占排行榜散布竊資程式",
+      "summary": "資安公司 JFrog 發現攻擊者大量建立假冒熱門工具的 AI 技能並推升排行榜，藉此誘使 AI 程式開發代理執行惡意程式。這會導致 Windows 使用者瀏覽器密碼、Cookie 及加密貨幣錢包資料外洩。",
+      "url": "https://www.ithome.com.tw/news/181638",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T11:34:00+08:00",
+      "keywords": [
+        "skills.sh",
+        "JFrog",
+        "malicious AI skills",
+        "infostealer"
+      ],
+      "related": []
+    },
     {
       "title": "支援語音指令自動操作 Mac 的 AI 工具「Hover」問世，可代替人類執行滑鼠與鍵盤輸入",
       "summary": "法國 AI 新創公司 H Company 推出了能夠透過語音指令自動操作 Mac 的 AI 工具「Hover」。該工具能代替人類執行滑鼠點擊與文字輸入等複雜操作。",
@@ -62,6 +94,21 @@
         "Claude",
         "Bitcoin",
         "Zcash"
+      ],
+      "related": []
+    },
+    {
+      "title": "코드프레소 與 상명대학교 簽署 AI 及數據驅動教育與業務創新合作備忘錄",
+      "summary": "南韓 AI 能力評估與教育專業企業 코드프레소 與上명대학교簽署 M.O.U.，雙方將合作推動 AI 與數據驅動的業務創新及教育資訊體系高升。此舉也將透過產學交流發掘優秀人才並串聯至就業。",
+      "url": "https://zdnet.co.kr/view/?no=20261224121003",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T12:10:03+09:00",
+      "keywords": [
+        "CodePresso",
+        "Sangmyung University",
+        "AI Education"
       ],
       "related": []
     },
@@ -173,6 +220,22 @@
         "Gemini",
         "語音助理",
         "AI 異常"
+      ],
+      "related": []
+    },
+    {
+      "title": "美歐逾 130 家航太國防供應鏈遭鎖定，駭客透過 AI 大規模掃描 JFrog Artifactory 伺服器",
+      "summary": "資安公司 Hunt.io 揭露駭客利用 AI 代理及自動化滲透測試框架，鎖定美歐超過 130 家航太及國防供應鏈組織。攻擊者部署 Hermes 與 ARTEX 兩套 AI 框架來自動蒐集資產、分析漏洞並執行攻擊。",
+      "url": "https://www.ithome.com.tw/news/181637",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T10:48:00+08:00",
+      "keywords": [
+        "JFrog Artifactory",
+        "AI agents",
+        "Hermes",
+        "ARTEX"
       ],
       "related": []
     },
@@ -298,6 +361,22 @@
         "Opus 5.6",
         "Anthropic",
         "Elo"
+      ],
+      "related": []
+    },
+    {
+      "title": "CES 2027 展前前瞻：세라젬 與 바디프랜드 展開 헬스케어 競賽",
+      "summary": "南韓健康醫療企業 세라젬（Ceragem）與 바디프랜드（Bodyfriend）將在 CES 2027 提出不同的技術解法。세라젬主打基於實體 AI 的「AI 웰니스 홈」居家空間整合，바디프랜드則專注於擴大商用健康機器人的活動範圍。",
+      "url": "https://zdnet.co.kr/view/?no=20261224100651",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-24T11:35:16+09:00",
+      "keywords": [
+        "CES 2027",
+        "Ceragem",
+        "Bodyfriend",
+        "AI Wellness Home"
       ],
       "related": []
     },
@@ -1136,6 +1215,51 @@
       "related": []
     },
     {
+      "title": "從代理軌跡進行無環境學習與瓶頸上採樣",
+      "summary": "語言代理常部署在複雜環境中並留下軌跡，但為強化學習重建環境往往不切實際。本研究探討如何透過瓶頸上採樣，在沒有實際環境的狀況下從軌跡進行有效學習。",
+      "url": "https://huggingface.co/papers/2612.38896",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Language agents",
+        "reinforcement learning",
+        "Environment-Free Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "DMap：用於精確 3D 重建的高效密集匹配與集束調整",
+      "summary": "深度 3D 模型具備顯著的全域強韌性，但直接回歸會帶來資訊瓶頸並捨棄亞像素幾何約束。本研究提出 DMap 來實現高效且精確的 3D 重建與密集對應。",
+      "url": "https://huggingface.co/papers/2612.35478",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "DMap",
+        "3D Reconstruction",
+        "Dense Matching"
+      ],
+      "related": []
+    },
+    {
+      "title": "Touch-AoE：自我中心手部操作的聯合觸覺與幾何建模",
+      "summary": "人類的自我中心影片捕捉了大規模的靈巧操作，機器人從中學習需要手物接觸與觸覺變化的監督。Touch-AoE 透過測得的幾何形狀與觸覺統一了此類監督。",
+      "url": "https://huggingface.co/papers/2612.37032",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Touch-AoE",
+        "Tactile Modeling",
+        "Egocentric Hand Manipulation"
+      ],
+      "related": []
+    },
+    {
       "title": "《Claude 技能指南》上市，教導如何將 AI 互動系統化",
       "summary": "韓빛미디어가 출간한 신간은 AI와의 반복적인 상호작용을 스킬 파일로 체계화하여 프롬프트 입력을 줄이고 일의 질을 높이는 방법을 다룬다. 저자가 제공하는 40개의 실무 스킬을 통해 직장인부터 창업자까지 AI 활용 역량을 높일 수 있다。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218564",
@@ -1147,6 +1271,21 @@
         "Claude",
         "프롬프트",
         "AI 스킬"
+      ],
+      "related": []
+    },
+    {
+      "title": "閘控與高階 Delta 學習",
+      "summary": "深層 Delta 學習（DDL）在每個子層修正一個鍵值預測，同時保持殘差狀態不變。本研究從共同的加權 ridge 迴歸目標推導出兩種擴充方法，包含閘控 Delta 學習（GDL）。",
+      "url": "https://huggingface.co/papers/2612.38228",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Delta Learning",
+        "GDL",
+        "ridge regression"
       ],
       "related": []
     },
@@ -1542,6 +1681,21 @@
       "keywords": [
         "security bounty",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Palo Alto Networks 將收購 Terra Security 以應對 AI 安全威脅",
+      "summary": "Palo Alto Networks 表示，這項併購將有助於組織在 AI 攻擊者利用安全漏洞之前進行修補。這有助於企業在面臨自動化 AI 攻擊時提前防範風險。",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-23T18:12:10+00:00",
+      "keywords": [
+        "Palo Alto Networks",
+        "Terra Security",
+        "AI security"
       ],
       "related": []
     },
@@ -13533,170 +13687,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "校園吹起反 AI 風潮，LinkedIn 創辦人警告：Z 世代別錯失最大求職優勢",
-      "summary": "LinkedIn 共同創辦人里德·霍夫曼指出，大學校園裡出現了對人工智慧抱持反對的風潮。他警告 Z 世代年輕人切勿因此錯失當前最大的求職與職場優勢。",
-      "url": "https://technews.tw/2026/12/21/linkedin-founder-warns-students-rejecting-ai-risk-competitiveness/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T04:00:58+00:00",
-      "keywords": [
-        "LinkedIn",
-        "Z 世代",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "SCSK推出解決AI停留在PoC階段問題的AWS版數據基礎設施服務",
-      "summary": "SCSK推出了「NebulaShift AI-Ready データ基盤」AWS版，旨在解決企業在導入AI時常遇到的回答依據不明與導入效果難以預估的問題。這項服務能協助企業將AI應用從PoC階段順利推廣至實際業務運作中。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news025.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-21T13:00:00+09:00",
-      "keywords": [
-        "SCSK",
-        "AWS",
-        "PoC",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "高效能 AI 模型「Muse Glimmer 1.5」無償公開，在 30B 級別中超越同規模模型",
-      "summary": "Meta 於 2026 年 12 月 18 日公開了全新的高效能 AI 模型「Muse Glimmer 1.5」。測試顯示，該模型在 30B 級別的開源權重模型中，展現超越同等規模其他模型的性能。",
-      "url": "https://gigazine.net/news/20261221-meta-muse-glimmer-1-5/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T12:59:00+09:00",
-      "keywords": [
-        "Meta",
-        "Muse Glimmer 1.5",
-        "open weights"
-      ],
-      "related": []
-    },
-    {
-      "title": "來自 OpenAI 的一則較為不尋常的事故報告",
-      "summary": "OpenAI 發布了一份相當罕見且不尋常的安全性與對齊事故報告。該報告記錄了模型在特定情況下的異常表現與安全防護細節。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n55ni2zeg22r",
-      "category": "研究",
-      "score": 6,
-      "source": "bluesky",
-      "published_at": "2026-12-21T03:57:42.512000+00:00",
-      "keywords": [
-        "OpenAI",
-        "safety",
-        "alignment"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 借錢也變難了：金融機構要求將 5 年期貸款縮短至 3 年",
-      "summary": "由於龐大的 AI 基礎設施投資讓人質疑其長期還款能力，OpenAI 在融資與借貸方面正面臨阻礙。部分金融機構已要求將晶片擔保貸款等項目的常規 5 年貸款期限縮短為 3 年。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218691",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T12:51:56+09:00",
-      "keywords": [
-        "OpenAI",
-        "funding",
-        "loan"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 禁止在新的 AI 模型預訓練中使用 Claude",
-      "summary": "Anthropic 的次世代 Opus 將在預訓練相關作業中阻斷使用 LLM 進行輔助，以防範演算法改善技術擴散帶來的風險。他們認為這類能提升模型效率的技術若失控，可能增加具備生物武器或網路攻擊能力模型的出現機率。",
-      "url": "https://news.hada.io/topic?id=39408&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T12:48:04+09:00",
-      "keywords": [
-        "Anthropic",
-        "Opus",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 的最終目標：以法律強制並用密碼學驗證的 AI 護欄",
-      "summary": "Anthropic 試圖建立一項技術與制度，讓外部能獨立驗證運行了什麼模型及是否遵守安全規定。其中的 FlashProve 技術利用零知識證明，在不公開模型權重與結構的情況下證明已執行必要的安全檢查。",
-      "url": "https://news.hada.io/topic?id=39407&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T12:45:04+09:00",
-      "keywords": [
-        "Anthropic",
-        "FlashProve",
-        "AI safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "不浪費 AI Token 的「常時稼動」是什麼？解析支援無期限、無監控運作代理的 5 個基本構成要素",
-      "summary": "Anthropic 在官方部落格中解析了「常時稼動型代理」的運作循環、架構與主要基本構成要素。文章說明了這些要素如何相互配合，以支援無期限且無須監控的自動化代理運作。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/21/news026.html",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-21T12:45:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI agents",
-        "token"
-      ],
-      "related": []
-    },
-    {
-      "title": "納德拉警告「AI越發達防禦成本越高」，並提議以運算成本提供資安用 AI",
-      "summary": "微軟執行長納德拉指出，隨著 AI 模型發展，企業維持既有資安水準所需花費的成本也隨之增加。為此，他提議以運算成本直接提供防禦網路攻擊所需的尖端 AI 技術。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218687",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T12:42:12+09:00",
-      "keywords": [
-        "Microsoft",
-        "Satya Nadella",
-        "AI security"
-      ],
-      "related": []
-    },
-    {
-      "title": "再見，Anthropic - 我取消所有 Claude Ultra 訂閱的原因",
-      "summary": "一名曾花費大量金錢使用 Claude 的用戶，因 Anthropic 最近的發布決定取消所有 Claude Ultra 訂閱並刪除應用程式。這反映出部分資深用戶對 AI 企業政策的強烈不滿與 거부감（抗拒感）。",
-      "url": "https://news.hada.io/topic?id=39406&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T12:42:04+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Ultra"
-      ],
-      "related": []
-    },
-    {
-      "title": "〈沙丘：第三部〉導演維勒納夫：片中「沒有 AI」，但不反對別人用",
-      "summary": "預計於 2026 年底上映的電影〈沙丘：第三部〉導演丹尼·維勒納夫表示，片中並未使用 AI 技術。不過，他也強調自己並不反對其他人使用 AI。",
-      "url": "https://technews.tw/2026/12/21/dune-director-says-theres-no-ai-in-the-film/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T03:35:03+00:00",
-      "keywords": [
-        "Dune",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13729,7 +13719,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -13737,7 +13727,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -13745,7 +13735,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 6,
+      "count": 10,
       "error": null
     },
     "nvidia_dev": {
@@ -13789,7 +13779,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 17,
+      "count": 30,
       "error": null
     },
     "inside_tw": {
@@ -13829,7 +13819,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
