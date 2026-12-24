@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-24T21:01:08.588539+08:00",
-  "attempted_at": "2026-12-24T21:01:08.588539+08:00",
+  "updated_at": "2026-12-24T21:31:22.737462+08:00",
+  "attempted_at": "2026-12-24T21:31:22.737462+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Meta 員工深知 AI 回答可能「將流量從出版商引開」",
+      "summary": "在 Entrepreneur 雜誌與 Meta 的版權訴訟中，一份未經塗黑的文件直接引述 Meta 員工討論其 AI 模型對訓練所依賴之網站構成的風險。其中一人坦承，他們在沒有分享利益的情況下受益於出版商的內容。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-24T08:08:03-05:00",
+      "keywords": [
+        "Meta",
+        "AI",
+        "Copyright"
+      ],
+      "related": []
+    },
     {
       "title": "報導指出Anthropic推動法律與審計AI規制，並企圖建立「存取權分層」",
       "summary": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
@@ -2831,6 +2846,21 @@
         "meta-learning",
         "language model",
         "Experience Updater"
+      ],
+      "related": []
+    },
+    {
+      "title": "你的 LLM 真的忘記了嗎？衡量 LLM 後訓練期間的事實回憶",
+      "summary": "後訓練會塑造 LLM 的行為，例如對齊使用者偏好並擴展測試時計算。雖然後訓練很少教導模型新的世界事實，但它可能會導致模型遺忘在先前階段獲得的事實知識。",
+      "url": "https://huggingface.co/papers/2612.38888",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Post-Training",
+        "Factual Recall"
       ],
       "related": []
     },
@@ -13994,7 +14024,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "ithome_ai": {
@@ -14002,11 +14032,11 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
-      "count": 36,
+      "count": 37,
       "error": null
     },
     "nvidia_dev": {
@@ -14050,7 +14080,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
