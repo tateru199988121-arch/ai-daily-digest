@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T01:01:34.569235+08:00",
-  "attempted_at": "2026-12-25T01:01:34.569235+08:00",
+  "updated_at": "2026-12-25T01:31:22.292098+08:00",
+  "attempted_at": "2026-12-25T01:31:22.292098+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -13,6 +13,22 @@
       "published_at": "2026-12-24T16:01:28+00:00",
       "keywords": [
         "Tech Industry",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：租用配備 256GB RAM 的 Apple Studio M5 Ultra 是最佳 AI 訂閱選擇嗎？",
+      "summary": "Hacker News 上有用戶詢問，租用高階硬體是否比一般雲端 AI 訂閱更具性價比。這反映出開發者在尋找本地或替代方案來運行大型 AI 模型。對於有大量運算需求的開發者來說，這是一個關於硬體成本與效能權衡的討論。",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "category": "產業",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-24T15:58:39+00:00",
+      "keywords": [
+        "Apple Studio",
+        "M5 Ultra",
+        "RAM",
         "AI"
       ],
       "related": []
@@ -13785,21 +13801,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "從提示到行動：在 Isaac Sim 與 Jetson Orin Nano 中對 Microduck 進行 Agent 控制",
-      "summary": "介紹了如何透過 Agent 控制技術，在 NVIDIA Isaac Sim 與 Jetson Orin Nano 環境中實現從自然語言提示到實際硬體行動的轉換。這對於邊緣運算與機器人具身智慧的整合具有重要意義。",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:huggingface",
-      "published_at": "2026-12-21T17:08:49+00:00",
-      "keywords": [
-        "Isaac Sim",
-        "Jetson Orin Nano",
-        "agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13888,11 +13889,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
