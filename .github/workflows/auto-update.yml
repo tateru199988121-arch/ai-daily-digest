@@ -66,6 +66,10 @@ jobs:
         id: code-guard
         run: bash .github/scripts/use_good_code.sh
 
+      # 必須是獨立步驟：回退寫入的 GITHUB_PATH 到下一步才生效
+      - name: Verify runtime imports
+        run: python .github/scripts/check_runtime.py
+
       - name: Fetch AI sources and update digests
         id: refresh
         env:
@@ -88,11 +92,17 @@ jobs:
           if [ -z "$GEMINI_API_KEY" ]; then
             echo "⚠️ 尚未設定 GEMINI_API_KEY Secret，僅重建現有靜態網站。"
             echo "status=skipped" >> "$GITHUB_OUTPUT"
-          elif python -m cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL"; then
+          elif python .github/scripts/run_cli.py cli.update --all-sources --with-feeds --summarizer gemini --site-url "$SITE_URL"; then
             echo "status=success" >> "$GITHUB_OUTPUT"
           else
+            status=$?
             echo "status=degraded" >> "$GITHUB_OUTPUT"
-            echo "::warning::cli.update 部分步驟遇暫時錯誤，繼續檢查 Podcast 與重建網站"
+            if [ "$status" -eq 1 ]; then
+              echo "::warning::cli.update 部分步驟遇暫時錯誤，繼續檢查 Podcast 與重建網站"
+            else
+              echo "::error::cli.update 程式錯誤（結束碼 $status）"
+              touch "$RUNNER_TEMP/code-error"
+            fi
           fi
 
       - name: Generate and upload multilingual Podcasts
@@ -108,10 +118,16 @@ jobs:
           if [ "$FORCE_PODCAST" = "true" ]; then
             force_args+=(--force)
           fi
-          python -m cli.podcast --release-repo "$GITHUB_REPOSITORY" --langs "$PODCAST_LANGS" --backend gemini --tts auto --keep-latest 5 "${force_args[@]}" || {
+          python .github/scripts/run_cli.py cli.podcast --release-repo "$GITHUB_REPOSITORY" --langs "$PODCAST_LANGS" --backend gemini --tts auto --keep-latest 5 "${force_args[@]}" || {
             status=$?
-            if [ "$status" -ne 1 ]; then exit "$status"; fi
-            echo "⚠️ Podcast 生成略過，保留既有網站"
+            if [ "$status" -eq 70 ]; then
+              echo "::error::cli.podcast 程式錯誤"
+              touch "$RUNNER_TEMP/code-error"
+            elif [ "$status" -ne 1 ]; then
+              exit "$status"
+            else
+              echo "⚠️ Podcast 生成略過，保留既有網站"
+            fi
           }
 
       - name: Build static site
@@ -127,7 +143,16 @@ jobs:
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
           PODCAST_LANGS: ${{ inputs.podcast_langs || 'zh-TW,ja,ko,en' }}
-        run: python -m cli.social --langs "$PODCAST_LANGS" || echo "⚠️ Bluesky 自動推播略過"
+        run: |
+          python .github/scripts/run_cli.py cli.social --langs "$PODCAST_LANGS" || {
+            status=$?
+            if [ "$status" -eq 1 ]; then
+              echo "⚠️ Bluesky 自動推播略過"
+            else
+              echo "::error::cli.social 程式錯誤（結束碼 $status）"
+              touch "$RUNNER_TEMP/code-error"
+            fi
+          }
 
       - name: Commit updated output state to main
         env:
@@ -164,6 +189,15 @@ jobs:
             GIT_CONFIG_KEY_0=http.https://github.com/.extraheader \
             GIT_CONFIG_VALUE_0="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$GITHUB_TOKEN" | base64 | tr -d '\n')" \
             git push --force origin gh-pages
+
+      # 放最後：已產出的音檔與狀態先存好，再把這次執行標成失敗
+      - name: Fail the run on code errors
+        if: always()
+        run: |
+          if [ -e "$RUNNER_TEMP/code-error" ]; then
+            echo "::error::有步驟發生程式錯誤（不是網路或額度），本次執行失敗"
+            exit 1
+          fi
 
   daily-check:
     name: 每日節目檢查
