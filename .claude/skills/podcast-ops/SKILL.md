@@ -31,10 +31,10 @@ gh run view <run-id> --log | grep -E 'ModuleNotFoundError|日報產出失敗|##\
 
 ## 旗艦模型保底頭條（`cli/podcast.py`）
 
-- 保底條件：score>=8、實驗室名寫在模型名之前、同一子句有發表動詞、模型不是比較對象或被搭載。
+- 保底條件：score>=8、同一子句有發表動詞、模型不是比較對象或被搭載；實驗室名寫在模型名之前，模型名是子句開頭時寫在哪都算。
 - 同一模型只留一則，最多保底 3 個；前兩天同語言播過（`output/podcast/*.json` 的 `picked_urls`）就不保底。
 - 新增實驗室或模型家族：改 `_FLAGSHIP_MODELS` 與 `_FLAGSHIP_FAMILIES`（順序要一致），測試寫在 `tests/test_flagship_headline.py`。
-- 沒列入：Gemini Helium 這類代號、Meta Muse。要不要算由老闆決定。
+- 沒列入：Gemini Helium 這類代號、Meta Muse（要不要算由老闆決定）。發表動詞和模型名被逗號分在不同子句時也不會保底。
 - 驗證：`python -m pytest tests/test_flagship_headline.py tests/test_cross_day_dedup.py -q`
 
 ## 踩過的坑
