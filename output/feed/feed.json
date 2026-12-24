@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-24T18:01:30.587779+08:00",
-  "attempted_at": "2026-12-24T18:01:30.587779+08:00",
+  "updated_at": "2026-12-24T18:32:02.606125+08:00",
+  "attempted_at": "2026-12-24T18:32:02.606125+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Show GN：水彩工坊 - 透過調配顏料來製作指定顏色的網頁遊戲",
+      "summary": "開發者受到 X 平台上流行顏料遊戲的啟發，打造了一款調色網頁遊戲。遊戲在 UI 設計上特別注重細節以降低 AI 生成內容帶來的違和感。作者花了最多時間在手動處理配方結果的圖片遮罩上。",
+      "url": "https://news.hada.io/topic?id=39627&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T19:14:11+09:00",
+      "keywords": [
+        "Web Game",
+        "UI Design",
+        "Side Project"
+      ],
+      "related": []
+    },
+    {
+      "title": "網站如何與使用者的 AI Agent 打交道？OpenAI 用一次預約拆解 dot 與 WebMCP 的協作方法",
+      "summary": "OpenAI 在開發者部落格中透過線上預約情境，展示瀏覽器新技術 WebMCP 的理想協作方式。未來網站能透過極簡的 AI 專用窗口，讓外部 AI 助理跨日處理複雜任務。這為開發者勾勒了未來網站與 AI Agent 互動的新標準與架構。",
+      "url": "https://www.ithome.com.tw/news/181663",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T18:05:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "AI Agent",
+        "WebMCP"
+      ],
+      "related": []
+    },
     {
       "title": "筆電尺寸的開放模型落後 11 個月追平最先端 AI，2027 年中旬可在筆電上執行 Claude Fable 5 級別的 AI",
       "summary": "非營利研究機構 Epoch AI 的研究人員報告指出，筆電大小的開放權重模型大約落後最先端 AI 模型 11 個月。這顯示輕量化與高效能的開放模型正逐步縮短與頂尖 AI 的差距。",
@@ -2468,6 +2498,21 @@
       "related": []
     },
     {
+      "title": "球場上的人選至關重要：足球轉播追蹤中的技能感知意圖預測",
+      "summary": "多數預測足球選手持球行為的模型常將球員視為可互換的，忽略了個人技能差異。本研究探討如何將球員身份與技能納入考量，以提升意圖預測的準確度。這項研究有助於更精準地分析運動員在球場上的戰術行為與決策。",
+      "url": "https://huggingface.co/papers/2612.37769",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "Soccer",
+        "Intention Forecasting",
+        "Skill-Aware"
+      ],
+      "related": []
+    },
+    {
       "title": "LiveGeneBench：評估自主 AI 代理在潛在人類基因發現與機制轉譯上的表現",
       "summary": "將人類基因關聯轉化為因果疾病基因、功能變異和機制解釋是基因組醫學的核心。這篇論文推出了 LiveGeneBench，旨在評估自主 AI 代理在基因組學與藥物標靶發現工作流程中的表現。",
       "url": "https://huggingface.co/papers/2612.34691",
@@ -2644,6 +2689,21 @@
         "Transformers",
         "Attention",
         "PDE"
+      ],
+      "related": []
+    },
+    {
+      "title": "經濟與金融基礎本體論：從經濟主張到有憑據的結論",
+      "summary": "經濟與金融研究常面臨相同名詞代表不同數量，或在未察覺隱含假設下達成一致估計的問題。經濟與金融基礎本體論（EFFO）將經濟命題與其模型及測量連結起來，提供更嚴謹的推論基礎。這有助於釐清金融學術研究與實際測量之間的語意落差。",
+      "url": "https://huggingface.co/papers/2612.39004",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "EFFO",
+        "Ontology",
+        "Economics"
       ],
       "related": []
     },
@@ -13725,21 +13785,6 @@
         "AI hardware"
       ],
       "related": []
-    },
-    {
-      "title": "AI 活用駭客攻擊半年激增 91 倍，資安威脅促使企業將重要紀錄改為紙本印刷",
-      "summary": "資安企業報告指出，利用 AI 發動的資料侵害與駭客攻擊在數月內暴增 91 倍。面對嚴峻的資安危機，部分企業不僅聘用專門談判人員，甚至開始將重要基礎設施資料離線保存或紙本印刷以策安全。",
-      "url": "https://gigazine.net/news/20261221-ai-cyberattacks/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T19:05:00+09:00",
-      "keywords": [
-        "AI 駭客",
-        "資安",
-        "資料侵害"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13780,7 +13825,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 18,
+      "count": 19,
       "error": null
     },
     "hn": {
@@ -13788,7 +13833,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 32,
+      "count": 34,
       "error": null
     },
     "nvidia_dev": {
@@ -13816,7 +13861,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "mit_tr_ai": {
@@ -13824,7 +13869,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "arstechnica_ai": {
@@ -13832,7 +13877,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
