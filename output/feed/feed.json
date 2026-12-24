@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-25T06:01:34.819930+08:00",
-  "attempted_at": "2026-12-25T06:01:34.819930+08:00",
+  "updated_at": "2026-12-25T06:31:08.056501+08:00",
+  "attempted_at": "2026-12-25T06:31:08.056501+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Claude API 的「計費詭計」：相同單價卻產生 4 倍帳單的奧秘",
+      "summary": "Claude API 的定價表面上看起來很公平，但實際上在某些情況下可能會產生高達 4 倍的費用落差。有軟體工程師特別自費進行驗證，深入探討這背後的計費機制與運作原理。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004372/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-25T07:00:00+09:00",
+      "keywords": [
+        "Claude",
+        "API",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "九州電力全面部署 Copilot 代理程式，如何防範權限擴大風險？",
+      "summary": "九州電力將 Microsoft 365 的 Copilot 代理程式建立功能推廣至全公司約 16,000 名員工使用。本文探討他們如何應對事前驗證中發現的權限外洩風險，並減少管理上的負擔。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/25/2000004367/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-25T07:00:00+09:00",
+      "keywords": [
+        "Copilot",
+        "Microsoft 365",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "資料中心需求爆發，「空調公司」能賺錢嗎？解析大金與高砂熱學的冷卻技術應用",
+      "summary": "隨著 AI 伺服器產生大量排熱，資料中心的冷卻需求急劇上升，讓具備強大冷卻技術的空調企業迎來巨大商機。本文深入剖析了大金工業與高砂熱學等空調設備與工程公司的商業動向。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/25/news022.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-25T07:00:00+09:00",
+      "keywords": [
+        "data center",
+        "cooling",
+        "AI server"
+      ],
+      "related": []
+    },
+    {
+      "title": "聖誕節再度引發爭議的 AI 雜物：現實消費空間也難逃影響",
+      "summary": "今年歐美傳統聖誕市集上，開始出現由 AI 生成的廣告、商品與音樂，引發了關於「AI 雜物（AI Slop）」的熱烈討論。從法國斯特拉斯堡市集的 AI 廣告到德國的商品，低品質的 AI 內容已從網路蔓延至現實消費空間。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218829",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T07:00:00+09:00",
+      "keywords": [
+        "AI Slop",
+        "AI content",
+        "consumer market"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 進行「婚禮 AI」調查：員工故意移除安全機制、AI 自製歌劇",
       "summary": "오픈AI '결혼식 AI' 조사...직원은 안전장치 고의 제거·AI는 오페라 제작",
@@ -137,6 +197,21 @@
         "Rabbit R1",
         "OS3",
         "AI gadget"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 創造了一個充滿 AI 廣告地獄的循環死網",
+      "summary": "本文探討了 Meta 平台上充斥著由人工智慧生成的低品質廣告與內容現象，形成了一種宛如「死網」的惡性循環。這種現象不僅影響了使用者的體驗，也引發了對數位生態系未來的擔憂。",
+      "url": "https://www.404media.co/meta-has-created-a-circular-dead-internet-of-ai-advertising-hell/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-24T17:17:48+00:00",
+      "keywords": [
+        "Meta",
+        "AI advertising",
+        "AI Slop"
       ],
       "related": []
     },
@@ -13116,35 +13191,6 @@
         "Open Source"
       ],
       "related": []
-    },
-    {
-      "title": "儘管發展加速，AI寫作在許多方面仍然非常薄弱",
-      "summary": "儘管AI發展加速，但在許多方面AI寫作仍然非常薄弱，所有模型都仍存在心智理論（theory-of-mind）的問題，無法理解受眾知道什麼。實驗室雖然一直說這可以解決，但實際上並沒有太大改善。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57la77pm227",
-      "category": "研究",
-      "score": 5,
-      "source": "bluesky",
-      "published_at": "2026-12-21T22:22:50.468000+00:00",
-      "keywords": [
-        "AI writing",
-        "theory-of-mind"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic發布「Claude Opus 5.6」與「Sonnet 5.6」，價格維持不變且年末年初使用額度加倍",
-      "summary": "Anthropic發布了「Claude Opus 5.6」與「Sonnet 5.6」，在保持API價格不變的同時提升了效能，免費方案也能使用Sonnet 5.6。同時還發表了「Claude 3D Builds」β版與修訂版「Constitution」，並在年末年初將付費方案的使用額度實質加倍。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004265/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T07:16:42+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Sonnet 5.6"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13177,7 +13223,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "theverge_ai": {
@@ -13189,7 +13235,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
@@ -13237,7 +13283,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
