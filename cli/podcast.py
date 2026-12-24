@@ -170,6 +170,74 @@ ALL_REGIONAL_LOCAL_SOURCES: set[str] = (
     REGIONAL_SOURCES["zh-TW"] | REGIONAL_SOURCES["ja"] | REGIONAL_SOURCES["ko"]
 )
 
+# 旗艦模型發表（2026-12-24 使用者指示）：旗艦模型必進頭條，不得被其他新聞擠掉。
+# 起因：2026-12-22 中文版選稿把 GPT-Ada（score 8）擠掉、選了半導體代理婚禮新聞。
+# 模型名須帶版本號或代號（Gemini Helium 這類效率級代號不算），只用 ASCII 邊界，
+# 因為中日韓文字常緊貼模型名。
+_FLAGSHIP_VERSION = r"\s*(\d{1,2}(?:\.\d+)?)(?![A-Za-z0-9])"
+_FLAGSHIP_MODELS = (
+    # (實驗室名稱, 模型名)
+    (r"openai", r"GPT-(\d{1,2}(?:\.\d+)?|(?-i:[A-Z][a-z]+))(?![A-Za-z0-9])"),
+    (r"anthropic|앤스로픽|アンソロピック",
+     r"Claude(?:\s*(?:Opus|Sonnet|Haiku|Fable))?" + _FLAGSHIP_VERSION),
+    (r"google|谷歌|구글|グーグル", r"Gemini" + _FLAGSHIP_VERSION),
+    (r"(?<![a-z])x\.?ai(?![a-z])", r"Grok" + _FLAGSHIP_VERSION),
+    (r"(?<![a-z])meta(?![a-z])", r"Llama" + _FLAGSHIP_VERSION),
+)
+_FLAGSHIP_FAMILIES = ("gpt-", "claude ", "gemini ", "grok ", "llama ")
+_FLAGSHIP_RELEASE_RE = re.compile(
+    r"推出|發布|發表|開放|上線|登場|亮相|新模型|未公開|尚未發布"
+    r"|launch|releas|announc|unveil|introduc|debut",
+    re.IGNORECASE,
+)
+# 模型名前面（同一子句）出現這些詞，代表它是比較對象或被別人搭載，不是這則的主角
+_FLAGSHIP_OBJECT_RE = re.compile(
+    r"(?:超越|超過|勝過|擊敗|打敗|贏過)(?!前代|上一代|前一代)"
+    r"|低於|高於|優於|對標|比肩|媲美|叫板|追平|直追|逼近|直逼|不輸"
+    r"|相比|相較|對比|比起|比(?=\s*(?:OpenAI|Anthropic|Google|xAI|Meta|GPT|Claude|Gemini|Grok|Llama))"
+    r"|搭載|採用|導入|整合|接入|串接|基於|改用"
+    r"|\b(?:beats?|beating|outperform\w*|surpass\w*|rivals?|vs|versus|than|compared)\b",
+    re.IGNORECASE,
+)
+# 模型名後面緊接這些詞，同樣是拿它當比較基準
+_FLAGSHIP_YARDSTICK_RE = re.compile(
+    r"^[^與和]{0,8}?(?:同分|同級|相當)|^\s*(?:級|等級|水準|-level|-class|を超|超え|に匹敵|並み|보다|급|를 제치|를 능가)"
+)
+_CLAUSE_BREAK_RE = re.compile(r"[，,。；;：:！!？?|｜—]")
+_FLAGSHIP_SLOTS = 3
+
+
+def _mentioned_release(title: str) -> list[tuple[str, str, int]]:
+    """標題裡作為發表主角的旗艦模型：[(模型鍵, 實驗室樣式, 出現位置)]。"""
+    found: list[tuple[str, str, int]] = []
+    for family, (lab, model) in zip(_FLAGSHIP_FAMILIES, _FLAGSHIP_MODELS):
+        for match in re.finditer(r"(?<![A-Za-z])" + model, title, re.IGNORECASE):
+            before = _CLAUSE_BREAK_RE.split(title[: match.start()])[-1]
+            after = _CLAUSE_BREAK_RE.split(title[match.end() :])[0]
+            clause = before + match.group(0) + after
+            if (
+                not _FLAGSHIP_RELEASE_RE.search(clause)
+                or _FLAGSHIP_OBJECT_RE.search(before)
+                or _FLAGSHIP_YARDSTICK_RE.search(after)
+            ):
+                continue
+            version = re.sub(r"\.0$", "", match.group(1).lower())
+            found.append((family + version, lab, match.start()))
+    return sorted(found, key=lambda item: item[2])
+
+
+def _flagship_key(title: str) -> str | None:
+    """旗艦模型發表的模型鍵（如 claude 5.6、gpt-ada）；實驗室須寫在模型名之前。"""
+    for key, lab, position in _mentioned_release(title):
+        if re.search(lab, title[:position], re.IGNORECASE):
+            return key
+    return None
+
+
+def _is_flagship_release(entry: dict[str, Any]) -> bool:
+    """score>=8 且標題是旗艦模型發表。"""
+    return importance(entry.get("score")) >= 8 and _flagship_key(str(entry.get("title") or "")) is not None
+
 
 def select_podcast_entries(
     issue: dict[str, Any], *, lang: str = "zh-TW"
@@ -191,6 +259,37 @@ def select_podcast_entries(
         return len(rel) if isinstance(rel, list) else 0
 
     prev_topics = issue.get("_prev_topics") if isinstance(issue.get("_prev_topics"), dict) else None
+
+    # 旗艦發表：同一模型只留一則（優先本地或國際來源），最多保底 3 個模型。
+    # 「昨天報過」只認同語言實際播出紀錄，不用模糊比對，否則新版本會被當成後續。
+    aired = set(prev_topics.get("flagships") or ()) if prev_topics else set()
+    releases: dict[str, list[dict[str, Any]]] = {}
+    for entry in entries:
+        if _is_flagship_release(entry):
+            releases.setdefault(_flagship_key(str(entry.get("title"))) or "", []).append(entry)
+
+    def _report_rank(entry: dict[str, Any]) -> tuple[int, bool, int, str]:
+        source = str(entry.get("source") or "")
+        return (_score(entry), source not in other_local_sources, _rel_count(entry),
+                str(entry.get("published_at") or ""))
+
+    best = {key: max(group, key=_report_rank) for key, group in releases.items()}
+    duplicates = {id(e) for key, group in releases.items() for e in group if e is not best[key]}
+    guaranteed = {
+        id(e)
+        for e in sorted(
+            (e for key, e in best.items() if key not in aired), key=_report_rank, reverse=True
+        )[:_FLAGSHIP_SLOTS]
+    }
+    for entry in entries:
+        entry.pop("_follow_up", None)  # 同一份日報會連續替多個語言選稿
+
+    def _rank(entry: dict[str, Any]) -> tuple[bool, int, int]:
+        """(保底, 有效分, 保底之間的原始分)。"""
+        if id(entry) in guaranteed:
+            return True, 10, _score(entry)
+        return False, _effective_score(entry), 0
+
     def _effective_score(entry: dict[str, Any]) -> int:
         base = _score(entry)
         rel_count = _rel_count(entry)
@@ -207,11 +306,16 @@ def select_podcast_entries(
             score = max(0, score - 3)
         return score
 
-    # 排除其他地區的純在地中低分新聞（除非是 >= 9 分的跨國特大新聞）
+    # 排除其他地區的純在地中低分新聞（除非是 >= 9 分的跨國特大新聞或保底的旗艦發表）
     eligible = [
         e
         for e in entries
-        if str(e.get("source") or "") not in other_local_sources or _score(e) >= 9
+        if id(e) not in duplicates
+        and (
+            str(e.get("source") or "") not in other_local_sources
+            or _score(e) >= 9
+            or id(e) in guaranteed
+        )
     ]
     if not eligible:
         eligible = entries
@@ -219,7 +323,7 @@ def select_podcast_entries(
     ranked = sorted(
         eligible,
         key=lambda e: (
-            _effective_score(e),
+            *_rank(e),
             _rel_count(e),
             str(e.get("published_at") or ""),
         ),
@@ -229,12 +333,12 @@ def select_podcast_entries(
     if all(_score(e) == 0 for e in entries):
         return ranked[: min(9, len(ranked))]
 
-    high = [e for e in ranked if _effective_score(e) >= 8]
+    high = [e for e in ranked if _rank(e)[1] >= 8]
     if len(high) >= 4:
         target_cap = 9
         pool = high
     else:
-        mid = [e for e in ranked if _effective_score(e) >= 7]
+        mid = [e for e in ranked if _rank(e)[1] >= 7]
         if len(mid) >= 3:
             target_cap = 6
             pool = mid
@@ -267,7 +371,7 @@ def select_podcast_entries(
         # 依重要度排序呈現，但保留已選入的在地焦點
         return sorted(
             picked[:target_cap],
-            key=lambda e: (_effective_score(e), str(e.get("published_at") or "")),
+            key=lambda e: (*_rank(e), str(e.get("published_at") or "")),
             reverse=True,
         )
 
@@ -315,8 +419,37 @@ def _topic_tokens(text: str) -> tuple[set[str], set[str]]:
     return entities, bigrams
 
 
+def _flagship_mentions(issue: dict[str, Any], picked_urls: set[str]) -> set[str]:
+    return {
+        key
+        for entry in issue.get("entries", [])
+        if isinstance(entry, dict) and str(entry.get("url")) in picked_urls
+        for key, _, _ in _mentioned_release(str(entry.get("title") or ""))
+    }
+
+
+def _aired_urls(podcast_dir: Path, stem: str) -> set[str]:
+    """該語言那一集實際講過的新聞網址；沒有那一集就是空集合。"""
+    try:
+        meta = json.loads((podcast_dir / f"{stem}.json").read_text(encoding="utf-8"))
+        return {str(url) for url in meta.get("picked_urls") or []}
+    except (OSError, ValueError, AttributeError, TypeError):
+        return set()
+
+
+def _has_episode_history(podcast_dir: Path, lang: str) -> bool:
+    pattern = r"\d{4}-\d{2}-\d{2}" + re.escape(get_lang_config(lang)["suffix"])
+    return any(re.fullmatch(pattern, path.stem) for path in podcast_dir.glob("*.json"))
+
+
 def load_previous_topics(
-    issue_date: str, output_dir: Path, *, lookback_days: int = 2, top_n: int = 6
+    issue_date: str,
+    output_dir: Path,
+    *,
+    lang: str = "zh-TW",
+    podcast_dir: Path | None = None,
+    lookback_days: int = 2,
+    top_n: int = 6,
 ) -> dict[str, Any]:
     """讀前 1~2 天的 issue JSON，彙整昨日頭條主題（供跨日去重與標題避重）。"""
     from datetime import date as _date, timedelta
@@ -324,10 +457,11 @@ def load_previous_topics(
     entities: set[str] = set()
     bigrams: set[str] = set()
     phrases: list[str] = []
+    flagships: set[str] = set()
     try:
         base = _date.fromisoformat(str(issue_date)[:10])
     except ValueError:
-        return {"entities": entities, "bigrams": bigrams, "phrases": phrases}
+        return {"entities": entities, "bigrams": bigrams, "phrases": phrases, "flagships": flagships}
     for back in range(1, lookback_days + 1):
         prev_path = Path(output_dir) / f"{(base - timedelta(days=back)).isoformat()}.json"
         if not prev_path.is_file():
@@ -347,6 +481,15 @@ def load_previous_topics(
                 key=lambda e: importance(e.get("score")),
                 reverse=True,
             )
+        # 昨天講過的旗艦：以該語言播出紀錄為準（缺播的日子不算講過）；
+        # 完全沒有任何紀錄時，才用日報選稿推算
+        episodes = Path(podcast_dir) if podcast_dir else Path(output_dir) / "podcast"
+        flagships |= _flagship_mentions(
+            prev_issue,
+            _aired_urls(episodes, _podcast_stem(prev_path.stem, lang))
+            if _has_episode_history(episodes, lang)
+            else {str(entry.get("url")) for entry in prev_picked},
+        )
         for entry in prev_picked[:top_n]:
             title = str(entry.get("title") or "")
             e_tokens, b_tokens = _topic_tokens(title)
@@ -355,7 +498,7 @@ def load_previous_topics(
             phrase = _extract_short_topic_phrase(title)
             if phrase and phrase not in phrases:
                 phrases.append(phrase)
-    return {"entities": entities, "bigrams": bigrams, "phrases": phrases[:8]}
+    return {"entities": entities, "bigrams": bigrams, "phrases": phrases[:8], "flagships": flagships}
 
 
 _HUMOR_RULE_ZH = (
@@ -1589,7 +1732,9 @@ def generate_podcast_for_issue(
     issue = json.loads(issue_json_path.read_text(encoding="utf-8"))
     issue_date = str(issue.get("date") or issue_json_path.stem).strip()
     # 跨日去重：載入昨日頭條主題，選題降權後續報導、標題避開昨日措辭
-    prev_topics = load_previous_topics(issue_date, issue_json_path.parent)
+    prev_topics = load_previous_topics(
+        issue_date, issue_json_path.parent, lang=lang, podcast_dir=podcast_dir
+    )
     if prev_topics.get("phrases"):
         issue["_prev_topics"] = prev_topics
     # 開場跨日避重：載入前幾天同語言集數的開場白
