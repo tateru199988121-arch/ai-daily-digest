@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-25T05:01:20.053825+08:00",
-  "attempted_at": "2026-12-25T05:01:20.053825+08:00",
+  "updated_at": "2026-12-25T05:30:58.151070+08:00",
+  "attempted_at": "2026-12-25T05:30:58.151070+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "荷蘭法院因侵犯隱私禁止銷售 Meta 智慧眼鏡",
+      "summary": "荷蘭法院因隱私疑慮裁定禁止 Meta 智慧眼鏡在全國銷售，這是首起全面禁售內建相機智慧眼鏡的案例。該禁令同時禁止處理荷蘭居民的拍攝影像及用於訓練 AI 模型，預料將對歐洲的相關監管討論產生影響。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218856",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T06:12:13+09:00",
+      "keywords": [
+        "Meta",
+        "智慧眼鏡",
+        "隱私",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "川普將簽署 AI 晶片中國出口管制法案，無視報復警告堅持強行推動",
       "summary": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
@@ -13313,53 +13329,6 @@
         "系統卡"
       ],
       "related": []
-    },
-    {
-      "title": "強化神經網路以適應太空環境",
-      "summary": "隨著 NVIDIA 與 SpaceX 等企業推動太空運算平台，確保深度學習模型在太空環境下的穩定性變得至關重要。這項研究探討了如何使神經網路適應極端的太空運算挑戰。",
-      "url": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:bair",
-      "published_at": "2026-12-21T13:30:00-08:00",
-      "keywords": [
-        "Neural Networks",
-        "Space Computing",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 Amazon Bedrock AgentCore 評估中使用資料集生成，以人類專家校準 LLM 評審",
-      "summary": "開發者現在可以在 Amazon Bedrock AgentCore 評估中，透過資料集生成將 LLM-as-a-judge 評估器與人類專家評分進行對齊。這項功能允許從儲存的對話中建立校準集、捕捉 SME 的基準真相與評分，並比較候選評審與版本的差異。有助於提升自動化評估的準確度與可靠性。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-21T21:20:55+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "LLM",
-        "AgentCore",
-        "dataset generation"
-      ],
-      "related": []
-    },
-    {
-      "title": "當人工智慧的思考能力超越人類，是什麼讓人類依然特別？",
-      "summary": "一位天主教哲學家針對矽谷的道德願景提出了另一種觀點。這篇文章探討了在 AI 時代中，人類獨一無二的價值與特質。藉由不同的哲學視角，反思技術發展對人類社會的深遠影響。",
-      "url": "https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-21T21:08:03+00:00",
-      "keywords": [
-        "AI",
-        "philosophy",
-        "human",
-        "Silicon Valley"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13452,7 +13421,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
