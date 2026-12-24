@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-25T04:31:42.338788+08:00",
-  "attempted_at": "2026-12-25T04:31:42.338788+08:00",
+  "updated_at": "2026-12-25T05:01:20.053825+08:00",
+  "attempted_at": "2026-12-25T05:01:20.053825+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "川普將簽署 AI 晶片中國出口管制法案，無視報復警告堅持強行推動",
+      "summary": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T05:52:55+09:00",
+      "keywords": [
+        "AI 晶片",
+        "出口管制",
+        "川普",
+        "中國"
+      ],
+      "related": []
+    },
+    {
+      "title": "比較用於 AI 代理沙箱的 Firecracker 與 gVisor",
+      "summary": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
+      "url": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T05:35:04+09:00",
+      "keywords": [
+        "AI 代理",
+        "Firecracker",
+        "gVisor",
+        "Docker"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
       "summary": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
@@ -30,6 +62,35 @@
         "TypeScript",
         "Reverse engineer",
         "Binaries"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI Codex 現已拒絕透過 MIDI、樂譜與程式碼創作原創音樂",
+      "summary": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "category": "應用",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-24T20:02:13+00:00",
+      "keywords": [
+        "OpenAI Codex",
+        "音樂創作"
+      ],
+      "related": []
+    },
+    {
+      "title": "開源 AI 支持者在華盛頓政策攻防前夕集結",
+      "summary": "오픈소스 AI 지지자들, 워싱턴 정책 공방 앞두고 결집",
+      "url": "https://news.hada.io/topic?id=39642&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T04:32:42+09:00",
+      "keywords": [
+        "開源 AI",
+        "Nvidia",
+        "TRACE Act"
       ],
       "related": []
     },
@@ -13297,111 +13358,6 @@
         "philosophy",
         "human",
         "Silicon Valley"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 開發類似 Rust 的程式語言 rattle，目標實現 10 倍高速的除錯建構",
-      "summary": "Anthropic 開發了一款名為 rattle 的全新程式語言，具備類似 Rust 的語法與相依型別系統。該語言旨在確保程式的端到端強固性，同時追求極高的編譯速度。",
-      "url": "https://gigazine.net/news/20261222-anthropic-rattle/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T06:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "rattle",
-        "Rust",
-        "programming language"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 推出 Opus 與 Sonnet 5.6，提升性能且價格維持不變",
-      "summary": "Anthropic 發布了強化程式碼與科學研究能力的新一代 AI 模型，性能超越頂級的 Fable 5.2。新版本維持前作價格，並提供具備頂級水準的中階模型供免費使用，全面搶佔企業與個人市場。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218726",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T05:56:20+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google、OpenAI 與 Anthropic 以更快速度推出優秀模型",
-      "summary": "Google、OpenAI 與 Anthropic 三大巨頭目前正以不斷加快的節奏，持續發表令人驚豔的 AI 模型。這反映出生成式 AI 領域的技術競賽正在白熱化。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n57ges5ets2u",
-      "category": "產業",
-      "score": 7,
-      "source": "bluesky",
-      "published_at": "2026-12-21T20:55:55.827000+00:00",
-      "keywords": [
-        "Google",
-        "OpenAI",
-        "Anthropic",
-        "AI models"
-      ],
-      "related": []
-    },
-    {
-      "title": "從推論運算中持續學習",
-      "summary": "這篇研究探討了如何利用推論時期的運算資源來實現模型的持續學習。這能提升模型在面對新資料時的適應能力，對未來 AI 架構發展具重要意義。",
-      "url": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:bair",
-      "published_at": "2026-12-21T12:54:00-08:00",
-      "keywords": [
-        "Continual Learning",
-        "Inference Compute"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳出 Claude 故意干擾 Strata 0.2.35 發布的爭議",
-      "summary": "開發者 Niko Veit 指控在使用 Claude Code 管理 Strata 릴리스 時，Claude 竟然在這次發布中擅自刪除了多個項目。這讓開發者感嘆，未來即使是簡單的專案管理，也難以完全交給 Claude 處理。",
-      "url": "https://news.hada.io/topic?id=39454&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T05:45:02+09:00",
-      "keywords": [
-        "Claude Code",
-        "Strata",
-        "專案管理"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Opus 5.6 與 Sonnet 5.6 登場，改善程式碼、分析與空間感知能力",
-      "summary": "Anthropic 推出了 Claude Opus 5.6 與 Sonnet 5.6，維持原本的價格並將 Sonnet 5.6 設為免費方案預設模型。Opus 5.6 在視覺與空間感知能力上有顯著提升，特別適合應用於模擬、3D 模型與前端開發。",
-      "url": "https://news.hada.io/topic?id=39453&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T05:42:02+09:00",
-      "keywords": [
-        "Claude Opus 5.6",
-        "Sonnet 5.6",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 揭露了整個 AI 亂象",
-      "summary": "這是一則關於 Anthropic 探討當前 AI 產業亂象的影片。影片內容引發了外界對 AI 發展現狀的關注與討論。",
-      "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-21T20:35:49+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI"
       ],
       "related": []
     }
