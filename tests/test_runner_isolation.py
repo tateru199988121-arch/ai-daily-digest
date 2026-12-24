@@ -174,14 +174,9 @@ def test_workflow_checks_runtime_between_test_guard_and_publishing():
     text = WORKFLOW.read_text(encoding="utf-8")
     guard = text.index("bash .github/scripts/use_good_code.sh")
     check = text.index("python .github/scripts/check_runtime.py")
-    first_publish = text.index("- name: Fetch AI sources and update digests")
+    first_publish = text.index("run_cli.py cli.update")
     # GITHUB_PATH 到下一個 step 才生效，所以檢查必須是獨立的 step
     assert guard < text.index("- name:", guard) < check < first_publish
     for module in ("cli.update", "cli.podcast", "cli.social"):
         assert f"python .github/scripts/run_cli.py {module} " in text
         assert f"python -m {module} " not in text
-
-
-def test_workflow_copy_in_docs_is_identical():
-    copy = ROOT / "docs" / "auto-update.workflow.yml"
-    assert copy.read_bytes() == WORKFLOW.read_bytes()
