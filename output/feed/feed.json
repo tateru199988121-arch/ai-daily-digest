@@ -1,8 +1,71 @@
 {
-  "updated_at": "2026-12-24T19:36:48.343761+08:00",
-  "attempted_at": "2026-12-24T19:36:48.343761+08:00",
+  "updated_at": "2026-12-24T20:01:29.612132+08:00",
+  "attempted_at": "2026-12-24T20:01:29.612132+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic 在 Claude 5.6 中取消 JSON 輸出保證並改為失敗照常計費",
+      "summary": "在 Claude 5.6 等後續版本中，官方取消了 JSON 結構輸出的絕對保證，即使傳入 JSON Schema 也有可能無法完全遵循。此外，當結構輸出失敗時，API 仍會進行扣款計費。",
+      "url": "https://gigazine.net/news/20261224-claude-json-structured-outputs/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T21:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "JSON Schema",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "夜空不是你的伺服器農場",
+      "summary": "面對各地居民對資料中心的反彈與日益成長的運算需求，有人提出將資料中心射入沒有人居住的太空中。SpaceX 正研發將運算中心部署在軌道上的可能性，以解決地面資料中心的空間與民怨問題。",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-24T07:00:00-05:00",
+      "keywords": [
+        "SpaceX",
+        "data centers",
+        "orbit",
+        "compute power"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式",
+      "summary": "中信銀透過 8 支 AI 代理解讀老舊 COBOL 程式，使 PoC 人力投入減少 75％。同時，數發部借鏡晶圓代工模式打造 AI Token Factory，國際上也關注 Google 全雙工模型及 Anthropic 多代理協作規範。",
+      "url": "https://www.ithome.com.tw/news/181669",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-24T19:55:00+08:00",
+      "keywords": [
+        "AI代理",
+        "COBOL",
+        "中信銀",
+        "AI Token Factory"
+      ],
+      "related": []
+    },
+    {
+      "title": "Jensen Huang 表示 Nvidia 現在將成為前沿 AI 模型公司",
+      "summary": "Nvidia 執行長黃仁勳宣佈，Nvidia 未來將轉型成為前沿 AI 模型公司。這項轉變顯示該公司除了硬體優勢外，也將積極投入基礎 AI 模型的研發與競爭。",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "category": "產業",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-24T11:33:09+00:00",
+      "keywords": [
+        "Nvidia",
+        "Jensen Huang",
+        "AI model"
+      ],
+      "related": []
+    },
     {
       "title": "確定申告準備與旅行也交給Muse？Meta新增合作7家企業積極進攻日本市場",
       "summary": "Meta的AI助理「Muse」自日本推出以來持續霸榜App Store免費排行，近日宣布再與7家日本國內企業展開合作。日本法人代表在說明會中分享了Muse在工作上的應用擴展與自研模型的規畫。這顯示Meta正加速推進其AI助理在日本市場的落地與生態系整合。",
@@ -2708,6 +2771,21 @@
         "Soccer",
         "Intention Forecasting",
         "Skill-Aware"
+      ],
+      "related": []
+    },
+    {
+      "title": "預訓練語言模型的後設學習適應",
+      "summary": "研究探討語言模型是否能從範例中學習分類任務，並在不重複讀取範例的情況下對新案例進行分類。團隊訓練了一個 790 萬參數的 Experience Updater 網路，用來預測每個範例如何改變凍結語言模型的單一層。",
+      "url": "https://huggingface.co/papers/2612.23287",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "meta-learning",
+        "language model",
+        "Experience Updater"
       ],
       "related": []
     },
@@ -13835,81 +13913,6 @@
         "AI意識"
       ],
       "related": []
-    },
-    {
-      "title": "美國民眾投票反對資料中心後，未來將走向何方？",
-      "summary": "隨著美國民眾陸續投票反對在當地建立資料中心，大型 AI 發展面臨了新的阻礙與挑戰。這引發了外界對 2027 年大型 AI 基礎設施佈局的廣泛擔憂與討論。地方民意與科技巨頭對算力基礎設施的需求正產生劇烈衝突。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-21T12:00:51+00:00",
-      "keywords": [
-        "資料中心",
-        "AI",
-        "基礎設施"
-      ],
-      "related": []
-    },
-    {
-      "title": "內部舉報者證實：美國聯邦航空局導入 AI 工具造成航空管制員混亂並威脅飛航安全",
-      "summary": "美國聯邦航空局（FAA）的內部職員指出，現場新導入的 AI 工具引發了混亂，並對航空機的安全性造成威脅。這起事件突顯出在關鍵安全領域盲目導入 AI 所帶來的風險。",
-      "url": "https://gigazine.net/news/20261221-faa-ai-threats/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T21:00:00+09:00",
-      "keywords": [
-        "FAA",
-        "AI ツール",
-        "安全性"
-      ],
-      "related": []
-    },
-    {
-      "title": "電影《Artificial》嘲諷 AI 創作者並對其危險性發出黑暗警告",
-      "summary": "新電影《Artificial》毫不留情地諷刺了 OpenAI CEO Sam Altman 等 AI 產業重要推手，展現出對他們怪異舉止與科技發展魯莽態度的輕蔑。同時，該片也向大眾發出了關於人工智慧潛在危險的嚴肅警告。這部作品反映了社會對急速擴張的 AI 浪潮的焦慮與反思。",
-      "url": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-21T12:00:00+00:00",
-      "keywords": [
-        "Artificial",
-        "OpenAI",
-        "Sam Altman"
-      ],
-      "related": []
-    },
-    {
-      "title": "當我們審視 AI 時，我們看到的其實只有自己",
-      "summary": "本文探討人們在談論 AI 時往往投射了自身的欲望與想像，例如科技領袖們各自將 AI 視為自動化個人生活的工具或造神機。這種現象反映出人類對 AI 的期待多半源於自身的權力與生活需求。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-21T07:00:00-05:00",
-      "keywords": [
-        "AI",
-        "Mark Zuckerberg",
-        "Sam Altman"
-      ],
-      "related": []
-    },
-    {
-      "title": "Upstage遭駭客攻擊，部分客戶付款紀錄與卡號外洩",
-      "summary": "Upstage發生外部駭客攻擊事件，導致約1%的開發者入口網站Console用戶個資外洩。駭客於11日入侵內部系統，並無端查詢了客戶在註冊與付款過程中的個人資訊。這起事件影響了使用AI模型與文件處理API測試的用戶安全。",
-      "url": "https://zdnet.co.kr/view/?no=20261221204251",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T20:45:22+09:00",
-      "keywords": [
-        "Upstage",
-        "資安",
-        "API"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13950,15 +13953,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 20,
+      "count": 21,
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 19,
       "error": null
     },
     "hf_papers": {
-      "count": 34,
+      "count": 35,
       "error": null
     },
     "nvidia_dev": {
