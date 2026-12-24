@@ -1,8 +1,72 @@
 {
-  "updated_at": "2026-12-24T21:31:22.737462+08:00",
-  "attempted_at": "2026-12-24T21:31:22.737462+08:00",
+  "updated_at": "2026-12-24T22:59:42.746529+08:00",
+  "attempted_at": "2026-12-24T22:59:42.746529+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "離開座位也能持續工作的 AI 編碼代理「Octomind」，透過設定檔控制解決等待批准的問題",
+      "summary": "在使用 AI 編碼時，常因頻繁要求人工批准導致處理中斷，開源 AI 編碼代理「Octomind」透過設定檔與預算上限來定義控制規則，讓背景執行的常駐程式或 CI 自動完成測試與工作。這解決了開發者不在電腦前時進度停滯的痛點。",
+      "url": "https://gigazine.net/news/20261224-octomind/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T23:00:00+09:00",
+      "keywords": [
+        "Octomind",
+        "AI 代理",
+        "開源",
+        "編碼工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "荷蘭法院下令禁止 Meta 智慧眼鏡銷售並限制個人資料處理",
+      "summary": "阿姆斯特丹法院禁止 Meta 在荷蘭向一般消費者銷售智慧眼鏡，並限制其在缺乏有效法律依據下處理當地居民的個人資料。法院指出，當穿戴者詢問 AI 助手時，周遭民眾的隱私可能在不知情下被傳輸至 Meta 伺服器，因此認定違法。",
+      "url": "https://news.hada.io/topic?id=39636&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T22:43:16+09:00",
+      "keywords": [
+        "Meta",
+        "智慧眼鏡",
+        "荷蘭法院",
+        "個人資料保護"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳：「Nvidia 將成為前沿 AI 模型企業」",
+      "summary": "Nvidia 執行長黃仁勳在訪談中宣布，Nvidia 將朝向成為前沿 AI 模型企業邁進，目標在語言模型領域緊追領先群。公司計畫聚焦於物理 AI、機械人、自動駕駛與生物學等前端領域，並透過公開基礎模型讓合作夥伴進行後續訓練。",
+      "url": "https://news.hada.io/topic?id=39635&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T22:40:16+09:00",
+      "keywords": [
+        "Nvidia",
+        "黃仁勳",
+        "AI 模型",
+        "物理 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Offlimits 與 The Firewall 勝訴，荷蘭法院下令立即禁止銷售具備相機功能的 Meta 眼鏡",
+      "summary": "荷蘭阿姆斯特丹地方法院裁定，Meta 智慧眼鏡因涉及將旁人隱私傳送至伺服器而違反歐盟 GDPR 規範，下令在當地立即停止銷售。這項判決凸顯了穿戴式AI裝置在公共隱私與個人資料保護上面臨的法律挑戰。",
+      "url": "https://news.hada.io/topic?id=39634&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T22:37:16+09:00",
+      "keywords": [
+        "Meta",
+        "GDPR",
+        "智慧眼鏡",
+        "隱私"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 員工深知 AI 回答可能「將流量從出版商引開」",
       "summary": "在 Entrepreneur 雜誌與 Meta 的版權訴訟中，一份未經塗黑的文件直接引述 Meta 員工討論其 AI 模型對訓練所依賴之網站構成的風險。其中一人坦承，他們在沒有分享利益的情況下受益於出版商的內容。",
@@ -30,6 +94,36 @@
         "Anthropic",
         "Claude",
         "AI監管"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 已禁止在 Codex 中創作音樂",
+      "summary": "OpenAI 官方已禁止在 Codex 程式碼生成工具中進行音樂創作相關的任務。這項調整規範了工具的使用邊界，讓其更專注於軟體開發本業。",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "category": "產業",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-24T12:47:51+00:00",
+      "keywords": [
+        "OpenAI",
+        "Codex"
+      ],
+      "related": []
+    },
+    {
+      "title": "SILLOG：將 Mac 工作紀錄綁定為工作圖譜並連接至 AI 的應用程式",
+      "summary": "使用 ChatGPT 或 Claude 時，往往需要手動提供工作脈絡，而 SILLOG 是一款能自動收集 Mac 上的應用程式、網頁與 AI 請求等記錄，並每 5 分鐘進行任務分類的應用程式。透過 MCP 連結，它可以將這些背景脈絡無縫傳遞給 ChatGPT 桌面版等 AI 工具。",
+      "url": "https://news.hada.io/topic?id=39633&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T21:47:28+09:00",
+      "keywords": [
+        "Mac",
+        "MCP",
+        "ChatGPT",
+        "Claude"
       ],
       "related": []
     },
@@ -3101,6 +3195,21 @@
         "Delta Learning",
         "GDL",
         "ridge regression"
+      ],
+      "related": []
+    },
+    {
+      "title": "造訪網址帶有 utm_source=chatgpt.com 代表什麼？2026年12月網站實際測量",
+      "summary": "公眾來源常將網站造訪紀錄中的 utm_source=chatgpt.com 視為 ChatGPT 使用該頁面作為來源，或是流量來自 ChatGPT 回應的證明。本文透過預先設定好的條件，實際測試 ChatGPT 是否會在顯示的連結中自動加上此標籤。",
+      "url": "https://huggingface.co/papers/2612.28568",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-24T00:00:00+00:00",
+      "keywords": [
+        "ChatGPT",
+        "utm_source",
+        "流量分析"
       ],
       "related": []
     },
@@ -13819,175 +13928,6 @@
         "AI Interview"
       ],
       "related": []
-    },
-    {
-      "title": "AI 代理 Instinct 現已支援瀏覽亞馬遜，但結帳仍需透過 Alexa",
-      "summary": "亞馬遜與 Instinct 攜手合作推進代理式商務（Agentic commerce），允許代理協助用戶瀏覽與推薦商品。不過根據合作協議，結帳流程仍需透過亞馬遜自身的 Alexa 來完成。",
-      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-21T14:52:36+00:00",
-      "keywords": [
-        "Instinct",
-        "Amazon",
-        "Alexa",
-        "Agentic Commerce"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 試圖終結人類的好運氣",
-      "summary": "外媒報導探討了 Anthropic 限制使用其模型來訓練或研究其他 AI 的舉措，引發外界對 AI 安全政策與封閉性發展的討論。這項策略旨在防範潛在的安全風險。",
-      "url": "https://simmsreeve.com/blog/lucky/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-21T14:47:45+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI Safety",
-        "Ethics"
-      ],
-      "related": []
-    },
-    {
-      "title": "Vok：將編譯器、libc、DB 與 GPU 核心以 TypeScript 語法整合的原生語言",
-      "summary": "開發者運用多個編碼代理，花費兩個半月將五個技術棧重構為單一原生語言與工具鏈 Vok，並包含推論引擎與資料庫。目前該專案已將整體儲存庫以 Apache-2.0 授權開源釋出。",
-      "url": "https://news.hada.io/topic?id=39435&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T23:46:37+09:00",
-      "keywords": [
-        "Vok",
-        "TypeScript",
-        "Compiler",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 認為「困惑度」有助於為 AI 發展踩剎車，研究人員則發現盲點",
-      "summary": "困惑度（Perplexity）提供了一種準確衡量前沿 AI 模型能力的方法，但實際操作並不如想像中單純。研究人員對此提出了不同的見解與應注意的盲點。",
-      "url": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-21T14:34:10+00:00",
-      "keywords": [
-        "OpenAI",
-        "Perplexity",
-        "AI Evaluation"
-      ],
-      "related": []
-    },
-    {
-      "title": "為受管理的軟體堆疊自訂 PyTorch Linux Wheels",
-      "summary": "PyTorch 現在透過使用者提供的 Hook 支援自訂下游 Linux wheels 的執行時期依賴套件封裝。這讓分發商能夠為獨立管理的加速器軟體堆疊部署捆綁選定的函式庫。",
-      "url": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:pytorch",
-      "published_at": "2026-12-21T14:03:10+00:00",
-      "keywords": [
-        "PyTorch",
-        "Linux wheels",
-        "software stack"
-      ],
-      "related": []
-    },
-    {
-      "title": "介紹 OpenAI Voyager",
-      "summary": "OpenAI Voyager 是一項新計畫，旨在讓企業與研究人員能夠接觸到 AI 能力的下一個重大飛躍，以解決長期的問題並達成以往不可能實現的成果。",
-      "url": "https://openai.com/index/voyager",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:openai",
-      "published_at": "2026-12-21T14:00:00+00:00",
-      "keywords": [
-        "OpenAI Voyager",
-        "AI capabilities",
-        "research"
-      ],
-      "related": []
-    },
-    {
-      "title": "免費開源的 AI 程式碼代理「omp」，內建相當於 IDE 的程式碼解析與除錯功能，且可在無需 WSL 的 Windows 原生環境下運行",
-      "summary": "「omp」是一款以 Rust 打造、不需依賴 WSL 即可在 Windows 原生運作的免費開源 AI 程式碼代理。它內建了搜尋工具、自訂 Bash 5.3 引擎以及等同於 IDE 的程式碼解析與除錯功能。",
-      "url": "https://gigazine.net/news/20261221-omp/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-21T23:00:00+09:00",
-      "keywords": [
-        "omp",
-        "AI coding agent",
-        "Windows",
-        "Rust"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理 Instinct 成為首個獲准存取亞馬遜商品清單的 AI 助理",
-      "summary": "Instinct 與亞馬遜達成合作，使其 AI 代理能夠將亞馬遜商品清單納入產品推薦中。這使其成為首個獲得官方授權整合亞馬遜購物的第三方個人 AI 助理。",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-21T09:00:00-05:00",
-      "keywords": [
-        "Instinct",
-        "Amazon",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國人工智慧法學會向科學技術情報通信部實長嚴烈等人頒發功勞獎",
-      "summary": "韓國人工智慧法學會向韓國科學技術情報通信部人工智慧정책실長嚴烈及法官等人頒發功勞獎，以表揚其在推動韓國 AI 政策、產業發展及確保 AI 安全性與信賴性上的貢獻。",
-      "url": "https://zdnet.co.kr/view/?no=20261221224324",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T22:43:24+09:00",
-      "keywords": [
-        "AI Policy",
-        "Korea",
-        "Award"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 宣佈限制使用 Claude 進行其他 AI 研究",
-      "summary": "Anthropic 表示將從下一代 Opus 模型開始，禁止使用 Claude 來研究其他 AI，以防止脫獄或繞過安全機制並確保安全擴展。這項限制主要針對模型初次訓練的底層工作，一般編碼支援則不受影響。",
-      "url": "https://zdnet.co.kr/view/?no=20261221093543",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T22:43:19+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI Safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mixture-of-Loops Transformer (MoLT)：透過重複使用迴圈間 KV 記憶體來提升推論效率的 Transformer",
-      "summary": "MoLT 是一種在重複執行共享層的迴圈型 Transformer 中，利用 KV 記憶體來選擇性重用不同層與迴圈資訊的新架構。它能有效提升推論效率，並在解碼時減少重複運算的負擔。",
-      "url": "https://news.hada.io/topic?id=39431&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-21T22:32:15+09:00",
-      "keywords": [
-        "MoLT",
-        "Transformer",
-        "KV memory",
-        "inference efficiency"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -14024,7 +13964,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -14032,11 +13972,11 @@
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
-      "count": 37,
+      "count": 38,
       "error": null
     },
     "nvidia_dev": {
@@ -14080,7 +14020,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
