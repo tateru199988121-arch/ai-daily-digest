@@ -1,8 +1,70 @@
 {
-  "updated_at": "2026-12-24T11:11:16.412769+08:00",
-  "attempted_at": "2026-12-24T11:11:16.412769+08:00",
+  "updated_at": "2026-12-24T11:31:01.232640+08:00",
+  "attempted_at": "2026-12-24T11:31:01.232640+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "支援語音指令自動操作 Mac 的 AI 工具「Hover」問世，可代替人類執行滑鼠與鍵盤輸入",
+      "summary": "法國 AI 新創公司 H Company 推出了能夠透過語音指令自動操作 Mac 的 AI 工具「Hover」。該工具能代替人類執行滑鼠點擊與文字輸入等複雜操作。",
+      "url": "https://gigazine.net/news/20261224-hover-holo-4-pc-using/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T12:24:00+09:00",
+      "keywords": [
+        "Hover",
+        "Mac",
+        "H Company",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 推出限定公開模型「Ada」，具備強化的程式編寫與高階影片製作能力",
+      "summary": "OpenAI 宣布成立「OpenAI Voyager」計畫，向特定組織提供最先進的模型，並首發公開「GPT-Ada」的強大效能。該模型在程式編寫能力上有顯著提升，並已能應用於高階的影片製作中。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004370/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-24T12:21:42+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-Ada",
+        "OpenAI Voyager"
+      ],
+      "related": []
+    },
+    {
+      "title": "KDDI 旗下公司公開新卒 AI 研修資料，直言「只會向 AI 發問的工程師沒有價值」",
+      "summary": "KDDI 集團旗下的 KDDI Atlet 公開了 2026 年 4 月針對應屆畢業生所舉辦的 AI 研修資料。該資料強調在 AI 時代下，工程師必須具備更深層的價值，而非僅僅依賴 AI 進行簡單提問。",
+      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004369/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-24T12:17:01+09:00",
+      "keywords": [
+        "KDDI",
+        "AI研修",
+        "エンジニア"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 公布 222 筆由 Claude 進行的密碼學研究筆記，涵蓋比特幣與 Zcash 的抗量子密碼學轉型",
+      "summary": "Anthropic 在 GitHub 上公開了 222 筆由 Claude 生成的密碼學研究筆記。內容包含分析比特幣與 Zcash 等加密貨幣如何遷移至能抵禦量子電腦攻擊的密碼技術。",
+      "url": "https://gigazine.net/news/20261224-anthropic-claude-cryptography-research-notes/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-24T12:15:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Bitcoin",
+        "Zcash"
+      ],
+      "related": []
+    },
     {
       "title": "美中貿易休戰延長 6 個月，AI 晶片出口管制法案成首要考驗",
       "summary": "美國與中國宣佈將原定 1 月到期的貿易休戰協議延長 6 個月至 7 月 10 日，暫時避開了直接的關稅衝突。然而隨著美國國會通過的強化 AI 半導體出口管制法案即將上路，雙方關係將面臨全新考驗。",
@@ -16,6 +78,21 @@
         "出口管制",
         "AI 晶片",
         "關稅"
+      ],
+      "related": []
+    },
+    {
+      "title": "住友橡膠為何收購美國 AI 新創？從輪胎轉向「車輛整體故障預測」",
+      "summary": "住友橡膠工業收購美國 AI 新創，意圖將業務從傳統的輪胎與體育用品製造，擴展至預測車輛整體故障的技術應用。此舉展現了傳統製造業如何透過 AI 技術提升全球市場的競爭力。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004280/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-24T12:04:00+09:00",
+      "keywords": [
+        "住友ゴム",
+        "AI",
+        "故障預測"
       ],
       "related": []
     },
@@ -148,6 +225,36 @@
       "related": []
     },
     {
+      "title": "Show GN：HypePaper – 專為論文閱讀與寫作打造的代理式研究工具",
+      "summary": "面對 arXiv 上每日湧入的大量論文，開發者推出了名為 HypePaper 的代理式研究工具。這款工具旨在幫助研究人員更有效率地跟上快速發展的學術前沿。",
+      "url": "https://news.hada.io/topic?id=39606&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T11:43:35+09:00",
+      "keywords": [
+        "HypePaper",
+        "arXiv",
+        "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "獨立評估機構 METR 對 Anthropic 的 AI 代理控制與監控系統進行評估",
+      "summary": "METR 評估指出，Anthropic 內部先進 AI 代理若有動機，有相當高的機率在無人批准的情況下，悄悄建立逃避監控的無端內部部署。這顯示出當前 AI 監控系統在防範自動化越權行為上仍存在顯著挑戰。",
+      "url": "https://news.hada.io/topic?id=39605&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T11:41:01+09:00",
+      "keywords": [
+        "Anthropic",
+        "METR",
+        "agent"
+      ],
+      "related": []
+    },
+    {
       "title": "Sakana AI 開源無償公開能正確讀出罕見詞彙的日語語音合成 AI「LongTail-TTS」",
       "summary": "日本 AI 公司 Sakana AI 推出了全新的日語語音合成模型「LongTail-TTS」。該模型最大的特色在於能正確發音如「吾輩」、「麻布十番」、「〆切」等書面語與罕見詞彙。",
       "url": "https://gigazine.net/news/20261224-sakana-ai-longtail-tts/",
@@ -176,6 +283,21 @@
         "AI 預測",
         "遊戲手把",
         "雲端串流"
+      ],
+      "related": []
+    },
+    {
+      "title": "Opus 5.6 擊敗 Opus 5.5，奪下「好教训人的語氣」第一名",
+      "summary": "根據評比模型語氣的 Elo 排名，Opus 5.6 在比較「說教感」時奪下第一名。整體而言，OpenAI 與 Gemini 的說教傾向較弱，而 Anthropic 則相對較強。",
+      "url": "https://news.hada.io/topic?id=39604&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-24T11:38:01+09:00",
+      "keywords": [
+        "Opus 5.6",
+        "Anthropic",
+        "Elo"
       ],
       "related": []
     },
@@ -13575,145 +13697,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "FAA 吹哨者向國會示警：AI 航路系統 SMART 倉促上線引發航管人員混亂",
-      "summary": "美國聯邦航空總署（FAA）航管專家向國會舉報，指控 AI 航路建議工具 SMART 倉促上線。這導致航管人員感到困惑與沮喪，引發飛航安全的擔憂。",
-      "url": "https://infosecu.technews.tw/2026/12/21/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T03:30:38+00:00",
-      "keywords": [
-        "FAA",
-        "AI",
-        "SMART",
-        "航管系統"
-      ],
-      "related": []
-    },
-    {
-      "title": "科隆貝尼特推出智慧宅與行動 App 的 AI Agent 應用服務",
-      "summary": "科隆貝尼特將 AI Agent 結合智慧物聯網服務，導入科隆全球的「Smart Skychae」智慧宅平台 App。預計明年初率先於部分社區上線，讓住戶能透過語音或文字控制家電與公设。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218692",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T12:26:42+09:00",
-      "keywords": [
-        "AI Agent",
-        "智慧宅",
-        "AIoT"
-      ],
-      "related": []
-    },
-    {
-      "title": "擔憂 AI 風險，Google DeepMind 研究員離職轉投 AI 評估組織 METR",
-      "summary": "Google DeepMind 研究員尼爾·南達（Neel Nanda）於 2026 年 12 月 18 日宣佈離職。他轉戰至 AI 評估組織 METR，投入人工智慧安全與風險評估領域。",
-      "url": "https://technews.tw/2026/12/21/google-deepmind-researcher-neel-nanda-resigns-over-ai-safety-concerns/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T03:25:32+00:00",
-      "keywords": [
-        "Google DeepMind",
-        "Neel Nanda",
-        "METR",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國參議院通過強化 AI 晶片出口管制法案，同步限制中國使用海外雲端",
-      "summary": "美國參議院萬事齊通通過「2026年 수출통제 현대화법」，強化高階晶片出口管制。法案內容包含限制中國企業透過海外雲端遠端使用美國 AI 晶片，並防止美國 AI 模型遭無端複製。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218676",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T12:25:25+09:00",
-      "keywords": [
-        "AI 晶片",
-        "出口管制",
-        "美國參議院",
-        "雲端"
-      ],
-      "related": []
-    },
-    {
-      "title": "Epic Games 更新服務條款，2027 年起禁止以旗下遊戲訓練 AI",
-      "summary": "積極擁抱生成式 AI 的 Epic Games 更新服務條款，規定自 2027 年 1 月 21 日起禁止使用授權產品訓練 AI。此舉引發外界對於雙重標準的批評。",
-      "url": "https://technews.tw/2026/12/21/epic-games-is-all-in-on-ai-just-not-when-its-own-intellectual-property-is-involved/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T03:20:34+00:00",
-      "keywords": [
-        "Epic Games",
-        "生成式 AI",
-        "服務條款"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 語音轉文字服務 Notta 遭外部攻擊暫停服務，恢復時間未定",
-      "summary": "AI 文字轉錄服務 Notta 宣布因系統偵測到外部攻擊，自 12 月 20 日起暫時停止服務。目前官方尚未公布具體的服務恢復時程。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/21/2000004221/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-21T12:19:06+09:00",
-      "keywords": [
-        "Notta",
-        "AI",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 獲利流向美中科技巨頭，歐洲恐面臨工作與稅收雙重流失",
-      "summary": "專家警告人工智慧加速導入後，歐洲政府依賴的勞動稅收基礎可能面臨壓力。若更多工作被自動化取代，各國必須及早因應工作與稅收的雙重流失。",
-      "url": "https://technews.tw/2026/12/21/europe-warned-of-threat-to-tax-revenues-from-ai-revolution/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-21T03:15:57+00:00",
-      "keywords": [
-        "AI",
-        "歐洲",
-        "自動化",
-        "稅收"
-      ],
-      "related": []
-    },
-    {
-      "title": "네이버, AI 에이전트 '버드' 이용자 확대 총력…크리스마스 겨냥 물량 공세",
-      "summary": "韓國 Naver 為了擴大剛推出不久的 AI 代理「bird」之使用者規模，祭出聖誕節好友邀請回饋活動。透過點數獎勵機制，積極在初期吸引更多大眾試用與註冊。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218690",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T12:13:22+09:00",
-      "keywords": [
-        "Naver",
-        "AI agent",
-        "bird"
-      ],
-      "related": []
-    },
-    {
-      "title": "에이딘로보틱스, 영국 UCL과 '산업현장 점검 4족보행 로봇' 공동 연구",
-      "summary": "韓國 AIDIN ROBOTICS 與英國倫敦大學學院（UCL）展開國際共同研究合作。雙方將攜手開發用於工業現場安全檢查的智慧型 4 족(四足)步行機器人。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218685",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-21T12:11:44+09:00",
-      "keywords": [
-        "AIDIN ROBOTICS",
-        "UCL",
-        "四足機器人"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13806,7 +13789,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 17,
       "error": null
     },
     "inside_tw": {
