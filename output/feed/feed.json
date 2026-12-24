@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T05:30:58.151070+08:00",
-  "attempted_at": "2026-12-25T05:30:58.151070+08:00",
+  "updated_at": "2026-12-25T05:34:34.163284+08:00",
+  "attempted_at": "2026-12-25T05:34:34.163284+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -13313,22 +13313,6 @@
         "模型限制"
       ],
       "related": []
-    },
-    {
-      "title": "Claude Opus 5.6 與 Claude Sonnet 5.6 系統卡",
-      "summary": "Anthropic 發布了全新模型的系統卡，顯示其在科學研究、CAD、羅伯特模擬與法律等任務表現顯著提升。其中 Opus 5.6 更被認為若無安全機制，可能具備協助開發化學及生化武器的潛在風險。",
-      "url": "https://news.hada.io/topic?id=39457&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T06:33:17+09:00",
-      "keywords": [
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6",
-        "Anthropic",
-        "系統卡"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13421,7 +13405,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
