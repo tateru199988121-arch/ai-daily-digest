@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-24T16:51:20.459006+08:00",
-  "attempted_at": "2026-12-24T16:51:20.459006+08:00",
+  "updated_at": "2026-12-24T17:01:36.422440+08:00",
+  "attempted_at": "2026-12-24T17:01:36.422440+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "PGi 樺鼎攜手 Denodo 與 Tableau 破解製造業 AI Agent 落地與資料治理難題",
+      "summary": "為解決製造業導入 AI 的資料治理痛點，PGi 樺鼎推出「雙層語意層」架構。此法整合 Denodo 與 Tableau 來統一指標與權限，以遵循證交所新規並驅動 AI 安心規模化。",
+      "url": "https://www.inside.com.tw/article/43252-PGi%20AI%20Agent",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-24T17:00:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "Denodo",
+        "Tableau",
+        "製造業"
+      ],
+      "related": []
+    },
     {
       "title": "GPT-Ada 發表可編輯動畫與遊戲：製作方式將徹底改變",
       "summary": "OpenAI 陸續發表由次世代模型「GPT-Ada」製作的動畫與遊戲。此技術不僅能生成影音或圖片，更能建構出能分別修改角色、背景與動作的 3D 世界，預期將大幅翻轉影視與遊戲的製作模式。",
@@ -75,6 +91,22 @@
         "Dots",
         "OpenAI",
         "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "瑞薩電子將與 Figure 合作開發人形機器人專用半導體，並預計應用於半導體工廠",
+      "summary": "人形機器人新創公司 Figure 與瑞薩電子簽署基本協議，將共同開發人形機器人專用半導體，並推動人形機器人在半導體製造現場的實際應用。這項合作有助於加速機器人在工業環境中的落地與普及。",
+      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/24/news082.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-24T17:30:00+09:00",
+      "keywords": [
+        "ルネサス",
+        "ヒューマノイド",
+        "半導體",
+        "機器人"
       ],
       "related": []
     },
@@ -13774,37 +13806,6 @@
         "能耗"
       ],
       "related": []
-    },
-    {
-      "title": "冒牌 Meta Muse 應用程式上架蘋果 App Store，若用戶不慎安裝恐導致臉書帳號遭竊",
-      "summary": "蘋果 App Store 出現假冒 AI 代理工具 Meta Muse 的 iOS 應用程式，利用遠端設定誘使使用者登入臉書以竊取 Session。即使帳號啟用雙因素驗證（2FA），攻擊者取得已驗證的工作階段後仍可能將帳號接管。",
-      "url": "https://www.ithome.com.tw/news/181532",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-21T17:01:00+08:00",
-      "keywords": [
-        "Meta Muse",
-        "App Store",
-        "資安",
-        "2FA"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI代理也要考「駕照」：未經授權結帳一次即判定不合格",
-      "summary": "韓國建立了一套嚴格的AI代理安全與信賴評估體系，即使AI代理100次任務中有99次成功，但只要有一次未經使用者批准擅自結帳即判定不及格。這項框架旨在嚴格驗證可能對使用者造成損害的行為。",
-      "url": "https://zdnet.co.kr/view/?no=20261221174737",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-21T17:59:06+09:00",
-      "keywords": [
-        "AI agent",
-        "安全驗證",
-        "評估框架"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13849,7 +13850,7 @@
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
@@ -13897,7 +13898,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
