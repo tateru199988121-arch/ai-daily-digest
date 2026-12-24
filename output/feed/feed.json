@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T03:01:33.216157+08:00",
-  "attempted_at": "2026-12-25T03:01:33.216157+08:00",
+  "updated_at": "2026-12-25T03:31:18.069098+08:00",
+  "attempted_at": "2026-12-25T03:31:18.069098+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -13601,83 +13601,6 @@
         "AI 能力"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 發布具備增強 3D 技能的新款 Sonnet 與 Opus 模型",
-      "summary": "Anthropic 推出了全新升級的 Sonnet 與 Opus 模型，具備增強的 3D 技能。這兩款新模型的定價將維持不變，有助於擴展開發者在 3D 領域的應用。",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-21T19:30:00+00:00",
-      "keywords": [
-        "Anthropic",
-        "Sonnet",
-        "Opus",
-        "3D"
-      ],
-      "related": []
-    },
-    {
-      "title": "為什麼生物學家預感 AI 即將帶來劇變",
-      "summary": "Anthropic 發布了超過 250 項涵蓋鯊魚基因到自體免疫疾病等領域的科學猜想。這展現出 AI 在科學研究領域的潛力，讓生物學家感受到變革即將來臨。",
-      "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-21T19:26:41+00:00",
-      "keywords": [
-        "Anthropic",
-        "生物學",
-        "科學猜想"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Opus 5.6 與 Claude Sonnet 5.6 系統卡",
-      "summary": "Anthropic 發布了 Claude Opus 5.6 與 Claude Sonnet 5.6 的系統卡文件。這份資料提供了模型安全與技術細節的深入說明。",
-      "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf",
-      "category": "新模型",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-21T19:20:53+00:00",
-      "keywords": [
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "Nvidia 與 SpaceXSI 加入 Frontier Model Forum",
-      "summary": "Nvidia 與 SpaceXSI 宣佈加入 Frontier Model Forum（前沿模型論壇）。此舉將加強產業界在先進 AI 模型安全性與發展上的合作與交流。",
-      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-21T19:10:16+00:00",
-      "keywords": [
-        "Nvidia",
-        "SpaceXSI",
-        "Frontier Model Forum"
-      ],
-      "related": []
-    },
-    {
-      "title": "介紹 EFAv5：基於 AWS Nitro 近十年的工程結晶",
-      "summary": "AWS 推出第五代 Elastic Fabric Adapter (EFAv5)，建構於 AWS Nitro 系統之上並支援多款 Amazon EC2 執行個體。它帶來高達 10 倍的訊息速率提升與 4 倍的吞吐量，對雲端高效能運算具備重要意義。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-21T19:01:49+00:00",
-      "keywords": [
-        "AWS",
-        "EFAv5",
-        "Nitro System",
-        "Amazon EC2"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -13722,7 +13645,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -13770,7 +13693,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 13,
+      "count": 21,
       "error": null
     },
     "inside_tw": {
