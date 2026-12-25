@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-25T12:01:32.110171+08:00",
-  "attempted_at": "2026-12-25T12:01:32.110171+08:00",
+  "updated_at": "2026-12-25T12:31:30.140584+08:00",
+  "attempted_at": "2026-12-25T12:31:30.140584+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "微軟分析數百台公開伺服器，揭露 AI 代理發動網路攻擊的真實樣貌",
+      "summary": "微軟透過分析外洩的 AI 代理攻擊框架（AOF）發現，即使是針對全球金融機構、長達五天的攻擊，其推論成本竟然不到新台幣 1,000 元（5000 日圓）。這顯示出 AI 代理在自動化網路攻擊上的低成本與高效率威脅。",
+      "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T13:19:00+09:00",
+      "keywords": [
+        "Microsoft",
+        "AI agent",
+        "Cybersecurity"
+      ],
+      "related": []
+    },
     {
       "title": "國產 AI 模型「LLM-jp-4.2」8B 版本免費公開，同規模頂級效能並同步釋出 GGUF 版",
       "summary": "國立情報學研究所的大規模言語模型研究開發センター於 2026 年 12 月 25 日發表了 AI 模型「LLM-jp-4.2」。該模型以開源權重形式免費公開，用戶可直接下載並在本地執行，同時也同步推出了方便隨時試用的 GGUF 版本。",
@@ -824,6 +839,36 @@
         "Human-Venus",
         "Vision-Language Model",
         "multimodal"
+      ],
+      "related": []
+    },
+    {
+      "title": "PixRenderer：無 VAE 的串流生成式參考渲染",
+      "summary": "這項研究提出 PixRenderer，能將遊戲引擎或模擬器的粗糙輸出轉換為逼真的影片。它具備高效率與高可控性，能滿足即時互動與各種參考圖的需求。",
+      "url": "https://huggingface.co/papers/2612.41443",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "PixRenderer",
+        "VAE",
+        "Generative Rendering"
+      ],
+      "related": []
+    },
+    {
+      "title": "涅斯特列夫策略優化",
+      "summary": "本研究探討具備可驗證獎勵的強化學習能大幅提升大型語言模型的推理能力。然而，現實中的非策略訓練常面臨非同步滾動與策略陳舊等權衡問題。",
+      "url": "https://huggingface.co/papers/2612.41057",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Reinforcement Learning",
+        "LLM",
+        "Policy Optimization"
       ],
       "related": []
     },
@@ -11790,96 +11835,6 @@
         "開放權重"
       ],
       "related": []
-    },
-    {
-      "title": "記憶體占平價手機物料成本近六成，低價 Android 機型面臨消失危機",
-      "summary": "AI 熱潮造成的記憶體短缺正衝擊低價電子產品，記憶體已占平價手機物料成本近 60%。這使得低價 Android 機型正面臨可能消失的嚴峻危機。",
-      "url": "https://technews.tw/2026/12/22/how-the-ram-crisis-is-destroying-budget-friendly-tech/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T04:30:40+00:00",
-      "keywords": [
-        "記憶體",
-        "Android",
-        "物料成本"
-      ],
-      "related": []
-    },
-    {
-      "title": "全球 AI 代理進軍加速，支付生態系統建立亦進入「速度戰」",
-      "summary": "隨著全球 AI 代理服務陸續進軍國內，南韓正加速建立對應的支付生態系統。南韓正由金融結算院主導建構「K-Agent 支付」標準，國際網路 Visa 也正加快與國內企業合作打造相關基礎設施。",
-      "url": "https://zdnet.co.kr/view/?no=20261222123502",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T13:28:33+09:00",
-      "keywords": [
-        "AI Agent",
-        "Visa",
-        "K-Agent 支付"
-      ],
-      "related": []
-    },
-    {
-      "title": "Studio Metacell 擴大生成式 AI 在節目製作中的應用：從企劃案到正式播出影片",
-      "summary": "Studio Metacell 正在擴大生成式 AI 在廣播節目製作現場的應用範圍。從拍攝前的視覺化企劃案，到海外難以進行空拍的廣闊全景畫面，皆已透過 AI 進行製作。",
-      "url": "https://zdnet.co.kr/view/?no=20261222132040",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T13:20:53+09:00",
-      "keywords": [
-        "生成式AI",
-        "Studio Metacell",
-        "K-콘텐츠"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳 DeepSeek 將首次向一般用戶收費，按用量計費",
-      "summary": "中國人工智慧公司 DeepSeek 傳出將首次向一般用戶收取費用，並採取按實際用量計費的方式。這項動態反映出 AI 服務在營運成本壓力下，逐步轉向商業化變現。",
-      "url": "https://technews.tw/2026/12/22/deepseek-reportedly-plans-first-paid-service-for-general-users/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T04:20:03+00:00",
-      "keywords": [
-        "DeepSeek",
-        "收費",
-        "用量計費"
-      ],
-      "related": []
-    },
-    {
-      "title": "資料中心建置遇阻，OpenAI、甲骨文天然氣管線再延 3 個月",
-      "summary": "AI 資料中心業者為加速取得電力轉向現地發電，但自建電力也面臨基礎設施建置瓶頸。根據外電報導，甲骨文與 OpenAI 的天然氣管線建置工程再度延遲 3 個月。",
-      "url": "https://technews.tw/2026/12/22/openai-oracle-gas-pipeline-delayed-data-center/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T04:05:03+00:00",
-      "keywords": [
-        "OpenAI",
-        "Oracle",
-        "資料中心"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本政府警告 2027 新年長假資安風險，若無法及時因應漏洞可預防性暫停非必要系統運作",
-      "summary": "鑑於 AI 輔助攻擊可能改變威脅態勢，日本官方聯合發布資安防護建議，提醒企業重新檢視長假應變能力。若無法及時修補漏洞，官方甚至建議將暫停非必要系統運作列為經營決策選項。",
-      "url": "https://www.ithome.com.tw/news/181550",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T12:04:00+08:00",
-      "keywords": [
-        "cybersecurity",
-        "Japan",
-        "AI-assisted attacks"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11920,7 +11875,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "hn": {
@@ -11928,7 +11883,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 14,
       "error": null
     },
     "nvidia_dev": {
@@ -11972,7 +11927,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
