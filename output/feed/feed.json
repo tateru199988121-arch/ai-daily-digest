@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-25T11:00:20.694238+08:00",
-  "attempted_at": "2026-12-25T11:00:20.694238+08:00",
+  "updated_at": "2026-12-25T11:01:49.153908+08:00",
+  "attempted_at": "2026-12-25T11:01:49.153908+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國紐約州強制要求公開 AI 訓練資料，期限至明年 1 月 1 日",
+      "summary": "美國紐約州長簽署法案，強制 AI 開發商在明年 1 月 1 日前公開模型訓練所使用的数据資訊，並適用於 2022 年後發布的現有模型。此舉旨在提升 AI 發展的透明度並識別 AI 生成內容，但其後續執行成效仍有待觀察。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218866",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T12:00:20+09:00",
+      "keywords": [
+        "紐約州",
+        "AI 訓練資料",
+        "透明度",
+        "法規"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA 公開循環式語言模型「Dory2.0 4B」，增加推論循環次數效能即不斷提升",
       "summary": "NVIDIA 無償公開了開源權重的循環式語言模型「Dory2.0 4B」。實驗顯示，透過增加推論的循環回數，其效能可以持續提升並擊敗更大的模型。",
@@ -11913,7 +11929,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
