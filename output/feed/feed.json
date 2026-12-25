@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-25T10:01:22.626591+08:00",
-  "attempted_at": "2026-12-25T10:01:22.626591+08:00",
+  "updated_at": "2026-12-25T10:31:15.626639+08:00",
+  "attempted_at": "2026-12-25T10:31:15.626639+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "可在卡西歐科學計算機上運行的超小型傲嬌 AI「USTM-1」登場",
+      "summary": "一款名為 USTM-1 的超小型 AI 聊天機器人在卡西歐圖形科學計算機上發布，僅擁有 155,472 個參數。它具備英語對話能力，並被訓練成具有傲嬌性格的聊天互動方式。",
+      "url": "https://gigazine.net/news/20261225-ustm-1-casio-calculator-tsundere-ai/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T11:27:00+09:00",
+      "keywords": [
+        "USTM-1",
+        "AI",
+        "CASIO",
+        "Chatbot"
+      ],
+      "related": []
+    },
+    {
+      "title": "將 Inkling-2-Mini 壓縮至僅 4.8GB 且維持 98.8% 精度的 AI 模型「Neutrino-2」問世",
+      "summary": "AI開發公司 Fermion Research 推出了擁有 264 億參數的推理 AI 模型 Neutrino-2。該模型將 Thinking Machines Lab 的 Inkling-2-Mini 壓縮至 4.8GB，能在具備 16GB 記憶體的 MacBook Air 上以每秒超過 100 個 Token 的速度生成。",
+      "url": "https://gigazine.net/news/20261225-neutrino-2f/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T11:25:00+09:00",
+      "keywords": [
+        "Neutrino-2",
+        "Inkling-2-Mini",
+        "Fermion Research",
+        "MacBook Air"
+      ],
+      "related": []
+    },
+    {
+      "title": "歐盟AI科學諮詢團：需簽署國際條約阻止AI的遞歸自我改進",
+      "summary": "歐盟獨立AI科學諮詢團呼籲締結國際條約，以限制AI研發自動化並阻止遞歸自我改進（RSI）。他們建議在證明安全性之前，應具備暫停最先進AI性能提升的手段。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218867",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T11:23:40+09:00",
+      "keywords": [
+        "EU",
+        "AI",
+        "RSI",
+        "安全"
+      ],
+      "related": []
+    },
     {
       "title": "Meta 智慧眼鏡遭荷蘭禁售，無遭授權拍攝侵害隱私惹議",
       "summary": "荷蘭阿姆斯特丹地方法院基於隱私侵害風險，下令即時停止 Meta 智慧眼鏡在荷蘭國內銷售。同時，法院也禁止將透過眼鏡拍攝的個人資料用於 AI 模型訓練。",
@@ -30,6 +78,22 @@
         "Devin",
         "Cognition",
         "AI coding agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "朗蘭茲實驗：AI時代的數學博士教育實驗",
+      "summary": "Kevin Buzzard計劃在朗蘭茲實驗中透過互相教導與共同研究的方式來培養數學家，以應對AI讓新定理證明變得更容易的時代。該實驗預計在帝國理工學院招募5名博士生與3名博士後研究員，從2027年10月起作為一個團隊營運4年。",
+      "url": "https://news.hada.io/topic?id=39659&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T10:41:59+09:00",
+      "keywords": [
+        "Langlands Lab",
+        "Kevin Buzzard",
+        "AI",
+        "數學"
       ],
       "related": []
     },
@@ -11771,293 +11835,6 @@
         "3D 驗證"
       ],
       "related": []
-    },
-    {
-      "title": "AI 智慧體平臺「Google Antigravity」推出 Android 與 iOS 手機應用程式",
-      "summary": "用於透過 AI 進行軟體開發的平臺「Google Antigravity」正式推出行動裝置專用 App。這讓開發者能透過 Android 與 iOS 手機隨時使用該平臺。",
-      "url": "https://gigazine.net/news/20261222-google-anticravity-mobile/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T11:31:00+09:00",
-      "keywords": [
-        "Google Antigravity",
-        "AI agent",
-        "mobile app"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理平臺「Google Antigravity」推出 Android 與 iOS 手機應用程式",
-      "summary": "用於進行 AI 軟體開發的平臺「Google Antigravity」推出了對應 Android 與 iOS 的行動版應用程式。這讓開發者能更便利地透過手機使用平臺功能，推動行動端 AI 開發的發展。",
-      "url": "https://gigazine.net/news/20261222-google-antigravity-mobile/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T11:31:00+09:00",
-      "keywords": [
-        "Google Antigravity",
-        "AI agent",
-        "mobile app"
-      ],
-      "related": []
-    },
-    {
-      "title": "跨年期間「Claude」使用額度加倍，付費版用戶盡情享受 Opus 5.6",
-      "summary": "美國 Anthropic 針對付費版用戶舉辦限時活動，將 AI 服務「Claude」的使用額度直接加倍。官方鼓勵用戶趁此機會好好體驗服務。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004276/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T11:28:52+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Opus 5.6"
-      ],
-      "related": []
-    },
-    {
-      "title": "72% 的組織在智慧體 AI 上預算超支，常被忽略的「推論以外」成本有哪些",
-      "summary": "根據 IDC 指出，過去 12 個月內在智慧體 AI 支出超出預算的組織高達 72%。許多組織在編列預算時計劃不周，忽略了品質評估、紅隊測試與人才確保所需的費用。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news029.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T11:28:00+09:00",
-      "keywords": [
-        "agentic AI",
-        "IDC",
-        "budget"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 與 Opus 5.6 的安全機制阻礙了家族樹的研究",
-      "summary": "Anthropic 的 Opus 5.6 模型安全防護機制在使用者試圖研究自身家族樹時遭到阻擋。這項限制反映出 AI 模型在隱私與個資保護上的管控過於嚴格，導致正常查詢受阻。",
-      "url": "https://news.ycombinator.com/item?id=51000903",
-      "category": "應用",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-22T02:25:42+00:00",
-      "keywords": [
-        "Anthropic",
-        "Opus 5.6",
-        "safeguards"
-      ],
-      "related": []
-    },
-    {
-      "title": "大塚商會將 AI 智慧體融入「AI員工」，日處理百封以上郵件並自動化通話分析",
-      "summary": "大塚商會的營業支援中心將 RPA 等工具分配員工編號作為「AI員工」來承擔部分業務。目前正推進第四階段的 AI 智慧體開發，並整備現有系統連動與 AI 員工管理方法。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T11:25:00+09:00",
-      "keywords": [
-        "AI agent",
-        "RPA",
-        "automation"
-      ],
-      "related": []
-    },
-    {
-      "title": "將閒置 Android 手機變成 AI 專用 MCP 伺服器的開源工具 SecondPhone",
-      "summary": "開發者推出名為 SecondPhone 的專案，能將家中的閒置 Android 手機轉化為支援 MCP 的 AI 伺服器。這讓 Claude Code 等 AI 工具可以直接遠端讀取畫面、點擊與輸入。",
-      "url": "https://news.hada.io/topic?id=39474&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T11:24:30+09:00",
-      "keywords": [
-        "MCP",
-        "Android",
-        "SecondPhone"
-      ],
-      "related": []
-    },
-    {
-      "title": "黑石投資的Futronic將在CES首次公開人形機器人專用致動器",
-      "summary": "致動器與動作控制專業企業Futronic將參加美國拉斯維加斯「CES 2027」，首次公開次世代人形機器人專用的致動器產品線。該公司結合汽車產業的精密驅動技術，將機器人技術作為新的成長主軸。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218737",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T11:22:57+09:00",
-      "keywords": [
-        "CES 2027",
-        "Futronic",
-        "致動器",
-        "人形機器人"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星電子社長盧泰文強調「具身智慧」時代的「信任與選擇權」",
-      "summary": "三星電子社長盧泰文發表文章指出，在代理式AI時代最重要的不是代勞多少工作，而是留給使用者選擇權以贏得信任。他強調理想的AI應在關鍵時刻默默協助，且其核心條件為透明性與資安。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218733",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T11:21:30+09:00",
-      "keywords": [
-        "三星電子",
-        "盧泰文",
-        "代理式AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "LGU+ 評估在其 AI 通話服務「IXIO」中連動 Pickle",
-      "summary": "南韓 LG Uplus 與個人 AI 智慧體企業 Pickle 簽署了 AI 事業合作備忘錄，雙方正評估將 Pickle 連動至 AI 通話服務「IXIO」。LG Uplus 將透過自家主權雲端與資料中心提供 GPU 支援服務運營。",
-      "url": "https://zdnet.co.kr/view/?no=20261222112101",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T11:21:01+09:00",
-      "keywords": [
-        "LG Uplus",
-        "IXIO",
-        "Pickle",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "LGU+推進AI助理「Pickle」連動及基礎設施支援",
-      "summary": "LG優福仕（LGU+）與個人AI代理企業Pickle簽署業務協議，推動在其客戶服務中連動「Pickle」，並提供GPU等AI基礎設施支援。雙方未來將在AI技術、通話代理「ixi-O」及AI商務等領域進行合作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218735",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T11:18:55+09:00",
-      "keywords": [
-        "LGU+",
-        "Pickle",
-        "ixi-O"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek 價格壓力可能促使 Anthropic 影響政府監管",
-      "summary": "市場傳出 DeepSeek 的低價策略對競爭對手造成壓力，可能促使 Anthropic 積極向政府遊說相關監管政策。這顯示出 AI 價格戰正在向政策與法規層面延伸。",
-      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-22T02:18:16+00:00",
-      "keywords": [
-        "DeepSeek",
-        "Anthropic",
-        "政府監管"
-      ],
-      "related": []
-    },
-    {
-      "title": "用句子尋找免稅商品：新世界免稅店套用 Buzzni 多語自然語言搜尋",
-      "summary": "Buzzni 已將旗下的 APlus AI 搜尋與推薦 AI 技術供應給新世界免稅店線上商城。經過約 7 個月的實際服務環境驗證後，該技術透過分析商品名與客戶行為數據，有效提升了搜尋準確度。",
-      "url": "https://zdnet.co.kr/view/?no=20261222111639",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T11:16:39+09:00",
-      "keywords": [
-        "Buzzni",
-        "AI search",
-        "e-commerce"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon與AI助理「Instinct」合作購物，結帳在Amazon完成",
-      "summary": "Amazon宣佈與Spear Street Technology的AI助理「Instinct」展開合作，針對美國用戶的購物諮詢透過「Alexa for Shopping」推薦商品。所有交易結帳流程則是在Amazon的應用程式或網頁上進行。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004275/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T11:14:07+09:00",
-      "keywords": [
-        "Amazon",
-        "Instinct",
-        "Alexa for Shopping"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI發表加速科學發現的模型「GPT-Ada」並啟動研究人員最先進模型公開計畫「OpenAI Voyager」",
-      "summary": "OpenAI宣佈推出將企業與研究機構與AI最前線連結的新計畫「OpenAI Voyager」。同時，該計畫首款提供的模型「GPT-Ada」也正式公開。",
-      "url": "https://gigazine.net/news/20261222-openai-voyager-gpt-ada/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T11:14:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-Ada",
-        "OpenAI Voyager"
-      ],
-      "related": []
-    },
-    {
-      "title": "李總統：「大家的AI」是國家安全資產，必須不計一切代價確保自主性",
-      "summary": "南韓總統李大統領將國產 AI 服務「大家的AI」定義為國家安全資產，強調必須確保獨自的 AI 服務成功。他警告對海外 AI 服務的過度依賴可能導致數位主權喪失與國家間的控制手段。",
-      "url": "https://zdnet.co.kr/view/?no=20261222111023",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T11:12:30+09:00",
-      "keywords": [
-        "大家的AI",
-        "AI",
-        "digital sovereignty"
-      ],
-      "related": []
-    },
-    {
-      "title": "「大家的AI」有用嗎？AI元老與現場專家們回答",
-      "summary": "針對陷入效能不足與浪費預算爭議的南韓全民免費 AI 服務「大家的AI」，國內專家認為不應僅憑初期效能判斷其商業價值。產學界強調，持續挑戰國產 AI 技術開發是避免全面失敗的必要舉措。",
-      "url": "https://zdnet.co.kr/view/?no=20261222104309",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T11:10:19+09:00",
-      "keywords": [
-        "大家的AI",
-        "AI",
-        "South Korea"
-      ],
-      "related": []
-    },
-    {
-      "title": "以AI開啟K珠寶的未來：珠寶產業聯合會邁出第一步",
-      "summary": "南韓隨著《珠寶產業基礎營造及振興相關法律》訂定並將於 2027 年施行，業界正積極探討如何透過人工智慧技術開創產業的新未來。近日舉辦的論壇成為這項變革與未來 10 年發展的起點。",
-      "url": "https://zdnet.co.kr/view/?no=20261222110916",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T11:09:37+09:00",
-      "keywords": [
-        "AI",
-        "jewelry industry",
-        "South Korea"
-      ],
-      "related": []
-    },
-    {
-      "title": "政府因應AI失去控制權擔憂：擴充國家AI安全基礎設施",
-      "summary": "南韓政府為應對前沿人工智慧發展帶來的網路威脅與人類控制權喪失的擔憂，正加速建構國家級 AI 安全管理體系。相關部門將擴充 AI 安全基礎設施，並使明年的研發預算增加約兩倍。",
-      "url": "https://zdnet.co.kr/view/?no=20261222105905",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T11:09:33+09:00",
-      "keywords": [
-        "AI",
-        "safety",
-        "infrastructure"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12150,7 +11927,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
