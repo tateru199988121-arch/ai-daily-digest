@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-25T14:01:13.210825+08:00",
-  "attempted_at": "2026-12-25T14:01:13.210825+08:00",
+  "updated_at": "2026-12-25T14:31:16.606490+08:00",
+  "attempted_at": "2026-12-25T14:31:16.606490+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "專為日語特化的 AI 模型「GPT-OSS Swallow 20B RL v0.2」登場，強化工具使用與 Agent 性能",
+      "summary": "東京科學大學與產總研（AIST）的研究團隊於 2026 年 12 月 24 日釋出基於 gpt-oss-20b 的推論型大語言模型「GPT-OSS Swallow v0.2」。該模型進一步強化了日語能力、思考能力以及工具使用和 Agent 執行性能。",
+      "url": "https://gigazine.net/news/20261225-gptoss-swallow-v02-japanese-ai/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T15:30:00+09:00",
+      "keywords": [
+        "GPT-OSS Swallow",
+        "AIST",
+        "LLM",
+        "Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼 Amazon 退出描繪 OpenAI CEO 薩姆·奧特曼的電影《Artificial》發行？",
+      "summary": "以 OpenAI 創辦人兼 CEO Sam Altman 為題材的電影《Artificial》將於 2026 年底至 2027 年初上映。原定負責發行的 Amazon MGM Studios 最終選擇退出，改由 Neon 接手。這部電影的發行權變動背後原因，正透過相關人士的證詞逐漸明朗化。",
+      "url": "https://gigazine.net/news/20261225-artificial-movie-amazon-studio/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T15:20:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "Sam Altman",
+        "Artificial",
+        "Amazon"
+      ],
+      "related": []
+    },
     {
       "title": "開源 AI 支持者集結，力求獲得國會認可並擴大勢力",
       "summary": "在企業獨佔式 AI 的陰影下，開源 AI 的支持者們正在組織運動，試圖向國會爭取認可並擴大其政治與產業影響力。這項行動旨在推動開源人工智慧在政策與市場上獲得更多支持。",
@@ -11427,143 +11459,6 @@
         "政治遊說"
       ],
       "related": []
-    },
-    {
-      "title": "Meta 推出「Muse Network」，可連接個人 AI 助理並推動 AI 之間的電子商務",
-      "summary": "Meta 推出個人 AI 助理「Muse」的協作功能「Muse Network」，能讓不同使用者的 AI 助理直接對話以協調行程與共同任務。該功能初期將從親友間的 AI 連結開始，未來更計畫支援個人與企業 AI 助理之間的商業交易。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218760",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T15:26:02+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "Muse Network",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "在廣播中看到 AI 生成內容的觀眾中，每 10 人就有 6 人「誤認為實際拍攝」",
-      "summary": "一項針對南韓民眾的 AI 認知調查顯示，高達 83.6% 的受訪者曾在廣播節目中接觸過 AI 生成內容，其中有 60.5% 曾將其誤認為實際拍攝的畫面。同時，有高達 95.6% 的受訪者認為有必要對 AI 生成物進行明確標示。這凸顯了加強 AI 內容規範與識別標示的迫切性。",
-      "url": "https://zdnet.co.kr/view/?no=20261222152130",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T15:21:30+09:00",
-      "keywords": [
-        "AI generated",
-        "ethics",
-        "survey"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國會通過最嚴晶片管制法案，重點一次看",
-      "summary": "攸關 AI 研發所需半導體晶片的出口管制包裹法案，已先後獲美國參、眾兩院通過並將送交總統簽署。這項立法反映出美國對關鍵半導體技術的最嚴格防堵態度。",
-      "url": "https://finance.technews.tw/2026/12/22/us-congress-passes-strictest-chip-control-bill/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T06:20:05+00:00",
-      "keywords": [
-        "美國國會",
-        "晶片管制",
-        "半導體"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 雲端發文認 AI 搜尋侵蝕點擊遭急刪，官方歸咎編輯疏失滅火",
-      "summary": "Google 雲端部落格曾發文承認 AI 搜尋侵蝕了網站點擊率，但該文章隨後遭到緊急刪除。官方對此滅火，將文章下架歸咎於編輯疏失。",
-      "url": "https://technews.tw/2026/12/22/google-admits-ai-search-traffic-decline/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T06:10:30+00:00",
-      "keywords": [
-        "Google Cloud",
-        "AI 搜尋",
-        "點擊率"
-      ],
-      "related": []
-    },
-    {
-      "title": "羽球版「Alphaogo 震撼」：AI 機器人以 21-4 輕鬆擊敗世界冠軍",
-      "summary": "中國機器人企業開發的 AI 羽球機器人「玉龍一號」與男子單式世界冠軍西偉奇進行了公開對決，並在第一局以 21 比 4 的懸殊比分獲勝。這展現了具備 AI 控制與四輪移動能力的機器人在動態實體運動上的突破。該場比賽在網路上引發了高度關注。",
-      "url": "https://zdnet.co.kr/view/?no=20261222133549",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T15:09:08+09:00",
-      "keywords": [
-        "AI robot",
-        "Yulong One",
-        "badminton"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 在沒有「Defense Access」的情況下無法完成我個人網站的 XSS 審計",
-      "summary": "開發者指出 AI 助手 Claude 在未獲得特定「Defense Access」授權前，拒絕完成其個人網站的跨站腳本攻擊審計。這反映出 AI 工具在資安檢測與防護機制上的限制與安全考量。使用者在進行網站安全測試時可能會遭遇額外的權限阻礙。",
-      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "category": "開發工具",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-22T06:05:14+00:00",
-      "keywords": [
-        "Claude",
-        "XSS",
-        "security audit"
-      ],
-      "related": []
-    },
-    {
-      "title": "調查顯示 AI 購物助理選購商品時，比起最低價更看重「信賴度」與明確條件",
-      "summary": "根據 Platier 發布的調查報告指出，AI 購物助理在挑選商品時，不一定會選擇絕對最低價，而是優先考慮配送日期與退貨費用等購買條件明確的購物商城。這項研究透過多個 AI 代理進行交叉驗證，揭示了 AI 在電子商務中的決策模式。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218744",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T15:02:45+09:00",
-      "keywords": [
-        "AI 購物",
-        "Agentic Commerce",
-        "Platier"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓科學技術情報通信部有條件批准 SKB 分割，AI 基礎設施企業「SK Horizon」將於明年 2 月成立",
-      "summary": "南韓科學技術情報通信部批准了 SK Broadband 拆分資料中心與海底電纜業務的計畫，成立專門的 AI 基礎設施企業「SK Horizon」。作為條件，SK Broadband 必須在未來 5 年內對通訊網路投資超過 4 兆 1700 億韓元。此舉旨在透過業務重組加速推動 AI 基礎建設。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218753",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T15:01:57+09:00",
-      "keywords": [
-        "SK Broadband",
-        "SK Horizon",
-        "AI 基礎設施"
-      ],
-      "related": []
-    },
-    {
-      "title": "S2W 與韓國微軟合作推動 AI 資安，強化金融產業防範網路攻擊",
-      "summary": "S2W 宣布與韓國微軟（MS）合作，為導入微軟多代理人安全系統「Perception」的韓國金融機構提供資安服務。該系統透過模擬攻擊者、檢測分析與執行安全措施的多個 Agent 協作，持續為企業檢視並提升資安防護能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218754",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T15:01:21+09:00",
-      "keywords": [
-        "S2W",
-        "Microsoft",
-        "Perception",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11656,7 +11551,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
