@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-25T21:01:04.193416+08:00",
-  "attempted_at": "2026-12-25T21:01:04.193416+08:00",
+  "updated_at": "2026-12-25T21:31:41.185969+08:00",
+  "attempted_at": "2026-12-25T21:31:41.185969+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
+      "summary": "這是一個在 GitHub 上獲得極高星數的 TypeScript AI 專案，標榜能在任何作業系統與平台上真正執行任務。它是以龍蝦風格為主題的自動化 AI 代理工具。",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-25T13:29:03+00:00",
+      "keywords": [
+        "GitHub",
+        "TypeScript",
+        "AI Agent",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：獨自告訴、訴訟指南 - 與 AI 一起準備訴訟文書的開源指南",
+      "summary": "這是一個協助民眾獨自準備訴訟與告訴流程的開源專案，能確認程序與期限並協助撰寫文件草稿。使用者只需將提示詞貼給 AI 並描述狀況，AI 就會提供急迫事項、詢問遺漏事實並產出草稿。",
+      "url": "https://news.hada.io/topic?id=39684&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T22:04:14+09:00",
+      "keywords": [
+        "開源",
+        "訴訟",
+        "Claude Code",
+        "AI 應用"
+      ],
+      "related": []
+    },
     {
       "title": "黃仁勳與創辦人神話的黑暗面",
       "summary": "本文探討 NVIDIA 執行長黃仁勳重新掌權背後的決策與相關爭議。文章分析了創辦人傳奇色彩對企業治理帶來的影響與省思。這對於理解科技巨頭的領導層變動與產業動態具備參考價值。",
@@ -10878,66 +10910,6 @@
         "Antitrust"
       ],
       "related": []
-    },
-    {
-      "title": "中國計畫在內蒙古自治區部署規模達 34GW 的資料中心",
-      "summary": "根據 SemiAnalysis 的報告，中國正計畫在內蒙古自治區大規模擴建資料中心。目前運作規模約 4GW，另有 4GW 建設中，預計到 2028 年整體運作量將成長三倍。",
-      "url": "https://gigazine.net/news/20261222-inner-monglia-data-center/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T22:30:00+09:00",
-      "keywords": [
-        "內蒙古",
-        "data center",
-        "SemiAnalysis"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 坦承 AI 搜尋正導致「遠少於以往的人數」造訪網站",
-      "summary": "Google 承認其 AI 搜尋功能正在主動減少引導至來源發布者與網站的流量。這項訊息先前被發布在一篇隨後遭到刪除的 Google Cloud 部落格文章中。",
-      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-22T08:27:18-05:00",
-      "keywords": [
-        "Google",
-        "AI search",
-        "web traffic"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國南部發電成功實施 AI 自主運轉與物理 AI 現場實證",
-      "summary": "韓國南部發電在江原特別自治道永越빛드림본부舉辦發表會，成功展示 AI 驅動的發電廠自主運轉與 4 隻腳步行機器人設備點檢技術。此舉驗證了「AI 第一」經營方針下的現場應用可行性，推動發電廠朝智慧化與自動化轉型。",
-      "url": "https://zdnet.co.kr/view/?no=20261222222116",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T22:21:16+09:00",
-      "keywords": [
-        "物理 AI",
-        "自動化",
-        "智慧發電"
-      ],
-      "related": []
-    },
-    {
-      "title": "華為與國家電網陝西公司共同開發 AI 員工 Qin Xiaozhi，革新電網營運",
-      "summary": "華為與國家電網陝西省電力公司共同發表 AI 數位同仁 Qin Xiaozhi 1.0.0 版本。該系統建構於內部網路並基於華為 Atlas 運算叢集驅動，旨在直接於內網支援並優化日常電網營運。這項應用展現了大型語言模型在電力產業實體業務中的深度整合。",
-      "url": "https://zdnet.co.kr/view/?no=20261222221004",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T22:10:04+09:00",
-      "keywords": [
-        "Huawei",
-        "Qin Xiaozhi",
-        "Atlas"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10974,7 +10946,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "ithome_ai": {
@@ -11030,7 +11002,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
