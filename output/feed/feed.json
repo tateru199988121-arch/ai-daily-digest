@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-25T17:31:24.065262+08:00",
-  "attempted_at": "2026-12-25T17:31:24.065262+08:00",
+  "updated_at": "2026-12-25T18:01:53.257744+08:00",
+  "attempted_at": "2026-12-25T18:01:53.257744+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Gemini 4 Neon 與 Claude Opus 5.5：為何用戶偏好前者？",
+      "summary": "儘管 Gemini 4 Neon 與 Claude Opus 5.5 在程式設計基準測試中得分相近，但用戶普遍認為 Gemini 4 Neon 更易用。Cognition 分析指出，基準測試無法完全反映實際開發體驗中的細微差異。",
+      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T19:00:00+09:00",
+      "keywords": [
+        "Gemini 4 Neon",
+        "Claude Opus 5.5",
+        "AI Coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國研究者開發 INTACT-Zero：僅靠虛擬數據實現真實機器人控制",
+      "summary": "浙江大學博士生孫俊漢公開了機器人控制模型 INTACT-Zero，該模型僅在虛擬環境中訓練，卻能成功執行真實世界的精細操作。此成果引發對 JEPA 架構在機器人領域應用潛力的關注。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218872",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T18:48:07+09:00",
+      "keywords": [
+        "INTACT-Zero",
+        "Robotics",
+        "JEPA"
+      ],
+      "related": []
+    },
     {
       "title": "推估一年內有超過 12 萬 8 千件 AI 捏造的參考文獻流入學術論文",
       "summary": "隨著研究人員廣泛使用 AI 撰寫論文與收集文獻，美國科內爾大學等研究團隊推估，僅 2025 年一年內主要學術資料庫中就出現了超過 12.8 萬件由 AI 虛構的參考文獻。這凸顯了學術界使用 AI 工具時面臨的真實性與品質控管危機。",
@@ -81,6 +111,21 @@
       "related": []
     },
     {
+      "title": "第二屆 ZYXCAD AX 競賽：設計組大獎揭曉",
+      "summary": "第二屆 ZYXCAD AX 競賽設計組大獎由蔚山大學學生崔延宇與朴尚民獲得。該競賽旨在推廣 AI 設計軟體應用，鼓勵學生探索未來設計趨勢。",
+      "url": "https://zdnet.co.kr/view/?no=20261225174544",
+      "category": "產業",
+      "score": 3,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T17:45:44+09:00",
+      "keywords": [
+        "ZYXCAD",
+        "AI Design",
+        "Competition"
+      ],
+      "related": []
+    },
+    {
       "title": "前學生為了在紐約時報寫 AI 文章而欺騙我，但他錯失了核心",
       "summary": "學生 Riley Walz 利用線上大學靠 AI 完成作業與考試取得學位，並將過程發表於紐約時報。文章指出，雖然 AI 可以代替取得學位，但無法取代與同儕交流獲得的真實學習。",
       "url": "https://news.hada.io/topic?id=39672&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -91,6 +136,21 @@
       "keywords": [
         "AI Education",
         "New York Times"
+      ],
+      "related": []
+    },
+    {
+      "title": "第二屆 ZYXCAD AX 競賽：學生展現機械設計潛力",
+      "summary": "直斯科技舉辦第二屆 ZYXCAD AX 競賽，吸引全國學生針對「2035 未來」主題進行設計與影像創作。成均館大學學生朴伊正獲得特別大獎，展現了 AI 設計軟體在教育領域的應用成果。",
+      "url": "https://zdnet.co.kr/view/?no=20261225172700",
+      "category": "產業",
+      "score": 3,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T17:27:00+09:00",
+      "keywords": [
+        "ZYXCAD",
+        "AI Design",
+        "Competition"
       ],
       "related": []
     },
@@ -1482,6 +1542,21 @@
       "related": []
     },
     {
+      "title": "MetaEDA-Bench：AI Agent 能否構建晶片設計工具？",
+      "summary": "MetaEDA-Bench 是一個旨在評估 AI Agent 構建電子設計自動化（EDA）工具能力的基準測試。該研究透過 15 個開源電路任務，探討 AI 在自動化晶片設計流程中的潛力與挑戰。",
+      "url": "https://huggingface.co/papers/2612.35130",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "MetaEDA-Bench",
+        "AI Agent",
+        "EDA"
+      ],
+      "related": []
+    },
+    {
       "title": "新書推薦：運用 harness engineering 與 Claude Code 打造能代替自己工作的 AI 代理",
       "summary": "作者介紹了一本指導讀者如何利用 harness engineering（harness engineering）與 Claude Code 建立穩定運行 AI 環境的新書。讀者無需編程，即可透過韓語規格打造 15 種實務 AI 代理，建立可持續的 AI 自動化體系。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
@@ -1538,6 +1613,36 @@
         "Side-Channel",
         "Empirical Study",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "R^2：幾何回歸器在點雲配準學習中的高效應用",
+      "summary": "研究提出了一種名為 R^2 的點雲配準框架，將配準任務轉化為一次性的共享幾何回歸問題。該方法無需學習顯式的對應關係或描述符，透過預測共享的規範空間來處理部分觀測數據，提升了配準效率。",
+      "url": "https://huggingface.co/papers/2612.37025",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Point Cloud",
+        "R^2",
+        "Geometry Regression"
+      ],
+      "related": []
+    },
+    {
+      "title": "BambooSR：利用物理感知神經表示提升暗物質檢測解析度",
+      "summary": "BambooSR 結合物理感知隱式神經表示技術，用於重建暗物質檢測實驗中的微弱光學訊號。此方法能有效處理 PandaX-4T 探測器中稀疏且不規則採樣的數據，提升粒子交互作用的定位精度。",
+      "url": "https://huggingface.co/papers/2612.31909",
+      "category": "應用",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "BambooSR",
+        "Dark Matter",
+        "Neural Representation"
       ],
       "related": []
     },
@@ -10882,175 +10987,6 @@
         "半導體"
       ],
       "related": []
-    },
-    {
-      "title": "當 AI 撰寫所有程式碼時，軟體架構還重要嗎？",
-      "summary": "探討在 AI 逐漸接管程式碼撰寫工作的時代背景下，傳統軟體架構的角色與重要性是否依然存在。這篇文章引發了開發者對於未來軟體工程本質的思考與討論。",
-      "url": "https://rex.mindmeld360.com/blog/does-software-architecture-still-matter-when-ai-writes-all-the-code",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-22T10:00:52+00:00",
-      "keywords": [
-        "Software Architecture",
-        "AI",
-        "Code"
-      ],
-      "related": []
-    },
-    {
-      "title": "「commontraces」推出 AI 代理人日誌眾包平台，加速開放模型開發",
-      "summary": "commontraces 是一個收集 AI 代理人執行軌跡（trace）的眾包平台，允許貢獻者上傳公開領域的數據。此舉旨在透過共享真實的代理人運作日誌，協助開發者加速開放模型的訓練與優化。",
-      "url": "https://gigazine.net/news/20261222-commontraces/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T19:00:00+09:00",
-      "keywords": [
-        "AI Agent",
-        "commontraces",
-        "開放模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "科學中的 AI：五個存在主義問題與解答",
-      "summary": "本文探討了人工智慧在科學研究應用中的五個核心哲學與存在主義問題。從早期全自動化科學機器人 Adam 的誕生，到如今 AI 對科學研究方法的深遠變革，引發各界對科學本質的思考。",
-      "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-22T10:00:00+00:00",
-      "keywords": [
-        "AI in science",
-        "科學研究",
-        "Adam",
-        "機器人"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google AI 搜尋衝擊廣告金雞母，擬測試對話式新廣告",
-      "summary": "Google 將搜尋引擎轉型為 AI 答案產生器以對抗 ChatGPT，卻同時動搖了核心的廣告營收模式。為此，Google 正在計畫測試全新的對話式廣告格式以尋求平衡。",
-      "url": "https://technews.tw/2026/12/22/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T09:50:42+00:00",
-      "keywords": [
-        "Google",
-        "AI 搜尋",
-        "廣告",
-        "ChatGPT"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國國會通過晶片出口管制法案，嚴格限制 Blackwell 晶片輸往中國",
-      "summary": "美國國會以壓倒性票數通過晶片出口管制法案，將嚴格限制 AI 晶片（如 Blackwell 系列）出口至中國，並加強對製造設備與走私的監管。此法案待川普簽署後生效，將對全球 AI 產業供應鏈產生重大影響。",
-      "url": "https://www.inside.com.tw/article/43235-us-congress-331-0-chip-export-control-package-blackwell-match-act-chip-security-act-trump-signature",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-22T17:50:00+08:00",
-      "keywords": [
-        "晶片管制",
-        "Blackwell",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國學者建議建立專屬 AI 代理人的授權機制以應對數位身分驗證挑戰",
-      "summary": "現行數位基礎設施多為人類設計，難以應對 AI 代理人的運作模式。學者建議建立專屬的 AI 代理授權機制，從架構層面限制其任務權限，以提升安全性。",
-      "url": "https://www.ithome.com.tw/news/181576",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T17:48:00+08:00",
-      "keywords": [
-        "AI Agent",
-        "數位身分",
-        "授權機制"
-      ],
-      "related": []
-    },
-    {
-      "title": "亞馬遜結盟 AI 新創 Instinct，掌控 AI 購物主導權",
-      "summary": "電商巨頭亞馬遜宣布與 AI 新創公司 Instinct 合作，將其 AI 購物助理技術整合至第三方平台。此舉有助於亞馬遜在未來 AI 導向的消費模式中持續掌控主導權。",
-      "url": "https://technews.tw/2026/12/22/amazon-partners-ai-startup-instinct-control-ai-shopping/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T09:45:12+00:00",
-      "keywords": [
-        "亞馬遜",
-        "Instinct",
-        "AI 購物",
-        "電商"
-      ],
-      "related": []
-    },
-    {
-      "title": "美企「國安許可大軍」浮上檯面，黃仁勳案例突顯科技高層資安與合法風險",
-      "summary": "美國私部門中擁有政府機密許可的龐大員工群體逐漸受到關注。透過黃仁勳等案例，突顯出當前科技高層在面對國家安全、資安規範時所面臨的合法風險。",
-      "url": "https://technews.tw/2026/12/22/us-ai-national-security-crisis/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T09:40:43+00:00",
-      "keywords": [
-        "黃仁勳",
-        "國家安全",
-        "資安風險",
-        "美國企業"
-      ],
-      "related": []
-    },
-    {
-      "title": "開發者討論 Claude Code 的替代方案與 AI 代理編碼工具現況",
-      "summary": "開發者社群針對 Claude Code 近期因安全防護機制調整，導致程式碼產出品質與信任度下降進行討論。使用者開始尋求其他 AI 代理編碼工具，並探討訂閱制與按量計費模式的優劣。",
-      "url": "https://news.hada.io/topic?id=39497&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T18:37:11+09:00",
-      "keywords": [
-        "Claude Code",
-        "AI Agent",
-        "開發工具"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hacker News 問答：是否有辦法提供額外的非 AI 首頁？",
-      "summary": "有社群成員在 Hacker News 上發起討論，探討是否有可能提供一個額外且完全不包含 AI 相關內容的新聞首頁。這反映出部分技術社群對於鋪天蓋地的 AI 話題產生了資訊疲勞。",
-      "url": "https://news.ycombinator.com/item?id=51004044",
-      "category": "產業",
-      "score": 3,
-      "source": "hn",
-      "published_at": "2026-12-22T09:36:14+00:00",
-      "keywords": [
-        "Hacker News",
-        "Ask HN",
-        "非 AI 首頁"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 在進行網站安全審計時，因觸發安全機制而中斷 XSS 檢測",
-      "summary": "Claude 在執行網站安全審計時，因 Anthropic 的網路安全防護機制觸發，導致無法繼續進行 XSS 檢測。Claude 建議改為記錄已發現的問題或註冊 Defense Access，這顯示 AI 在執行敏感安全任務時仍受限於嚴格的防護策略。",
-      "url": "https://news.hada.io/topic?id=39496&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T18:34:11+09:00",
-      "keywords": [
-        "Claude",
-        "XSS",
-        "安全審計"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11099,7 +11035,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 31,
+      "count": 34,
       "error": null
     },
     "nvidia_dev": {
@@ -11131,7 +11067,7 @@
       "error": null
     },
     "mit_tr_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "wired_ai": {
@@ -11143,7 +11079,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
