@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T22:01:30.346271+08:00",
-  "attempted_at": "2026-12-25T22:01:30.346271+08:00",
+  "updated_at": "2026-12-25T22:31:19.509922+08:00",
+  "attempted_at": "2026-12-25T22:31:19.509922+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -1782,6 +1782,21 @@
         "Gradient Descent",
         "Optimization",
         "Silver Stepsize"
+      ],
+      "related": []
+    },
+    {
+      "title": "知識蒸餾作為條件生成",
+      "summary": "本文將知識蒸餾（KD）重新表述為條件生成問題，藉此解決傳統 KD 忽略學生表示中教師知識可預測性潛在變化的問題。這項研究提出了新的模型訓練與知識傳遞視角，有助於提升模型壓縮與學習效率。",
+      "url": "https://huggingface.co/papers/2507.14503",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Knowledge Distillation",
+        "Conditional Generation",
+        "Model Compression"
       ],
       "related": []
     },
@@ -10864,36 +10879,6 @@
         "encryption"
       ],
       "related": []
-    },
-    {
-      "title": "請不要再用 AI 跟和我對話了",
-      "summary": "反映了當前人們對於過度使用 AI 自動化回覆或對話的反感。這類討論凸顯了人際溝通中對真實性與真誠互動的需求。",
-      "url": "https://www.404media.co/please-stop-talking-to-me-with-ai/",
-      "category": "應用",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-22T14:13:17+00:00",
-      "keywords": [
-        "AI",
-        "Communication",
-        "Social"
-      ],
-      "related": []
-    },
-    {
-      "title": "為 AI agents 帶來即時安全監督",
-      "summary": "Google DeepMind 推出了內建安全監督 agent 的早期評估。這項技術旨在為 AI agents 提供即時的安全審查與監督，以提升運作時的安全性。對於防範 AI 運行風險與確保行為合規具有重要意義。",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-22T14:02:46+00:00",
-      "keywords": [
-        "Google DeepMind",
-        "AI agents",
-        "security oversight"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10942,7 +10927,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 40,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -10986,7 +10971,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
