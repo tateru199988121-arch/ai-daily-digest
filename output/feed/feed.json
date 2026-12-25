@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T08:48:48.057190+08:00",
-  "attempted_at": "2026-12-25T08:48:48.057190+08:00",
+  "updated_at": "2026-12-25T09:01:43.803119+08:00",
+  "attempted_at": "2026-12-25T09:01:43.803119+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -12000,53 +12000,6 @@
         "GPU"
       ],
       "related": []
-    },
-    {
-      "title": "清大攜手技鋼異質融合晶片伺服器，出戰 SC26 國際學生超級電腦競賽",
-      "summary": "國立清華大學與技鋼科技合作，運用異質融合晶片伺服器出征 SC26 國際學生超級電腦競賽。此舉旨在積極培育 AI 與高效能運算（HPC）的跨領域人才。",
-      "url": "https://technews.tw/2026/12/22/gigabyte-sc26-ai-hpc-gh200/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T01:00:44+00:00",
-      "keywords": [
-        "清華大學",
-        "技鋼科技",
-        "SC26",
-        "HPC"
-      ],
-      "related": []
-    },
-    {
-      "title": "G마켓舉辦員工「AI會議」，推動組織文化創新",
-      "summary": "G마켓於21日起舉辦為期3天的員工「AI會議」，旨在透過與OpenAI、Meta等科技巨頭合作來應對AI電子商務市場。活動包含最新技術趨勢、實務應用及生活AI應用等16場講座，全面提升員工的技術應用能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261222092726",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T09:57:24+09:00",
-      "keywords": [
-        "G마켓",
-        "AI",
-        "組織文化"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic推出兩款新模型，與OpenAI競爭白熱化",
-      "summary": "Anthropic於21日推出提升複雜任務執行能力的新AI模型Claude Opus 5.6與平價模型Sonnet 5.6。這些模型在編程、寫作、醫療等領域表現出色，且能根據提示詞生成更好的模擬與視覺化資料。",
-      "url": "https://zdnet.co.kr/view/?no=20261222094537",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T09:50:37+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6",
-        "OpenAI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12091,7 +12044,7 @@
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
