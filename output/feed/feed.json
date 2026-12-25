@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-26T07:01:22.475008+08:00",
-  "attempted_at": "2026-12-26T07:01:22.475008+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-26T07:31:11.165376+08:00",
+  "attempted_at": "2026-12-26T07:31:11.165376+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "2026 年成為 AI 研究人員因發展過快而辭職（pace-quitting）的一年",
+      "summary": "由於擔憂 AI 開發速度超越安全防線，許多 AI 研究人員紛紛選擇離職，這種現象被稱為 pace-quitting。這股趨勢正推動更嚴格的監管呼聲，並可能重塑 2027 年及以後的超智慧競賽格局。",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-25T23:25:29+00:00",
+      "keywords": [
+        "AI 安全",
+        "超智慧",
+        "監管"
+      ],
+      "related": []
+    },
+    {
+      "title": "人類「逐次審查」成為瓶頸？企業要求每次確認 AI 代理工作卻無法提升 ROI 的原因",
+      "summary": "調查指出，雖然三分之二的部門使用 AI 代理，但僅有 17% 的任務能在無人審查下完成。過度的審查反而是投資報酬率（ROI）低落的主因，研究並歸納出高效組織的 5 項關鍵作法。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-26T08:00:00+09:00",
+      "keywords": [
+        "AI 代理",
+        "ROI",
+        "自動化"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google AI 程式碼平台「Antigravity」大幅強化，支援包括韓語在內 30 種語言",
+      "summary": "Google 宣布其 AI 程式碼平台「Antigravity」新增支援包括韓語、日語、中文等 30 種語言。該平台透過桌上型應用程式自動識別作業系統語言，藉此吸引更多開發者與一般用戶。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T07:59:52+09:00",
+      "keywords": [
+        "Antigravity",
+        "Google",
+        "AI 程式碼"
+      ],
+      "related": []
+    },
+    {
+      "title": "教皇與查爾斯國王發表聖誕文告警告 AI，強調人類應為技術發展基準",
+      "summary": "教皇與英國查爾斯國王在聖誕節訊息中同步強調 AI 時代的人類尊嚴，警告技術不應用來將人類生活經濟化或追求權力。兩人皆認為技術發展必須守護人性，不能反客為主支配人類。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T07:40:15+09:00",
+      "keywords": [
+        "AI 倫理",
+        "教皇",
+        "查爾斯國王"
+      ],
+      "related": []
+    },
     {
       "title": "Loyal Puli 1.5 - 提升工具呼叫效能的 6.9GB 本地 AI",
       "summary": "Loyal AI 推出了名為 Puli 1.5 的個人 AI 助理模型，將 300 億參數濃縮至 6.9GB 大小。該模型基於 Muse Glimmer 1.5 30B 開發，在大幅縮減模型體積的同時，仍維持了 131K 的長上下文處理能力。",
@@ -47,6 +107,21 @@
         "NEC",
         "フィジカルAI",
         "DX"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓關稅廳遭疑似 AI 駭客攻擊，約 86 萬名旅客個資外洩",
+      "summary": "南韓關稅廳的旅客行李海關申報系統遭到疑似利用 AI 的駭客攻擊，導致約 86 萬名旅客的個人資訊外洩。關稅廳已在發現異常存取後採取緊急安全措施並阻斷連線，但未公開 AI 如何被用於攻擊的具体細節。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T06:52:28+09:00",
+      "keywords": [
+        "AI 駭客",
+        "個資外洩",
+        "南韓關稅廳"
       ],
       "related": []
     },
@@ -10376,53 +10451,6 @@
         "安全性審查"
       ],
       "related": []
-    },
-    {
-      "title": "Zuora 閉環代理優化：透過 Amazon Bedrock AgentCore 與 SageMaker AI 利用生產追蹤進行代理式強化學習",
-      "summary": "Zuora 僅使用生產追蹤資料（production traces），將其值班事件分流代理從 Claude Sonnet 4.5 遷移至開源的 Qwen3.6-27B 模型。透過 Amazon Bedrock AgentCore 優化與 Amazon SageMaker AI 多輪強化學習，大幅提升了 P2 事件的召回率。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-22T23:26:22+00:00",
-      "keywords": [
-        "Zuora",
-        "Amazon Bedrock",
-        "Amazon SageMaker",
-        "Qwen"
-      ],
-      "related": []
-    },
-    {
-      "title": "遭人用 AI 仿製原創賽車遊戲，原作者考慮退出遊戲業",
-      "summary": "獨立遊戲開發者 Rozz Games 花費逾 5 年獨力製作的賽車遊戲遭到他人用 AI 仿製。這起事件打擊了創作者的心血，使原作者考慮退出遊戲業。",
-      "url": "https://technews.tw/2026/12/23/game-developer-plans-to-quit-industry-after-ai-copycat-incident/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T23:10:51+00:00",
-      "keywords": [
-        "AI 仿製",
-        "獨立遊戲",
-        "Rozz Games"
-      ],
-      "related": []
-    },
-    {
-      "title": "從關鍵字到意圖：Nice One 如何在 Amazon Bedrock 上建立 AI 驅動的阿拉伯語產品搜尋",
-      "summary": "沙烏地阿拉伯的美妝電商平台 Nice One 將關鍵字搜尋替換為基於 Amazon Bedrock 與 Amazon OpenSearch Service 的 AI 語意搜尋。該團隊成功打造出具備意圖理解能力的阿拉伯語搜尋功能，並分享了其實用工程選擇。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-22T23:03:22+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "Amazon OpenSearch",
-        "Nice One",
-        "semantic search"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10455,7 +10483,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "theverge_ai": {
@@ -10467,8 +10495,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 6,
+      "error": null
     },
     "hf_papers": {
       "count": 41,
@@ -10515,7 +10543,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
