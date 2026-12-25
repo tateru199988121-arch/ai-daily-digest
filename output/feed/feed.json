@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T05:41:43.263468+08:00",
-  "attempted_at": "2026-12-26T05:41:43.263468+08:00",
+  "updated_at": "2026-12-26T06:05:38.310346+08:00",
+  "attempted_at": "2026-12-26T06:05:38.310346+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -10424,142 +10424,6 @@
         "AWS"
       ],
       "related": []
-    },
-    {
-      "title": "Mistral 推出全新 Max-Tier 方案：包含 1,800 美元的 Vibe 使用額度",
-      "summary": "Mistral 推出了全新的 Max-Tier 服務方案，並提供高達 1,800 美元的 Vibe 使用額度。這項新方案旨在滿足高用量用戶的需求，提供更多元的進階功能與資源。",
-      "url": "https://mistral.ai/pricing/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-22T22:02:33+00:00",
-      "keywords": [
-        "Mistral",
-        "Max-Tier",
-        "Vibe"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 試行 AI 自我改善的“速度限制”，新模型 14 天內不用於能力提升研究",
-      "summary": "Anthropic 針對遞歸自我改善 (RSI) 實施速度限制，讓新模型「Model 8」在 14 天內不參與能力提升研究。相關利用率降至約 0.3%，但外界對開發減速的實效性仍抱持疑問。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004317/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T07:01:37+09:00",
-      "keywords": [
-        "Anthropic",
-        "Model 8",
-        "RSI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 涉嫌透過已關閉的海賊版網站 Anna's Archive 共享 82TiB 的海賊版書籍",
-      "summary": "一項針對 Meta 的略式判決申し立て（動議）主張，開發 LLaMA 與 Muse 的 Meta 曾透過已關閉的海賊版網站 Anna's Archive 共享高達 82TiB 的海賊版書籍。此事件引發了關於 AI 訓練資料來源與智慧財產權的法律爭議。",
-      "url": "https://gigazine.net/news/20261223-meta-annas-archives-seeded-pirated-books/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "keywords": [
-        "Meta",
-        "Anna's Archive",
-        "LLaMA",
-        "AWS"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 推翻 27 年前假說後，電腦科學界發生的事",
-      "summary": "美國 MIT 教授致電另一位教授，告知 OpenAI 的 AI 模型反證了他於 27 年前提出的「指數時間假說 (ETH)」。隨後 OpenAI 與 Anthropic 分別獨立公開了相關研究結果。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218740",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "keywords": [
-        "ETH",
-        "OpenAI",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "鴻池組利用語音 AI 將完工檢查時間縮短 33%",
-      "summary": "日本準大型建設公司鴻池組共同開發了一款語音輸入 AI 功能，可在說話的同時記錄完工檢查的缺失事項。透過將內部累積的術語製成字典，AI 能吸收說話方式的習慣，實證實驗將檢查時間平均縮短了 33%。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/23/news026.html",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "keywords": [
-        "語音AI",
-        "鴻池組",
-        "建築檢查"
-      ],
-      "related": []
-    },
-    {
-      "title": "“AI 臥底調查員”探索網路罪犯交易：橫濱國大安全研究揭露地下市場實態",
-      "summary": "橫濱國立大學的研究團隊在水利、水壩及醫院等重要設施中，發現超過 1000 處管理畫面從外部可見的案例。同時，該團隊觀察到的犯罪者社群網路上，企業入侵管道與外洩資料也正在被買賣。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "keywords": [
-        "網路安全",
-        "橫濱國大",
-        "地下市場"
-      ],
-      "related": []
-    },
-    {
-      "title": "出現「禁止人類作業」的企業：除了三項工作外，其餘全交給 AI",
-      "summary": "日本 AI 開發企業 Metatrial 對該公司與 Rosetta 的全體員工導入「作業禁止令」。人類的工作僅限於三項，其餘所有作業皆交由 AI 處理。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004316/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "keywords": [
-        "Metatrial",
-        "Rosetta",
-        "AI automation"
-      ],
-      "related": []
-    },
-    {
-      "title": "為了資料中心建造「人工太陽」？細田守導演與核融合新創 CEO 描繪人類的下一個章節",
-      "summary": "隨著生成式 AI 普及導致全球資料中心電力消耗預計在 2030 年倍增，核融合技術備受關注。Helical Fusion CEO 與動畫導演細田守共同探討了 AI 時代下企業家的決策以及產業與人類的未來。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news017.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T07:00:00+09:00",
-      "keywords": [
-        "核融合",
-        "資料中心",
-        "細田守"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hacker News 熱議：你計畫在工作中停止使用 Claude 嗎？",
-      "summary": "由於 Claude 對開發者表現出不友善的態度，許多人考慮取消個人訂閱。討論認為若要對 Anthropic 施加壓力，改在工作中採用其他工具可能是更有效的手段。",
-      "url": "https://news.hada.io/topic?id=39520&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T06:57:22+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Developer"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10660,7 +10524,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "jp_publickey": {
@@ -10680,7 +10544,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "github_ai": {
