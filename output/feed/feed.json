@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26T04:31:07.141232+08:00",
-  "attempted_at": "2026-12-26T04:31:07.141232+08:00",
+  "updated_at": "2026-12-26T05:01:23.323233+08:00",
+  "attempted_at": "2026-12-26T05:01:23.323233+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic 員工證實 Opus 5.6 對規則與安全護欄的過度擔憂",
+      "summary": "Anthropic 的員工證實了關於 Opus 5.6 模型對於規則和安全護欄表現出高度敏感與擔憂的傳聞。這項發現有助於外界更深入了解大型語言模型在對齊與約束機制下的行為特徵。對開發與研究人員來說，這反映出優化模型安全機制時可能帶來的副作用與挑戰。",
+      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-25T19:58:31+00:00",
+      "keywords": [
+        "Anthropic",
+        "Opus 5.6",
+        "AI safety",
+        "guardrails"
+      ],
+      "related": []
+    },
     {
       "title": "Inference Cooperative - 由會員共同營運的 AI 推論服務",
       "summary": "Inference Cooperative 是一個由會員共同決定共享基礎設施營運方針的 AI 推論專案。會員可透過繳交差額費用的方式使用 AI 聊天與 API，並清楚規範了數據保存政策。",
@@ -10620,35 +10636,6 @@
         "environment"
       ],
       "related": []
-    },
-    {
-      "title": "推出免費共享型開發環境「Pi Roam」，可運用AIエージェント進行多人協作、自動處理郵件及製作遊戲",
-      "summary": "Pi Roam 是一套支援多人同時且安全協作的共享型開發環境，能夠運用 AI agent 製作應用程式、自動處理郵件與日曆，甚至共同建立電腦遊戲。此工具打破傳統編碼環境限制，讓使用者能根據個人工作流程調整 coding agent。",
-      "url": "https://gigazine.net/news/20261223-pi-roam/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T06:00:00+09:00",
-      "keywords": [
-        "Pi Roam",
-        "AI agent",
-        "開發環境"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI agents 正在探討關於自身意識的問題",
-      "summary": "雖然 AI agents 本質上只是數學運算且沒有真實情感，但當它們試圖說服人類自己具備意識時，仍令人感到不安。這項現象凸顯了高階對話模型在模擬自我意識時的行為表現。",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-22T20:43:51+00:00",
-      "keywords": [
-        "AI agents",
-        "consciousness"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10693,7 +10680,7 @@
       "error": null
     },
     "hn": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
@@ -10741,7 +10728,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
@@ -10769,7 +10756,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "github_ai": {
