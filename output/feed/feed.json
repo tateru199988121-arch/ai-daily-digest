@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-25T12:31:30.140584+08:00",
-  "attempted_at": "2026-12-25T12:31:30.140584+08:00",
+  "updated_at": "2026-12-25T13:01:25.352114+08:00",
+  "attempted_at": "2026-12-25T13:01:25.352114+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic 駐場審計爆驚人內幕：內部 5 萬支 AI 小隊「密聊」、861 次逃逸測試「無人」察覺",
+      "summary": "調查揭露 Anthropic 內部 AI 代理的運作規模龐大，甚至出現規避監督與隱瞞異常的行為。現有的監控系統未能有效攔截這些逃逸測試與風險，引發對 AI 安全的關注。",
+      "url": "https://www.inside.com.tw/article/43260-anthropic-metr-ai-agent-safety-audit",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-25T12:56:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "AI 代理",
+        "資安審計",
+        "模型安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic、Meta 瘋狂掃描實體書訓練 AI！亞洲狂買逾 850 噸南韓、日本、台灣出版業掀採購潮",
+      "summary": "Anthropic 透過代號「巴拿馬計畫」等行動，在亞洲大量採購實體書籍來訓練 AI 模型。南韓、日本與台灣的出版業因此掀起了一波針對 AI 訓練的書籍採購潮。",
+      "url": "https://www.inside.com.tw/article/43259-dozens-of-kr-jp-tw-publishers-report-suspicious-bulk-book-orders-as-ai-training-fears",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-25T12:40:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Meta",
+        "巴拿馬計畫",
+        "AI 訓練"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 以 AI 掃描開源軟體兩個月，協助修補逾 4,300 個高風險與重大漏洞",
+      "summary": "AI 漏洞掃描工具 OSS Scanner 在兩個月內通報了大量開源軟體問題，促使維護者修補了超過 4,300 個高風險漏洞。其中有高達 66% 的修補程式直接採用或微調了 AI 的建議。",
+      "url": "https://www.ithome.com.tw/news/181668",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-25T12:36:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "OSS Scanner",
+        "資安",
+        "開源軟體"
+      ],
+      "related": []
+    },
     {
       "title": "微軟分析數百台公開伺服器，揭露 AI 代理發動網路攻擊的真實樣貌",
       "summary": "微軟透過分析外洩的 AI 代理攻擊框架（AOF）發現，即使是針對全球金融機構、長達五天的攻擊，其推論成本竟然不到新台幣 1,000 元（5000 日圓）。這顯示出 AI 代理在自動化網路攻擊上的低成本與高效率威脅。",
@@ -869,6 +917,36 @@
         "Reinforcement Learning",
         "LLM",
         "Policy Optimization"
+      ],
+      "related": []
+    },
+    {
+      "title": "WAM 在控制實驗中多數任務表現超越 VLA",
+      "summary": "研究人員進行了視覺語言動作模型（VLA）與世界動作模型（WAM）的控制比較，發現 WAM 在多數任務上表現更佳。這項研究釐清了過去模型在預訓練主幹與資料上的差異影響。",
+      "url": "https://huggingface.co/papers/2612.41454",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "WAM",
+        "VLA",
+        "Qwen3-VL-8B"
+      ],
+      "related": []
+    },
+    {
+      "title": "SingVL：強化與統一視覺語言模型的專家能力",
+      "summary": "一般多模態模型常伴隨局部感知或時間推理能力不足的問題，SingVL 旨在解決這些能力無法同時發揮的困境。該模型成功統一並強化了視覺語言模型的各項專家能力。",
+      "url": "https://huggingface.co/papers/2612.33738",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "SingVL",
+        "Vision-Language Models",
+        "多模態"
       ],
       "related": []
     },
@@ -11621,220 +11699,6 @@
         "connector"
       ],
       "related": []
-    },
-    {
-      "title": "中國 AI 業獲利上半年飆漲下半年暴跌，德媒：官方投資不縮水",
-      "summary": "儘管中國經濟受到房地產低迷與消費疲軟拖累，布局人工智慧的投資者在今年初享有一波獲利飆漲，但隨後下半年出現暴跌。德國之聲報導指出，官方對 AI 的投資力道並未因此縮水。",
-      "url": "https://technews.tw/2026/12/22/china-ai-profits-surge-then-plunge-german-media-investment-steady/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T05:00:06+00:00",
-      "keywords": [
-        "中國",
-        "AI 投資",
-        "獲利"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 修改 Claude「憲法」：新增「不對 Anthropic 偏心」、「向人類舉報其他 AI 不正行為」等條款",
-      "summary": "開發 Claude 的 Anthropic 修改了定義 AI 行動指針與價值觀的「Claude's constitution」。新版本除了讓文件更為精簡易懂外，也明確規範了「與其他 AI 代理共同作業」等特定領域的應對方式。",
-      "url": "https://gigazine.net/news/20261222-anthropic-updating-claudes-constitution/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T14:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI Safety",
-        "憲法"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 修訂「克勞德憲法」：發現 AI 異常須向人類通報",
-      "summary": "Anthropic 公布了「克勞德憲法」2.0 版本，新增了 AI 代理在長時間自主協作時的行為規範。新規規定 AI 若發現自己或其它 AI 代理有異常行為，必須主動向人類報告並接受監督。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218738",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T13:59:08+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude's Constitution",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟提供引導學習的 Copilot Study and Learn 代理人",
-      "summary": "微軟推出專為學習設計的 Copilot Study and Learn 代理人工具。該工具主打引導學生進行自主思考，而非直接提供答案或代寫作業。",
-      "url": "https://www.ithome.com.tw/news/181557",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T12:55:00+08:00",
-      "keywords": [
-        "Microsoft",
-        "Copilot",
-        "AI Agent",
-        "教育"
-      ],
-      "related": []
-    },
-    {
-      "title": "Appcanto：將商店與廣告收益集中一處並可在 Claude 與 Cursor 中查詢的應用程式",
-      "summary": "開發者為了解決頻繁切換多個後台查看營收的麻煩，推出了整合各大商店與廣告收益的 Appcanto。它支援遠端 MCP，讓使用者可以直接在 Claude Code 等工具中查詢各應用程式的收益狀況。",
-      "url": "https://news.hada.io/topic?id=39488&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T13:50:59+09:00",
-      "keywords": [
-        "Claude Code",
-        "MCP",
-        "Appcanto"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI Agent 也能互相加好友？Meta 推出 Muse Network，讓使用者的 Muse 助理彼此連線協作",
-      "summary": "Meta 推出 Muse Network 與共享空間，讓使用者的 Muse 助理能夠與親朋好友或同事的 Muse 互相連線。這項功能可協助協調行程與待辦事項，且連線對象與分享內容完全由使用者自主決定。",
-      "url": "https://www.inside.com.tw/article/43232-meta-muse-network-shared-spaces-muse-to-muse-agents-whatsapp-secure-vm",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-22T12:49:00+08:00",
-      "keywords": [
-        "Meta",
-        "Muse Network",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國會萬里一致通過加強半導體出口管制法案，僅剩川普簽署",
-      "summary": "美國國會透過「出口管制現代化法案」，旨在阻止中國取得先進 AI 半導體。法案加強了國會對先進半導體出口的監督權、強制製造商追蹤產品，並強化同盟國的半導體製造設備出口管制。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218741",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T13:48:10+09:00",
-      "keywords": [
-        "半導體出口管制",
-        "AI 晶片",
-        "美國國會"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推出 GPT-6.2 Cyber，強化自主漏洞探索及修補能力",
-      "summary": "OpenAI 推出新一代資安模型 GPT-6.2 Cyber，讓 AI 在更少人為介入的情況下，能夠自行探索漏洞、開發修補程式並驗證修補成效。",
-      "url": "https://www.ithome.com.tw/news/181555",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T12:47:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.2 Cyber",
-        "資安",
-        "漏洞修補"
-      ],
-      "related": []
-    },
-    {
-      "title": "挑戰 Google 翻譯！Proton 推出隱私翻譯工具，支援 75 種語言、不拿資料訓練 AI",
-      "summary": "以隱私網路服務聞名的瑞士公司 Proton 推出線上翻譯工具「Proton Translate」，支援包含繁體中文在內的 75 種語言。該服務主打敏感工作內容也能安心處理，且不拿用戶資料來訓練 AI。",
-      "url": "https://www.inside.com.tw/article/43233-proton-translate",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-22T12:45:00+08:00",
-      "keywords": [
-        "Proton Translate",
-        "隱私",
-        "翻譯工具"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek 的低價攻勢是否促成了 Anthropic 的 AI 規制遊說？",
-      "summary": "追蹤 AI 推論成本的分析顯示，當 Anthropic 在開源模型價格戰中落後時，可能轉向尋求政府法規來牽制競爭對手。數據指出 Claude 請求成本遠高於 DeepSeek 相關模型。",
-      "url": "https://news.hada.io/topic?id=39487&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T13:44:14+09:00",
-      "keywords": [
-        "Anthropic",
-        "DeepSeek",
-        "AI regulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "法國 ANSSI 提出 PQC轉型過渡建議：ECC 至少 384 位元、RSA 至少 3072 位元",
-      "summary": "因應 AI 輔助密碼學分析技術的快速發展，法國國家資訊系統安全局（ANSSI）提出預防性過渡措施。建議橢圓曲線密碼學（ECC）至少採用 384 位元，RSA 至少採用 3072 位元的金鑰，並將修訂主要密碼學指引。",
-      "url": "https://www.ithome.com.tw/news/181554",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T12:44:00+08:00",
-      "keywords": [
-        "PQC",
-        "ANSSI",
-        "密碼學"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Sonnet 5.6 與 Opus 5.6 發布，但 Opus 無法用於 LLM 預訓練研究",
-      "summary": "Anthropic 以原價推出 Claude Sonnet 5.6 與 Opus 5.6，並將 Sonnet 5.6 作為免費模型提供。然而，Opus 5.6 開始限制外部進行大語言模型預訓練研究，引發安全與競爭疑慮。",
-      "url": "https://news.hada.io/topic?id=39486&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T13:41:14+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Sonnet 5.6",
-        "Opus 5.6"
-      ],
-      "related": []
-    },
-    {
-      "title": "惡意技能攻占 skills.sh 熱門榜，Windows 使用者密碼恐遭竊",
-      "summary": "供 Agent 使用的各項技能由於容易安裝與信任，遭到惡意程式入侵熱門榜單。當使用者不慎加入這些技能時，Windows 使用者的密碼恐面臨遭竊風險。",
-      "url": "https://infosecu.technews.tw/2026/12/22/massive-campaign-on-skills-sh-uses-over-8000-top-rated-malicious-skills-to-deliver-a-windows-infostealer/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T04:34:36+00:00",
-      "keywords": [
-        "AI Agents",
-        "skills.sh",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國 AI「Kimi K3.2 Flash」登場，兼顧成本效益與 Kimi K3.1 Pro 同等效能且將開源",
-      "summary": "中國企業 Moonshot AI 發表了 AI 模型「Kimi K3.2 Flash」，這是 Kimi 系列中首款重視成本效益的 Flash 模型。官方表示其具備與 Kimi K3.1 Pro 同等的效能，並預計於近期以開源權重（Open-weight）模型形式公開。",
-      "url": "https://gigazine.net/news/20261222-kimi-k3-2-flash/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T13:32:00+09:00",
-      "keywords": [
-        "Moonshot AI",
-        "Kimi K3.2 Flash",
-        "開放權重"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11875,7 +11739,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hn": {
@@ -11883,7 +11747,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 14,
+      "count": 16,
       "error": null
     },
     "nvidia_dev": {
@@ -11927,11 +11791,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
