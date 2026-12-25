@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-25T19:31:21.853923+08:00",
-  "attempted_at": "2026-12-25T19:31:21.853923+08:00",
+  "updated_at": "2026-12-25T20:01:21.737119+08:00",
+  "attempted_at": "2026-12-25T20:01:21.737119+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "開源權重 AI 模型入門指南：從模型選擇到本地執行與 API 成本管理",
+      "summary": "本文介紹如何獨立選擇 agent harness、推論 API 伺服器與 AI 模型，並透過開源工具與開源權重模型進行建構。初學者可以透過 OpenRouter 測試各種大型模型，並使用 LM Studio 在個人設備上直接執行模型。",
+      "url": "https://news.hada.io/topic?id=39681&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T20:09:15+09:00",
+      "keywords": [
+        "OpenRouter",
+        "LM Studio",
+        "開源權重模型",
+        "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "WingDex 開發故事：用數百張鳥類照片建立賞鳥清單",
+      "summary": "開發者 John Ryan 推出了 WingDex 應用程式，能在網頁與 iOS 裝置上一次分析數百張鳥類照片，根據拍攝時間與地點自動產生觀察清單。為了降低成本，他利用家中的 RTX 3080 執行 BioCLIP-2 模型，打造適合「先拍照後整理」的賞鳥工具。",
+      "url": "https://news.hada.io/topic?id=39678&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T20:01:14+09:00",
+      "keywords": [
+        "WingDex",
+        "BioCLIP-2",
+        "RTX 3080",
+        "iOS"
+      ],
+      "related": []
+    },
     {
       "title": "亞馬遜放棄發行耗資 600 億韓元製作的「Altman 電影」，執行長 Andy Jassy 觀看後進行討論",
       "summary": "亞馬遜投入 4500 萬美元（約 600 億韓元）製作一部批判性描繪 OpenAI CEO Sam Altman 的電影，但在執行長 Andy Jassy 親自觀看並討論後，最終決定放棄發行。此舉發生在雙方建立大規模投資與雲端合作關係的背景之下。",
@@ -10892,81 +10924,6 @@
         "openclaw"
       ],
       "related": []
-    },
-    {
-      "title": "Mistral Discovery：將前沿 AI 交給科學家",
-      "summary": "Mistral 成立了全新的科學研究團隊 Mistral Discovery，致力於為物理、化學和數學領域的科學家打造開源模型、資料集與工具。這項舉措旨在推動科學研究與前沿人工智慧的結合。",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:mistral",
-      "published_at": "2026-12-22T12:00:42+00:00",
-      "keywords": [
-        "Mistral Discovery",
-        "Open models",
-        "science"
-      ],
-      "related": []
-    },
-    {
-      "title": "發現即時獲取所有用戶 Gemini 聊天標題的方法",
-      "summary": "資安研究員回報了一項漏洞，可藉此取得未知用戶的 Gemini 聊天標題。此問題已回報給 Google 並完成修復。",
-      "url": "https://gigazine.net/news/20261222-gemini-chat-title-leak/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T21:00:00+09:00",
-      "keywords": [
-        "Gemini",
-        "security",
-        "leak"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 安全案例方法更新",
-      "summary": "OpenAI 說明了如何利用安全案例來決定何時開始或暫停模型訓練。此舉旨在強化團隊對 AI 對齊、遏制措施及監控機制的評估標準。",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:openai",
-      "published_at": "2026-12-22T12:00:00+00:00",
-      "keywords": [
-        "OpenAI",
-        "Safety Case",
-        "Alignment"
-      ],
-      "related": []
-    },
-    {
-      "title": "Inspace 與 Adaption 簽署 MOU，共同開發產業專屬 AI 解決方案",
-      "summary": "南韓多重情報數據智慧平台企業 Inspace 與美國 AI 企業 Adaption 簽署戰略業務協議，將結合雙方技術共同開發產業特化 AI 解決方案並拓展海外市場。雙方合作旨在將 Inspace 的數據整合技術與 Adaption 的持續學習 AI 相結合，以反映各產業的專業知識。",
-      "url": "https://zdnet.co.kr/view/?no=20261222205610",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T20:56:10+09:00",
-      "keywords": [
-        "Inspace",
-        "Adaption",
-        "AI MOU"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hacker News 討論：能否建立一個過濾掉 AI 相關內容的首頁？",
-      "summary": "有用戶在 Hacker News 發起討論，希望能過濾掉所有 AI 相關的討論串。這反映出部分社群成員希望重溫以往多元主題的網路討論氛圍。",
-      "url": "https://news.hada.io/topic?id=39504&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T20:35:08+09:00",
-      "keywords": [
-        "Hacker News",
-        "Ask HN",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11003,15 +10960,15 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
-      "error": null
-    },
-    "ithome_ai": {
       "count": 2,
       "error": null
     },
+    "ithome_ai": {
+      "count": 1,
+      "error": null
+    },
     "hn": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
@@ -11059,7 +11016,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
