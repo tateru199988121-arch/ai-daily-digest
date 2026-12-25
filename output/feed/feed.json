@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T15:30:59.683058+08:00",
-  "attempted_at": "2026-12-25T15:30:59.683058+08:00",
+  "updated_at": "2026-12-25T16:01:34.851553+08:00",
+  "attempted_at": "2026-12-25T16:01:34.851553+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -1014,6 +1014,21 @@
       "related": []
     },
     {
+      "title": "WEDex：前沿模型能在真實世界中控制雙靈巧手嗎？",
+      "summary": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+      "url": "https://huggingface.co/papers/2612.40532",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "WEDex",
+        "Robotics",
+        "Bimanual Robot"
+      ],
+      "related": []
+    },
+    {
       "title": "LLaVA-OneVision-2.5：邁向編碼器原生全幀率串流智慧",
       "summary": "高幀率視覺感知對於電腦操作代理與具身智慧至關重要。該研究探討了如何有效編碼密集視覺輸入並實現持續感知，以提升模型對動態畫面的理解能力。",
       "url": "https://huggingface.co/papers/2612.38897",
@@ -1235,6 +1250,21 @@
         "LLM",
         "agent",
         "RSI-Galaxy"
+      ],
+      "related": []
+    },
+    {
+      "title": "SpaceNeXt：空間理解的關鍵在於語言與幾何的一致性",
+      "summary": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+      "url": "https://huggingface.co/papers/2612.30876",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "SpaceNeXt",
+        "VLM",
+        "Spatial Understanding"
       ],
       "related": []
     },
@@ -11127,234 +11157,6 @@
         "付費制"
       ],
       "related": []
-    },
-    {
-      "title": "KT Nasmedia 預測：2027 年 AI 代理將包辦購物結算與廣告互動",
-      "summary": "KT 集團旗下的數位行銷企業 Nasmedia 發布 2027 年數位與行銷趨勢報告，預測 AI 代理未來將不只負責搜尋，還能直接代為完成購物結算。同時，廣告形式也將更深入融入 AI 的對話與回答內容中。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218771",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T16:59:06+09:00",
-      "keywords": [
-        "KT Nasmedia",
-        "AI Agent",
-        "Digital Marketing"
-      ],
-      "related": []
-    },
-    {
-      "title": "專家指出：南韓AI資料中心若要獲利，勝負關鍵在於「Token出口」",
-      "summary": "專家指出，若南韓單純引進海外大型科技公司的AI資料中心，可能僅能獲取建設與租賃收益，無法實質帶動國內產業。南韓必須提升在設備供應、雲端運營以及「Token出口」上的參與度。",
-      "url": "https://zdnet.co.kr/view/?no=20261222162832",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T16:57:27+09:00",
-      "keywords": [
-        "AI 데이터센터",
-        "Token",
-        "클라우드"
-      ],
-      "related": []
-    },
-    {
-      "title": "可在瀏覽器本地執行的語音辨識 AI「chibi-asr」登場",
-      "summary": "全新的語音識別模型「chibi-asr」問世，支援直接在網頁瀏覽器中進行本地執行。搭配「chibi-tts」等語音合成模型，開發者就能在網站中輕鬆實現本地運作的語音互動 AI 角色。",
-      "url": "https://gigazine.net/news/20261222-chibi-asr-llm/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T16:56:00+09:00",
-      "keywords": [
-        "chibi-asr",
-        "chibi-tts",
-        "Local AI",
-        "Browser"
-      ],
-      "related": []
-    },
-    {
-      "title": "鴻海子公司攜川崎重工在台成立 AI 機器人公司，首攻製造與醫療",
-      "summary": "鴻海集團旗下廣宇科技宣佈與日本川崎重工簽署合作備忘錄，雙方將在台成立 AI 機器人公司。此舉旨在加速佈局實體 AI 市場，首波將主攻製造業與醫療領域的應用。",
-      "url": "https://finance.technews.tw/2026/12/22/foxconn-panpi-physical-ai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T07:53:27+00:00",
-      "keywords": [
-        "鴻海",
-        "川崎重工",
-        "AI 機器人",
-        "Physical AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：Snowpost - 在朋友樹上掛信就會生長的聖誕遊戲",
-      "summary": "這是一個在聖誕節給朋友留信的趣味服務，並加入了豐富的遊戲元素。開發者在 AI 的協助下即時獲得回饋並迅速修正，打造出可愛的角色與服裝。",
-      "url": "https://news.hada.io/topic?id=39494&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T16:51:44+09:00",
-      "keywords": [
-        "Snowpost",
-        "Christmas game",
-        "AI development"
-      ],
-      "related": []
-    },
-    {
-      "title": "K-AI夥伴關係締造192項合作成果，擴大南韓全端AI出口",
-      "summary": "南韓產官學合作組織「K-AI夥伴關係」今年取得了192項合作成果，並正積極擴大南韓自主AI技術的海外市場進軍。相關部門與企業代表齊聚一堂，共同總結成果並規劃明年的營運方向。",
-      "url": "https://zdnet.co.kr/view/?no=20261222164956",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T16:50:36+09:00",
-      "keywords": [
-        "K-AI",
-        "全端AI",
-        "海外出口"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek公開低成本AI服務祕訣：每日處理100兆個Token",
-      "summary": "DeepSeek公開了其日均處理超過100兆個Token的AI基礎設施運營現狀。透過儲存並重複使用已處理數據的運算結果，該公司成功降低了GPU使用量與推理成本。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218757",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T16:50:00+09:00",
-      "keywords": [
-        "DeepSeek",
-        "3FS",
-        "Token"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓議員崔炯두呼籲擴大資安投資以支撐AI產業",
-      "summary": "南韓議員指出，發展AI產業若缺乏足夠的資安防護，即使擁有GPU、電力與軟體也將功虧一簣。同時，他也提及製造業AI研發預算在審查過程中遭到刪減的隱憂。",
-      "url": "https://zdnet.co.kr/view/?no=20261222164204",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T16:49:26+09:00",
-      "keywords": [
-        "AI",
-        "GPU",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "主打高 CP 值！月之暗面推 Kimi K3.2 Flash，每百萬 Token 輸入不到 10 元",
-      "summary": "中國 AI 新創月之暗面推出主打速度與低成本的新模型 Kimi K3.2 Flash。根據外媒報導，該模型的每百萬 Token 輸入價格不到 10 元人民幣。",
-      "url": "https://technews.tw/2026/12/22/moonshot-tencent-ai-models/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T07:41:12+00:00",
-      "keywords": [
-        "Moonshot AI",
-        "Kimi",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini 可匯入 ChatGPT 與 Claude 聊天紀錄，單檔上限 5GB",
-      "summary": "Google 為了積極爭取其他 AI 服務的使用者轉換平台，在 X 發文宣傳 Gemini 新增支援匯入 ChatGPT 與 Claude 的聊天紀錄，單一檔案大小上限為 5GB。",
-      "url": "https://technews.tw/2026/12/22/google-wants-your-chatgpt-loyalty-and-its-new-gemini-import-tool-accepts-5gb-of-old-chats/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T07:40:47+00:00",
-      "keywords": [
-        "Gemini",
-        "ChatGPT",
-        "Claude"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral AI CEO 嚴厲批評 Anthropic 限制自家 AI 用於 AI 開發的政策",
-      "summary": "針對 Anthropic 限制在 AI 研發中使用 Claude 的政策，法國 AI 公司 Mistral AI 的執行長 Arthur Mensch 在 X 上發文批評此舉不符合「從他人身上學習」的開源精神。這凸顯了各大 AI 實驗室在模型使用規範與開放性上的理念衝突。",
-      "url": "https://gigazine.net/news/20261222-mistral-ai-ceo-anthropic-against/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T16:40:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Mistral AI",
-        "Arthur Mensch"
-      ],
-      "related": []
-    },
-    {
-      "title": "我正在取消我的 Anthropic Max 訂閱",
-      "summary": "有用戶在社群平台上發文表示，自己正在取消 Anthropic 的 Max 訂閱服務。這反映出部分開發者或進階用戶在服務使用體驗與成本考量上的動態變化。",
-      "url": "https://news.ycombinator.com/item?id=51002983",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-22T07:34:38+00:00",
-      "keywords": [
-        "Anthropic",
-        "Max subscription"
-      ],
-      "related": []
-    },
-    {
-      "title": "Perplex 獲 Altos Ventures 等投資，累計融資達 1000 億韓元",
-      "summary": "AI 代理「Perplex」的營運商宣佈獲得 Altos Ventures 等國內外投資機構的資金注入，初期 seed 投資後的累計融資額達到約 7300 萬美元（約 1000 億韓元）。該資金將用於推動能跨網站與應用程式執行日常任務的 AI 服務。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218765",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T16:33:46+09:00",
-      "keywords": [
-        "Perplex",
-        "Altos Ventures",
-        "Funding",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Perplex 陸續與 KT、LGU+ 結盟，擴大電信合作",
-      "summary": "個人 AI 代理新創 Perplex 在同一天內宣佈與韓國電信巨頭 LG Uplus 及 KT 簽署業務合作備忘錄（MOU）。透過結合 KT 的 AI 平台，雙方將進一步擴大 AI 基礎設施並降低營運成本。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218764",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T16:33:12+09:00",
-      "keywords": [
-        "Perplex",
-        "KT",
-        "LG Uplus",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic Opus 5.6 用戶在調查家譜時遭安全機制中斷回應",
-      "summary": "一名 Hacker News 用戶在執行公開的提示詞調查家譜時，被 Anthropic 的 Opus 5.6 安全機制觸發並中斷了回應。這顯示出 AI 模型在處理特定個人資料或特定提示詞時，安全防護機制的誤判或嚴格限制。",
-      "url": "https://news.hada.io/topic?id=39492&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T16:31:08+09:00",
-      "keywords": [
-        "Anthropic",
-        "Opus 5.6",
-        "Safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11403,7 +11205,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 21,
+      "count": 23,
       "error": null
     },
     "nvidia_dev": {
@@ -11447,7 +11249,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 22,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
