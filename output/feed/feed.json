@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-25T20:01:21.737119+08:00",
-  "attempted_at": "2026-12-25T20:01:21.737119+08:00",
+  "updated_at": "2026-12-25T20:32:02.997546+08:00",
+  "attempted_at": "2026-12-25T20:32:02.997546+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "黃仁勳與創辦人神話的黑暗面",
+      "summary": "本文探討 NVIDIA 執行長黃仁勳重新掌權背後的決策與相關爭議。文章分析了創辦人傳奇色彩對企業治理帶來的影響與省思。這對於理解科技巨頭的領導層變動與產業動態具備參考價值。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-25T07:00:00-05:00",
+      "keywords": [
+        "Jensen Huang",
+        "Nvidia",
+        "Founder"
+      ],
+      "related": []
+    },
     {
       "title": "開源權重 AI 模型入門指南：從模型選擇到本地執行與 API 成本管理",
       "summary": "本文介紹如何獨立選擇 agent harness、推論 API 伺服器與 AI 模型，並透過開源工具與開源權重模型進行建構。初學者可以透過 OpenRouter 測試各種大型模型，並使用 LM Studio 在個人設備上直接執行模型。",
@@ -1705,6 +1720,21 @@
         "Reasoning",
         "AI oversight",
         "Chain-of-thought"
+      ],
+      "related": []
+    },
+    {
+      "title": "自適應梯度下降打破白銀速率",
+      "summary": "本研究探討第一階最佳化中自適應梯度下降的最佳收斂速率問題。針對平滑凸極小化問題，Silver Stepsize Schedule 在預先固定的確定性排程中達到了最佳的最壞情況速率。這項發現對於機器學習中的最佳化演算法理論具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.38130",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Gradient Descent",
+        "Optimization",
+        "Silver Stepsize"
       ],
       "related": []
     },
@@ -10909,21 +10939,6 @@
         "Remote Agents"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
-      "summary": "這是一個基於 TypeScript 開發、在 GitHub 上獲得極高星標的熱門 AI 專案。它主打能在任何作業系統與平台上執行各種實際任務。",
-      "url": "https://github.com/openclaw/openclaw",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-22T12:32:02+00:00",
-      "keywords": [
-        "GitHub",
-        "TypeScript",
-        "openclaw"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10960,7 +10975,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -10972,7 +10987,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 39,
+      "count": 40,
       "error": null
     },
     "nvidia_dev": {
@@ -11016,7 +11031,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
