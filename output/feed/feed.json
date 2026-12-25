@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-25T09:51:39.837428+08:00",
-  "attempted_at": "2026-12-25T09:51:39.837428+08:00",
+  "updated_at": "2026-12-25T10:01:22.626591+08:00",
+  "attempted_at": "2026-12-25T10:01:22.626591+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Meta 智慧眼鏡遭荷蘭禁售，無遭授權拍攝侵害隱私惹議",
+      "summary": "荷蘭阿姆斯特丹地方法院基於隱私侵害風險，下令即時停止 Meta 智慧眼鏡在荷蘭國內銷售。同時，法院也禁止將透過眼鏡拍攝的個人資料用於 AI 模型訓練。",
+      "url": "https://gigazine.net/news/20261225-meta-smart-glasses-sales-ban-netherlands/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T10:55:00+09:00",
+      "keywords": [
+        "Meta",
+        "智慧眼鏡",
+        "荷蘭法院"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cognition 推出 iPhone 與 iPad 版「Devin」，隨時隨地管理編碼工作",
+      "summary": "AI 軟體公司 Cognition 在蘋果 App Store 推出行動版「Devin」，讓開發者能透過手機或平板以語音下達編碼指令並審查結果。這使得開發者即使不在電腦前，也能透過雲端與推播通知持續掌控專案進度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218862",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T10:54:02+09:00",
+      "keywords": [
+        "Devin",
+        "Cognition",
+        "AI coding agent"
+      ],
+      "related": []
+    },
     {
       "title": "美國出手管制大型科技公司對 AI 新創的繞道併購，技術與人才獲取皆需申報",
       "summary": "美國 FTC 與 DOJ 聯合發布新指引，將「逆向人才併購」納入企業結合事前申報對象。這意味著大型科技公司若僅取得 AI 新創的技術使用權並網羅核心人才，也將受到更嚴格的審查。此舉旨在防止大型企業透過新型態交易規避反壟斷法規。",
@@ -32,6 +62,51 @@
         "AI",
         "資安",
         "影子 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "偽裝成「電子廢料」闖關！外媒揭輝達 AI 伺服器走私中國新手法，黑市加價 50% 轉賣",
+      "summary": "外媒報導指出，有不法份子將輝達 AI 伺服器偽裝成「電子廢料」走私至中國，以繞過美國出口管制。這些晶片在黑市中往往被加價 50% 進行轉賣。",
+      "url": "https://technews.tw/2026/12/25/nvidia-servers-disguised-as-broken-e-waste-and-smuggled-to-china/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T01:40:00+00:00",
+      "keywords": [
+        "Nvidia",
+        "AI伺服器",
+        "走私"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟公開 AI 網路攻擊幕後：AI 誤解指令、攻擊者氣急敗壞",
+      "summary": "微軟透過曝光的攻擊者對話紀錄，公開了 AI 代理被用於網路攻擊的實際案例。內容顯示 AI 不僅會誤解指令遭到攻擊者叱責，其大規模推論成本也比想像中低廉。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-25T10:38:45+09:00",
+      "keywords": [
+        "Microsoft",
+        "AI agent",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 不只要會預測，更要懂驗證：打造「實驗回饋迴路」成次世代研發核心",
+      "summary": "全球次世代 AI 與機器學習會議指出，AI 的能力需要超越單純預測，並進入懂驗證的階段。建立「實驗回饋迴路」已被視為次世代研發的核心關鍵。",
+      "url": "https://technews.tw/2026/12/25/ai-next-breakthrough-integration-architecture/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T01:30:49+00:00",
+      "keywords": [
+        "機器學習",
+        "實驗回饋迴路",
+        "AI研發"
       ],
       "related": []
     },
@@ -82,6 +157,36 @@
       "related": []
     },
     {
+      "title": "Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售",
+      "summary": "荷蘭法院因隱私疑慮，宣佈禁止在荷蘭境內販售 Meta 智慧眼鏡。理由是該裝置容易讓使用者在他人不知情下進行拍攝，引發社會對穿戴式 AI 裝置隱私侵害的強烈關注。",
+      "url": "https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T01:10:31+00:00",
+      "keywords": [
+        "Meta",
+        "智慧眼鏡",
+        "隱私權"
+      ],
+      "related": []
+    },
+    {
+      "title": "半導體業者再添變數，川普將簽署晶片出口管制法案",
+      "summary": "美國總統川普表示將簽署強化先進 AI 晶片及半導體製造設備出口管制的法案。此舉將對全球半導體業者及相關供應鏈帶來更嚴格的合規挑戰與市場變數。",
+      "url": "https://technews.tw/2026/12/25/trump-chip-export-control-bill-semiconductor-uncertainty/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T01:00:17+00:00",
+      "keywords": [
+        "川普",
+        "半導體",
+        "出口管制"
+      ],
+      "related": []
+    },
+    {
       "title": "思考 DeNA 也曾苦戰的難題：如何重新分配「AI 產生的多餘餘力」？",
       "summary": "一項針對利用 AI 產生之餘力去向的調查顯示，「提升既有業務品質與高度化」為最多企業的選擇。當這些餘力在負責業務中被使用時，企業內部將會產生不同的變化，本文提出了將餘力作為經營資源分配的思考方向。",
       "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
@@ -122,6 +227,21 @@
       "keywords": [
         "OpenAI",
         "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國擴大晶片出口管制，輝達中國業務添變數",
+      "summary": "輝達執行長黃仁勳長期視中國為重要市場，但隨著美國擴大晶片出口管制，其在中國的業務發展再度添增不確定性。這項政策變動將直接影響輝達在當地的產品佈局與營收表現。",
+      "url": "https://technews.tw/2026/12/25/us-chip-export-controls-nvidia-china-uncertainty/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T00:40:19+00:00",
+      "keywords": [
+        "Nvidia",
+        "晶片出口管制",
+        "中國市場"
       ],
       "related": []
     },
@@ -1208,6 +1328,21 @@
         "NVIDIA",
         "Humanoid",
         "SuperSONIC"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
+      "summary": "面對市場對 AI 資本支出的疑慮與台股震盪，國泰證期顧問部團隊提出 AI 泡沫的三大觀察指標，並逆勢看好台股 2027 年挑戰 47,000 點。這項展望顯示出法人機構對 AI 長期發展與台股供應鏈的基本面仍具高度信心。",
+      "url": "https://finance.technews.tw/2026/12/24/observation-indicators/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-24T08:47:11+00:00",
+      "keywords": [
+        "AI泡沫",
+        "台股",
+        "國泰證期"
       ],
       "related": []
     },
@@ -11923,52 +12058,6 @@
         "infrastructure"
       ],
       "related": []
-    },
-    {
-      "title": "「Claude Opus 5.6」與「Claude Sonnet 5.6」登場，性能超越Fable與Gemini並具備3D製作功能",
-      "summary": "Anthropic於2026年12月21日推出全新的「Claude Opus 5.6」與「Claude Sonnet 5.6」AI模型，除了提升編程、分析與設計能力外，還推出可用自然語言指示設計3D模型的測試版新功能「Claude 3D Builds」。",
-      "url": "https://gigazine.net/news/20261222-anthropic-claude-opus-sonnet-5-6/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T10:56:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Claude Sonnet 5.6",
-        "Claude 3D Builds"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發表 Voyager 計畫，開放特定企業搶先使用首款 GPT-Ada 模型",
-      "summary": "OpenAI 推出的 Voyager 計畫允許獲核准的企業與研究機構搶先體驗尚未全面開放的先進 AI 模型。首波推出的 GPT-Ada 模型將聚焦於特定專業領域的應用。",
-      "url": "https://technews.tw/2026/12/22/introducing-openai-voyager/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T01:54:23+00:00",
-      "keywords": [
-        "OpenAI",
-        "Voyager",
-        "GPT-Ada"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 打亂資安轉型時程，微軟提前兩年推動 PQC 導入",
-      "summary": "面對 AI 發展對現有密碼學體系帶來的威脅，微軟決定提前兩年推動後量子密碼學（PQC）的導入。此舉凸顯出資安防護必須加速跟上 AI 技術演進的步伐。",
-      "url": "https://finance.technews.tw/2026/12/22/ai-microsoft-pqc/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T01:53:18+00:00",
-      "keywords": [
-        "微軟",
-        "PQC",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12061,7 +12150,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
