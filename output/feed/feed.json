@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T23:01:24.900304+08:00",
-  "attempted_at": "2026-12-25T23:01:24.900304+08:00",
+  "updated_at": "2026-12-25T23:31:14.560712+08:00",
+  "attempted_at": "2026-12-25T23:31:14.560712+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -10850,20 +10850,6 @@
         "Nurses"
       ],
       "related": []
-    },
-    {
-      "title": "Andrej Karpathy 刪除了宣佈加入 Anthropic 的貼文",
-      "summary": "知名 AI 研究員 Andrej Karpathy 先前發布宣佈加入 Anthropic 的貼文，目前已被刪除。此舉引發業界對其動向的揣測與關注。",
-      "url": "https://twitter.com/alexmichael/status/2135050860703129608",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-22T15:18:47+00:00",
-      "keywords": [
-        "Andrej Karpathy",
-        "Anthropic"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10908,7 +10894,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "hf_papers": {
@@ -10956,7 +10942,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
