@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-25T16:32:06.902364+08:00",
-  "attempted_at": "2026-12-25T16:32:06.902364+08:00",
+  "updated_at": "2026-12-25T16:59:48.844391+08:00",
+  "attempted_at": "2026-12-25T16:59:48.844391+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "研究顯示與 AI 對話 5 分鐘就能讓約 3 成參與者捨棄錯誤迷思，偽裝成人類專家效果更好",
+      "summary": "根據 PNAS Nexus 科學誌刊登的研究，讓對政治有錯誤迷思的人與 AI 聊天機器人對話 5 分鐘，約有 3 成參與者改變了想法。研究同時發現，若讓參與者誤以為是在和人類專家對話，其說服效果會更加顯著。這項發現對未來 AI 在輿論引導與資訊傳播上的應用有重大影響。",
+      "url": "https://gigazine.net/news/20261225-artificial-influence/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T17:56:00+09:00",
+      "keywords": [
+        "AI 聊天機器人",
+        "PNAS Nexus",
+        "觀點改變",
+        "人機互動"
+      ],
+      "related": []
+    },
     {
       "title": "微軟公開駭客與 AI 代理的真實對話記錄：5天 AI 成本僅 30 美元",
       "summary": "微軟安全研究團隊公開了駭客在真實網路攻擊中使用 AI 代理的對話與工作記錄。儘管 AI 在過程中出現誤解指令或回報假結果等狀況，但仍展現出以極低成本進行大規模自動化攻擊的潛力。這項發現凸顯了未來資安防護必須正視 AI 代理被濫用的風險。",
@@ -1059,6 +1075,22 @@
       "related": []
     },
     {
+      "title": "2KB Token：直接關注共享的跨層 KV 快取",
+      "summary": "長上下文 LLM 推論常受限於 KV 快取瓶頸，在 Qwen3-4B 等模型上會消耗大量記憶體。該研究透過壓縮所有層的鍵和值來降低記憶體佔用，讓有限的 GPU 資源能支援更多並行的長文本序列。這對提升大模型在長文本處理上的效率具備重要價值。",
+      "url": "https://huggingface.co/papers/2612.40502",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "KV cache",
+        "LLM",
+        "長上下文",
+        "模型優化"
+      ],
+      "related": []
+    },
+    {
       "title": "LLaVA-OneVision-2.5：邁向編碼器原生全幀率串流智慧",
       "summary": "高幀率視覺感知對於電腦操作代理與具身智慧至關重要。該研究探討了如何有效編碼密集視覺輸入並實現持續感知，以提升模型對動態畫面的理解能力。",
       "url": "https://huggingface.co/papers/2612.38897",
@@ -1314,6 +1346,22 @@
       "related": []
     },
     {
+      "title": "SafeJev：透過問題條件化激活監控實現可擴展監控",
+      "summary": "安全監控器可能需要檢查同一個對話中的多種行為，其中有些行為很難僅從回覆中推斷出來。SafeJev-9B 將凍結語言模型的激活壓縮一次，並對產生的向量評分一組訓練過的是/否問題。這項研究提供了解決複雜模型監控的新方法，有助於提升 AI 安全性。",
+      "url": "https://huggingface.co/papers/2612.37326",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "SafeJev",
+        "LLM",
+        "安全性監控",
+        "激活監控"
+      ],
+      "related": []
+    },
+    {
       "title": "新書推薦：運用 harness engineering 與 Claude Code 打造能代替自己工作的 AI 代理",
       "summary": "作者介紹了一本指導讀者如何利用 harness engineering（harness engineering）與 Claude Code 建立穩定運行 AI 環境的新書。讀者無需編程，即可透過韓語規格打造 15 種實務 AI 代理，建立可持續的 AI 自動化體系。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
@@ -1356,6 +1404,17 @@
         "Camera Redirection",
         "Evaluation"
       ],
+      "related": []
+    },
+    {
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "summary": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "https://huggingface.co/papers/2612.41432",
+      "category": "產業",
+      "score": 1,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [],
       "related": []
     },
     {
@@ -10951,86 +11010,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "亞馬遜首次允許外部 AI 代理進行商品搜尋，結帳仍在自家平臺進行",
-      "summary": "過去封閉外部 AI 訪問的亞馬遜，首次與個人 AI 助手「Instinct」合作，允許其提供商品搜尋與推薦服務。不過，實際的購買與結帳動作依然必須在亞馬遜自身的平臺上進行。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218748",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T17:47:31+09:00",
-      "keywords": [
-        "Amazon",
-        "Instinct",
-        "AI agent",
-        "e-commerce"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 透過對話設計 3D 物體，支援從模擬到實際製作",
-      "summary": "Anthropic 推出了全新 Artifacts 功能「Claude 3D Builds」預覽版，讓使用者僅透過自然對話就能設計 3D 物體。該功能支援物理模擬、修改及 3D 列印檔案生成，不需專業 CAD 知識即可操作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218766",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T17:43:33+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "3D Builds",
-        "CAD"
-      ],
-      "related": []
-    },
-    {
-      "title": "為促使銀行加大資安投資，波蘭祭出 2027 年盈餘分配新指引，建議保留至少年度淨利 10% 作為資安支出準備",
-      "summary": "波蘭金融監理機關將資安資金準備與銀行獲利掛鉤，在新公布的 2027 年金融業股利分配政策指引中，建議銀行保留至少相當於 2026 年度稅後淨利 10% 的資金作為資安支出準備。此舉旨在確保銀行投入足夠的資安經費來應對風險。",
-      "url": "https://www.ithome.com.tw/news/181572",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T16:38:00+08:00",
-      "keywords": [
-        "Poland",
-        "banking",
-        "cybersecurity",
-        "budget"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral AI 推出語音模型「Voxtral 3.1」，提升效能並維持價格",
-      "summary": "Mistral AI 推出了多語種語音辨識與生成模型「Voxtral 3.1」，提供比擬 ElevenLabs 最新模型的效能，價格卻僅約六分之一。此系列包含支援 54 種語言並能區分發言者的轉錄模型與語音生成模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218768",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T17:37:26+09:00",
-      "keywords": [
-        "Mistral AI",
-        "Voxtral 3.1",
-        "voice model",
-        "multilingual"
-      ],
-      "related": []
-    },
-    {
-      "title": "你的 AI 認識我的 AI，「Muse 網路」解鎖助理協作新模式",
-      "summary": "Meta 建立了名為 Muse 網路的新系統，能夠讓使用者個人的 Muse 助理與信任之人的 Muse 相互連結。這項功能解鎖了 AI 助理之間跨人際協作的全新模式。",
-      "url": "https://technews.tw/2026/12/22/meta-introduces-muse-network/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T08:34:34+00:00",
-      "keywords": [
-        "Meta",
-        "Muse 網路",
-        "AI 助理",
-        "協作"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11071,7 +11050,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hn": {
@@ -11079,7 +11058,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 24,
+      "count": 27,
       "error": null
     },
     "nvidia_dev": {
@@ -11123,7 +11102,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
