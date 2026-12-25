@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T03:31:53.229499+08:00",
-  "attempted_at": "2026-12-26T03:31:53.229499+08:00",
+  "updated_at": "2026-12-26T04:01:29.418446+08:00",
+  "attempted_at": "2026-12-26T04:01:29.418446+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -10605,83 +10605,6 @@
         "consciousness"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 的加密筆記",
-      "summary": "Anthropic 發布了關於加密貨幣相關主題的筆記內容。這篇文章探討了加密技術在特定領域的應用與觀點。對於關注該公司動態與區塊鏈技術發展的讀者具備參考價值。",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-22T19:56:29+00:00",
-      "keywords": [
-        "Anthropic",
-        "Crypto-Notes"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 讓 Gemini 重回前沿",
-      "summary": "Google 成功讓 Gemini 重新回到技術前沿地位。這項進展顯示其模型能力取得了顯著提升。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "category": "新模型",
-      "score": 9,
-      "source": "hn",
-      "published_at": "2026-12-22T19:47:35+00:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "數學家挑戰 OpenAI 拿出計算過程證明",
-      "summary": "OpenAI 與 Anthropic 宣稱已解決世界上一些最大的數學難題，但它們似乎不願遵循該領域展示工作過程的基本規則。這種缺乏透明度的作法引發了數學界的質疑與挑戰。這對於評估 AI 模型在真實邏輯推理能力上的可信度至關重要。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-22T14:43:10-05:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "Mathematics",
-        "AI transparency"
-      ],
-      "related": []
-    },
-    {
-      "title": "SAP 如何利用 Amazon Nova Forge 為 ABAP 與企業專有程式碼進行 Amazon Nova 後訓練",
-      "summary": "公開程式碼常見的語言表現良好，但罕見語言則不然。本文介紹 AWS 與 SAP 合作，使用兩階段持續預訓練與監督式微調方案，為 ABAP 及 SAP Ariba 程式碼庫後訓練 Amazon Nova 2 Lite 的經驗。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-22T19:42:53+00:00",
-      "keywords": [
-        "SAP",
-        "Amazon Nova",
-        "ABAP",
-        "Amazon Nova Forge"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 AWS Quick 與 Harvey 為內部法務團隊建構 Agent 工作流程",
-      "summary": "本文介紹內部法務團隊如何利用 AWS Quick 中的 Harvey Legal AI 連接器，從 Harvey Vaults 及研究知識來源獲取引用的回應，並結合商業資料。文章透過跨國稅務備忘錄與條款審查兩個案例，詳細解說相關的 Agent 工作流程。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-22T19:38:45+00:00",
-      "keywords": [
-        "AWS Quick",
-        "Harvey",
-        "Legal AI",
-        "agentic workflows"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10774,7 +10697,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
