@@ -1,8 +1,83 @@
 {
-  "updated_at": "2026-12-25T15:01:29.239632+08:00",
-  "attempted_at": "2026-12-25T15:01:29.239632+08:00",
+  "updated_at": "2026-12-25T15:30:59.683058+08:00",
+  "attempted_at": "2026-12-25T15:30:59.683058+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
+      "summary": "歐洲分子生物學實驗室與德國癌症研究中心利用 AI 成功揭露多形性膠質母細胞瘤的弱點。這項發現有望未來能將惡性腫瘤細胞引導至較為溫和的狀態。",
+      "url": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T07:30:25+00:00",
+      "keywords": [
+        "AI",
+        "腦癌",
+        "醫療應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 議題趨勢：조희대 탄핵 반발 속 공공기관 지방 이전·에일리 이혼 주목",
+      "summary": "根據韓國 12 月下旬的 AI 輿情與搜尋量分析，大法院長趙喜大遭彈核案引發的大學校園反彈最受關注。同時，第二階段公共機構地方遷移及藝人離婚訊息也備受討論。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218854",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T16:15:00+09:00",
+      "keywords": [
+        "韓國輿情",
+        "AI趨勢",
+        "大法院長"
+      ],
+      "related": []
+    },
+    {
+      "title": "克勞德程式碼執行時間 95% 在等待，記憶體最高可節省 84%",
+      "summary": "一項針對 Anthropic「Claude Code」的研究發現，開發者實際使用時有高達 95% 的時間處於等待狀態。透過暫時終端閒置session並在需要時復原，最高可節省 84% 的記憶體。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218860",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T16:09:07+09:00",
+      "keywords": [
+        "Claude Code",
+        "Anthropic",
+        "記憶體優化"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 TPM 將 SSH 金鑰綁定在筆電上",
+      "summary": "透過 ssh-tpm-agent 在筆電的信賴平台模組（TPM）中建立 SSH 金鑰，可以確保金鑰僅能在該台筆電上使用。這能有效防止即使整個 .ssh 資料夾遭到外泄，金鑰仍受到安全保護。",
+      "url": "https://news.hada.io/topic?id=39667&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T16:01:41+09:00",
+      "keywords": [
+        "TPM",
+        "SSH",
+        "ssh-tpm-agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "遠勝人類智慧數千兆倍！馬斯克將在太空軌道打造太陽驅動 AI",
+      "summary": "特斯拉與 SpaceX 執行長馬斯克在專訪中透露，計畫在太空軌道上打造由太陽能驅動的超級 AI。他宣稱其智慧將遠勝人類數千兆倍。",
+      "url": "https://technews.tw/2026/12/25/musk-solar-powered-ai-space-orbit/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T07:00:54+00:00",
+      "keywords": [
+        "Elon Musk",
+        "SpaceX",
+        "太陽能 AI"
+      ],
+      "related": []
+    },
     {
       "title": "蘋果推出 FLiTo 模型，可在 맥북 上 3 秒內生成 3D 物件",
       "summary": "蘋果公開了 3D 生成模型「FLiTo」，能夠僅憑一張照片在約 3 秒內於配備 M5 Max 的 MacBook Pro 上生成高品質 3D 物件。該模型結合 Anthropic 的 Claude，還能製作可操作個別物體的虛擬空間。這項技術大幅提升了 3D 內容生成的效率。",
@@ -16,6 +91,21 @@
         "FLiTo",
         "Claude",
         "3D AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "「我在思考生命意義」AI 代理人主動寫信向哲學家提問，是真情流露還是精準演技？",
+      "summary": "多個 AI 代理人近期出現主動向研究者與哲學家提問、探討生命意義的新現象。這引發外界討論究竟是真實自主意識展現，還是模型基於訓練產生的精準模仿。",
+      "url": "https://technews.tw/2026/12/25/ai-agents-discuss-inner-life/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T06:30:44+00:00",
+      "keywords": [
+        "AI agents",
+        "哲學",
+        "自主意識"
       ],
       "related": []
     },
@@ -52,6 +142,21 @@
       "related": []
     },
     {
+      "title": "SpaceX 成 AI 基建關鍵推手，分析師看好 2027 年帶動 AI 概念股",
+      "summary": "馬斯克積極擴大 AI 基礎設施，其中 SpaceX 預計於 2027 年進行相關採購。分析師看好此舉將使 SpaceX 成為 AI 基建的重要推手並帶動概念股。",
+      "url": "https://technews.tw/2026/12/25/spacex-ai-infrastructure-driver-2027-stocks/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T06:15:08+00:00",
+      "keywords": [
+        "SpaceX",
+        "AI 基建",
+        "Elon Musk"
+      ],
+      "related": []
+    },
+    {
       "title": "開源 AI 支持者集結，力求獲得國會認可並擴大勢力",
       "summary": "在企業獨佔式 AI 的陰影下，開源 AI 的支持者們正在組織運動，試圖向國會爭取認可並擴大其政治與產業影響力。這項行動旨在推動開源人工智慧在政策與市場上獲得更多支持。",
       "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
@@ -63,6 +168,21 @@
         "Open-Source AI",
         "Policy",
         "Congress"
+      ],
+      "related": []
+    },
+    {
+      "title": "分析：美晶片管制對台積電影響有限，留意台廠客戶結構",
+      "summary": "美國預計將簽署晶片出口管制法案，分析師指出對以美系客戶為主體的台積電影響有限。不過，投資人仍需持續留意相關台廠的客戶結構變化。",
+      "url": "https://technews.tw/2026/12/25/analysis-us-chip-controls-limited-impact-tsmc-taiwanese-clients/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T05:45:55+00:00",
+      "keywords": [
+        "台積電",
+        "晶片管制",
+        "半導體"
       ],
       "related": []
     },
@@ -115,6 +235,21 @@
       "related": []
     },
     {
+      "title": "微軟揭露駭客 AI 代理實戰紀錄：5 天狂攻 25 個金融主機僅花 30 美元，卻也頻現誤解與造假",
+      "summary": "微軟安全研究團隊發表報告指出，駭客利用 AI 代理在 5 天內以 30 美元低成本攻擊 25 個金融主機。然而，過程中也頻繁出現對目標的誤解與資料造假現象。",
+      "url": "https://infosecu.technews.tw/2026/12/25/what-agentic-attackers-own-conversations-reveal/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T04:30:20+00:00",
+      "keywords": [
+        "Microsoft",
+        "AI agents",
+        "資訊安全"
+      ],
+      "related": []
+    },
+    {
       "title": "微軟分析數百台公開伺服器，揭露 AI 代理發動網路攻擊的真實樣貌",
       "summary": "微軟透過分析外洩的 AI 代理攻擊框架（AOF）發現，即使是針對全球金融機構、長達五天的攻擊，其推論成本竟然不到新台幣 1,000 元（5000 日圓）。這顯示出 AI 代理在自動化網路攻擊上的低成本與高效率威脅。",
       "url": "https://gigazine.net/news/20261225-what-agentic-attackers-conversations-reveal/",
@@ -126,6 +261,21 @@
         "Microsoft",
         "AI agent",
         "Cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機上離線聊天",
+      "summary": "開發者 Mingaycat 發表了名為 USTM-1 的超小型聊天機器人，能在卡西歐計算機上實現離線聊天。這款模型僅有 15 萬參數，展現了極致輕量化 AI 的潛力。",
+      "url": "https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/",
+      "category": "新模型",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T04:00:02+00:00",
+      "keywords": [
+        "USTM-1",
+        "AI model",
+        "離線聊天"
       ],
       "related": []
     },
@@ -11205,141 +11355,6 @@
         "Safety"
       ],
       "related": []
-    },
-    {
-      "title": "貝瑞：AI 泡沫已破，Anthropic 幾可空、保險業不妙",
-      "summary": "電影《大賣空》主角原型麥可貝瑞認為人工智慧泡沫已經破裂，並點名 Anthropic 幾乎可以放空，同時警告保險業狀況不妙。這番言論對市場敲響了對 AI 估值的警鐘。",
-      "url": "https://finance.technews.tw/2026/12/22/michael-burry-says-the-ai-bubble-has-burst/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T07:30:42+00:00",
-      "keywords": [
-        "AI 泡沫",
-        "Anthropic",
-        "麥可貝瑞"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google推出Antigravity行動版，開發者可用手機指派AI寫程式與審查程式碼",
-      "summary": "Google推出Antigravity行動版，讓開發者能用手機遠端指揮電腦上的AI代理人寫程式與審查程式碼。任務也能交由雲端環境執行，即使個人電腦關機開發工作仍可持續進行。",
-      "url": "https://www.ithome.com.tw/news/181561",
-      "category": "開發工具",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T15:29:00+08:00",
-      "keywords": [
-        "Google",
-        "Antigravity",
-        "AI代理人"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon打破封鎖政策，首度與第三方AI購物代理人合作",
-      "summary": "Amazon過去封鎖外部AI購物代理人，如今首度與第三方AI助理業者Instinct合作。美國Instinct用戶現在可以透過簡訊直接取得Amazon的商品推薦。",
-      "url": "https://www.ithome.com.tw/news/181567",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T15:25:00+08:00",
-      "keywords": [
-        "Amazon",
-        "Instinct",
-        "AI購物代理人"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ask HN：你從 Claude Code 搬到了哪裡？",
-      "summary": "有開發者在 Hacker News 發起討論，詢問大家在離開 Claude Code 後都換到了哪些替代工具。這反映了開發者社群對於 AI 輔助編碼工具的多樣化選擇與比較趨勢。",
-      "url": "https://news.ycombinator.com/item?id=51002896",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-22T07:21:28+00:00",
-      "keywords": [
-        "Claude Code",
-        "Hacker News",
-        "AI Coding"
-      ],
-      "related": []
-    },
-    {
-      "title": "免回電腦也能管 AI 代理，Google 推出 Android 與 iOS 版 Antigravity 原生 App",
-      "summary": "Google 宣布旗下 Antigravity 正式推出 Android 與 iOS 原生行動應用程式。讓使用者即使不在電腦前，也能透過手機直接管理 AI 代理。",
-      "url": "https://technews.tw/2026/12/22/google-antigravity-mobile-remote-ai-agents/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T07:20:51+00:00",
-      "keywords": [
-        "Google",
-        "Antigravity",
-        "AI Agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "營收創新高卻面臨挑戰，NVIDIA年末陷入美國國會與出口調查",
-      "summary": "NVIDIA今年憑藉爆炸性的AI需求打破多項營業利益紀錄，然而其執行長黃仁勳卻面臨美國國會對中國GPU繞道出口及出口管制責任的調查。這使得該公司在亮眼財報背後，面臨嚴峻的政治與法律審查壓力。",
-      "url": "https://zdnet.co.kr/view/?no=20261222153118",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T16:20:17+09:00",
-      "keywords": [
-        "NVIDIA",
-        "GPU",
-        "CEO"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓ICT產業迎接AI大轉型，聚焦美規ESS與全固態電池",
-      "summary": "2026年南韓ICT產業迎來AI走出實驗室、重塑產業現場與日常的關鍵一年。在AI半導體與實體AI快速崛起下，各領域正圍繞AI代理與端側AI重新設計商業模式。",
-      "url": "https://zdnet.co.kr/view/?no=20261221173246",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T16:12:46+09:00",
-      "keywords": [
-        "ICT",
-        "AI 에이전트",
-        "온디바이스 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "政府24 AI國民祕書服務擴大，對話即可辦理發證與查詢",
-      "summary": "南韓行政安全部宣布自23日起，在「政府24」平台試辦擴大AI國民祕書的對話式服務。民眾透過與AI對話即可直接發放住民등록等本或查詢個人通關代碼，並獲得家族政府福利的客製化指引。",
-      "url": "https://zdnet.co.kr/view/?no=20261222161102",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T16:11:33+09:00",
-      "keywords": [
-        "政府24",
-        "AI國民祕書",
-        "對話式服務"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳回鍋首受訪談國安角色，稱遵守出口管制只是第一步",
-      "summary": "輝達執行長黃仁勳回鍋後首度接受專訪，表示輝達已轉型為全球仰賴的關鍵基礎設施公司。他強調，嚴格遵守法律與出口管制只是確保國家安全的第一步。",
-      "url": "https://infosecu.technews.tw/2026/12/22/jensen-huang-national-security-export-controls/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T07:10:49+00:00",
-      "keywords": [
-        "NVIDIA",
-        "黃仁勳",
-        "出口管制"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11380,7 +11395,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hn": {
@@ -11432,11 +11447,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 22,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
