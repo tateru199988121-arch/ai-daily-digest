@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T02:01:51.065874+08:00",
-  "attempted_at": "2026-12-26T02:01:51.065874+08:00",
+  "updated_at": "2026-12-26T02:31:48.670006+08:00",
+  "attempted_at": "2026-12-26T02:31:48.670006+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -10742,21 +10742,6 @@
         "Data Retention"
       ],
       "related": []
-    },
-    {
-      "title": "問 HN：你打算停止在工作中使用 Claude 嗎？",
-      "summary": "這是一則 Hacker News 的討論發起，詢問大家是否計畫停止在工作中使用 Claude。這反映了開發者與職場工作者對 AI 工具選用與黏著度的討論與交流。",
-      "url": "https://news.ycombinator.com/item?id=51010756",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-22T18:13:58+00:00",
-      "keywords": [
-        "Claude",
-        "Ask HN",
-        "AI Workflow"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10849,7 +10834,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 11,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
