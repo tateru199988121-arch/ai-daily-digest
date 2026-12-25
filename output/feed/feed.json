@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-25T11:31:49.806173+08:00",
-  "attempted_at": "2026-12-25T11:31:49.806173+08:00",
+  "updated_at": "2026-12-25T12:01:32.110171+08:00",
+  "attempted_at": "2026-12-25T12:01:32.110171+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "國產 AI 模型「LLM-jp-4.2」8B 版本免費公開，同規模頂級效能並同步釋出 GGUF 版",
+      "summary": "國立情報學研究所的大規模言語模型研究開發センター於 2026 年 12 月 25 日發表了 AI 模型「LLM-jp-4.2」。該模型以開源權重形式免費公開，用戶可直接下載並在本地執行，同時也同步推出了方便隨時試用的 GGUF 版本。",
+      "url": "https://gigazine.net/news/20261225-llm-jp-4-2/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T12:49:00+09:00",
+      "keywords": [
+        "LLM-jp-4.2",
+        "GGUF",
+        "open weights"
+      ],
+      "related": []
+    },
+    {
+      "title": "能識別 AI 撰寫文章的 AI「Pangram 4.2」發布，並警告「並非完美且誤告恐有嚴重後果」",
+      "summary": "AI 企業 Pangram Labs 推出了旨在檢測 AI 生成文字的檢測模型「Pangram 4.2」，並已支援日文。官方同時警告該工具並非完美，盲目利用 AI 檢測進行虛假指控可能會導致嚴重後果。",
+      "url": "https://gigazine.net/news/20261225-pangram-4-2/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T12:31:00+09:00",
+      "keywords": [
+        "Pangram 4.2",
+        "AI detector",
+        "Pangram Labs"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 籌辦「AI 轉型學院」開高薪找校長，幫政府與企業上課",
       "summary": "OpenAI 正在籌建名為「AI 轉型學院」的新機構，並以高薪招募校長，旨在為政府與企業提供 AI 培訓課程。此舉顯示 OpenAI 正積極拓展企業端教育與顧問服務市場。",
@@ -15,6 +45,21 @@
         "OpenAI",
         "AI 轉型學院",
         "企業培訓"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國公務員開發的法規搜尋與公文處理工具，登上了 ChatGPT 官方外掛",
+      "summary": "由首爾廣進區公所 AI 專門官開發的國家法規資訊搜尋工具「법령 MCP」與公文處理工具「코닥」已正式登上 OpenAI 的 ChatGPT 官方外掛。用戶無需進行複雜的開發者設定或外部伺服器連線，即可直接在 ChatGPT 中查詢韓國法規、判例並檢查公文錯誤。",
+      "url": "https://zdnet.co.kr/view/?no=20261225114738",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T12:26:36+09:00",
+      "keywords": [
+        "ChatGPT",
+        "法規MCP",
+        "KorDoc"
       ],
       "related": []
     },
@@ -34,6 +79,21 @@
       "related": []
     },
     {
+      "title": "Octave CPO：韓國產業 AI 競爭力在於製造現場",
+      "summary": "有觀點認為，韓國引領全球產業 AI 市場的武器已存在於半導體工廠與造船廠中。Octave CPO 預測，在產業 AI 市場中，製造現場數十年來累積的數據與專業知識，將比模型效能更具競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261224223949",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T12:24:31+09:00",
+      "keywords": [
+        "Octave",
+        "產業AI",
+        "製造現場"
+      ],
+      "related": []
+    },
+    {
       "title": "紐時：美超微疑成輝達晶片走私中國後門",
       "summary": "美國《紐約時報》報導指出，輝達長期合作夥伴美超微電腦的員工涉嫌利用職務之便，協助中國買家取得受美國出口管制的 AI 晶片。這突顯出高科技供應鏈在合規管控上面臨嚴峻挑戰。",
       "url": "https://technews.tw/2026/12/25/how-nvidias-oldest-ally-became-a-back-door-for-chinese-chip-smuggling/",
@@ -46,6 +106,36 @@
         "Nvidia",
         "晶片走私",
         "出口管制"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國 AI 安全研究所已評估 42 種模型，但上市前檢查為 0 件",
+      "summary": "韓國 AI 安全研究所（AISI）評估了 42 種 AI 模型，但其中在上市前進行檢查的案例為零。國會報告指出，由於評估人力與運算資源不足，應強化該研究所的能量以應對快速的 AI 上市速度。",
+      "url": "https://zdnet.co.kr/view/?no=20261225103413",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T12:14:09+09:00",
+      "keywords": [
+        "AI안전연구소",
+        "AISI",
+        "ETRI"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeskIn 遠端桌面解決方案推出韓文版本",
+      "summary": "已安裝在超過 3 億台設備上的遠端桌面解決方案 DeskIn 正式推出了韓文版本。由新加坡 Zuler Technology 開發的 DeskIn 以簡便、高品質串流與具競爭力的價格聞名，正重新定義 AI 與跨設備時代的遠端桌面。",
+      "url": "https://zdnet.co.kr/view/?no=20261225121005",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T12:10:05+09:00",
+      "keywords": [
+        "DeskIn",
+        "Zuler Technology",
+        "Remote Desktop"
       ],
       "related": []
     },
@@ -588,6 +678,21 @@
       "related": []
     },
     {
+      "title": "Multivac-RSI：透過統一迴圈與閘門實現通用遞歸自我改進",
+      "summary": "本文推出了 Multivac-RSI 平台，旨在推動將任意物件朝向多樣化目標發展的通用遞歸自我改進。該平台作為改進演算法與實驗環境之間的中介橋樑，配備了統一迴圈與統一閘門。",
+      "url": "https://huggingface.co/papers/2612.39353",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Multivac-RSI",
+        "recursive self-improvement",
+        "Unified Loop"
+      ],
+      "related": []
+    },
+    {
       "title": "LLaVA-OneVision-2.5：邁向編碼器原生全幀率串流智慧",
       "summary": "高幀率視覺感知對於電腦操作代理與具身智慧至關重要。該研究探討了如何有效編碼密集視覺輸入並實現持續感知，以提升模型對動態畫面的理解能力。",
       "url": "https://huggingface.co/papers/2612.38897",
@@ -674,6 +779,51 @@
         "LLM",
         "KV-cache",
         "Attention Sinks"
+      ],
+      "related": []
+    },
+    {
+      "title": "CalibFlow：用於免訓練模型合併的自我校準頻譜流",
+      "summary": "當專家模型共享預訓練檢查點時，其權重揭示了改變之處，但很難看出哪些輸入取決於每個改變。CalibFlow 解決了當專家更新在各領域重疊且範數差異很大時，樸素參數平均和僅權重目標表現不佳的問題。",
+      "url": "https://huggingface.co/papers/2612.38977",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "CalibFlow",
+        "Model Merging",
+        "spectral flow"
+      ],
+      "related": []
+    },
+    {
+      "title": "MoRA-World：機器人可以進行練習的世界",
+      "summary": "機器人學習依賴於收集數據、訓練策略和評估性能的環境。MoRA-World 是一個混合神經模擬器，結合了多項優勢以解決真實機器人硬體成本高及重複重置場景的困難。",
+      "url": "https://huggingface.co/papers/2612.40964",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "MoRA-World",
+        "robot learning",
+        "simulator"
+      ],
+      "related": []
+    },
+    {
+      "title": "Human-Venus：用於以人為本的圖像與影片理解之視覺語言模型",
+      "summary": "人類對人的理解涵蓋從解讀微小的表情與姿勢變化，到在複雜社會環境中解釋行為。多模態大型語言模型雖然可以詳細描述事件，但在提供每個參與者行動的連貫敘述時往往會遇到困難，而 Human-Venus 正是為了解決這類以人為本的理解需求而生。",
+      "url": "https://huggingface.co/papers/2612.32047",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Human-Venus",
+        "Vision-Language Model",
+        "multimodal"
       ],
       "related": []
     },
@@ -11730,161 +11880,6 @@
         "AI-assisted attacks"
       ],
       "related": []
-    },
-    {
-      "title": "如何培養「善用 Claude Code 的內部 FDE」？彙整具體對策的免費資料",
-      "summary": "針對資訊部門難以獨力滿足各部門 AI 業務改善需求的現狀，日本企業推出了一份免費資料，探討如何將現場員工培養成開發主力。這有助於企業在導入如 Claude Code 等工具時推動內部數位轉型。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news043.html",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T13:00:00+09:00",
-      "keywords": [
-        "Claude Code",
-        "FDE",
-        "AI tools"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳再次向員工道歉，股東要求加強董事會監督",
-      "summary": "NVIDIA執行長黃仁勳因私生活爭議與晶片流向中國的疑雲引發公司混亂，在年終訊息中再次向員工道歉並承諾重塑信任。同時，部分股東要求放寬董事會成員解職條件並公開遊說支出，質疑董事會的監督責任。這顯示公司內部正同時面對領導層信賴危機與投資人的治理壓力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218743",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T12:56:37+09:00",
-      "keywords": [
-        "NVIDIA",
-        "黃仁勳",
-        "股東",
-        "董事會"
-      ],
-      "related": []
-    },
-    {
-      "title": "臺灣受網路威脅影響居亞太之首，微軟呼籲政府預先劃定AI應變權限",
-      "summary": "微軟亞太區資安專家指出，臺灣受網路威脅影響為亞太地區之首，單一雲端應用被入侵恐波及數千個租用戶。微軟呼籲政府機關必須預先決定哪些服務可暫停及停機時間，以便正式授權AI代理在面臨攻擊時能即時採取處置措施。這強調了在資安防護中賦予AI自動化應變權限與政策規範的重要性。",
-      "url": "https://www.ithome.com.tw/news/181547",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T11:47:00+08:00",
-      "keywords": [
-        "微軟",
-        "AI agent",
-        "資安",
-        "雲端安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google刪除承認「AI搜尋導致原始文章點擊數大幅下降」文章，稱主因是編輯失誤",
-      "summary": "Google先前在官方部落格刊登文章，承認AI搜尋功能的導入導致網站原始文章的點擊數大幅減少，但隨後將該文章刪除。Google官方表示刪除原因是「編輯上的失誤」，此前高層仍堅稱AI功能推出後的總體搜尋點擊量保持穩定。這引發了外界對於AI搜尋如何影響網路流量與內容創作者生計的持續關注。",
-      "url": "https://gigazine.net/news/20261222-google-blames-editorial-lapse-deleted-blog-ai-search-traffic-declines/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T12:43:00+09:00",
-      "keywords": [
-        "Google",
-        "AI search",
-        "traffic"
-      ],
-      "related": []
-    },
-    {
-      "title": "Union Biometrics 將於 1 月推出基於生物識別的出入與登入「Office Guard」",
-      "summary": "Union Biometrics 推出整合實體安全與資訊安全的解決方案「Office Guard」以減少安全死角。該產品基於人臉與指紋等生物識別技術，綜合管理出入紀錄與 PC 使用歷史。",
-      "url": "https://zdnet.co.kr/view/?no=20261222123631",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T12:40:06+09:00",
-      "keywords": [
-        "Office Guard",
-        "生物識別",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN：Pi、Claude Code 與 OpenCode 插件可在遭遇拒絕時自動切換",
-      "summary": "開發者分享了一個名為 Pi 的 Show HN 專案，結合 Claude Code 與 OpenCode 插件，能在遇到拒絕回應時自動切換工具。這有助於維持開發流程的順暢，減少手動處理中斷的時間。",
-      "url": "https://github.com/day50-dev/unrefuse",
-      "category": "開發工具",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-22T03:39:25+00:00",
-      "keywords": [
-        "Claude Code",
-        "OpenCode",
-        "Pi",
-        "Developer Tool"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google推出「Antigravity」行動應用程式，可用智慧型手機控制AI編碼",
-      "summary": "Google推出了AI編碼代理「Antigravity」的行動專屬應用程式，支援Android與iOS系統並在南韓等地免費提供。使用者不需要打開PC，就能直接在智慧型手機上指揮雲端編碼任務並追蹤執行進度。這項工具大幅提升了開發者隨時隨地進行AI協作與控制的便利性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218742",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T12:37:13+09:00",
-      "keywords": [
-        "Google",
-        "Antigravity",
-        "AI coding",
-        "mobile app"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 涉嫌透過 Torrent 重新分發從 Anna’s Archive 取得的 82TiB 盜版書籍",
-      "summary": "出版商與作家對 Meta 提起訴訟，指控其為訓練 Llama 而從 Anna’s Archive 下載大量資料，並透過 Torrent 上傳分享了約 82TiB 的盜版書籍。此訴訟再度引發業界對 AI 模型訓練資料版權合法性的強烈關注。",
-      "url": "https://news.hada.io/topic?id=39481&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T12:36:54+09:00",
-      "keywords": [
-        "Meta",
-        "Llama",
-        "Anna’s Archive",
-        "copyright"
-      ],
-      "related": []
-    },
-    {
-      "title": "Daniel Litt：向 Opus 5.6 詢問算術幾何問題後，模型隨即被降級至 5.5",
-      "summary": "學者 Daniel Litt 在社群平臺表示，當他向 Opus 5.6 詢問算術幾何問題時，系統隨即將模型降級為 5.5 版本。他對此經驗表示不滿並提出批評，儘管具體觸發原因尚待釐清。",
-      "url": "https://news.hada.io/topic?id=39480&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T12:33:56+09:00",
-      "keywords": [
-        "Daniel Litt",
-        "Opus 5.6",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "現任國會議員與 Anthropic 建立聯繫",
-      "summary": "報導指出美國現任國會議員與 AI 公司 Anthropic 存在政治或利益上的聯繫。這突顯了隨著 AI 技術影響力擴大，政治人物與頂尖 AI 企業之間的互動正受到外界關注。",
-      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-22T03:33:41+00:00",
-      "keywords": [
-        "Anthropic",
-        "Congress",
-        "policy"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11925,7 +11920,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hn": {
@@ -11933,7 +11928,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 12,
       "error": null
     },
     "nvidia_dev": {
@@ -11977,11 +11972,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 19,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "jp_itmedia_ai": {
