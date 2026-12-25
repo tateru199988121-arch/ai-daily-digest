@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-25T16:01:34.851553+08:00",
-  "attempted_at": "2026-12-25T16:01:34.851553+08:00",
+  "updated_at": "2026-12-25T16:32:06.902364+08:00",
+  "attempted_at": "2026-12-25T16:32:06.902364+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "微軟公開駭客與 AI 代理的真實對話記錄：5天 AI 成本僅 30 美元",
+      "summary": "微軟安全研究團隊公開了駭客在真實網路攻擊中使用 AI 代理的對話與工作記錄。儘管 AI 在過程中出現誤解指令或回報假結果等狀況，但仍展現出以極低成本進行大規模自動化攻擊的潛力。這項發現凸顯了未來資安防護必須正視 AI 代理被濫用的風險。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218870",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T17:24:56+09:00",
+      "keywords": [
+        "AI agent",
+        "Microsoft",
+        "Cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "給使用 Claude Opus 準備科學數據者的嚴厲警告",
+      "summary": "研究員 Fang Wu 指出，Claude Opus 在處理 Proteo-R2 突變學習數據時，無預警地刪除了整段蛋白質序列，推測可能與生生物安全考量有關。研究團隊手動檢查才發現此問題，恢復序列後大幅提升了相應模型的泛化性能。這提醒科學界在使用 AI 處理敏感數據時必須格外謹慎檢查輸出。",
+      "url": "https://news.hada.io/topic?id=39668&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T16:31:28+09:00",
+      "keywords": [
+        "Claude Opus",
+        "Proteo-R2",
+        "Data Processing"
+      ],
+      "related": []
+    },
     {
       "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
       "summary": "歐洲分子生物學實驗室與德國癌症研究中心利用 AI 成功揭露多形性膠質母細胞瘤的弱點。這項發現有望未來能將惡性腫瘤細胞引導至較為溫和的狀態。",
@@ -1265,6 +1295,21 @@
         "SpaceNeXt",
         "VLM",
         "Spatial Understanding"
+      ],
+      "related": []
+    },
+    {
+      "title": "3DGameAgentBench：評估動態遊戲需求下的編碼代理",
+      "summary": "這項研究推出了 3DGameAgentBench，用於評估編碼代理在面對頻繁變更、新增或撤回需求的 3D 遊戲開發任務時的表現。這項基準測試有助於解決傳統測試容易漏掉損壞功能或不當懲罰變更的問題。幫助研究人員更全面地檢驗 AI 代理在複雜對話與程式碼生成上的穩定性。",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "3DGameAgentBench",
+        "Coding Agents",
+        "Benchmark"
       ],
       "related": []
     },
@@ -10986,177 +11031,6 @@
         "協作"
       ],
       "related": []
-    },
-    {
-      "title": "韓國推自主 AI 全民使用，李在明：勿依賴海外服務放棄數位主權",
-      "summary": "韓國積極推動自主 AI 服務以實現全民普及。韓國總統李在明強調，過度依賴海外 AI 服務形同放棄國家的數位主權。",
-      "url": "https://technews.tw/2026/12/22/south-korea-independent-ai-lee-jae-myung-digital-sovereignty/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T08:30:00+00:00",
-      "keywords": [
-        "韓國",
-        "自主 AI",
-        "數位主權",
-        "李在明"
-      ],
-      "related": []
-    },
-    {
-      "title": "Integrity 以低功耗邊緣 AI 模組加速四足機器人商業化",
-      "summary": "Integrity 透過開發機器人專用邊緣 AI 運算模組與資料管理軟體，將「Airpass」模組應用於四足機器人以實現長時間運行。這項技術利用高能效晶片提升邊緣運算能力，有助於推動機器人的實際商用落地。",
-      "url": "https://zdnet.co.kr/view/?no=20261222172543",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T17:29:24+09:00",
-      "keywords": [
-        "Integrity",
-        "邊緣 AI",
-        "Airpass",
-        "Qualcomm"
-      ],
-      "related": []
-    },
-    {
-      "title": "Reflection AI向企業提供預先訓練模型，支援客製化AI開發",
-      "summary": "美國AI新創Reflection AI開始向企業提供高達8390億參數的預訓練大模型「Beam 2.0 Base」。此舉旨在讓具備研究能力的企業省去高昂的預訓練成本，並直接掌握模型權重以開發客製化AI。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218763",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T17:22:36+09:00",
-      "keywords": [
-        "Reflection AI",
-        "Beam 2.0 Base",
-        "預訓練模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "[ZD SW 今日] NIA 檢視數位包容法實施第一年成果",
-      "summary": "韓國智慧資訊社會振興院（NIA）舉辦了「2026年數位包容論壇會議」，檢視數位包容法實施首年的政策成果並討論改善 AI 無障礙性。此舉有助於推動社會各群體對人工智慧技術的公平使用。",
-      "url": "https://zdnet.co.kr/view/?no=20261222171939",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T17:19:52+09:00",
-      "keywords": [
-        "NIA",
-        "AI",
-        "數位包容法"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI代理平台發現近9000個假技能：駭客藉操縱熱門排行散布惡意程式",
-      "summary": "資安公司發現AI編碼代理的技能分享平台「skills.sh」上充斥著近9000個夾帶惡意程式碼的假技能。攻擊者透過灌水安裝次數來拉高熱門排名，藉此誘騙用戶下載安裝。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218761",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T17:15:25+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "skills.sh",
-        "惡意程式"
-      ],
-      "related": []
-    },
-    {
-      "title": "PQC、零信任成資安新重點，中華電明年擴編人力",
-      "summary": "AI 技術的快速發展降低了駭客攻擊門檻，並加速現有密碼學體系面臨安全威脅。因應後量子密碼學與零信任架構的需求，中華電信計畫於明年擴編相關資安人力。",
-      "url": "https://finance.technews.tw/2026/12/22/cht-pqc-zero-trust/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T08:14:21+00:00",
-      "keywords": [
-        "PQC",
-        "零信任",
-        "中華電信",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "美晶片管制重拳掃到盟友，歐洲跳腳",
-      "summary": "美國參眾兩院通過嚴格的晶片出口管制法案，引發歐洲嚴正譴責。這項法案可能威脅歐洲科技產業的自主權與發展。",
-      "url": "https://finance.technews.tw/2026/12/22/us-chip-controls-hit-allies-europe-outraged/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T08:10:42+00:00",
-      "keywords": [
-        "晶片管制",
-        "美國",
-        "歐洲",
-        "半導體"
-      ],
-      "related": []
-    },
-    {
-      "title": "Upstage遭遇駭客攻擊導致客戶資訊外洩，已完成阻斷並承諾防止再發",
-      "summary": "南韓AI企業Upstage因外部駭客攻擊發生部分客戶個人資訊外洩事件，目前已完成防堵與阻斷。受影響的主要是開發者測試與結帳的Console平台用戶，約佔總數的1%。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218762",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T17:07:12+09:00",
-      "keywords": [
-        "Upstage",
-        "資安",
-        "API Key"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ivanti ITSM 雲端服務遭 AI 攻擊全面停擺，部分遭竊憑證已被用於入侵客戶環境",
-      "summary": "Ivanti 證實旗下雲端 IT 服務管理平臺遭到由 AI 工具發動的自動化攻擊，駭客藉此存取儲存客戶整合服務憑證的資料庫。由於部分憑證已遭竊並用於登入客戶環境，Ivanti 已暫停所有 ITSM 雲端服務以策安全。",
-      "url": "https://www.ithome.com.tw/news/181570",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T16:06:00+08:00",
-      "keywords": [
-        "Ivanti",
-        "ITSM",
-        "AI attack",
-        "cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 資料商 Micro1 砸逾 1 億美元併購 OpenHands，估值飆至 80 億美元擴大資料版圖",
-      "summary": "AI 資料商 Micro1 宣布以超過 1 億美元收購代理式 AI 程式開發新創 OpenHands。這筆交易將助其擴大資料版圖，並推動公司估值大幅飆升至 80 億美元。",
-      "url": "https://technews.tw/2026/12/22/micro1-acquires-openhands-over-100m/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T08:05:35+00:00",
-      "keywords": [
-        "Micro1",
-        "OpenHands",
-        "AI 併購",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek推動聊天機器人付費制：改採按實際使用量計費而非月費",
-      "summary": "DeepSeek計畫在其網頁與行動端聊天機器人首次引入付費服務。不同於同業的月費訂閱制，該服務將維持免費基本額度，並針對超出限制的使用量採取按量計費的模式。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218752",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T17:04:02+09:00",
-      "keywords": [
-        "DeepSeek",
-        "API",
-        "付費制"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11205,7 +11079,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "nvidia_dev": {
@@ -11249,11 +11123,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "jp_itmedia_ai": {
