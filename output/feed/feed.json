@@ -1,8 +1,54 @@
 {
-  "updated_at": "2026-12-25T10:31:15.626639+08:00",
-  "attempted_at": "2026-12-25T10:31:15.626639+08:00",
+  "updated_at": "2026-12-25T11:00:20.694238+08:00",
+  "attempted_at": "2026-12-25T11:00:20.694238+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "NVIDIA 公開循環式語言模型「Dory2.0 4B」，增加推論循環次數效能即不斷提升",
+      "summary": "NVIDIA 無償公開了開源權重的循環式語言模型「Dory2.0 4B」。實驗顯示，透過增加推論的循環回數，其效能可以持續提升並擊敗更大的模型。",
+      "url": "https://gigazine.net/news/20261225-nvidia-dory2-looped-language-model/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T11:56:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "Dory2.0 4B",
+        "looped language model"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 員工曾意識到「AI 回答」可能剝奪網站流量",
+      "summary": "隨著 AI 普及，網站流量急劇下降，面臨生存危機。內部文件顯示 Meta 員工早已認知到 AI 回答會搶奪網站流量，但仍持續使用網站內容來訓練 AI。",
+      "url": "https://gigazine.net/news/20261225-meta-employees-ai-answers-drive-traffic-away/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T11:49:00+09:00",
+      "keywords": [
+        "Meta",
+        "AI answers",
+        "web traffic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 開源 3D 數位人技術，奪下 GitHub 熱門榜首",
+      "summary": "Google 開源了一項能利用照片或影片重現人類 3D 臉部並控制表情與身體動作的數位人技術。此舉獲得開發者熱烈迴響，並提供商業應用的基礎技術。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218865",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T11:47:08+09:00",
+      "keywords": [
+        "Google",
+        "GNM",
+        "open-source",
+        "digital human"
+      ],
+      "related": []
+    },
     {
       "title": "可在卡西歐科學計算機上運行的超小型傲嬌 AI「USTM-1」登場",
       "summary": "一款名為 USTM-1 的超小型 AI 聊天機器人在卡西歐圖形科學計算機上發布，僅擁有 155,472 個參數。它具備英語對話能力，並被訓練成具有傲嬌性格的聊天互動方式。",
@@ -387,6 +433,51 @@
       "related": []
     },
     {
+      "title": "LLaVA-OneVision-2.5：邁向編碼器原生全幀率串流智慧",
+      "summary": "高幀率視覺感知對於電腦操作代理與具身智慧至關重要。該研究探討了如何有效編碼密集視覺輸入並實現持續感知，以提升模型對動態畫面的理解能力。",
+      "url": "https://huggingface.co/papers/2612.38897",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "LLaVA-OneVision-2.5",
+        "embodied AI",
+        "streaming intelligence"
+      ],
+      "related": []
+    },
+    {
+      "title": "WorldVerse：任意視角合成，單一世界漫遊",
+      "summary": "生成式世界模型能將有限的觀察轉化為連貫的 3D 世界，以供在稀疏視角、連續軌跡和多條路徑中進行漫遊。這項研究改善了以往基於視角模型缺乏軌跡平滑度保證的問題。",
+      "url": "https://huggingface.co/papers/2612.39578",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "WorldVerse",
+        "3D world",
+        "generative modeling"
+      ],
+      "related": []
+    },
+    {
+      "title": "Omni-Agent：駕馭任何模態的代理",
+      "summary": "人類與儀器產生的資料遠超文字、圖像、音訊和影片，還包含醫療體積、生理與地震訊號等。Omni-Agent 旨在應對原生全模態模型無法涵蓋的廣泛資料模態。",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Omni-Agent",
+        "omni-modal",
+        "AI agents"
+      ],
+      "related": []
+    },
+    {
       "title": "新書推薦：運用 harness engineering 與 Claude Code 打造能代替自己工作的 AI 代理",
       "summary": "作者介紹了一本指導讀者如何利用 harness engineering（harness engineering）與 Claude Code 建立穩定運行 AI 環境的新書。讀者無需編程，即可透過韓語規格打造 15 種實務 AI 代理，建立可持續的 AI 自動化體系。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
@@ -398,6 +489,21 @@
         "Claude Code",
         "AI agent",
         "harness engineering"
+      ],
+      "related": []
+    },
+    {
+      "title": "DESA：用於合併強化專家的已交付能量頻譜分配",
+      "summary": "模型合併提供了一種在不重新訓練或增加推論成本的情況下結合多個專家的實用方法。現有的合併方法主要針對監督微調開發，而 DESA 則是為了解決強化學習專家的獨特結構而設計。",
+      "url": "https://huggingface.co/papers/2612.39741",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "model merging",
+        "DESA",
+        "reinforcement learning"
       ],
       "related": []
     },
@@ -11715,126 +11821,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "AI 導入讓保險平台開發時間縮短一年、成本大降六成",
-      "summary": "美國保險巨頭 Marsh 的團隊發表論文，指出透過全面導入程式碼生成 AI 代理人，成功將平台開發時程大幅縮短並降低成本。這份產業報告展示了 AI 代理人徹底改變軟體開發生命週期的實戰成果。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004000/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T12:00:00+09:00",
-      "keywords": [
-        "Coding Agents",
-        "Marsh",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "不動產科技企業實施「全工程師配備 DGX Spark」滿一年的成效探討",
-      "summary": "不動產科技企業トグルHD回顧了向全體工程師配備 DGX Spark 硬體滿一年的成效與費用對比。這項內部投資對團隊開發效率帶來的實質影響受到業界關注。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004032/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T12:00:00+09:00",
-      "keywords": [
-        "DGX Spark",
-        "不動產科技",
-        "硬體投資"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟執行長 Satya Nadella 批評「AI 研究所引發網路安全危機並藉此賺錢」",
-      "summary": "隨著 AI 快速發展導致網路攻擊被害激增，部分 AI 企業高層主張應減緩 AI 開發。對此，微軟執行長 Satya Nadella 則公開非難 AI 研究所透過引發資安危機來牟取暴利。",
-      "url": "https://gigazine.net/news/20261222-microsoft-ceo-blasts-ai-labs-cybersecurity-cashing/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T11:52:00+09:00",
-      "keywords": [
-        "Microsoft",
-        "Satya Nadella",
-        "cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "新加坡擴大 Megaspeed 調查，再納三家公司",
-      "summary": "新加坡政府宣布擴大對雲端運算公司 Megaspeed 的調查，額外將三家公司納入清查範圍。此舉旨在進一步釐清相關企業在業務上的違規或涉案情事。",
-      "url": "https://technews.tw/2026/12/22/singapore-expands-megaspeed-investigation-three-companies/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T02:50:46+00:00",
-      "keywords": [
-        "新加坡",
-        "Megaspeed",
-        "雲端運算"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推出安全特化型「GPT-6.2 Cyber」，領先 Google 與 Anthropic",
-      "summary": "OpenAI 發表了能自主執行軟體安全漏洞發現、修補與驗證的資安特化 AI 模型。該模型能分析無源碼的軟體與韌體，並在主要資安評測中超越 Google 與 Anthropic 的模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218734",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T11:42:08+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.2 Cyber",
-        "cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "輝達、亞馬遜等科技巨頭搶聘能源交易員，Anthropic 開出高薪搶人",
-      "summary": "為了因應龐大的資料中心電力需求，輝達、亞馬遜與 Anthropic 等科技巨頭紛紛展開能源交易員的搶人大戰。其中 Anthropic 更開出高達 48.5 萬美元的年薪吸引人才。",
-      "url": "https://finance.technews.tw/2026/12/22/nvidia-amazon-and-other-tech-firms-hire-energy-traders-for-ai/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T02:40:49+00:00",
-      "keywords": [
-        "能源交易員",
-        "Anthropic",
-        "Nvidia"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳年終致信 NVIDIA 全體員工！坦言讓大家失望了，承諾重新贏回信任",
-      "summary": "Nvidia 執行長黃仁勳在經歷近期個人風波與短暫離開後重新復職，並發信向全體員工坦承不足並致歉。他承諾將帶領團隊重新贏回外界與員工的信任。",
-      "url": "https://finance.technews.tw/2026/12/22/jensen-huangs-year-end-letter-to-all-nvidia-employees/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T02:40:41+00:00",
-      "keywords": [
-        "Nvidia",
-        "黃仁勳",
-        "信任"
-      ],
-      "related": []
-    },
-    {
-      "title": "針對 Three.js 궤도 移動的 3D 軌跡平衡驗證藍圖",
-      "summary": "針對 GPT-6.3 Astra 生成的 3D 專案在畫面轉角處容易晃動的問題，開發者推出了可以用來檢查相機移動均勻度的開源驗證藍圖。這有助於改善 AI 生成 3D 應對動態鏡頭時的流暢度。",
-      "url": "https://news.hada.io/topic?id=39476&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T11:35:02+09:00",
-      "keywords": [
-        "Three.js",
-        "Astra",
-        "3D 驗證"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11875,7 +11861,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 17,
+      "count": 15,
       "error": null
     },
     "hn": {
@@ -11883,7 +11869,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 4,
       "error": null
     },
     "nvidia_dev": {
@@ -11927,7 +11913,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
