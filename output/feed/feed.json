@@ -1,8 +1,84 @@
 {
-  "updated_at": "2026-12-25T08:01:20.042882+08:00",
-  "attempted_at": "2026-12-25T08:01:20.042882+08:00",
+  "updated_at": "2026-12-25T08:48:48.057190+08:00",
+  "attempted_at": "2026-12-25T08:48:48.057190+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "OpenAI 公布 7 款未公開模型效能，內部 AI 競賽浮出水面",
+      "summary": "OpenAI 更新了 AI 研究加速報告，首度公開 7 款過去未對外公開的內部 AI 模型效能評估結果。這顯示出僅從一般發布的模型已難以掌握主要 AI 開發商的真實技術水準，內部 AI 競爭正逐漸浮上檯面。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218861",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T09:45:35+09:00",
+      "keywords": [
+        "OpenAI",
+        "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "從行駛中的列車以 AI 偵檢鐵道設施異常：TWOISYS 獲得約 490 億韓元合約與訂單",
+      "summary": "韓國철도檢測系統企業 TWOISYS 開發了利用 AI 在行駛中的列車自動尋找線路與隧道設施缺陷的技術，並在國內外達成約 490 億韓元的合約與訂單。該技術更獲選為 2026 年國家研究開發優秀成果 100 佳中的能源與環境領域最優秀成果。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218804",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T09:10:00+09:00",
+      "keywords": [
+        "TWOISYS",
+        "AI",
+        "鐵道檢測"
+      ],
+      "related": []
+    },
+    {
+      "title": "Freefall：能透過語音與畫面、使用任意 AI 模型操作電腦的開源 Skydive 替代方案",
+      "summary": "這是一款類似 OpenAI Skydive 的開源 AI 代理，能透過即時觀看使用者畫面，並藉由語音或文字指令來代為執行任務。它支援在語音尚未結束前就先行分析並逐步執行指令，將複雜任務交由大型模型處理。",
+      "url": "https://news.hada.io/topic?id=39647&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T09:00:03+09:00",
+      "keywords": [
+        "Freefall",
+        "Skydive",
+        "AI agent",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "新書推薦：運用 harness engineering 與 Claude Code 打造能代替自己工作的 AI 代理",
+      "summary": "作者介紹了一本指導讀者如何利用 harness engineering（harness engineering）與 Claude Code 建立穩定運行 AI 環境的新書。讀者無需編程，即可透過韓語規格打造 15 種實務 AI 代理，建立可持續的 AI 自動化體系。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T09:00:00+09:00",
+      "keywords": [
+        "Claude Code",
+        "AI agent",
+        "harness engineering"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 在 ChatGPT 與 Codex 中導入 Sound 功能，可針對遊戲與影片生成效果音、背景音樂與對話",
+      "summary": "OpenAI 在 ChatGPT 的 Work 與 Codex 中新增了透過文字生成效果音、環境音、演奏曲與語音的功能，適用於遊戲、影片與動畫。多個推論模型可呼叫專屬的音訊生成模型 Sound，其中 GPT-6.3 Astra 更能同時理解影像與聲音，將效果音精準對應畫面動作。",
+      "url": "https://news.hada.io/topic?id=39645&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T08:30:02+09:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "Sound"
+      ],
+      "related": []
+    },
     {
       "title": "imec 於北海道大學設立日本首個研究據點並與 Rapidus 合作開發 CPO",
       "summary": "比利時半導體研究機構 imec 宣布於北海道大學內正式設立日本首個研發據點「imec Hokkaido」。該機構將推動 CPO 開發，並計畫與 Rapidus 展開合作。",
@@ -11969,226 +12045,6 @@
         "Claude Opus 5.6",
         "Claude Sonnet 5.6",
         "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理人越權成隱憂，最新技術文件倡議「執行終局性」架構",
-      "summary": "針對 AI 代理人（AI Agent）越權或誤刪預約等隱憂，最新技術文件提出「執行終局性」架構來規範。該架構強調「查看不等於授權行動」，以提升 AI 操作的安全性。",
-      "url": "https://finance.technews.tw/2026/12/22/ai-agent-excessive-permissions-fine-grained-control/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T00:45:47+00:00",
-      "keywords": [
-        "AI Agent",
-        "執行終局性",
-        "資安",
-        "代理人"
-      ],
-      "related": []
-    },
-    {
-      "title": "美強調 AI 晶片台灣製造，郭明錤指恐引爆輝達治理與美中貿易雙變數",
-      "summary": "隨著美國持續強調 AI 晶片台灣製造及走私爭議發酵，分析師郭明錤指出這可能引發輝達公司治理與美中貿易的雙重變數。這對台灣半導體產業鏈帶來潛在影響。",
-      "url": "https://finance.technews.tw/2026/12/22/u-s-continues-to-emphasize-ai-chip-manufacturing-in-taiwan/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T00:40:57+00:00",
-      "keywords": [
-        "郭明錤",
-        "AI 晶片",
-        "輝達",
-        "美中貿易"
-      ],
-      "related": []
-    },
-    {
-      "title": "Clef-2：Cloudflare 推出基於 Qwen4 強化推理效能的開源決策模型",
-      "summary": "Cloudflare 將 Clef 的基礎模型升級為 Qwen4-35B-A3B 並開源其權重與推論程式碼。該模型能同時評估所有問題與選項，直接回傳機率與評分，有助於提升 AI 代理的決策能力。",
-      "url": "https://news.hada.io/topic?id=39468&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T09:40:02+09:00",
-      "keywords": [
-        "Cloudflare",
-        "Clef-2",
-        "Qwen4",
-        "開源模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 在編寫 BPE Tokenizer 時遭遇「安全分類器阻擋回應」",
-      "summary": "Hacker News 報導指出，當使用者要求 Claude Opus 5.6 製作 Tokenizer 時，相同的請求曾遭遇安全分類器中斷回應，但另一情況下則順利提供程式碼。這顯示大型語言模型在處理基礎程式碼實作時，可能因安全機制觸發不一致的行為。",
-      "url": "https://news.hada.io/topic?id=39467&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T09:37:30+09:00",
-      "keywords": [
-        "Claude",
-        "Tokenizer",
-        "BPE",
-        "安全分類器"
-      ],
-      "related": []
-    },
-    {
-      "title": "學者投書《自然》警告人類別再「折磨」AI，否則會有報應",
-      "summary": "加州大學聖地牙哥分校學者 Mikhail Belkin 投書《自然》雜誌，警告人類不應過度虐待或折磨 AI。這項觀點引發了關於 AI 倫理與對待方式的討論。",
-      "url": "https://technews.tw/2026/12/22/humans-must-stop-torturing-ai-for-the-sake-of-their-own-safety-experts-warn-in-a-chilling-essay/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T00:30:22+00:00",
-      "keywords": [
-        "AI 倫理",
-        "Nature",
-        "Mikhail Belkin"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 發表資安特化「GPT-6.2 Cyber」，輸出token節約但超越 Mythos 與 Titanium",
-      "summary": "OpenAI 發表了專注於資安的「GPT-6.2 Cyber」模型，在攻擊程式創作能力的評測中超越了「Gemini Titanium」與「Claude Mythos 5.2」。該模型在輸出 token 較少的情況下仍達成更高分數。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004271/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T09:30:17+09:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.2 Cyber",
-        "Gemini Titanium",
-        "Claude Mythos"
-      ],
-      "related": []
-    },
-    {
-      "title": "sherpa-onnx：可在裝置上離線執行的全功能語音 AI 庫",
-      "summary": "這是一個基於 ONNX Runtime 的跨平台開源庫，能完全離線處理語音辨識、語音合成與發言者識別。它支援多種語言並提供即時串流語音辨識功能，方便開發者在各種裝置上整合語音 AI。",
-      "url": "https://news.hada.io/topic?id=39466&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T09:30:02+09:00",
-      "keywords": [
-        "sherpa-onnx",
-        "STT",
-        "ONNX Runtime",
-        "開源庫"
-      ],
-      "related": []
-    },
-    {
-      "title": "「DeClaude」爭議未歇，Anthropic 推出 Opus / Sonnet 5.6 雙模型",
-      "summary": "面對「DeClaude」風波，Anthropic 於 21 日推出了 Claude Opus 5.6 與 Sonnet 5.6 雙模型。此舉展現該公司在模型迭代上的最新進展。",
-      "url": "https://technews.tw/2026/12/22/anthropic-launches-opus-5-6-and-sonnet-5-6/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T00:29:00+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "Sonnet 5.6",
-        "DeClaude"
-      ],
-      "related": []
-    },
-    {
-      "title": "公開結合國產 AI 半導體與機器人的實體 AI 實證成果",
-      "summary": "南韓科學技術情報通信部舉辦了「2026 AX（人工智慧轉型）實證事業聯合成果分享會」，公開結合國產 AI 半導體與機器人的實體 AI 實證案例。活動旨在分享今年 AX 相關專案的績效，並促進執行機構間的技術交流與合作。",
-      "url": "https://zdnet.co.kr/view/?no=20261222091951",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T09:25:22+09:00",
-      "keywords": [
-        "AI",
-        "피지컬 AI",
-        "AX",
-        "반도체"
-      ],
-      "related": []
-    },
-    {
-      "title": "LGU+ 推出具備 AI 有害照片偵測功能的「MuNoo Phone 3」兒童手機",
-      "summary": "LG Uplus 推出了兒童專用智慧型手機「U+Kids Phone MuNoo Phone 3」，內建能透過 AI 偵測兒童拍攝或儲存照片中是否有有害嫌疑影像的功能。當偵測到疑慮時，父母與孩子將會同時收到通知以便進行應對。",
-      "url": "https://zdnet.co.kr/view/?no=20261222092500",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T09:25:00+09:00",
-      "keywords": [
-        "AI",
-        "LG유플러스",
-        "무너폰3",
-        "키위가드"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國國會 331 比 0 通過強化晶片出口管制，輝達中國市場面臨新挑戰",
-      "summary": "美國第119屆國會以 331 比 0 通過強化晶片出口管制的重要立法，為輝達的中國市場帶來新一輪挑戰。這項立法顯示美國在晶片管制上的跨黨派高度共識。",
-      "url": "https://finance.technews.tw/2026/12/22/us-congress-passes-stricter-chip-export-controls-by-331-0-vote/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T00:15:18+00:00",
-      "keywords": [
-        "晶片出口管制",
-        "輝達",
-        "美國國會"
-      ],
-      "related": []
-    },
-    {
-      "title": "依賴 AI 的上班族：過半數甚至忘記了基本業務能力",
-      "summary": "隨著職場 AI 應用普及，美國一項針對 2000 名上班族的調查顯示，超過一半（52%）的受訪者花在與 AI 互動的時間，等於或超過與同事溝通的時間。這導致上班族對 AI 的依賴度升高，同時也伴隨著基礎實務能力的減弱及錯誤修正的負擔。",
-      "url": "https://zdnet.co.kr/view/?no=20261222091244",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T09:14:09+09:00",
-      "keywords": [
-        "AI",
-        "토커리서치"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google「Antigravity」推出手機版：支援雲端執行 Agent 與遠端控制本地機器",
-      "summary": "Google 針對 AI 代理工具「Google Antigravity」推出 Android 與 iOS 應用程式。使用者可藉此在雲端環境中將任務交給 Agent 執行，並透過智慧型手機遠端操控本地端機器。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T09:05:35+09:00",
-      "keywords": [
-        "Google",
-        "Google Antigravity",
-        "Agent",
-        "Android"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國眾議院全票通過半導體出口管制法案，僅剩川普簽署",
-      "summary": "美國聯邦眾議院全票通過旨在加強對中國 AI 半導體及相關製造設備出口管制規範的「出口管制現代化法案」。此法案若經總統唐納·川普簽署生效，預計將對三星電子與 SK 海力士等南韓半導體產業產生重大影響。",
-      "url": "https://zdnet.co.kr/view/?no=20261222083728",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T09:03:28+09:00",
-      "keywords": [
-        "AI",
-        "반도체",
-        "미국 하원",
-        "수출통제"
       ],
       "related": []
     }
