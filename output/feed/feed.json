@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T13:01:25.352114+08:00",
-  "attempted_at": "2026-12-25T13:01:25.352114+08:00",
+  "updated_at": "2026-12-25T13:31:20.863757+08:00",
+  "attempted_at": "2026-12-25T13:31:20.863757+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -951,6 +951,21 @@
       "related": []
     },
     {
+      "title": "用白話文表達狀態：語言如何重塑 LLM Agent 任務交接的工作方式",
+      "summary": "研究探討了 LLM agent 如何透過自然語言在不同任務階段或協作間傳遞工作狀態。這項技術讓 agent 能夠在資訊傳遞過程中更靈活地銜接前置作業。",
+      "url": "https://huggingface.co/papers/2612.40097",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "Natural Language"
+      ],
+      "related": []
+    },
+    {
       "title": "新書推薦：運用 harness engineering 與 Claude Code 打造能代替自己工作的 AI 代理",
       "summary": "作者介紹了一本指導讀者如何利用 harness engineering（harness engineering）與 Claude Code 建立穩定運行 AI 環境的新書。讀者無需編程，即可透過韓語規格打造 15 種實務 AI 代理，建立可持續的 AI 自動化體系。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
@@ -977,6 +992,21 @@
         "model merging",
         "DESA",
         "reinforcement learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "視訊模型能否從極端視角重拍動態場景？",
+      "summary": "相機重定向旨在沿著目標軌跡重播單眼來源影片，但目前的視訊模型評估常忽略明顯的失敗案例。生成的影片可能會忽略軌跡、扭曲移動主體或將其錯置於目標位置中。",
+      "url": "https://huggingface.co/papers/2612.41441",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Video Models",
+        "Camera Redirection",
+        "Evaluation"
       ],
       "related": []
     },
@@ -11594,111 +11624,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "輝達 130 億美元併購 Hugging Face 添變數，美重量級參議員籲司法部出手阻擋",
-      "summary": "美國參議院四名民主黨重量級議員呼籲司法部，針對輝達擬以 130 億美元收購開源 AI 平台 Hugging Face 的交易採取行動阻擋。這項指標性併購案因此增添了濃厚變數。",
-      "url": "https://technews.tw/2026/12/22/nvidia-hugging-face-acquisition-blocked-us-senators/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T05:30:25+00:00",
-      "keywords": [
-        "NVIDIA",
-        "Hugging Face",
-        "併購"
-      ],
-      "related": []
-    },
-    {
-      "title": "防堵自家漏洞！美商務部擬祭新規，禁止中企使用美國雲端服務",
-      "summary": "美國持續收緊對中國人工智慧運算資源的管制，除了限制高階 AI 晶片出口外，也將進一步把管制範圍擴大至雲端服務。此舉旨在防堵現有出口管制的漏洞。",
-      "url": "https://technews.tw/2026/12/22/ai-us-cloud-access/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T05:25:15+00:00",
-      "keywords": [
-        "美商務部",
-        "雲端服務",
-        "晶片管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓科學技術情報通信部有條件批准 SK Broadband 拆分 AIDC 法人",
-      "summary": "南韓政府有條件批准了 SK Broadband 的資料中心與海底電纜業務分拆計畫。為了確保成長業務分離後現有通訊業務投資不受影響，官方賦予其在 5 年內投資超過 4 兆 1700 韓元的義務。此舉旨在成立專門的 AI 基礎設施企業 SK Horizon。",
-      "url": "https://zdnet.co.kr/view/?no=20261222142151",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T14:21:51+09:00",
-      "keywords": [
-        "SK Broadband",
-        "SK Horizon",
-        "AIDC"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推出 GPT-6.2 Cyber 並放寬資安人員使用限制，費用未公布",
-      "summary": "OpenAI 開放部分通過審核的資安團隊存取 GPT-6.2 Cyber，同時減少旗下模型對資安任務的拒絕情況。這項針對資安領域的更新尚未公布具體費用。",
-      "url": "https://technews.tw/2026/12/22/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T05:20:18+00:00",
-      "keywords": [
-        "OpenAI",
-        "GPT-6.2 Cyber",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 攻擊導致網路保險理賠激增，代理事故的理賠亦成難題",
-      "summary": "隨著利用 AI 的網路攻擊增加，相關保險理賠急速上升，使保險業面臨風險評估的挑戰。特別是 AI 代理在無人類直接指揮下引發的事故，其責任歸屬與理賠範圍更難以界定。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218751",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T14:17:16+09:00",
-      "keywords": [
-        "cyber insurance",
-        "AI agent",
-        "cyberattack"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 密集推 AI 新產品，Alphabet 股價添動能",
-      "summary": "Google 近期密集推出人工智慧新模型及個人 AI 助理，有助於扭轉市場對其在 AI 競賽中落後的疑慮。這項產品攻勢也為母公司 Alphabet 的股價增添了上漲動能。",
-      "url": "https://finance.technews.tw/2026/12/22/google-unveils-new-ai-products-boosting-alphabet-shares/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T05:10:02+00:00",
-      "keywords": [
-        "Google",
-        "Alphabet",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過 AI「Muse」直接上架 Mercari 商品：新增專用連接器",
-      "summary": "使用者現在可以在 Muse 的連接器設定畫面中登入 Mercari 並授予存取權限。這讓使用者能直接透過 Muse 進行商品上架與管理已上架的商品。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004292/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T14:06:28+09:00",
-      "keywords": [
-        "Muse",
-        "Mercari",
-        "connector"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11739,15 +11664,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 11,
+      "count": 9,
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
-      "count": 16,
+      "count": 18,
       "error": null
     },
     "nvidia_dev": {
@@ -11791,7 +11716,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
