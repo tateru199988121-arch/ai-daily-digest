@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-25T23:31:14.560712+08:00",
-  "attempted_at": "2026-12-25T23:31:14.560712+08:00",
+  "updated_at": "2026-12-26T00:01:07.458995+08:00",
+  "attempted_at": "2026-12-26T00:01:07.458995+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "聖誕快樂！我讓 Claude 製作了這個 3D 動畫場景",
+      "summary": "作者分享了使用 Claude 製作的 3D 動畫場景，內容為鵜鶘銅管樂隊為海豹觀眾演奏聖誕頌歌。這與另一則報導為同一事件。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
+      "category": "應用",
+      "score": 4,
+      "source": "bluesky",
+      "published_at": "2026-12-25T15:51:10.031000+00:00",
+      "keywords": [
+        "Claude",
+        "3D",
+        "Animation"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 Claude 製作鵜鶘銅管樂隊聖誕頌歌動畫場景",
+      "summary": "作者在聖誕節時，利用 Claude 創作了一個 3D 動畫場景，展示鵜鶘銅管樂隊向海豹觀眾演奏經典聖誕頌歌。這展現了 AI 在生成趣味互動網頁動畫方面的實際應用能力。",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-25T15:45:33+00:00",
+      "keywords": [
+        "Claude",
+        "Animation",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "這是一個在 GitHub 上獲得極高星數的 TypeScript AI 專案，標榜能在任何作業系統與平台上真正執行任務。它是以龍蝦風格為主題的自動化 AI 代理工具。",
@@ -10820,36 +10850,6 @@
         "iPad"
       ],
       "related": []
-    },
-    {
-      "title": "讓你的 Muse 與我的 Muse 對話，我們來敲定行事曆",
-      "summary": "Meta 對社交網路未來的願景，是讓你的 AI agent 與朋友及家人的 AI agent 互相連結並處理社交事務。這項發展預示著 AI 將在日常社交與協調中扮演更主動的角色。",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-22T15:45:15+00:00",
-      "keywords": [
-        "Meta",
-        "AI agent",
-        "social networking"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國醫院大力推動 AI，護理師表示這讓事情變得更糟",
-      "summary": "美國醫院正積極在醫療流程中導入 AI 技術，然而護理師卻反映這些工具反而增加了工作負擔並讓情況惡化。這顯示了醫療產業在導入 AI 時，臨床實務與技術應用之間存在著嚴重的落差。",
-      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-22T15:33:22+00:00",
-      "keywords": [
-        "AI",
-        "hospitals",
-        "Nurses"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10894,7 +10894,7 @@
       "error": null
     },
     "hn": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "hf_papers": {
@@ -10926,7 +10926,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -10942,7 +10942,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 11,
       "error": null
     },
     "inside_tw": {
@@ -10982,7 +10982,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 0,
+      "count": 1,
       "error": null
     }
   }
