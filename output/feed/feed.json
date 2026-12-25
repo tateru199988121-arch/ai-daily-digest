@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T00:35:26.463300+08:00",
-  "attempted_at": "2026-12-26T00:35:26.463300+08:00",
+  "updated_at": "2026-12-26T01:01:26.870688+08:00",
+  "attempted_at": "2026-12-26T01:01:26.870688+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -30,6 +30,22 @@
         "Claude",
         "Animation",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "請教 HN：Anthropic 是否使用被拒絕授權的 Claude 追蹤紀錄來建構 RL 環境？",
+      "summary": "有開發者在 Hacker News 上發起討論，詢問 Anthropic 是否會使用用戶選擇退出（opted-out）的 Claude 互動數據來建立強化學習（RL）環境。這項討論反映出開發者社群對 AI 訓練資料隱私與授權機制的關注與疑慮。",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-25T15:34:21+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "RL",
+        "Privacy"
       ],
       "related": []
     },
@@ -10818,38 +10834,6 @@
         "export controls"
       ],
       "related": []
-    },
-    {
-      "title": "AWS 推出 migrating-evaluators-to-agentcore 技能",
-      "summary": "AWS 的 Agent Toolkit 新增 migrating-evaluators-to-agentcore 技能，可自動將現有的自定義評估器遷移至 Amazon Bedrock AgentCore Evaluations。它能對應部署路徑、產生處理常式、透過 AWS CDK 打包並驗證遷移結果。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore/",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-22T16:48:34+00:00",
-      "keywords": [
-        "AWS",
-        "AgentCore",
-        "Bedrock",
-        "CDK"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cognition 將 AI 程式碼 agent Devin 帶入 iPhone 與 iPad",
-      "summary": "開發者現在可以直接在 iPhone 和 iPad 上指派程式碼任務、審查 Pull Requests 以及合併程式碼，無須坐在電腦前。這項更新讓行動裝置也能輕鬆進行日常的 AI 輔助開發工作。",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-22T16:41:50+00:00",
-      "keywords": [
-        "Cognition",
-        "Devin",
-        "iPhone",
-        "iPad"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10894,7 +10878,7 @@
       "error": null
     },
     "hn": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "hf_papers": {
@@ -10942,7 +10926,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
