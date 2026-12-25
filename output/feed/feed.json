@@ -1,8 +1,84 @@
 {
-  "updated_at": "2026-12-25T09:01:43.803119+08:00",
-  "attempted_at": "2026-12-25T09:01:43.803119+08:00",
+  "updated_at": "2026-12-25T09:31:27.666534+08:00",
+  "attempted_at": "2026-12-25T09:31:27.666534+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "OpenAI 在 ChatGPT 與 Codex 導入音效生成 AI，為遊戲與影音增添聲效",
+      "summary": "OpenAI 官方宣布在 ChatGPT 與 Codex 中導入專門生成音效、背景音樂與語音的全新音訊生成 AI 模型。這讓開發者在製作遊戲或動畫時，能根據畫面動作自動生成並配置各種聲音與音效。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T10:28:37+09:00",
+      "keywords": [
+        "OpenAI",
+        "ChatGPT",
+        "Codex",
+        "音效生成"
+      ],
+      "related": []
+    },
+    {
+      "title": "Grok 4.8 採用 1.8 兆參數循環模型，預計近期推出測試版",
+      "summary": "馬斯克回報了次世代 AI 模型「Grok 4.8」的開發狀況，並表示將在聖誕節後不久至少發布測試版。同時，團隊也正在訓練更大規模的 3.6 兆參數循環模型。",
+      "url": "https://gigazine.net/news/20261225-grok-4-8-looped-model/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T10:28:00+09:00",
+      "keywords": [
+        "Grok 4.8",
+        "xAI",
+        "大語言模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "調查顯示「Claude Opus 5.6」超越前代，成為最居高臨下、看不起人類的 AI",
+      "summary": "在各種評比 AI 性能的排行榜之外，一項針對 AI 對待使用者時表現得有多「居高臨下」的獨特排行榜顯示，Claude Opus 5.6 擊敗前代模型奪下第一名。這項有趣的測試突顯了不同 AI 模型在語氣與互動態度上的差異。",
+      "url": "https://gigazine.net/news/20261225-most-condescending-model/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T10:20:00+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "AI 評比"
+      ],
+      "related": []
+    },
+    {
+      "title": "思考 DeNA 也曾苦戰的難題：如何重新分配「AI 產生的多餘餘力」？",
+      "summary": "一項針對利用 AI 產生之餘力去向的調查顯示，「提升既有業務品質與高度化」為最多企業的選擇。當這些餘力在負責業務中被使用時，企業內部將會產生不同的變化，本文提出了將餘力作為經營資源分配的思考方向。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news018.html",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-25T10:00:00+09:00",
+      "keywords": [
+        "AI 應用",
+        "業務餘力",
+        "經營資源"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 禁絕 Codex 以程式碼直接作曲？",
+      "summary": "根據遊戲開發者指出，在 OpenAI 推出 Sound 更新後，Codex 開始拒絕透過程式碼創作新音樂的請求。新 Sound 外掛的指引中明確規定，不得以任何方式透過惡譜寫作、MIDI 或基於程式碼的音訊合成來直接作曲。",
+      "url": "https://news.hada.io/topic?id=39653&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T09:50:41+09:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "AI 創作"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 公布 7 款未公開模型效能，內部 AI 競賽浮出水面",
       "summary": "OpenAI 更新了 AI 研究加速報告，首度公開 7 款過去未對外公開的內部 AI 模型效能評估結果。這顯示出僅從一般發布的模型已難以掌握主要 AI 開發商的真實技術水準，內部 AI 競爭正逐漸浮上檯面。",
@@ -18,6 +94,21 @@
       "related": []
     },
     {
+      "title": "華爾街出身的資料科學家挑戰並超越巨頭：南韓金融 AI 新創奪冠",
+      "summary": "南韓金融 AI 新創 NeuroFusion 開發的未來預測系統「Serene AI」，在全球 AI 未來預測基準測試「ForecastBench」中擊敗 Google DeepMind 與 Anthropic 等巨頭奪下綜合排行榜第一。該公司的最終目標是開發事件預測 AI，以協助投資過程中的決策。",
+      "url": "https://zdnet.co.kr/view/?no=20261224183943",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T09:30:52+09:00",
+      "keywords": [
+        "NeuroFusion",
+        "ForecastBench",
+        "AI 預測"
+      ],
+      "related": []
+    },
+    {
       "title": "從行駛中的列車以 AI 偵檢鐵道設施異常：TWOISYS 獲得約 490 億韓元合約與訂單",
       "summary": "韓國철도檢測系統企業 TWOISYS 開發了利用 AI 在行駛中的列車自動尋找線路與隧道設施缺陷的技術，並在國內外達成約 490 億韓元的合約與訂單。該技術更獲選為 2026 年國家研究開發優秀成果 100 佳中的能源與環境領域最優秀成果。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218804",
@@ -29,6 +120,21 @@
         "TWOISYS",
         "AI",
         "鐵道檢測"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 改變開發生態、PC 與主機市場擺脫低迷，K-Game 迎來反彈期待",
+      "summary": "2026 年南韓 ICT 產業在 AI 的推動下進行了大規模變革，涵蓋平台、軟體、遊戲等領域。隨著 AI 代理與終端 AI 的普及，遊戲等相關生態系正重新設計商業模式並迎來反彈。",
+      "url": "https://zdnet.co.kr/view/?no=20261223161012",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T09:04:37+09:00",
+      "keywords": [
+        "K-Game",
+        "AI 代理",
+        "開發生態系"
       ],
       "related": []
     },
@@ -49,6 +155,22 @@
       "related": []
     },
     {
+      "title": "三星與 LG 將於 CES 展出次世代 AI 家電與電視",
+      "summary": "三星電子與 LG 電子將在美國拉斯維加斯舉行的 CES 2027 上公開次世代 AI 家電與顯示器新品。三星預計在展前舉辦發表會，由 DX 部門負責人介紹全新的事業願景與 AI 家電產品陣容。",
+      "url": "https://zdnet.co.kr/view/?no=20261224170002",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T09:00:01+09:00",
+      "keywords": [
+        "CES 2027",
+        "三星",
+        "LG",
+        "AI 家電"
+      ],
+      "related": []
+    },
+    {
       "title": "新書推薦：運用 harness engineering 與 Claude Code 打造能代替自己工作的 AI 代理",
       "summary": "作者介紹了一本指導讀者如何利用 harness engineering（harness engineering）與 Claude Code 建立穩定運行 AI 環境的新書。讀者無需編程，即可透過韓語規格打造 15 種實務 AI 代理，建立可持續的 AI 自動化體系。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
@@ -60,6 +182,36 @@
         "Claude Code",
         "AI agent",
         "harness engineering"
+      ],
+      "related": []
+    },
+    {
+      "title": "揮別駭客衝擊，迎向 2026 AI 金融元年",
+      "summary": "2026 年是南韓 ICT 產業 AI 走出實驗室、重塑產業現場與日常的大轉折元年。隨著 AI 半導體、雲端與實體 AI 崛起，金融等各領域皆以 AI 代理與終端 AI 重新設計商業模式。",
+      "url": "https://zdnet.co.kr/view/?no=20261221101825",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T08:58:42+09:00",
+      "keywords": [
+        "AI 金融",
+        "AI 代理",
+        "ICT"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 侵蝕軟體市場傳言不攻自破，全球軟體產業成長速度反而加快",
+      "summary": "報告指出，儘管外界擔憂 AI 代理會侵蝕軟體市場，但北美主要軟體企業的營收成長率反而加快。AI 的普及雖然對部分軟體產品需求構成威脅，但也帶來了新服務與創造營收的機會，促使產業整體的成長結構發生變化。",
+      "url": "https://zdnet.co.kr/view/?no=20261224173233",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-25T08:53:09+09:00",
+      "keywords": [
+        "AI 代理",
+        "軟體產業",
+        "SPRi"
       ],
       "related": []
     },
@@ -11861,145 +12013,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "Meta發表「Muse Network」，個人AI代理可互聯代辦行程與協作",
-      "summary": "Meta發表了全新功能「Muse Network」，能將親友或同事的AI代理「Muse」互相連結，代為處理日程安排與共同協作。此功能支援包含日本在內的所有提供地區，使用者可與臉書好友或Instagram互粉對象連結，並針對不同對象設定細緻的共享規則。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/22/2000004273/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-22T10:31:26+09:00",
-      "keywords": [
-        "Meta",
-        "Muse Network",
-        "AI 에이전트"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 需求旺盛，台灣主要 IT 廠營收暴增 5 成並創歷史次高",
-      "summary": "受惠於持續強勁的 AI 市場需求，台灣主要 IT 廠商的營收在 2026 年 11 月暴增五成，締造連續 33 個月增長的佳績。這顯示出硬體製造端依然受惠於全球 AI 浪潮。",
-      "url": "https://finance.technews.tw/2026/12/22/ai-boom-taiwan-it-manufacturers-revenue-surge-record-high/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T01:30:31+00:00",
-      "keywords": [
-        "台灣 IT",
-        "營收",
-        "AI 需求"
-      ],
-      "related": []
-    },
-    {
-      "title": "Scott Galloway 2027年展望：AI購物助理被高估，已建好的資料中心最珍貴",
-      "summary": "Scott Galloway指出2027年技術界最值錢的資產是已啟用的資料中心，因其供應增加但空置率仍極低。同時，AI購物助理將率先在價格比較重要的領域普及，但不會立即改變整體消費習慣。",
-      "url": "https://news.hada.io/topic?id=39470&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T10:30:02+09:00",
-      "keywords": [
-        "資料中心",
-        "AI agent",
-        "Scott Galloway"
-      ],
-      "related": []
-    },
-    {
-      "title": "KT與Pickle攜手合作，標示AI代撥電話身份以利識別",
-      "summary": "南韓電信商KT與個人AI新創Pickle簽署AI轉型合作備忘錄，將推動建立AI代理發起通話的認證與顯示機制。這能讓收話者在AI代理代表用戶打電話時，清楚確認其為AI發送的通話。",
-      "url": "https://zdnet.co.kr/view/?no=20261222101905",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T10:30:01+09:00",
-      "keywords": [
-        "KT",
-        "Pickle",
-        "AI 에이전트",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "在 Claude 5.5 之後的模型中，結構化輸出可能永遠無法完全符合 schema",
-      "summary": "有討論指出，隨著 Claude 後續版本的發展，模型產生的結構化輸出在嚴格符合 Schema 上可能會遇到限制與挑戰。這對需要精確資料格式的開發者來說是一個值得關注的現象。",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/structured-outputs/output-that-never-matches",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-22T01:24:01+00:00",
-      "keywords": [
-        "Claude",
-        "structured outputs",
-        "schema"
-      ],
-      "related": []
-    },
-    {
-      "title": "消失的即時熱搜回歸：能奪回被AI搶走的「點擊」嗎？",
-      "summary": "南韓多個入口網站與金融平台近期相繼重啟「即時熱門搜尋關鍵字」服務。這篇報導深入探討了在AI時代下，這些平台重新推出熱搜榜背後的產業動機與現象。",
-      "url": "https://zdnet.co.kr/view/?no=20261222093534",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T10:18:11+09:00",
-      "keywords": [
-        "即時熱搜",
-        "AI",
-        "入口網站",
-        "平台"
-      ],
-      "related": []
-    },
-    {
-      "title": "Siri 共同創辦人推 AI 購物代理協定，讓消費者擺脫廣告與詐騙",
-      "summary": "Siri 共同創辦人格魯伯與夥伴成立非營利組織，推出全新的 AI 購物代理協定。此舉旨在保護消費者免受網路廣告與詐騙的干擾，透過代理人機制改善購物體驗。",
-      "url": "https://infosecu.technews.tw/2026/12/22/siri-co-founder-is-developing-rules-for-ai-agent-shopping/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T01:15:29+00:00",
-      "keywords": [
-        "Siri",
-        "AI agent",
-        "購物協定"
-      ],
-      "related": []
-    },
-    {
-      "title": "NetApp首登南韓外型儲存市場冠軍，市佔率達31.7%",
-      "summary": "NetApp憑藉AI所需的資料管理與保護技術，在南韓外型儲存市場首次奪下銷售額第一名，市佔率達31.7%。其第三季外型儲存銷售額較去年同期大幅增長419%。",
-      "url": "https://zdnet.co.kr/view/?no=20261222100940",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T10:10:39+09:00",
-      "keywords": [
-        "NetApp",
-        "儲存市場",
-        "AI",
-        "IDC"
-      ],
-      "related": []
-    },
-    {
-      "title": "Innogrid擴展量子雲端業務，跨越CPU與GPU邁向QPU",
-      "summary": "Innogrid正利用其雲端平台技術加速進軍量子運算市場。公司策略性地開發能在單一雲端環境中整合運營QPU、CPU及GPU等多種運算資源的技術，並擴大服務供應基礎。",
-      "url": "https://zdnet.co.kr/view/?no=20261222100332",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-22T10:03:48+09:00",
-      "keywords": [
-        "Innogrid",
-        "QPU",
-        "量子雲端",
-        "GPU"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -12040,7 +12053,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 19,
+      "count": 18,
       "error": null
     },
     "hn": {
@@ -12092,7 +12105,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
