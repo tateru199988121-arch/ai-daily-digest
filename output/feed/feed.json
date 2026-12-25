@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T01:01:26.870688+08:00",
-  "attempted_at": "2026-12-26T01:01:26.870688+08:00",
+  "updated_at": "2026-12-26T01:31:04.849396+08:00",
+  "attempted_at": "2026-12-26T01:31:04.849396+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -15,6 +15,21 @@
         "Claude",
         "3D",
         "Animation"
+      ],
+      "related": []
+    },
+    {
+      "title": "Inference Cooperative：由使用者掌控的 AI",
+      "summary": "Inference Cooperative 旨在建立一個將 AI 推理控制權交回使用者手中的架構。這項計畫強調去中心化與隱私，讓使用者能自主管理 AI 模型的使用方式。對於關注 AI 資料隱私與主權的社群而言是一項重要進展。",
+      "url": "https://docs.inference.coop/",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-25T15:49:54+00:00",
+      "keywords": [
+        "Inference Cooperative",
+        "AI",
+        "Privacy"
       ],
       "related": []
     },
@@ -46,6 +61,21 @@
         "Claude",
         "RL",
         "Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "Grug 大腦 AI 開發者：LLM 附錄（2025）",
+      "summary": "本文探討在 2025 年使用大型語言模型（LLM）進行軟體開發的實用見解與心態。它以幽默的 Grug 風格分析開發者如何有效與 AI 協作並避免常見陷阱。這對於希望提升 AI 輔助編程效率的開發者來說具有高度參考價值。",
+      "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+      "category": "應用",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-25T14:59:14+00:00",
+      "keywords": [
+        "AI-Developer",
+        "LLM",
+        "Grug Brained"
       ],
       "related": []
     },
@@ -10804,36 +10834,6 @@
         "Open Source"
       ],
       "related": []
-    },
-    {
-      "title": "Claude Opus 5.6 預設要求資料保留",
-      "summary": "根據最新報導，Claude Opus 5.6 在預設情況下會要求保留使用者資料。這項設定對於重視隱私與資料安全的企業和個人使用者而言至關重要，可能會影響其採用意願。",
-      "url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-22T17:21:32+00:00",
-      "keywords": [
-        "Claude Opus",
-        "data retention",
-        "AI 隱私"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國國會讓川普更難維持與中國的貿易休戰",
-      "summary": "美國國會通過了被稱為史上最強力的出口管制法案，而中國則稱此舉為「脅迫」。這項政治動態對美中貿易關係帶來了新的變數。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-22T17:20:26+00:00",
-      "keywords": [
-        "Congress",
-        "China",
-        "export controls"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10878,7 +10878,7 @@
       "error": null
     },
     "hn": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
