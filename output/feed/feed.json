@@ -1,8 +1,69 @@
 {
-  "updated_at": "2026-12-25T17:01:23.597868+08:00",
-  "attempted_at": "2026-12-25T17:01:23.597868+08:00",
+  "updated_at": "2026-12-25T17:31:24.065262+08:00",
+  "attempted_at": "2026-12-25T17:31:24.065262+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "推估一年內有超過 12 萬 8 千件 AI 捏造的參考文獻流入學術論文",
+      "summary": "隨著研究人員廣泛使用 AI 撰寫論文與收集文獻，美國科內爾大學等研究團隊推估，僅 2025 年一年內主要學術資料庫中就出現了超過 12.8 萬件由 AI 虛構的參考文獻。這凸顯了學術界使用 AI 工具時面臨的真實性與品質控管危機。",
+      "url": "https://gigazine.net/news/20261225-ai-credit-citations/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T18:30:00+09:00",
+      "keywords": [
+        "Academic Research",
+        "AI Citations",
+        "Hallucination"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 更新綜合能力指標 ECI 並納入 7 個未公開的內部模型，顯示能力評分年度飆升 22 分",
+      "summary": "OpenAI 更新了衡量 AI 模型性能的綜合指標 ECI，納入了 7 個先前未公開的內部模型。數據顯示，其模型能力評分的年度上升幅度從 2025 年的約 9 分大幅躍升至 2026 年的 22 分。",
+      "url": "https://gigazine.net/news/20261225-openai-eci/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T18:25:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "ECI",
+        "AI Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國 AI 模型「Hy4.1-flash」免費開源，同步推出 GGUF 版本支援本地執行",
+      "summary": "騰訊於 2026 年 12 月 24 日發布了全新的中國 AI 模型「Hy4.1-flash」。該模型同時釋出了 GGUF 版本，讓使用者能夠直接在本地端執行。",
+      "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-25T18:10:00+09:00",
+      "keywords": [
+        "Tencent",
+        "Hy4.1-flash",
+        "GGUF",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 準備首款 AI 裝置線下銷售，並在韓國等地招募人才",
+      "summary": "OpenAI 預計明年推出首款 AI 硬體設備，正積極籌備線下銷售並於首爾和東京招募硬體行銷人才。此舉顯示其正從軟體服務逐步擴展至硬體市場及企業 AI 導入支援。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218871",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-25T18:01:36+09:00",
+      "keywords": [
+        "OpenAI",
+        "AI Device",
+        "Hiring"
+      ],
+      "related": []
+    },
     {
       "title": "研究顯示與 AI 對話 5 分鐘就能讓約 3 成參與者捨棄錯誤迷思，偽裝成人類專家效果更好",
       "summary": "根據 PNAS Nexus 科學誌刊登的研究，讓對政治有錯誤迷思的人與 AI 聊天機器人對話 5 分鐘，約有 3 成參與者改變了想法。研究同時發現，若讓參與者誤以為是在和人類專家對話，其說服效果會更加顯著。這項發現對未來 AI 在輿論引導與資訊傳播上的應用有重大影響。",
@@ -16,6 +77,20 @@
         "PNAS Nexus",
         "觀點改變",
         "人機互動"
+      ],
+      "related": []
+    },
+    {
+      "title": "前學生為了在紐約時報寫 AI 文章而欺騙我，但他錯失了核心",
+      "summary": "學生 Riley Walz 利用線上大學靠 AI 完成作業與考試取得學位，並將過程發表於紐約時報。文章指出，雖然 AI 可以代替取得學位，但無法取代與同儕交流獲得的真實學習。",
+      "url": "https://news.hada.io/topic?id=39672&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T17:38:44+09:00",
+      "keywords": [
+        "AI Education",
+        "New York Times"
       ],
       "related": []
     },
@@ -1377,6 +1452,36 @@
       "related": []
     },
     {
+      "title": "是什麼驅動了在線自我蒸餾？從特權資訊到認識對比",
+      "summary": "本研究探討了在線自我蒸餾（OPSD）如何透過利用參考解答或環境回饋等特權上下文來提升 LLM 的推理能力。然而，研究表明此類上下文並非總是可靠地發揮作用。",
+      "url": "https://huggingface.co/papers/2612.40749",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Self-Distillation",
+        "LLM",
+        "Reasoning"
+      ],
+      "related": []
+    },
+    {
+      "title": "超越單一代理：針對多代理 LLM 系統中提示詞感染的資訊流控制",
+      "summary": "在基於 LLM 的多代理系統中，提示詞感染問題會隨著代理間的日常訊息傳遞而擴大。透過利用代理間的信任，提示詞感染可能導致安全風險。",
+      "url": "https://huggingface.co/papers/2612.37946",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Multi-Agent",
+        "LLM",
+        "Prompt Infection"
+      ],
+      "related": []
+    },
+    {
       "title": "新書推薦：運用 harness engineering 與 Claude Code 打造能代替自己工作的 AI 代理",
       "summary": "作者介紹了一本指導讀者如何利用 harness engineering（harness engineering）與 Claude Code 建立穩定運行 AI 環境的新書。讀者無需編程，即可透過韓語規格打造 15 種實務 AI 代理，建立可持續的 AI 自動化體系。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218565",
@@ -1418,6 +1523,21 @@
         "Video Models",
         "Camera Redirection",
         "Evaluation"
+      ],
+      "related": []
+    },
+    {
+      "title": "大代理正在看著你：一項關於不應該起作用的事物的實證研究",
+      "summary": "本文探討了從電表、零食袋到 AI 回覆節奏中提取資訊的側信道攻擊。這些研究顯示，日常物品或數據的細微特徵可能洩露敏感資訊。",
+      "url": "https://huggingface.co/papers/2612.39025",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-25T00:00:00+00:00",
+      "keywords": [
+        "Side-Channel",
+        "Empirical Study",
+        "AI"
       ],
       "related": []
     },
@@ -1856,6 +1976,20 @@
         "M5 Ultra",
         "RAM",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "我是 AI 研究員，我曾經歷過 AI 精神病",
+      "summary": "本文探討了一名 AI 研究員自身經歷的 AI 精神病現象。這反映出長期與人工智慧互動可能對研究人員的心智健康帶來的潛在影響。",
+      "url": "https://thewalrus.ca/ai-psychosis/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-24T15:18:54+00:00",
+      "keywords": [
+        "AI Researcher",
+        "AI Psychosis"
       ],
       "related": []
     },
@@ -10917,99 +11051,6 @@
         "安全審計"
       ],
       "related": []
-    },
-    {
-      "title": "三星 2027 年全面導入代理式 AI，串聯 4.8 億 SmartThings 用戶橫跨電視、家電與手機",
-      "summary": "三星電子宣布將自 2027 年起全面導入代理式 AI，將旗下高達 4.8 億的 SmartThings 用戶生態系串聯起來。此舉讓 AI 服務得以無縫橫跨電視、智慧家電與手機等多元裝置。",
-      "url": "https://infosecu.technews.tw/2026/12/22/samsung-agentic-ai-2027-smartthings/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T09:30:00+00:00",
-      "keywords": [
-        "三星",
-        "SmartThings",
-        "代理式 AI",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "具中國背景的 ARTEX 攻擊行動鎖定美國半導體與媒體機構，濫用高權限帳密滲透企業",
-      "summary": "駭客組織利用 ARTEX 等 AI 自主攻擊框架（AOF），鎖定美國半導體與供應鏈機構進行滲透。攻擊主要透過濫用遭竊的高權限憑證與 API 權杖，顯示出新型態自動化攻擊的威脅升級。",
-      "url": "https://www.ithome.com.tw/news/181575",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-22T17:25:00+08:00",
-      "keywords": [
-        "ARTEX",
-        "AOF",
-        "Okta"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國會通過晶片管制法案，中：若一意孤行必反制",
-      "summary": "美國國會正式審議通過《2026 年出口管制現代化法案》，強化對先進硬體與晶片的限制。中國官方對此表達強烈不滿，並警告若美方一意孤行必將採取反制措施。",
-      "url": "https://technews.tw/2026/12/22/us-congress-chip-control-bill-china-countermeasures/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T09:15:51+00:00",
-      "keywords": [
-        "晶片管制",
-        "出口管制",
-        "美國國會",
-        "中國反制"
-      ],
-      "related": []
-    },
-    {
-      "title": "Lightmatter 揭 2027 三大趨勢預測！雷射、光纖成供應新瓶頸",
-      "summary": "隨著生成式 AI 轉向代理型 AI，資料中心效能將高度仰賴加速器之間的互連效率。Lightmatter 預測雷射與光纖將成為 2027 年供應鏈的重要瓶頸。",
-      "url": "https://technews.tw/2026/12/22/lightmatter-2027-ai-trend/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T09:14:15+00:00",
-      "keywords": [
-        "Lightmatter",
-        "資料中心",
-        "光纖",
-        "AI 趨勢"
-      ],
-      "related": []
-    },
-    {
-      "title": "金融時報：Anthropic 內部預估，能自我改進的 AI 最快明年夏天出現",
-      "summary": "外媒引述知情人士報導指出，AI 新創 Anthropic 內部評估認為，具備無人介入、能大幅自我改進能力的 AI 系統最快將於明年夏天問世。這顯示 AI 自主迭代的速度正超乎預期。",
-      "url": "https://infosecu.technews.tw/2026/12/22/anthropic-expects-self-improving-ai-to-arrive-by-next-summer/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-22T09:10:47+00:00",
-      "keywords": [
-        "Anthropic",
-        "自我改進",
-        "AI 發展"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 遭遇開發人員反彈：刪除程式碼提案獲史上最多迴響",
-      "summary": "Anthropic 日前公開新程式語言 Rattle 後，其 GitHub 儲存庫出現了要求刪除全部 1327 萬行程式碼的提案並創下歷史最多回應紀錄。這反映出開發者對於 AI 相關研究限制政策與軟體使用權限的不滿與爭議。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218746",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-22T18:08:06+09:00",
-      "keywords": [
-        "Anthropic",
-        "Rattle",
-        "GitHub"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -11050,15 +11091,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
-      "count": 28,
+      "count": 31,
       "error": null
     },
     "nvidia_dev": {
@@ -11102,7 +11143,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
