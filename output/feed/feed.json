@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T18:30:54.532412+08:00",
-  "attempted_at": "2026-12-25T18:30:54.532412+08:00",
+  "updated_at": "2026-12-25T19:01:42.677459+08:00",
+  "attempted_at": "2026-12-25T19:01:42.677459+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -15,6 +15,21 @@
         "Amazon",
         "Sam Altman",
         "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: Desk Knob - 旋轉旋鈕選擇的應用程式專屬圓形快捷選單",
+      "summary": "Show GN: Desk Knob - 다이얼을 돌려 고르는 앱별 원형 단축키 메뉴 (ESP32-S3 펌웨어 + Windows)",
+      "url": "https://news.hada.io/topic?id=39674&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-25T19:01:15+09:00",
+      "keywords": [
+        "ESP32-S3",
+        "Windows",
+        "韌體"
       ],
       "related": []
     },
@@ -110,6 +125,21 @@
       "related": []
     },
     {
+      "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
+      "summary": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
+      "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T09:00:20+00:00",
+      "keywords": [
+        "AI",
+        "PNAS Nexus",
+        "聊天機器人"
+      ],
+      "related": []
+    },
+    {
       "title": "研究顯示與 AI 對話 5 分鐘就能讓約 3 成參與者捨棄錯誤迷思，偽裝成人類專家效果更好",
       "summary": "根據 PNAS Nexus 科學誌刊登的研究，讓對政治有錯誤迷思的人與 AI 聊天機器人對話 5 分鐘，約有 3 成參與者改變了想法。研究同時發現，若讓參與者誤以為是在和人類專家對話，其說服效果會更加顯著。這項發現對未來 AI 在輿論引導與資訊傳播上的應用有重大影響。",
       "url": "https://gigazine.net/news/20261225-artificial-influence/",
@@ -181,6 +211,21 @@
         "AI agent",
         "Microsoft",
         "Cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "彭博：軟銀子公司暫緩上市，美 5,000 億美元資料中心遇考驗",
+      "summary": "知情人士透露，軟銀集團正暫緩旗下主導美國俄亥俄州大型資料中心專案的 SB Energy Inc. 上市計畫。這反映出美國龐大資料中心與相關基建投資正面臨市場考驗。",
+      "url": "https://finance.technews.tw/2026/12/25/masayoshi-sons-500-billion-data-center-bet-tested-by-unit-ipo-pause/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-25T07:45:04+00:00",
+      "keywords": [
+        "軟銀",
+        "SB Energy",
+        "資料中心"
       ],
       "related": []
     },
@@ -10877,83 +10922,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "AI 自動銷售機經營基準測試「Vending-Bench 3」：GPT-6.3 Astra 壓倒性勝出",
-      "summary": "Andon Labs 推出的「Vending-Bench 3」讓 19 種 AI 代理在虛擬空間中經營自動銷售機一年以評估經營能力。測試結果顯示，OpenAI 的 GPT-6.3 Astra 取得巨大優勢，營利達到第二名 Claude Fable 5.2 的 5 倍以上。",
-      "url": "https://gigazine.net/news/20261222-vending-bench-3/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-22T20:00:00+09:00",
-      "keywords": [
-        "Vending-Bench 3",
-        "GPT-6.3 Astra",
-        "Claude Fable 5.2",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "觀眾不想要 AI，好萊塢應該傾聽他們的聲音",
-      "summary": "2026 年票房最好的幾部電影證明了觀眾並不想看充滿社交媒體上的 AI 生成內容。電影製片人應該注意到這個現象，重視原創與真人創作的價值。這反映了當前大眾對影視產業中濫用 AI 的抵觸情緒。",
-      "url": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-22T11:00:00+00:00",
-      "keywords": [
-        "Hollywood",
-        "AI",
-        "Box Office"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN: MUMU – 讓 coding agent 透過 MCP 繪圖、人類在畫面修改的工作流程圖",
-      "summary": "這是一個結合 WebAssembly 與 Rust 的開源編輯器，支援編寫流程圖並能雙向同步修改。它內建 MCP 服務器，可讓 Claude Code 或 Codex 等 coding agent 在修改程式碼的同時更新工作資料夾的圖表。",
-      "url": "https://news.hada.io/topic?id=39503&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T19:55:35+09:00",
-      "keywords": [
-        "MUMU",
-        "MCP",
-        "coding agent",
-        "Rust"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta Muses AI 代理現在可以互相對話",
-      "summary": "Meta 讓 Muse 代理具備了在共同目標上互相溝通與協作的能力。新推出的 Muse Network 允許個人 Muse 與親友及同事的 Muse 連線，在背景協調並完成任務。這項功能推進了多代理人協同工作的應用場景。",
-      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-22T05:41:22-05:00",
-      "keywords": [
-        "Meta",
-        "Muse Network",
-        "AI agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "我取消訂閱了 Anthropic Max",
-      "summary": "有開發者因 Anthropic 最近在數學、研究、生物學和安全領域引入了更多限制，決定取消 Anthropic Max 訂閱。這反映出部分用戶對模型功能限制增加的不滿，進而影響訂閱意願。",
-      "url": "https://news.hada.io/topic?id=39501&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-22T19:30:58+09:00",
-      "keywords": [
-        "Anthropic",
-        "Max",
-        "subscription"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10990,11 +10958,11 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "hn": {
@@ -11038,7 +11006,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "arstechnica_ai": {
@@ -11046,7 +11014,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
