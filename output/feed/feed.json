@@ -1,8 +1,54 @@
 {
-  "updated_at": "2026-12-26T19:31:01.316694+08:00",
-  "attempted_at": "2026-12-26T19:31:01.316694+08:00",
+  "updated_at": "2026-12-26T20:01:14.047996+08:00",
+  "attempted_at": "2026-12-26T20:01:14.047996+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "德州推動禁止 AI 結婚與擁有財產，定調其為「產品而非人類」",
+      "summary": "美國德州議員提出「AI 責任法」，旨在禁止 AI 結婚、擁有財產及獨立簽署合約。這項法案確立 AI 不具備法規上的法律人格，並明確規定若造成損害將追究個人與企業責任。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T20:52:36+09:00",
+      "keywords": [
+        "AI 責任法",
+        "德州",
+        "法律規範"
+      ],
+      "related": []
+    },
+    {
+      "title": "黃仁勳：以 Nemotron 攻克特化 AI，與通用模型區隔",
+      "summary": "NVIDIA 執行長黃仁勳表示，將把自有語言模型 Nemotron 的效能提升至世界頂尖水準。NVIDIA 不與 OpenAI 或 Anthropic 在通用 AI 正面競爭，而是支援合作夥伴開發出在特定領域超越通用模型的 AI。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T20:33:58+09:00",
+      "keywords": [
+        "Nemotron",
+        "NVIDIA",
+        "黃仁勳",
+        "開源模型"
+      ],
+      "related": []
+    },
+    {
+      "title": "北韓駭客利用美國產 AI 進行 4 億美元竊盜案",
+      "summary": "調查顯示，北韓駭客在誘騙被害人、製作惡意軟體及分析竊取資料等犯罪過程中，全面使用了美國產 AI。WSJ 透過分析外洩伺服器資料，揭露了駭客組織利用 AI 進行系統性網路犯罪的實態。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218889",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T20:12:05+09:00",
+      "keywords": [
+        "AI",
+        "資安",
+        "北韓駭客"
+      ],
+      "related": []
+    },
     {
       "title": "調整AI防堵策略，傳亞馬遜正與OpenAI、Meta洽談購物服務合作",
       "summary": "亞馬遜一改過去封鎖外部AI代理的策略，繼與新創達成合作後，傳出正與OpenAI及Meta洽談將AI代理整合至購物平台。此舉顯示亞馬遜為了抓住透過AI搜尋與購物的消費者，正在調整其商業與數據控制策略。",
@@ -7478,52 +7524,6 @@
         "privacy"
       ],
       "related": []
-    },
-    {
-      "title": "200個AI代理直接「填寫」1億參數，在無需訓練下成功構建語言模型，僅花費73小時",
-      "summary": "Vals AI 運用 200 個在 OpenAI「GPT-Ada」上運作的 Codex 代理，在完全不經訓練的情況下成功構建出 1 億參數規模的語言模型「Loch Ericht」。此過程僅耗時 73 小時，且該模型已能處理 120 位數加法與數學應用題。",
-      "url": "https://gigazine.net/news/20261223-vals-ai-loch-ericht/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T21:00:00+09:00",
-      "keywords": [
-        "AI agents",
-        "Loch Ericht",
-        "Codex",
-        "Vals AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "無人在迴圈中",
-      "summary": "報導介紹了一款被創辦人譽為四十年來最佳產品的 Timeback，以及聲稱極度先進的 Alpha School 教育模式。這些案例探討了高度自動化與無人工介入在產品或教育場景中的應用與影響。",
-      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-23T07:00:00-05:00",
-      "keywords": [
-        "Timeback",
-        "Alpha School",
-        "automation"
-      ],
-      "related": []
-    },
-    {
-      "title": "告訴 HN：Claude 阻礙了我所做的一切",
-      "summary": "一名開發者抱怨在嘗試對自製協議與電路板進行模糊測試時，Claude 的所有模型都拒絕請求。這讓他感到憤怒並決定放棄使用 Claude，轉而尋找開源或加權公開的模型來進行基本工作。",
-      "url": "https://news.hada.io/topic?id=39559&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T20:34:49+09:00",
-      "keywords": [
-        "Claude",
-        "fuzzing",
-        "AI safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7560,7 +7560,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "ithome_ai": {
@@ -7616,7 +7616,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
