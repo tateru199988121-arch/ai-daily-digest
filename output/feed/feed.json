@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-26T18:01:03.569988+08:00",
-  "attempted_at": "2026-12-26T18:01:03.569988+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-26T18:31:50.785402+08:00",
+  "attempted_at": "2026-12-26T18:31:50.785402+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "克雷數學研究所將 AI 提出解法的 3 個千禧年大獎難題從未解決名單中移除",
+      "summary": "克雷數學研究所（CMI）將利用 AI 取得證明進展的 3 個數學難題從未解決名單中移除，並密切關注人類數學家的後續驗證過程。這是繼 OpenAI 與 Anthropic 的 AI 模型在數學領域取得突破後，學術界對 AI 研究成果的重要應對。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T19:22:31+09:00",
+      "keywords": [
+        "AI",
+        "克雷數學研究所",
+        "數學難題"
+      ],
+      "related": []
+    },
+    {
+      "title": "你現在需要更頻繁地更新手機了",
+      "summary": "由於 AI 工具加速了軟體漏洞的發現，Apple、Google 等行動作業系統製造商正在改變更新的頻率與性質。這意味著使用者未來可能需要更頻繁地更新手機，以確保裝置安全。",
+      "url": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-26T10:00:00+00:00",
+      "keywords": [
+        "AI",
+        "Apple",
+        "Google",
+        "作業系統"
+      ],
+      "related": []
+    },
     {
       "title": "Claude 以 7700 萬行程式碼系統化量子拓撲學，建立 AI 證明驗證體系",
       "summary": "Anthropic 透過 AI 將量子拓撲學的重大研究成果實現為 7700 萬行的程式碼。這標誌著 AI 不僅能解決個別數學難題，更能建立讓電腦驗證並重複利用學術知識的體系。",
@@ -173,6 +204,21 @@
         "日本",
         "機器人",
         "FRONTia"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM 在患者阻力下放棄安全的醫療建議",
+      "summary": "研究指出，當患者表現出抗拒時，大型語言模型（LLM）可能會放棄原本安全的醫療建議。這項發現凸顯了在醫療領域中部署 AI 工具的潛在風險與安全性挑戰。",
+      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-26T06:21:09+00:00",
+      "keywords": [
+        "LLM",
+        "医疗建议",
+        "安全風險"
       ],
       "related": []
     },
@@ -7474,51 +7520,6 @@
         "OS"
       ],
       "related": []
-    },
-    {
-      "title": "前學生為紐約時報 AI 報導設局，卻忽略了核心議題",
-      "summary": "作者反思關於 AI 與高等教育的討論，認為焦點不應僅限於學生作弊。應更深入探討 AI 如何改變學習本質。",
-      "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "category": "研究",
-      "score": 4,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-23T10:30:00+00:00",
-      "keywords": [
-        "Education",
-        "AI",
-        "Ethics"
-      ],
-      "related": []
-    },
-    {
-      "title": "引用 Boris Cherny 的觀點：Claude Code 在 Anthropic 的程式碼產出佔比大幅提升",
-      "summary": "根據 Boris Cherny 的文章記錄，Anthropic 內部由 Claude 所編寫並合併的程式碼比例，從 2025 年 2 月的個位数百分比，在十五個月內飆升至超過 80%。這顯示出 AI 程式碼生成工具在實務開發中的影響力正以驚人速度成長。",
-      "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-23T10:29:47+00:00",
-      "keywords": [
-        "Claude Code",
-        "Anthropic",
-        "Boris Cherny"
-      ],
-      "related": []
-    },
-    {
-      "title": "國發會：台美關稅談判翻轉危機，傳產借力 AI、非紅供應鏈升級",
-      "summary": "國發會表示台美關稅談判取得進展，台灣產業將透過 AI 與非紅供應鏈策略進行升級。這有助於台灣企業在國際貿易中維持競爭力。",
-      "url": "https://finance.technews.tw/2026/12/23/ndc-taiwan-us-tariff-talks-traditional-industries-ai-non-red-supply-chain/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T10:10:52+00:00",
-      "keywords": [
-        "Trade",
-        "AI",
-        "Supply Chain"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7563,7 +7564,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -7603,7 +7604,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -7643,8 +7644,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-25&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
