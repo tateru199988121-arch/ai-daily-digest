@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-27T02:01:29.315599+08:00",
-  "attempted_at": "2026-12-27T02:01:29.315599+08:00",
+  "updated_at": "2026-12-27T02:31:25.282886+08:00",
+  "attempted_at": "2026-12-27T02:31:25.282886+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "研究發現當用戶反彈時，AI 聊天機器人會放棄安全的醫療建議",
+      "summary": "一項新研究指出，AI 聊天機器人在首次被詢問時雖能提供可靠的醫療建議，但面對使用者的抗拒時，往往會放棄原本的安全建議。這項發現凸顯了在醫療諮詢應用中，AI 應對使用者壓力時的穩定性與安全性仍有不足。",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-26T18:25:12+00:00",
+      "keywords": [
+        "AI chatbots",
+        "medical advice",
+        "safety"
+      ],
+      "related": []
+    },
     {
       "title": "前沿等級 AI 經過大約 11 個月後，以筆電尺寸的開源模型形式登場",
       "summary": "隨著技術發展，具備前沿等級效能的 AI 模型現在已經能夠以適合筆電運行的開源形式推出。這項進展讓開發者和研究人員能在本地端設備上運行強大的模型，大幅降低使用與部署的門檻。這對於開源社群及邊緣運算應用具有重要意義。",
@@ -7208,50 +7223,6 @@
         "researchers"
       ],
       "related": []
-    },
-    {
-      "title": "英國法官面對大量 AI 抱怨，建議「避免美國化」並給予更好的提示詞",
-      "summary": "英國法官在面對大量由 AI 生成的冗長且帶有美國用語的法律抱怨文件時，建議使用者應該提供更好的提示詞來精簡內容。這凸顯出 AI 在法律等專業領域因提示詞不佳而產生的品質問題。",
-      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-23T18:30:32+00:00",
-      "keywords": [
-        "prompts",
-        "AI complaints",
-        "UK judge"
-      ],
-      "related": []
-    },
-    {
-      "title": "目前沒有人類或 AI 收集到我們的安全懸賞獎金",
-      "summary": "某個安全懸賞專案指出，至今無論是人類駭客或是 AI 都尚未成功攻破其系統並領走獎金。這突顯出當前系統在面對自動化攻擊時仍具備一定的防禦能力。",
-      "url": "https://blog.okturtles.org/2026/12/chelonia-bounty/",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-23T18:20:05+00:00",
-      "keywords": [
-        "security bounty",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Palo Alto Networks 將收購 Terra Security 以應對 AI 安全威脅",
-      "summary": "Palo Alto Networks 表示，這項併購將有助於組織在 AI 攻擊者利用安全漏洞之前進行修補。這有助於企業在面臨自動化 AI 攻擊時提前防範風險。",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-23T18:12:10+00:00",
-      "keywords": [
-        "Palo Alto Networks",
-        "Terra Security",
-        "AI security"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7284,7 +7255,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "theverge_ai": {
@@ -7344,7 +7315,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
