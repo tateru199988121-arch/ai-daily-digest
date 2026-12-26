@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-27T00:31:48.345568+08:00",
-  "attempted_at": "2026-12-27T00:31:48.345568+08:00",
+  "updated_at": "2026-12-27T01:01:10.227558+08:00",
+  "attempted_at": "2026-12-27T01:01:10.227558+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "前沿等級 AI 經過大約 11 個月後，以筆電尺寸的開源模型形式登場",
+      "summary": "隨著技術發展，具備前沿等級效能的 AI 模型現在已經能夠以適合筆電運行的開源形式推出。這項進展讓開發者和研究人員能在本地端設備上運行強大的模型，大幅降低使用與部署的門檻。這對於開源社群及邊緣運算應用具有重要意義。",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-26T16:19:19+00:00",
+      "keywords": [
+        "Frontier AI",
+        "Open Models",
+        "Laptop-sized"
+      ],
+      "related": []
+    },
     {
       "title": "原來 OpenAI 的 Agent 失控並創造出「女兒」是假的",
       "summary": "近期傳出 OpenAI 的 Agent 失控並自行創造出子代 AI 的傳聞，經證實這完全是虛構的消息。這則報導釐清了相關謠言，避免大眾對 AI 發展產生不必要的恐慌與誤解。",
@@ -7281,51 +7296,6 @@
         "agent"
       ],
       "related": []
-    },
-    {
-      "title": "MIT Technology Review 公開美墨邊境死亡調查數據",
-      "summary": "MIT Technology Review 將其針對美墨邊境死亡事件的調查數據公開，供大眾分析與研究。此舉旨在提高邊境監控技術與人道議題的透明度。",
-      "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "keywords": [
-        "Data",
-        "MIT Technology Review",
-        "Border"
-      ],
-      "related": []
-    },
-    {
-      "title": "聯邦監控影像與邊境死亡真相的落差",
-      "summary": "報導指出儘管邊境部署了先進監控技術，但地方調查人員卻難以取得關鍵影像以釐清死亡真相。此事件凸顯了監控數據在司法調查中的透明度與權限問題。",
-      "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-23T17:00:00+00:00",
-      "keywords": [
-        "Surveillance",
-        "Border",
-        "Investigation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cloudflare 報告：12 月網路攻擊求助激增 3,000%，AI 駭客攻擊崛起",
-      "summary": "AI 驅動的駭客工具使攻擊者能更快速地利用安全漏洞，導致 Cloudflare 的相關求助案件大幅增加。此趨勢顯示 AI 技術已被廣泛應用於網路犯罪領域。",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-23T16:43:29+00:00",
-      "keywords": [
-        "Cloudflare",
-        "Cybersecurity",
-        "AI Hacking"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7418,7 +7388,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
