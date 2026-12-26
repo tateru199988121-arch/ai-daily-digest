@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T23:00:52.428213+08:00",
-  "attempted_at": "2026-12-26T23:00:52.428213+08:00",
+  "updated_at": "2026-12-26T23:18:33.199525+08:00",
+  "attempted_at": "2026-12-26T23:18:33.199525+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7433,22 +7433,6 @@
         "エージェント"
       ],
       "related": []
-    },
-    {
-      "title": "Claude 現在開始拒絕處理大量數學問題",
-      "summary": "Anthropic 發布了強大的 Claude Opus 5.6 與 Sonnet 5.6 模型，但公司卻對其進行了節流限制，甚至封鎖 Claude 協助預訓練的相關任務。這顯示出高智能模型在實際應用與能力控管上面臨新的調整。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-23T10:13:22-05:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Opus",
-        "Sonnet"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7541,7 +7525,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
