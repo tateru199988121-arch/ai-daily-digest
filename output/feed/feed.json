@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-26T09:31:47.009393+08:00",
-  "attempted_at": "2026-12-26T09:31:47.009393+08:00",
+  "updated_at": "2026-12-26T09:48:03.480048+08:00",
+  "attempted_at": "2026-12-26T09:48:03.480048+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "研究指出教育用 AI 챗봇 反而妨礙學習，降低青少年認知能力",
+      "summary": "根據《BMC Medicine》刊登的研究顯示，使用教育用 AI 챗봇的 10 青少年在認知能力檢測中得分顯著較低。這表明過度依賴 AI 學習工具可能會對學生的認知發展帶來負面影響。",
+      "url": "https://zdnet.co.kr/view/?no=20261225163819",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-26T10:16:34+09:00",
+      "keywords": [
+        "AI 챗봇",
+        "教育",
+        "認知能力"
+      ],
+      "related": []
+    },
     {
       "title": "像葛綠奇一樣思考的 AI 開發者：非官方 LLM 附錄",
       "summary": "文章建議在使用 LLM 進行coding時，應優先處理「知道答案但需要大量勞力」的工作而非被卡住的問題。雖然 LLM 能快速完成 70% 的進度，但盲目處理看似合理卻錯誤的程式碼與衍生出的複雜性，反而會花費更多時間。",
@@ -79,6 +94,21 @@
         "Claude Code",
         "Codex",
         "開源"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國海運協會會長：透過 AI 與環保轉型強化海運產業競爭力",
+      "summary": "韓國海運協會會長朴正석在新年致辭中指出，面對大型船舶供應增加與保護主義擴散，海運業經營環境將更加嚴峻。他強調需透過 AI 與環保轉型來因應運費下壓與市場變數。",
+      "url": "https://zdnet.co.kr/view/?no=20261226004358",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-26T09:00:02+09:00",
+      "keywords": [
+        "AI",
+        "海運產業",
+        "環保轉型"
       ],
       "related": []
     },
@@ -9147,51 +9177,6 @@
         "NPU"
       ],
       "related": []
-    },
-    {
-      "title": "AI 助理 App 週用戶排行：Pickle 達 268 萬、Meta Muse 141 萬",
-      "summary": "根據韓國行動數據調查，AI Agent App「Pickle」的一週活躍用戶超過 268 萬名居冠。同期間 Meta 的「Muse」與其他多款 AI 助理 App 也獲得顯著的用戶數統計。",
-      "url": "https://zdnet.co.kr/view/?no=20261223104426",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:44:26+09:00",
-      "keywords": [
-        "Pickle",
-        "Meta Muse",
-        "AI 에이전트"
-      ],
-      "related": []
-    },
-    {
-      "title": "抽樣鑑定卻全數剔除！力晶小股東集結提告「撤銷改選」討公道",
-      "summary": "力晶創新投控日前完成經營權改選，由公司派大獲全勝拿下多席董事與監察人。面對抽樣鑑定遭全數剔除，小股東不滿並集結提告要求撤銷改選。",
-      "url": "https://finance.technews.tw/2026/12/23/extraordinary-general-meeting-of-shareholders/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T01:42:01+00:00",
-      "keywords": [
-        "力晶",
-        "經營權",
-        "小股東提告"
-      ],
-      "related": []
-    },
-    {
-      "title": "彭博：墨西哥擬調整台灣晶片貨值申報方式，縮減對美貿易順差",
-      "summary": "據彭博報導，墨西哥已與台灣官員及製造商接洽，提議調整 AI 晶片及伺服器零組件的貨值申報方式。此舉旨在縮減墨西哥對美國的貿易順差。",
-      "url": "https://technews.tw/2026/12/23/mexico-aims-to-keep-taiwan-servers-from-inflating-its-us-trade-surplus/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T01:40:11+00:00",
-      "keywords": [
-        "墨西哥",
-        "晶片貨值",
-        "供應鏈"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9284,15 +9269,15 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
