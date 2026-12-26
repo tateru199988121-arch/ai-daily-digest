@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26T12:31:38.551084+08:00",
-  "attempted_at": "2026-12-26T12:31:38.551084+08:00",
+  "updated_at": "2026-12-26T13:01:40.929012+08:00",
+  "attempted_at": "2026-12-26T13:01:40.929012+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "日本政府創設駭客應對白帽駭客集團 WISH",
+      "summary": "日本政府經濟產業省轄下機構成立了規模約 140 人的白帽駭客組織 WISH，旨在利用人工智慧進行實戰般的系統滲透測試，在攻擊者之前發現並修復安全弱點。此舉是為了強化國家的網路安全防禦能力與人才培育。",
+      "url": "https://zdnet.co.kr/view/?no=20261226111754",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-26T11:55:03+09:00",
+      "keywords": [
+        "WISH",
+        "IPA",
+        "資安",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "Claude 網頁造訪量暴增 508%，急起直追 Gemini",
       "summary": "根據報告指出，Anthropic 的 Claude 在過去一年中網頁造訪量成長了 6 倍，逼近 Google 的 Gemini。整體 AI 服務的網頁流量成長有 86% 集中在 ChatGPT、Gemini 與 Claude 三大聊天機器人上，顯示使用者高度集中化。",
@@ -8434,98 +8450,6 @@
         "AI Factory Hub"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic更新用以證明特定AI模型輸出的「FlashProve」，提升架構隱蔽性與效率",
-      "summary": "開發Claude的Anthropic更新了能證明輸出由特定AI模型產生的「FlashProve」機制。此次更新提升了該安全機制的效率與架構隱蔽性。",
-      "url": "https://gigazine.net/news/20261223-anthropic-flashprove-update/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T14:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "FlashProve",
-        "Claude"
-      ],
-      "related": []
-    },
-    {
-      "title": "「我今天有點憂鬱」...向電視傾訴心聲的人們",
-      "summary": "IPTV用戶開始將客廳的電視當成傾訴煩惱和開玩笑的聊天夥伴，而不只是用來轉台和找尋影音內容。分析顯示，在Btv 에이닷收集的對話樣本中，與AI進行日常對話的比例達到6.7%。",
-      "url": "https://zdnet.co.kr/view/?no=20261223131647",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T13:57:37+09:00",
-      "keywords": [
-        "Btv 에이닷",
-        "IPTV",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "200個「GPT-Ada」代理在不經學習的情況下，於73小時內製作出語言模型",
-      "summary": "搭載OpenAI最新「GPT-Ada」模型的200個AI代理，在無額外學習過程下於73小時內自主設計並製作出1億參數規模的語言模型。這展示了GPT-Ada超越修改權重、直接設計語言模型的高階AI研究能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218797",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T13:56:02+09:00",
-      "keywords": [
-        "GPT-Ada",
-        "OpenAI",
-        "AI Agent",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "JetBrains 宣佈傳統 IDE 正在消失，發表次世代整合開發環境 Focus 與 IDE CLI",
-      "summary": "深耕 IDE 26 年的 JetBrains 宣佈全面重整產品策略，以迎合 AI 代理時代的到來。預計於 2027 年推出全新的「JetBrains Focus」，將所有程式語言、儲存庫與 AI 代理整合至單一介面中。這項轉變對於未來的軟體開發流程與工具使用習慣具有重要影響。",
-      "url": "https://news.hada.io/topic?id=39547&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T13:52:16+09:00",
-      "keywords": [
-        "JetBrains",
-        "IDE",
-        "AI agent",
-        "Focus"
-      ],
-      "related": []
-    },
-    {
-      "title": "調研：2035 年全球實體 AI 裝置出貨量將突破 3,500 萬台",
-      "summary": "市場研究機構預測，實體 AI 與機器人將在未來幾年成為科技展會重點。預計到 2035 年，相關裝置的出貨量將達到顯著規模。",
-      "url": "https://technews.tw/2026/12/23/2027-ces-robot-physical-ai/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T04:46:47+00:00",
-      "keywords": [
-        "AI Hardware",
-        "Robotics",
-        "Market Forecast"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google正在「AI Overviews」中測試廣告配置，旨在提高廣告點擊率",
-      "summary": "根據報導，Google正在搜尋結果頂部的「AI Overviews」中測試新型態的廣告配置。此舉顯示Google正積極在使用者體驗與搜尋廣告營收之間尋找平衡點。",
-      "url": "https://gigazine.net/news/20261223-google-ai-overview-ad-business/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T13:45:00+09:00",
-      "keywords": [
-        "Google",
-        "AI Overviews",
-        "Ads"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8566,7 +8490,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "hn": {
@@ -8622,7 +8546,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -8642,7 +8566,7 @@
       "error": null
     },
     "kr_zdnet": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "kr_geeknews": {
