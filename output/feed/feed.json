@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T08:01:25.609591+08:00",
-  "attempted_at": "2026-12-26T08:01:25.609591+08:00",
+  "updated_at": "2026-12-26T08:31:16.558937+08:00",
+  "attempted_at": "2026-12-26T08:31:16.558937+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -9408,117 +9408,6 @@
         "Discord"
       ],
       "related": []
-    },
-    {
-      "title": "LGU+推出車載AI「ixi Driving」，將首次搭載於Rexton",
-      "summary": "LG유플러스推出了基於自家LLM的車載AI代理平台「ixi Driving」，能理解駕駛意圖並處理複雜語音指令。該系統將於明年1月首次搭載在KGM的新款Rexton PHEV車型上。",
-      "url": "https://zdnet.co.kr/view/?no=20261223092638",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T09:29:54+09:00",
-      "keywords": [
-        "LGU+",
-        "ixi Driving",
-        "LLM",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cloudflare 的負責任 AI 頁面不再聲明不使用您的資料訓練 LLM",
-      "summary": "Cloudflare 的負責任 AI 頁面被發現移除了先前關於不使用使用者資料來訓練大型語言模型的承諾。這項政策調整引發外界對隱私與資料利用方式的關注。對於依賴該服務的企業與開發者而言，需重新評估資料安全風險。",
-      "url": "https://news.ycombinator.com/item?id=51016411",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-23T00:28:03+00:00",
-      "keywords": [
-        "Cloudflare",
-        "LLM",
-        "AI",
-        "隱私"
-      ],
-      "related": []
-    },
-    {
-      "title": "尋找小型網站不易，各自公開書籤清單或許是解方",
-      "summary": "面對小型網站因流量減少而消失的惡性循環，公開個人挑選的網站書籤清單被提出作為一種去中心化的替代方案。這有助於繞過傳統演算法與搜尋引擎的限制，重新發掘優質的網頁內容。",
-      "url": "https://news.hada.io/topic?id=39532&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T09:19:37+09:00",
-      "keywords": [
-        "bookmark",
-        "RSS",
-        "web",
-        "Gemini"
-      ],
-      "related": []
-    },
-    {
-      "title": "程式語言理論研究中該如何使用生成式AI？",
-      "summary": "學者提出在AI能解決困難問題的時代，評估研究成果時應考量研究人員的專業性。同時建議在學術活動中設立「人類專用賽道」，確保不使用AI的研究者也能持續參與。",
-      "url": "https://news.hada.io/topic?id=39531&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T09:16:36+09:00",
-      "keywords": [
-        "Generative AI",
-        "programming language theory",
-        "research"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mobiltech贏得印尼空間資訊局專案，持續擴展全球公共市場",
-      "summary": "Mobiltech獲得印尼國家基本圖資建置計畫（ILASPP）的Java第一區專案，將運用其空間資訊與AI地圖製作技術參與當地國策。這顯示出其自動駕駛與數位雙生技術正逐步拓展至全球公共市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261223091432",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T09:14:32+09:00",
-      "keywords": [
-        "Mobiltech",
-        "Indonesia",
-        "AI",
-        "digital twin"
-      ],
-      "related": []
-    },
-    {
-      "title": "LLM生成的舉報激增，導致hyper的安全性維護成本飆升",
-      "summary": "專案長期維護者指出，2026年底安全舉報數量暴增，其中絕大多數為LLM生成的錯誤通報。這使得維護團隊花費大量時間進行人工驗證，大幅增加了專案的維護成本。",
-      "url": "https://news.hada.io/topic?id=39530&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T09:13:36+09:00",
-      "keywords": [
-        "LLM",
-        "security",
-        "maintenance",
-        "hyper"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude的預訓練研究限制：Anthropic是否在自斷後路？",
-      "summary": "文章探討了在GPU資源有限的情況下，模型規模與資料量取捨的歷史脈絡。同時也延伸討論了當前模型預訓練研究受到限制的爭議。",
-      "url": "https://news.hada.io/article/anthropic-kicking-away-the-ladder?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T09:07:39+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "pre-training",
-        "LLM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9619,7 +9508,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "jp_publickey": {
