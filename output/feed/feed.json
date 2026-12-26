@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-26T18:31:50.785402+08:00",
-  "attempted_at": "2026-12-26T18:31:50.785402+08:00",
+  "updated_at": "2026-12-26T19:06:21.426192+08:00",
+  "attempted_at": "2026-12-26T19:06:21.426192+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "調整AI防堵策略，傳亞馬遜正與OpenAI、Meta洽談購物服務合作",
+      "summary": "亞馬遜一改過去封鎖外部AI代理的策略，繼與新創達成合作後，傳出正與OpenAI及Meta洽談將AI代理整合至購物平台。此舉顯示亞馬遜為了抓住透過AI搜尋與購物的消費者，正在調整其商業與數據控制策略。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T19:58:25+09:00",
+      "keywords": [
+        "Amazon",
+        "OpenAI",
+        "Meta",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "軟銀押注OpenAI面臨龐大借貸壓力，暫緩資料中心子公司SB能源上市計畫",
+      "summary": "軟銀因對OpenAI進行鉅額投資而導致借貸負擔加重，決定暫緩旗下AI資料中心子公司SB能源的首次公開募股（IPO）計畫。這顯示出當前龐大AI基礎設施融資面臨的資金與市場挑戰。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218887",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T19:46:47+09:00",
+      "keywords": [
+        "SoftBank",
+        "OpenAI",
+        "SB Energy",
+        "IPO"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google Gemini AI Gems 升級為 Skills，且全面免費開放使用",
+      "summary": "Google將Gemini的AI Gems功能升級為Skills，讓所有用戶都能免費使用。這項更新有助於一般大眾更輕鬆地升級與優化日常的AI互動體驗。",
+      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-26T10:30:00+00:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "AI Gems",
+        "Skills"
+      ],
+      "related": []
+    },
     {
       "title": "克雷數學研究所將 AI 提出解法的 3 個千禧年大獎難題從未解決名單中移除",
       "summary": "克雷數學研究所（CMI）將利用 AI 取得證明進展的 3 個數學難題從未解決名單中移除，並密切關注人類數學家的後續驗證過程。這是繼 OpenAI 與 Anthropic 的 AI 模型在數學領域取得突破後，學術界對 AI 研究成果的重要應對。",
@@ -31,6 +79,21 @@
         "Apple",
         "Google",
         "作業系統"
+      ],
+      "related": []
+    },
+    {
+      "title": "PIMCO用11張圖解讀2027年信用分化：從AI融資破兆到CCC級債警訊",
+      "summary": "AI已從企業獲利題材轉變為總體經濟驅動力量，帶動前所未有的龐大融資需求。PIMCO透過11張圖表解析實質殖利率攀升至數十年高點下的信用分化與潛在債務警訊。",
+      "url": "https://finance.technews.tw/2026/12/26/pimco-ccc/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-26T09:43:59+00:00",
+      "keywords": [
+        "PIMCO",
+        "AI融資",
+        "信用分化"
       ],
       "related": []
     },
@@ -125,6 +188,22 @@
         "Claude Code",
         "GitHub Copilot",
         "Windows 11"
+      ],
+      "related": []
+    },
+    {
+      "title": "MIT學者揭資料中心減碳新解方：幫程式碼「瘦身」解決AI吃電危機",
+      "summary": "隨著AI資料中心大量興建並帶來龐大能源消耗與地方反彈，MIT學者提出了透過幫程式碼「瘦身」來達到減碳的新解方。這項研究有助於緩解AI基礎設施帶來的能源與環境壓力。",
+      "url": "https://technews.tw/2026/12/26/fast-code-halves-energy-consumption-ai-data-centers/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-26T08:30:06+00:00",
+      "keywords": [
+        "MIT",
+        "AI",
+        "資料中心",
+        "減碳"
       ],
       "related": []
     },
@@ -7460,66 +7539,6 @@
         "Software"
       ],
       "related": []
-    },
-    {
-      "title": "NVIDIA CEO 黃仁勳談開源對 AI 資安的重要性",
-      "summary": "黃仁勳在訪談中強調開源對於 AI 資安的價值，並分享了關於國家安全與個人經驗的見解。這反映了 NVIDIA 對 AI 生態系統安全性的重視。",
-      "url": "https://gigazine.net/news/20261223-jensen-huang-nvidia-no-priors/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T20:00:00+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Open Source",
-        "Cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "美軍遭襲無人機殘骸中發現 NVIDIA AI 晶片",
-      "summary": "調查發現攻擊美軍設施的伊朗製無人機搭載了 NVIDIA 的 Jetson 系列 AI 晶片。此事件凸顯了高性能 AI 晶片在軍事應用中的擴散與監管挑戰。",
-      "url": "https://gigazine.net/news/20261223-iranian-drones-nvidia-chips/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T19:50:00+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Military",
-        "Drones"
-      ],
-      "related": []
-    },
-    {
-      "title": "KAIST正式啟動AI時代教學與評量課程改版",
-      "summary": "南韓KAIST為因應AI時代設立專門委員會，全面重塑學生選拔、教學與評量等大學教育機制。做為第一步，該校將從明年春季學期開始強制要求課程計畫書中標明各項教學活動的AI使用標準。",
-      "url": "https://zdnet.co.kr/view/?no=20261223194450",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T19:44:50+09:00",
-      "keywords": [
-        "KAIST",
-        "AI",
-        "教育改革"
-      ],
-      "related": []
-    },
-    {
-      "title": "這款 99 美元的手機擁有可透過「氛圍」編碼的作業系統",
-      "summary": "Violet Phone 採用 AI 輔助編碼技術，讓使用者能自定義軟體功能。這代表了一種新型態的個人化作業系統嘗試。",
-      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-23T05:39:56-05:00",
-      "keywords": [
-        "Violet Phone",
-        "AI Coding",
-        "OS"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7604,7 +7623,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
@@ -7612,7 +7631,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
