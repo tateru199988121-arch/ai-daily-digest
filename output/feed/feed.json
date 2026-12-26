@@ -1,8 +1,55 @@
 {
-  "updated_at": "2026-12-26T17:31:43.561371+08:00",
-  "attempted_at": "2026-12-26T17:31:43.561371+08:00",
-  "successful_sources": 33,
+  "updated_at": "2026-12-26T18:01:03.569988+08:00",
+  "attempted_at": "2026-12-26T18:01:03.569988+08:00",
+  "successful_sources": 32,
   "entries": [
+    {
+      "title": "Claude 以 7700 萬行程式碼系統化量子拓撲學，建立 AI 證明驗證體系",
+      "summary": "Anthropic 透過 AI 將量子拓撲學的重大研究成果實現為 7700 萬行的程式碼。這標誌著 AI 不僅能解決個別數學難題，更能建立讓電腦驗證並重複利用學術知識的體系。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218885",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T18:38:07+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Lean",
+        "Quantum Topology"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI Codex 聖誕節起連續重設用量額度",
+      "summary": "OpenAI Codex 負責人 Thibault Sottiaux 宣布在聖誕節重設 Codex 用量額度，並預告接下來幾天可能每天進行重設。這項舉措讓開發者在假期期間能更頻繁地使用該工具。",
+      "url": "https://www.inside.com.tw/article/43265-openai-codex-chatgpt-holiday-daily-usage-resets-tibo-sottiaux-dec-25-26",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-26T17:35:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "Codex",
+        "Thibault Sottiaux"
+      ],
+      "related": []
+    },
+    {
+      "title": "花費 6 年製作的 Ruby 編譯器交給 AI 用 Rust 重寫",
+      "summary": "開發者決定將原本手寫的 Ruby 編譯器 Natalie 優先轉為人們實際可用的專案，並透過 AI 快速實現更多功能。在見證 AI 優異的除錯能力後，開發者甚至將專案交給工具重寫。",
+      "url": "https://news.hada.io/topic?id=39730&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T18:33:19+09:00",
+      "keywords": [
+        "Ruby",
+        "Rust",
+        "Claude",
+        "Codex"
+      ],
+      "related": []
+    },
     {
       "title": "Pomerado：透過自然言語指令將無 API 的網站轉換為 AI 代理專用 MCP 服務器",
       "summary": "Pomerado 是一個開源工具，能根據自然言語指令分析沒有官方 API 的網站，並自動轉換為讓 AI 代理穩定運行的 MCP 服務器。這解決了傳統瀏覽器操作型代理每次都要靠 AI 判斷畫面所造成的速度與成本問題。",
@@ -16,6 +63,21 @@
         "MCP",
         "AI agent",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 分析 58 年前阿波羅照片，發現疑似中國核爆畫面",
+      "summary": "AI 從 58 年前阿波羅 8 號拍攝的地球照片中，找到了疑似中國核實驗的閃光。經專家驗證，該閃光的位置與拍攝時間和當時的核實驗記錄相符，若屬實將是宇宙中拍攝核폭발瞬間的唯一公開照片。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T17:53:02+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Apollo 8"
       ],
       "related": []
     },
@@ -7457,53 +7519,6 @@
         "Supply Chain"
       ],
       "related": []
-    },
-    {
-      "title": "ChatGPT 付費方案台灣時間 24 日凌晨起停用 GPT-5.6 Sol",
-      "summary": "OpenAI 宣布將於 12 月 24 日停用 GPT-5.6 Sol 版本。目前關於既有對話紀錄的處理方式尚未明確，引發用戶關注。",
-      "url": "https://technews.tw/2026/12/23/chatgpt-paid-plans-discontinue-gpt-5-6-sol-december-23/",
-      "category": "新模型",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T10:00:43+00:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "GPT-5.6"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓政府與5家企業攜手砸下1.2兆韓元，將大구產業園區打造成機器人重鎮",
-      "summary": "南韓政府與大邱市及5家機器人企業合作，推動總規模達1.2兆韓元的投資計畫，將當地產業園區培育為先進機器人產業重鎮。政府將全力支援機器人核心技術研發、公開採購及驗證認證基礎設施。",
-      "url": "https://zdnet.co.kr/view/?no=20261223183921",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T18:39:21+09:00",
-      "keywords": [
-        "AI",
-        "機器人",
-        "大邱",
-        "產業園區"
-      ],
-      "related": []
-    },
-    {
-      "title": "CIMEROBOTICS再獲100億韓元投資，總計籌得300億韓元資金",
-      "summary": "實體AI企業CIMEROBOTICS獲得ATinum Investment追加的100億韓元投資，累計總募資額達到300億韓元。該公司將運用這筆資金推動無人工廠「Dark Factory」統包業務及擴展產業用人形機器人市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261223183220",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T18:33:20+09:00",
-      "keywords": [
-        "AI",
-        "CIMEROBOTICS",
-        "機器人",
-        "Dark Factory"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7596,11 +7611,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -7612,7 +7627,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "kr_aitimes": {
@@ -7620,7 +7635,7 @@
       "error": null
     },
     "kr_zdnet": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "kr_geeknews": {
@@ -7628,8 +7643,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-25&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
