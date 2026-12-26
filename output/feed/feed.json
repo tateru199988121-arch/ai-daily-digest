@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T22:01:28.732176+08:00",
-  "attempted_at": "2026-12-26T22:01:28.732176+08:00",
+  "updated_at": "2026-12-26T22:31:08.221876+08:00",
+  "attempted_at": "2026-12-26T22:31:08.221876+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -700,6 +700,21 @@
         "自我探索",
         "年度計畫",
         "AI 學習"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tesla 正在車輛中安裝 Grok，引發部分車主反彈",
+      "summary": "有 Tesla 車主在 Hacker News 發文表示，Tesla 正在將 Grok 整合至車輛系統中，但部分使用者對此表達排斥與不滿。這顯示 AI 助理進駐車用娛樂與控制系統時，可能面臨隱私與使用者自主權的爭議。",
+      "url": "https://news.ycombinator.com/item?id=51055881",
+      "category": "應用",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-26T00:55:47+00:00",
+      "keywords": [
+        "Tesla",
+        "Grok",
+        "車用AI"
       ],
       "related": []
     },
@@ -7449,37 +7464,6 @@
         "운영체제"
       ],
       "related": []
-    },
-    {
-      "title": "分析微軟的 14 億筆建築物輪廓資料",
-      "summary": "透過 DuckDB 與 QGIS 分析微軟利用機器學習產出的 14 億筆全球建築物輪廓資料。此研究凸顯了全球建築物總數與現有開源地圖數據的巨大落差。",
-      "url": "https://news.hada.io/topic?id=39564&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T23:19:00+09:00",
-      "keywords": [
-        "Microsoft",
-        "DuckDB",
-        "QGIS",
-        "OpenStreetMap"
-      ],
-      "related": []
-    },
-    {
-      "title": "Friend 的 AI 墜飾現在每個月要價 999 美元",
-      "summary": "新創公司 Friend 推出的 AI 陪伴墜飾將訂閱費用調高至每月 999 美元，創下 AI 穿戴裝置昂貴訂閱的新紀錄。這類利基市場的 AI 穿戴硬體及其服務價格通常不低。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-23T09:03:21-05:00",
-      "keywords": [
-        "Friend",
-        "AI wearables",
-        "subscription"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7524,7 +7508,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
