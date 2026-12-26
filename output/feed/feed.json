@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-26T13:01:40.929012+08:00",
-  "attempted_at": "2026-12-26T13:01:40.929012+08:00",
+  "updated_at": "2026-12-26T13:31:14.706455+08:00",
+  "attempted_at": "2026-12-26T13:31:14.706455+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Google Cloud 開源 Knowledge Compiler，為 AI 代理人建立本機長期記憶庫",
+      "summary": "Google Cloud 在 GitHub 開源 Knowledge Compiler，能將各類文件與對話紀錄整理成本機 Markdown 知識庫。這讓 Claude Code 與 Gemini CLI 等 AI 代理人在更換對話後仍能讀取先前脈絡，並內建 3D 知識圖譜檢視器。",
+      "url": "https://www.inside.com.tw/article/43262-google-cloud-knowledge-compiler-open-source-ai-agent-local-memory-okf-3d-graph",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-26T13:21:00+08:00",
+      "keywords": [
+        "Google Cloud",
+        "Knowledge Compiler",
+        "AI agent",
+        "Markdown"
+      ],
+      "related": []
+    },
+    {
+      "title": "引述 Anthropic Sholto Douglas 對模型的評論",
+      "summary": "根據 Sholto Douglas 的說法，新模型 5.6 雖然是目前最聰明的可用模型，但它對於規則、法律和護欄過於神經質。這種對安全機制的過度執著，成了阻礙內部生產力的最大單一因素。",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-26T05:10:47+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI model",
+        "guardrails"
+      ],
+      "related": []
+    },
     {
       "title": "日本政府創設駭客應對白帽駭客集團 WISH",
       "summary": "日本政府經濟產業省轄下機構成立了規模約 140 人的白帽駭客組織 WISH，旨在利用人工智慧進行實戰般的系統滲透測試，在攻擊者之前發現並修復安全弱點。此舉是為了強化國家的網路安全防禦能力與人才培育。",
@@ -8342,114 +8373,6 @@
         "Safety Case"
       ],
       "related": []
-    },
-    {
-      "title": "Cloudflare 從負責任 AI 頁面中刪除「不使用客戶資料訓練 LLM」的字句",
-      "summary": "根據網路檔案館的記錄，Cloudflare 網站上原本強調「不直接訓練大型語言模型（LLM），讓客戶不必擔心資料被用於訓練」的字句已被悄悄刪除。這項變動引發外界對客戶資料隱私與 AI 訓練政策的關注。",
-      "url": "https://news.hada.io/topic?id=39548&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T14:31:09+09:00",
-      "keywords": [
-        "Cloudflare",
-        "LLM",
-        "Responsible AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 公布完成未公開最先進 AI「模型 8」訓練，並試行 14 天利用限制以抑制 AI 自我改善",
-      "summary": "Anthropic 於 2026 年 12 月 21 日透露內部未公開的新一代 AI「模型 8」已完成訓練。同時，他們試行了一項新措施，在模型訓練完成後的 14 天內限制其用於提升次世代 AI 性能的研究，並已公布首次試驗結果。",
-      "url": "https://gigazine.net/news/20261223-anthropic-speed-limit/",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T14:30:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Model 8",
-        "AI安全",
-        "訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenBase提出防止生成式AI資料外洩與入侵擴散的資安策略",
-      "summary": "OpenBase舉辦了專題研討會，針對企業在導入生成式AI過程中面臨的資料外洩與資安威脅，提出了零信任（Zero Trust）防護策略。隨著生成式AI應用普及，傳統資安體系已難以有效應對新的入侵風險。",
-      "url": "https://zdnet.co.kr/view/?no=20261223142913",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T14:29:20+09:00",
-      "keywords": [
-        "生成式AI",
-        "零信任",
-        "資料外洩"
-      ],
-      "related": []
-    },
-    {
-      "title": "LG Innotek 相機模組成功在太空中拍攝地球",
-      "summary": "LG Innotek 搭載於南韓「世界號」5 號發射載具超小型衛星「Ulysses」上的 500 萬畫素太空相機模組成功完成地球拍攝。這是該公司相機模組首次在太空環境中驗證其性能，象徵其太空應用技術取得實質進展。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218793",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T14:21:00+09:00",
-      "keywords": [
-        "LG Innotek",
-        "相機模組",
-        "太空",
-        "衛星"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 預測自主改善型 AI 將於 2027 年夏季前問世，能由 AI 自行開發勝任白領工作的模型",
-      "summary": "根據金融時報報導，AI 企業 Anthropic 預測「遞歸自我改善（RSI）」技術最快可能在 2027 年夏季實現，屆時 AI 將能自行開發出足以勝任白領工作的更高性能模型。這項發展預示著 AI 研發速度與自動化水準將迎來重大突破。",
-      "url": "https://gigazine.net/news/20261223-anthropic-recursive-self-improvement/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T14:14:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "RSI",
-        "AI model",
-        "自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "ES팀跨越時尚，將舞台擴展至AI與機器人領域",
-      "summary": "全球時尚內容創作企業ES팀正將其在時尚領域累積的企劃與執導能力，擴展至人工智慧與機器人等未來技術領域。公司連續參與了由Galaxy Corporation在國內外推出的多項機器人專案，確保了跨產業合作的實績。",
-      "url": "https://zdnet.co.kr/view/?no=20261223141029",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T14:10:29+09:00",
-      "keywords": [
-        "ES팀",
-        "AI",
-        "로봇"
-      ],
-      "related": []
-    },
-    {
-      "title": "HCLTech開設AMD AI工廠樞紐",
-      "summary": "全球技術企業HCLTech在印度清奈開設了AMD AI工廠樞紐。該樞紐提供了一個環境，讓企業在大規模導入AMD與HCLTech共同開發的AI工廠解決方案之前，能夠直接進行測試與驗證。",
-      "url": "https://zdnet.co.kr/view/?no=20261223141004",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T14:10:04+09:00",
-      "keywords": [
-        "HCLTech",
-        "AMD",
-        "AI Factory Hub"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8526,7 +8449,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "mit_tr_ai": {
@@ -8542,11 +8465,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "jp_itmedia_ai": {
