@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T22:31:08.221876+08:00",
-  "attempted_at": "2026-12-26T22:31:08.221876+08:00",
+  "updated_at": "2026-12-26T23:00:52.428213+08:00",
+  "attempted_at": "2026-12-26T23:00:52.428213+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7449,21 +7449,6 @@
         "Sonnet"
       ],
       "related": []
-    },
-    {
-      "title": "Ask HN：「AI 安全與護欄」最終會引領我們走向烏托邦還是反烏托邦？",
-      "summary": "討論未來 AI 模型若成為作業系統並伴隨嚴格的安全護欄，可能導致使用者失去選擇權與自主性。這對探討未來科技治理與使用者自由具有深遠意義。",
-      "url": "https://news.hada.io/topic?id=39566&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T23:36:28+09:00",
-      "keywords": [
-        "AI 안전",
-        "가드레일",
-        "운영체제"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7508,7 +7493,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -7556,7 +7541,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
