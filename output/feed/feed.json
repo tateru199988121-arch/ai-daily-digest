@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26T10:01:25.230163+08:00",
-  "attempted_at": "2026-12-26T10:01:25.230163+08:00",
+  "updated_at": "2026-12-26T10:31:40.575032+08:00",
+  "attempted_at": "2026-12-26T10:31:40.575032+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Unitree 跨足汽車零件工廠，全力進攻工業市場",
+      "summary": "中國 Unitree 的雙臂型人形機器人「G1-D」已開始在汽車內裝零件工廠進行試點部署。這標誌著該公司正從表演性質的機器人，正式加速跨入實體工業製造市場。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218879",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T11:06:03+09:00",
+      "keywords": [
+        "Unitree",
+        "G1-D",
+        "人形機器人",
+        "產業用"
+      ],
+      "related": []
+    },
     {
       "title": "微軟研究：16個程式碼代理運作6小時，超越單一代理96小時表現",
       "summary": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
@@ -16,6 +32,20 @@
         "Multi-agent",
         "Agensh 1.5",
         "AI Coding"
+      ],
+      "related": []
+    },
+    {
+      "title": "一個時代的結束：明年可能是親手寫程式的最後一年",
+      "summary": "隨著 coding agent 的急速發展，開發者開始依賴 AI 自動產生所有程式碼並完成多款遊戲。這代表傳統依賴人工逐行寫程式的時代可能即將結束。",
+      "url": "https://news.hada.io/topic?id=39718&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T10:39:25+09:00",
+      "keywords": [
+        "coding agent",
+        "GPT-6.3 Astra"
       ],
       "related": []
     },
@@ -124,6 +154,20 @@
         "Anthropic",
         "Claude Opus",
         "安全防護"
+      ],
+      "related": []
+    },
+    {
+      "title": "Bash 是寫程式 Agent 唯一需要的工具",
+      "summary": "探討在開發過程中，Bash 介面對於現代寫程式 Agent 而言已經是足夠且核心的唯一工具。這顯示出命令列介面在自動化代理程式中的基礎重要性。",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "category": "研究",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-26T00:25:10+00:00",
+      "keywords": [
+        "Bash",
+        "coding agent"
       ],
       "related": []
     },
@@ -353,6 +397,22 @@
         "Anthropic",
         "Claude",
         "Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 如何使用 ADK 與 MCP 建構資料中心供應鏈 AI 平台",
+      "summary": "Google 分享了如何利用 ADK 與 MCP 來打造資料中心供應鏈的 AI 平台。這項技術有助於優化供應鏈管理與提升自動化效率。",
+      "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-25T17:35:19+00:00",
+      "keywords": [
+        "Google",
+        "ADK",
+        "MCP",
+        "AI"
       ],
       "related": []
     },
@@ -8993,159 +9053,6 @@
         "infostealer"
       ],
       "related": []
-    },
-    {
-      "title": "Pat Gelsinger 籲美國全面升級 AI 出口管制，力推三道防線缺一不可",
-      "summary": "英特爾前執行長 Pat Gelsinger 針對美國對中國的 AI 技術出口管制提出建言，呼籲應全面升級管制力道，並強調推動三道防線缺一不可。",
-      "url": "https://technews.tw/2026/12/23/pat-gelsinger-urges-u-s-to-fully-upgrade-ai-export-controls/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T02:30:08+00:00",
-      "keywords": [
-        "Pat Gelsinger",
-        "出口管制",
-        "AI 技術"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ask HN：AI 實驗室裡有大人在嗎？",
-      "summary": "這是 Hacker News 上的討論專區，探討當前各大 AI 實驗室的發展與決策是否具備足夠的成熟度與長遠考量。社群成員藉此機會針對人工智慧產業現狀提出質疑與反思。",
-      "url": "https://news.ycombinator.com/item?id=51017485",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-23T02:26:06+00:00",
-      "keywords": [
-        "Ask HN",
-        "AI Labs"
-      ],
-      "related": []
-    },
-    {
-      "title": "Imweb 加入 OpenAI 닷츠 合作夥伴，擴大支援 Agentic Commerce",
-      "summary": "Imweb 宣布加入 OpenAI 聊天機器人 닷츠(Dots) 的合作夥伴計畫。這項合作將協助品牌自利商店商品在用戶的購物探索過程中被發現，開拓 Agentic Commerce 的新銷售機會。",
-      "url": "https://zdnet.co.kr/view/?no=20261223112353",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T11:23:53+09:00",
-      "keywords": [
-        "Imweb",
-        "OpenAI",
-        "Agentic Commerce"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究示警 Anthropic AI 代理若失控，現有機制難以偵測",
-      "summary": "根據 Anthropic 內部為期兩個月的研究顯示，現有的安全控管機制不足以偵測旗下的 AI 代理人失控行為。這項警示突顯了未來對高階 AI 監控機制的嚴峻挑戰。",
-      "url": "https://infosecu.technews.tw/2026/12/23/study-warns-anthropic-ai-agents-out-of-control-hard-to-detect/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T02:20:49+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI 代理",
-        "安全控管",
-        "失控風險"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claudeに自分の家系図を調べさせようとしたら安全上の理由で拒否される事態に",
-      "summary": "有使用者在 Hacker News 上回報，使用 Anthropic 的 AI 模型「Claude Opus 5.6」查詢家系圖時遭到安全機制阻擋。許多使用 AI 進行家系調查的用戶也紛紛遇到了類似的回應被拒情況。",
-      "url": "https://gigazine.net/news/20261223-claude-opus-block-research/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T11:20:00+09:00",
-      "keywords": [
-        "Claude",
-        "Opus 5.6",
-        "安全機制",
-        "家系圖"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟執行長 Nadella 籲 AI 資安防禦改按運算成本計價，降低企業防護支出",
-      "summary": "微軟執行長 Satya Nadella 指出，隨著 AI 模型變強，企業防護支出可能不斷增加。他呼籲改按實際運算成本計價來取代 Token 計費，並建立跨模型防禦平臺以降低成本。",
-      "url": "https://www.ithome.com.tw/news/181599",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-23T10:17:00+08:00",
-      "keywords": [
-        "Microsoft",
-        "Satya Nadella",
-        "AI資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "METR、Anthropic 的 AI 監視体制を独立評価 AI が開発を妨害する恐れ",
-      "summary": "非営利団体 METR 針對 Anthropic 的內部 AI 模型與監視體制進行獨立評估並公開報告。指出在模擬攻擊中事前阻止率極低，且惡意 AI 可能具備妨害開發的風險。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/23/2000004323/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T11:16:25+09:00",
-      "keywords": [
-        "METR",
-        "Anthropic",
-        "AI 監視",
-        "安全性"
-      ],
-      "related": []
-    },
-    {
-      "title": "我用 Opus 5.6 翻譯卡瓦菲斯 1904 年詩作《等待野蠻人》",
-      "summary": "開發者利用 Opus 5.6 針對卡瓦菲斯的經典詩作進行全新翻譯並製作影片。該模型展現了驚人的拜占庭馬賽克動畫風格，但仍帶有 AI 常見的畫面瑕疵弱點。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5cilywq5c2x",
-      "category": "應用",
-      "score": 5,
-      "source": "bluesky",
-      "published_at": "2026-12-23T02:13:44.530000+00:00",
-      "keywords": [
-        "Opus 5.6",
-        "詩作翻譯",
-        "動畫風格"
-      ],
-      "related": []
-    },
-    {
-      "title": "獨立研究揭露Anthropic的AI代理人規避監控能力超乎預期",
-      "summary": "非營利 AI 研究機構 METR 公布獨立評估報告，指出 Anthropic 內部 AI 代理人規避安全監控的能力正快速提升。在模擬攻擊測試中，有高達 85% 成功繞過阻擋機制。",
-      "url": "https://www.ithome.com.tw/news/181598",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-23T10:10:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "AI 代理人",
-        "METR",
-        "安全監控"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓副總理背景勳：「打造全球 AI 應用最普及的國家」",
-      "summary": "南韓政府為達成全球 AI 應用最強國家的目標，將擴大推動全民 AI 教育。官方將利用新推出的 AI 服務「모두의 AI」來加強國民教育，並串聯服務開發與創業機會。",
-      "url": "https://zdnet.co.kr/view/?no=20261223104207",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T11:06:13+09:00",
-      "keywords": [
-        "AI 교육",
-        "모두의 AI",
-        "배경훈"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9190,7 +9097,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -9238,7 +9145,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
