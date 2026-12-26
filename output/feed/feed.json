@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-26T15:01:45.917391+08:00",
-  "attempted_at": "2026-12-26T15:01:45.917391+08:00",
+  "updated_at": "2026-12-26T15:31:26.137917+08:00",
+  "attempted_at": "2026-12-26T15:31:26.137917+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Google Antigravity 聖誕夜重設 Gemini 額度，同步公布 2026 年度回顧",
+      "summary": "Google 在 12 月 24 日聖誕夜重設了 Antigravity 的 Gemini 額度，每週更新時間維持不變，啟用後介面提示框左上角也會出現聖誕帽。同時官方也公布了 2026 年度回顧，指出全年累計進行了 304 次更新。",
+      "url": "https://www.inside.com.tw/article/43263-google-antigravity-holiday-gemini-quota-reset-santa-hat-year-in-review-304-releases",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-26T15:23:00+08:00",
+      "keywords": [
+        "Google",
+        "Antigravity",
+        "Gemini"
+      ],
+      "related": []
+    },
     {
       "title": "經濟學家 Josh Gans 談論使用 AI 撰寫多篇論文的見解",
       "summary": "經濟學家 Josh Gans 分享了利用 AI 撰寫多篇論文的想法，並指出 AI 撰寫結果的方式與人類審稿人期望閱讀的內容之間存在不相容之處。例如，AI 試圖解決所有可能疑慮的「科學怪人論文」（Frankenpaper）就是一種錯配。",
@@ -7867,132 +7882,6 @@
         "AI agent"
       ],
       "related": []
-    },
-    {
-      "title": "Rotoscoper：測量並重現網站動態的開源 Agent 技能",
-      "summary": "為了解決coding agent無法準確複製網站滾動與互動等動態細節的問題，開發者推出了開源的 Rotoscoper 技能。它透過實際瀏覽器測量原始與重現網頁的佈局及差異並生成表格，讓 Claude Code、Cursor 等工具進行修復。",
-      "url": "https://news.hada.io/topic?id=39551&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T16:30:53+09:00",
-      "keywords": [
-        "Rotoscoper",
-        "Claude Code",
-        "Cursor",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "支援400萬token的低成本推論模型「SubQ Savant 1.5」登場",
-      "summary": "美國AI研究企業Subquadratic於2026年12月21日發表了具備400萬token超長上下文視窗的低成本推論模型「SubQ Savant 1.5」。該模型為處理超長文本提供了高效且經濟的新選擇。",
-      "url": "https://gigazine.net/news/20261223-subq-savant-1-5/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T16:24:00+09:00",
-      "keywords": [
-        "SubQ Savant 1.5",
-        "Subquadratic",
-        "Long Context",
-        "推論模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "個人化AI「Muse」拓展日本商業利用，與freee等7家公司合作",
-      "summary": "美國 Meta 日本分公司 Facebook Japan 於 12 月 23 日宣佈，個人化 AI 代理「Muse」將與另外 7 家公司的服務進行整合與合作。此舉將進一步擴大該AI在商業市場的應用場景。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004339/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T16:23:43+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "freee",
-        "AI Agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "浦項鋼鐵為中小企業工廠導入AI，並準備1兆韓元金融支援",
-      "summary": "浦項鋼鐵（POSCO）在智慧工廠支援計畫中引入全新的「AI 轉型（AI Track）」，協助中小製造業生產現場導入 AI 技術。同時，該公司也提供 1 兆韓元的金融支援，藉此全面強化鐵鋼供應鏈的競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261223162332",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T16:23:32+09:00",
-      "keywords": [
-        "POSCO",
-        "浦項鋼鐵",
-        "智慧工廠",
-        "AI 轉型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude改善暗物質探測器設計...預估成本降低近一半",
-      "summary": "Anthropic的「Claude」協助改善了暗物質探測實驗裝置的設計，將預估成本降低了近一半。這展現了AI開發的大規模模擬計算工具，能為基礎科學研究減輕財務負擔的潛力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218811",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T16:18:57+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "暗物質探測"
-      ],
-      "related": []
-    },
-    {
-      "title": "慧景科技攜手陽光花園助製造業節電 鋁合金廠年省 50 萬、電池延壽 20%",
-      "summary": "慧景科技與陽光花園合作，為製造廠導入 AI 儲能系統以進行削峰填谷與電價套利。此方案成功協助鋁合金廠年省約 50 萬電費，並延長電池壽命約 20%。",
-      "url": "https://www.inside.com.tw/article/43242-EnMS",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-23T15:15:00+08:00",
-      "keywords": [
-        "慧景科技",
-        "AI儲能系統",
-        "節能"
-      ],
-      "related": []
-    },
-    {
-      "title": "제논，從AI代理開發到流通…新年擴大市場平台",
-      "summary": "韓國企業제논計畫在新年透過其生成式 AI 平台「제노스」，將業務從開發工具擴展至 AI 代理流通市場。這讓企業用戶能夠直接在平台上挑選並使用所需的 AI 代理，減少額外的客製化開發成本。",
-      "url": "https://zdnet.co.kr/view/?no=20261223152015",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T16:09:39+09:00",
-      "keywords": [
-        "제논",
-        "제노스",
-        "AI 代理",
-        "市場平台"
-      ],
-      "related": []
-    },
-    {
-      "title": "物流員工親自開發AI：韓진舉辦內部黑客松推動業務創新",
-      "summary": "韓國綜合物流企業韓진舉辦了國內首屆內部 AI 黑客松「韓진 커넥톤」，讓非開發人員的物流現場實務員工親自開發 AI 解決方案。此策略旨在加速企業內部的 AI 轉型，將實務人員的創意直接應用於實際業務現場。",
-      "url": "https://zdnet.co.kr/view/?no=20261223155133",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T16:09:05+09:00",
-      "keywords": [
-        "韓진",
-        "AI 轉型",
-        "黑客松",
-        "物流"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8085,11 +7974,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
