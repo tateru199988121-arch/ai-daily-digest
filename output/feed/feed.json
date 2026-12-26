@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T12:01:09.642608+08:00",
-  "attempted_at": "2026-12-26T12:01:09.642608+08:00",
+  "updated_at": "2026-12-26T12:31:38.551084+08:00",
+  "attempted_at": "2026-12-26T12:31:38.551084+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -8526,126 +8526,6 @@
         "Ads"
       ],
       "related": []
-    },
-    {
-      "title": "川普擔憂晶片法案重創股價、是否簽署「再看看」",
-      "summary": "美國國會通過加強管制先進 AI 晶片出口的法案後，導致半導體類股遭遇重挫。美國總統川普對此表示擔憂，並針對是否正式簽署該法案抱持保留態度，表示需要「再看看」。",
-      "url": "https://technews.tw/2026/12/23/trump-leaves-open-whether-hell-sign-ai-chip-export-control-bill/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T04:30:37+00:00",
-      "keywords": [
-        "川普",
-        "晶片法案",
-        "半導體股價"
-      ],
-      "related": []
-    },
-    {
-      "title": "S&P 調降輝達信用評等，黃仁勳組建應變經營團隊",
-      "summary": "信評機構 S&P Global Ratings 以 AI 半導體不法外流疑慮及內部控制不佳為由，將輝達（NVIDIA）長。期信用評等從 AA 降至 AA-。執行長黃仁勳在接受訪問時表示，已針對經營空窗期與未來挑戰組建了緊急經營團隊。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218788",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T13:23:54+09:00",
-      "keywords": [
-        "NVIDIA",
-        "S&P",
-        "黃仁勳"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國收緊晶片管制，衝擊恐擴大波及設備商及美國盟友",
-      "summary": "分析師指出，美國持續收緊晶片出口管制措施，其帶來的科技戰衝擊範圍將不再侷限於 AI 晶片設計商。預期相關負面效應將進一步擴大，波及半導體設備供應商以及美國的海外盟友。",
-      "url": "https://technews.tw/2026/12/23/us-tightens-chip-controls-impact-equipment-makers-allies/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T04:20:18+00:00",
-      "keywords": [
-        "晶片管制",
-        "半導體設備",
-        "中美科技戰"
-      ],
-      "related": []
-    },
-    {
-      "title": "石材打造的貢多拉，為麗水市죽포항增添異國風情",
-      "summary": "南韓全羅南道麗水市죽포항的두문마을完成了融合海洋景觀與藝術美感的石材橋樑地標。該地標設計靈感來自義大利威尼斯傳統交通工具貢多拉，為當地漁村營造出獨特的異國休閒氛圍。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218791",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T13:16:35+09:00",
-      "keywords": [
-        "麗水市",
-        "죽포항",
-        "景觀設計"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 攻擊讓資安業者接案塞車，Bloomberg 點名台灣 TeamT5 已婉拒部分新客戶",
-      "summary": "外媒 Bloomberg 報導指出，AI 工具助長了駭客攻擊的頻率與規模，導致資安事件應變團隊業務量激增。台灣的資安公司 TeamT5 也因案件過多而罕見地婉拒部分新客戶。",
-      "url": "https://www.inside.com.tw/article/43238-ai-attacks-incident-response-firms-turn-away-clients-teamt5-palo-alto-levelblue-bloomberg",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-23T12:15:00+08:00",
-      "keywords": [
-        "TeamT5",
-        "資安",
-        "Bloomberg"
-      ],
-      "related": []
-    },
-    {
-      "title": "Vals AI 利用大型語言模型直接設計小型模型，省略傳統訓練程序",
-      "summary": "AI 評測業者 Vals AI 透過 OpenAI 的 GPT-Ada 模型，指揮 200 個 Codex 代理人直接設計模型權重。此舉在 73 小時內成功打造出具備 1 億參數的語言模型，大幅省略了傳統的訓練程序。",
-      "url": "https://www.ithome.com.tw/news/181607",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-23T12:12:00+08:00",
-      "keywords": [
-        "Vals AI",
-        "GPT-Ada",
-        "Codex"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國、日本、EU 齊聲反彈美國半導體出口管制法案",
-      "summary": "美國國會通過了「2026年出口管制現代化法案」，引發中國、日本、荷蘭及歐盟等主要國家與地區的強烈反彈。各方認為美國要求同盟國配合嚴格標準，已對產業造成傷害並引發主權爭議。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218785",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T13:07:14+09:00",
-      "keywords": [
-        "出口管制",
-        "半導體",
-        "美國"
-      ],
-      "related": []
-    },
-    {
-      "title": "人形機器人走出舞台進入工廠：量產競爭全面展開",
-      "summary": "2026年南韓ICT產業迎來AI走出實驗室、重塑產業現場與日常的大轉型元年。AI半導體、雲端與實體AI機器人成為未來成長主軸，各領域全面朝向自我運作的AI代理與端側AI重新設計商業模式。",
-      "url": "https://zdnet.co.kr/view/?no=20261222132231",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T13:04:57+09:00",
-      "keywords": [
-        "AI 에이전트",
-        "피지컬 AI",
-        "휴머노이드"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8738,7 +8618,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
