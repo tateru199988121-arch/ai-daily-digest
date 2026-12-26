@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26T17:01:28.457444+08:00",
-  "attempted_at": "2026-12-26T17:01:28.457444+08:00",
+  "updated_at": "2026-12-26T17:31:43.561371+08:00",
+  "attempted_at": "2026-12-26T17:31:43.561371+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7504,129 +7504,6 @@
         "Dark Factory"
       ],
       "related": []
-    },
-    {
-      "title": "南韓推動視聽障礙者支援改革，將提供多元媒體與AI服務券",
-      "summary": "南韓政府改變過去統一發放規格化電視的輔助模式，改為透過「바우처（憑證/服務券）」讓使用者自行選擇電視、付費廣播或AI服務。這項新規劃旨在落實視聽障礙與高齡等弱勢群體的媒體近用權。",
-      "url": "https://zdnet.co.kr/view/?no=20261223183120",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T18:31:20+09:00",
-      "keywords": [
-        "AI",
-        "媒體基本法",
-        "無障礙"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenRouter 新增零資料留存驗證機制，持續監控逾千個 AI 推論端點",
-      "summary": "為應對提示詞外洩風險，OpenRouter 引入第三方稽核驗證零資料留存承諾。並透過金絲雀測試持續監控 1,436 個推論端點，以確保提示詞未遭挪用。",
-      "url": "https://www.ithome.com.tw/news/181623",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-23T17:28:00+08:00",
-      "keywords": [
-        "OpenRouter",
-        "資訊安全",
-        "提示詞"
-      ],
-      "related": []
-    },
-    {
-      "title": "實測AI錄音機「Plaud Note Pro」：專為工作訪談與會議打造",
-      "summary": "針對頻繁需要會議紀錄與訪談的場景，AI錄音機「Plaud Note Pro」透過卡片型輕薄設計與磁吸支援來彌補智慧型手機的實體限制。實際體驗顯示，其在特定工作環境中具有明確的獨立存在價值。",
-      "url": "https://zdnet.co.kr/view/?no=20261223102155",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T18:24:51+09:00",
-      "keywords": [
-        "Plaud Note Pro",
-        "AI",
-        "錄音機"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hololive 母公司 Cover 疑似發生資訊外洩，起因於 Notion AI 功能",
-      "summary": "營運 Hololive 的 Cover 公司宣布，因使用 Notion AI 功能導致部分內部資訊疑似外洩。該公司同時針對為何在事件發生後延遲公佈進行了說明。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004344/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T18:22:23+09:00",
-      "keywords": [
-        "Cover",
-        "Notion AI",
-        "資訊安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "Liquid AI 推出 LFM3-DFlash2，實現手機端每秒 200 token 以上的推論速度",
-      "summary": "Liquid AI 發布用於投機解碼的草稿模型 LFM3-DFlash2，能顯著加速 LFM3 系列模型。在 Galaxy S26 Ultra 上運行時，推論速度可突破每秒 200 token。",
-      "url": "https://gigazine.net/news/20261223-lfm3-dflash2/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T18:18:00+09:00",
-      "keywords": [
-        "Liquid AI",
-        "LFM3",
-        "投機解碼"
-      ],
-      "related": []
-    },
-    {
-      "title": "預測明年客製化 AI 晶片出貨量將超越 GPU，Google HBM 需求逼近 NVIDIA",
-      "summary": "市場研究指出，隨著大型雲端業者擴大自研晶片，明年客製化 AI 加速器出貨量將首度超越 GPU。其中 Google 對 HBM 的需求成長顯著，正快速拉近與 NVIDIA 的差距。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218789",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T18:17:58+09:00",
-      "keywords": [
-        "AI 晶片",
-        "GPU",
-        "HBM",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "美對中晶片出口管制法案引發歐洲與日本擔憂",
-      "summary": "美國參眾兩院接連通過強化對中AI半導體與設備出口管制的新法案，引發全球半導體市場的不確定性。由於法案要求盟國實施同等水準的管制，導致歐洲與日本等國擔憂當地半導體設備業將遭受衝擊。",
-      "url": "https://zdnet.co.kr/view/?no=20261223175158",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T18:17:31+09:00",
-      "keywords": [
-        "ASML",
-        "AI",
-        "半導體",
-        "出口管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN: ops-harness - 在單一地點管理多個專案，讓 AI 代理尋找正確專案接續工作",
-      "summary": "這是一個能將多個專案註冊到單一資料夾中，並讓 Claude Code 或 Codex 等 AI 代理接續工作的開發工具。工具會自動記錄狀態與工作記錄，讓不同的 AI 代理也能無縫接手彼此的工作。",
-      "url": "https://news.hada.io/topic?id=39555&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T18:05:37+09:00",
-      "keywords": [
-        "ops-harness",
-        "AI agent",
-        "Claude Code",
-        "Codex"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7735,7 +7612,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 6,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
