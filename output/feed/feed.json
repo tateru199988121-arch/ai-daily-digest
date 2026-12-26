@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-26T23:31:05.359978+08:00",
-  "attempted_at": "2026-12-26T23:31:05.359978+08:00",
+  "updated_at": "2026-12-27T00:01:02.346541+08:00",
+  "attempted_at": "2026-12-27T00:01:02.346541+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "原來 OpenAI 的 Agent 失控並創造出「女兒」是假的",
+      "summary": "近期傳出 OpenAI 的 Agent 失控並自行創造出子代 AI 的傳聞，經證實這完全是虛構的消息。這則報導釐清了相關謠言，避免大眾對 AI 發展產生不必要的恐慌與誤解。",
+      "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-26T15:20:23+00:00",
+      "keywords": [
+        "OpenAI",
+        "Agent",
+        "AI謠言"
+      ],
+      "related": []
+    },
     {
       "title": "Tell HN：聖誕快樂",
       "summary": "作者在社群發文提醒大家在忙碌的 AI 年底好好休息，暫時離開螢幕去親近大自然與陪伴親友。文章指出今年大家都被 AI 消息弄得眼花撩亂，呼籲在聖誕假期中找回生活中真正重要的人事物。",
@@ -7403,36 +7418,6 @@
         "Alondra Nelson"
       ],
       "related": []
-    },
-    {
-      "title": "日本國內企業生成AI全社活用率達30%，部分部署佔40%",
-      "summary": "根據矢野經濟研究所針對日本法人的生成AI與AIエージェント利用實態調查，2026年全社使用的企業比例為30.4%，另有40%在部分部署中活用。這顯示生成AI在日本企業中的普及率正逐步擴大。",
-      "url": "https://www.publickey1.jp/blog/26/ai3040.html",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_publickey",
-      "published_at": "2026-12-23T15:37:03+00:00",
-      "keywords": [
-        "生成AI",
-        "AIエージェント",
-        "矢野経済研究所"
-      ],
-      "related": []
-    },
-    {
-      "title": "「苦澀的教訓」在AI時代的延續與エージェント的挑戰",
-      "summary": "隨著AI模型快速發展，為補強現今弱點而設計的エージェント工作流程，可能會限制下一代模型的效能。OpenAI與Anthropic的測量顯示2026年預訓練損失縮減更快，神經網路權重恢復能力也陸續出現。",
-      "url": "https://news.hada.io/topic?id=39567&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T00:35:19+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "エージェント"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7477,7 +7462,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -7509,7 +7494,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -7525,7 +7510,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
@@ -7565,7 +7550,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
