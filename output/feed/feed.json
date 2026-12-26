@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T01:01:10.227558+08:00",
-  "attempted_at": "2026-12-27T01:01:10.227558+08:00",
+  "updated_at": "2026-12-27T01:32:13.133348+08:00",
+  "attempted_at": "2026-12-27T01:32:13.133348+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7252,50 +7252,6 @@
         "sentiment"
       ],
       "related": []
-    },
-    {
-      "title": "2027 年晶片短缺恐加劇，川普警告將發動大規模貿易戰",
-      "summary": "由於川普警告可能發動貿易戰，加上中國可能對稀土實施出口管制，全球晶片生產預計在 2027 年面臨更嚴峻的短缺。此趨勢將對全球科技產業供應鏈造成重大影響。",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-23T17:22:03+00:00",
-      "keywords": [
-        "Chips",
-        "Trade War",
-        "Supply Chain"
-      ],
-      "related": []
-    },
-    {
-      "title": "決策模型的推論工程",
-      "summary": "討論在決策模型中應用推論工程（Inference engineering）的技術與挑戰。這對於提升複雜 AI 系統在實務上的推理品質與穩定性相當關鍵。",
-      "url": "https://www.baseten.co/blog/inference-engineering-for-decision-models/",
-      "category": "研究",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-23T17:15:15+00:00",
-      "keywords": [
-        "Inference engineering",
-        "decision models"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：Firecrawl",
-      "summary": "Firecrawl 是一個能將網站內容轉換為乾淨 Markdown 或結構化數據的知識基礎設施，專為讓 AI agent 更聰明而設計。它能有效連接 agent 與網路，提供強大的網頁資料擷取與整合能力。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-23T17:08:24+00:00",
-      "keywords": [
-        "Firecrawl",
-        "TypeScript",
-        "agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7388,7 +7344,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
