@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-26T21:31:51.323318+08:00",
-  "attempted_at": "2026-12-26T21:31:51.323318+08:00",
+  "updated_at": "2026-12-26T22:01:28.732176+08:00",
+  "attempted_at": "2026-12-26T22:01:28.732176+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Tell HN：聖誕快樂",
+      "summary": "作者在社群發文提醒大家在忙碌的 AI 年底好好休息，暫時離開螢幕去親近大自然與陪伴親友。文章指出今年大家都被 AI 消息弄得眼花撩亂，呼籲在聖誕假期中找回生活中真正重要的人事物。",
+      "url": "https://news.hada.io/topic?id=39737&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 3,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T22:36:23+09:00",
+      "keywords": [
+        "社群",
+        "生活",
+        "AI 趨勢"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026年，工程師的績效評估改變了嗎？",
+      "summary": "《Staff Engineer》作者 Will Larson 與工程領導者探討了 2026 年的工程師績效評估標準。隨著 AI 使得撰寫評效變得容易，卻也讓「優秀工程師」的期待變得模糊，文章進一步探討了早期工程師如何掌握如「對齊 (Alignment)」等核心能力。",
+      "url": "https://news.hada.io/topic?id=39735&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T22:05:02+09:00",
+      "keywords": [
+        "工程師",
+        "績效評估",
+        "AI 時代"
+      ],
+      "related": []
+    },
     {
       "title": "安特洛佩克禁止外部使用 Claude 進行預訓練研究引發爭議",
       "summary": "美國 Anthropic 宣布新政策，禁止外部使用其次世代 Opus 等大型語言模型協助進行預訓練研究，但內部研究仍可使用。此舉被外界視為防範外部競爭者利用其模型進行研發的「踢掉梯子」作法，在 AI 業界引發軒然大波。",
@@ -16,6 +46,21 @@
         "Claude",
         "LLM",
         "AI 政策"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI Studio Showcase (djai) 應用程式集錦：免註冊即可在瀏覽器直接執行的 75 個韓文遊戲與 AI 應用",
+      "summary": "開發者收集了 75 個受 Google AI Studio 啟發而親手製作的網頁遊戲與 AI 應用程式。這些應用程式支援韓文介面且無需安裝或註冊即可執行，同時所有應用程式皆提供免 API 金鑰的展示與公開原始碼。這項資源讓使用者能輕鬆體驗各類動作、益智與繪圖等網頁小品。",
+      "url": "https://news.hada.io/topic?id=39733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T21:35:43+09:00",
+      "keywords": [
+        "Google AI Studio",
+        "AI 應用",
+        "開源"
       ],
       "related": []
     },
@@ -7435,53 +7480,6 @@
         "subscription"
       ],
       "related": []
-    },
-    {
-      "title": "開源 CLI 工具「Gauge」：免費驗證與分析 AI 編碼代理的運作",
-      "summary": "Gauge 是一款開源 CLI 工具，旨在協助開發者透過 Docker 虛擬環境測試與分析 AI 編碼代理的行為。該工具無需帳號即可使用，能有效幫助開發者識別 AI 在執行任務時的問題並進行反覆測試。",
-      "url": "https://gigazine.net/news/20261223-gauge/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T23:00:00+09:00",
-      "keywords": [
-        "Gauge",
-        "AI Coding Agent",
-        "Docker",
-        "CLI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show HN: Inferrax – 採用 Rust 與 Metal 4.1 的 LLM 引擎，可在 23 GiB 記憶體中運行 95B MoE 模型",
-      "summary": "開發者推出了基於 Rust 與 Metal 4.1 的大型語言模型引擎 Inferrax，能在 23 GiB 的資源下順暢運行 95B MoE 模型。這對於在特定硬體上提升大模型運行效率具有重要價值。",
-      "url": "https://github.com/erfanzar/inferrex",
-      "category": "開發工具",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-23T13:43:24+00:00",
-      "keywords": [
-        "Rust",
-        "Metal",
-        "LLM",
-        "MoE"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI探測器究竟是在區分誰寫的，還是何時寫的？",
-      "summary": "記者調查發現AI探測器Pangram會因文章內的時間年份或微小排版變動而產生極大誤判。這顯示現有AI檢測工具的準確度與運作機制仍有許多盲點與改善空間。",
-      "url": "https://news.hada.io/topic?id=39562&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T22:36:37+09:00",
-      "keywords": [
-        "AI 탐지기",
-        "Pangram",
-        "오탐"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7574,7 +7572,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
