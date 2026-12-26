@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26T16:39:04.999977+08:00",
-  "attempted_at": "2026-12-26T16:39:04.999977+08:00",
+  "updated_at": "2026-12-26T17:01:28.457444+08:00",
+  "attempted_at": "2026-12-26T17:01:28.457444+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Pomerado：透過自然言語指令將無 API 的網站轉換為 AI 代理專用 MCP 服務器",
+      "summary": "Pomerado 是一個開源工具，能根據自然言語指令分析沒有官方 API 的網站，並自動轉換為讓 AI 代理穩定運行的 MCP 服務器。這解決了傳統瀏覽器操作型代理每次都要靠 AI 判斷畫面所造成的速度與成本問題。",
+      "url": "https://gigazine.net/news/20261226-pomerado/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-26T18:00:00+09:00",
+      "keywords": [
+        "Pomerado",
+        "MCP",
+        "AI agent",
+        "API"
+      ],
+      "related": []
+    },
     {
       "title": "微軟使用 AI 程式碼代理重新開發 Windows 11 照片應用程式",
       "summary": "微軟利用 Claude Code 與 GitHub Copilot 等 AI 程式碼代理，在短短 5 週內完成了 Windows 11 照片應用程式갤러리 功能的重新開發。然而，開發速度加快也使得品質驗證成為了新的瓶頸，突顯出人工審查與驗證的重要性。",
@@ -7611,97 +7627,6 @@
         "Codex"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 發布 Claude Opus 5.6 使用指南，建議以目標導向取代指令導向",
-      "summary": "Anthropic 針對 Claude Opus 5.6 發布使用建議，強調應給予 AI 明確的目標與評估標準，而非繁瑣的操作步驟。這反映了 AI 自主解決問題能力提升後，人機協作模式的轉變。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218794",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T17:59:27+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "AI 協作"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hacker News 論壇發問：AI 安全與護欄最終是否會帶領我們走向反烏托邦？",
-      "summary": "HN 用戶在平台上發起討論，探討過度的 AI 安全機制與護欄政策，最終是否會對科技發展或社會造成反烏托邦的負面影響。這反映出開發者社群對於 AI 監管與自由度之間的矛盾與擔憂。",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-23T08:57:45+00:00",
-      "keywords": [
-        "AI Safety",
-        "Hacker News",
-        "Guardrails"
-      ],
-      "related": []
-    },
-    {
-      "title": "EDION 難波本店導入人形機器人進行接待，探討非賣品機器人的商業價值",
-      "summary": "日本家電量販店 EDION 在難波本店導入人形機器人進行客戶接待。此舉旨在探索非賣品機器人在實體零售場景中的實際應用與服務價值。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/23/news079.html",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T17:50:00+09:00",
-      "keywords": [
-        "EDION",
-        "人形機器人",
-        "零售"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google開發監督AI代理的工具，使提示詞注入成功率降至三分之一",
-      "summary": "Google 딥마인드 開發了一款能即時監督自律型 AI 代理行為的安全防護 AI，可在代理執行指令前判斷風險並進行攔截。這項技術在不影響正常作業的情況下，將提示詞注入攻擊的成功率大幅降低至三分之一，並已導入 Gemini 應用程式中。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
-      "category": "開發工具",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T17:48:07+09:00",
-      "keywords": [
-        "Google",
-        "AI 代理",
-        "提示詞注入",
-        "Gemini"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 升級 Office 增益集，ChatGPT 對話跨 Word、Excel、PowerPoint 無縫接續",
-      "summary": "OpenAI 更新了 Office 增益集，讓使用者能在不同 Office 軟體間無縫接續 ChatGPT 對話。這提升了 AI 在辦公生產力工具中的整合度。",
-      "url": "https://technews.tw/2026/12/23/continue-your-analysis-across-chatgpt-and-office/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T08:44:14+00:00",
-      "keywords": [
-        "OpenAI",
-        "Office",
-        "Productivity"
-      ],
-      "related": []
-    },
-    {
-      "title": "卡位高成長照護機器人市場！長聯科技 12/24 以每股 46 元登錄興櫃",
-      "summary": "長聯科技看好照護機器人市場潛力，將於 12 月 24 日登錄興櫃。此舉顯示台灣企業正積極投入 AI 機器人領域的商業化應用。",
-      "url": "https://finance.technews.tw/2026/12/23/care-robots/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T08:42:27+00:00",
-      "keywords": [
-        "Robotics",
-        "Healthcare",
-        "IPO"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7794,7 +7719,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
@@ -7818,7 +7743,7 @@
       "error": null
     },
     "kr_zdnet": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "kr_geeknews": {
