@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T04:01:50.422364+08:00",
-  "attempted_at": "2026-12-27T04:01:50.422364+08:00",
+  "updated_at": "2026-12-27T04:30:58.006935+08:00",
+  "attempted_at": "2026-12-27T04:30:58.006935+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7205,21 +7205,6 @@
         "Anthropic",
         "AI agents",
         "shadow company"
-      ],
-      "related": []
-    },
-    {
-      "title": "Tell HN：你無法使用 Claude 來提升你的 SaaS 安全性",
-      "summary": "有開發者在 Hacker News 上發文討論利用 Claude 改善 SaaS 安全性的限制與挑戰。這引發了關於 AI 在實際資安防護中能力邊界的討論。",
-      "url": "https://news.ycombinator.com/item?id=51028412",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-23T20:23:53+00:00",
-      "keywords": [
-        "Claude",
-        "SaaS",
-        "security"
       ],
       "related": []
     }
