@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26T16:01:25.261963+08:00",
-  "attempted_at": "2026-12-26T16:01:25.261963+08:00",
+  "updated_at": "2026-12-26T16:31:49.448649+08:00",
+  "attempted_at": "2026-12-26T16:31:49.448649+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "MiniMax 運用中國產設計工具完成 M4 AI 加速器設計與驗證",
+      "summary": "MiniMax 透過最新模型 M4 與中國產半導體設計自動化（EDA）工具，完成了 AI 加速器的設計與驗證，並已實際應用於 AI 模型推論。此舉結合了中國自研 AI 模型與半導體設計軟體，持續推進半導體技術的自主化發展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218881",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T17:25:24+09:00",
+      "keywords": [
+        "MiniMax",
+        "M4",
+        "EDA",
+        "AI 晶片"
+      ],
+      "related": []
+    },
     {
       "title": "螞蟻集團開源 Ling-3.3-flash，榮登全球開放模型智慧指數第二名",
       "summary": "中國螞蟻集團推出最新 AI 模型「Ling-3.3-flash」並採 MIT 授權開源，一舉登上全球開放權重模型智慧指數第二名。該模型為支援文字、圖像及影片輸入的 멀티모달 MoE 模型，展現強勁的研發實力。",
@@ -7701,129 +7717,6 @@
         "Max 方案"
       ],
       "related": []
-    },
-    {
-      "title": "Mistral 成立科學研究專門組織，並與三星、ASML 及 CERN 合作",
-      "summary": "法國 Mistral AI 宣佈成立科學研究組織「Mistral Discovery」，正式進軍 AI 科學研究領域。該組織將與三星、ASML 和 CERN 等機構合作，致力於開發低成本且對研究人員開放的科學 AI。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218820",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T17:21:35+09:00",
-      "keywords": [
-        "Mistral Discovery",
-        "Samsung",
-        "ASML",
-        "CERN"
-      ],
-      "related": []
-    },
-    {
-      "title": "99 美元的 iPhone 手機殼內建 AI 助理，Jarvis 能替你回訊息、操作 App",
-      "summary": "一款名為 Jarvis 的 iPhone 手機殼透過硬體整合 AI 助理，能協助用戶自動回覆訊息與操作 App。這為 AI 應用提供了新的硬體載體形式。",
-      "url": "https://ccc.technews.tw/2026/12/23/siri-has-a-new-rival-and-its-built-into-a-99-iphone-case/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T08:20:55+00:00",
-      "keywords": [
-        "Jarvis",
-        "iPhone",
-        "AI Assistant"
-      ],
-      "related": []
-    },
-    {
-      "title": "DeepSeek V4.1 Flash 奪下網路攻擊評測第一，開源模型攻擊能力急遽上升",
-      "summary": "根據最新的 CyberWarBench 評測，DeepSeek 的「V4.1 플래시 1214」在網路攻擊能力評估中獲得第一名。這顯示出即使是公開可下載的開源模型，也已經具備相當強大的攻擊能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218818",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T17:09:52+09:00",
-      "keywords": [
-        "DeepSeek",
-        "CyberWarBench",
-        "오픈 모델"
-      ],
-      "related": []
-    },
-    {
-      "title": "伺服器用DDR5記憶體現貨價格自高點下跌40%",
-      "summary": "受美國對中 AI 晶片出口管制升級影響，中國大型科技公司對伺服器記憶體的需求減少，甚至要求降價與縮減合約。這導致先前因 AI 基礎設施投資而暴漲的伺服器用 DDR5 記憶體現貨價格，近期從高點下跌超過 40%。",
-      "url": "https://zdnet.co.kr/view/?no=20261223155005",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T17:09:05+09:00",
-      "keywords": [
-        "DDR5",
-        "記憶體",
-        "AI 基礎設施",
-        "半導體"
-      ],
-      "related": []
-    },
-    {
-      "title": "告訴 Hacker News：Claude 正在阻止我的一切",
-      "summary": "有開發者在 Hacker News 上發文抱怨 Claude 阻止了其所有的操作或流程。這反映出開發者在使用 AI 服務時可能會遇到未預期的阻礙或限制。",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-23T08:07:08+00:00",
-      "keywords": [
-        "Claude",
-        "developer",
-        "Hacker News"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic：研究員每人 AI 使用量暴增 100 倍、程式碼產量增 150 倍",
-      "summary": "Anthropic 的內部報告顯示，今年研究員人均 AI agent 使用額度成長了 100 倍，代碼產量更達到過去平均的 150 倍。目前近半數的研發工作已達到由人類監督、AI 執行大部分任務的自動化水準。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218806",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T17:05:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "AI agent",
-        "R&D"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 稱「Gemini 4」推出後 Ultra 用戶訂閱數成長超過兩倍",
-      "summary": "Google 表示自推出 Gemini 4 系列模型後，最高級的 AI Ultra 訂閱數與 App 使用量皆創下歷史新高。這顯示出模型效能的顯著提升，成功帶動了付費訂閱用戶的成長。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218812",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T17:05:00+09:00",
-      "keywords": [
-        "Gemini 4",
-        "Google",
-        "AI Ultra"
-      ],
-      "related": []
-    },
-    {
-      "title": "아이티센集團公布 2027 年高階主管人事案，強化 AI 與數位金融業務",
-      "summary": "아이티센集團為因應以 AI 為核心的業務環境轉變，進行了 2027 年的高階主管人事調整。本次人事異動著重於重用具備技術專業的人才，並強化集團在 AI 轉型與數位金融領域的未來競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261223170406",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T17:04:33+09:00",
-      "keywords": [
-        "아이티센",
-        "AI 轉型",
-        "數位金融",
-        "人事異動"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7916,7 +7809,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
@@ -7940,7 +7833,7 @@
       "error": null
     },
     "kr_zdnet": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "kr_geeknews": {
