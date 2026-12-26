@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-26T21:00:47.390733+08:00",
-  "attempted_at": "2026-12-26T21:00:47.390733+08:00",
+  "updated_at": "2026-12-26T21:31:51.323318+08:00",
+  "attempted_at": "2026-12-26T21:31:51.323318+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "安特洛佩克禁止外部使用 Claude 進行預訓練研究引發爭議",
+      "summary": "美國 Anthropic 宣布新政策，禁止外部使用其次世代 Opus 等大型語言模型協助進行預訓練研究，但內部研究仍可使用。此舉被外界視為防範外部競爭者利用其模型進行研發的「踢掉梯子」作法，在 AI 業界引發軒然大波。",
+      "url": "https://zdnet.co.kr/view/?no=20261226213825",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-26T21:38:25+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "LLM",
+        "AI 政策"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國國防部將 AI 應用於全體網路作戰",
+      "summary": "美國國防部發布《2026年網路戰略》非機密摘要，計畫將 AI 與機器學習全面應用於軍事網路作戰並實現防禦自動化。同時，美方將擴大民間企業的角色，不僅提供技術，更委託其執行部分實際的軍事網路作戰。",
+      "url": "https://zdnet.co.kr/view/?no=20261226210021",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-26T21:00:21+09:00",
+      "keywords": [
+        "AI",
+        "國防部",
+        "網路作戰",
+        "Cyber Strategy"
+      ],
+      "related": []
+    },
     {
       "title": "德州推動禁止 AI 結婚與擁有財產，定調其為「產品而非人類」",
       "summary": "美國德州議員提出「AI 責任法」，旨在禁止 AI 結婚、擁有財產及獨立簽署合約。這項法案確立 AI 不具備法規上的法律人格，並明確規定若造成損害將追究個人與企業責任。",
@@ -7450,35 +7482,6 @@
         "오탐"
       ],
       "related": []
-    },
-    {
-      "title": "巨大的人工智慧恐慌即將來臨",
-      "summary": "本文探討了即將到來的人工智慧恐慌現象。這項議題對於理解社會與技術的衝擊十分重要。",
-      "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-23T13:24:42+00:00",
-      "keywords": [
-        "AI",
-        "产业趨势"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 5.6 取消保證 JSON 輸出並在失敗時向您收費",
-      "summary": "Claude 5.6 移除了保證輸出 JSON 的機制，並且在輸出失敗時仍然會向用戶收費。這項改變可能會影響依賴結構化輸出開發者的工作流程與成本控制。",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "category": "開發工具",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-23T13:19:20+00:00",
-      "keywords": [
-        "Claude",
-        "JSON",
-        "API"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7595,7 +7598,7 @@
       "error": null
     },
     "kr_zdnet": {
-      "count": 3,
+      "count": 5,
       "error": null
     },
     "kr_geeknews": {
