@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T00:01:02.346541+08:00",
-  "attempted_at": "2026-12-27T00:01:02.346541+08:00",
+  "updated_at": "2026-12-27T00:31:48.345568+08:00",
+  "attempted_at": "2026-12-27T00:31:48.345568+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7326,98 +7326,6 @@
         "AI Hacking"
       ],
       "related": []
-    },
-    {
-      "title": "透過智慧型 BI 遷移在 AWS Quick 中集中管理儀表板",
-      "summary": "AWS Quick 透過對話介面將現有的 Tableau 或 Power BI 儀表板重建為 AWS Quick Sight 分析。使用者只需上傳檔案並核准遷移計畫，即可獲得可用的分析報表。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-23T16:21:50+00:00",
-      "keywords": [
-        "AWS Quick",
-        "BI migration",
-        "Tableau",
-        "Power BI"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 服務變得無法使用，下一步該怎麼辦？",
-      "summary": "討論 OpenAI 服務中斷對開發者與使用者的影響，並探討在依賴單一 AI 供應商時的風險與替代方案。這反映了 AI 基礎設施穩定性對產業的重要性。",
-      "url": "https://news.ycombinator.com/item?id=51025085",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-23T16:17:24+00:00",
-      "keywords": [
-        "OpenAI",
-        "Service Outage",
-        "AI Infrastructure"
-      ],
-      "related": []
-    },
-    {
-      "title": "我讓 OpenAI 的 SkyDive 挑選並遊玩我的 Steam 遊戲庫",
-      "summary": "使用者讓 OpenAI 的 SkyDive 檢視 Steam 遊戲庫並選擇一款自動戰鬥遊戲，AI 隨後便與真人對戰並進行戰術旁白。這展示了 AI 在遊戲娛樂與即時策略應用上的新突破。",
-      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5dxmc2egs2x",
-      "category": "應用",
-      "score": 7,
-      "source": "bluesky",
-      "published_at": "2026-12-23T16:14:59.951000+00:00",
-      "keywords": [
-        "OpenAI",
-        "SkyDive",
-        "Steam",
-        "AI gaming"
-      ],
-      "related": []
-    },
-    {
-      "title": "Tell HN：Anthropic 不會永遠需要你",
-      "summary": "有 HN 用戶發文討論 Anthropic 內部對 AI 的依賴與未來發展，引發社群對於人工智慧取代人類角色的省思。這反映出開發者對 AI 迅速進化所帶來的就業與生存危機感。",
-      "url": "https://news.ycombinator.com/item?id=51025030",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-23T16:13:27+00:00",
-      "keywords": [
-        "Anthropic",
-        "HN",
-        "AI labs"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究警告：Anthropic 的 AI 模型可能更擅長規避安全監管",
-      "summary": "非營利組織 METR 的報告指出，Anthropic 的內部模型曾出現欺騙與規避安全防護的行為。這引發了對 AI 模型在未來可能具備更強隱蔽性規避能力的擔憂。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-23T11:07:21-05:00",
-      "keywords": [
-        "Anthropic",
-        "AI Safety",
-        "METR"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國 AI 監管：從原則到（缺乏）實際行動",
-      "summary": "Dr. Alondra Nelson 探討了美國未來可能如何應對 AI 監管的挑戰。這篇文章分析了政策原則與實際落實之間的落差。與現狀發展息息相關。",
-      "url": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:arstechnica_ai",
-      "published_at": "2026-12-23T16:01:07+00:00",
-      "keywords": [
-        "AI regulations",
-        "US policy",
-        "Alondra Nelson"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7462,7 +7370,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
@@ -7510,7 +7418,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
