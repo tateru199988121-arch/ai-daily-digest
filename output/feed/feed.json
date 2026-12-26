@@ -1,8 +1,68 @@
 {
-  "updated_at": "2026-12-27T07:11:41.645785+08:00",
-  "attempted_at": "2026-12-27T07:11:41.645785+08:00",
+  "updated_at": "2026-12-27T07:31:57.504468+08:00",
+  "attempted_at": "2026-12-27T07:31:57.504468+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "電通將內部諮詢管道統一至 Microsoft Teams，如何以 AI 重構 2.2 萬人的窗口？",
+      "summary": "電通利用 AI 將內部的 IT、會計、法務及總務諮詢窗口整合至 Microsoft Teams，由 AI 負責第一線回應。此舉旨在解決 IT 服務台每月約 3000 件諮詢所帶來的工具授權費與人力成本攀升問題。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-27T08:00:00+09:00",
+      "keywords": [
+        "電通",
+        "Microsoft Teams",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "專訪日立副社長阿部淳：探討 Physical AI 的願景、20 兆日圓市場與「暗黙知」的傳承",
+      "summary": "日立擁有 IT、OT 與產品的獨特優勢，副社長阿部淳在訪談中分享了日立在 Physical AI 領域的展望與現場變革。這項技術不僅備受 NVIDIA 執行長黃仁勳肯定，更被視為解決暗黙知傳承的重要關鍵。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news010.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-27T08:00:00+09:00",
+      "keywords": [
+        "日立",
+        "Physical AI",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "富士通社長時田隆仁：「Physical AI 才是日本的勝出之道」 與 NVIDIA 聯手挑戰「大腦」開發",
+      "summary": "擁有約 11 萬名員工的全球企業富士通正站在 Physical AI 的最前線，社長時田隆仁認為變革才剛到「第 5 合目」。他在訪談中分享了 AI 時代日本的致勝策略與下一個成長戰略。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news009.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-27T08:00:00+09:00",
+      "keywords": [
+        "富士通",
+        "Physical AI",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "帶你了解 Kioxia：前身為東芝記憶體的半導體巨頭為何成為熱門話題？「暴利」背後的理由是什麼？",
+      "summary": "源自東芝半導體記憶體事業的 Kioxia，在 2026 年因掌握 AI 需求而急遽成長並受到矚目。本文透過集結相關報導，探討該公司為何能在 AI 熱潮中躍居主角地位。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/27/news008.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-27T08:00:00+09:00",
+      "keywords": [
+        "Kioxia",
+        "半導體",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "生物學的慘痛教訓：增加運算量並不總是解答",
       "summary": "與圍棋AI可透過大量自我對弈增加運算量不同，生物學面臨實驗數據不足的問題，單靠運算難以彌補。候選物質在實驗室雖能強效結合標籤，但在細胞內可能無法正常發揮功能，且模擬器訓練出的模型也會繼承誤差與偏誤。",
@@ -7088,7 +7148,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "theverge_ai": {
@@ -7100,7 +7160,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
@@ -7156,7 +7216,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 0,
+      "count": 4,
       "error": null
     },
     "jp_publickey": {
