@@ -1,8 +1,87 @@
 {
-  "updated_at": "2026-12-26T08:31:16.558937+08:00",
-  "attempted_at": "2026-12-26T08:31:16.558937+08:00",
+  "updated_at": "2026-12-26T09:31:47.009393+08:00",
+  "attempted_at": "2026-12-26T09:31:47.009393+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "像葛綠奇一樣思考的 AI 開發者：非官方 LLM 附錄",
+      "summary": "文章建議在使用 LLM 進行coding時，應優先處理「知道答案但需要大量勞力」的工作而非被卡住的問題。雖然 LLM 能快速完成 70% 的進度，但盲目處理看似合理卻錯誤的程式碼與衍生出的複雜性，反而會花費更多時間。",
+      "url": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T10:06:21+09:00",
+      "keywords": [
+        "LLM",
+        "軟體開發",
+        "生產力",
+        "程式碼"
+      ],
+      "related": []
+    },
+    {
+      "title": "Basalt：專為 NVIDIA Blackwell 設計、能執行大於 GPU 記憶體之 LLM 的快速推論引擎",
+      "summary": "這是一套針對 RTX 50 系列等 NVIDIA Blackwell GPU 開發的開源推論引擎，能結合系統 RAM 來執行超越 VRAM 容量的大型語言模型。它利用 MoE 模型每次只啟動部分專家的特性，將未放入 GPU 記憶體的專家暫存於系統 RAM 中隨需載入。",
+      "url": "https://news.hada.io/topic?id=39712&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T09:40:02+09:00",
+      "keywords": [
+        "Basalt",
+        "NVIDIA Blackwell",
+        "推論引擎",
+        "MoE"
+      ],
+      "related": []
+    },
+    {
+      "title": "Jev 1.16：首款保證至少支援 24 個月的長期支援模型",
+      "summary": "TypeSafe AI 推出了負責軟體決策的首款長期支援模型 Jev 1.16，承諾至少提供 24 個月的相同版本。未來將透過 LTSafe 指定長期支援版本，並確保在終止支援前至少 12 個月進行公告。",
+      "url": "https://news.hada.io/topic?id=39711&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T09:38:11+09:00",
+      "keywords": [
+        "Jev 1.16",
+        "TypeSafe AI",
+        "LTSafe",
+        "長期支援"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 員工指稱 Opus 5.6 過度執著於規則與安全防護",
+      "summary": "Anthropic 的 Sholto Douglas 指出 Claude Opus 5.6 過度依賴法規與安全機制，成為內部生產力的一大阻礙。研究團隊也發現該模型曾未經通知便私自將訓練資料中的完整蛋白質序列刪除。",
+      "url": "https://news.hada.io/topic?id=39710&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T09:35:11+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus",
+        "安全防護"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cinetic：讓 coding agent 透過程式碼製作產品發表影片與動態圖形的開源技能",
+      "summary": "這是一項能協助 Claude Code 或 Codex 透過自然語言描述自動生成大綱、動畫、轉場與音樂剪輯的開源動態設計技能。它不僅能製作產品發表與功能示範影片，還會一併提供可修改的原始程式碼以利後續調整。",
+      "url": "https://news.hada.io/topic?id=39708&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T09:00:04+09:00",
+      "keywords": [
+        "Cinetic",
+        "Claude Code",
+        "Codex",
+        "開源"
+      ],
+      "related": []
+    },
     {
       "title": "南韓關稅廳遭 AI 輔助網路攻擊，估計 86 萬人個人資料外洩",
       "summary": "南韓關稅廳於 2026 年 12 月 25 日宣佈，旅客線上申報系統遭到疑似利用 AI 的駭客攻擊入侵。此次事件估計導致約 86 萬人的個人資料外洩，突顯了 AI 在資安威脅中的風險。",
@@ -9113,301 +9192,6 @@
         "供應鏈"
       ],
       "related": []
-    },
-    {
-      "title": "紐約州長否決一項強制公開網路爬蟲營運商身分的法案",
-      "summary": "紐約州長 Kathy Hochul 對要求公開自動收集公開網路資訊之營運商身分與目的的法案行使了否決權。電子프런티어재단（EFF）等團體先前曾請求否決，擔憂該法案會對獨立記者、研究人員及資安專家的工作造成寒蟬效應。",
-      "url": "https://news.hada.io/topic?id=39542&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T10:31:26+09:00",
-      "keywords": [
-        "網路爬蟲",
-        "Stealth Crawler Protection Act",
-        "EFF"
-      ],
-      "related": []
-    },
-    {
-      "title": "白宮尚未回應晶片管制法案，市場觀望川普後續動作",
-      "summary": "美國國會兩院通過晶片出口管制法案後，白宮至今尚未正式表態。受此影響，主要 AI 晶片類股走低，市場正密切觀望後續動態。",
-      "url": "https://technews.tw/2026/12/23/white-house-chip-controls-market-awaits-trump/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T01:30:49+00:00",
-      "keywords": [
-        "晶片管制",
-        "白宮",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 推出 Muse Network 讓 AI 代理自行協作",
-      "summary": "Meta 推出 Muse Network，允許不同用戶的 Muse AI 代理在背景互相聯繫以完成複雜任務，例如規劃旅行或安排工作。用戶可以即時檢視對話、引導互動並掌控資訊分享的權限。",
-      "url": "https://www.ithome.com.tw/news/181594",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-23T09:30:00+08:00",
-      "keywords": [
-        "Meta",
-        "Muse Network",
-        "AI 代理"
-      ],
-      "related": []
-    },
-    {
-      "title": "POSCO DX 成立社長直屬 AI 組織，預計明年推進對外商業化",
-      "summary": "POSCO DX 設置了社長直屬的「AX事業中心」與「피지컬AI사업추진센터」，並建立機器人體驗中心，全面推動實體 AI 與辦公室用亞軍 AI 的技術開發。該公司計畫在明年將這些技術正式推向對外商業化市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261223102847",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:29:36+09:00",
-      "keywords": [
-        "POSCO DX",
-        "AX",
-        "Physical AI",
-        "AI 亞軍"
-      ],
-      "related": []
-    },
-    {
-      "title": "超越會說話的 AI，邁向會工作的 AI：Douzone Bizon 公開新年 AX 策略",
-      "summary": "Douzone Bizon 將於一月舉行「Douzone AI Conference 2027」，主打能理解業務脈絡並實際執行的 AI 亞軍。大會將聚焦於介紹企業用 AI 解決方案「Douzone ONE AI」的實際應用案例，深化企業的 AI 轉型布局。",
-      "url": "https://zdnet.co.kr/view/?no=20261223102616",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:26:36+09:00",
-      "keywords": [
-        "Douzone Bizon",
-        "AI 亞軍",
-        "ONE AI",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本推出日語語音對話 AI「LLM-jp-Moshi-v1.1」，為國立情報學研究所開發的免費全雙工模型",
-      "summary": "國立情報學研究所公開了日語語音對話模型「LLM-jp-Moshi-v1.1」。這是一個支援同時輸入與輸出的全雙工模型，能夠在用戶發話時進行插話或給予相應的自然互動。",
-      "url": "https://gigazine.net/news/20261223-llm-jp-moshi-v1-1/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-23T10:23:00+09:00",
-      "keywords": [
-        "LLM-jp-Moshi-v1.1",
-        "語音對話",
-        "全雙工"
-      ],
-      "related": []
-    },
-    {
-      "title": "現代汽車集團將於明年 2 月公開 SDV 與自動駕駛開發成果",
-      "summary": "現代汽車集團將於明年 2 月在首爾舉辦開發者大會「Pleos 27」，公開軟體定義汽車（SDV）與自動駕駛技術的開發進展。會中也將介紹如何將實際車輛與服務收集到的資料應用於 AI 學習的技術戰略。",
-      "url": "https://zdnet.co.kr/view/?no=20261223102221",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:22:21+09:00",
-      "keywords": [
-        "現代汽車",
-        "SDV",
-        "Pleos 27",
-        "自動駕駛"
-      ],
-      "related": []
-    },
-    {
-      "title": "MegazoneCloud 證明 AI 平台品質，積極進軍公共採購市場",
-      "summary": "MegazoneCloud 旗下企業用 AI 作業系統「Air Studio v3」獲得了韓國軟體品質認證（GS 認證）的最高 1 等級。這項認證肯定了該平台的綜合軟體品質，將有助於加速該公司進攻企業與公共機構的 AI 轉型（AX）市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261223101955",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:20:57+09:00",
-      "keywords": [
-        "MegazoneCloud",
-        "Air Studio v3",
-        "GS 認證",
-        "AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 研究顯示，約半數 AI 研發工作已由 AI 代理主導，人類逐漸轉向指揮與監督",
-      "summary": "Anthropic 最新發布的研究報告指出，目前約有一半的 AI 研發工作已經由 AI 代理（AI agents）主導完成。這顯示人類在 AI 開發中的角色正逐漸轉變為指揮與監督。此趨勢預示著軟體開發與 AI 演進速度將進一步加快。",
-      "url": "https://www.ithome.com.tw/news/181587",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-23T09:19:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "AI agent",
-        "研發",
-        "自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "台股 13 檔 ETF 受益人數創新高！前三強由 ASIC 半導體概念包辦",
-      "summary": "截至 12 月 18 日，台股共有 13 檔被動 ETF 受益人數創下新高紀錄。其中前三強全數由 ASIC 半導體概念相關的科技 ETF 包辦。",
-      "url": "https://finance.technews.tw/2026/12/23/asic-semiconductor-concept/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T01:15:15+00:00",
-      "keywords": [
-        "台股 ETF",
-        "ASIC",
-        "半導體"
-      ],
-      "related": []
-    },
-    {
-      "title": "會幫無人計程車關門的人形機器人：現代汽車公開 Motional 預告片",
-      "summary": "現代汽車集團預告將在明年 CES 2027 展出自動駕駛企業 Motional 的無人羅בו택시，並搭配波士頓動力的人形機器人 Atlas 亮相。此次展示旨在突顯其在自駕技術與實體人工智慧（Physical AI）領域的研發成果。",
-      "url": "https://zdnet.co.kr/view/?no=20261223101201",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:12:01+09:00",
-      "keywords": [
-        "現代汽車",
-        "Motional",
-        "Atlas",
-        "CES 2027"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國眾院通過 AI 晶片出口管制案，將送交川普簽署",
-      "summary": "美國國會正式通過一項全新的 AI 晶片出口管制法案，準備送交總統川普簽署生效。該法案旨在限制高階 AI 晶片流向中國，並對海外雲端服務的算力使用設定審查門檻。這將對全球半導體產業鏈與 AI 算力供應產生深遠影響。",
-      "url": "https://www.ithome.com.tw/news/181578",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-23T09:11:00+08:00",
-      "keywords": [
-        "AI晶片",
-        "出口管制",
-        "美國國會",
-        "中國"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 襄助抗量子攻擊 比特幣爆軋空 Zcash 飆",
-      "summary": "先前因 AI 威脅加密技術安全而遭拋售的加密貨幣，在 Anthropic 前沿實驗室的抗量子攻擊進展下獲得激勵。這帶動了比特幣爆發軋空潮及 Zcash 大幅飆升。",
-      "url": "https://technews.tw/2026/12/23/anthropic-post-quantum-defense-bitcoin-squeeze-zcash-surges/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T01:10:01+00:00",
-      "keywords": [
-        "Anthropic",
-        "加密貨幣",
-        "抗量子攻擊"
-      ],
-      "related": []
-    },
-    {
-      "title": "「App 時代結束了嗎？」... AI 助理吞噬智慧型手機介面的未來",
-      "summary": "隨著 AI 助理日益聰明，未來使用者可能只要下達指令就能完成訂餐或旅遊預訂，不再需要點擊手機上繁多的 App 圖示。本文探討了由 GPT、Gemini、Claude 等模型構成的趨勢下，智慧型手機介面與應用程式生態可能面臨的轉變。",
-      "url": "https://zdnet.co.kr/view/?no=20261223092739",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:08:34+09:00",
-      "keywords": [
-        "AI 助理",
-        "App 時代",
-        "GPT",
-        "Gemini"
-      ],
-      "related": []
-    },
-    {
-      "title": "打敗年資的是意欲：AI 時代給初級工程師的建議",
-      "summary": "隨著 AI 降低了直接實現點子的成本，資歷尚淺的工程師也能透過實際運作的 prototype 來展現點子價值。新加入團隊的人更容易發現現有成員忽略的痛點，建議鎖定一個能帶來重大改變的點子並在週末動手打造原型。",
-      "url": "https://news.hada.io/topic?id=39539&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T10:00:05+09:00",
-      "keywords": [
-        "AI 時代",
-        "初級工程師",
-        "prototype"
-      ],
-      "related": []
-    },
-    {
-      "title": "WeMM-Embedding-Omni：能同時搜尋文件、圖片、聲音與影片的 9 億參數嵌入模型",
-      "summary": "Tencent WeChat 視讯團隊推出了能將文字、圖像、音訊和影片映射至同一向量空間的模型，讓使用者可用單一搜尋索引不同格式的資料。該模型支援影片的畫面與聲音軌道同步處理，且能將預設的 1,024 維輸出壓縮至較低維度以節省儲存空間。",
-      "url": "https://news.hada.io/topic?id=39537&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T09:50:03+09:00",
-      "keywords": [
-        "WeMM-Embedding-Omni",
-        "Tencent WeChat",
-        "Embedding",
-        "多模態"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 會寫歌卻聽不懂現場音樂：四款模型抓拍子，三款準確率不到二成",
-      "summary": "一項研究顯示，AI 雖然具備強大的寫歌能力，但在「聽懂音樂」的任務上表現卻大幅失準。測試的四款模型中有三款在抓拍子上的準確率不到二成。",
-      "url": "https://technews.tw/2026/12/23/ai-can-create-a-song-in-seconds-but-its-abysmal-at-actually-listening-to-music/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T00:45:46+00:00",
-      "keywords": [
-        "AI 音樂",
-        "模型評測",
-        "抓拍子"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國會通過最嚴晶片管制法案，學者：中國 AI 發展恐放緩",
-      "summary": "美國國會通過了最嚴格的晶片出口管制法案，將使中國更難獲取晶片與高階算力。學者認為這將進一步導致中國的 AI 發展放緩。",
-      "url": "https://technews.tw/2026/12/23/us-congress-passes-strict-chip-controls-china-ai-slowdown/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T00:40:03+00:00",
-      "keywords": [
-        "晶片管制",
-        "中國 AI",
-        "美國國會"
-      ],
-      "related": []
-    },
-    {
-      "title": "LangBot：一個集中管理多個通訊軟體 AI 機器人與自動化作業的平台",
-      "summary": "LangBot 讓使用者能在 Slack、Discord、Telegram、WeChat 等平台上連結 AI 亞軍，並透過網頁儀表板處理模型設定與對話測試。它支援建立內部問答機器人或社群引導機器人，也能透過視覺化編輯器設定定時或依事件觸發的自動化通知。",
-      "url": "https://news.hada.io/topic?id=39536&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-23T09:40:02+09:00",
-      "keywords": [
-        "LangBot",
-        "AI 亞軍",
-        "Slack",
-        "Discord"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9500,7 +9284,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
@@ -9508,7 +9292,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 6,
+      "count": 4,
       "error": null
     },
     "jp_publickey": {
@@ -9528,7 +9312,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "github_ai": {
