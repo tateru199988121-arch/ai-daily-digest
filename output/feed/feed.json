@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T01:32:13.133348+08:00",
-  "attempted_at": "2026-12-27T01:32:13.133348+08:00",
+  "updated_at": "2026-12-27T02:01:29.315599+08:00",
+  "attempted_at": "2026-12-27T02:01:29.315599+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -529,6 +529,21 @@
         "Anthropic",
         "AI model",
         "guardrails"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
+      "summary": "Firecrawl 是一個旨在讓 AI agents 更聰覺的知識基礎設施。它能將 agents 連接到網路以及各種資料庫中，提升其應用能力。",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-26T04:02:45+00:00",
+      "keywords": [
+        "Firecrawl",
+        "TypeScript",
+        "agents"
       ],
       "related": []
     },
@@ -7237,21 +7252,6 @@
         "AI security"
       ],
       "related": []
-    },
-    {
-      "title": "Show HN：追蹤 Hacker News 對 AI 實驗室及其模型的輿論",
-      "summary": "有開發者推出工具來追蹤 Hacker News 上關於各大 AI 實驗室與模型的社群輿論與評分。這項數據顯示出社群對不同 AI 模型的評價動態變化。",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "category": "應用",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-23T17:46:50+00:00",
-      "keywords": [
-        "HN",
-        "AI labs",
-        "sentiment"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7296,7 +7296,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
