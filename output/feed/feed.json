@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-26T15:31:26.137917+08:00",
-  "attempted_at": "2026-12-26T15:31:26.137917+08:00",
+  "updated_at": "2026-12-26T16:01:25.261963+08:00",
+  "attempted_at": "2026-12-26T16:01:25.261963+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "螞蟻集團開源 Ling-3.3-flash，榮登全球開放模型智慧指數第二名",
+      "summary": "中國螞蟻集團推出最新 AI 模型「Ling-3.3-flash」並採 MIT 授權開源，一舉登上全球開放權重模型智慧指數第二名。該模型為支援文字、圖像及影片輸入的 멀티모달 MoE 模型，展現強勁的研發實力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T16:48:14+09:00",
+      "keywords": [
+        "螞蟻集團",
+        "Ling-3.3-flash",
+        "Hugging Face",
+        "멀티모달"
+      ],
+      "related": []
+    },
+    {
+      "title": "騰西特推出 Hy4.1 Flash，強化文件編輯與前端開發效能",
+      "summary": "騰訊公開了提升文件編輯與前端開發性能的 Hy4.1 Flash 一般版與 INT4 量化版本權重。該模型採用 MoE 架構，支援高達 100 萬 Token 的上下文，能輸入文字與圖像並生成文字。",
+      "url": "https://news.hada.io/topic?id=39729&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-26T16:32:22+09:00",
+      "keywords": [
+        "Hy4.1 Flash",
+        "Tencent",
+        "MoE",
+        "開源模型"
+      ],
+      "related": []
+    },
     {
       "title": "Google Antigravity 聖誕夜重設 Gemini 額度，同步公布 2026 年度回顧",
       "summary": "Google 在 12 月 24 日聖誕夜重設了 Antigravity 的 Gemini 額度，每週更新時間維持不變，啟用後介面提示框左上角也會出現聖誕帽。同時官方也公布了 2026 年度回顧，指出全年累計進行了 304 次更新。",
@@ -15,6 +47,22 @@
         "Google",
         "Antigravity",
         "Gemini"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本編列 7 兆日圓預算，發展獨家 Physical AI 模型",
+      "summary": "日本政府針對在實體環境運作機械的 Physical AI 模型開發，編列了高達 8577 億日圓（約 7 兆日圓）的預算，為前一年的 2.2 倍。此舉旨在結合製造業與機器人優勢提升 AI 競爭力，並有效應對勞動力短缺問題。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218883",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T15:55:14+09:00",
+      "keywords": [
+        "Physical AI",
+        "日本",
+        "機器人",
+        "FRONTia"
       ],
       "related": []
     },
@@ -7776,112 +7824,6 @@
         "人事異動"
       ],
       "related": []
-    },
-    {
-      "title": "英飛凌加碼碳化矽布局，台廠加速拓展應用版圖",
-      "summary": "碳化矽（SiC）應用正從電動車擴展至 AI 資料中心。英飛凌透過與材料大廠合作，進一步鞏固其在功率半導體市場的地位。",
-      "url": "https://technews.tw/2026/12/23/infineon-silicon-carbide-taiwan-suppliers-opportunities/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T07:57:32+00:00",
-      "keywords": [
-        "SiC",
-        "Infineon",
-        "Data Center"
-      ],
-      "related": []
-    },
-    {
-      "title": "從雞蛋採集到滅火：公開國產 AI 半導體應用機器人實證成果",
-      "summary": "科學技術情報資訊部舉辦成果發表會，公開了利用國產 AI 半導體進行雞蛋辨識採集的養雞管理機器人及四足步行滅火機器人等成果。活動展示了今年推動的多項實證計畫與代表性產品，凸顯地端 AI 裝置的實際應用。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218798",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T16:55:00+09:00",
-      "keywords": [
-        "AI 반도체",
-        "機器人",
-        "온디바이스 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國疾病管制廳運用 AI 即時監控海外傳染病，推進 41 項疾病管理 AI轉型任務",
-      "summary": "韓國疾病管制廳建立新系統，利用 AI 即時蒐集並分析全球傳染病資訊以早期掌握國內移入風險。該機構審議通過中長期戰略，將於未來五年內推動 41 項細部任務以升級防疫與醫療應對。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218796",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T16:53:27+09:00",
-      "keywords": [
-        "AI",
-        "疾病管制廳",
-        "傳染病監控"
-      ],
-      "related": []
-    },
-    {
-      "title": "Figure 公開 400 台人形機器人同步學習設施，每 5 分鐘更新一次 AI",
-      "summary": "Figure AI 公開了名為「The Loop」的世界最大規模研究設施，讓 400 台人形機器人「F.03」在模擬家庭廚房中同步進行強化學習。個別機器人的經驗會被收集並重新訓練 AI 模型，僅需 5 分鐘就能將改善後的模型部署至所有機器人。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218809",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T16:46:25+09:00",
-      "keywords": [
-        "Figure AI",
-        "humanoid",
-        "reinforcement learning"
-      ],
-      "related": []
-    },
-    {
-      "title": "「不務正業」崛起... Wadiz 選出新年五大趨勢關鍵字",
-      "summary": "群眾募資平台 Wadiz 統計今年超過 1 萬筆的募資數據，歸納出明年的五大趨勢關鍵字，其中包括跨界品牌的「딴짓 브랜딩」以及深入日常的「口袋 AI」等。這些數據反映了消費者在內容收藏、副業及 AI 應用上的行為轉變。",
-      "url": "https://zdnet.co.kr/view/?no=20261223164329",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T16:43:29+09:00",
-      "keywords": [
-        "Wadiz",
-        "趨勢關鍵字",
-        "口袋 AI",
-        "群眾募資"
-      ],
-      "related": []
-    },
-    {
-      "title": "Crit Ventures 今年向 AI 投資 529 億韓元，佔總投資額 72%",
-      "summary": "創投公司 Crit Ventures 今年對 17 家 AI 企業總計投資 529 億韓元，佔其總投資額的 72% 左右。投資領域涵蓋 AI 基礎設施、物理 AI、AI 原生內容、產業特化 AI 以及醫療保健等五大領域。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218817",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-23T16:34:18+09:00",
-      "keywords": [
-        "Crit Ventures",
-        "investment",
-        "AI infrastructure"
-      ],
-      "related": []
-    },
-    {
-      "title": "個人 AI「Muse」在日本的用途是什麼？揭曉前三大應用",
-      "summary": "Meta 的 AI 代理「Muse」在日本被用於哪些領域，已由日本分公司代表對外說明。這有助於了解生成式 AI 代理在當地市場的實際落地情況與熱門需求。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004342/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T16:33:44+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7974,7 +7916,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
