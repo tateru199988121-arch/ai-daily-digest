@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-26T09:48:03.480048+08:00",
-  "attempted_at": "2026-12-26T09:48:03.480048+08:00",
+  "updated_at": "2026-12-26T10:01:25.230163+08:00",
+  "attempted_at": "2026-12-26T10:01:25.230163+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "微軟研究：16個程式碼代理運作6小時，超越單一代理96小時表現",
+      "summary": "MS, 코딩 에이전트 16개로 96시간 작업 성능 6시간 만에 추월",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218878",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T10:49:14+09:00",
+      "keywords": [
+        "Microsoft",
+        "Multi-agent",
+        "Agensh 1.5",
+        "AI Coding"
+      ],
+      "related": []
+    },
     {
       "title": "研究指出教育用 AI 챗봇 反而妨礙學習，降低青少年認知能力",
       "summary": "根據《BMC Medicine》刊登的研究顯示，使用教育用 AI 챗봇的 10 青少年在認知能力檢測中得分顯著較低。這表明過度依賴 AI 學習工具可能會對學生的認知發展帶來負面影響。",
@@ -31,6 +47,36 @@
         "軟體開發",
         "生產力",
         "程式碼"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 卡通：資深 IT 人 Bob 在大 AI 代理時代的選擇",
+      "summary": "[AI카툰] Bob, Senior IT guy - 밥, 대AI에이전트 시대 그의 선택은",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218869",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "keywords": [
+        "AI Agent",
+        "IT",
+        "漫畫"
+      ],
+      "related": []
+    },
+    {
+      "title": "內面地圖繪製：尋找自我的地圖",
+      "summary": "[내면 지도 그리기] 48 Inner Mapping: 나를 찾는 지도",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218847",
+      "category": "應用",
+      "score": 3,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-26T10:00:00+09:00",
+      "keywords": [
+        "自我探索",
+        "年度計畫",
+        "AI 學習"
       ],
       "related": []
     },
@@ -139,6 +185,21 @@
         "AI 安全",
         "超智慧",
         "監管"
+      ],
+      "related": []
+    },
+    {
+      "title": "LLM 中的邪惡吸引子狀態",
+      "summary": "Evil Attractor States in LLMs",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-25T23:17:07+00:00",
+      "keywords": [
+        "LLM",
+        "AI Safety",
+        "Attractor States"
       ],
       "related": []
     },
@@ -9085,98 +9146,6 @@
         "배경훈"
       ],
       "related": []
-    },
-    {
-      "title": "黃仁勳再喊美國晶片稱霸全球，盼 AI 技術市占高達 9 成",
-      "summary": "在美國國會收緊晶片出口管制之際，輝達執行長黃仁勳公開呼籲美國應掌握全球 AI 主導權。他並期盼美國晶片與 AI 技術的市占率能高達 9 成。",
-      "url": "https://technews.tw/2026/12/23/jensen-huang-us-chip-supremacy-ai-market-share-90-percent/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-23T02:00:05+00:00",
-      "keywords": [
-        "黃仁勳",
-        "輝達",
-        "晶片霸權"
-      ],
-      "related": []
-    },
-    {
-      "title": "Rebellions 將於「CES 2027」公開 AI Agent 資安技術",
-      "summary": "AI 基礎設施軟體企業 Rebellions 宣布將連續 5 年參加 CES 2027 展覽。本次展覽主題聚焦於 AI Agent 的資安策略與安全執行技術。",
-      "url": "https://zdnet.co.kr/view/?no=20261223105757",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:58:33+09:00",
-      "keywords": [
-        "Rebellions",
-        "CES 2027",
-        "Backend.AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gemini 網頁版開始整合 Chat 與 Task 模式，由系統自動判斷處理方式",
-      "summary": "Google 開始在 Gemini 網頁版中將聊天與任務模式合而為一，讓系統自動判斷使用者的請求該如何處理，同時保留手動切換的設定選項。目前僅部分使用者能看到此功能，全面開放時間與手機版時程尚未公布。",
-      "url": "https://www.inside.com.tw/article/43231-google-gemini-web-merge-chat-task-modes-no-manual-switch",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-23T09:58:00+08:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "Chat",
-        "Task"
-      ],
-      "related": []
-    },
-    {
-      "title": "音樂 Natalie 針對「禁止使用 AI 投票」發出警告，Meta「Muse」大量參與抽獎活動引發關注",
-      "summary": "利用 AI 亞軍代辦網路抽獎或投票的現象正在擴大，其中被頻繁用於此類用途的工具被認為是 Meta 的個人 AI 亞軍「Muse」。對此，日本媒體「音樂 Natalie」特別針對相關現象發出注意呼籲。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/23/2000004321/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-23T10:54:26+09:00",
-      "keywords": [
-        "Meta",
-        "Muse",
-        "AI 亞軍",
-        "音樂 Natalie"
-      ],
-      "related": []
-    },
-    {
-      "title": "CJ CheilJedang 為官方購物網 CJ The Market 導入 AI 應用",
-      "summary": "CJ CheilJedang 正全面升級其官方電商平台 CJ The Market，導入自家的設計系統以統一介面。同時，該公司將擴大在服務營運與內容企劃中應用 AI，提升用戶體驗與工作效率。",
-      "url": "https://zdnet.co.kr/view/?no=20261223101603",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:52:09+09:00",
-      "keywords": [
-        "CJ CheilJedang",
-        "CJ The Market",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "HP 韓國推出入門級筆電「OmniBook 5 Air 14 AI」",
-      "summary": "HP 韓國推出針對辦公與學習市場的入門級 AI 筆電 OmniBook 5 Air 14 AI。該筆電內建支援 Windows AI 功能的處理器，並強調輕薄便攜與高性價比。",
-      "url": "https://zdnet.co.kr/view/?no=20261223104904",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-23T10:49:23+09:00",
-      "keywords": [
-        "HP",
-        "OmniBook 5 Air 14 AI",
-        "NPU"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9221,7 +9190,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
@@ -9269,7 +9238,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
