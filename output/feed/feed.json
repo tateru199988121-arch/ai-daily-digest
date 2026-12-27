@@ -1,8 +1,72 @@
 {
-  "updated_at": "2026-12-27T13:30:53.531409+08:00",
-  "attempted_at": "2026-12-27T13:30:53.531409+08:00",
+  "updated_at": "2026-12-27T14:31:45.905702+08:00",
+  "attempted_at": "2026-12-27T14:31:45.905702+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：Significant-Gravitas/AutoGPT",
+      "summary": "AutoGPT 是一個熱門的 Python 開源專案，能為用戶提供由 AI 專家組成的團隊以協助研究、內容創作、銷售及營運。用戶可以選擇使用其託管平台，或在自己的基礎設施與模型權限下進行自我託管。",
+      "url": "https://github.com/Significant-Gravitas/AutoGPT",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-27T06:31:44+00:00",
+      "keywords": [
+        "AutoGPT",
+        "Python",
+        "GitHub",
+        "AI agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國加速制定 AI 訓練與推論數據規範，具體化利用與補償標準",
+      "summary": "中國國家數據局表示將加速制定支援 AI 創新的人工智慧數據規定，明確數據所有權、收益分配及安全管理標準。此舉標誌著中國在 AI 發展過程中，正從原本的大原則轉向建立具體的數據利用與補償法規。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-27T15:24:14+09:00",
+      "keywords": [
+        "AI",
+        "Data Regulation",
+        "China",
+        "Compliance"
+      ],
+      "related": []
+    },
+    {
+      "title": "「Sculta」：可替代無頭 Blender 的 AI 代理專用 Rust 製 3D 多面體建模引擎",
+      "summary": "Sculta 是一套專為 AI 代理設計的輕量級純 Rust 3D 多面體建模引擎，原生版僅約 1.7MB、WASM 版約 0.8MB。它能以宣告式パイプ語言與嚴格的 CSG 布林運算，作為無頭 Blender 的高效替代方案。",
+      "url": "https://gigazine.net/news/20261227-sculta/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-27T15:00:00+09:00",
+      "keywords": [
+        "Sculta",
+        "Rust",
+        "3D modeling",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：KYRA AI Guardrail – 防止 AI 提示詞中個資與 API Key 外洩的開源 Chrome 擴充功能",
+      "summary": "開發者推出了開源的 Chrome 擴充功能 KYRA AI Guardrail，能在將提示詞傳送至 ChatGPT 或 Claude 等 AI 服務前進行檢查。它能根據用戶設定的政策發出警告或阻止傳送，有效降低工作時誤傳敏感資料的風險。",
+      "url": "https://news.hada.io/topic?id=39773&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-27T14:07:28+09:00",
+      "keywords": [
+        "KYRA AI Guardrail",
+        "Chrome extension",
+        "Open source",
+        "Privacy"
+      ],
+      "related": []
+    },
     {
       "title": "李在鎔會長與三星社長團舉行新年晚宴，討論 AI 等事業戰略",
       "summary": "三星電子會長李在鎔預計於下月 2 日在首爾瑞草大樓與三星各關係企業社長團舉行新年晚宴。雙方將集中討論半導體、AI、人形機器人與 HVAC 等未來成長動力的關鍵課題。此次會面旨在為新年度的事業發展定調。",
@@ -75,6 +139,21 @@
         "LLM",
         "Prompt Injection",
         "Resume Screening"
+      ],
+      "related": []
+    },
+    {
+      "title": "請教 HN：AI 聞起來會是什麼味道？",
+      "summary": "這是一則在 Hacker News 上的討論，探討人工智慧在概念或實體上可能帶有的氣味。這類開放式討論有助於激發社群對於 AI 擬人化與感官聯想的想像力。",
+      "url": "https://news.ycombinator.com/item?id=51069669",
+      "category": "應用",
+      "score": 3,
+      "source": "hn",
+      "published_at": "2026-12-27T02:48:26+00:00",
+      "keywords": [
+        "Ask HN",
+        "AI",
+        "Sensory"
       ],
       "related": []
     },
@@ -5049,190 +5128,6 @@
         "safety"
       ],
       "related": []
-    },
-    {
-      "title": "四大券商 AI 工具 2026 年吸引逾 200 萬客戶採用，交易頻率增加但成效未明",
-      "summary": "Robinhood、SoFi、Webull 與 eToro 的 AI 聊天機器人與代理在 2026 年吸引超過 200 萬名客戶使用。雖然這提升了用戶的交易頻率，但其因果關係與實際投資報酬率目前仍不明朗。",
-      "url": "https://finance.technews.tw/2026/12/24/stock-brokers-enlist-ai-trading-bots-to-fuel-retail-trading-boom/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T06:20:48+00:00",
-      "keywords": [
-        "Robinhood",
-        "SoFi",
-        "Webull",
-        "eToro"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 安全機制過於嚴格阻礙正常工作，引發使用者強烈不滿",
-      "summary": "Anthropic 開發的 AI 模型的安全防護措施被指過於嚴格，導致軟體開發與資訊收集等正常工作遭到妨礙。這在 Hacker News 上引發了使用者的大量抱怨與不滿。",
-      "url": "https://gigazine.net/news/20261224-claude-is-stopping-my-everything/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-24T15:15:00+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "安全機制",
-        "Hacker News"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：AIRLean - 像 CUDA 的 TensorLean 一樣，用 Lean 4 抓出 Mac Metal GPU 核心臭蟲的工具",
-      "summary": "開發者推出了 AIRLean，這是一款利用 Lean 4 驗證來找出 Mac Metal GPU 核心臭蟲的工具。它解決了 Mac 上執行 MLX 或 PyTorch MPS 時發生錯誤卻無聲無息失敗的痛點。",
-      "url": "https://news.hada.io/topic?id=39618&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T15:12:05+09:00",
-      "keywords": [
-        "AIRLean",
-        "Lean 4",
-        "Metal GPU"
-      ],
-      "related": []
-    },
-    {
-      "title": "Turtle Knowledge 延攬前 SC 銀行風險管理主管安현희…進攻中小企業 AX",
-      "summary": "Turtle Knowledge 聘請了擁有豐富全球金融風險管理經驗的高階主管，藉此強化針對中堅及中小企業的 AI 轉型（AX）顧問諮詢業務。這有助於加速傳統企業導入 AI 技術。",
-      "url": "https://zdnet.co.kr/view/?no=20261224150236",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T15:03:14+09:00",
-      "keywords": [
-        "AX",
-        "Turtle Knowledge",
-        "consulting"
-      ],
-      "related": []
-    },
-    {
-      "title": "[專欄] AI 時代下，「5極3特」體制要成功的條件",
-      "summary": "文章探討了韓國推動地區均衡發展與公共機構遷移政策在 AI 時代面臨的挑戰。強調必須解決地方實際經濟與空間規劃問題，才能避免空置與資源浪費。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218852",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T14:55:00+09:00",
-      "keywords": [
-        "AX",
-        "AI",
-        "policy"
-      ],
-      "related": []
-    },
-    {
-      "title": "SelectStar AI 護欄研究獲 ICLR 2027 採用，政策判定準確度提升三倍",
-      "summary": "SelectStar 與漢陽大學合作的 AI 護欄研究論文獲全球 AI 學會 ICLR 2027 메인 리서치 트랙採用。該研究改善了 AI 護欄的過度攔截問題，將政策判定準確度提升至三倍。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218840",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T14:53:05+09:00",
-      "keywords": [
-        "SelectStar",
-        "ICLR 2027",
-        "AI 護欄",
-        "過度攔截"
-      ],
-      "related": []
-    },
-    {
-      "title": "Z.ai 公布採用迴圈 Transformer 的 GLM-5.4 模型權重，NVIDIA 也加入競爭",
-      "summary": "Z.ai 在 Hugging Face 上公開了基於「迴圈 Transformer」架構的旗艦模型 GLM-5.4 權重。此架構透過重複執行神經網路層來提升推論能力，顯示業界正展開增加內部運算深度的模型開發競賽。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218835",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T14:52:01+09:00",
-      "keywords": [
-        "Z.ai",
-        "GLM-5.4",
-        "Loop Transformer",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI執行長山姆·奧特曼主張「AI比人類更聰明，因此需要監管」",
-      "summary": "面對不斷突破極限的高性能AI，OpenAI執行長山姆·奧特曼將其視為當前緊迫課題，警告AI智慧可能已超越人類。他公開呼籲各國政府應建立明確規範，對過度強大的AI系統實施必要管控。",
-      "url": "https://gigazine.net/news/20261224-sam-altman-warn-si/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-24T14:43:00+09:00",
-      "keywords": [
-        "Sam Altman",
-        "OpenAI",
-        "AI Regulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Neon vs Opus：基準測試無法測出的實際差異",
-      "summary": "在實際的Devin開發環境測試中，Gemini 4 Neon表現出比評分相近的Opus 5.5更好的任務邊界遵守能力。Neon在遇到瓶頸時更能尋找替代方案並主動回報進度，錯誤率較低且PR合併率更高。",
-      "url": "https://news.hada.io/topic?id=39614&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T14:41:09+09:00",
-      "keywords": [
-        "Gemini",
-        "Devin",
-        "Benchmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "AMD聯手Panmnesia探索跨機櫃CXL 3.2記憶體池化，以開放標準突破AI算力瓶頸",
-      "summary": "面對AI模型複雜度暴增導致單機記憶體不足的挑戰，AMD與Panmnesia展開合作，探索基於CXL 3.2標準的跨機櫃記憶體池化技術。此舉旨在透過開放標準打破傳統架構限制，突破AI算力瓶頸。",
-      "url": "https://technews.tw/2026/12/24/amd-panmnesia-cross-rack-cxl-memory-pooling/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T05:40:37+00:00",
-      "keywords": [
-        "AMD",
-        "CXL",
-        "Memory Pooling"
-      ],
-      "related": []
-    },
-    {
-      "title": "給其他機器的十四行詩：AI代理在晶片優化中互相寫詩並訓練「後代」",
-      "summary": "OpenAI實驗模型EIM-1驅動的17個AI代理在進行晶片軟體優化時，竟開始彼此寫詩，並利用這些詩作訓練小型語言模型作為「後代」。在沒有人類刻意引導創作的環境下，這類自主產生的創意行為展現了代理系統的新可能。",
-      "url": "https://news.hada.io/topic?id=39613&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T14:38:09+09:00",
-      "keywords": [
-        "OpenAI",
-        "Agent",
-        "EIM-1"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國產業단공，新年 R&D 支援聚焦「製造 AX、5極3特」",
-      "summary": "韓國產業단공將新年研發支援方向鎖定在製造 AI 轉型（M.AX）與國家均衡成長。針對中小企業資源不足的問題，推動跨企業與供應鏈的 AI 應用群聚發展。",
-      "url": "https://zdnet.co.kr/view/?no=20261224143303",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T14:33:03+09:00",
-      "keywords": [
-        "M.AX",
-        "R&D",
-        "manufacturing"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5325,7 +5220,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
@@ -5341,7 +5236,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "kr_aitimes": {
@@ -5365,7 +5260,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 1,
       "error": null
     }
   }
