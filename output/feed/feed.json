@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T17:31:14.118102+08:00",
-  "attempted_at": "2026-12-27T17:31:14.118102+08:00",
+  "updated_at": "2026-12-27T18:01:39.561918+08:00",
+  "attempted_at": "2026-12-27T18:01:39.561918+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -4857,82 +4857,6 @@
         "WebMCP"
       ],
       "related": []
-    },
-    {
-      "title": "筆電尺寸的開放模型落後 11 個月追平最先端 AI，2027 年中旬可在筆電上執行 Claude Fable 5 級別的 AI",
-      "summary": "非營利研究機構 Epoch AI 的研究人員報告指出，筆電大小的開放權重模型大約落後最先端 AI 模型 11 個月。這顯示輕量化與高效能的開放模型正逐步縮短與頂尖 AI 的差距。",
-      "url": "https://gigazine.net/news/20261224-frontier-ai-laptop-open-models/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-24T19:00:00+09:00",
-      "keywords": [
-        "Open Model",
-        "Epoch AI",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 正在為人們帶來極端的未來震撼",
-      "summary": "歷史學家 Louis Hyman 的經歷凸顯了 AI 快速發展帶來的震撼感，當人類在放鬆時，AI 已經在背景處理複雜任務。這種現象讓大眾深刻感受到技術變遷對生活與工作的巨大衝擊。",
-      "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:mit_tr_ai",
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "keywords": [
-        "AI 衝擊",
-        "未來震撼",
-        "Claude"
-      ],
-      "related": []
-    },
-    {
-      "title": "遭遇逆風，技嘉葉培城喊沒有在怕：明年仍要高度成長",
-      "summary": "面對 AI 伺服器產業面臨的出口管制與市場不確定性逆風，技嘉董事長葉培城在尾牙致詞時展現信心，表示明年公司仍要追求高度成長。這顯示台灣硬體大廠在應對總體環境挑戰時的積極態度。",
-      "url": "https://finance.technews.tw/2026/12/24/2026-gigabyte/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T09:44:19+00:00",
-      "keywords": [
-        "技嘉",
-        "AI 伺服器",
-        "葉培城"
-      ],
-      "related": []
-    },
-    {
-      "title": "「當AI與科技藝術相遇」...「AICON SEOUL」31日舉辦",
-      "summary": "2026首爾콘的AI特化專案「AICON SEOUL」將於31日在東大門設計廣場（DDP）登場。本屆主題為「42 Society: Beyond AI, Toward Humanity」，邀請全球AI藝術家與創作者探討技術巔峰下的人性本質。這項活動結合了科技與藝術，展現AI在創意領域的最新應用與人文思考。",
-      "url": "https://zdnet.co.kr/view/?no=20261224184337",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T18:43:37+09:00",
-      "keywords": [
-        "AICON SEOUL",
-        "AI",
-        "科技藝術",
-        "首爾콘"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 與 Codex 推出音效生成功能，可創建音效與 BGM 等內容",
-      "summary": "OpenAI 宣布改善 ChatGPT 與 Codex 的聲音生成功能，讓使用者能利用專門為音訊生成打造的模型。這項功能可用於替現有專案新增音效或從頭創作新的聲音內容。",
-      "url": "https://gigazine.net/news/20261224-chatgpt-codex-sound-generation/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-24T18:37:00+09:00",
-      "keywords": [
-        "ChatGPT",
-        "Codex",
-        "OpenAI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5017,7 +4941,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -5025,11 +4949,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "jp_itmedia_ai": {
@@ -5053,7 +4977,7 @@
       "error": null
     },
     "kr_geeknews": {
-      "count": 3,
+      "count": 1,
       "error": null
     },
     "github_ai": {
