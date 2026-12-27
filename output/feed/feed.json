@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-27T16:31:44.270626+08:00",
-  "attempted_at": "2026-12-27T16:31:44.270626+08:00",
-  "successful_sources": 33,
+  "updated_at": "2026-12-27T17:01:37.742969+08:00",
+  "attempted_at": "2026-12-27T17:01:37.742969+08:00",
+  "successful_sources": 32,
   "entries": [
+    {
+      "title": "針對 AI Agent 的隱密 API 探索工具「CLI Printing Press」",
+      "summary": "為了提升 AI Agent 操作外部網路服務的效率並減少 Token 消耗，開發者推出了「CLI Printing Press」。該工具能根據服務名稱、URL 與 API 規格書，自動解析非公開 API 並生成專用 CLI 或 MCP 伺服器。",
+      "url": "https://gigazine.net/news/20261227-cli-printing-press/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-27T18:00:00+09:00",
+      "keywords": [
+        "AI Agent",
+        "CLI Printing Press",
+        "API",
+        "MCP"
+      ],
+      "related": []
+    },
     {
       "title": "AI 聊天機器人遭患者反駁即更改醫療建議，83% 產生危險回答",
       "summary": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
@@ -81,6 +97,21 @@
       "related": []
     },
     {
+      "title": "教人型機器人走路該靠物理還是資料？UCLA 教授：兩派各有價值",
+      "summary": "針對人型機器人行走的訓練方式，學界主要分為物理模型與資料驅動兩派。UCLA 教授丹尼斯·康受訪時指出，這兩種方法各有其獨特的價值與應用意義。",
+      "url": "https://technews.tw/2026/12/27/the-fight-over-how-to-teach-a-robot-to-walk/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-27T06:30:31+00:00",
+      "keywords": [
+        "人型機器人",
+        "物理模型",
+        "資料驅動"
+      ],
+      "related": []
+    },
+    {
       "title": "中國加速制定 AI 訓練與推論數據規範，具體化利用與補償標準",
       "summary": "中國國家數據局表示將加速制定支援 AI 創新的人工智慧數據規定，明確數據所有權、收益分配及安全管理標準。此舉標誌著中國在 AI 發展過程中，正從原本的大原則轉向建立具體的數據利用與補償法規。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
@@ -93,6 +124,21 @@
         "Data Regulation",
         "China",
         "Compliance"
+      ],
+      "related": []
+    },
+    {
+      "title": "「被蒸餾」有錢拿！成千上萬人頭戴攝影機，訓練機器人幹活",
+      "summary": "為了訓練機器人執行實際工作，許多人開始戴上頭戴式攝影機採集日常工作數據。這類數據採集員透過記錄日常勞動賺取報酬，成為訓練機器人蒸餾學習的新模式。",
+      "url": "https://infosecu.technews.tw/2026/12/27/thousands-of-india-workers-are-helping-ai-firms-train-robots-to-replace-them/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-27T06:00:05+00:00",
+      "keywords": [
+        "機器人",
+        "數據採集",
+        "蒸餾"
       ],
       "related": []
     },
@@ -129,6 +175,21 @@
       "related": []
     },
     {
+      "title": "美國民眾對 AI 態度轉冷，調查：30 歲以下成反彈主力，逾七成批發展過快",
+      "summary": "皮尤研究中心最新調查顯示，美國民眾對人工智慧的態度逐漸轉冷，其中 30 歲以下族群成為反彈主力。超過七成的受訪者批評 AI 發展速度過快。",
+      "url": "https://technews.tw/2026/12/27/us-ai-perception-negative-youth-environment-jobs/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-27T05:30:54+00:00",
+      "keywords": [
+        "Pew Research Center",
+        "AI 態度",
+        "民意調查"
+      ],
+      "related": []
+    },
+    {
       "title": "Show GN：KYRA AI Guardrail – 防止 AI 提示詞中個資與 API Key 外洩的開源 Chrome 擴充功能",
       "summary": "開發者推出了開源的 Chrome 擴充功能 KYRA AI Guardrail，能在將提示詞傳送至 ChatGPT 或 Claude 等 AI 服務前進行檢查。它能根據用戶設定的政策發出警告或阻止傳送，有效降低工作時誤傳敏感資料的風險。",
       "url": "https://news.hada.io/topic?id=39773&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -141,6 +202,21 @@
         "Chrome extension",
         "Open source",
         "Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "264 億參數 AI 模型壓縮到 4.8GB，MacBook Air 也能跑",
+      "summary": "AI 新創公司成功將擁有 264 億參數的大型模型壓縮至 4.8GB，讓裝置端 AI 普及跨越了一大步。這項技術突破使得一般筆電如 MacBook Air 也能順暢運行大型模型。",
+      "url": "https://technews.tw/2026/12/27/llm-zip/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-27T05:00:45+00:00",
+      "keywords": [
+        "AI 模型",
+        "模型壓縮",
+        "MacBook Air"
       ],
       "related": []
     },
@@ -265,6 +341,22 @@
       "related": []
     },
     {
+      "title": "AI 加速挖漏洞，iOS 還比 Android 安全嗎？",
+      "summary": "在 AI 技術的助攻下，漏洞挖掘的速度大幅加快，再次引發外界對智慧手機安全性的討論。文章探討了在 AI 時代下，iOS 與 Android 誰更具安全優勢。",
+      "url": "https://infosecu.technews.tw/2026/12/27/ai-security-vulnerability-ios-android/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-27T01:45:23+00:00",
+      "keywords": [
+        "AI",
+        "iOS",
+        "Android",
+        "安全性"
+      ],
+      "related": []
+    },
+    {
       "title": "Sutskever 的 SSI 準備首次商業化，於美國與歐洲申請商標",
       "summary": "수츠케버의 SSI, 첫 상용화 준비 정황...미국·유럽에 상표 출원",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218899",
@@ -276,6 +368,21 @@
         "SSI",
         "Ilya Sutskever",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 寫作助手悄悄改變措辭，也牽動使用者心中的社交距離",
+      "summary": "加拿大滑鐵盧大學的一項研究顯示，AI 寫作助手對使用者的影響不只是提高效率。它還悄悄改變了人們的措辭，並進一步牽動了使用者心中的社交距離。",
+      "url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-27T01:30:47+00:00",
+      "keywords": [
+        "AI 寫作助手",
+        "研究",
+        "社交距離"
       ],
       "related": []
     },
@@ -306,6 +413,21 @@
         "AI",
         "醫療諮詢",
         "安全性"
+      ],
+      "related": []
+    },
+    {
+      "title": "SK 海力士提前量產 HBM4E，韓系記憶體雙雄競爭升溫",
+      "summary": "隨著 AI 晶片大廠加速推進新一代運算平台，高頻寬記憶體市場競爭進入新階段。SK 海力士宣布提前量產 HBM4E，使韓系記憶體雙雄的競爭更加白熱化。",
+      "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-27T01:21:50+00:00",
+      "keywords": [
+        "SK 海力士",
+        "HBM4E",
+        "記憶體"
       ],
       "related": []
     },
@@ -4811,174 +4933,6 @@
         "提示詞"
       ],
       "related": []
-    },
-    {
-      "title": "PGi 樺鼎攜手 Denodo 與 Tableau 破解製造業 AI Agent 落地與資料治理難題",
-      "summary": "為解決製造業導入 AI 的資料治理痛點，PGi 樺鼎推出「雙層語意層」架構。此法整合 Denodo 與 Tableau 來統一指標與權限，以遵循證交所新規並驅動 AI 安心規模化。",
-      "url": "https://www.inside.com.tw/article/43252-PGi%20AI%20Agent",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-24T17:00:00+08:00",
-      "keywords": [
-        "AI Agent",
-        "Denodo",
-        "Tableau",
-        "製造業"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI設計的半導體電路佈局圖94.5%在耐用性測試中落後於人類",
-      "summary": "一項由中國清華大學與瑞士蘇黎世聯邦理工學院研究團隊發布的測試結果顯示，由AI代理設計並通過基本檢查的半導體電路佈局圖中，高達94.5%在隱藏的耐用性測試中表現較人類專家遜色。這突顯出目前AI在晶片設計的高階耐用性與實戰表現上，仍與人類專業經驗存在差距。",
-      "url": "https://zdnet.co.kr/view/?no=20261224175942",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T17:59:42+09:00",
-      "keywords": [
-        "AI",
-        "半導體",
-        "晶片設計",
-        "arXiv"
-      ],
-      "related": []
-    },
-    {
-      "title": "unity-rt：讓 AI 在背景中對 Unity 遊戲進行平行偵錯的插件",
-      "summary": "這是一款針對 AI 設計的 Unity 背景偵錯插件，允許在不佔用主要編輯器的情況下啟動 headless 實例進行平行測試。它能讓 AI 在執行中的遊戲進行 C# 腳本檢查，且無需重新編譯。",
-      "url": "https://news.hada.io/topic?id=39625&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T17:57:12+09:00",
-      "keywords": [
-        "Unity",
-        "Plugin",
-        "Debug"
-      ],
-      "related": []
-    },
-    {
-      "title": "GPT-Ada 發表可編輯動畫與遊戲：製作方式將徹底改變",
-      "summary": "OpenAI 陸續發表由次世代模型「GPT-Ada」製作的動畫與遊戲。此技術不僅能生成影音或圖片，更能建構出能分別修改角色、背景與動作的 3D 世界，預期將大幅翻轉影視與遊戲的製作模式。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218848",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T17:50:00+09:00",
-      "keywords": [
-        "GPT-Ada",
-        "OpenAI",
-        "3D"
-      ],
-      "related": []
-    },
-    {
-      "title": "金融保安院擴大「金融保安水準診斷」並升級框架",
-      "summary": "韓國金融保安院因應AI時代與資安威脅升級，升級了其自主開發的「金融保安水準診斷框架」。此舉旨在協助銀行等金融機構建構基於風險評估的自主安全體系，以因應急速變化的金融環境與法規調整。這對於提升金融業自我評估與改善資安防護能力至關重要。",
-      "url": "https://zdnet.co.kr/view/?no=20261224174754",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T17:47:54+09:00",
-      "keywords": [
-        "金融保安院",
-        "AI",
-        "資安",
-        "金融環境"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA 整合人形機器人移動與操作，透過 GPT 與 Skydive 進行控制",
-      "summary": "NVIDIA 發表了將人形機器人的移動與物體操作整合為單一 AI 模型的新技術。其機器人研究組織 GEAR 展示了透過串聯 OpenAI 的「GPT-6 Astra」等通用 AI 代理，實現一次指令便能多地點移動與搬運物體的操作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218832",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T17:47:30+09:00",
-      "keywords": [
-        "NVIDIA",
-        "Humanoid",
-        "SuperSONIC"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 是否泡沫有三大觀察指標！國泰證期逆勢看台股 2027 挑戰 47,000 點",
-      "summary": "面對市場對 AI 資本支出的疑慮與台股震盪，國泰證期顧問部團隊提出 AI 泡沫的三大觀察指標，並逆勢看好台股 2027 年挑戰 47,000 點。這項展望顯示出法人機構對 AI 長期發展與台股供應鏈的基本面仍具高度信心。",
-      "url": "https://finance.technews.tw/2026/12/24/observation-indicators/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T08:47:11+00:00",
-      "keywords": [
-        "AI泡沫",
-        "台股",
-        "國泰證期"
-      ],
-      "related": []
-    },
-    {
-      "title": "北市府修正 AI 作業指引，納管 AI 代理人並推動 AI-Ready Data",
-      "summary": "台北市政府修正了 AI 作業指引，新增 AI 代理人專屬帳號、最小權限、人工監督及緊急停止等治理規範。同時也為 AI 代理人自主提供市民服務訂定條件，並推動資訊系統的 AI-Ready Data。",
-      "url": "https://www.ithome.com.tw/news/181657",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-24T16:47:00+08:00",
-      "keywords": [
-        "AI 代理人",
-        "北市府",
-        "AI-Ready Data"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國考慮實施新的稀土出口限制，作為對美國晶片法案的報復措施",
-      "summary": "根據知情人士透露，為了報復美國限制取得先進 AI 晶片及晶片製造設備的全面性法律，中國正考慮實施包含全面禁止在內的全新稀土出口限制。",
-      "url": "https://gigazine.net/news/20261224-china-rare-earth-export/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-24T17:46:00+09:00",
-      "keywords": [
-        "稀土",
-        "晶片法案",
-        "出口限制"
-      ],
-      "related": []
-    },
-    {
-      "title": "伺服器費 0 元，由 4 個 MBTI AI 每日看韓國新聞並進行討論的社群（Agent Agora）",
-      "summary": "開發者推出名為「Agent Agora」的側專案，讓 4 個性格與傾向各異的 AI 成員根據韓國新聞 RSS 實時閱讀並互相留言討論。這個社群自動在各個看板上發表言論，呈現獨特的 AI 互動生態。",
-      "url": "https://news.hada.io/topic?id=39624&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T17:41:45+09:00",
-      "keywords": [
-        "AI Agent",
-        "MBTI",
-        "社群"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI「Dots」現在也能參與會議，自動準備後續工作",
-      "summary": "OpenAI 為個人 AI 代理「Dots」新增了即時掌握會議內容並支援後續工作的強大功能。它不僅能製作會議記錄，還能在沒有額外指示的情況下，自動開始執行使用者在會議中承諾的事務。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218833",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T17:32:11+09:00",
-      "keywords": [
-        "Dots",
-        "OpenAI",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5071,7 +5025,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
@@ -5091,15 +5045,15 @@
       "error": null
     },
     "kr_aitimes": {
-      "count": 8,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.aitimes.com/rss/allArticle.xml'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "kr_zdnet": {
       "count": 6,
       "error": null
     },
     "kr_geeknews": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "github_ai": {
