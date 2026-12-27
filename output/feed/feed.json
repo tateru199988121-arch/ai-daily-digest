@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-27T15:31:44.659080+08:00",
-  "attempted_at": "2026-12-27T15:31:44.659080+08:00",
+  "updated_at": "2026-12-27T16:01:37.232034+08:00",
+  "attempted_at": "2026-12-27T16:01:37.232034+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "AI 製造的虛假論文引用急劇增加，近半數逃過同行評審",
+      "summary": "研究指出，LLM 製造不存在的參考文獻情況正在激增，去年主要學術資料庫估計出現超過 12 萬件假引用。追蹤結果顯示，其中將近一半的假引用甚至在同儕審查（Peer Review）階段也未被發現，嚴重扭曲科學紀錄。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218895",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-27T16:52:01+09:00",
+      "keywords": [
+        "LLM",
+        "幻覺",
+        "學術論文"
+      ],
+      "related": []
+    },
+    {
+      "title": "哈佛與史丹佛研究人員批評 Claude 生物學假說：是在浪費時間",
+      "summary": "針對 Anthropic 投入資金支持的 AI 生成生物學假說，來自哈佛大學與史丹福大學的研究人員提出強烈批評。他們指出 Claude 雖然具備基本生物學知識，但卻產出忽略現實的假說，恐導致科學家浪費時間與研究資源。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218898",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-27T16:37:10+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "生物學"
+      ],
+      "related": []
+    },
+    {
+      "title": "特斯拉將 Grok 語音控制擴大至 FSD，動口就能開始駕駛",
+      "summary": "特斯拉將車內 AI 助理 Grok 的語音控制功能擴展至 FSD，用戶只要說出目的地就能直接開始行駛，還能在途中更改路徑或速度設定。這項新功能隨著 FSD v15.2 的發布率先推送給部分早期測試者，讓車輛互動更加智慧化。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218900",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-27T16:07:58+09:00",
+      "keywords": [
+        "特斯拉",
+        "Grok",
+        "FSD"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：Significant-Gravitas/AutoGPT",
       "summary": "AutoGPT 是一個熱門的 Python 開源專案，能為用戶提供由 AI 專家組成的團隊以協助研究、內容創作、銷售及營運。用戶可以選擇使用其託管平台，或在自己的基礎設施與模型權限下進行自我託管。",
@@ -5009,36 +5054,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "SK海力士買下首爾江南前美蒂恩酒店舊址，推進興建新大樓",
-      "summary": "SK海力士為了確保業務據點，正式簽約買下位於首爾江南區的前美蒂恩酒店舊址以興建新大樓。此舉有助於擴展其在首爾的辦公與研發能量，強化企業營運布局。",
-      "url": "https://zdnet.co.kr/view/?no=20261224163746",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T16:40:45+09:00",
-      "keywords": [
-        "SK하이닉스",
-        "신사옥",
-        "반도체"
-      ],
-      "related": []
-    },
-    {
-      "title": "World Labs 推出單張圖片生成都市級 3D 空間模型，騰訊也加入戰局",
-      "summary": "World Labs 發布了全新世界模型「Martel」，僅需一張圖片就能在約一分鐘內生成 10 公尺規模的 3D 空間。同時騰訊也展示了運用編程代理生成與修改 3D 空間的世界模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218851",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T16:34:19+09:00",
-      "keywords": [
-        "World Labs",
-        "Martel",
-        "3D"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5083,7 +5098,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
