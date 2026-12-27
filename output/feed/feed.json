@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T23:32:03.764628+08:00",
-  "attempted_at": "2026-12-27T23:32:03.764628+08:00",
+  "updated_at": "2026-12-28T00:01:17.262508+08:00",
+  "attempted_at": "2026-12-28T00:01:17.262508+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -47,6 +47,22 @@
         "AI",
         "Sanseido",
         "新詞"
+      ],
+      "related": []
+    },
+    {
+      "title": "Nvidia AI 晶片使用全球 6-9% 的 EUV 產能，高於 2023 年的 1%",
+      "summary": "根據報導，Nvidia 的 AI 晶片消耗的極紫外光（EUV）微影設備產能顯著增長，從 2023 年的 1% 大幅攀升至 6-9%。這反映出全球對 AI 晶片的需求急遽擴張，並對半導體供應鏈產生重大影響。此趨勢凸顯了 AI 硬體製造規模的快速擴大。",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-27T13:29:24+00:00",
+      "keywords": [
+        "Nvidia",
+        "AI chips",
+        "EUV",
+        "semiconductor"
       ],
       "related": []
     },
@@ -4673,22 +4689,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "Ask HN：租用配備 256GB RAM 的 Apple Studio M5 Ultra 是最佳 AI 訂閱選擇嗎？",
-      "summary": "Hacker News 上有用戶詢問，租用高階硬體是否比一般雲端 AI 訂閱更具性價比。這反映出開發者在尋找本地或替代方案來運行大型 AI 模型。對於有大量運算需求的開發者來說，這是一個關於硬體成本與效能權衡的討論。",
-      "url": "https://news.ycombinator.com/item?id=51039208",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-24T15:58:39+00:00",
-      "keywords": [
-        "Apple Studio",
-        "M5 Ultra",
-        "RAM",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4733,7 +4733,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
