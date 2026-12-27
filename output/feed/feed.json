@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T09:32:14.000135+08:00",
-  "attempted_at": "2026-12-27T09:32:14.000135+08:00",
+  "updated_at": "2026-12-27T10:01:37.137229+08:00",
+  "attempted_at": "2026-12-27T10:01:37.137229+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -6142,146 +6142,6 @@
         "紐約時報"
       ],
       "related": []
-    },
-    {
-      "title": "內蒙古簽約 34 GW 資料中心僅建成 4 GW，變電站與配電瓶頸拖慢中國 AI 基建擴張",
-      "summary": "研究機構指出內蒙古雖已簽約大量資料中心容量，但實際建成比例極低。主要受限於變電站與配電瓶頸，嚴重拖慢了中國整體 AI 基礎設施的擴張速度。",
-      "url": "https://technews.tw/2026/12/24/power-grid-bottlenecks-are-already-slowing-chinas-massive-34-gigawatt-ai-data-center-buildout-in-inner-mongolia/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T02:00:05+00:00",
-      "keywords": [
-        "資料中心",
-        "內蒙古",
-        "AI 基建",
-        "電力瓶頸"
-      ],
-      "related": []
-    },
-    {
-      "title": "登陸科斯塔克市場的 Zennon 加速 AI 平台擴展與獲利能力",
-      "summary": "Zennon 正式在韓國科斯塔克（Kosdaq）市場掛牌上市，並由其實體 AI「GenP」參與敲鐘儀式。公司未來將透過此次上市加速推動 AI 平台事業擴展及強化獲利能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261224105659",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T10:57:10+09:00",
-      "keywords": [
-        "Zennon",
-        "Kosdaq",
-        "GenP",
-        "AI Platform"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 Muse 準備報稅，拍照上傳收據即可自動登錄至 freee 會計並完成分錄",
-      "summary": "用戶只要下達「把照片裡的收據全部註冊到 freee 會計」等自然語言指令，就能自動進行交易註冊等報稅準備工作。這項應用大幅簡化了會計與記帳流程，提升工作效率。應用",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/24/2000004365/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-24T10:53:17+09:00",
-      "keywords": [
-        "Muse",
-        "freee会計",
-        "AI 應用",
-        "報稅自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 執行長 Sam Altman 提案設立新聯邦機構，為 AI 的「聰明程度」設定上限",
-      "summary": "OpenAI 執行長 Sam Altman 在 X 上提案設立美國聯邦新機構來監督最先進的 AI，並賦予其設定能力上限、強制提交安全案例及檢查等權限。他主張未來甚至需要對 AI 相對於人類的聰明程度設定上限，並希望藉此主導國際標準的制定。產業",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004364/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-24T10:51:08+09:00",
-      "keywords": [
-        "Sam Altman",
-        "OpenAI",
-        "AI 監管",
-        "安全標準"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 報告指出 OSS 掃描器已提交超過 2 萬筆開源漏洞修補",
-      "summary": "Anthropic 推出的免費 AI 安全掃描服務 OSS Scanner 在發表兩個月內已被用於 594 個專案。該工具總共協助各開源專案產出了 2 萬 1,337 件修補程式。",
-      "url": "https://gigazine.net/news/20261224-oss-scanner-report/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-24T10:51:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "OSS Scanner",
-        "Security Patch"
-      ],
-      "related": []
-    },
-    {
-      "title": "逾半英美企業曾發生 AI 代理資安事件，僅 6% 能在一小時內撤銷權限",
-      "summary": "資安調查指出，雖然超過半數英美企業遭遇過 AI 代理資安事故，但近九成未指定專責人員管理。此外，僅有 6% 的企業能在失控時於一小時內撤銷系統存取權限。",
-      "url": "https://www.ithome.com.tw/news/181632",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-24T09:46:00+08:00",
-      "keywords": [
-        "AI Agent",
-        "Security",
-        "Gravitee"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 時代開發者徵才大不同，IT 產業四大代表分享人才樣貌",
-      "summary": "隨著人工智慧普及，軟體產業的工作方式與招募環境正經歷轉變。韓國人工智慧與軟體產業協會（KOSA）透過官方 YouTube 頻道公開了 IT 企業代表們探討 AI 時代企業環境變化與人才樣貌的內容。",
-      "url": "https://zdnet.co.kr/view/?no=20261224103812",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T10:38:45+09:00",
-      "keywords": [
-        "AI",
-        "KOSA",
-        "軟體開發",
-        "徵才"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon Bedrock AgentCore 開始支援第三方資安護欄",
-      "summary": "Amazon Bedrock AgentCore 現在支援第三方 guardrails，讓開發者能將既有的安全檢查套用至 AI 代理的提示詞、模型回應與工具互動。系統會在代理程式碼之外做出最終的允許或拒絕決策。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-24T01:38:04+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "AgentCore",
-        "Guardrails"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 公布密碼學研究筆記，以 MIT 或 CC0 1.0 授權開源",
-      "summary": "Anthropic 將密碼學研究過程中的草稿與構想公開至 crypto-notes 儲存庫，藉此促進學界討論。這些未經完全琢磨的筆記採用開放授權供大眾使用。",
-      "url": "https://news.hada.io/topic?id=39598&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T10:34:26+09:00",
-      "keywords": [
-        "Anthropic",
-        "Cryptography",
-        "Open Source"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6326,7 +6186,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hf_papers": {
