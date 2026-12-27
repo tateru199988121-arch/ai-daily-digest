@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T11:31:08.615539+08:00",
-  "attempted_at": "2026-12-27T11:31:08.615539+08:00",
+  "updated_at": "2026-12-27T12:01:05.995506+08:00",
+  "attempted_at": "2026-12-27T12:01:05.995506+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -5475,143 +5475,6 @@
         "3SAT"
       ],
       "related": []
-    },
-    {
-      "title": "NVIDIA 今年對 AI 生態系投資至少 93 兆韓元，明年投資速度備受關注",
-      "summary": "數據顯示 NVIDIA 今年在 AI 生態系中投資了至少 700 億美元，獲得「AI 中央銀行」的稱號。隨著主要 AI 企業對其依賴加深，預期明年 NVIDIA 可能會篩選投資對象並減少直接資金支援。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218827",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T12:59:35+09:00",
-      "keywords": [
-        "NVIDIA",
-        "AI 投資",
-        "生態系"
-      ],
-      "related": []
-    },
-    {
-      "title": "KTR與電氣產業振興會簽署協議，強化電氣產業品質競爭力",
-      "summary": "南韓化學融合試驗研究院（KTR）與韓國電氣產業振興會攜手合作，旨在為相關企業提供試驗認證與海外進步支援。雙方將在物理AI、軟體試驗認證及標準化等領域展開緊密合作，助推產業升級。",
-      "url": "https://zdnet.co.kr/view/?no=20261224125852",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T12:58:52+09:00",
-      "keywords": [
-        "KTR",
-        "Certification",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "K內容之後換K平台...南韓媒體法規也將重寫",
-      "summary": "南韓ICT產業在2026年迎來AI走出實驗室、重塑產業與日常的關鍵轉折點。隨著AI半導體、雲端與機器人等成為成長引擎，各領域正圍繞著「AI代理」與邊緣AI重新設計商業模式，政府也正著手重組相關法規與平台策略。",
-      "url": "https://zdnet.co.kr/view/?no=20261218210310",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T12:58:50+09:00",
-      "keywords": [
-        "ICT",
-        "AI Agent",
-        "South Korea"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國企業簽署 6,800 億韓元採購受管制的 NVIDIA 晶片合約，透過公開資訊揭露",
-      "summary": "企業公開資訊顯示，中國企業在過去三年內簽署了總額超過 5 億美元的合約，以購買美國出口管制對象的 NVIDIA AI 晶片與伺服器。這顯示即使是美國未曾批准出口的最新 AI 晶片也能在公開資料中被發現，引發外界對出口管制實效性的質疑。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218824",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-24T12:46:59+09:00",
-      "keywords": [
-        "NVIDIA",
-        "AI 晶片",
-        "出口管制"
-      ],
-      "related": []
-    },
-    {
-      "title": "如何使用 500 筆答案資料訓練專屬的決策模型",
-      "summary": "在需要大量重複相同判斷的業務中，相較於通用 LLM，直接訓練業務專屬的決策模型更具優勢。決策模型作為一種通用分類器，能返回給定選項為正確答案的機率，而非生成自由形式的文字。",
-      "url": "https://news.hada.io/topic?id=39609&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T12:41:49+09:00",
-      "keywords": [
-        "Decision Model",
-        "LLM",
-        "OpenRouter"
-      ],
-      "related": []
-    },
-    {
-      "title": "詢問 Hacker News：大家使用 DeepSeek Harness 的體驗如何？",
-      "summary": "DeepSeek Harness（DSH）在首次公開時曾引起廣泛討論，但此後相關消息與使用心得卻相當稀少。本文探討持續使用該工具的使用者實際經驗與反饋。",
-      "url": "https://news.hada.io/topic?id=39608&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T12:38:49+09:00",
-      "keywords": [
-        "DeepSeek Harness",
-        "DSH",
-        "GitHub"
-      ],
-      "related": []
-    },
-    {
-      "title": "SK 海力士宣布 2027 年投資 100 億美元，布局 AI 與半導體",
-      "summary": "韓國晶片大廠SK海力士宣布，將於2027年透過一檔管理型基金投入100億美元。此舉旨在持續擴大其在AI與半導體領域的戰略布局與技術發展。",
-      "url": "https://technews.tw/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T03:35:57+00:00",
-      "keywords": [
-        "SK Hynix",
-        "AI",
-        "Semiconductor"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral 成立 AI 科學研究團隊 Discovery，攜手研究機構開發開放模型",
-      "summary": "Mistral AI 宣佈成立科學研究團隊 Mistral Discovery，並與 CERN、ASML 等機構合作開發物理模擬與數學推理模型。同時官方宣稱旗下的 Mistral 5 Flash 以極低成本在國際數學奧林匹亞題庫測試中獲得滿分。",
-      "url": "https://www.inside.com.tw/article/43244-mistral-discovery-ai-science-research-team-open-models-cern-asml",
-      "category": "新模型",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-24T11:35:00+08:00",
-      "keywords": [
-        "Mistral Discovery",
-        "Mistral AI",
-        "CERN",
-        "ASML"
-      ],
-      "related": []
-    },
-    {
-      "title": "近萬項惡意 AI 技能湧入 skills.sh 平臺，攻擊者企圖搶占排行榜散布竊資程式",
-      "summary": "資安公司 JFrog 發現攻擊者大量建立假冒熱門工具的 AI 技能並推升排行榜，藉此誘使 AI 程式開發代理執行惡意程式。這會導致 Windows 使用者瀏覽器密碼、Cookie 及加密貨幣錢包資料外洩。",
-      "url": "https://www.ithome.com.tw/news/181638",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-24T11:34:00+08:00",
-      "keywords": [
-        "skills.sh",
-        "JFrog",
-        "malicious AI skills",
-        "infostealer"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5704,7 +5567,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
