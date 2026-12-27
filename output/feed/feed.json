@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-27T18:01:39.561918+08:00",
-  "attempted_at": "2026-12-27T18:01:39.561918+08:00",
+  "updated_at": "2026-12-27T18:31:20.417694+08:00",
+  "attempted_at": "2026-12-27T18:31:20.417694+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "EU 獨自開發的 AI「EUROPA」將於數月內公開，挑戰美中前端模型競爭",
+      "summary": "歐盟支持的獨自 AI 模型「EUROPA」預計在數月內推出初期版本，旨在確保歐洲的技術主權與產業競爭力。該聯盟利用歐洲超級電腦（如德國的 JUPITER）進行模型訓練，期望打破美中在前沿 AI 領域的壟斷。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-27T18:46:39+09:00",
+      "keywords": [
+        "EU",
+        "EUROPA",
+        "AI model",
+        "JUPITER"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本年度代表字「gyurareru」，指因 AI 而失去工作",
+      "summary": "日本選出了年度代表字「gyurareru」，這是一個用來形容因人工智慧發展而面臨失業風險的新詞彙。這反映出社會大眾對 AI 技術普及所帶來的就業衝擊感到高度關注與憂慮。",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-27T09:16:39+00:00",
+      "keywords": [
+        "Japan",
+        "AI",
+        "employment"
+      ],
+      "related": []
+    },
     {
       "title": "騰訊推出 업무 특화 5종 등 신규 AI 모델 및 오픈 가중치 공개",
       "summary": "騰訊公開了業務特化 AI 模型 'Hy4.1 플래시'의 가중치를 공개했다. 해당 모델은 2200억 개의 매개변수와 100만 토큰의 컨텍스트 창을 지원하며 문서, 스프레드시트 처리 및 컴퓨터 제어 능력을 강화했다.",
@@ -277,6 +308,21 @@
         "AI 模型",
         "模型壓縮",
         "MacBook Air"
+      ],
+      "related": []
+    },
+    {
+      "title": "Intel GPU D270：為演進中的 AI 模型準備的軟體",
+      "summary": "Intel 發布了針對 GPU 的 D270 軟體更新，以支援不斷演進的 AI 模型需求。這項更新有助於提升硬體在處理各類 AI 工作負載時的效能與相容性。",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-27T04:46:00+00:00",
+      "keywords": [
+        "Intel",
+        "GPU",
+        "AI models"
       ],
       "related": []
     },
@@ -4827,36 +4873,6 @@
         "保險 AI"
       ],
       "related": []
-    },
-    {
-      "title": "Show GN：水彩工坊 - 透過調配顏料來製作指定顏色的網頁遊戲",
-      "summary": "開發者受到 X 平台上流行顏料遊戲的啟發，打造了一款調色網頁遊戲。遊戲在 UI 設計上特別注重細節以降低 AI 生成內容帶來的違和感。作者花了最多時間在手動處理配方結果的圖片遮罩上。",
-      "url": "https://news.hada.io/topic?id=39627&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T19:14:11+09:00",
-      "keywords": [
-        "Web Game",
-        "UI Design",
-        "Side Project"
-      ],
-      "related": []
-    },
-    {
-      "title": "網站如何與使用者的 AI Agent 打交道？OpenAI 用一次預約拆解 dot 與 WebMCP 的協作方法",
-      "summary": "OpenAI 在開發者部落格中透過線上預約情境，展示瀏覽器新技術 WebMCP 的理想協作方式。未來網站能透過極簡的 AI 專用窗口，讓外部 AI 助理跨日處理複雜任務。這為開發者勾勒了未來網站與 AI Agent 互動的新標準與架構。",
-      "url": "https://www.ithome.com.tw/news/181663",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-24T18:05:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "AI Agent",
-        "WebMCP"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4901,7 +4917,7 @@
       "error": null
     },
     "hn": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
@@ -4941,7 +4957,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "arstechnica_ai": {
@@ -4949,7 +4965,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
