@@ -1,8 +1,30 @@
 {
-  "updated_at": "2026-12-28T04:31:47.503497+08:00",
-  "attempted_at": "2026-12-28T04:31:47.503497+08:00",
+  "updated_at": "2026-12-28T05:01:10.127431+08:00",
+  "attempted_at": "2026-12-28T05:01:10.127431+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：morluto/rea",
+      "summary": "GitHub 熱門 AI 專案：morluto/rea",
+      "url": "https://github.com/morluto/rea",
+      "category": "產業",
+      "score": 5,
+      "source": "github_ai",
+      "published_at": "2026-12-27T21:00:38+00:00",
+      "keywords": [],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "summary": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "產業",
+      "score": 5,
+      "source": "github_ai",
+      "published_at": "2026-12-27T20:56:45+00:00",
+      "keywords": [],
+      "related": []
+    },
     {
       "title": "Google 為 Gemini 增加防護措施以防止其削弱密碼學",
       "summary": "Google 表示正在為 Gemini 增加防護機制，以防止其在密碼學領域產生安全漏洞或削弱密碼學強度。科技公司在以安全為名限制 AI 模型能力時，往往需要做出艱難的抉擇。",
@@ -16,6 +38,17 @@
         "Gemini",
         "密碼學"
       ],
+      "related": []
+    },
+    {
+      "title": "AI 債務保險成本飆升至歷史新高",
+      "summary": "AI debt insurance cost surges to record level",
+      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-27T19:28:49+00:00",
+      "keywords": [],
       "related": []
     },
     {
@@ -4661,38 +4694,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "川普將簽署 AI 晶片中國出口管制法案，無視報復警告堅持強行推動",
-      "summary": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-25T05:52:55+09:00",
-      "keywords": [
-        "AI 晶片",
-        "出口管制",
-        "川普",
-        "中國"
-      ],
-      "related": []
-    },
-    {
-      "title": "比較用於 AI 代理沙箱的 Firecracker 與 gVisor",
-      "summary": "AI 에이전트 샌드박스를 위한 Firecracker와 gVisor 비교",
-      "url": "https://news.hada.io/topic?id=39643&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-25T05:35:04+09:00",
-      "keywords": [
-        "AI 代理",
-        "Firecracker",
-        "gVisor",
-        "Docker"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4737,7 +4738,7 @@
       "error": null
     },
     "hn": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "hf_papers": {
@@ -4785,7 +4786,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
