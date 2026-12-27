@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-27T21:01:33.233429+08:00",
-  "attempted_at": "2026-12-27T21:01:33.233429+08:00",
+  "updated_at": "2026-12-27T21:31:29.778538+08:00",
+  "attempted_at": "2026-12-27T21:31:29.778538+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "利用 Anthropic Opus 5.6 成功在 1968 年阿波羅 8 號照片中檢測到中國核試驗閃光",
+      "summary": "透過 AI 分析阿波羅 8 號從月球返航時拍攝的地球照片，成功檢測出中國核試驗的閃光，這是軌道上拍攝到的同類影像中唯一的一張。這項發現展示了先進 AI 模型在歷史影像分析與科學偵測上的強大應用潛力。",
+      "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-27T22:10:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Opus 5.6",
+        "Apollo 8"
+      ],
+      "related": []
+    },
     {
       "title": "結語與開端",
       "summary": "Armin Ronacher 發表了關於 agentic engineering 現狀與未來發展方向的年度回顧。這篇文章深入探討了當前技術的挑戰，並對未來的發展提供了許多值得省思的見解。",
@@ -4720,21 +4735,6 @@
         "隱私"
       ],
       "related": []
-    },
-    {
-      "title": "Meta 員工深知 AI 回答可能「將流量從出版商引開」",
-      "summary": "在 Entrepreneur 雜誌與 Meta 的版權訴訟中，一份未經塗黑的文件直接引述 Meta 員工討論其 AI 模型對訓練所依賴之網站構成的風險。其中一人坦承，他們在沒有分享利益的情況下受益於出版商的內容。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-24T08:08:03-05:00",
-      "keywords": [
-        "Meta",
-        "AI",
-        "Copyright"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4843,7 +4843,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
