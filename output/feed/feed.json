@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T20:31:28.399289+08:00",
-  "attempted_at": "2026-12-27T20:31:28.399289+08:00",
+  "updated_at": "2026-12-27T21:01:33.233429+08:00",
+  "attempted_at": "2026-12-27T21:01:33.233429+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -4733,51 +4733,6 @@
         "Meta",
         "AI",
         "Copyright"
-      ],
-      "related": []
-    },
-    {
-      "title": "報導指出Anthropic推動法律與審計AI規制，並企圖建立「存取權分層」",
-      "summary": "Anthropicは法律や監査によるAI規制を推進しており「アクセス権の階層化」をもくろんでいるとの指摘",
-      "url": "https://gigazine.net/news/20261224-anthropic-ai-guardrails/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-24T22:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI監管"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 已禁止在 Codex 中創作音樂",
-      "summary": "OpenAI 官方已禁止在 Codex 程式碼生成工具中進行音樂創作相關的任務。這項調整規範了工具的使用邊界，讓其更專注於軟體開發本業。",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-24T12:47:51+00:00",
-      "keywords": [
-        "OpenAI",
-        "Codex"
-      ],
-      "related": []
-    },
-    {
-      "title": "SILLOG：將 Mac 工作紀錄綁定為工作圖譜並連接至 AI 的應用程式",
-      "summary": "使用 ChatGPT 或 Claude 時，往往需要手動提供工作脈絡，而 SILLOG 是一款能自動收集 Mac 上的應用程式、網頁與 AI 請求等記錄，並每 5 分鐘進行任務分類的應用程式。透過 MCP 連結，它可以將這些背景脈絡無縫傳遞給 ChatGPT 桌面版等 AI 工具。",
-      "url": "https://news.hada.io/topic?id=39633&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-24T21:47:28+09:00",
-      "keywords": [
-        "Mac",
-        "MCP",
-        "ChatGPT",
-        "Claude"
       ],
       "related": []
     }
