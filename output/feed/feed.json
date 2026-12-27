@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-27T22:31:03.492987+08:00",
-  "attempted_at": "2026-12-27T22:31:03.492987+08:00",
+  "updated_at": "2026-12-27T23:02:01.116106+08:00",
+  "attempted_at": "2026-12-27T23:02:01.116106+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "專門的密碼分析防護機制用於 Gemini",
+      "summary": "Google 針對 Gemini 模型導入了專門的密碼分析防護機制，以提升系統的安全性與防禦能力。這項措施對於保護 AI 模型免受潛在的密碼學攻擊至關重要。",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:deepmind",
+      "published_at": "2026-12-27T14:50:31+00:00",
+      "keywords": [
+        "Gemini",
+        "cryptanalysis",
+        "Google",
+        "AI security"
+      ],
+      "related": []
+    },
     {
       "title": "被 AI 趕超？日本三省堂選出今年新詞「ギュられる」",
       "summary": "AI에 밀리다? 일본 산세이도가 뽑은 올해의 신조어 ‘규라레루’",
@@ -4671,21 +4687,6 @@
         "AI Psychosis"
       ],
       "related": []
-    },
-    {
-      "title": "熱門待辦事項應用程式 Things 現已支援 ChatGPT 與 Claude",
-      "summary": "使用者現在可以透過偏好的 AI 助理在 Things 中建立待辦事項、組織專案並管理日程。這項整合讓日常任務管理變得更加便利且自動化。",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-24T15:00:00+00:00",
-      "keywords": [
-        "Things",
-        "ChatGPT",
-        "Claude"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4694,7 +4695,7 @@
       "error": null
     },
     "deepmind": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "google_ai": {
