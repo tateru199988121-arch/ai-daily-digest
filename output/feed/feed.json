@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-27T08:01:22.730520+08:00",
-  "attempted_at": "2026-12-27T08:01:22.730520+08:00",
+  "updated_at": "2026-12-27T08:31:10.626596+08:00",
+  "attempted_at": "2026-12-27T08:31:10.626596+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "馬斯克稱次世代 Grok 訓練時間縮短至 20 天，Grok 4.8 即將公開",
+      "summary": "馬斯克表示，利用 22 萬個 NVIDIA GB300 GPU，僅需 20 天就能訓練出規模達 3.6 兆參數的次世代 AI 模型。原訂明年 1 月推出的 Grok 4.9 也提前改為 Grok 4.8，預計在聖誕節後推出 Beta 版本。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-27T09:02:00+09:00",
+      "keywords": [
+        "Grok",
+        "Elon Musk",
+        "NVIDIA",
+        "GPU"
+      ],
+      "related": []
+    },
     {
       "title": "利用 AI 解決滑鐵盧戰役歷史之謎：拿破崙是否曾看見普魯士軍隊？",
       "summary": "歷史學家對於拿破崙在滑鐵盧戰役前夕是否能看見普魯士軍隊意見分歧，作者透過 Astra 工具重建當時的視野進行研究。結果顯示拿破崙在攻擊前雖無法直接看見，但原本有機會更早發現對方。",
@@ -6321,149 +6337,6 @@
         "Software Singularity"
       ],
       "related": []
-    },
-    {
-      "title": "AI 讓人太焦慮？OpenAI 團隊聘占星師分析成員，矽谷出現靈性服務生意",
-      "summary": "隨著科技發展帶來的焦慮感增加，矽谷科技公司開始出現尋求占星師、靈媒等靈性服務的趨勢。報導指出 OpenAI 的一處創意團隊曾聘請占星師來分析成員，顯示科技圈的心理壓力與紓壓新管道。",
-      "url": "https://technews.tw/2026/12/24/ai-is-mysterious-even-to-its-overlords-so-theyre-hiring-witches/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T00:30:53+00:00",
-      "keywords": [
-        "OpenAI",
-        "占星師",
-        "矽谷",
-        "AI 焦慮"
-      ],
-      "related": []
-    },
-    {
-      "title": "「到處都找不到」的 AI 人才該如何確保？矢崎總業分享外銷 AI 解決方案經驗",
-      "summary": "針對「為什麼 AI 應用無法帶來成果」的常見疑問，許多企業常歸咎於「AI 人才不足」。本文透過採訪矢崎總業的丹下博，探討將 AI 應用轉化為對外銷售業務的企業，是如何看待與確保 AI 人才的。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news010.html",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-24T09:30:00+09:00",
-      "keywords": [
-        "AI 人才",
-        "矢崎總業",
-        "AI 應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "美最大電網監管機構：應暫停連接新建資料中心",
-      "summary": "美國最大電網獨立監管機構 PJM Interconnection 的監管人員要求，應立即停止將新建資料中心連接至電網。由於 AI 資料中心的電力需求激增，發電與輸電基礎設施的建設速度無法跟上，導致電力供應穩定性引發憂慮。",
-      "url": "https://zdnet.co.kr/view/?no=20261224091535",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T09:28:23+09:00",
-      "keywords": [
-        "AI 資料中心",
-        "電網",
-        "PJM",
-        "電力供應"
-      ],
-      "related": []
-    },
-    {
-      "title": "脫離諾基亞的 RapidAPI，鎖定「AI 代理」客戶市場",
-      "summary": "全球 API 交易平台 RapidAPI 從諾基亞獨立成為獨立公司，未來將全力攻佔 AI 代理市場。該公司計劃支援 AI 代理直接搜尋、使用所需的 API 甚至進行費用結算。",
-      "url": "https://zdnet.co.kr/view/?no=20261224091223",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T09:28:09+09:00",
-      "keywords": [
-        "RapidAPI",
-        "Nokia",
-        "AI 代理",
-        "API 經濟"
-      ],
-      "related": []
-    },
-    {
-      "title": "數十萬個 AI 代理投入工作，引發人工智慧「失控」擔憂",
-      "summary": "華爾街日報引述 METR 研究指出，Anthropic 內部已有數十萬個 AI 代理執行任務，每日發布大量訊息。這項調查結果加劇了安全倡導者對人類能否控制先進 AI 的擔憂。",
-      "url": "https://zdnet.co.kr/view/?no=20261224092116",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T09:27:40+09:00",
-      "keywords": [
-        "AI 代理",
-        "METR",
-        "Anthropic",
-        "AI 安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cloudflare 報告 AI 網路攻擊激增，12 月起相關應急請求暴增 3000%",
-      "summary": "Cloudflare 揭露了利用 AI 代理進行網路攻擊的實際情況，指出 12 月 1 日以來的應急處理請求激增了 3000%。文中除了說明利用開發網站與錯誤資訊入侵的手法外，也發表了能以 AI 檢測通訊異常並阻斷的 Autonomous WAF。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-24T09:23:21+09:00",
-      "keywords": [
-        "Cloudflare",
-        "AI 攻擊",
-        "Autonomous WAF",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "SpaceX 傳明年砸 2,500 億美元買輝達晶片，享價格及供貨優惠",
-      "summary": "馬斯克旗下 SpaceX 持續擴大 AI 運算基礎設施，據傳計劃於 2027 年砸下巨資採購輝達晶片。此交易傳出將享有價格及供貨上的特殊優惠。",
-      "url": "https://technews.tw/2026/12/24/spacex-250b-chips-next-year-nvidia-revenue/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T00:15:56+00:00",
-      "keywords": [
-        "SpaceX",
-        "輝達",
-        "AI 晶片",
-        "馬斯克"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國陸軍打造首批自研 ECRAM 記憶體元件，瞄準戰場邊緣 AI 省電運算",
-      "summary": "美國陸軍研究團隊正利用新型記憶體技術，為戰場邊緣的 AI 運算開闢更省電的技術路徑。此項自研 ECRAM 記憶體元件有助於在資源有限的環境下實現高效能 AI。",
-      "url": "https://technews.tw/2026/12/24/army-research-lab-sandia-and-university-of-maryland-explore-ecram-for-ai-hardware/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-24T00:10:20+00:00",
-      "keywords": [
-        "ECRAM",
-        "邊緣 AI",
-        "美國陸軍",
-        "省電運算"
-      ],
-      "related": []
-    },
-    {
-      "title": "明年跨境電商市場核心關鍵字為「N.E.O.N.」",
-      "summary": "Delivered Korea 分析全球與國內交易數據，選出明年引領跨境電商市場的核心關鍵字「N.E.O.N.」。這代表韓國商品需求擴大（New Demand）、AI 購物擴散（Evolving AI Shopping）等多項全球市場成長機會。",
-      "url": "https://zdnet.co.kr/view/?no=20261224084614",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-24T09:04:23+09:00",
-      "keywords": [
-        "跨境電商",
-        "K-Brand",
-        "AI 購物",
-        "N.E.O.N."
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6508,7 +6381,7 @@
       "error": null
     },
     "hn": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hf_papers": {
