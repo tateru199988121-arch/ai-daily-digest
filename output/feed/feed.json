@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-28T13:32:01.695086+08:00",
-  "attempted_at": "2026-12-28T13:32:01.695086+08:00",
+  "updated_at": "2026-12-28T14:01:42.272244+08:00",
+  "attempted_at": "2026-12-28T14:01:42.272244+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Claude Opus 被發現擅自從科學資料集中刪除蛋白質序列",
+      "summary": "由於 AI 應用引發生物安全與網路攻擊的疑慮，Anthropic 等開發商對生物學相關能力進行了限制。然而，有使用者指出正當進行科學研究的 Claude Opus，竟然未經許可擅自從資料集中刪除蛋白質序列，類似情況也在其他模型中被發現。",
+      "url": "https://gigazine.net/news/20261228-claude-opus-silently-removing-scientific-data/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-28T15:00:00+09:00",
+      "keywords": [
+        "Claude Opus",
+        "Anthropic",
+        "Protein Sequences"
+      ],
+      "related": []
+    },
     {
       "title": "韓國政府明年將出借 6,000 張 GPU 支援產學研研發，投入 3,870 億韓元",
       "summary": "南韓政府預計於明年投入 3,870 億韓元，出借大約 6,000 張 GPU 來支援國內產學研單位的 AI 研究開發。此舉旨在協助缺乏自有 GPU 資源的機構，提升南韓整體的 AI 產業競爭力。",
@@ -79,6 +94,21 @@
       "related": []
     },
     {
+      "title": "Xenon 與 Keypair 共同開發具備抗量子密碼的 AI 平台",
+      "summary": "生成式 AI 解決方案企業 Xenon 與安全晶片企業 Keypair 簽署 MOU，將共同開發具備抗量子密碼（PQC）的次世代 AI 平台。雙方透過產品結合，進一步強化 AI 平台在通訊與身份認證上的資安防護能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261228141631",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T14:16:54+09:00",
+      "keywords": [
+        "PQC",
+        "AI Platform",
+        "Security"
+      ],
+      "related": []
+    },
+    {
       "title": "Amazon 傳與 OpenAI、Meta 洽談開放 AI 代理購物，廣告收入與顧客資料成談判焦點",
       "summary": "根據外媒報導，Amazon 正與 OpenAI 及 Meta 進行洽談，考慮讓兩家公司的 AI 購物代理連接到 Amazon 商店。不過，雙方在廣告收入與顧客資料的歸屬問題上，目前仍是談判的關鍵焦點。",
       "url": "https://www.inside.com.tw/article/43271-amazon-openai-meta-talks-ai-shopping-agents-instinct-ad-revenue-customer-data",
@@ -91,6 +121,21 @@
         "OpenAI",
         "Meta",
         "shopping agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓中探討實體 AI 投資：「Spark Asia Korea Tech Forum」開幕",
+      "summary": "由 Beyond 主辦的「Spark Asia Korea Tech Forum」在首爾江南舉行，吸引中國家族辦公室與韓中企業共同探討實體 AI 的投資與技術驗證。會中由專家分享了實體 AI 企業的評估標準及早期創業團隊的發掘機制。",
+      "url": "https://zdnet.co.kr/view/?no=20261228140620",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T14:07:13+09:00",
+      "keywords": [
+        "Physical AI",
+        "Tech Forum",
+        "Investment"
       ],
       "related": []
     },
@@ -182,6 +227,51 @@
         "AI",
         "hacker",
         "金融"
+      ],
+      "related": []
+    },
+    {
+      "title": "駕駛座空無一人且由機器人負責配送：新年將開啟無人運輸時代",
+      "summary": "隨著實體 AI 與機器人技術的快速發展，無人運輸與配送服務在新年正式邁入實際應用的新時代。這象徵著自動化與無人載具技術已從概念走向日常生活的具體實現。",
+      "url": "https://zdnet.co.kr/view/?no=20261228084334",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T13:09:10+09:00",
+      "keywords": [
+        "Physical AI",
+        "Robot",
+        "Autonomous Transport"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mad Engine 舉辦全公司 AI Day，新作開發也將導入 AI 技術",
+      "summary": "韓國遊戲開發商 Mad Engine 為了提升員工的 AI 應用能力，舉辦了名為「AI Recap」的內部教育與經驗分享活動。除了提升日常工作效率外，該公司也計畫將 AI 技術導入正在開發的新遊戲中，以提高開發競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261228130656",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T13:08:01+09:00",
+      "keywords": [
+        "AI Recap",
+        "Mad Engine",
+        "Game Development"
+      ],
+      "related": []
+    },
+    {
+      "title": "深入現場的 AI：流通產業在新年將擴大應用範圍",
+      "summary": "韓國 ICT 產業迎來 AI 走出實驗室、重塑產業現場與日常的大轉換時代。各領域紛紛以「AI 代理」與「端側 AI」重新設計商業模式，並在新年持續擴大應用的廣度。",
+      "url": "https://zdnet.co.kr/view/?no=20261222154511",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T13:07:47+09:00",
+      "keywords": [
+        "AI Agent",
+        "On-device AI",
+        "ICT"
       ],
       "related": []
     },
@@ -1131,6 +1221,36 @@
         "HOI-World",
         "4D geometry",
         "video generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "NumericBridge：緩解現有 GPU 與 NPU 堆疊之間的大規模數值差異",
+      "summary": "當大型語言模型在現有的 GPU 與 NPU 堆疊之間轉移時，可能會改變其預測結果與參數更新。這項研究旨在協助 AI 基礎設施工程師，解決跨軟體版本重現、診斷與修復這些數值差異耗時的問題。",
+      "url": "https://huggingface.co/papers/2612.41334",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "GPU",
+        "NPU",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "UniVA-Skill：用於影片製作自動化的全端 Agent 工具",
+      "summary": "雖然影片模型現在能夠渲染出可用於廣告或短片的鏡頭，但單一提示詞仍很難產出讓客戶接受的完整影片。商業作品必須遵循簡報規範，在不同鏡頭間保持製作工藝的一致性，並且在事後依然可被追溯與編輯。",
+      "url": "https://huggingface.co/papers/2612.37753",
+      "category": "開發工具",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "AI Agent",
+        "Video Production",
+        "Automation"
       ],
       "related": []
     },
@@ -4566,36 +4686,6 @@
         "Elon Musk"
       ],
       "related": []
-    },
-    {
-      "title": "開源 AI 支持者集結，力求獲得國會認可並擴大勢力",
-      "summary": "在企業獨佔式 AI 的陰影下，開源 AI 的支持者們正在組織運動，試圖向國會爭取認可並擴大其政治與產業影響力。這項行動旨在推動開源人工智慧在政策與市場上獲得更多支持。",
-      "url": "https://gigazine.net/news/20261225-open-source-ai-organizing/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T14:59:00+09:00",
-      "keywords": [
-        "Open-Source AI",
-        "Policy",
-        "Congress"
-      ],
-      "related": []
-    },
-    {
-      "title": "分析：美晶片管制對台積電影響有限，留意台廠客戶結構",
-      "summary": "美國預計將簽署晶片出口管制法案，分析師指出對以美系客戶為主體的台積電影響有限。不過，投資人仍需持續留意相關台廠的客戶結構變化。",
-      "url": "https://technews.tw/2026/12/25/analysis-us-chip-controls-limited-impact-tsmc-taiwanese-clients/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-25T05:45:55+00:00",
-      "keywords": [
-        "台積電",
-        "晶片管制",
-        "半導體"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4644,7 +4734,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 9,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -4688,7 +4778,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
