@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-29T02:32:04.827155+08:00",
-  "attempted_at": "2026-12-29T02:32:04.827155+08:00",
+  "updated_at": "2026-12-29T03:00:23.326042+08:00",
+  "attempted_at": "2026-12-29T03:00:23.326042+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "展示 GN：三個可供 AI 附加使用的韓國資料 API",
+      "summary": "開發者在 Apify 上推出了三個韓國資料 API，讓 Claude 等 AI 或自動化程式能直接調用韓國本地數據。這包含네이버關鍵字趨勢、化妝品排名以及購物排名，有助於進行市場趨勢分析。",
+      "url": "https://news.hada.io/topic?id=39883&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T03:16:26+09:00",
+      "keywords": [
+        "Apify",
+        "API",
+        "Claude",
+        "네이버"
+      ],
+      "related": []
+    },
     {
       "title": "WEX 透過 Amazon Bedrock AgentCore 建立共用且具備身分識別感知的 MCP 閘道器",
       "summary": "WEX 與 AWS Professional Services 合作，在 Amazon Bedrock AgentCore 上建構了共用的 Model Context Protocol (MCP) 閘道器。這項技術讓近 6,500 名員工與日益增加的 AI 代理，能夠透過 Okta 驗證安全存取 Jira、GitHub 等企業系統。這對於推動企業內部 AI 代理與人類協作的安全性與治理具有重要意義。",
@@ -16,6 +32,22 @@
         "Amazon Bedrock",
         "AgentCore",
         "WEX"
+      ],
+      "related": []
+    },
+    {
+      "title": "加入 Thinking Machines 安全團隊的原因",
+      "summary": "本文探討了確保個人與組織能保有自身 AI 主導權的重要性，並指出當 AI 開發商進入與客戶相同的市場時，客戶等於將模型效能的決定權交給競爭對手。文中也提及 Anthropic 曾限制競爭對手使用 Claude，顯示出 AI 產業在安全性與競爭上的權衡。",
+      "url": "https://news.hada.io/topic?id=39881&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T02:42:43+09:00",
+      "keywords": [
+        "Thinking Machines",
+        "Anthropic",
+        "Claude",
+        "AI安全"
       ],
       "related": []
     },
@@ -6102,7 +6134,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 0,
+      "count": 3,
       "error": null
     }
   }
