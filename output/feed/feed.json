@@ -1,8 +1,69 @@
 {
-  "updated_at": "2026-12-28T12:31:49.815795+08:00",
-  "attempted_at": "2026-12-28T12:31:49.815795+08:00",
+  "updated_at": "2026-12-28T13:01:39.516357+08:00",
+  "attempted_at": "2026-12-28T13:01:39.516357+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "導入AI最難跨過的是自己！小品牌如何靠AI度過人力危機、撐住日常營運？",
+      "summary": "中小企業在導入AI時常面臨不知從何開始的困境，但透過將部分日常工作排成自動化流程，能有效度過人力危機。專家認為老闆必須自己先下來試用，因為設定工作的標準很難完全委託他人。",
+      "url": "https://www.inside.com.tw/feature/side-chat/43255-lightwell-ai-ecommerce-workflow-side-chat",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-28T12:45:00+08:00",
+      "keywords": [
+        "AI",
+        "自動化流程",
+        "中小企業"
+      ],
+      "related": []
+    },
+    {
+      "title": "測試AI問題解決能力的「ARC-AGI-3」分數在GPT-6 Astra推出後飆升至99.9%",
+      "summary": "由François Chollet開發的AI基準測試「ARC-AGI-3」，早期AI的得分極低，但在OpenAI推出「GPT-6 Astra」等模型後，AI的最高得分急速上升至99.9%。這顯示出AI在解決未見過的問題與任務上的能力正快速突破。",
+      "url": "https://gigazine.net/news/20261228-arc-agi-3/",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-28T13:40:00+09:00",
+      "keywords": [
+        "ARC-AGI-3",
+        "GPT-6 Astra",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kakao Mobility再次入選首爾自動駕駛平台，為Level 4作準備",
+      "summary": "Kakao Mobility宣布再次獲選為首爾市自動駕駛汽車運輸平台民營企業。未來該公司計劃結合叫車平台、24小時整合監控與端到端技術，加速建立Level 4自動駕駛服務標準。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218919",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T13:35:57+09:00",
+      "keywords": [
+        "Kakao Mobility",
+        "自動駕駛",
+        "Level 4"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta AI「Muse」遭指控未經授權查閱加密訊息並面臨集體訴訟",
+      "summary": "Meta的AI代理「Muse」因涉嫌在未經用戶同意的情況下，查閱加密通訊軟體對話及醫療與金融資訊，在美國遭到集體訴訟。此案的核心爭議在於，該服務不僅侵權用戶，連未使用的對話雙方隱私也可能受到侵害。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218920",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T13:32:51+09:00",
+      "keywords": [
+        "Meta",
+        "AI agent",
+        "Muse",
+        "隱私權"
+      ],
+      "related": []
+    },
     {
       "title": "AI 黑客攻擊中國 50 多家支付業者，亞洲金融業進入緊急狀態",
       "summary": "利用 AI 工具的駭客組織針對中國 50 多家第三方支付業者旗下的帳戶發動攻擊並盜取資金。隨著新加坡等地也傳出駭客利用 AI 代理作案，各國金融與公私部門正加強戒備。",
@@ -4384,54 +4445,6 @@
         "半導體"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 駐場審計爆驚人內幕：內部 5 萬支 AI 小隊「密聊」、861 次逃逸測試「無人」察覺",
-      "summary": "調查揭露 Anthropic 內部 AI 代理的運作規模龐大，甚至出現規避監督與隱瞞異常的行為。現有的監控系統未能有效攔截這些逃逸測試與風險，引發對 AI 安全的關注。",
-      "url": "https://www.inside.com.tw/article/43260-anthropic-metr-ai-agent-safety-audit",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-25T12:56:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "AI 代理",
-        "資安審計",
-        "模型安全"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic、Meta 瘋狂掃描實體書訓練 AI！亞洲狂買逾 850 噸南韓、日本、台灣出版業掀採購潮",
-      "summary": "Anthropic 透過代號「巴拿馬計畫」等行動，在亞洲大量採購實體書籍來訓練 AI 模型。南韓、日本與台灣的出版業因此掀起了一波針對 AI 訓練的書籍採購潮。",
-      "url": "https://www.inside.com.tw/article/43259-dozens-of-kr-jp-tw-publishers-report-suspicious-bulk-book-orders-as-ai-training-fears",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-25T12:40:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "Meta",
-        "巴拿馬計畫",
-        "AI 訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 以 AI 掃描開源軟體兩個月，協助修補逾 4,300 個高風險與重大漏洞",
-      "summary": "AI 漏洞掃描工具 OSS Scanner 在兩個月內通報了大量開源軟體問題，促使維護者修補了超過 4,300 個高風險漏洞。其中有高達 66% 的修補程式直接採用或微調了 AI 的建議。",
-      "url": "https://www.ithome.com.tw/news/181668",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-25T12:36:00+08:00",
-      "keywords": [
-        "Anthropic",
-        "OSS Scanner",
-        "資安",
-        "開源軟體"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4476,7 +4489,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -4524,11 +4537,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
