@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-28T21:31:21.837062+08:00",
-  "attempted_at": "2026-12-28T21:31:21.837062+08:00",
+  "updated_at": "2026-12-28T22:00:59.944385+08:00",
+  "attempted_at": "2026-12-28T22:00:59.944385+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
+      "summary": "這是 GitHub 上備受關注的 TypeScript AI 專案，標榜能夠跨作業系統與跨平台真正執行任務。該專案在開源社群獲得極高的星標數（Star），展現強大的自動化潛力。",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-28T14:00:56+00:00",
+      "keywords": [
+        "GitHub",
+        "TypeScript",
+        "openclaw",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "開源工具 big-arrow-on-the-screen 讓 AI 代理在 Mac 畫面上繪製圖形引導操作",
+      "summary": "當 AI 代理協助操作電腦時，常因需要人類介入而難以用文字精確指示位置。這款開源工具能在 macOS 畫面上直接繪製大型箭頭、方框與文字，以視覺化方式引導使用者進行操作。",
+      "url": "https://gigazine.net/news/20261228-big-arrow-on-the-screen/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-28T23:00:00+09:00",
+      "keywords": [
+        "AI agent",
+        "macOS",
+        "open source",
+        "big-arrow-on-the-screen"
+      ],
+      "related": []
+    },
     {
       "title": "conflagrate.software：反對資本主義與 AI 的開發者和藝術家",
       "summary": "一群開發者和藝術家發表宣言，宣稱要重建因資本與權力追求而崩解的社群，並嚴厲批評科技業界投向億萬富翁贊助的自動化系統。他們認為 AI 剝削了藝術家、破壞文化，並對環境與社會帶來災難。這展現了藝文與技術社群對當前 AI 發展方向的強烈反彈。",
@@ -61,6 +93,20 @@
         "피클",
         "버드",
         "모바일 앱"
+      ],
+      "related": []
+    },
+    {
+      "title": "SomebodyGPT：人類取代 AI",
+      "summary": "這是一則關於 SomebodyGPT 的搞笑或反諷專案，主打由人類來取代 AI 的運作方式。透過這個概念反思目前過度依賴 AI 模型的現象。",
+      "url": "https://somebodygpt.com/",
+      "category": "應用",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-28T12:39:41+00:00",
+      "keywords": [
+        "SomebodyGPT",
+        "AI"
       ],
       "related": []
     },
@@ -5857,7 +5903,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -5905,7 +5951,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 36,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
