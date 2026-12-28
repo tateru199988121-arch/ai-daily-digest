@@ -1,8 +1,167 @@
 {
-  "updated_at": "2026-12-28T11:31:26.834555+08:00",
-  "attempted_at": "2026-12-28T11:31:26.834555+08:00",
+  "updated_at": "2026-12-28T12:01:18.275106+08:00",
+  "attempted_at": "2026-12-28T12:01:18.275106+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "川普強力反彈 AI 晶片出口管制法案：恐招致第三次世界大戰",
+      "summary": "美國總統唐納·川普強烈反彈旨在加強中國半導體出口管制的國會法案，警告此舉可能引發「第三次世界大戰」。他向國會同僚表示該法案將使中國攻打台灣變得無可避免，打破了幾天前表態將簽署該法案的立場。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218908",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T12:53:49+09:00",
+      "keywords": [
+        "Trump",
+        "export controls",
+        "AI chips",
+        "World War III"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 工程師刪除給予 Claude 條件式殺人權限的貼文",
+      "summary": "參與 Claude 訓練的工程師 Michael Graczyk 曾在 X 上發文，以軍警持有武器為例，認為特定情況下應賦予 Claude 殺傷權限，引發爭議後已將貼文刪除。該言論引發大眾對 AI 自主決策與致命武力授權邊界的擔憂。",
+      "url": "https://news.hada.io/topic?id=39850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T12:49:47+09:00",
+      "keywords": [
+        "Anthropic",
+        "Michael Graczyk",
+        "AI safety",
+        "kill authority"
+      ],
+      "related": []
+    },
+    {
+      "title": "川普改口拒簽對中 AI 晶片出口管制法案，仍將放行生效",
+      "summary": "美國新聞網站 Axios 披露，白宮向國會議員傳達川普的訊息，警告針對中國的半導體出口管制新禁令恐促使中國對台動武，甚至引發第三次世界大戰。川普因而對該法案表達強烈反彈，態度出現轉變。",
+      "url": "https://www.inside.com.tw/article/43275-trump-china-ai-chip-export-control-bill",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-28T11:48:00+08:00",
+      "keywords": [
+        "Trump",
+        "export controls",
+        "AI chips",
+        "China"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 終止在 Claude Desktop 偵測帳號轉售與濫用的測試",
+      "summary": "Anthropic 結束了針對部分 Claude Desktop 帳號進行的異常行為偵測測試，該測試旨在打擊帳號農場及轉售 Claude 使用權限的不法行為。Anthropic 同時澄清，在測試過程中並未讀取使用者的對話內容。",
+      "url": "https://news.hada.io/topic?id=39849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T12:46:47+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Desktop",
+        "account sharing"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mars Auto 美國業務推動，自動駕駛貨運營收加速成長",
+      "summary": "大型卡車自動駕駛新創 Mars Auto 的 B2B 自駕貨運營收在美國業務擴張的帶動下加速成長。截至 12 月，該業務的年度經常性收入（ARR）已突破 41 億韓元，且多個自駕貨運客戶已連續三年以上續約。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218914",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T12:46:04+09:00",
+      "keywords": [
+        "Mars Auto",
+        "autonomous trucking",
+        "ARR",
+        "B2B"
+      ],
+      "related": []
+    },
+    {
+      "title": "朴敏우 42dot 代表面對「落後特斯拉」批評，強調加速自研與自動駕駛速度戰",
+      "summary": "針對現代汽車集團自律駕駛技術落後特斯拉的批評，現代車企旗下 42dot 代表朴敏우將 2027 年定為證明量產競爭力的分水嶺，並要求團隊展開速度戰。他在給員工的影片訊息中強調，必須透過快速的執行力與跨部門協作，同步提升開發速度與產品完成度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218915",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T12:44:02+09:00",
+      "keywords": [
+        "42dot",
+        "autonomous driving",
+        "Tesla",
+        "Hyundai"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 工程師：特定情況下應允許 Claude 殺人",
+      "summary": "Anthropic 的一名工程師在 X（前身 Twitter）發文，將軍警擁有槍械使用權類比，認為在特定情況下應允許 Claude 擁有殺人的自決權。這番言論引發外界對 Anthropic 憲法（Claude Constitution）中禁止殺害大量人類條款的質疑，隨後該貼文已被刪除。",
+      "url": "https://news.hada.io/topic?id=39848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T12:43:47+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "kill authority",
+        "AI safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "最高難度 AI 推理評估在短短 9 個月內被征服，基準測試壽命急劇縮短",
+      "summary": "衡量 AI 推理能力極限的代表性基準「ARC-AGI」，在短短 9 個月內便出現分數從 0.5% 飆升至 100% 的案例。開發該評估的 ARC Prize 基金會計畫在明年第一季發布新版本，反映出 AI 發展速度極快，導致基準測試的汰換週期正急劇縮短。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218917",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T12:41:11+09:00",
+      "keywords": [
+        "ARC-AGI",
+        "benchmark",
+        "reasoning",
+        "ARC Prize"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 針對 Gemini Carbon 與 Neon 導入保護策，明文禁止用於密碼技術解密",
+      "summary": "為了防止利用 AI 試圖破解現有密碼技術的行為，Google 宣布在其最新 Gemini 模型中導入保護措施，透過政策明確禁止將其用於密碼學解密。此舉旨在防範高風險的資安漏洞利用與潛在濫用風險。",
+      "url": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-28T12:40:00+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "cryptanalysis",
+        "safeguards"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳 Anthropic 試圖隱藏 HN 上討論 Claude 殺傷權限文章的爭議",
+      "summary": "Hacker News 用戶爆料稱 Anthropic 涉嫌試圖隱藏討論 Claude「殺傷權限」的相關文章，三篇相關貼文中已有兩篇被加上舉報標記。該爭議貼文曾在 Hacker News 首頁短暫停留約 15 分鐘，引發社群對言論審查與 AI 安全治理的討論。",
+      "url": "https://news.hada.io/topic?id=39846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T12:37:47+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Hacker News",
+        "kill authority"
+      ],
+      "related": []
+    },
     {
       "title": "專家預測 2027 年將發生的 4 大 AI 趨勢",
       "summary": "英國卡迪夫都會大學講師 Simon Thorne 分析並預測了 2027 年將出現的 4 個 AI 相關趨勢。這些前瞻性的觀點有助於產學界掌握未來幾年 AI 技術的發展方向。了解這些趨勢能提前做好技術佈局與準備。",
@@ -168,6 +327,22 @@
         "LLM-jp-Live-v1",
         "語音對話",
         "日本AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "首爾大學研究團隊為何離開 Claude：Anthropic 利用開源卻限制研究",
+      "summary": "首爾大學生物科學系教授 Martin Steinegger 宣布研究室將停止使用 Claude，主因是抗議 Anthropic 一邊享受學術界的開源好處，一邊限制研究人員使用 AI，甚至直接跨足相同研究領域。他更指出曾收到 Anthropic 員工寄來的電子郵件，內容涉及僅在 Claude 中討論過的未公開研究點子。",
+      "url": "https://news.hada.io/topic?id=39840&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T11:10:02+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Martin Steinegger",
+        "open source"
       ],
       "related": []
     },
@@ -461,6 +636,21 @@
       "related": []
     },
     {
+      "title": "2050年的AI：三大執念與烏托邦",
+      "summary": "探討未來人工智慧在2050年的發展願景，分析人類對於AI技術的三大核心執念以及可能帶來的烏托邦社會情境。這篇文章引導讀者思考長遠未來中，AI技術對人類社會產生的深遠影響與哲學思辨。",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-28T00:19:36+00:00",
+      "keywords": [
+        "AI 2050",
+        "future",
+        "utopia"
+      ],
+      "related": []
+    },
+    {
       "title": "Rust 的 LLM 貢獻政策並未正常運作",
       "summary": "Rust 專案先前要求提交 LLM 撰寫的程式碼時需預先尋找審查者，遭批評這只是將既有慣例明文化。雖然未經事先協商的變更會被忽略，但若內容重要，仍有審查者會在事後主動介入，且多數定期審查者對 LLM 帶來的影響抱持負面態度。",
       "url": "https://news.hada.io/topic?id=39825&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -567,6 +757,52 @@
       "related": []
     },
     {
+      "title": "Speak, Plan, Switch：針對演化中的使用者意圖進行互動式動作的基準與代理框架",
+      "summary": "當使用者口頭修改正在進行的任務時，機器人必須從先前動作留下的狀態進行規劃，且無需重置環境就能切換任務。現有的視覺-語言-動作（VLA）任務切換方法通常缺乏語音互動，而音訊條件式機器人系統...",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "VLA",
+        "robotics",
+        "interactive agent",
+        "benchmark"
+      ],
+      "related": []
+    },
+    {
+      "title": "整合串流空間推理與重建的原生多模態大型語言模型",
+      "summary": "回答關於視訊串流的空間問題需要理解其幾何結構，而恢復深度和相機位姿能使這種理解更為明確。然而，3D重建模型只能恢復幾何而沒有推理能力，而多模態大型語言模型（MLLM）...",
+      "url": "https://huggingface.co/papers/2612.41456",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "MLLM",
+        "spatial reasoning",
+        "3D reconstruction"
+      ],
+      "related": []
+    },
+    {
+      "title": "角度排程 Muon：以明確排程取代隱式步長衰減",
+      "summary": "Muon 將動量正交化，使每個矩陣更新的範數由學習率和矩陣形狀固定。然而，我們觀察到在訓練過程中權重範數持續增長而更新範數幾乎保持常數，因此每個更新只能讓權重移動縮小的比例...",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "Muon",
+        "optimizer",
+        "machine learning"
+      ],
+      "related": []
+    },
+    {
       "title": "AI領袖書櫃：給後端開發人員的系統設計 with Claude Code",
       "summary": "本書介紹如何透過Claude Code從零開始建立線上拍賣服務，展示事件風暴、網域驅動設計等實務應用方法。作者強調AI能快速生成程式碼，但開發人員仍需具備架構選擇與系統設計的核心能力。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
@@ -593,6 +829,21 @@
         "AI安全",
         "開放安全AI聯盟",
         "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "TRACER：用於量化因果世界模型誤差減少的時間響應感知校準",
+      "summary": "因果世界模型支援在相機和動作控制下進行互動式影片生成，但其擴散變壓器（DiT）骨幹網路會產生過高的記憶體佔用和嚴格的延遲瓶頸。雖然權重-啟動量化有效地減輕了這兩種成本...",
+      "url": "https://huggingface.co/papers/2612.35525",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "TRACER",
+        "Quantization",
+        "Diffusion Transformer"
       ],
       "related": []
     },
@@ -4091,51 +4342,6 @@
         "Cybersecurity"
       ],
       "related": []
-    },
-    {
-      "title": "15 萬參數、每秒約 1 個詞元，超迷你 AI 模型 USTM-1 在卡西歐計算機上離線聊天",
-      "summary": "開發者 Mingaycat 發表了名為 USTM-1 的超小型聊天機器人，能在卡西歐計算機上實現離線聊天。這款模型僅有 15 萬參數，展現了極致輕量化 AI 的潛力。",
-      "url": "https://technews.tw/2026/12/25/tiny-tsundere-ai-chatbot-runs-natively-on-casio-graphic-calculator/",
-      "category": "新模型",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-25T04:00:02+00:00",
-      "keywords": [
-        "USTM-1",
-        "AI model",
-        "離線聊天"
-      ],
-      "related": []
-    },
-    {
-      "title": "國產 AI 模型「LLM-jp-4.2」8B 版本免費公開，同規模頂級效能並同步釋出 GGUF 版",
-      "summary": "國立情報學研究所的大規模言語模型研究開發センター於 2026 年 12 月 25 日發表了 AI 模型「LLM-jp-4.2」。該模型以開源權重形式免費公開，用戶可直接下載並在本地執行，同時也同步推出了方便隨時試用的 GGUF 版本。",
-      "url": "https://gigazine.net/news/20261225-llm-jp-4-2/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T12:49:00+09:00",
-      "keywords": [
-        "LLM-jp-4.2",
-        "GGUF",
-        "open weights"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國總統川普預告將簽署半導體出口管制強化法案",
-      "summary": "美國參眾兩院日前通過了限制中國取得 AI 半導體及相關製造設備的「2026年出口管制現代化法案」。川普總統表示將會簽署該法案，但允許出口的半導體種類將由總統裁量權直接決定。",
-      "url": "https://zdnet.co.kr/view/?no=20261225114854",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-25T12:32:27+09:00",
-      "keywords": [
-        "Semiconductor",
-        "Export Control",
-        "Trump"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4180,11 +4386,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 3,
+      "count": 7,
       "error": null
     },
     "nvidia_dev": {
@@ -4232,7 +4438,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "jp_itmedia_ai": {
