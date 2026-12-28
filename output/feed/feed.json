@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-29T04:32:05.648449+08:00",
-  "attempted_at": "2026-12-29T04:32:05.648449+08:00",
+  "updated_at": "2026-12-29T05:01:09.238880+08:00",
+  "attempted_at": "2026-12-29T05:01:09.238880+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "當 OpenAI 發布你的產品藍圖：2027 年 AI 創業者的 5 堂課",
+      "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-28T20:33:01+00:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "AI startups"
+      ],
+      "related": []
+    },
     {
       "title": "使用 Three.js 製作黏土動畫",
       "summary": "Three.js로 만드는 클레이 애니메이션",
@@ -613,6 +628,21 @@
         "Anthropic",
         "遊戲開發",
         "獨立遊戲"
+      ],
+      "related": []
+    },
+    {
+      "title": "猜字遊戲能控制 AI 嗎？",
+      "summary": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-28T08:55:00+00:00",
+      "keywords": [
+        "Perplexity",
+        "AI models",
+        "capabilities"
       ],
       "related": []
     },
@@ -6049,7 +6079,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
