@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-28T23:01:50.102816+08:00",
-  "attempted_at": "2026-12-28T23:01:50.102816+08:00",
+  "updated_at": "2026-12-28T23:31:12.858986+08:00",
+  "attempted_at": "2026-12-28T23:31:12.858986+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Gartner 發布了備受爭議的 AI 技術成熟度曲線",
+      "summary": "Gartner 近期發布了一份相當奇特的 AI 技術成熟度曲線（Hype Cycle）。研究人員透過 AI 工具分析了過去的圖表，發現其預測模式與 Hacker News 的報導及英國職缺廣告之間缺乏明顯的關聯性。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5qgtrz6dk2u",
+      "category": "研究",
+      "score": 5,
+      "source": "bluesky",
+      "published_at": "2026-12-28T15:19:34.555000+00:00",
+      "keywords": [
+        "Gartner",
+        "Hype Cycle",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "川普拒絕簽署更嚴格的 AI 出口管制法案，但將使其自動生效",
+      "summary": "美國總統唐納·川普表示他不會簽署一項限制中國取得先進 AI 晶片的出口管制法案，但會讓它自動成為法律。他在社群平台上發文批評這項新立法「被誤導」且會造成嚴重影響。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-28T10:13:10-05:00",
+      "keywords": [
+        "AI chips",
+        "export control",
+        "Trump"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
       "summary": "這是 GitHub 上備受關注的 TypeScript AI 專案，標榜能夠跨作業系統與跨平台真正執行任務。該專案在開源社群獲得極高的星標數（Star），展現強大的自動化潛力。",
@@ -5927,7 +5957,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -5983,7 +6013,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
@@ -6023,7 +6053,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 2,
+      "count": 3,
       "error": null
     }
   }
