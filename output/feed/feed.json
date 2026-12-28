@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-28T17:31:03.733553+08:00",
-  "attempted_at": "2026-12-28T17:31:03.733553+08:00",
+  "updated_at": "2026-12-28T18:01:02.708153+08:00",
+  "attempted_at": "2026-12-28T18:01:02.708153+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "羅馬教宗警告 AI 風險，批評將人類生命從屬於經濟利益",
+      "summary": "羅馬教宗在聖誕訊息中對 AI 風險發出警告，批評科技發展若僅追求經濟利益與權力，將威脅人類生命尊嚴。此呼籲強調技術發展應以人為本。",
+      "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-28T19:00:00+09:00",
+      "keywords": [
+        "AI",
+        "倫理",
+        "教宗"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 宣稱完全證明數學難題「BSD 猜想」",
+      "summary": "OpenAI 宣稱已證明數學界七大難題之一的「BSD 猜想」，並公開相關論文與 Lean 驗證代碼。目前外部研究人員正針對其證明過程進行嚴格審查。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218912",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T18:32:46+09:00",
+      "keywords": [
+        "OpenAI",
+        "BSD猜想",
+        "數學"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 提升工作效率卻帶來嚴重倦怠",
+      "summary": "文章探討 AI 雖然加速了問題解決速度，卻導致工作者過度勞累與人際疏離。這種「生產力陷阱」讓工作者失去休息與社交連結，產生深層的職業倦怠感。",
+      "url": "https://news.hada.io/topic?id=39865&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T18:32:32+09:00",
+      "keywords": [
+        "AI",
+        "倦怠",
+        "生產力"
+      ],
+      "related": []
+    },
     {
       "title": "中國開發者發起集體反擊，大規模採用「禁止 Claude」授權",
       "summary": "為抗議 Anthropic 的限制政策，全球超過 1.7 萬個 GitHub 儲存庫採用「禁止 Claude」授權，禁止其模型使用相關程式碼。中國科技企業與開發者正積極參與此項抵制運動。",
@@ -51,6 +96,21 @@
       "related": []
     },
     {
+      "title": "韓國文體部展望 2027 年七大社會文化趨勢",
+      "summary": "韓國文體部透過分析 5 億筆大數據，指出 AI 普及後人類判斷力與專業性更顯重要。趨勢顯示大眾在消費與休閒上更重視個人體驗與生活文化。",
+      "url": "https://zdnet.co.kr/view/?no=20261228174725",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T17:47:25+09:00",
+      "keywords": [
+        "大數據",
+        "AI",
+        "社會趨勢"
+      ],
+      "related": []
+    },
+    {
       "title": "筆電上執行的 AI：與最先進模型的coding與推理差距僅 5 到 7 個月",
       "summary": "Epoch AI 的研究顯示，小型的開源權重模型在綜合性能上追趕最先進模型平均需時 11.2 個月，但在編碼與科學推理領域差距僅剩 5 到 7 個月。這意味著許多工作無須依賴雲端大型模型，在筆電端即可達到相當顯著的成果。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218937",
@@ -63,6 +123,21 @@
         "開源模型",
         "小型模型",
         "AI 效能"
+      ],
+      "related": []
+    },
+    {
+      "title": "BornAI 推動自主無人系統零件國產化",
+      "summary": "BornAI 聯合七家韓國企業，共同推動自主無人系統核心零件的國產化。此合作旨在提升無人載具在軟體與硬體整合上的自主性與競爭力。",
+      "url": "https://zdnet.co.kr/view/?no=20261228173903",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T17:39:10+09:00",
+      "keywords": [
+        "BornAI",
+        "無人系統",
+        "國產化"
       ],
       "related": []
     },
@@ -115,6 +190,21 @@
       "related": []
     },
     {
+      "title": "中國智平方推動人形機器人在製造與零售現場商用化",
+      "summary": "中國機器人企業智平方結合 AI 模型與人形機器人，積極推動在製造與服務業的落地應用。該公司正透過技術策略與現場驗證，加速實體 AI 的商業化進程。",
+      "url": "https://zdnet.co.kr/view/?no=20261228163543",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T17:11:11+09:00",
+      "keywords": [
+        "人形機器人",
+        "AI",
+        "商用化"
+      ],
+      "related": []
+    },
+    {
       "title": "中企抵制 Anthropic，理由是拆書掃描且對中國用戶設限",
       "summary": "由於不滿 Anthropic 在書籍掃描上的版權爭議以及對中國用戶的限制政策，中國企業發起抵制行動。此事件反映了 AI 企業在跨國合規與版權議題上的地緣政治壓力。",
       "url": "https://technews.tw/2026/12/28/chinese-companies-boycott-anthropic-restrictions/",
@@ -126,6 +216,21 @@
         "Anthropic",
         "中國",
         "抵制"
+      ],
+      "related": []
+    },
+    {
+      "title": "Heritage Lab 所長：文化遺產內容的競爭力在於詮釋與體驗設計",
+      "summary": "專家指出數位技術雖擴展了文化遺產的表現力，但核心競爭力仍取決於人類的詮釋與體驗設計。AI 應作為輔助工具，而非取代人類對文化意義的深度思考。",
+      "url": "https://zdnet.co.kr/view/?no=20261228171020",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T17:10:20+09:00",
+      "keywords": [
+        "文化遺產",
+        "AI",
+        "體驗設計"
       ],
       "related": []
     },
@@ -142,6 +247,20 @@
         "中國",
         "人工智慧",
         "監管"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國金融保安院人事異動",
+      "summary": "韓國金融保安院發布最新人事命令，調整多個部門主管與團隊負責人。此異動配合組織改組，旨在強化 AI 安全與數位資產管理等核心業務。",
+      "url": "https://zdnet.co.kr/view/?no=20261228164808",
+      "category": "產業",
+      "score": 3,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T17:01:08+09:00",
+      "keywords": [
+        "人事",
+        "金融保安院"
       ],
       "related": []
     },
@@ -172,6 +291,21 @@
         "Qwen",
         "AI agent",
         "伺服器安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國金融保安院組織改組，新設模擬駭客與漏洞分析本部",
+      "summary": "韓國金融保安院為強化資安防禦，新設專責漏洞分析與模擬駭客的本部，並擴大資安事故調查團隊。此舉旨在透過 AI 輔助程式碼檢測與 24 小時監控，提升金融業整體防護能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261228162154",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T16:59:55+09:00",
+      "keywords": [
+        "金融保安院",
+        "資安",
+        "AI"
       ],
       "related": []
     },
@@ -2369,6 +2503,36 @@
         "Basil 1B",
         "Diffusion Model",
         "Reasoning"
+      ],
+      "related": []
+    },
+    {
+      "title": "用於機器人控制的運動世界模型 (MWM)",
+      "summary": "MWM 框架透過語言條件預測未來的 RGB 幀、像素運動與深度，實現機器人控制。此技術將預訓練的影像文字轉影片擴散模型應用於機器人領域，提升視覺導向的控制能力。",
+      "url": "https://huggingface.co/papers/2612.41448",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "MWM",
+        "Robot Control",
+        "Diffusion Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "UniLatent：跨異質影像與影片 VAE 的可擴展潛在空間對齊",
+      "summary": "UniLatent 解決了視覺生成模型中 VAE 不相容的問題，透過標準化潛在空間實現 13 種不同 VAE 的互操作性。這項技術能讓解碼器與轉換器在不同架構間無縫協作，無需額外訓練。",
+      "url": "https://huggingface.co/papers/2612.40750",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "UniLatent",
+        "VAE",
+        "Generative AI"
       ],
       "related": []
     },
@@ -5485,51 +5649,6 @@
         "韌體"
       ],
       "related": []
-    },
-    {
-      "title": "Gemini 4 Neon 與 Claude Opus 5.5：為何用戶偏好前者？",
-      "summary": "儘管 Gemini 4 Neon 與 Claude Opus 5.5 在程式設計基準測試中得分相近，但用戶普遍認為 Gemini 4 Neon 更易用。Cognition 分析指出，基準測試無法完全反映實際開發體驗中的細微差異。",
-      "url": "https://gigazine.net/news/20261225-gemini-4-neon-vs-claude-opus-5-5/",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T19:00:00+09:00",
-      "keywords": [
-        "Gemini 4 Neon",
-        "Claude Opus 5.5",
-        "AI Coding"
-      ],
-      "related": []
-    },
-    {
-      "title": "「請幫我轉接人工客服」...美國加州對 AI 客服踩煞車",
-      "summary": "隨著企業廣泛使用 AI 自動化客服，美國加州通過「人工諮詢服務權利法」，保障消費者的真人客服連接權利。該法案規定企業必須在消費者要求後 15 分鐘內轉接真人，或在 1 個營業日內安排諮詢，以減少消費者面對 AI 챗봇（聊天機器人）時的不便。",
-      "url": "https://zdnet.co.kr/view/?no=20261225143351",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-25T18:51:14+09:00",
-      "keywords": [
-        "AI 客服",
-        "加州",
-        "AB 1609"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國研究者開發 INTACT-Zero：僅靠虛擬數據實現真實機器人控制",
-      "summary": "浙江大學博士生孫俊漢公開了機器人控制模型 INTACT-Zero，該模型僅在虛擬環境中訓練，卻能成功執行真實世界的精細操作。此成果引發對 JEPA 架構在機器人領域應用潛力的關注。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218872",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-25T18:48:07+09:00",
-      "keywords": [
-        "INTACT-Zero",
-        "Robotics",
-        "JEPA"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5578,7 +5697,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 13,
+      "count": 15,
       "error": null
     },
     "nvidia_dev": {
@@ -5622,7 +5741,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
