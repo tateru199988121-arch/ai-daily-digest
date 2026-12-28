@@ -1,8 +1,114 @@
 {
-  "updated_at": "2026-12-28T13:01:39.516357+08:00",
-  "attempted_at": "2026-12-28T13:01:39.516357+08:00",
+  "updated_at": "2026-12-28T13:32:01.695086+08:00",
+  "attempted_at": "2026-12-28T13:32:01.695086+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "韓國政府明年將出借 6,000 張 GPU 支援產學研研發，投入 3,870 億韓元",
+      "summary": "南韓政府預計於明年投入 3,870 億韓元，出借大約 6,000 張 GPU 來支援國內產學研單位的 AI 研究開發。此舉旨在協助缺乏自有 GPU 資源的機構，提升南韓整體的 AI 產業競爭力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218924",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T14:28:43+09:00",
+      "keywords": [
+        "GPU",
+        "South Korea",
+        "R&D support"
+      ],
+      "related": []
+    },
+    {
+      "title": "「AI 祕書的電話由 AI 來接」：CampHive 推出「Callmate」服務",
+      "summary": "面對 AI 祕書代為撥打電話的趨勢，韓國業者 CampHive 推出了專門用來應對 AI 祕書電話的 AI 員工服務「Callmate」。該服務能由 AI 接聽電話並以營業時間、位置等資料回答，還能辨識 AI 祕書並記錄或預約。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218921",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T14:28:23+09:00",
+      "keywords": [
+        "CampHive",
+        "Callmate",
+        "AI assistant"
+      ],
+      "related": []
+    },
+    {
+      "title": "FriendlyAI 遭受駭客攻擊導致客戶資訊外洩，已採取緊急阻斷措施",
+      "summary": "AI 基礎設施企業 FriendlyAI 遭到外部網路攻擊，導致部分客戶資訊外洩，公司發現後已進行存取阻斷與相關應對。受影響的是其生成式 AI 推論、訓練與部署整合平台「Friendly Suite」的客戶資料。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218923",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T14:27:58+09:00",
+      "keywords": [
+        "FriendlyAI",
+        "security breach",
+        "Friendly Suite"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 新聞授權年支出破 1 億美元，法院文件揭露 AI 即時取用與模型訓練分開計價",
+      "summary": "Meta 的新聞授權支出按年計算超過 1 億美元，其中有出版商每年收取 1,120 萬美元以供 AI 即時使用。此外，歷史資料的訓練授權則是另外計算，金額為 439 萬美元。",
+      "url": "https://www.inside.com.tw/article/43273-meta-news-licensing-100-million-year-court-filing-ai-real-time-training-separate-pricing",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-28T13:26:00+08:00",
+      "keywords": [
+        "Meta",
+        "AI training",
+        "licensing"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google Antigravity 開放從遠端代理直接部署應用，免費版最多 10 個網址",
+      "summary": "Google Antigravity 現已開放從遠端代理直接部署全端網頁應用，免費版提供最多 10 個 .cloud.run 網址，並內建 Firestore 資料庫與 Google 登入功能。不過此服務目前僅限 Google AI Pro 或 Ultra 的個人帳號使用。",
+      "url": "https://www.inside.com.tw/article/43272-google-antigravity-apps-remote-agents-deploy-cloud-run-cloud-run-domain-firestore-google-sign-in",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-28T13:20:00+08:00",
+      "keywords": [
+        "Google Antigravity",
+        "Cloud Run",
+        "Firestore"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon 傳與 OpenAI、Meta 洽談開放 AI 代理購物，廣告收入與顧客資料成談判焦點",
+      "summary": "根據外媒報導，Amazon 正與 OpenAI 及 Meta 進行洽談，考慮讓兩家公司的 AI 購物代理連接到 Amazon 商店。不過，雙方在廣告收入與顧客資料的歸屬問題上，目前仍是談判的關鍵焦點。",
+      "url": "https://www.inside.com.tw/article/43271-amazon-openai-meta-talks-ai-shopping-agents-instinct-ad-revenue-customer-data",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-28T13:11:00+08:00",
+      "keywords": [
+        "Amazon",
+        "OpenAI",
+        "Meta",
+        "shopping agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google「Gemini Neon 2」測試跡象頻傳，高速模型也陸續曝光",
+      "summary": "Google 在推出「Gemini 4 Neon」約一個月後，其後續模型正在測試的跡象接連被發現。Google 雲端服務中出現了名為「Neon 2」的內部模型名稱，部分用戶也回報了使用疑似新模型測試的結果。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218925",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T14:06:35+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Neon 2"
+      ],
+      "related": []
+    },
     {
       "title": "導入AI最難跨過的是自己！小品牌如何靠AI度過人力危機、撐住日常營運？",
       "summary": "中小企業在導入AI時常面臨不知從何開始的困境，但透過將部分日常工作排成自動化流程，能有效度過人力危機。專家認為老闆必須自己先下來試用，因為設定工作的標準很難完全委託他人。",
@@ -76,6 +182,21 @@
         "AI",
         "hacker",
         "金融"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 奪走的，是「只要有技術我也能做」的最後藉口",
+      "summary": "隨著 AI 讓人們能輕鬆做出各種東西，「只要有技術我也能做出來」的最後藉口已經消失。當真正握有這根魔法棒時，人們才發現自己心裡其實本來就沒有什麼特別想在這個世界上實現的東西，這或許只是一種創作快感的消費。",
+      "url": "https://news.hada.io/topic?id=39851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T13:00:04+09:00",
+      "keywords": [
+        "GeekNews",
+        "AI tools",
+        "creativity"
       ],
       "related": []
     },
@@ -980,6 +1101,36 @@
         "Muon",
         "optimizer",
         "machine learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "薄壁零件 CAD 代理程式的接合處證據研究",
+      "summary": "程式碼代理現在可以為 3D 掃描編寫可編輯的 CAD 程式，但在薄壁零件上常將整體形狀做對，卻把壁、肋和凸台交會的接合處弄錯。這類錯誤會影響模型的正確性與後續加工。對此研究提供了針對薄壁零件 CAD 代理的改進方向。",
+      "url": "https://huggingface.co/papers/2612.40423",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "CAD",
+        "3D scan",
+        "coding agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "HOI-World：針對手物互動的聯合影片與 4D 幾何生成",
+      "summary": "預測 4D 中的手物互動（HOI）相當具有挑戰性，因為嚴重的遮擋與有限的標註使得從單一任務資料集中學習互動先驗變得很困難。大型影片生成模型則編碼了豐富的語義與動作，有助於解決此問題。",
+      "url": "https://huggingface.co/papers/2612.40471",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "HOI-World",
+        "4D geometry",
+        "video generation"
       ],
       "related": []
     },
@@ -4493,7 +4644,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 7,
+      "count": 9,
       "error": null
     },
     "nvidia_dev": {
@@ -4537,11 +4688,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 5,
       "error": null
     },
     "jp_itmedia_ai": {
