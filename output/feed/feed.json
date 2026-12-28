@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-29T05:01:09.238880+08:00",
-  "attempted_at": "2026-12-29T05:01:09.238880+08:00",
+  "updated_at": "2026-12-29T06:01:50.703976+08:00",
+  "attempted_at": "2026-12-29T06:01:50.703976+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "檢查 Claude 的木馬程式是否在您的裝置上執行",
+      "summary": "這是一則關於檢查 Claude 的木馬程式是否在個人裝置上執行的安全相關資訊。使用者需要透過特定方式確認系統安全與檢查潛在威脅。",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "category": "開發工具",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-28T20:36:56+00:00",
+      "keywords": [
+        "Claude",
+        "Security",
+        "Trojan"
+      ],
+      "related": []
+    },
     {
       "title": "當 OpenAI 發布你的產品藍圖：2027 年 AI 創業者的 5 堂課",
       "summary": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
@@ -15,6 +30,21 @@
         "OpenAI",
         "Anthropic",
         "AI startups"
+      ],
+      "related": []
+    },
+    {
+      "title": "傑弗里·辛頓建議禁止公開最新高效能 AI 模型的權重",
+      "summary": "諾貝爾物理學獎得主傑弗里·辛頓在訪談中建議，應禁止公開最新高效能 AI 模型的權重，但對公開原始碼不持反對意見。公開權重會讓惡意使用者省去數億美元的初期訓練成本，直接下載模型進行微調。這項建議引發了關於 AI 開源與安全性的討論。",
+      "url": "https://news.hada.io/topic?id=39888&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T05:32:38+09:00",
+      "keywords": [
+        "Geoffrey Hinton",
+        "AI model",
+        "Open source"
       ],
       "related": []
     },
@@ -6015,36 +6045,6 @@
         "軟體開發",
         "AI",
         "訂閱服務"
-      ],
-      "related": []
-    },
-    {
-      "title": "專訪 NEC 社長：探討「實體 AI」的勝算與挑戰",
-      "summary": "NEC 社長森田隆之在訪談中分享了對「實體 AI（フィジカルAI）」的願景，目標在 AI 與 DX 事業達到 1 兆日圓規模。訪談強調了現場變革的重要性，並展望以萬博展現的臉部識別技術開啟未來應用。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-26T07:00:00+09:00",
-      "keywords": [
-        "NEC",
-        "フィジカルAI",
-        "DX"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓關稅廳遭疑似 AI 駭客攻擊，約 86 萬名旅客個資外洩",
-      "summary": "南韓關稅廳的旅客行李海關申報系統遭到疑似利用 AI 的駭客攻擊，導致約 86 萬名旅客的個人資訊外洩。關稅廳已在發現異常存取後採取緊急安全措施並阻斷連線，但未公開 AI 如何被用於攻擊的具体細節。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218874",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T06:52:28+09:00",
-      "keywords": [
-        "AI 駭客",
-        "個資外洩",
-        "南韓關稅廳"
       ],
       "related": []
     }
