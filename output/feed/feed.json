@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-29T02:01:32.375756+08:00",
-  "attempted_at": "2026-12-29T02:01:32.375756+08:00",
+  "updated_at": "2026-12-29T02:32:04.827155+08:00",
+  "attempted_at": "2026-12-29T02:32:04.827155+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "WEX 透過 Amazon Bedrock AgentCore 建立共用且具備身分識別感知的 MCP 閘道器",
+      "summary": "WEX 與 AWS Professional Services 合作，在 Amazon Bedrock AgentCore 上建構了共用的 Model Context Protocol (MCP) 閘道器。這項技術讓近 6,500 名員工與日益增加的 AI 代理，能夠透過 Okta 驗證安全存取 Jira、GitHub 等企業系統。這對於推動企業內部 AI 代理與人類協作的安全性與治理具有重要意義。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-28T18:05:17+00:00",
+      "keywords": [
+        "MCP",
+        "Amazon Bedrock",
+        "AgentCore",
+        "WEX"
+      ],
+      "related": []
+    },
     {
       "title": "介紹 Amazon Bedrock Managed Agents for OpenAI (預覽版)",
       "summary": "Amazon Bedrock 推出了託管代理服務的預覽版，能運行 OpenAI 的 Codex agent 迴圈，讓開發者建立具備狀態且長時間運行的代理。這項功能將推理與工作階段狀態保留在 Amazon Bedrock 上，同時由開發者掌控工具的執行。",
@@ -6018,7 +6034,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "pytorch": {
@@ -6046,7 +6062,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
@@ -6086,7 +6102,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 0,
       "error": null
     }
   }
