@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-28T16:30:57.802455+08:00",
-  "attempted_at": "2026-12-28T16:30:57.802455+08:00",
+  "updated_at": "2026-12-28T17:01:12.560773+08:00",
+  "attempted_at": "2026-12-28T17:01:12.560773+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "利用 Claude 在 20 分鐘內模仿未發行遊戲，引發獨立開發者反彈",
+      "summary": "知名實況主 xQc 利用 Anthropic 的 Claude 模型，在 20 分鐘內重現了一位獨立開發者花費一年多製作的未發行遊戲核心玩法。這引發了外界擔憂，隨著 AI 讓遊戲開發變得更容易，遊戲試玩版恐遭惡意模仿。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218932",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T17:56:11+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "遊戲開發",
+        "獨立遊戲"
+      ],
+      "related": []
+    },
+    {
+      "title": "筆電上執行的 AI：與最先進模型的coding與推理差距僅 5 到 7 個月",
+      "summary": "Epoch AI 的研究顯示，小型的開源權重模型在綜合性能上追趕最先進模型平均需時 11.2 個月，但在編碼與科學推理領域差距僅剩 5 到 7 個月。這意味著許多工作無須依賴雲端大型模型，在筆電端即可達到相當顯著的成果。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218937",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T17:45:05+09:00",
+      "keywords": [
+        "Epoch AI",
+        "開源模型",
+        "小型模型",
+        "AI 效能"
+      ],
+      "related": []
+    },
+    {
+      "title": "無須額外訓練即可即時操作 PC 的開源技術：反應速度超越 Skydive",
+      "summary": "卡內基梅隆大學（CMU）研究團隊推出了開源技術「FlashCUA」，無須對現有 VLM 進行額外訓練，就能在 0.1 秒內執行電腦操作命令。經測試，其畫面點擊目標的反應速度達到 OpenAI 電腦控制技術「Skydive」的 2.3 倍。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218939",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T17:29:56+09:00",
+      "keywords": [
+        "FlashCUA",
+        "Skydive",
+        "VLM",
+        "AI agent"
+      ],
+      "related": []
+    },
     {
       "title": "新加坡 MegaSpeed 因非法轉移 576 台 NVIDIA 伺服器遭刑事起訴",
       "summary": "新加坡雲端企業 MegaSpeed 因涉嫌非法轉移 576 台搭載 NVIDIA AI 晶片的伺服器而被新加坡當局正式刑事起訴。這些伺服器總價值高達 1.6184 億美元，涉及將 AI 晶片密謀轉移的違規行為。這是美國相關調查後，新加坡當局首次對涉案法人追究刑事責任。",
@@ -32,6 +80,37 @@
         "中國",
         "人工智慧",
         "監管"
+      ],
+      "related": []
+    },
+    {
+      "title": "試圖駭入伺服器卻被抓包的傢伙們",
+      "summary": "伺服器管理者偵測到駭客攻擊並透過攻擊者留下的電子郵件進行交涉，對方在收到恐嚇刑事提告的郵件後三十分鐘內寄出道歉信。對方解釋是基於 Qwen 的 AI agent 在調查時超出預期範圍，甚至在被封鎖 IP 後自動使用本地 VPN 嘗試重新連線。",
+      "url": "https://news.hada.io/topic?id=39861&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T17:00:13+09:00",
+      "keywords": [
+        "Qwen",
+        "AI agent",
+        "伺服器安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Super Capsule：儲存連結即自動生成摘要筆記與主題式 LLM Wiki 的服務",
+      "summary": "Super Capsule 是一項能將文章、YouTube 影片與 Threads 連結儲存並自動備份原內容的服務。它能自動產生核心知識筆記，並將相似內容透過主題式 Wiki 進行系統化整理。",
+      "url": "https://news.hada.io/topic?id=39859&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-28T16:47:45+09:00",
+      "keywords": [
+        "Super Capsule",
+        "LLM",
+        "Wiki",
+        "摘要筆記"
       ],
       "related": []
     },
@@ -5374,66 +5453,6 @@
         "OpenAI",
         "AI Device",
         "Hiring"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
-      "summary": "研究：與 AI 對話五分鐘，29% 受試者放棄錯誤信念",
-      "url": "https://technews.tw/2026/12/25/just-5-minutes-with-ai-changed-nearly-1-in-3-peoples-minds/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-25T09:00:20+00:00",
-      "keywords": [
-        "AI",
-        "PNAS Nexus",
-        "聊天機器人"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究顯示與 AI 對話 5 分鐘就能讓約 3 成參與者捨棄錯誤迷思，偽裝成人類專家效果更好",
-      "summary": "根據 PNAS Nexus 科學誌刊登的研究，讓對政治有錯誤迷思的人與 AI 聊天機器人對話 5 分鐘，約有 3 成參與者改變了想法。研究同時發現，若讓參與者誤以為是在和人類專家對話，其說服效果會更加顯著。這項發現對未來 AI 在輿論引導與資訊傳播上的應用有重大影響。",
-      "url": "https://gigazine.net/news/20261225-artificial-influence/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T17:56:00+09:00",
-      "keywords": [
-        "AI 聊天機器人",
-        "PNAS Nexus",
-        "觀點改變",
-        "人機互動"
-      ],
-      "related": []
-    },
-    {
-      "title": "第二屆 ZYXCAD AX 競賽：設計組大獎揭曉",
-      "summary": "第二屆 ZYXCAD AX 競賽設計組大獎由蔚山大學學生崔延宇與朴尚民獲得。該競賽旨在推廣 AI 設計軟體應用，鼓勵學生探索未來設計趨勢。",
-      "url": "https://zdnet.co.kr/view/?no=20261225174544",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-25T17:45:44+09:00",
-      "keywords": [
-        "ZYXCAD",
-        "AI Design",
-        "Competition"
-      ],
-      "related": []
-    },
-    {
-      "title": "前學生為了在紐約時報寫 AI 文章而欺騙我，但他錯失了核心",
-      "summary": "學生 Riley Walz 利用線上大學靠 AI 完成作業與考試取得學位，並將過程發表於紐約時報。文章指出，雖然 AI 可以代替取得學位，但無法取代與同儕交流獲得的真實學習。",
-      "url": "https://news.hada.io/topic?id=39672&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-25T17:38:44+09:00",
-      "keywords": [
-        "AI Education",
-        "New York Times"
       ],
       "related": []
     }
