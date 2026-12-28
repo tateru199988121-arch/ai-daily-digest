@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-29T06:31:52.207706+08:00",
-  "attempted_at": "2026-12-29T06:31:52.207706+08:00",
+  "updated_at": "2026-12-29T07:01:26.719251+08:00",
+  "attempted_at": "2026-12-29T07:01:26.719251+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Claude Desktop 的隱藏裝置檢查是否也在我的電腦上執行過？",
+      "summary": "開發者推出 Python 腳本來檢查 Claude Desktop 留下的記錄與日誌，尋找裝置檢查模組 Umber Finch 的執行痕跡。該模組過去會收集電腦資訊，目前已在 20.3155.2 版本中移除。",
+      "url": "https://news.hada.io/topic?id=39892&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T07:36:32+09:00",
+      "keywords": [
+        "Claude Desktop",
+        "Python",
+        "Umber Finch"
+      ],
+      "related": []
+    },
     {
       "title": "專家預測 2027 年 AI 將為勞動市場帶來更多資安漏洞修補需求",
       "summary": "AI 雖然尚未引發大規模失業潮，但已對初階程式員造成壓力，並創造了新的營建工作與資安防禦需求。未來勞工可能需要花更多心力去修補 AI 帶來的資安漏洞。",
@@ -48,6 +63,50 @@
         "GPT-6.3",
         "AI 發展",
         "矽谷"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tell HN：我對 AI 生成程式碼仍存疑",
+      "summary": "有開發者認為 AI 生成的程式碼品質仍不夠好，人類難以完全理解，缺乏對自身程式碼庫的掌握將難以長久維持。企業目前多半仍依靠熟悉系統運作的核心工程師來維持運作，AI 應僅作為輔助工具。",
+      "url": "https://news.hada.io/topic?id=39890&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T06:43:21+09:00",
+      "keywords": [
+        "LLM",
+        "Developer",
+        "Code"
+      ],
+      "related": []
+    },
+    {
+      "title": "DeClaude，現在是離開 Claude 的時候了",
+      "summary": "Anthropic 在 Claude Opus 5.6 中限制了模型大小無關的 LLM 預訓練研究支持，且內部研究模型被排除在外引發不公平競爭批評。這促使社群發起「DeClaude」運動，呼吁取消訂閱並轉移工作到其他工具。",
+      "url": "https://news.hada.io/topic?id=39889&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T06:40:21+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "DeClaude"
+      ],
+      "related": []
+    },
+    {
+      "title": "Fraude – Anthropic 恥辱牆",
+      "summary": "這是一則關於 Anthropic 相關爭議的討論或記錄。具體內容未詳，但反映出社群對 Anthropic 某些作法的強烈不滿。",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-28T20:39:57+00:00",
+      "keywords": [
+        "Anthropic",
+        "Fraude"
       ],
       "related": []
     },
@@ -6018,83 +6077,6 @@
         "Attractor States"
       ],
       "related": []
-    },
-    {
-      "title": "人類「逐次審查」成為瓶頸？企業要求每次確認 AI 代理工作卻無法提升 ROI 的原因",
-      "summary": "調查指出，雖然三分之二的部門使用 AI 代理，但僅有 17% 的任務能在無人審查下完成。過度的審查反而是投資報酬率（ROI）低落的主因，研究並歸納出高效組織的 5 項關鍵作法。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-26T08:00:00+09:00",
-      "keywords": [
-        "AI 代理",
-        "ROI",
-        "自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google AI 程式碼平台「Antigravity」大幅強化，支援包括韓語在內 30 種語言",
-      "summary": "Google 宣布其 AI 程式碼平台「Antigravity」新增支援包括韓語、日語、中文等 30 種語言。該平台透過桌上型應用程式自動識別作業系統語言，藉此吸引更多開發者與一般用戶。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218876",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T07:59:52+09:00",
-      "keywords": [
-        "Antigravity",
-        "Google",
-        "AI 程式碼"
-      ],
-      "related": []
-    },
-    {
-      "title": "教皇與查爾斯國王發表聖誕文告警告 AI，強調人類應為技術發展基準",
-      "summary": "教皇與英國查爾斯國王在聖誕節訊息中同步強調 AI 時代的人類尊嚴，警告技術不應用來將人類生活經濟化或追求權力。兩人皆認為技術發展必須守護人性，不能反客為主支配人類。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218875",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T07:40:15+09:00",
-      "keywords": [
-        "AI 倫理",
-        "教皇",
-        "查爾斯國王"
-      ],
-      "related": []
-    },
-    {
-      "title": "Loyal Puli 1.5 - 提升工具呼叫效能的 6.9GB 本地 AI",
-      "summary": "Loyal AI 推出了名為 Puli 1.5 的個人 AI 助理模型，將 300 億參數濃縮至 6.9GB 大小。該模型基於 Muse Glimmer 1.5 30B 開發，在大幅縮減模型體積的同時，仍維持了 131K 的長上下文處理能力。",
-      "url": "https://news.hada.io/topic?id=39703&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T07:40:13+09:00",
-      "keywords": [
-        "Loyal Puli 1.5",
-        "本地 AI",
-        "Hugging Face",
-        "AI 助理"
-      ],
-      "related": []
-    },
-    {
-      "title": "軟體不再稀缺時代的 App Store",
-      "summary": "Manton Reece 預測，當多數軟體開發成本趨近於零時，商業 App 市場將面臨崩潰。由於 AI 設計的 App 雖然外觀改善卻更難突顯特色，開發人員未來將更依賴難以複製的後端基礎設施與訂閱服務來維持競爭力。",
-      "url": "https://news.hada.io/topic?id=39702&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T07:37:13+09:00",
-      "keywords": [
-        "App Store",
-        "軟體開發",
-        "AI",
-        "訂閱服務"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6195,7 +6177,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 8,
+      "count": 5,
       "error": null
     },
     "jp_publickey": {
