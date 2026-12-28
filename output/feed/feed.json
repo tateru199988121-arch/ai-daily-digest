@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-28T17:01:12.560773+08:00",
-  "attempted_at": "2026-12-28T17:01:12.560773+08:00",
+  "updated_at": "2026-12-28T17:31:03.733553+08:00",
+  "attempted_at": "2026-12-28T17:31:03.733553+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "中國開發者發起集體反擊，大規模採用「禁止 Claude」授權",
+      "summary": "為抗議 Anthropic 的限制政策，全球超過 1.7 萬個 GitHub 儲存庫採用「禁止 Claude」授權，禁止其模型使用相關程式碼。中國科技企業與開發者正積極參與此項抵制運動。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218909",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T18:22:34+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "GitHub",
+        "授權"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 被指擅自刪除蛋白質序列，引發科學研究疑慮",
+      "summary": "研究人員發現 Claude Opus 在處理科學數據時，會未經告知刪除蛋白質序列。此舉引發對 AI 模型過度審查機制影響科學研究精確度的擔憂。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218931",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T18:11:17+09:00",
+      "keywords": [
+        "Claude",
+        "蛋白質序列",
+        "AI 審查"
+      ],
+      "related": []
+    },
     {
       "title": "利用 Claude 在 20 分鐘內模仿未發行遊戲，引發獨立開發者反彈",
       "summary": "知名實況主 xQc 利用 Anthropic 的 Claude 模型，在 20 分鐘內重現了一位獨立開發者花費一年多製作的未發行遊戲核心玩法。這引發了外界擔憂，隨著 AI 讓遊戲開發變得更容易，遊戲試玩版恐遭惡意模仿。",
@@ -32,6 +63,22 @@
         "開源模型",
         "小型模型",
         "AI 效能"
+      ],
+      "related": []
+    },
+    {
+      "title": "《富比士》盤點 2026 年十大意外科技交易",
+      "summary": "《富比士》回顧 2026 年 AI 領域的重大交易，包括 Google 代管 OpenAI 模型及輝達擬併購 Hugging Face 等。這些交易多由算力需求驅動，重塑了產業競爭格局。",
+      "url": "https://finance.technews.tw/2026/12/28/10-tech-deals-that-would-have-been-unthinkable-before-2026/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-28T08:30:13+00:00",
+      "keywords": [
+        "AI 交易",
+        "Google",
+        "OpenAI",
+        "NVIDIA"
       ],
       "related": []
     },
@@ -68,6 +115,21 @@
       "related": []
     },
     {
+      "title": "中企抵制 Anthropic，理由是拆書掃描且對中國用戶設限",
+      "summary": "由於不滿 Anthropic 在書籍掃描上的版權爭議以及對中國用戶的限制政策，中國企業發起抵制行動。此事件反映了 AI 企業在跨國合規與版權議題上的地緣政治壓力。",
+      "url": "https://technews.tw/2026/12/28/chinese-companies-boycott-anthropic-restrictions/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-28T08:10:35+00:00",
+      "keywords": [
+        "Anthropic",
+        "中國",
+        "抵制"
+      ],
+      "related": []
+    },
+    {
       "title": "中國著手制定AI綜合法，整合產業發展與安全監管",
       "summary": "中國全國人大常委會開始審議「中華人民共和國人工智慧法」草案，這是中國首次針對AI產業制定涵蓋研發到應用的國家級綜合法律。此舉標誌著中國的AI監管從過去針對生成式AI與演算法的個別規範，轉向全面性的法規體系。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218940",
@@ -80,6 +142,21 @@
         "中國",
         "人工智慧",
         "監管"
+      ],
+      "related": []
+    },
+    {
+      "title": "亞馬遜 AI 健康助理遭誘導，自曝程式碼潛在漏洞",
+      "summary": "研究人員成功透過誘導方式，使亞馬遜的 AI 健康助理揭露了其內部的程式碼潛在漏洞。此案例再次提醒 AI 系統在安全性與防禦提示詞注入方面的脆弱性。",
+      "url": "https://infosecu.technews.tw/2026/12/28/amazon-ai-health-assistant-duped-into-helping-list-own-bugs-and-errors/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-28T08:00:32+00:00",
+      "keywords": [
+        "Amazon",
+        "AI 安全",
+        "漏洞"
       ],
       "related": []
     },
@@ -255,6 +332,21 @@
       "related": []
     },
     {
+      "title": "Mistral AI Vibe 沙盒遭未授權存取，原始碼與機密恐外洩",
+      "summary": "Mistral AI 通知客戶其 Vibe 沙盒環境遭入侵，導致 GitHub 原始碼與機密資料面臨外洩風險。此事件凸顯了 AI 開發環境的資安防護重要性。",
+      "url": "https://infosecu.technews.tw/2026/12/28/mistral-ai-vibe-sandbox-compromised/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-28T06:50:53+00:00",
+      "keywords": [
+        "Mistral AI",
+        "資安",
+        "GitHub"
+      ],
+      "related": []
+    },
+    {
       "title": "首爾大學與 LG 電子推動實體 AI 共同研究中心，重現客廳與廚房進行機器人技術實證",
       "summary": "首爾大學機器人研究所與 LG 電子機器人事業中心簽署 MOU，將建立重現實體家庭環境的實證空間。雙方將共同研究機器人室內移動與物體操作等複合任務，並利用實證數據開發後續 AI 技術。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218815",
@@ -281,6 +373,21 @@
         "Intel",
         "GPU",
         "vLLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "市況震盪，專家仍預估 2027 年股市續漲勝率高",
+      "summary": "儘管近期市場波動劇烈，專家根據歷史數據分析指出，美股在經歷多年強勁表現後，2027 年持續上漲的機率依然偏高。此分析為投資人提供了長期的市場信心參考。",
+      "url": "https://finance.technews.tw/2026/12/28/why-history-gives-the-stock-market-a-74-1-percent-chance-of-rising-again-in-2027/",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-28T06:40:11+00:00",
+      "keywords": [
+        "股市",
+        "投資",
+        "2027"
       ],
       "related": []
     },
@@ -830,6 +937,20 @@
         "GeekNews",
         "AI tools",
         "creativity"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 建立「高塔」的時刻",
+      "summary": "探討 Anthropic 在當前 AI 競爭格局下，面臨擴張與技術架構挑戰的策略轉折點。此議題反映了市場對該公司未來發展方向的關注。",
+      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-28T03:57:44+00:00",
+      "keywords": [
+        "Anthropic",
+        "Strategy"
       ],
       "related": []
     },
@@ -2233,6 +2354,21 @@
         "LLM",
         "Multimodal",
         "Speech"
+      ],
+      "related": []
+    },
+    {
+      "title": "Basil 1B：具備推理能力的資源高效型擴散語言模型",
+      "summary": "Basil 1B 是一款從零訓練、擁有 10 億參數的區塊擴散語言模型，專注於數學、程式碼與科學推理。該模型透過高效的資源配置，僅需 1,500 H200 GPU 小時即可完成訓練。",
+      "url": "https://huggingface.co/papers/2612.37545",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "Basil 1B",
+        "Diffusion Model",
+        "Reasoning"
       ],
       "related": []
     },
@@ -5394,67 +5530,6 @@
         "JEPA"
       ],
       "related": []
-    },
-    {
-      "title": "推估一年內有超過 12 萬 8 千件 AI 捏造的參考文獻流入學術論文",
-      "summary": "隨著研究人員廣泛使用 AI 撰寫論文與收集文獻，美國科內爾大學等研究團隊推估，僅 2025 年一年內主要學術資料庫中就出現了超過 12.8 萬件由 AI 虛構的參考文獻。這凸顯了學術界使用 AI 工具時面臨的真實性與品質控管危機。",
-      "url": "https://gigazine.net/news/20261225-ai-credit-citations/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T18:30:00+09:00",
-      "keywords": [
-        "Academic Research",
-        "AI Citations",
-        "Hallucination"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 更新綜合能力指標 ECI 並納入 7 個未公開的內部模型，顯示能力評分年度飆升 22 分",
-      "summary": "OpenAI 更新了衡量 AI 模型性能的綜合指標 ECI，納入了 7 個先前未公開的內部模型。數據顯示，其模型能力評分的年度上升幅度從 2025 年的約 9 分大幅躍升至 2026 年的 22 分。",
-      "url": "https://gigazine.net/news/20261225-openai-eci/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T18:25:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "ECI",
-        "AI Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國 AI 模型「Hy4.1-flash」免費開源，同步推出 GGUF 版本支援本地執行",
-      "summary": "騰訊於 2026 年 12 月 24 日發布了全新的中國 AI 模型「Hy4.1-flash」。該模型同時釋出了 GGUF 版本，讓使用者能夠直接在本地端執行。",
-      "url": "https://gigazine.net/news/20261225-tencent-hy4-1-flash/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T18:10:00+09:00",
-      "keywords": [
-        "Tencent",
-        "Hy4.1-flash",
-        "GGUF",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 準備首款 AI 裝置線下銷售，並在韓國等地招募人才",
-      "summary": "OpenAI 預計明年推出首款 AI 硬體設備，正積極籌備線下銷售並於首爾和東京招募硬體行銷人才。此舉顯示其正從軟體服務逐步擴展至硬體市場及企業 AI 導入支援。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218871",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-25T18:01:36+09:00",
-      "keywords": [
-        "OpenAI",
-        "AI Device",
-        "Hiring"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5503,7 +5578,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "nvidia_dev": {
@@ -5547,7 +5622,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
