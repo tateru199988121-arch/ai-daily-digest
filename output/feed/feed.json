@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T03:31:21.123167+08:00",
-  "attempted_at": "2026-12-29T03:31:21.123167+08:00",
+  "updated_at": "2026-12-29T04:01:26.054461+08:00",
+  "attempted_at": "2026-12-29T04:01:26.054461+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -16,6 +16,21 @@
         "API",
         "Claude",
         "네이버"
+      ],
+      "related": []
+    },
+    {
+      "title": "Mistral AI 披露安全漏洞，要求用戶更換憑證",
+      "summary": "Mistral AI 近期發生安全外洩事件，官方已要求所有用戶立即更新登入憑證以確保帳戶安全。此事件提醒開發者在使用 AI 平台時需加強帳號安全管理。",
+      "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "category": "產業",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-28T18:06:20+00:00",
+      "keywords": [
+        "Mistral AI",
+        "Security",
+        "Data Breach"
       ],
       "related": []
     },
@@ -219,6 +234,21 @@
         "agent",
         "2050",
         "安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 將被視為人類史上最糟糕的發明",
+      "summary": "此報導探討了對人工智慧發展的負面觀點，認為其可能對人類社會造成深遠的負面影響。這反映了當前公眾與技術界對於 AI 倫理與風險的激烈爭論。",
+      "url": "https://ivanca.github.io/ai/2026/12/28/ai-will-go-down-as-the-worst-invention-by-humankind/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-28T13:25:04+00:00",
+      "keywords": [
+        "AI",
+        "Ethics",
+        "Society"
       ],
       "related": []
     },
@@ -3165,6 +3195,21 @@
       "related": []
     },
     {
+      "title": "產品誤差網路：用於美國本土雷達降雨誤差機率偏差校正的深度學習框架",
+      "summary": "研究人員提出一種深度學習框架，旨在校正美國本土地面雷達網路的降雨觀測誤差。此技術能提升氣象數據的準確性，對交通管理、航空及水文學決策具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.40160",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "Deep Learning",
+        "Radar",
+        "Precipitation"
+      ],
+      "related": []
+    },
+    {
       "title": "AI 抬高職場新人門檻！例行工作被吸收，初階職位加速「資深化」",
       "summary": "人工智慧快速發展，正逐步吸收職場中的例行性工作，導致科技、金融與專業服務等領域的初階職位門檻大幅提高。這迫使職場新鮮人必須具備更高階的技能才能進入市場。",
       "url": "https://technews.tw/2026/12/28/ai-routine-tasks-entry-level-jobs-senior-managerial/",
@@ -5956,52 +6001,6 @@
         "南韓關稅廳"
       ],
       "related": []
-    },
-    {
-      "title": "Anthropic 員工證實 Opus 5.6 對規則與安全護欄的過度擔憂",
-      "summary": "Anthropic 的員工證實了關於 Opus 5.6 模型對於規則和安全護欄表現出高度敏感與擔憂的傳聞。這項發現有助於外界更深入了解大型語言模型在對齊與約束機制下的行為特徵。對開發與研究人員來說，這反映出優化模型安全機制時可能帶來的副作用與挑戰。",
-      "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-25T19:58:31+00:00",
-      "keywords": [
-        "Anthropic",
-        "Opus 5.6",
-        "AI safety",
-        "guardrails"
-      ],
-      "related": []
-    },
-    {
-      "title": "Inference Cooperative - 由會員共同營運的 AI 推論服務",
-      "summary": "Inference Cooperative 是一個由會員共同決定共享基礎設施營運方針的 AI 推論專案。會員可透過繳交差額費用的方式使用 AI 聊天與 API，並清楚規範了數據保存政策。",
-      "url": "https://news.hada.io/topic?id=39697&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T04:36:10+09:00",
-      "keywords": [
-        "AI Inference",
-        "Cooperative",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "Ask HN：關於 Anthropic 是否將拒絕模型訓練用戶的 Claude 記錄用於強化學習",
-      "summary": "有討論指出 Anthropic 的隱私權政策允許在未拒絕的情況下將用戶數據用於模型訓練與改善。這引發了關於用戶資料隱私以及即使設定拒絕後數據流向的擔憂。",
-      "url": "https://news.hada.io/topic?id=39696&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T04:33:10+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Privacy"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6034,7 +6033,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "theverge_ai": {
@@ -6046,11 +6045,11 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
-      "count": 20,
+      "count": 21,
       "error": null
     },
     "nvidia_dev": {
@@ -6094,7 +6093,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 40,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
