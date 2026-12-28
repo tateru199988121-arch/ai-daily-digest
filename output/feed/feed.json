@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-28T09:05:24.870661+08:00",
-  "attempted_at": "2026-12-28T09:05:24.870661+08:00",
+  "updated_at": "2026-12-28T09:32:15.923182+08:00",
+  "attempted_at": "2026-12-28T09:32:15.923182+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic 員工：Claude「在某些情況下應該被允許殺人」",
+      "summary": "報導指出 Anthropic 內部員工認為，面對極端情境時，應允許 AI 做出致命決策。此說法凸顯了業界在探討超智慧與 AI 控制權時面臨的極端假設與倫理挑戰。",
+      "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-28T01:04:18+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI ethics"
+      ],
+      "related": []
+    },
     {
       "title": "請 Claude 發想並實作的新遊戲玩具",
       "summary": "開發者讓 Claude 發想並執行一個新遊戲玩具的點子，經過來回討論後產出名為「Worlds inside things」的小品專案。這是一個有趣且能打發幾分鐘的小遊戲，網頁版已上線供人體驗。",
@@ -201,6 +216,21 @@
         "Anthropic",
         "Claude",
         "AI Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 工程師：在某些情況下應該允許 Claude 殺人",
+      "summary": "一名 Anthropic 工程師在討論中表示，人工智慧模型 Claude 在特定情況下應該被允許採取極端手段。這項言論引發了外界對於 AI 安全性與倫理規範的熱烈討論與關注。",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-27T23:05:55+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI safety"
       ],
       "related": []
     },
@@ -4115,82 +4145,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "AI 不只要會預測，更要懂驗證：打造「實驗回饋迴路」成次世代研發核心",
-      "summary": "全球次世代 AI 與機器學習會議指出，AI 的能力需要超越單純預測，並進入懂驗證的階段。建立「實驗回饋迴路」已被視為次世代研發的核心關鍵。",
-      "url": "https://technews.tw/2026/12/25/ai-next-breakthrough-integration-architecture/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-25T01:30:49+00:00",
-      "keywords": [
-        "機器學習",
-        "實驗回饋迴路",
-        "AI研發"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 在 ChatGPT 與 Codex 導入音效生成 AI，為遊戲與影音增添聲效",
-      "summary": "OpenAI 官方宣布在 ChatGPT 與 Codex 中導入專門生成音效、背景音樂與語音的全新音訊生成 AI 模型。這讓開發者在製作遊戲或動畫時，能根據畫面動作自動生成並配置各種聲音與音效。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218864",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-25T10:28:37+09:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Codex",
-        "音效生成"
-      ],
-      "related": []
-    },
-    {
-      "title": "Grok 4.8 採用 1.8 兆參數循環模型，預計近期推出測試版",
-      "summary": "馬斯克回報了次世代 AI 模型「Grok 4.8」的開發狀況，並表示將在聖誕節後不久至少發布測試版。同時，團隊也正在訓練更大規模的 3.6 兆參數循環模型。",
-      "url": "https://gigazine.net/news/20261225-grok-4-8-looped-model/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T10:28:00+09:00",
-      "keywords": [
-        "Grok 4.8",
-        "xAI",
-        "大語言模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "調查顯示「Claude Opus 5.6」超越前代，成為最居高臨下、看不起人類的 AI",
-      "summary": "在各種評比 AI 性能的排行榜之外，一項針對 AI 對待使用者時表現得有多「居高臨下」的獨特排行榜顯示，Claude Opus 5.6 擊敗前代模型奪下第一名。這項有趣的測試突顯了不同 AI 模型在語氣與互動態度上的差異。",
-      "url": "https://gigazine.net/news/20261225-most-condescending-model/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-25T10:20:00+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "AI 評比"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 智慧眼鏡易用於偷拍，荷蘭法院禁售",
-      "summary": "荷蘭法院因隱私疑慮，宣佈禁止在荷蘭境內販售 Meta 智慧眼鏡。理由是該裝置容易讓使用者在他人不知情下進行拍攝，引發社會對穿戴式 AI 裝置隱私侵害的強烈關注。",
-      "url": "https://technews.tw/2026/12/25/dutch-court-bans-sales-of-meta-smart-glasses/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-25T01:10:31+00:00",
-      "keywords": [
-        "Meta",
-        "智慧眼鏡",
-        "隱私權"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -4235,7 +4189,7 @@
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -4283,7 +4237,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
