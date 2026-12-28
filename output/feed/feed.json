@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-28T10:31:32.425945+08:00",
-  "attempted_at": "2026-12-28T10:31:32.425945+08:00",
+  "updated_at": "2026-12-28T10:46:59.619399+08:00",
+  "attempted_at": "2026-12-28T10:46:59.619399+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "코람코 컨소시엄，斥資 4 兆韓元在春川興建 240MW AI 數據中心",
+      "summary": "韓國코람코（Coramco）財團的 AI 數據中心建設計畫已通過春川市審查，預計斥資約 4 兆韓元打造 240MW 規模的設施。該計畫將善用水熱能源融合產業園區的優勢，推動區域經濟與基礎設施發展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218910",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T11:39:02+09:00",
+      "keywords": [
+        "AI data center",
+        "Coramco",
+        "춘천"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 試圖在 Hacker News 上隱藏關於 Claude 終止權限的提交內容",
+      "summary": "有報導指出 Anthropic 正在嘗試隱藏 Hacker News 上有關 Claude 殺戮權限（kill authority）相關討論的提交內容。這引發了外界對 AI 安全治理與透明度的討論。",
+      "url": "https://news.ycombinator.com/item?id=51080871",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-28T02:37:09+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "kill authority"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 也限制 Gemini 的密碼解密研究以應對網路安全威脅",
+      "summary": "隨著 AI 數學推理能力快速提升，Google 宣布在其最新 Gemini 模型中引入安全防護機制，限制密碼解密與相關數學難題的破解。繼 Anthropic 與 OpenAI 之後，Google 也採取行動防止 AI 技術被用於削弱現有網路安全體系。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218907",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-28T11:36:00+09:00",
+      "keywords": [
+        "Gemini",
+        "Google",
+        "AI security"
+      ],
+      "related": []
+    },
     {
       "title": "澳洲多個政府機關為防範網路攻擊預防性停機，金融與稅務等線上服務受影響",
       "summary": "因應升溫的網路攻擊威脅，澳洲政府在聖誕假期期間實施大規模預防性停機，多個聯邦機關暫停部分線上服務至 1 月 4 日。受影響範圍涵蓋金融監管、稅務與醫藥管理等關鍵領域，部分機關更臨時變更了原先維持運作的公告。",
@@ -411,6 +456,21 @@
         "Gartner",
         "AI Governance",
         "人才不足"
+      ],
+      "related": []
+    },
+    {
+      "title": "熱愛大象寫出更大數字：潛意識痕跡承載特質的含義",
+      "summary": "語言模型會在從未提及自身特質的數據中留下隱藏痕跡，研究表明這些痕跡攜帶著特質的含義，且可以從數據中被讀取。這項研究揭示了模型統計模式與語義之間的關聯，有助於進一步理解 AI 的內部表徵。",
+      "url": "https://huggingface.co/papers/2612.40074",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "Language models",
+        "semantic",
+        "AI traits"
       ],
       "related": []
     },
@@ -4242,11 +4302,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "nvidia_dev": {
