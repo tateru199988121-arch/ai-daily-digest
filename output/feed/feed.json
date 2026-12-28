@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-29T01:01:39.437661+08:00",
-  "attempted_at": "2026-12-29T01:01:39.437661+08:00",
+  "updated_at": "2026-12-29T01:31:42.320605+08:00",
+  "attempted_at": "2026-12-29T01:31:42.320605+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "介紹 Amazon Bedrock Managed Agents for OpenAI (預覽版)",
+      "summary": "Amazon Bedrock 推出了託管代理服務的預覽版，能運行 OpenAI 的 Codex agent 迴圈，讓開發者建立具備狀態且長時間運行的代理。這項功能將推理與工作階段狀態保留在 Amazon Bedrock 上，同時由開發者掌控工具的執行。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-28T17:08:11+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "OpenAI",
+        "Agent",
+        "Codex"
+      ],
+      "related": []
+    },
     {
       "title": "為快速變化的模型進行設計：在 Amazon Bedrock 上管理基礎模型的生命週期",
       "summary": "這篇文章探討如何在 Amazon Bedrock 上應對基礎模型的 Active、Legacy 與 End-of-Life 生命週期管理。建議開發團隊在設計階段就建立模型生命週期準備機制，以避免面臨模型淘汰時措手不及。",
@@ -15,6 +31,21 @@
         "Amazon Bedrock",
         "Foundation Models",
         "Model Lifecycle"
+      ],
+      "related": []
+    },
+    {
+      "title": "末日論比人工智慧更令人疲憊",
+      "summary": "本文探討了社會對人工智慧發展過度恐慌的末日論調，認為這種情緒比 AI 技術本身更讓人感到疲憊。這反映出當前大眾輿論在面對新科技時的焦慮與心理壓力。",
+      "url": "https://news.ycombinator.com/item?id=51089986",
+      "category": "產業",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-28T16:29:37+00:00",
+      "keywords": [
+        "AI",
+        "Doomerism",
+        "社會輿論"
       ],
       "related": []
     },
@@ -5968,7 +5999,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
@@ -5988,7 +6019,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "pytorch": {
