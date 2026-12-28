@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T21:01:47.213642+08:00",
-  "attempted_at": "2026-12-28T21:01:47.213642+08:00",
+  "updated_at": "2026-12-28T21:31:21.837062+08:00",
+  "attempted_at": "2026-12-28T21:31:21.837062+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -19,6 +19,21 @@
       "related": []
     },
     {
+      "title": "2026年是 AI 徹底改變資安的一年",
+      "summary": "本文回顧了 AI 在現今資安防護體系中扮演的角色，並剖析其中的優勢、威脅與炒作成分。這反映出 AI 技術在資安領域的應用已進入關鍵變革期，對防禦與攻擊策略皆產生深遠影響。",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2026-12-28T13:00:38+00:00",
+      "keywords": [
+        "security",
+        "AI",
+        "cybersecurity"
+      ],
+      "related": []
+    },
+    {
       "title": "我已經準備好把收件匣交給 AI 了",
       "summary": "管理電子郵件收件匣是一項令人厭煩且效果有限的日常雜務。作者認為現在是時候將收件匣的管理完全交給 AI 處理了。這突顯了 AI 助理在日常個人生產力應用中的潛力。",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
@@ -30,6 +45,22 @@
         "AI inbox",
         "Email",
         "Productivity"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓 AI 助理 App「피클」週活躍用戶突破 314 萬，「버드」暴增 2.6 倍",
+      "summary": "南韓 AI 代理應用程式「피클」的單週使用者首次突破 300 萬大關，達到 314 萬人。同時，Meta 的「뮤즈」與 Naver 的「버드 - AI 얼리버드」等應用也迎來顯著增長。這顯示出南韓行動裝置上的 AI 助理與代理應用正快速普及，受到市場高度關注。",
+      "url": "https://zdnet.co.kr/view/?no=20261228214327",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-28T21:43:27+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "피클",
+        "버드",
+        "모바일 앱"
       ],
       "related": []
     },
@@ -2759,6 +2790,22 @@
         "AI agents",
         "BenchSage",
         "Benchmarks"
+      ],
+      "related": []
+    },
+    {
+      "title": "邁向日常第一人稱視角助理：跨越日常重複經驗的記憶基準測試",
+      "summary": "這項研究探討如何利用多模態大型語言模型，打造能透過智慧眼鏡協助人類回憶日常細節的第一人稱視角助理。這能幫助使用者在充滿日常例行公事但細節不斷變化的生活中，有效延伸人類記憶。對於開發具備強大記憶與感知能力的個人 AI 助理具有重要參考價值。",
+      "url": "https://huggingface.co/papers/2612.32646",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-28T00:00:00+00:00",
+      "keywords": [
+        "multimodal large language models",
+        "smart glasses",
+        "memory benchmark",
+        "egocentric assistants"
       ],
       "related": []
     },
@@ -5766,38 +5813,6 @@
         "Grug Brained"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
-      "summary": "這是一個在 GitHub 上獲得極高星數的 TypeScript AI 專案，標榜能在任何作業系統與平台上真正執行任務。它是以龍蝦風格為主題的自動化 AI 代理工具。",
-      "url": "https://github.com/openclaw/openclaw",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-25T13:29:03+00:00",
-      "keywords": [
-        "GitHub",
-        "TypeScript",
-        "AI Agent",
-        "Open Source"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：獨自告訴、訴訟指南 - 與 AI 一起準備訴訟文書的開源指南",
-      "summary": "這是一個協助民眾獨自準備訴訟與告訴流程的開源專案，能確認程序與期限並協助撰寫文件草稿。使用者只需將提示詞貼給 AI 並描述狀況，AI 就會提供急迫事項、詢問遺漏事實並產出草稿。",
-      "url": "https://news.hada.io/topic?id=39684&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-25T22:04:14+09:00",
-      "keywords": [
-        "開源",
-        "訴訟",
-        "Claude Code",
-        "AI 應用"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -5842,11 +5857,11 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 16,
+      "count": 17,
       "error": null
     },
     "nvidia_dev": {
@@ -5886,11 +5901,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
