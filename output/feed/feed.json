@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-28T23:31:12.858986+08:00",
-  "attempted_at": "2026-12-28T23:31:12.858986+08:00",
+  "updated_at": "2026-12-29T00:01:48.241304+08:00",
+  "attempted_at": "2026-12-29T00:01:48.241304+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -5860,67 +5860,6 @@
         "philosophy"
       ],
       "related": []
-    },
-    {
-      "title": "聖誕快樂！我讓 Claude 製作了這個 3D 動畫場景",
-      "summary": "作者分享了使用 Claude 製作的 3D 動畫場景，內容為鵜鶘銅管樂隊為海豹觀眾演奏聖誕頌歌。這與另一則報導為同一事件。",
-      "url": "https://bsky.app/profile/simonwillison.net/post/3n5ix7jc7622i",
-      "category": "應用",
-      "score": 4,
-      "source": "bluesky",
-      "published_at": "2026-12-25T15:51:10.031000+00:00",
-      "keywords": [
-        "Claude",
-        "3D",
-        "Animation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Inference Cooperative：由使用者掌控的 AI",
-      "summary": "Inference Cooperative 旨在建立一個將 AI 推理控制權交回使用者手中的架構。這項計畫強調去中心化與隱私，讓使用者能自主管理 AI 模型的使用方式。對於關注 AI 資料隱私與主權的社群而言是一項重要進展。",
-      "url": "https://docs.inference.coop/",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-25T15:49:54+00:00",
-      "keywords": [
-        "Inference Cooperative",
-        "AI",
-        "Privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "使用 Claude 製作鵜鶘銅管樂隊聖誕頌歌動畫場景",
-      "summary": "作者在聖誕節時，利用 Claude 創作了一個 3D 動畫場景，展示鵜鶘銅管樂隊向海豹觀眾演奏經典聖誕頌歌。這展現了 AI 在生成趣味互動網頁動畫方面的實際應用能力。",
-      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-25T15:45:33+00:00",
-      "keywords": [
-        "Claude",
-        "Animation",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "請教 HN：Anthropic 是否使用被拒絕授權的 Claude 追蹤紀錄來建構 RL 環境？",
-      "summary": "有開發者在 Hacker News 上發起討論，詢問 Anthropic 是否會使用用戶選擇退出（opted-out）的 Claude 互動數據來建立強化學習（RL）環境。這項討論反映出開發者社群對 AI 訓練資料隱私與授權機制的關注與疑慮。",
-      "url": "https://news.ycombinator.com/item?id=51050528",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-25T15:34:21+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "RL",
-        "Privacy"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6013,7 +5952,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 36,
+      "count": 40,
       "error": null
     },
     "inside_tw": {
