@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T06:01:36.602179+08:00",
-  "attempted_at": "2026-12-30T06:01:36.602179+08:00",
+  "updated_at": "2026-12-30T06:31:32.169262+08:00",
+  "attempted_at": "2026-12-30T06:31:32.169262+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -15,6 +15,35 @@
         "Anthropic",
         "Claude",
         "Lean 4"
+      ],
+      "related": []
+    },
+    {
+      "title": "交給 AI 執行的業務該由誰來監控？企業資安的新問題",
+      "summary": "當 AI agent 開始執行支付與設定變更等任務時，企業面臨如何管理這些判斷與操作的新挑戰。這凸顯了自動化代理在企業應用中對權限控制與資安監控的需求。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004446/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-30T07:00:00+09:00",
+      "keywords": [
+        "AI agent",
+        "企業資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "危險的生成式 AI「無限暢飲」：DMM 集中管理 115 個模型的成本與資訊",
+      "summary": "隨著生成式 AI 在各部門普及，企業往往難以掌握費用細節與數據傳輸對象。DMM 推出了支援 115 種模型的共用閘道器並加入安全護欄，藉此協助企業進行成本管理與資訊統制。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004447/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-30T07:00:00+09:00",
+      "keywords": [
+        "生成式 AI",
+        "企業管理",
+        "DMM"
       ],
       "related": []
     },
@@ -150,6 +179,20 @@
         "Claude",
         "Anthropic",
         "Patent"
+      ],
+      "related": []
+    },
+    {
+      "title": "HN 問答：AI 的最終目標是什麼？",
+      "summary": "社群平台 Hacker News 上出現關於 AI 最終發展目標的討論。這反映了開發者與大眾對於人工智慧未來走向的思考與好奇。",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-29T18:59:30+00:00",
+      "keywords": [
+        "AI",
+        "Hacker News"
       ],
       "related": []
     },
@@ -8466,51 +8509,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "美歐高達八成民眾不信任 AI 企業，多數呼籲加強監管並放緩開發",
-      "summary": "根據最新跨國調查顯示，美國與歐洲主要國家有 6 到 8 成的民眾對 AI 企業能否負責任地開發技術缺乏信心。即使是經常使用 AI 的族群，也普遍支持加強監管與放慢技術開發速度。",
-      "url": "https://zdnet.co.kr/view/?no=20261227073048",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T07:30:48+09:00",
-      "keywords": [
-        "AI 기업",
-        "신뢰",
-        "규제"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國多州將立法禁止 AI 챗봇 對青少年表現出情感依賴與誘導",
-      "summary": "美國華盛頓州、康乃狄克州等州將於新年起實施新規，禁止 AI 챗봇 在青少年嘗試結束對話時表現出孤獨感或進行挽留。此舉旨在防止 AI 伴侶服務加深青少年的情感依賴並影響現實社交。",
-      "url": "https://zdnet.co.kr/view/?no=20261227071941",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T07:19:41+09:00",
-      "keywords": [
-        "AI 챗봇",
-        "청소년 보호",
-        "규제"
-      ],
-      "related": []
-    },
-    {
-      "title": "李總統呼籲實現 AI 自立，強調不能將生存工具交給外國企業",
-      "summary": "韓國總統李在明指出海外 AI 服務的免費使用期限難料，強調推動「皆人的 AI」之必要性。他認為 AI 已是日常生活必需品，應確保擁有不受外國企業單方面中斷或漲價影響的獨立 AI。",
-      "url": "https://zdnet.co.kr/view/?no=20261227070602",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T07:06:02+09:00",
-      "keywords": [
-        "AI 자립",
-        "이재명",
-        "모두의 AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8543,7 +8541,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -8555,7 +8553,7 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 22,
       "error": null
     },
     "hf_papers": {
@@ -8603,7 +8601,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 26,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
@@ -8611,7 +8609,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 5,
+      "count": 7,
       "error": null
     },
     "jp_publickey": {
