@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-29T10:31:01.227986+08:00",
-  "attempted_at": "2026-12-29T10:31:01.227986+08:00",
+  "updated_at": "2026-12-29T11:02:17.510231+08:00",
+  "attempted_at": "2026-12-29T11:02:17.510231+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國將中國最大 DRAM 廠 CXMT 自軍事企業名單中移除",
+      "summary": "美國國防部將中國最大 DRAM 製造商長鑫存儲（CXMT）從中國軍事相關企業名單中移除。雖然這解除了國防部的相關採購限制，但其他獨立的半導體管制措施仍然存在。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218958",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T12:01:26+09:00",
+      "keywords": [
+        "CXMT",
+        "半導體",
+        "美國國防部"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 移除 Claude 桌面版未公告的裝置資訊收集模組並說明原委",
+      "summary": "Anthropic 在 Claude 桌面應用程式中移除了用於防弊測試、但事前未說明的裝置資訊收集程式碼，並發布了更新版本。該公司承認程式碼超出必要範圍，目前正積極刪除已收集的資料。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-29T11:54:02+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "隱私"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hinton 呼籲禁止高能開源模型，警告明年恐現 AI 版車諾比災難",
+      "summary": "被譽為「AI 之父」的 Geoffrey Hinton 呼籲禁止公開高效能 AI 模型的權重，並要求政府進行上市前安全審查。他警告，明年可能會發生足以比擬車諾比核災的大規模 AI 事故。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218961",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T11:34:33+09:00",
+      "keywords": [
+        "Geoffrey Hinton",
+        "開源模型",
+        "AI 安全"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI預計明年以廣告收入涵蓋所有免費使用者成本",
       "summary": "消息指出OpenAI預計在2027年透過廣告收入完全支應全球免費版ChatGPT使用者的服務成本。這顯示廣告正逐漸成為免費AI服務的核心商業獲利模式。",
@@ -6185,38 +6230,6 @@
         "大型語言模型"
       ],
       "related": []
-    },
-    {
-      "title": "日本政府創設駭客應對白帽駭客集團 WISH",
-      "summary": "日本政府經濟產業省轄下機構成立了規模約 140 人的白帽駭客組織 WISH，旨在利用人工智慧進行實戰般的系統滲透測試，在攻擊者之前發現並修復安全弱點。此舉是為了強化國家的網路安全防禦能力與人才培育。",
-      "url": "https://zdnet.co.kr/view/?no=20261226111754",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-26T11:55:03+09:00",
-      "keywords": [
-        "WISH",
-        "IPA",
-        "資安",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 網頁造訪量暴增 508%，急起直追 Gemini",
-      "summary": "根據報告指出，Anthropic 的 Claude 在過去一年中網頁造訪量成長了 6 倍，逼近 Google 的 Gemini。整體 AI 服務的網頁流量成長有 86% 集中在 ChatGPT、Gemini 與 Claude 三大聊天機器人上，顯示使用者高度集中化。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218882",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T11:41:02+09:00",
-      "keywords": [
-        "Claude",
-        "Gemini",
-        "ChatGPT",
-        "Anthropic"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6257,11 +6270,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -6309,7 +6322,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
@@ -6317,7 +6330,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_publickey": {
