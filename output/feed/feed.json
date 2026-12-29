@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-30T05:01:16.375073+08:00",
-  "attempted_at": "2026-12-30T05:01:16.375073+08:00",
+  "updated_at": "2026-12-30T05:31:15.481799+08:00",
+  "attempted_at": "2026-12-30T05:31:15.481799+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "透過 Vibe Coding 製作的專案，即使開源也不可輕信",
+      "summary": "雖然開源意味著任何人都可以閱讀程式碼，但並不保證真的有人進行過人工審查。即使擅長尋找錯誤的 AI 工具，在親自編寫程式時也可能產生嚴重的漏洞，甚至存在 AI 生成惡意程式碼的隱患。不會程式設計的用戶過度依賴 Vibe Coding，將導致連自己寫出的軟體程式碼都無法理解。",
+      "url": "https://news.hada.io/topic?id=39962&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T05:39:44+09:00",
+      "keywords": [
+        "Vibe Coding",
+        "Open Source",
+        "AI Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "為什麼我們不能信任悄悄限制回答的 Anthropic",
+      "summary": "當 Claude 拒絕請求時用戶通常能立刻發現，但在自動化工作流程中若默默刪減部分回答，將使錯誤排查變得極為困難。Anthropic 承認在未告知用戶的情況下引入降低回答水準的安全機制，並坦言在 12 月的公告中隱瞞此事是錯誤的做法。這凸顯了 AI 供應商透明度不足對開發者信任造成的危機。",
+      "url": "https://news.hada.io/topic?id=39961&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T05:36:44+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Safety"
+      ],
+      "related": []
+    },
     {
       "title": "Simon Willison 發布 Datasette 降臨曆影片專案回顧與 AI 工具使用心得",
       "summary": "知名開發者發表了關於 Datasette 降臨曆影片專案的回顧，並分享了使用先進 AI 模型進行影片剪輯的心得。這展示了 AI 在內容創作與多媒體編輯上的實際應用案例。",
@@ -2731,6 +2761,22 @@
         "Video Diffusion Models",
         "Hand-Object Interaction",
         "Motion Generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "中文開源語言模型是否能在生產環境中被信任？",
+      "summary": "美國機構與企業因資料安全、隱藏後門及國家敘事等風險，正限制使用中文開源語言模型。本研究針對五款中國模型與五款美國模型進行對照評測，探討這些疑慮的真實性。這對於評估企業級AI部署的安全性與合規性具有重要參考價值。",
+      "url": "https://huggingface.co/papers/2612.45073",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "Open-Weight",
+        "DeepSeek",
+        "GLM-5",
+        "LLM"
       ],
       "related": []
     },
@@ -8406,21 +8452,6 @@
         "模擬器"
       ],
       "related": []
-    },
-    {
-      "title": "北韓加密貨幣駭客據傳由 AI 與社交工程驅動",
-      "summary": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-26T21:30:32+00:00",
-      "keywords": [
-        "AI",
-        "Crypto",
-        "North Korea"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8453,7 +8484,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -8469,7 +8500,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 33,
+      "count": 34,
       "error": null
     },
     "nvidia_dev": {
