@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-29T16:31:48.335610+08:00",
-  "attempted_at": "2026-12-29T16:31:48.335610+08:00",
+  "updated_at": "2026-12-29T17:01:34.824236+08:00",
+  "attempted_at": "2026-12-29T17:01:34.824236+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "數學教授與 Anthropic 合作利用 Lean 開發量子拓撲形式化證明與大規模驗證工具",
+      "summary": "數學教授大衛・約旦與 Anthropic 工程師合作，開發出名為「黃金庫」的工具包，利用程式語言 Lean 來建構、測試與稽核量子拓撲的高品質形式化數學。此專案涵蓋了コボルディズム仮説與幾何學蘭格蘭茲猜想證明等重要且活躍的數學領域。",
+      "url": "https://gigazine.net/news/20261229-tools-for-a-golden-library/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-29T18:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Lean",
+        "mathematics"
+      ],
+      "related": []
+    },
+    {
+      "title": "花費數年製作的 App 被 AI 瞬間複製，開發者面臨「軟體末日論」",
+      "summary": "隨著 AI 能快速重現現有軟體功能，開發者擔憂軟體產業的競爭結構將崩解。知名獨立 App 開發者史蒂夫·特羅滕-史密斯更在部落格發文悼念「一個時代的結束」，指出僅靠技術差異已難以維持競爭力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218963",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T17:42:55+09:00",
+      "keywords": [
+        "AI",
+        "software",
+        "developer"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 允許直接在 iPhone 上製作與測試 App，不再依賴 Mac",
       "summary": "OpenAI 的 Codex Cloud 迎來更新，正式加入 iOS 應用程式的即時預覽與測試功能。開發者現在僅需透過行動裝置，就能在沒有 Mac 電腦或複雜開發工具的情況下建立並調整手機 App。",
@@ -1524,6 +1554,21 @@
         "Computer-use agents",
         "Self-Play",
         "AI latency"
+      ],
+      "related": []
+    },
+    {
+      "title": "FileMem：在適當詳細層級記憶個人檔案",
+      "summary": "個人檔案助理必須跨文件、圖片、音訊與視訊尋找並解讀證據。可重複使用的表徵能減少重複處理，但適用於檢索的表徵可能會遺漏回答特定問題所需的細節。",
+      "url": "https://huggingface.co/papers/2612.42665",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "FileMem",
+        "AI assistant",
+        "multimodal"
       ],
       "related": []
     },
@@ -7163,53 +7208,6 @@
         "Codex"
       ],
       "related": []
-    },
-    {
-      "title": "Pomerado：透過自然言語指令將無 API 的網站轉換為 AI 代理專用 MCP 服務器",
-      "summary": "Pomerado 是一個開源工具，能根據自然言語指令分析沒有官方 API 的網站，並自動轉換為讓 AI 代理穩定運行的 MCP 服務器。這解決了傳統瀏覽器操作型代理每次都要靠 AI 判斷畫面所造成的速度與成本問題。",
-      "url": "https://gigazine.net/news/20261226-pomerado/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-26T18:00:00+09:00",
-      "keywords": [
-        "Pomerado",
-        "MCP",
-        "AI agent",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 分析 58 年前阿波羅照片，發現疑似中國核爆畫面",
-      "summary": "AI 從 58 年前阿波羅 8 號拍攝的地球照片中，找到了疑似中國核實驗的閃光。經專家驗證，該閃光的位置與拍攝時間和當時的核實驗記錄相符，若屬實將是宇宙中拍攝核폭발瞬間的唯一公開照片。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218880",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T17:53:02+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Apollo 8"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟使用 AI 程式碼代理重新開發 Windows 11 照片應用程式",
-      "summary": "微軟利用 Claude Code 與 GitHub Copilot 等 AI 程式碼代理，在短短 5 週內完成了 Windows 11 照片應用程式갤러리 功能的重新開發。然而，開發速度加快也使得品質驗證成為了新的瓶頸，突顯出人工審查與驗證的重要性。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T17:38:06+09:00",
-      "keywords": [
-        "Microsoft",
-        "Claude Code",
-        "GitHub Copilot",
-        "Windows 11"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7258,7 +7256,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
