@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-29T09:01:06.760899+08:00",
-  "attempted_at": "2026-12-29T09:01:06.760899+08:00",
+  "updated_at": "2026-12-29T09:31:30.290474+08:00",
+  "attempted_at": "2026-12-29T09:31:30.290474+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "韓國音樂著作權協會訂定 AI 應用音樂註冊標準，要求 AI 企業披露學習音樂",
+      "summary": "韓國함저협通過了 AI 應用音樂的註冊與管理標準修正案，規定只要人類在創作過程中具備實質貢獻，AI 輔助創作的音樂也能進行信託註冊。新規將於 2027 年 1 月 4 日起實施，核心在於判斷人類的實質貢獻度，並要求 AI 企業公開用於學習的音樂。這項規範確立了 AI 音樂版權的新基準，平衡了科技應用與人類創作者權益。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218942",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T09:55:00+09:00",
+      "keywords": [
+        "AI音樂",
+        "版權",
+        "함저협",
+        "著作權"
+      ],
+      "related": []
+    },
     {
       "title": "「阻止網路大流行」，AI攻擊對抗AI防禦崛起",
       "summary": "2026年南韓ICT產業迎來AI深入日常與產業的大轉型，各領域正圍繞AI代理重新設計商業模式。面對日趨複雜的資安威脅，結合AI的防禦技術成為阻止網路大流行的關鍵。",
@@ -6103,53 +6119,6 @@
         "GPT-6.3 Astra"
       ],
       "related": []
-    },
-    {
-      "title": "Superheat 將發表 AI 伺服器熱水器 I2C：雙 RTX 4090 廢熱燒水，出租算力月賺最高 600 美元",
-      "summary": "美國新創公司 Superheat 計畫於 CES 2027 展示結合 AI 伺服器的熱水器原型機，利用雙 RTX 4090 的廢熱來燒水。這項創新設計讓使用者在提供熱水的同時，還能透過出租算力每月賺取最高 600 美元。",
-      "url": "https://technews.tw/2026/12/26/superheat-ai-inference-water-heater-i2c/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-26T01:30:54+00:00",
-      "keywords": [
-        "Superheat",
-        "RTX 4090",
-        "CES 2027",
-        "AI 伺服器"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究指出教育用 AI 챗봇 反而妨礙學習，降低青少年認知能力",
-      "summary": "根據《BMC Medicine》刊登的研究顯示，使用教育用 AI 챗봇的 10 青少年在認知能力檢測中得分顯著較低。這表明過度依賴 AI 學習工具可能會對學生的認知發展帶來負面影響。",
-      "url": "https://zdnet.co.kr/view/?no=20261225163819",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-26T10:16:34+09:00",
-      "keywords": [
-        "AI 챗봇",
-        "教育",
-        "認知能力"
-      ],
-      "related": []
-    },
-    {
-      "title": "像葛綠奇一樣思考的 AI 開發者：非官方 LLM 附錄",
-      "summary": "文章建議在使用 LLM 進行coding時，應優先處理「知道答案但需要大量勞力」的工作而非被卡住的問題。雖然 LLM 能快速完成 70% 的進度，但盲目處理看似合理卻錯誤的程式碼與衍生出的複雜性，反而會花費更多時間。",
-      "url": "https://news.hada.io/topic?id=39715&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T10:06:21+09:00",
-      "keywords": [
-        "LLM",
-        "軟體開發",
-        "生產力",
-        "程式碼"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6194,7 +6163,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -6242,7 +6211,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 31,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
@@ -6250,7 +6219,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "jp_publickey": {
