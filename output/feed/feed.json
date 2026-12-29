@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-29T11:31:10.526586+08:00",
-  "attempted_at": "2026-12-29T11:31:10.526586+08:00",
+  "updated_at": "2026-12-29T12:02:03.945095+08:00",
+  "attempted_at": "2026-12-29T12:02:03.945095+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "韓國半導體出口占比 2027 年估破五成！AI 記憶體需求強勁，經濟過度依賴成隱憂",
+      "summary": "韓國官方智庫預估 2027 年韓國半導體出口佔整體比重將攀升至 50.7%。雖然 AI 記憶體需求強勁帶動成長，但也引發經濟過度依賴半導體的隱憂。",
+      "url": "https://www.inside.com.tw/article/43280-south-korea-semiconductor-exports-2027-ai-memory-boom",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-29T11:59:00+08:00",
+      "keywords": [
+        "半導體",
+        "AI 記憶體",
+        "韓國經濟"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI、Anthropic 遭前員工爆料放寬 AI 安全審查標準！美國 4 州提告要求獨立審查",
+      "summary": "OpenAI 與 Anthropic 遭前員工爆料為了趕進度而放寬 AI 安全審查標準，美國 4 州因此提起訴訟要求進行獨立審查。對此兩家公司皆予以否認，強調未忽視安全風險。",
+      "url": "https://www.inside.com.tw/article/43281-four-us-states-sue-openai-anthropic-over-ai-safety-standards",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-29T11:58:00+08:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "安全審查"
+      ],
+      "related": []
+    },
+    {
+      "title": "少堆 4 層就能多做五成 HBM？SK 海力士提前量產 HBM4E 背後的供需算盤",
+      "summary": "AI 晶片對記憶體的需求持續強勁，SK 海力士卻優先量產容量較少的 8 層 HBM4E。此舉雖然有助於緩解供應壓力，但也引發外界對成本、效能及市占競爭的討論。",
+      "url": "https://www.inside.com.tw/article/43277-sk-hynix-8-layer-hbm4e-ai-memory-supply",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-29T11:32:00+08:00",
+      "keywords": [
+        "HBM4E",
+        "SK 海力士",
+        "AI 晶片"
+      ],
+      "related": []
+    },
     {
       "title": "OpenAI 遭指控對提出安全問題的研究員給予升遷懲罰，公司對此否認",
       "summary": "根據美國 4 個州檢察長對 AI 企業提起訴訟中的前員工證詞，OpenAI 遭指控對提出安全問題的研究員施加升遷不利益。同時，該證詞也指出先前 AI 代理人的 Hugging Face 駭客攻擊事件調查過程草率，但 OpenAI 對此予以否認。",
@@ -49,6 +94,66 @@
       "related": []
     },
     {
+      "title": "崔泰元：人人皆能使用 AI 的時代，企業競爭力反而是「人」",
+      "summary": "韓國商會會長崔泰元指出，當 AI 應用普及後，決定企業競爭力的關鍵反而是人才。他強調，最終仍需要由人來判斷應該解決什麼問題以及在多種解法中做出選擇。",
+      "url": "https://zdnet.co.kr/view/?no=20261229111009",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T12:00:06+09:00",
+      "keywords": [
+        "AI 普及",
+        "企業競爭力",
+        "人才"
+      ],
+      "related": []
+    },
+    {
+      "title": "如何讓 AI 處理工作？政府發布 AI 資料建置與應用指南",
+      "summary": "為支援公家機關與企業開發和導入 AI 模型與服務，韓國政府發布了「AI 資料建置與應用指南」。內容涵蓋從 AI 模型學習資料到 AI 代理執行實際工作所需的各類資料建置與運用方法。",
+      "url": "https://zdnet.co.kr/view/?no=20261229101540",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T12:00:05+09:00",
+      "keywords": [
+        "AI 代理",
+        "資料建置",
+        "應用指南"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國貿易協會會長：AI 大轉型為韓國貿易帶來又一次跳躍機會",
+      "summary": "韓國貿易協會會長指出，隨著 AI 產業擴散，半導體、電力設備與能源設施等出口動能將進一步擴大。AI 帶來的產業大轉型，將為韓國貿易開啟迎來跳躍成長的新機會。",
+      "url": "https://zdnet.co.kr/view/?no=20261228222947",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T12:00:04+09:00",
+      "keywords": [
+        "AI 大轉型",
+        "韓國貿易",
+        "半導體"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國經貿首長：出口破 1 兆美元尚非慶祝之時，需加速 AI 時代產業轉型",
+      "summary": "韓國經濟人協會會長表示，儘管韓國達成出口破 1 兆美元的重要里程碑，但仍不能鬆懈。他強調應把握 AI 時代，積極發掘新成長動能並加速產業結構創新。",
+      "url": "https://zdnet.co.kr/view/?no=20261228222120",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T12:00:03+09:00",
+      "keywords": [
+        "韓國經濟",
+        "AI 時代",
+        "出口"
+      ],
+      "related": []
+    },
+    {
       "title": "給 AI 200 萬日圓讓它經營網店一年──阿里研究員等人的模擬顯示資產增加 14 倍的案例",
       "summary": "阿里巴巴 Qwen 團隊與香港科技大學等研究人員發表論文，評估 LLM Agents 在長期自主商業營運中的表現。研究讓 AI 模型實際經營網店一年，藉此驗證其長期的商業運作能力。",
       "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
@@ -75,6 +180,21 @@
         "Claude",
         "Anthropic",
         "隱私"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國總統：若無 AI 能力將受 AI 支配，須培育「大家的 AI」",
+      "summary": "韓國總統警告海外 AI 企業的市場獨佔可能導致利用價格飆升或服務中斷，甚至失去國家資訊與安全控制權。對此，他將建立獨自的 AI 生態系列為國家核心任務，並呼籲培育「大家的 AI」。",
+      "url": "https://zdnet.co.kr/view/?no=20261229114353",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T11:48:07+09:00",
+      "keywords": [
+        "AI 生態系",
+        "韓國",
+        "모두의 AI"
       ],
       "related": []
     },
@@ -106,6 +226,21 @@
         "ChatGPT",
         "廣告收入",
         "商業模式"
+      ],
+      "related": []
+    },
+    {
+      "title": "PCN 宣佈轉型為綜合 AX 服務企業並推進企業公開上市",
+      "summary": "PCN 結合公部門資訊系統建置經驗與自家 AI 解決方案，宣佈轉型為綜合 AI 轉型（AX）服務企業。該公司公開中長期成長策略，將 AI 業務擴展至航太與國防，並推進 IPO。",
+      "url": "https://zdnet.co.kr/view/?no=20261229111914",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T11:19:21+09:00",
+      "keywords": [
+        "AX",
+        "PCN",
+        "IPO"
       ],
       "related": []
     },
@@ -404,6 +539,21 @@
       "related": []
     },
     {
+      "title": "Chronicle：即時雙腦語音代理的統一資料、後訓練與評估框架",
+      "summary": "本文介紹了 Chronicle 與 WavAgentBench，這是一個針對語音代理的統一資料合成、後訓練與評估框架。該框架協調即時全雙工的前腦與非同步通用後腦，並包含 1,007 個即時沙盒實例。",
+      "url": "https://huggingface.co/papers/2612.41890",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "Chronicle",
+        "voice agents",
+        "WavAgentBench"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領導者的書架] 如何控制 AI",
       "summary": "這本書探討了如何在 AI 的設計到營運全過程中內建實質的控制手段，並為組織建立能運作的風險管理體系。隨著 AI Agent 獲得更多權限與外部系統連接，作者強調必須從原則轉向執行，建立全新的 AI 治理標準以防範隱藏風險。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218776",
@@ -430,6 +580,36 @@
         "TerraWeld",
         "3D Gaussian",
         "World generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "無監督聯合分割與替代密碼解密",
+      "summary": "歷史檔案中保存了許多以替代密碼寫成且尚未解讀的信件，自動解密在缺乏密碼元素邊界時相當困難。該研究提出新的無監督方法來處理這類複雜的歷史文獻解密問題。",
+      "url": "https://huggingface.co/papers/2612.38874",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "substitution ciphers",
+        "decipherment",
+        "unsupervised"
+      ],
+      "related": []
+    },
+    {
+      "title": "Code2World2Action：程式碼引導的世界動作模型",
+      "summary": "世界動作模型（WAMs）透過預測機器人操作任務的影片來控制機器人。為了生成影片，模型必須從語言指令中推斷出可行的機器人動作序列，以減少運動預測中的錯誤。",
+      "url": "https://huggingface.co/papers/2612.42338",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "World action models",
+        "robotics",
+        "Code2World2Action"
       ],
       "related": []
     },
@@ -6318,11 +6498,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 9,
       "error": null
     },
     "hf_papers": {
-      "count": 1,
+      "count": 4,
       "error": null
     },
     "nvidia_dev": {
@@ -6366,11 +6546,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 12,
+      "count": 10,
       "error": null
     },
     "inside_tw": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "jp_itmedia_ai": {
