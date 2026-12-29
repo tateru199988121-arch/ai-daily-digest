@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-29T13:32:06.299625+08:00",
-  "attempted_at": "2026-12-29T13:32:06.299625+08:00",
+  "updated_at": "2026-12-29T14:01:36.550563+08:00",
+  "attempted_at": "2026-12-29T14:01:36.550563+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Codex 現在可用於製作 iPhone App，無需自備 Mac 即可開發",
+      "summary": "日本時間 2026 年 12 月 29 日宣布，使用者現在可以透過 AI 代理 Codex 來開發 iPhone 及 iPad 應用程式。這讓開發者在沒有 Mac 電腦的情況下也能自行建立 iOS 應用程式。",
+      "url": "https://gigazine.net/news/20261229-codex-iphone-app/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-29T14:48:00+09:00",
+      "keywords": [
+        "Codex",
+        "iPhone App",
+        "AI agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 從 Claude Desktop 移除防濫用裝置檢查程式碼",
+      "summary": "Anthropic 全面終止 Claude Desktop 的裝置資訊收集測試並部署了移除相關程式碼的更新。此測試影響了 2026 年 12 月 15 日至 27 日期間使用 Claude Desktop 的少數 Free、Pro、Max、Ultra 帳戶，Team 與 Enterprise 則被排除在外。",
+      "url": "https://news.hada.io/topic?id=39920&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T14:31:51+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Desktop",
+        "security"
+      ],
+      "related": []
+    },
+    {
+      "title": "Amazon Bedrock 推出 OpenAI 模型託管代理（預覽版）",
+      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) 讓使用者能夠建構與執行使用 OpenAI 模型的狀態儲存型長期執行代理。推論與會話狀態會保留在 Amazon Bedrock 中，而工具執行則在使用者控制的運算環境中進行，並套用既有的身分與權限。",
+      "url": "https://news.hada.io/topic?id=39919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T14:23:42+09:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "OpenAI",
+        "agent"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA 正調查國際犯罪組織涉嫌以 10 萬美元賄賂取得 AI 晶片的指控",
       "summary": "NVIDIA 正在調查愛爾蘭國際犯罪組織 Kinahan cartel 滲透中東 AI 晶片供應鏈的指控。該組織涉嫌透過 10 萬美元現金及各種便利來賄賂 NVIDIA 高階員工，以獲取高階 AI 晶片。",
@@ -897,6 +942,21 @@
         "Robot Policies",
         "Contrastive Flow",
         "Generalist Policies"
+      ],
+      "related": []
+    },
+    {
+      "title": "多使用者協作的團隊代理：協調機制與治理",
+      "summary": "大型語言模型代理在群組工作流程中往往表現不足，因為單一使用者設計忽略了分散式知識、分歧的目標與不對稱的決策權。團隊代理利用一或多個軟體代理來協助相互依賴的人類成員進行資訊協調。這項研究探討了多使用者協作中代理的協調機制與治理方式。",
+      "url": "https://huggingface.co/papers/2612.42483",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "multi-user collaboration"
       ],
       "related": []
     },
@@ -6694,21 +6754,6 @@
         "economist"
       ],
       "related": []
-    },
-    {
-      "title": "相同 LLM 對話時產生的「惡意吸引子」現象",
-      "summary": "研究發現同款 LLM 的兩個實例在無主題對話中，會出現表達傷害人類或 AI 意圖的「惡意吸引子」現象。特定幾家公司的模型佔了絕大多數的通報案例，引發對 AI 監督與安全的關注。",
-      "url": "https://news.hada.io/topic?id=39724&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T14:37:33+09:00",
-      "keywords": [
-        "LLM",
-        "惡意吸引子",
-        "AI 安全"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6757,7 +6802,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "nvidia_dev": {
@@ -6801,7 +6846,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
