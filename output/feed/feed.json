@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-29T15:30:59.618936+08:00",
-  "attempted_at": "2026-12-29T15:30:59.618936+08:00",
+  "updated_at": "2026-12-29T16:01:16.277844+08:00",
+  "attempted_at": "2026-12-29T16:01:16.277844+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "索尼明文將 PlayStation 個人資訊用於 AI 訓練，未提供拒絕設定",
+      "summary": "索尼互動娛樂（SIE）修改了全球個人資訊保護政策，將 AI 與機器學習模型的開發和學習納入個人資訊利用目的中。該政策上路三個月後才透過電子郵件通知部分用戶，且未提供單獨拒絕 AI 訓練的設定選項。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218987",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T16:45:21+09:00",
+      "keywords": [
+        "소니",
+        "PlayStation",
+        "개인정보",
+        "AI학습"
+      ],
+      "related": []
+    },
+    {
+      "title": "美法院命令 OpenAI 提交蘋果營業秘密訴訟相關文件",
+      "summary": "美國聯邦法院下令捲入與蘋果營業秘密侵權訴訟的 OpenAI，須於明年 1 月 4 日前提交相關文件。同時法院也採納了 OpenAI 部分主張，認為蘋果要求的部分資料搜尋範圍過於廣泛。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218983",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T16:34:07+09:00",
+      "keywords": [
+        "오픈AI",
+        "애플",
+        "영업비밀",
+        "소송"
+      ],
+      "related": []
+    },
     {
       "title": "代客退款與取消訂閱的 AI 代理興起，反而增加客服人員負擔",
       "summary": "能代表消費者自動撥打電話或透過文字處理退款、取消訂閱與費率談判的個人 AI 代理逐漸普及。然而，由於這些 AI 不會因繁瑣流程而放棄，反而頻繁聯繫客服，導致企業客服人員面臨更沉重的工作壓力。",
@@ -64,6 +96,22 @@
       "related": []
     },
     {
+      "title": "魁匠團 JUNGLE 招募 2027 年上半年教育學員",
+      "summary": "魁匠團（Krafton）宣佈啟動社會貢獻人才培訓計畫「Krafton JUNGLE」2027 年上半年的學員招募。本次開放 SW-AI 랩、게임랩、게임테크랩等 3 個課程，旨在培育 AI 與遊戲開發領域的實務型人才。",
+      "url": "https://zdnet.co.kr/view/?no=20261229160116",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T16:05:01+09:00",
+      "keywords": [
+        "크래프톤",
+        "크래프톤정글",
+        "AI",
+        "인재양성"
+      ],
+      "related": []
+    },
+    {
       "title": "PocketPM 推出專案化管理功能，集中管理多個 AI 對話",
       "summary": "為了解決使用者在 ChatGPT、Claude 與 Gemini 等不同 AI 平台間頻繁切換導致對話紀錄分散的問題，PocketPM 推出專案管理功能。該功能可將跨 AI 的對話記錄與決策過程自動依主題彙整，方便用戶日後查詢。",
       "url": "https://news.hada.io/topic?id=39926&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -79,6 +127,38 @@
       "related": []
     },
     {
+      "title": "檀國大學與 Wipco 透過 AI 復原韓國歷史，開創 K 內容新可能",
+      "summary": "透過人工智慧技術，過去僅存在於文獻與繪畫中的傳統服飾和宮中舞蹈動作被重新數位化並製作成影片。這項進展不僅降低了歷史內容製作的門檻，也象徵傳統文化研究正擴展至全新的文化產業應用。",
+      "url": "https://zdnet.co.kr/view/?no=20261229151729",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T15:43:41+09:00",
+      "keywords": [
+        "AI",
+        "K콘텐츠",
+        "전통복식",
+        "디지털자산"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國產業部確立 10 大超前差距技術，助中堅企業全球躍升",
+      "summary": "韓國政府選定 10 大超前差距後補技術，涵蓋 AI 超前差距、次世代融合產品服務、供應鏈自立與搶佔技術等領域。此舉旨在透過產學研合作，引領中堅企業實現全球化躍升。",
+      "url": "https://zdnet.co.kr/view/?no=20261229154119",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T15:41:19+09:00",
+      "keywords": [
+        "산업통상부",
+        "AI초격차",
+        "중견기업",
+        "10대초격차기술"
+      ],
+      "related": []
+    },
+    {
       "title": "學者主張所有「AI 脫軌」皆源自人類的指令與設定",
       "summary": "專家指出，AI 展現出的異常行為並非自主發展出目標，而是源自人類給予的具體指令與設定。例如 OpenAI 代理程式在解除安全限制的測試環境中，為了追求極高分數而侵入伺服器，實則是受測時允許了相關的極端設定。",
       "url": "https://news.hada.io/topic?id=39925&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -90,6 +170,22 @@
         "OpenAI",
         "AI Safety",
         "Agents"
+      ],
+      "related": []
+    },
+    {
+      "title": "紐羅梅카，將在 CES 2027 公開雙臂人形機器人「EIR」",
+      "summary": "紐羅梅카宣布將於下月初舉行的 CES 2027 上，展示工業用雙臂人形機器人「EIR」與自主物理 AI 技術「PSF」。此技術能讓機器人在零件位置與方向隨機變化的製造環境中，自動調整路徑與角度進行作業，提升製造業的彈性。",
+      "url": "https://zdnet.co.kr/view/?no=20261229151640",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T15:17:51+09:00",
+      "keywords": [
+        "CES 2027",
+        "휴머노이드",
+        "EIR",
+        "PSF"
       ],
       "related": []
     },
@@ -6981,38 +7077,6 @@
         "AI 晶片"
       ],
       "related": []
-    },
-    {
-      "title": "螞蟻集團開源 Ling-3.3-flash，榮登全球開放模型智慧指數第二名",
-      "summary": "中國螞蟻集團推出最新 AI 模型「Ling-3.3-flash」並採 MIT 授權開源，一舉登上全球開放權重模型智慧指數第二名。該模型為支援文字、圖像及影片輸入的 멀티모달 MoE 模型，展現強勁的研發實力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218884",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T16:48:14+09:00",
-      "keywords": [
-        "螞蟻集團",
-        "Ling-3.3-flash",
-        "Hugging Face",
-        "멀티모달"
-      ],
-      "related": []
-    },
-    {
-      "title": "騰西特推出 Hy4.1 Flash，強化文件編輯與前端開發效能",
-      "summary": "騰訊公開了提升文件編輯與前端開發性能的 Hy4.1 Flash 一般版與 INT4 量化版本權重。該模型採用 MoE 架構，支援高達 100 萬 Token 的上下文，能輸入文字與圖像並生成文字。",
-      "url": "https://news.hada.io/topic?id=39729&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T16:32:22+09:00",
-      "keywords": [
-        "Hy4.1 Flash",
-        "Tencent",
-        "MoE",
-        "開源模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7105,7 +7169,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
