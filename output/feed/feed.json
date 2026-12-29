@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T01:01:19.171129+08:00",
-  "attempted_at": "2026-12-30T01:01:19.171129+08:00",
+  "updated_at": "2026-12-30T01:31:53.645005+08:00",
+  "attempted_at": "2026-12-30T01:31:53.645005+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -2557,6 +2557,21 @@
       "related": []
     },
     {
+      "title": "HOIDirector：手部與物體互動之動作與影片的統一協同生成",
+      "summary": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+      "url": "https://huggingface.co/papers/2612.42892",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "Video Diffusion Models",
+        "Hand-Object Interaction",
+        "Motion Generation"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領導者的書架] 如何控制 AI",
       "summary": "這本書探討了如何在 AI 的設計到營運全過程中內建實質的控制手段，並為組織建立能運作的風險管理體系。隨著 AI Agent 獲得更多權限與外部系統連接，作者強調必須從原則轉向執行，建立全新的 AI 治理標準以防範隱藏風險。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218776",
@@ -2843,6 +2858,21 @@
       "related": []
     },
     {
+      "title": "大型語言模型中對抗行為的隱蔽減弱與可訓練持續性",
+      "summary": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+      "url": "https://huggingface.co/papers/2612.21216",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "AI safety",
+        "behavioral attenuation"
+      ],
+      "related": []
+    },
+    {
       "title": "TouchOrPose：審查視訊轉觸覺模型究竟是看見施力還是手部姿態",
       "summary": "機器人常透過人類影片學習手部動作，但影片難以直接表現施力大小，促使學界發展由第一人稱影片預測壓力的視訊轉觸覺模型。然而，研究指出這類模型預測的究竟是真實觸覺還是僅為手部姿態，目前仍有待釐清。",
       "url": "https://huggingface.co/papers/2612.44071",
@@ -2973,6 +3003,21 @@
       "keywords": [
         "Person Search",
         "DIN"
+      ],
+      "related": []
+    },
+    {
+      "title": "社交機器人與孤獨感：一項統合分析",
+      "summary": "Social Robots and Loneliness: A Meta-Analysis",
+      "url": "https://huggingface.co/papers/2612.31372",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "Social Robots",
+        "Loneliness",
+        "Meta-Analysis"
       ],
       "related": []
     },
@@ -8303,21 +8348,6 @@
         "AI 代理"
       ],
       "related": []
-    },
-    {
-      "title": "Ask HN：您希望如何在 AI 時代建立事業？",
-      "summary": "這是一則 Hacker News 的討論串，詢問大家在 AI 時代建立商業模式的想法與期望。透過社群交流，探討 AI 技術帶來的創業機會與挑戰。",
-      "url": "https://news.ycombinator.com/item?id=51063812",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-26T17:23:59+00:00",
-      "keywords": [
-        "AI",
-        "Business",
-        "Hacker News"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8366,7 +8396,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 30,
+      "count": 33,
       "error": null
     },
     "nvidia_dev": {
@@ -8382,7 +8412,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "pytorch": {
@@ -8410,7 +8440,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
