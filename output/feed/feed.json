@@ -1,8 +1,22 @@
 {
-  "updated_at": "2026-12-30T03:02:20.694911+08:00",
-  "attempted_at": "2026-12-30T03:02:20.694911+08:00",
+  "updated_at": "2026-12-30T03:31:15.714518+08:00",
+  "attempted_at": "2026-12-30T03:31:15.714518+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic：糟糕透頂、完全不好的壞公司",
+      "summary": "這是一篇針對 Anthropic 公司的負面評論文章，探討其在營運或決策上引發的爭議。具體細節與批評內容並未在摘要中進一步說明。",
+      "url": "https://osano.ai/words/anthropic-is-evil",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-29T18:35:08+00:00",
+      "keywords": [
+        "Anthropic",
+        "AI 產業"
+      ],
+      "related": []
+    },
     {
       "title": "2.6 GB 的 Marlin-4B 在六項平均評估中超越 Gemma 3 12B",
       "summary": "Simeron Technologies 基於 Qwen3.5-4B 推出了 Marlin-4B 4位元量化模型，大小僅 2.6 GB。其在六個基準測試的平均表現超越了 Gemma 3 12B 與 Mistral Small 3.2 24B。",
@@ -8406,7 +8420,7 @@
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
