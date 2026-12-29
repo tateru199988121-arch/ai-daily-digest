@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-29T22:01:02.158996+08:00",
-  "attempted_at": "2026-12-29T22:01:02.158996+08:00",
+  "updated_at": "2026-12-29T22:31:38.024475+08:00",
+  "attempted_at": "2026-12-29T22:31:38.024475+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Google 表示攻擊者複製了 Gemini 4 Hydrogen 與 Carbon 程式碼",
+      "summary": "Google 官方指出有攻擊者成功複製了 Gemini 4 Hydrogen 和 Carbon 的相關程式碼。這起資安事件突顯出大型科技公司在先進 AI 模型資產保護上面臨的挑戰。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-29T14:16:35+00:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Security"
+      ],
+      "related": []
+    },
     {
       "title": "免費在本地電腦讓多個 AI 代理以團隊形式運作的「OpenBot」",
       "summary": "「OpenBot」是一款免費應用程式，支援本地電腦與自建伺服器自我託管，可連接 Codex、Claude Code、Gemini、Grok 等多種 AI 模型。它能讓多個 AI 代理組成團隊協同工作，解決聊天紀錄與作業檔案分散的問題。",
@@ -2507,6 +2522,36 @@
         "OMNIVIA",
         "open-source",
         "speech model"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gamma-Zero (γ_0)：人形機器人移動與操作的粗到精世界動作模型",
+      "summary": "人形機器人的全身移動與操作需要協調環境移動與物件互動，但在多樣任務中學習這種協調極具挑戰性。該研究提出 Gamma-Zero 模型來解決此問題，以改善人形機器人的 Loco-manipulation 能力。",
+      "url": "https://huggingface.co/papers/2612.44265",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "Gamma-Zero",
+        "Humanoid",
+        "World-Action Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "在全模態 LLM 中學習可轉移的互動能力",
+      "summary": "全模態大型語言模型（Omni-LLMs）整合了視覺、語音與文本以進行聯合理解。然而，多模態理解能力未必能直接轉移到使用者透過語音等方式與模型互動的多模態互動場景中。",
+      "url": "https://huggingface.co/papers/2612.31986",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "Omni-LLMs",
+        "Multimodal",
+        "LLM"
       ],
       "related": []
     },
@@ -8046,11 +8091,11 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
-      "count": 23,
+      "count": 25,
       "error": null
     },
     "nvidia_dev": {
