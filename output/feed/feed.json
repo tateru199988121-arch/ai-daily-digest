@@ -1,8 +1,130 @@
 {
-  "updated_at": "2026-12-29T12:37:44.803526+08:00",
-  "attempted_at": "2026-12-29T12:37:44.803526+08:00",
+  "updated_at": "2026-12-29T13:01:53.457206+08:00",
+  "attempted_at": "2026-12-29T13:01:53.457206+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Wonik Robotics 將在 CES 展出搭載 5 指機器人手部的自主移動機器人",
+      "summary": "Wonik Robotics 預告將在 CES 2027 推出雙臂移動機器人 BMR 與配備觸覺感測器的 5 指機器人手部。此舉旨在展示物理 AI 在實際產業現場的應用潛力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218972",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T13:57:47+09:00",
+      "keywords": [
+        "Wonik Robotics",
+        "CES",
+        "robot hand",
+        "physical AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "國內研究團隊開發能以公式解釋合金強度與彈性的 AI，應用於新材料設計",
+      "summary": "韓國研究團隊開發出能預測合金物理特性並以數學公式解釋其關聯性的 AI 技術。這項技術以極少數的調整參數實現了精準預測，並成功驗證了新材料的反向設計。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218943",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T13:56:55+09:00",
+      "keywords": [
+        "alloy",
+        "AI",
+        "material science"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 現在可在 iPhone 上開發、預覽 App，無需 Xcode",
+      "summary": "OpenAI 推出 Codex Cloud 新功能，讓符合資格的付費用戶透過自然語言指令在 iOS 裝置上直接開發與修改 App。這大幅降低了行動端應用程式開發的門檻。",
+      "url": "https://www.ithome.com.tw/news/181760",
+      "category": "開發工具",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-29T12:48:00+08:00",
+      "keywords": [
+        "ChatGPT",
+        "Codex Cloud",
+        "iPhone",
+        "App development"
+      ],
+      "related": []
+    },
+    {
+      "title": "海洋水產部投入 490 韓元預算，運用 AI 預測船舶碰撞與擱淺風險",
+      "summary": "韓國海洋水產部宣布將在 2030 年前投入 490 億韓元開發 AI 海事安全災難管理系統。目標是達到 95% 以上的異常航行探測與風險預測準確率。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218945",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T13:46:53+09:00",
+      "keywords": [
+        "maritime safety",
+        "AI",
+        "risk prediction"
+      ],
+      "related": []
+    },
+    {
+      "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應 AI 風險",
+      "summary": "白宮發布 18 頁備忘錄，要求聯邦機構協調運用現有法律與監管權限處理 AI 帶來的資安、詐騙與國安威脅。此舉在落實風險控管的同時，也保留了未來調整法規的空間。",
+      "url": "https://www.ithome.com.tw/news/181759",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-29T12:45:00+08:00",
+      "keywords": [
+        "White House",
+        "AI regulation",
+        "policy"
+      ],
+      "related": []
+    },
+    {
+      "title": "DGIST 開發不需視線追蹤即可預測人類下一步行動的 AI，移動路徑誤差減少 14.5%",
+      "summary": "韓國大邱慶北科學技術院（DGIST）團隊開發出名為「SGIP」的新 AI 技術，能僅憑人類動作與 3D 空間資訊預測目的地與路徑。實驗證明其比傳統模型顯著降低了路徑預測誤差。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218946",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T13:42:19+09:00",
+      "keywords": [
+        "DGIST",
+        "action prediction",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Open Graph Labs 獲得 45 億韓元 Pre-A 輪融資，專注於機器人手部觸覺數據技術",
+      "summary": "專門收集機器人手部力量調節觸覺數據的美國舊金山新創 Open Graph Labs 獲得 325 萬美元投資。此輪融資包含多家知名矽谷與創投機構參與，將加速物理 AI 的發展。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218969",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T13:41:22+09:00",
+      "keywords": [
+        "Open Graph Labs",
+        "robot hand",
+        "tactile data"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國 AI 每日 Token 使用量突破 1200 兆個，半年內成長 2.4 倍",
+      "summary": "根據中國國家數據資料，11 月底每日平均 AI Token 使用量已突破 1200 兆個。這顯示出中國在短時間內 AI 運算與使用需求呈爆炸性增長。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218962",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T13:38:46+09:00",
+      "keywords": [
+        "China",
+        "token",
+        "AI usage"
+      ],
+      "related": []
+    },
     {
       "title": "中國逾 50 家支付業者傳遭入侵，駭客利用 AI 工具盜走數百萬人民幣",
       "summary": "中國傳出有超過 50 家支付業者遭受攻擊，駭客鎖定軟體廠商及支付中介機構，並使用 AI 滲透測試工具進行攻擊。此事件凸顯了金融與支付基礎設施面臨基於 AI 的資安威脅。",
@@ -15,6 +137,21 @@
         "Cybersecurity",
         "AI Pentesting",
         "Payment Systems"
+      ],
+      "related": []
+    },
+    {
+      "title": "Envax 推出 AI 韓語教育 App「DO:MAL」，進軍中南美與亞洲市場",
+      "summary": "AI 教育科技企業 Envax 發布結合韓語教育與韓國文化的 AI 應用程式「DO:MAL」。此舉旨在擴展海外 K-culture 學習者的市場，並計劃未來結合導覽與智慧眼鏡服務。",
+      "url": "https://zdnet.co.kr/view/?no=20261229132522",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T13:25:22+09:00",
+      "keywords": [
+        "Envax",
+        "DO:MAL",
+        "EdTech"
       ],
       "related": []
     },
@@ -34,6 +171,51 @@
       "related": []
     },
     {
+      "title": "KAIST 憑藉自律駕駛 AI 榮獲 NVIDIA 國際大賽創新獎",
+      "summary": "韓國科學技術院（KAIST）研究團隊在 NVIDIA 主辦的自律駕駛競賽中獲得「物理 AI 自律駕駛」組別創新獎。團隊獲得了 NVIDIA 的個人 AI 超級電腦作為獎勵。",
+      "url": "https://zdnet.co.kr/view/?no=20261229131353",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T13:13:53+09:00",
+      "keywords": [
+        "KAIST",
+        "NVIDIA",
+        "autonomous driving"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kakao 啟動「科技訓練營」第 5 期教育，152 名學員參與",
+      "summary": "韓國 Kakao 展開為期半年共 1000 小時的實務型開發人才培訓計畫。課程涵蓋全端、AI 實務開發與雲端原生，強調動手解決問題與專案實作。",
+      "url": "https://zdnet.co.kr/view/?no=20261229103307",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-29T13:08:31+09:00",
+      "keywords": [
+        "Kakao",
+        "bootcamp",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "幾乎所有人類將進入永久無法就業的狀態",
+      "summary": "Anthropic 的 AI 安全研究員在訪談中預測，2027 年底前可能出現能力超越人類專家的超人工智慧。這引發了關於長期人類就業與社會結構的重大省思。",
+      "url": "https://news.hada.io/topic?id=39916&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T13:08:14+09:00",
+      "keywords": [
+        "Anthropic",
+        "AGI",
+        "employment"
+      ],
+      "related": []
+    },
+    {
       "title": "韓國半導體出口占比 2027 年估破五成！AI 記憶體需求強勁，經濟過度依賴成隱憂",
       "summary": "韓國官方智庫預估 2027 年韓國半導體出口佔整體比重將攀升至 50.7%。雖然 AI 記憶體需求強勁帶動成長，但也引發經濟過度依賴半導體的隱憂。",
       "url": "https://www.inside.com.tw/article/43280-south-korea-semiconductor-exports-2027-ai-memory-boom",
@@ -45,6 +227,21 @@
         "半導體",
         "AI 記憶體",
         "韓國經濟"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：Social Bench - 根據真實使用心得評定的 AI 模型排名",
+      "summary": "這是一個收集真實用戶使用心得來提供 AI 模型評分與排名的網站。它有助於使用者了解各大模型在實際體驗與官方基準測試之間的落差。",
+      "url": "https://news.hada.io/topic?id=39915&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-29T12:58:02+09:00",
+      "keywords": [
+        "Social Bench",
+        "AI model",
+        "benchmark"
       ],
       "related": []
     },
@@ -700,6 +897,21 @@
         "Anthropic",
         "Fraude",
         "AI 爭議"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國公司必須保護「開放權重」AI 免受監管俘獲",
+      "summary": "本文探討美國企業應如何在法規監管下保護開放權重 AI 技術。這對維護人工智慧開源生態與防止過度集中至關重要。",
+      "url": "https://fortune.com/2026/12/26/open-weight-ai-regulatory-capture-trace-act-safe-ai-act/",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-28T23:38:45+00:00",
+      "keywords": [
+        "open-weight",
+        "AI",
+        "regulation"
       ],
       "related": []
     },
@@ -6554,11 +6766,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 9,
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
