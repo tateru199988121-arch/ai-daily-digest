@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-29T11:02:17.510231+08:00",
-  "attempted_at": "2026-12-29T11:02:17.510231+08:00",
+  "updated_at": "2026-12-29T11:31:10.526586+08:00",
+  "attempted_at": "2026-12-29T11:31:10.526586+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "OpenAI 遭指控對提出安全問題的研究員給予升遷懲罰，公司對此否認",
+      "summary": "根據美國 4 個州檢察長對 AI 企業提起訴訟中的前員工證詞，OpenAI 遭指控對提出安全問題的研究員施加升遷不利益。同時，該證詞也指出先前 AI 代理人的 Hugging Face 駭客攻擊事件調查過程草率，但 OpenAI 對此予以否認。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218960",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T12:22:14+09:00",
+      "keywords": [
+        "OpenAI",
+        "GPT-5.6",
+        "安全問題"
+      ],
+      "related": []
+    },
+    {
+      "title": "國民成長基金批准 1.25 兆韓元資金，涵蓋 DPU、減速機與天安 AIDC 等項目",
+      "summary": "南韓國民成長基金批准了 3 項總值約 1.25 兆韓元的業務支援，包含 DPU AI 基礎設施、機器人減速機與 AI 資料中心。這使得該基金首年度總供應規模達到 34.7 兆韓元，超越原定目標。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218959",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T12:08:22+09:00",
+      "keywords": [
+        "AI인프라",
+        "DPU",
+        "국민성장펀드"
+      ],
+      "related": []
+    },
     {
       "title": "美國將中國最大 DRAM 廠 CXMT 自軍事企業名單中移除",
       "summary": "美國國防部將中國最大 DRAM 製造商長鑫存儲（CXMT）從中國軍事相關企業名單中移除。雖然這解除了國防部的相關採購限制，但其他獨立的半導體管制措施仍然存在。",
@@ -15,6 +45,21 @@
         "CXMT",
         "半導體",
         "美國國防部"
+      ],
+      "related": []
+    },
+    {
+      "title": "給 AI 200 萬日圓讓它經營網店一年──阿里研究員等人的模擬顯示資產增加 14 倍的案例",
+      "summary": "阿里巴巴 Qwen 團隊與香港科技大學等研究人員發表論文，評估 LLM Agents 在長期自主商業營運中的表現。研究讓 AI 模型實際經營網店一年，藉此驗證其長期的商業運作能力。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-29T12:00:00+09:00",
+      "keywords": [
+        "LLM Agents",
+        "Alibaba",
+        "E-Commerce Bench"
       ],
       "related": []
     },
@@ -370,6 +415,21 @@
         "AI 거버넌스",
         "AI 에이전트",
         "위험 관리"
+      ],
+      "related": []
+    },
+    {
+      "title": "TerraWeld：從不完美生成的視圖中建構持久 3D 世界",
+      "summary": "世界生成技術需要高品質的新視圖以及能保持場景結構與紋理細節的持久 3D 重建。研究團隊提出了 TerraWeld，能從稀疏生成的全景圖中重建出持久的 3D Gaussian 場景。",
+      "url": "https://huggingface.co/papers/2612.42213",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "TerraWeld",
+        "3D Gaussian",
+        "World generation"
       ],
       "related": []
     },
@@ -6214,22 +6274,6 @@
         "agents"
       ],
       "related": []
-    },
-    {
-      "title": "馬斯克揭 SpaceX 自研 C/C++ 架構！3.6 兆參數模型訓練從半年縮至 20 天",
-      "summary": "SpaceX 執行長馬斯克證實，旗下 AI 團隊 xAI 的大型語言模型訓練已啟動自研的 C/C++ 架構。這項技術突破將 3.6 兆參數模型的訓練時間從原本的半年大幅縮短至 20 天。",
-      "url": "https://technews.tw/2026/12/26/cc/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-26T03:23:13+00:00",
-      "keywords": [
-        "xAI",
-        "SpaceX",
-        "C/C++",
-        "大型語言模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6278,7 +6322,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "nvidia_dev": {
@@ -6322,7 +6366,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
@@ -6330,7 +6374,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "jp_publickey": {
