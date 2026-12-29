@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-29T19:31:34.484757+08:00",
-  "attempted_at": "2026-12-29T19:31:34.484757+08:00",
+  "updated_at": "2026-12-29T20:01:25.165442+08:00",
+  "attempted_at": "2026-12-29T20:01:25.165442+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic 移除 Claude 靜默掃描裝置的爭議功能",
+      "summary": "Anthropic 從 Claude Desktop 應用程式中移除了會默默收集使用者裝置資訊的「Umber Finch」模組。此功能先前遭到外界強烈反彈並被批評為「間諜軟體」，促使官方緊急撤除。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-29T06:11:29-05:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Umber Finch"
+      ],
+      "related": []
+    },
     {
       "title": "Mistral Vibe 沙箱遭未授權存取，使用者原始碼與存取憑證恐外洩",
       "summary": "Mistral Vibe 部分雲端沙箱遭到入侵，攻擊者可能取得 GitHub 原始碼及使用者工作紀錄。受影響的使用者應立即撤銷並更換可能曾存放於沙箱中的存取憑證。",
@@ -29,6 +44,21 @@
       "keywords": [
         "BCI",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "英國工作機會正被 AI「吞噬」",
+      "summary": "報導指出英國的就業市場正受到人工智慧的強烈衝擊，許多職缺面臨被 AI 取代的危機。這反映出自動化技術對勞動市場結構帶來的深遠影響與隱憂。",
+      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-29T10:41:16+00:00",
+      "keywords": [
+        "AI",
+        "UK",
+        "jobs"
       ],
       "related": []
     },
@@ -7850,53 +7880,6 @@
         "開源"
       ],
       "related": []
-    },
-    {
-      "title": "美國國防部將 AI 應用於全體網路作戰",
-      "summary": "美國國防部發布《2026年網路戰略》非機密摘要，計畫將 AI 與機器學習全面應用於軍事網路作戰並實現防禦自動化。同時，美方將擴大民間企業的角色，不僅提供技術，更委託其執行部分實際的軍事網路作戰。",
-      "url": "https://zdnet.co.kr/view/?no=20261226210021",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-26T21:00:21+09:00",
-      "keywords": [
-        "AI",
-        "國防部",
-        "網路作戰",
-        "Cyber Strategy"
-      ],
-      "related": []
-    },
-    {
-      "title": "德州推動禁止 AI 結婚與擁有財產，定調其為「產品而非人類」",
-      "summary": "美國德州議員提出「AI 責任法」，旨在禁止 AI 結婚、擁有財產及獨立簽署合約。這項法案確立 AI 不具備法規上的法律人格，並明確規定若造成損害將追究個人與企業責任。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218891",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T20:52:36+09:00",
-      "keywords": [
-        "AI 責任法",
-        "德州",
-        "法律規範"
-      ],
-      "related": []
-    },
-    {
-      "title": "黃仁勳：以 Nemotron 攻克特化 AI，與通用模型區隔",
-      "summary": "NVIDIA 執行長黃仁勳表示，將把自有語言模型 Nemotron 的效能提升至世界頂尖水準。NVIDIA 不與 OpenAI 或 Anthropic 在通用 AI 正面競爭，而是支援合作夥伴開發出在特定領域超越通用模型的 AI。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218890",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T20:33:58+09:00",
-      "keywords": [
-        "Nemotron",
-        "NVIDIA",
-        "黃仁勳",
-        "開源模型"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7941,7 +7924,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -8005,7 +7988,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "kr_aitimes": {
