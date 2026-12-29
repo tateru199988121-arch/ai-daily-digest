@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-30T07:01:44.152650+08:00",
-  "attempted_at": "2026-12-30T07:01:44.152650+08:00",
+  "updated_at": "2026-12-30T07:31:26.833256+08:00",
+  "attempted_at": "2026-12-30T07:31:26.833256+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "我們深挖、糾纏、報導：2026年最受喜愛的獨家新聞",
+      "summary": "本文盤點了涵蓋網路安全、國防、AI、電動車與自動駕駛車、創投以及氣候科技等領域中，最受歡迎的獨家報導清單。",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-29T23:23:56+00:00",
+      "keywords": [
+        "TechCrunch",
+        "AI",
+        "Cybersecurity",
+        "Autonomous Vehicles"
+      ],
+      "related": []
+    },
     {
       "title": "研究顯示僅憑照片即可讓 AI 預測患者死亡風險",
       "summary": "一項新研究指出，透過機器學習分析患者照片，能如同資深醫師的直覺般評估患者重症度與死亡風險。這項技術為醫療診斷提供了新的自動化輔助工具。",
@@ -15,6 +31,68 @@
         "機器學習",
         "醫療",
         "風險預測"
+      ],
+      "related": []
+    },
+    {
+      "title": "半導體賺錢企業群像：SoftBank G、富士通、東京威力科創、TOTO——關鍵人物談AI特需的「裏側」",
+      "summary": "探討各家半導體企業如何掌握AI熱潮的商機，同時應對供應不足與資料中心投資減速的警戒感。東京威力科創、富士通與JSR等相關企業正積極調整並規劃其商業戰略。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news017.html",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-30T08:00:00+09:00",
+      "keywords": [
+        "半導體",
+        "AI特需",
+        "東京エレクトロン",
+        "富士通"
+      ],
+      "related": []
+    },
+    {
+      "title": "機器人會「看空氣」！？富士通描繪的「理解空間的Physical AI」真面目",
+      "summary": "隨著將AI嵌入機器人與車輛等現實世界運作的Physical AI關注度急遽上升，富士通社長時田隆仁強調將機器人依人類反應調整行為的技術推廣至所有產業至關重要。本文深入探討Physical AI面臨的本質課題與富士通的未來展望。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-30T08:00:00+09:00",
+      "keywords": [
+        "Physical AI",
+        "富士通",
+        "ロボット"
+      ],
+      "related": []
+    },
+    {
+      "title": "結果，「M365 Copilot」回得本嗎？回顧2026年熱門的大企業AI活用文章10選",
+      "summary": "文章回顧了生成AI的費用效益如何說明以及將AI Agent委以何種任務等企業關注焦點。透過年度熱門文章，反映出企業以AI為前提重新審視業務流程與組織形態的趨勢。",
+      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news010.html",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-30T08:00:00+09:00",
+      "keywords": [
+        "M365 Copilot",
+        "AIエージェント",
+        "大企業"
+      ],
+      "related": []
+    },
+    {
+      "title": "【2027年技術趨勢10選】半導體、國防、太空……日本的勝算在哪？投資OpenAI的美籍投資人解析",
+      "summary": "繼2026年AI成為巨大話題後，投資過OpenAI與SpaceX的美籍投資人針對2027年將受矚目的科技趨勢解析了10個關鍵字。內容涵蓋半導體、國防與太空等領域，探討日本的發展機會。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/30/news001.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-30T08:00:00+09:00",
+      "keywords": [
+        "OpenAI",
+        "2027技術トレンド",
+        "半導体",
+        "宇宙"
       ],
       "related": []
     },
@@ -8511,7 +8589,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -8579,7 +8657,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 5,
+      "count": 8,
       "error": null
     },
     "jp_publickey": {
