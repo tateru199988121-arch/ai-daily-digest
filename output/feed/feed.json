@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-30T00:31:52.077707+08:00",
-  "attempted_at": "2026-12-30T00:31:52.077707+08:00",
+  "updated_at": "2026-12-30T01:01:19.171129+08:00",
+  "attempted_at": "2026-12-30T01:01:19.171129+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "重複使用層：當 AI 工程師離開後，什麼會累積下來？",
+      "summary": "當前線 AI 工程師離職時，他們調校過的提示詞、管線與審查機制也往往隨之流失。本文探討「重複使用層」的架構，透過受管制的目錄來收集、豐富並呈現經過驗證的建構區塊。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-29T16:52:04+00:00",
+      "keywords": [
+        "AI engineering",
+        "Reuse Layer",
+        "architecture",
+        "LLMops"
+      ],
+      "related": []
+    },
+    {
+      "title": "無人、無瀏覽器，也沒有問題：透過 Amazon Bedrock AgentCore 實現受管制的模型存取",
+      "summary": "編碼代理程式經常需要在沒有人類在場的情況下獨立運行。本文介紹如何透過 Amazon Bedrock AgentCore 閘道器，賦予每個代理程式短期且可撤銷的機器身分與受管制的模型存取權。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-29T16:50:05+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "AgentCore",
+        "AI agents",
+        "security"
+      ],
+      "related": []
+    },
+    {
+      "title": "這是我的 YouTube 影片，但 Claude 卻拒絕進行大綱分析",
+      "summary": "一名使用者要求 Claude 下載並分析自己的 YouTube 影片，卻因版權考量遭到拒絕。即使表明自己是頻道主，系統仍以無法確認所有權為由拒絕協助。",
+      "url": "https://news.hada.io/topic?id=39949&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T01:34:36+09:00",
+      "keywords": [
+        "Claude",
+        "YouTube",
+        "Copyright",
+        "AI limitation"
+      ],
+      "related": []
+    },
     {
       "title": "Nvidia 自 2023 年以來最大規模的新創投資，涵蓋 AI 實驗室至機器人",
       "summary": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
@@ -34,6 +82,22 @@
       "related": []
     },
     {
+      "title": "Marlin-4B：大小僅 2.6 GB 且速度達 115T/s，效能超越 Mistral 24B 與 Gemma 12B",
+      "summary": "Marlin-4B 是一個容量僅 2.6 GB 的輕量級模型，在推論速度達到每秒 115 個 Token 的同時，效能表現超越了 Mistral 24B 與 Gemma 12B。這展現了小模型在效率與效能上的重大突破。",
+      "url": "https://github.com/simeronAI/marlin",
+      "category": "新模型",
+      "score": 9,
+      "source": "hn",
+      "published_at": "2026-12-29T15:45:09+00:00",
+      "keywords": [
+        "Marlin-4B",
+        "LLM",
+        "Mistral",
+        "Gemma"
+      ],
+      "related": []
+    },
+    {
       "title": "2027 年 AI 使用成本將降低，但建構成本將上升",
       "summary": "AI 投資者與創辦人預測，到 2027 年智慧成本將下降、基礎設施將整合，並對前沿實驗室的定價能力構成壓力。這將重塑 AI 公司的競爭方式與投資者的佈局。",
       "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
@@ -60,6 +124,22 @@
         "Gemini 4",
         "Google",
         "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "什麼是「Glistening Summit」？Claude 內部指紋識別的進一步證據",
+      "summary": "有討論指出 Claude 內部出現了名為「Glistening Summit」的指紋識別相關線索。這引發了社群對於大型語言模型內部追蹤與識別機制的關注。",
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-29T15:18:47+00:00",
+      "keywords": [
+        "Claude",
+        "fingerprinting",
+        "AI safety",
+        "LLM"
       ],
       "related": []
     },
@@ -2743,6 +2823,22 @@
         "Pathology",
         "AI Agents",
         "Healthcare"
+      ],
+      "related": []
+    },
+    {
+      "title": "LiveOPD：優勢新鮮度主導非同步線上蒸餾的穩定性",
+      "summary": "非同步線上蒸餾消除了學生模型等待教師回饋的延遲，但過時的 rollout 會破壞 reverse-KL 學習的穩定性。這項研究在多輪代理程式與數學任務中探討了優勢新鮮度對模型訓練穩定性的關鍵影響。",
+      "url": "https://huggingface.co/papers/2612.42984",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "on-policy distillation",
+        "LiveOPD",
+        "reinforcement learning",
+        "agent"
       ],
       "related": []
     },
@@ -8266,11 +8362,11 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
-      "count": 29,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
@@ -8286,7 +8382,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 2,
+      "count": 4,
       "error": null
     },
     "pytorch": {
@@ -8314,7 +8410,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
