@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T18:02:58.739188+08:00",
-  "attempted_at": "2026-12-29T18:02:58.739188+08:00",
+  "updated_at": "2026-12-29T18:31:54.213080+08:00",
+  "attempted_at": "2026-12-29T18:31:54.213080+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7822,37 +7822,6 @@
         "IPO"
       ],
       "related": []
-    },
-    {
-      "title": "Google Gemini AI Gems 升級為 Skills，且全面免費開放使用",
-      "summary": "Google將Gemini的AI Gems功能升級為Skills，讓所有用戶都能免費使用。這項更新有助於一般大眾更輕鬆地升級與優化日常的AI互動體驗。",
-      "url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-26T10:30:00+00:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "AI Gems",
-        "Skills"
-      ],
-      "related": []
-    },
-    {
-      "title": "克雷數學研究所將 AI 提出解法的 3 個千禧年大獎難題從未解決名單中移除",
-      "summary": "克雷數學研究所（CMI）將利用 AI 取得證明進展的 3 個數學難題從未解決名單中移除，並密切關注人類數學家的後續驗證過程。這是繼 OpenAI 與 Anthropic 的 AI 模型在數學領域取得突破後，學術界對 AI 研究成果的重要應對。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218886",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-26T19:22:31+09:00",
-      "keywords": [
-        "AI",
-        "克雷數學研究所",
-        "數學難題"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7893,7 +7862,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hn": {
@@ -7937,7 +7906,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
