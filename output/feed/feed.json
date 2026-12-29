@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-29T08:01:50.535130+08:00",
-  "attempted_at": "2026-12-29T08:01:50.535130+08:00",
+  "updated_at": "2026-12-29T08:31:29.545930+08:00",
+  "attempted_at": "2026-12-29T08:31:29.545930+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "[AI領導者的書架] 如何控制 AI",
+      "summary": "這本書探討了如何在 AI 的設計到營運全過程中內建實質的控制手段，並為組織建立能運作的風險管理體系。隨著 AI Agent 獲得更多權限與外部系統連接，作者強調必須從原則轉向執行，建立全新的 AI 治理標準以防範隱藏風險。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218776",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T09:00:00+09:00",
+      "keywords": [
+        "AI 거버넌스",
+        "AI 에이전트",
+        "위험 관리"
+      ],
+      "related": []
+    },
     {
       "title": "FastAPI 新增基於 FastMCP 的 MCP 伺服器功能",
       "summary": "FastAPI 現在透過安裝 `mcp` 選項即可使用 `app.mcp()` 建立 FastMCP 伺服器。開發者只需在 Python 函數上加入 `@mcp.tool` 裝飾器，就能讓 AI 應用程式發現並呼叫該工具。",
@@ -6107,20 +6122,6 @@
         "安全防護"
       ],
       "related": []
-    },
-    {
-      "title": "Bash 是寫程式 Agent 唯一需要的工具",
-      "summary": "探討在開發過程中，Bash 介面對於現代寫程式 Agent 而言已經是足夠且核心的唯一工具。這顯示出命令列介面在自動化代理程式中的基礎重要性。",
-      "url": "https://ytimesy.com/blog/bash-only",
-      "category": "研究",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-26T00:25:10+00:00",
-      "keywords": [
-        "Bash",
-        "coding agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6165,7 +6166,7 @@
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -6213,7 +6214,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 37,
+      "count": 35,
       "error": null
     },
     "inside_tw": {
@@ -6253,7 +6254,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 2,
       "error": null
     }
   }
