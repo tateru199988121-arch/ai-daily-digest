@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-30T04:01:41.436205+08:00",
-  "attempted_at": "2026-12-30T04:01:41.436205+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-30T05:01:16.375073+08:00",
+  "attempted_at": "2026-12-30T05:01:16.375073+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "Simon Willison 發布 Datasette 降臨曆影片專案回顧與 AI 工具使用心得",
+      "summary": "知名開發者發表了關於 Datasette 降臨曆影片專案的回顧，並分享了使用先進 AI 模型進行影片剪輯的心得。這展示了 AI 在內容創作與多媒體編輯上的實際應用案例。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tifu6ke22y",
+      "category": "應用",
+      "score": 6,
+      "source": "bluesky",
+      "published_at": "2026-12-29T20:25:33.768000+00:00",
+      "keywords": [
+        "Datasette",
+        "GPT",
+        "Claude"
+      ],
+      "related": []
+    },
+    {
+      "title": "小鵬汽車執行長表示：人形機器人利潤未來可能超越汽車本業",
+      "summary": "小鵬汽車創辦人何小鵬向媒體表示，預計公司的人形機器人業務在三到四年內將帶來比汽車業務更高的利潤。這反映了傳統車企對具身智能與機器人市場的極高期待。",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-29T20:15:00+00:00",
+      "keywords": [
+        "XPeng",
+        "Humanoid robots",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 刪除了工作成果而 Anthropic 申請了專利：使用者承擔後果",
+      "summary": "文章探討了 AI 工具在工作流程中出錯導致資料遺失，但相關智慧財產權與責任歸屬卻引發爭議的現象。這凸顯了目前 AI 輔助工作流中的法律與實務風險。",
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-29T19:02:16+00:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Patent"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic：糟糕透頂、完全不好的壞公司",
       "summary": "這是一篇針對 Anthropic 公司的負面評論文章，探討其在營運或決策上引發的爭議。具體細節與批評內容並未在摘要中進一步說明。",
@@ -76,6 +121,21 @@
         "AgentCore",
         "AI agents",
         "security"
+      ],
+      "related": []
+    },
+    {
+      "title": "日本數位廳 2027 年度預算案達 9366 億日圓創歷史新高，加速 AI 數位轉型",
+      "summary": "日本政府內閣會議決定將 2027 年度數位廳預算推至 9366 億日圓的歷史新高。此舉旨在全面加速基於 AI 的行政服務轉型與相關政策落實。",
+      "url": "https://zdnet.co.kr/view/?no=20261230014656",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T01:46:56+09:00",
+      "keywords": [
+        "日本數位廳",
+        "AI",
+        "預算"
       ],
       "related": []
     },
@@ -258,6 +318,21 @@
         "Anthropic",
         "Claude Desktop",
         "Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "HN 討論：隨著廉價破解 LLM 的出現，免費增值服務的越獄現象會蓬勃發展嗎？",
+      "summary": "討論區出現關於低成本破解版大語言模型對現有商業模式衝擊的探討。這可能改變未來軟體服務與 AI 模型的付費防護機制。",
+      "url": "https://news.ycombinator.com/item?id=51104172",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-29T14:28:09+00:00",
+      "keywords": [
+        "LLM",
+        "Jailbreak",
+        "Freemium"
       ],
       "related": []
     },
@@ -8346,21 +8421,6 @@
         "North Korea"
       ],
       "related": []
-    },
-    {
-      "title": "Ask HN：為什麼現在有這麼多叫人不要讀程式碼的文章？",
-      "summary": "Ask HN: 코드를 읽지 말라는 글이 왜 이렇게 많나요?",
-      "url": "https://news.hada.io/topic?id=39751&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-27T05:33:56+09:00",
-      "keywords": [
-        "LLM",
-        "Hacker News",
-        "程式碼"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8405,8 +8465,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 19,
+      "error": null
     },
     "hf_papers": {
       "count": 33,
@@ -8493,7 +8553,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
