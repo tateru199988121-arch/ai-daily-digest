@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-29T20:31:41.256474+08:00",
-  "attempted_at": "2026-12-29T20:31:41.256474+08:00",
+  "updated_at": "2026-12-29T21:01:39.547012+08:00",
+  "attempted_at": "2026-12-29T21:01:39.547012+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Claude 的辦公室套件是邁向職場平庸化合乎邏輯的一步",
+      "summary": "Claude 推出了類似 Google Docs 的文件功能，讓用戶能在聊天機器人旁建立可分享的文件。雖然這在工作流程上很合理，但也讓人擔憂可能帶來過多自動化生成的平庸內容。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-29T08:00:00-05:00",
+      "keywords": [
+        "Claude",
+        "Google Docs",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "國會對大型科技公司重大計畫的指南",
+      "summary": "民主黨人在 2026 年期中選舉中大談對大型科技公司與 AI 監管的政見。隨著 1 月 3 日到來，他們將有機會把這些關於問責制與負擔能力的計畫付諸實行。",
+      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-29T08:00:00-05:00",
+      "keywords": [
+        "Big Tech",
+        "AI",
+        "Congress"
+      ],
+      "related": []
+    },
+    {
+      "title": "無人店購物可能會降低助人和捐款意願",
+      "summary": "根據發表在 Journal of Marketing 的研究指出，在幾乎沒有人類員工的自動化商店購物，可能會降低顧客助人或捐款的意願。這顯示了零售業全面自動化背後，可能隱藏著未被注意的社會成本。",
+      "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-29T22:00:00+09:00",
+      "keywords": [
+        "AI",
+        "Automation",
+        "Retail"
+      ],
+      "related": []
+    },
     {
       "title": "Sony 更新 PlayStation 隱私權政策，納入使用者無法選擇退出的 AI 規則",
       "summary": "Sony 近期更新了 PlayStation 的隱私權政策，其中包含了使用者無法自行選擇退出的全新 AI 相關規則。這項變動引發了外界對於玩家隱私與數據收集權益的關注。使用者必須接受這些新條款才能繼續使用服務。",
@@ -1050,6 +1095,21 @@
         "NVIDIA",
         "AI chips",
         "Kinahan cartel"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 因蒐集 Claude 用戶的元數據而遭到批評",
+      "summary": "Anthropic 因為暗中蒐集 Claude 用戶的元數據而面臨輿論壓力與批評。這引發了外界對於 AI 企業如何處理用戶數據隱私的強烈關注。",
+      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-29T05:03:20+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Privacy"
       ],
       "related": []
     },
@@ -7865,37 +7925,6 @@
         "AI 時代"
       ],
       "related": []
-    },
-    {
-      "title": "安特洛佩克禁止外部使用 Claude 進行預訓練研究引發爭議",
-      "summary": "美國 Anthropic 宣布新政策，禁止外部使用其次世代 Opus 等大型語言模型協助進行預訓練研究，但內部研究仍可使用。此舉被外界視為防範外部競爭者利用其模型進行研發的「踢掉梯子」作法，在 AI 業界引發軒然大波。",
-      "url": "https://zdnet.co.kr/view/?no=20261226213825",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-26T21:38:25+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "LLM",
-        "AI 政策"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI Studio Showcase (djai) 應用程式集錦：免註冊即可在瀏覽器直接執行的 75 個韓文遊戲與 AI 應用",
-      "summary": "開發者收集了 75 個受 Google AI Studio 啟發而親手製作的網頁遊戲與 AI 應用程式。這些應用程式支援韓文介面且無需安裝或註冊即可執行，同時所有應用程式皆提供免 API 金鑰的展示與公開原始碼。這項資源讓使用者能輕鬆體驗各類動作、益智與繪圖等網頁小品。",
-      "url": "https://news.hada.io/topic?id=39733&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-26T21:35:43+09:00",
-      "keywords": [
-        "Google AI Studio",
-        "AI 應用",
-        "開源"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7932,7 +7961,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -7940,7 +7969,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
@@ -7984,11 +8013,11 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 26,
       "error": null
     },
     "inside_tw": {
@@ -8004,7 +8033,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "kr_aitimes": {
