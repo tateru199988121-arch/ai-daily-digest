@@ -1,8 +1,83 @@
 {
-  "updated_at": "2026-12-30T05:31:15.481799+08:00",
-  "attempted_at": "2026-12-30T05:31:15.481799+08:00",
+  "updated_at": "2026-12-30T06:01:36.602179+08:00",
+  "attempted_at": "2026-12-30T06:01:36.602179+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "「Lean 證明」標籤掩蓋重大缺陷：Anthropic 透過 Claude 撰寫的 222 篇密碼學筆記中被揭露誇大主張",
+      "summary": "Anthropic 曾公開由 Claude 撰寫、附帶 Lean 4 形式證明的 222 篇密碼學與數學研究筆記。然而經詳細調查後發現，許多形式證明的實際安全保證與宣稱有顯大落差，被視為誇大主張的最糟案例。",
+      "url": "https://gigazine.net/news/20261230-anthropic-crypto-dump/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-30T07:00:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Lean 4"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 證實 Gemini 兩款模型程式碼遭駭客外洩，模型加重權重是否遭竊尚未公開",
+      "summary": "Google 的獨立雲端測試環境遭到外部攻擊，導致 Gemini 4 Carbon 與 Hydrogen 的程式碼外洩，這是主要 AI 開發商模型代碼遭駭的首例。目前官方尚未確認核心資產的模型權重是否遭到竊取。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T06:52:10+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Security"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026年 AI 結算：超越預期的技術與面臨考驗的產業",
+      "summary": "回顾 2026 年，AI 技術發展速度超乎預期，開源 AI 代理與軟體開發工具徹底改變了產業生態。然而，人類與社會能否跟上這股發展速度，已成為全新的核心議題。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T06:50:00+09:00",
+      "keywords": [
+        "2026",
+        "AI",
+        "Openclaw"
+      ],
+      "related": []
+    },
+    {
+      "title": "對 Claude 的信任正在流失",
+      "summary": "近期社群與使用者對 Anthropic 的 Claude 模型信任度出現動搖的跡象。這可能與模型表現、安全性或相關爭議事件有關。",
+      "url": "https://daringfireball.net/linked/2026/12/29/trust-in-claude-is-eroding",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-29T20:46:58+00:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Trust"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 佔領 Hacker News：所有熱門新聞皆與 AI 相關，其中 6 則關於 Anthropic",
+      "summary": "Hacker News 的所有熱門文章皆由 AI 主導，且有高達 6 則討論 Anthropic。這反映了當前技術社群對 Anthropic 相關動態的高度關注與討論熱潮。",
+      "url": "https://news.ycombinator.com/item?id=51109643",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-29T20:40:52+00:00",
+      "keywords": [
+        "Hacker News",
+        "Anthropic",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "透過 Vibe Coding 製作的專案，即使開源也不可輕信",
       "summary": "雖然開源意味著任何人都可以閱讀程式碼，但並不保證真的有人進行過人工審查。即使擅長尋找錯誤的 AI 工具，在親自編寫程式時也可能產生嚴重的漏洞，甚至存在 AI 生成惡意程式碼的隱患。不會程式設計的用戶過度依賴 Vibe Coding，將導致連自己寫出的軟體程式碼都無法理解。",
@@ -8436,22 +8511,6 @@
         "모두의 AI"
       ],
       "related": []
-    },
-    {
-      "title": "生物學的慘痛教訓：增加運算量並不總是解答",
-      "summary": "與圍棋AI可透過大量自我對弈增加運算量不同，生物學面臨實驗數據不足的問題，單靠運算難以彌補。候選物質在實驗室雖能強效結合標籤，但在細胞內可能無法正常發揮功能，且模擬器訓練出的模型也會繼承誤差與偏誤。",
-      "url": "https://news.hada.io/topic?id=39754&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-27T06:39:43+09:00",
-      "keywords": [
-        "生物學",
-        "AI",
-        "運算量",
-        "模擬器"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8496,7 +8555,7 @@
       "error": null
     },
     "hn": {
-      "count": 19,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
@@ -8552,7 +8611,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_publickey": {
@@ -8560,7 +8619,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "kr_aitimes": {
