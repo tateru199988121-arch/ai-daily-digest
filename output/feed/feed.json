@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-29T20:01:25.165442+08:00",
-  "attempted_at": "2026-12-29T20:01:25.165442+08:00",
+  "updated_at": "2026-12-29T20:31:41.256474+08:00",
+  "attempted_at": "2026-12-29T20:31:41.256474+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Sony 更新 PlayStation 隱私權政策，納入使用者無法選擇退出的 AI 規則",
+      "summary": "Sony 近期更新了 PlayStation 的隱私權政策，其中包含了使用者無法自行選擇退出的全新 AI 相關規則。這項變動引發了外界對於玩家隱私與數據收集權益的關注。使用者必須接受這些新條款才能繼續使用服務。",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-29T11:37:46+00:00",
+      "keywords": [
+        "Sony",
+        "PlayStation",
+        "AI",
+        "privacy"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 移除 Claude 靜默掃描裝置的爭議功能",
       "summary": "Anthropic 從 Claude Desktop 應用程式中移除了會默默收集使用者裝置資訊的「Umber Finch」模組。此功能先前遭到外界強烈反彈並被批評為「間諜軟體」，促使官方緊急撤除。",
@@ -7916,7 +7932,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
@@ -7924,7 +7940,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
@@ -7972,7 +7988,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 26,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
@@ -7988,7 +8004,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
