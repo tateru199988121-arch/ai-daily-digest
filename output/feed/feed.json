@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-29T12:02:03.945095+08:00",
-  "attempted_at": "2026-12-29T12:02:03.945095+08:00",
+  "updated_at": "2026-12-29T12:31:23.747261+08:00",
+  "attempted_at": "2026-12-29T12:31:23.747261+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "中國逾 50 家支付業者傳遭入侵，駭客利用 AI 工具盜走數百萬人民幣",
+      "summary": "中國傳出有超過 50 家支付業者遭受攻擊，駭客鎖定軟體廠商及支付中介機構，並使用 AI 滲透測試工具進行攻擊。此事件凸顯了金融與支付基礎設施面臨基於 AI 的資安威脅。",
+      "url": "https://www.ithome.com.tw/news/181754",
+      "category": "應用",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-29T12:31:00+08:00",
+      "keywords": [
+        "Cybersecurity",
+        "AI Pentesting",
+        "Payment Systems"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 撰寫與審查論文，科學家研究方式也隨之改變",
+      "summary": "隨著科學家使用 AI 撰寫和審查論文的比例增加，研究顯示科學家也開始傾向使用 AI 喜好的研究方法。這引發了關於科學研究信賴度與新研究範式的新一輪討論。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218966",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-29T13:23:13+09:00",
+      "keywords": [
+        "AI Papers",
+        "Peer Review",
+        "Scientific Research"
+      ],
+      "related": []
+    },
     {
       "title": "韓國半導體出口占比 2027 年估破五成！AI 記憶體需求強勁，經濟過度依賴成隱憂",
       "summary": "韓國官方智庫預估 2027 年韓國半導體出口佔整體比重將攀升至 50.7%。雖然 AI 記憶體需求強勁帶動成長，但也引發經濟過度依賴半導體的隱憂。",
@@ -419,6 +449,21 @@
       "related": []
     },
     {
+      "title": "Inference Cooperative",
+      "summary": "討論推論協同運算相關的技術與概念發展。這有助於探討如何透過分散式或合作式架構來優化 AI 推論效能。",
+      "url": "https://inference.coop/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-29T00:18:46+00:00",
+      "keywords": [
+        "Inference Cooperative",
+        "AI",
+        "Infrastructure"
+      ],
+      "related": []
+    },
+    {
       "title": "「阻止網路大流行」，AI攻擊對抗AI防禦崛起",
       "summary": "2026年南韓ICT產業迎來AI深入日常與產業的大轉型，各領域正圍繞AI代理重新設計商業模式。面對日趨複雜的資安威脅，結合AI的防禦技術成為阻止網路大流行的關鍵。",
       "url": "https://zdnet.co.kr/view/?no=20261224174647",
@@ -610,6 +655,21 @@
         "World action models",
         "robotics",
         "Code2World2Action"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過測試時對比流動改善通用型機器人政策",
+      "summary": "通用型機器人政策在當前觀察與訓練場景不同時，常生成符合訓練分佈的動作。研究發現，此類政策已在其視覺區域中定位動作相關區域，並提出改善方法。這有助於提升機器人在未知環境中的泛化能力與執行準確度。",
+      "url": "https://huggingface.co/papers/2612.27445",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-29T00:00:00+00:00",
+      "keywords": [
+        "Robot Policies",
+        "Contrastive Flow",
+        "Generalist Policies"
       ],
       "related": []
     },
@@ -6439,21 +6499,6 @@
         "guardrails"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
-      "summary": "Firecrawl 是一個旨在讓 AI agents 更聰覺的知識基礎設施。它能將 agents 連接到網路以及各種資料庫中，提升其應用能力。",
-      "url": "https://github.com/firecrawl/firecrawl",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-26T04:02:45+00:00",
-      "keywords": [
-        "Firecrawl",
-        "TypeScript",
-        "agents"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6494,15 +6539,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "hn": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "nvidia_dev": {
