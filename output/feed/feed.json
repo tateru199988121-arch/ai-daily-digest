@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T19:52:36.536868+08:00",
-  "attempted_at": "2026-12-30T19:52:36.536868+08:00",
+  "updated_at": "2026-12-30T20:01:17.248741+08:00",
+  "attempted_at": "2026-12-30T20:01:17.248741+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -10451,21 +10451,6 @@
         "Anthropic",
         "Opus 5.6",
         "Apollo 8"
-      ],
-      "related": []
-    },
-    {
-      "title": "結語與開端",
-      "summary": "Armin Ronacher 發表了關於 agentic engineering 現狀與未來發展方向的年度回顧。這篇文章深入探討了當前技術的挑戰，並對未來的發展提供了許多值得省思的見解。",
-      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:simon_willison",
-      "published_at": "2026-12-27T11:54:04+00:00",
-      "keywords": [
-        "agentic engineering",
-        "Armin Ronacher",
-        "年度回顧"
       ],
       "related": []
     }
