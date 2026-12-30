@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T14:01:45.136009+08:00",
-  "attempted_at": "2026-12-30T14:01:45.136009+08:00",
+  "updated_at": "2026-12-30T14:31:05.225264+08:00",
+  "attempted_at": "2026-12-30T14:31:05.225264+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -9221,37 +9221,6 @@
         "AI agents"
       ],
       "related": []
-    },
-    {
-      "title": "教人型機器人走路該靠物理還是資料？UCLA 教授：兩派各有價值",
-      "summary": "針對人型機器人行走的訓練方式，學界主要分為物理模型與資料驅動兩派。UCLA 教授丹尼斯·康受訪時指出，這兩種方法各有其獨特的價值與應用意義。",
-      "url": "https://technews.tw/2026/12/27/the-fight-over-how-to-teach-a-robot-to-walk/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T06:30:31+00:00",
-      "keywords": [
-        "人型機器人",
-        "物理模型",
-        "資料驅動"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國加速制定 AI 訓練與推論數據規範，具體化利用與補償標準",
-      "summary": "中國國家數據局表示將加速制定支援 AI 創新的人工智慧數據規定，明確數據所有權、收益分配及安全管理標準。此舉標誌著中國在 AI 發展過程中，正從原本的大原則轉向建立具體的數據利用與補償法規。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218897",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-27T15:24:14+09:00",
-      "keywords": [
-        "AI",
-        "Data Regulation",
-        "China",
-        "Compliance"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9292,7 +9261,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "hn": {
@@ -9344,7 +9313,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "inside_tw": {
