@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T02:31:32.222445+08:00",
-  "attempted_at": "2026-12-31T02:31:32.222445+08:00",
+  "updated_at": "2026-12-31T03:01:12.026751+08:00",
+  "attempted_at": "2026-12-31T03:01:12.026751+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -180,6 +180,21 @@
         "Google Docs",
         "Gemini",
         "AI pop-ups"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 正在建立計畫以争取右翼媒體支持",
+      "summary": "Anthropic 正在籌備一項計畫，旨在讓右翼媒體加入其平台或接受其技術。這項舉措有助於擴大其用戶基礎並減少政治偏見的爭議。",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yx9zvt/anthropic_is_building_a_program_to_get_rightwing/",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-30T15:05:26+00:00",
+      "keywords": [
+        "Anthropic",
+        "right wing",
+        "media"
       ],
       "related": []
     },
@@ -10632,21 +10647,6 @@
         "Limitations"
       ],
       "related": []
-    },
-    {
-      "title": "AI 企業限制使用模型開發競爭產品引發爭議",
-      "summary": "Anthropic 與 OpenAI 以安全為由，禁止將其 AI 用於開發競爭模型，遭質疑此舉如同 Intel 過去偵測到晶片設計就關閉 CPU 的做法。這項限制引發了關於科技公司是否藉由安全名義來限制競爭的討論。",
-      "url": "https://news.hada.io/topic?id=39805&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T03:36:56+09:00",
-      "keywords": [
-        "Anthropic",
-        "OpenAI",
-        "AI安全"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10691,7 +10691,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
