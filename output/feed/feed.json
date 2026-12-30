@@ -1,8 +1,24 @@
 {
-  "updated_at": "2026-12-30T21:31:50.462688+08:00",
-  "attempted_at": "2026-12-30T21:31:50.462688+08:00",
+  "updated_at": "2026-12-30T22:01:52.157959+08:00",
+  "attempted_at": "2026-12-30T22:01:52.157959+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "開源工具「Open Notebook」讓用戶在本地自由建構類似 Gemini NotebookLM 的筆記環境",
+      "summary": "Google 的 NotebookLM 雖然方便但僅限雲端運作，無法結合自選的 AI 模型。全新開源工具「Open Notebook」支援 Ollama 等超過 20 種 AI 提供商，讓用戶能在個人電腦或伺服器上自行架設類似功能的本地筆記環境。這項工具滿足了對隱私與彈性有需求的開發者，能自由搭配喜歡的大型語言模型來進行資料處理。",
+      "url": "https://gigazine.net/news/20261230-open-notebook/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-30T23:00:00+09:00",
+      "keywords": [
+        "Open Notebook",
+        "NotebookLM",
+        "Ollama",
+        "開源工具"
+      ],
+      "related": []
+    },
     {
       "title": "Nvidia 曾資助大量 AI 公司，如今可能放任它們不管",
       "summary": "依賴 Nvidia 晶片並向 AI 開發商出租算力的 Neoclouds 公司，在 2027 年恐將面臨動盪。這個產業原本在 Nvidia 的大力支持下建立，但隨著情勢轉變，這家晶片巨頭的態度可能有所轉變。",
@@ -10453,21 +10469,6 @@
         "Stable Diffusion"
       ],
       "related": []
-    },
-    {
-      "title": "被 AI 趕超？日本三省堂選出今年新詞「ギュられる」",
-      "summary": "AI에 밀리다? 일본 산세이도가 뽑은 올해의 신조어 ‘규라레루’",
-      "url": "https://news.hada.io/topic?id=39790&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-27T22:35:14+09:00",
-      "keywords": [
-        "AI",
-        "Sanseido",
-        "新詞"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10504,7 +10505,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -10560,7 +10561,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 38,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
