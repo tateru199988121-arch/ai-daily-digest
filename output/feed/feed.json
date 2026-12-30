@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T04:31:13.742665+08:00",
-  "attempted_at": "2026-12-31T04:31:13.742665+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-31T05:00:58.412948+08:00",
+  "attempted_at": "2026-12-31T05:00:58.412948+08:00",
+  "successful_sources": 33,
   "entries": [
     {
       "title": "討厭 ChatGPT 和 Claude 使用「最讓我驚訝的是...」這類用詞",
@@ -10689,59 +10689,6 @@
         "Infrastructure"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：morluto/rea",
-      "summary": "GitHub 熱門 AI 專案：morluto/rea",
-      "url": "https://github.com/morluto/rea",
-      "category": "產業",
-      "score": 5,
-      "source": "github_ai",
-      "published_at": "2026-12-27T21:00:38+00:00",
-      "keywords": [],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
-      "summary": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "category": "產業",
-      "score": 5,
-      "source": "github_ai",
-      "published_at": "2026-12-27T20:56:45+00:00",
-      "keywords": [],
-      "related": []
-    },
-    {
-      "title": "美國眾議院提出法案 要求下載特定 AI 模型時進行身分驗證",
-      "summary": "美國民主與共和兩黨眾議員共同提出《TRACE Act》法案，要求在 Hugging Face、GitHub 等平台上傳或下載特定 AI 模型前必須進行使用者註冊。該法案旨在防範海外關注機構提供符合特定條件的 AI 模型所帶來的潛在風險。這項立法若通過，將對開源 AI 模型的取得與散布模式帶來顯著影響。",
-      "url": "https://news.hada.io/topic?id=39812&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T05:44:06+09:00",
-      "keywords": [
-        "AI法案",
-        "開源模型",
-        "Hugging Face",
-        "GitHub"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 在 Gemini 中引入限制密碼破解的安全機制",
-      "summary": "Google 深度學習部門針對最新 Gemini 模型 Carbon 與 Neon，套用了防止破解廣泛使用密碼體系的安全機制。此舉旨在禁止利用生成式 AI 削弱密碼安全性的行為，涵蓋限制影響密碼的計算複雜度相關研究。這有助於防範 AI 被濫用於密碼學攻擊，提升模型安全性。",
-      "url": "https://news.hada.io/topic?id=39811&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T05:41:06+09:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "AI安全"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10786,7 +10733,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -10854,8 +10801,8 @@
       "error": null
     },
     "kr_aitimes": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 8,
+      "error": null
     },
     "kr_zdnet": {
       "count": 6,
