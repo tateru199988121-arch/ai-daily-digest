@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-30T22:31:16.286736+08:00",
-  "attempted_at": "2026-12-30T22:31:16.286736+08:00",
+  "updated_at": "2026-12-30T23:01:18.975377+08:00",
+  "attempted_at": "2026-12-30T23:01:18.975377+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "[圖解新聞] 消費者願意為人類親手製作的內容支付溢價嗎？",
+      "summary": "南韓音樂著作權協會正著手建立 AI 歌曲與人類歌曲的分類註冊標準。相關研究與調查顯示，當消費者得知作品由 AI 製作時興趣會降低，且對 AI 作品的價值評估較低，但單純貼上「人類製作」標籤並不會直接提高價值。",
+      "url": "https://zdnet.co.kr/view/?no=20261230103544",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T23:11:41+09:00",
+      "keywords": [
+        "AI",
+        "著作權",
+        "內容創作"
+      ],
+      "related": []
+    },
     {
       "title": "開源工具「Open Notebook」讓用戶在本地自由建構類似 Gemini NotebookLM 的筆記環境",
       "summary": "Google 的 NotebookLM 雖然方便但僅限雲端運作，無法結合自選的 AI 模型。全新開源工具「Open Notebook」支援 Ollama 等超過 20 種 AI 提供商，讓用戶能在個人電腦或伺服器上自行架設類似功能的本地筆記環境。這項工具滿足了對隱私與彈性有需求的開發者，能自由搭配喜歡的大型語言模型來進行資料處理。",
@@ -16,6 +31,22 @@
         "NotebookLM",
         "Ollama",
         "開源工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "POSCO DX 與 Douzone Bizvision 合作，結合實體 AI 與 ERP 加速製造業 AX",
+      "summary": "POSCO DX 與 Douzone Bizvision 簽署業務協議，將實體 AI 與 agentic AI 技術結合至 ERP 系統中。此舉旨在連接生產現場與經營管理系統，並自動化重複的辦公事務以支援製造企業的 AI 轉型。",
+      "url": "https://zdnet.co.kr/view/?no=20261230224019",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T22:40:30+09:00",
+      "keywords": [
+        "POSCO DX",
+        "Douzone Bizvision",
+        "AI",
+        "ERP"
       ],
       "related": []
     },
@@ -10453,22 +10484,6 @@
         "開源"
       ],
       "related": []
-    },
-    {
-      "title": "專門的密碼分析防護機制用於 Gemini",
-      "summary": "Google 針對 Gemini 模型導入了專門的密碼分析防護機制，以提升系統的安全性與防禦能力。這項措施對於保護 AI 模型免受潛在的密碼學攻擊至關重要。",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:deepmind",
-      "published_at": "2026-12-27T14:50:31+00:00",
-      "keywords": [
-        "Gemini",
-        "cryptanalysis",
-        "Google",
-        "AI security"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10481,7 +10496,7 @@
       "error": null
     },
     "google_ai": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "microsoft_ai": {
@@ -10513,7 +10528,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
