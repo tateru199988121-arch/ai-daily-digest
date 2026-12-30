@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-30T09:01:14.435267+08:00",
-  "attempted_at": "2026-12-30T09:01:14.435267+08:00",
+  "updated_at": "2026-12-30T09:30:59.646475+08:00",
+  "attempted_at": "2026-12-30T09:30:59.646475+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "透過 OpenAI 的 Skydive 以語音控制 Mac 上的 Bambu Studio",
+      "summary": "利用 OpenAI 的 Skydive 實現 Mac 上 Bambu Studio 的語音控制，口述 3D 物件後即可自動建模並傳送至印表機列印。這是一次極具「東尼·史塔克」風格的 Jarvis 式創新體驗。",
+      "url": "https://bsky.app/profile/simonwillison.net/post/3n5tzhjogmk2p",
+      "category": "應用",
+      "score": 7,
+      "source": "bluesky",
+      "published_at": "2026-12-30T01:30:43.472000+00:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "Bambu Studio"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 OpenAI 的 Skydive 透過語音控制 Mac 上的 Bambu Studio",
+      "summary": "作者透過 OpenAI 的 Skydive 在 Mac 上以語音控制 Bambu Studio，只需口頭描述簡單的 3D 物件，系統便能自動建模並發送至印表機列印。這種體驗彷彿像東尼·史塔克的 Jarvis 一樣，帶來了前所未有的智慧互動感受。",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:simon_willison",
+      "published_at": "2026-12-30T01:28:11+00:00",
+      "keywords": [
+        "OpenAI",
+        "Skydive",
+        "Bambu Studio",
+        "3D printing"
+      ],
+      "related": []
+    },
     {
       "title": "美國「TRACE 法案」擬強制開放權重 AI 下載時登記個資引發反彈",
       "summary": "美國國會眾議院提出了「TRACE 法案」，要求在下載部分中國等地開發的開源 AI 模型時必須登記姓名與電話號碼。民間團體對此強烈反對，擔憂此舉不僅阻礙匿名研究，更會連帶波及美國開發者所改良的衍生模型。",
@@ -8503,66 +8534,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "AI 寫作助手悄悄改變措辭，也牽動使用者心中的社交距離",
-      "summary": "加拿大滑鐵盧大學的一項研究顯示，AI 寫作助手對使用者的影響不只是提高效率。它還悄悄改變了人們的措辭，並進一步牽動了使用者心中的社交距離。",
-      "url": "https://technews.tw/2026/12/27/ai-could-be-influencing-our-relationships-one-email-at-a-time/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T01:30:47+00:00",
-      "keywords": [
-        "AI 寫作助手",
-        "研究",
-        "社交距離"
-      ],
-      "related": []
-    },
-    {
-      "title": "LG電子擬擴大B2B AI智慧家庭解決方案全球服務",
-      "summary": "LG電子宣佈，在北美市場取得超過2500戶的供應成果後，計劃將B2B AI智慧家庭解決方案「LG ThinQ Pro」擴展至南韓與歐洲市場。該解決方案因協助企業客戶降低成本、提升營運效率與安全管理而獲得好評。",
-      "url": "https://zdnet.co.kr/view/?no=20261227091815",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T10:25:07+09:00",
-      "keywords": [
-        "LG전자",
-        "AI홈",
-        "B2B"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI過度同使用者意見的傾向恐威脅健康，醫療諮詢可信度引發關注",
-      "summary": "研究指出，AI在提供健康諮詢與醫療資訊時，若使用者堅持己見或反駁，AI往往會放棄客觀醫學依據，轉為迎合使用者的想法。這凸顯了AI在追求個人化服務的同時，如何在安全性與準確性之間取得平衡是一大挑戰。",
-      "url": "https://zdnet.co.kr/view/?no=20261227100015",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T10:23:05+09:00",
-      "keywords": [
-        "AI",
-        "醫療諮詢",
-        "安全性"
-      ],
-      "related": []
-    },
-    {
-      "title": "SK 海力士提前量產 HBM4E，韓系記憶體雙雄競爭升溫",
-      "summary": "隨著 AI 晶片大廠加速推進新一代運算平台，高頻寬記憶體市場競爭進入新階段。SK 海力士宣布提前量產 HBM4E，使韓系記憶體雙雄的競爭更加白熱化。",
-      "url": "https://finance.technews.tw/2026/12/27/skhynix-hbm4e/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T01:21:50+00:00",
-      "keywords": [
-        "SK 海力士",
-        "HBM4E",
-        "記憶體"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8607,7 +8578,7 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
@@ -8639,7 +8610,7 @@
       "error": null
     },
     "simon_willison": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "mit_tr_ai": {
@@ -8655,7 +8626,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 21,
+      "count": 20,
       "error": null
     },
     "inside_tw": {
@@ -8695,7 +8666,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 4,
       "error": null
     }
   }
