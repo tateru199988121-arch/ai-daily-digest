@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T13:01:39.734936+08:00",
-  "attempted_at": "2026-12-30T13:01:39.734936+08:00",
+  "updated_at": "2026-12-30T13:31:44.891768+08:00",
+  "attempted_at": "2026-12-30T13:31:44.891768+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -728,6 +728,36 @@
         "coding agents",
         "tree-search",
         "SWE-Xplorer"
+      ],
+      "related": []
+    },
+    {
+      "title": "MemGist：邁向大型語言模型的自主混合記憶體",
+      "summary": "隨著大型語言模型在長期互動與長跨度 agent 任務中的應用增加，有效且可靠的記憶體機制變得至關重要。本研究探討將記憶體操作整合至 LLM 自身運算中的原生記憶體架構。",
+      "url": "https://huggingface.co/papers/2612.45943",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "Memory",
+        "Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "Robota-PD：透過特權蒸餾壓縮機器人使用 agent 的推理並加速訓練",
+      "summary": "機器人使用 agent 將視覺語言模型（VLM）置於控制迴圈中，但長推理鏈會拖慢每一步的速度且強化學習成本高昂。本文介紹 Robota-PD，這是一種能在純強化學習中降低這兩種成本的特權蒸餾方法。",
+      "url": "https://huggingface.co/papers/2612.46308",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Robot",
+        "VLM",
+        "Reinforcement Learning"
       ],
       "related": []
     },
@@ -9127,37 +9157,6 @@
         "數據中心"
       ],
       "related": []
-    },
-    {
-      "title": "美國民眾對 AI 態度轉冷，調查：30 歲以下成反彈主力，逾七成批發展過快",
-      "summary": "皮尤研究中心最新調查顯示，美國民眾對人工智慧的態度逐漸轉冷，其中 30 歲以下族群成為反彈主力。超過七成的受訪者批評 AI 發展速度過快。",
-      "url": "https://technews.tw/2026/12/27/us-ai-perception-negative-youth-environment-jobs/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T05:30:54+00:00",
-      "keywords": [
-        "Pew Research Center",
-        "AI 態度",
-        "民意調查"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：KYRA AI Guardrail – 防止 AI 提示詞中個資與 API Key 外洩的開源 Chrome 擴充功能",
-      "summary": "開發者推出了開源的 Chrome 擴充功能 KYRA AI Guardrail，能在將提示詞傳送至 ChatGPT 或 Claude 等 AI 服務前進行檢查。它能根據用戶設定的政策發出警告或阻止傳送，有效降低工作時誤傳敏感資料的風險。",
-      "url": "https://news.hada.io/topic?id=39773&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-27T14:07:28+09:00",
-      "keywords": [
-        "KYRA AI Guardrail",
-        "Chrome extension",
-        "Open source",
-        "Privacy"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9202,11 +9201,11 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
-      "count": 16,
+      "count": 18,
       "error": null
     },
     "nvidia_dev": {
@@ -9250,7 +9249,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
