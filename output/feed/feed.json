@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T01:31:17.947691+08:00",
-  "attempted_at": "2026-12-31T01:31:17.947691+08:00",
+  "updated_at": "2026-12-31T02:01:22.718221+08:00",
+  "attempted_at": "2026-12-31T02:01:22.718221+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -2683,6 +2683,21 @@
         "Omni-Flow",
         "Multimodal",
         "Inference"
+      ],
+      "related": []
+    },
+    {
+      "title": "MapNavBench：診斷視覺語言模型在地圖與真實世界差距下的導航能力",
+      "summary": "MapNavBench: Diagnosing Navigation with Vision-Language Models under Map-to-World Gaps",
+      "url": "https://huggingface.co/papers/2612.45578",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "MapNavBench",
+        "Vision-Language Models",
+        "robotics"
       ],
       "related": []
     },
@@ -10603,21 +10618,6 @@
         "AI安全"
       ],
       "related": []
-    },
-    {
-      "title": "Nvidia AI 晶片所佔世界 EUV 微影產能比重從 1% 升至 6-9%",
-      "summary": "Nvidia AI 칩에 쓰이는 세계 EUV 노광 용량 비중, 1%에서 6~9%로",
-      "url": "https://news.hada.io/topic?id=39803&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T02:44:55+09:00",
-      "keywords": [
-        "Nvidia",
-        "EUV",
-        "HBM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10666,7 +10666,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 34,
+      "count": 35,
       "error": null
     },
     "nvidia_dev": {
@@ -10686,7 +10686,7 @@
       "error": null
     },
     "pytorch": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "bair": {
