@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-31T00:31:45.802819+08:00",
-  "attempted_at": "2026-12-31T00:31:45.802819+08:00",
+  "updated_at": "2026-12-31T01:01:14.980782+08:00",
+  "attempted_at": "2026-12-31T01:01:14.980782+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "在 AMD MI350X 上透過 TLX 核心加速 Muse Spark Open 解碼",
+      "summary": "透過 TLX 核心，Muse Spark Open (MXFP4) 在 8x AMD MI350X 上的每個輸出權杖時間（TPOT）在批次大小 1-64 時提升了 19% 至 61%。這項優化相較於原版的 SGLang 1.0.0 帶來了顯著的解碼效能提升。",
+      "url": "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:pytorch",
+      "published_at": "2026-12-30T17:00:07+00:00",
+      "keywords": [
+        "AMD MI350X",
+        "TLX kernels",
+        "SGLang"
+      ],
+      "related": []
+    },
+    {
+      "title": "Dropbox 利用 AWS Quick 轉型產品發表流程",
+      "summary": "Dropbox 運用 AWS Quick 打造名為 LRCOP 的 AI 管道平台，自動化產品發表準備工作。這項技術將原本需要跨 20 多個系統、耗時 40 小時的手動彙整發布說明與支援指南流程完全自動化。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-30T16:32:47+00:00",
+      "keywords": [
+        "Dropbox",
+        "AWS Quick",
+        "AI pipeline"
+      ],
+      "related": []
+    },
     {
       "title": "從首次登入到完成應用程式：AWS Quick User Group 班加羅爾小聚",
       "summary": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
@@ -31,6 +61,36 @@
         "ChatGPT",
         "Claude",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "不是 AI 做的：責任與功勞都歸於人類",
+      "summary": "scikit-learn 共同創辦人 Gaël Varoquaux 指出，將責任歸咎於「AI 造成的」就像駕駛將車禍怪罪給車子一樣。無論是 AI 引發的事故還是達成的科學成就，幕後設計系統與累積數十年研究的人類才應該承擔責任與享有成果。",
+      "url": "https://news.hada.io/topic?id=40018&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T00:46:20+09:00",
+      "keywords": [
+        "scikit-learn",
+        "AI 責任",
+        "Gaël Varoquaux"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 業界領袖的預測：獲得越多媒體報導的準確度越低",
+      "summary": "一項針對英國媒體報導約 9,400 筆預測的分析發現，使用保留語氣的預測比絕對斷言的預測更準確。研究也指出，當 AI 領袖的預言獲得越多媒體報導，其準確度反而隨之下降。",
+      "url": "https://news.hada.io/topic?id=40016&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T00:42:35+09:00",
+      "keywords": [
+        "AI",
+        "預測",
+        "媒體"
       ],
       "related": []
     },
@@ -140,6 +200,20 @@
         "Claude",
         "Anthropic",
         "AI 偵測"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 目前拒絕處理大量數學問題",
+      "summary": "許多使用者回報 Claude 現在經常拒絕執行數學計算。這項轉變可能影響到依賴該模型進行數值分析或科學計算的日常工作。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+      "category": "應用",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-30T12:10:02+00:00",
+      "keywords": [
+        "Claude",
+        "math"
       ],
       "related": []
     },
@@ -10499,21 +10573,6 @@
         "HBM"
       ],
       "related": []
-    },
-    {
-      "title": "亞太地區在 2026 年底面臨高度網路安全警戒",
-      "summary": "由於疑似由 AI 輔助的攻擊擊中中國支付產業，加上一系列資料外洩事件危及該地區數百萬人的個人資訊，亞太地區在 2026 年底處於高度網路安全警戒狀態。這顯示出區域內的資安威脅正隨著新技術的發展而加劇。",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-27T17:00:00+00:00",
-      "keywords": [
-        "資安",
-        "AI",
-        "亞太地區"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10558,7 +10617,7 @@
       "error": null
     },
     "hn": {
-      "count": 10,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
@@ -10578,11 +10637,11 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "pytorch": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "bair": {
