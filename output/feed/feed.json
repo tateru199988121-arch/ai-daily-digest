@@ -1,8 +1,40 @@
 {
-  "updated_at": "2026-12-31T06:31:46.611614+08:00",
-  "attempted_at": "2026-12-31T06:31:46.611614+08:00",
+  "updated_at": "2026-12-31T07:01:32.497347+08:00",
+  "attempted_at": "2026-12-31T07:01:32.497347+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Show HN: Trapman - 誘捕 AI 攻擊代理的無盡誘捕蜜罐迷宮",
+      "summary": "Trapman 是一個虛擬企業網路蜜罐，透過提供動態產生的線索與服務，藉此消耗 AI 攻擊代理的時間與 token。它能利用單一秘密值即時生成主機、員工與文件，無須儲存大量假資料即可應對探查。這項工具為防禦自動化 AI 攻擊提供了創新的應對策略。",
+      "url": "https://news.hada.io/topic?id=40032&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T07:45:09+09:00",
+      "keywords": [
+        "Trapman",
+        "HoneyPot",
+        "AI security",
+        "迷宮"
+      ],
+      "related": []
+    },
+    {
+      "title": "Unute：動作保存與記憶體隔離經過形式驗證的 Wasm 編譯器",
+      "summary": "Unute 是一個 AOT 編譯器，經過證明可將 Wasm 1.0 轉換為 C 語言時維持原有的執行動作與記憶體隔離。研究團隊結合 AI 輔助與人工嚴格驗證，確保編譯過程的正確性與安全性。這項研究對於高可靠性系統開發具有重要意義。",
+      "url": "https://news.hada.io/topic?id=40031&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T07:42:09+09:00",
+      "keywords": [
+        "Unute",
+        "Wasm",
+        "編譯器",
+        "形式驗證"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic也成為駭客標題，在與Google相近時期成功阻擋入侵",
       "summary": "在Google的Gemini程式碼遭駭客竊取之際，Anthropic也傳出在同期遭受類似的系統入侵嘗試。所幸Anthropic成功阻擋攻擊，主要技術資產如AI模型權重、原始碼及客戶員工數據均未外洩。",
@@ -10490,127 +10522,6 @@
         "AI safety"
       ],
       "related": []
-    },
-    {
-      "title": "IEEE GLOBECOM 2026 揭曉下世代通訊藍圖，鎖定 AI 原生 6G 與雲端核心服務",
-      "summary": "IEEE GLOBECOM 2026 會議將於 2026 年 12 月在澳門舉行，聚焦 AI 原生 6G 與雲端核心服務的發展。這項活動標誌著次世代通訊技術與人工智慧的深度結合。",
-      "url": "https://technews.tw/2026/12/28/ieee-globecom-2026-ai-native-6g-cloud-services/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T23:00:42+00:00",
-      "keywords": [
-        "IEEE GLOBECOM 2026",
-        "6G",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "日立為何選擇與Sakana AI合作？因應物理AI「停止風險」的資安戰略",
-      "summary": "當AI開始控制工廠與鐵路等設施時，資安威脅將直接造成設備停止運作。日立製作所為保護關鍵基礎設施，對外說明了與Sakana AI合作背後的安全防護策略。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T08:00:00+09:00",
-      "keywords": [
-        "日立",
-        "Sakana AI",
-        "物理AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "九州電力自動化管理1.6萬人的M365，作業時間大幅削減75%的手法為何？",
-      "summary": "隨著Microsoft 365的使用規模擴大，九州電力面臨繁重的申請與台帳管理負擔。透過將管理流程自動化，管理者處理利用申請的時間從每月80小時成功降至20小時。",
-      "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T08:00:00+09:00",
-      "keywords": [
-        "Microsoft 365",
-        "九州電力",
-        "自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "「SIer將會衰退」、「富士通Copilot使用率超過九成」——AI改變工程師與IT人員的工作與職涯",
-      "summary": "本文回顧了2026年公開的AI領域文章中備受關注的十篇熱門報導。內容探討了AI技術如何衝擊傳統IT產業結構與工程師的職涯發展。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T08:00:00+09:00",
-      "keywords": [
-        "SIer",
-        "Copilot",
-        "富士通"
-      ],
-      "related": []
-    },
-    {
-      "title": "年末年初來學習AI如何？免費資料與教材總整理【2026年版】",
-      "summary": "本文彙整了2026年ITmedia AI＋報導中，由企業與機構免費公開的12項AI相關學習資料與影片。提供讀者在假期中進行AI進修的豐富資源。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T08:00:00+09:00",
-      "keywords": [
-        "AI",
-        "學習教材",
-        "免費資料"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google限制「Gemini」用於密碼解碼，最新模型導入專屬安全對策",
-      "summary": "Google DeepMind宣佈明文禁止利用Gemini降低現有密碼技術安全性的行為，並已在最新模型「Carbon」與「Neon」中導入專屬安全對策。此舉在維持耐量子暗號（PQC）等正當利用的同時，也持續提升精準度以降低誤拒率。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:58:56+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Carbon",
-        "Neon"
-      ],
-      "related": []
-    },
-    {
-      "title": "在單一 GB10 上優化 DeepSeek-v4.1-Flash-1214 推論",
-      "summary": "探討如何在單一 GB10 晶片上進行 DeepSeek-v4.1-Flash-1214 的模型推論優化。這對於硬體資源有限的開發者而言，能有效提升執行效率。",
-      "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-27T22:55:25+00:00",
-      "keywords": [
-        "DeepSeek",
-        "GB10",
-        "Inference"
-      ],
-      "related": []
-    },
-    {
-      "title": "我賺了超過100萬美元後，決定離開獨立開發的原因",
-      "summary": "作者的個人專案年收入從過去的30萬美元大幅下滑，主因是AI時代讓網頁應用程式開發工具的銷售額銳減80%。雖然產品能快速打造，但在AI產生的海量宣傳中，要吸引客戶注意力變得更加困難。",
-      "url": "https://news.hada.io/topic?id=39821&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T07:37:42+09:00",
-      "keywords": [
-        "SaaS Pegasus",
-        "Indie Hacking",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10647,7 +10558,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "ithome_ai": {
@@ -10655,7 +10566,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -10711,7 +10622,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 5,
+      "count": 1,
       "error": null
     },
     "jp_publickey": {
@@ -10719,7 +10630,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
