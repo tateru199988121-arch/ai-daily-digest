@@ -1,8 +1,72 @@
 {
-  "updated_at": "2026-12-30T12:01:44.326488+08:00",
-  "attempted_at": "2026-12-30T12:01:44.326488+08:00",
+  "updated_at": "2026-12-30T12:31:52.076794+08:00",
+  "attempted_at": "2026-12-30T12:31:52.076794+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Claude Desktop被爆出監控使用者電腦，Anthropic稱此為打擊帳號農場的測試且已關閉",
+      "summary": "獨立研究專案透過逆向工程發現Claude Desktop內含加密模組，會在離線時執行大量系統查詢。Anthropic工程師證實這是針對特定帳號的防範帳號農場測試，目前已經關閉功能。",
+      "url": "https://www.inside.com.tw/article/43284-claude-desktop-umber-finch-device-check-module-reverse-engineering-anthropic-test-turned-off",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-30T12:20:00+08:00",
+      "keywords": [
+        "Claude Desktop",
+        "Anthropic",
+        "privacy",
+        "security"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國摩爾執行緒推動連接10萬個GPU，瞄準10兆參數AI",
+      "summary": "中國GPU企業摩爾執行緒在開發者大會上展示了連接10萬個GPU、支援10兆參數AI模型訓練的集群方案。面對美國晶片出口管制，該公司正積極建立從硬體到軟體生態的自主能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218996",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T13:13:31+09:00",
+      "keywords": [
+        "Moore Threads",
+        "GPU",
+        "cluster",
+        "AI training"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國國會推動強制性AI監管，5大科技業執行長明年2月將赴眾院作證",
+      "summary": "美國民主黨計畫立法終結AI業者自我監管的現狀，眾議院將於2月9日舉行聽證會。包含Elon Musk與Sam Altman在內的5位科技巨頭執行長將出席作證。",
+      "url": "https://www.ithome.com.tw/news/181797",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-30T12:09:00+08:00",
+      "keywords": [
+        "AI regulation",
+        "Elon Musk",
+        "Sam Altman",
+        "US Congress"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國南部發電建立AI特化資料管理體系，全面啟動資料導向AX",
+      "summary": "韓國南部發電重新規劃資料管理體系，從傳統的標準化轉向AI特化管理，為企業導入人工智慧轉型（AX）奠定制度與資產化基礎。此舉將有助於把資料轉化為企業的核心經營資產。",
+      "url": "https://zdnet.co.kr/view/?no=20261230125552",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T12:55:52+09:00",
+      "keywords": [
+        "AX",
+        "data governance",
+        "AI-Ready",
+        "Korea Southern Power"
+      ],
+      "related": []
+    },
     {
       "title": "AI 助理電話遭判定可由客服終止：公部門發布緊急指導方針",
       "summary": "南韓政府針對公部門發布 AI 에이전트 電話諮詢緊急指導方針，允許客服人員在 AI 未表明身分或重複相同問題時，自行決定並終止通話。這項措施旨在保障諮詢人員的工作權益與應對自動化來電的秩序。",
@@ -51,6 +115,20 @@
       "related": []
     },
     {
+      "title": "韓國電氣安全公社人事異動",
+      "summary": "韓國電氣安全公社公布最新的一級與一級(甲)、一級(乙)晉升及調職名單。多位主管與分社社長在本次公告中調整職務。",
+      "url": "https://zdnet.co.kr/view/?no=20261230124239",
+      "category": "產業",
+      "score": 2,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T12:42:39+09:00",
+      "keywords": [
+        "Korea Electrical Safety Corporation",
+        "personnel"
+      ],
+      "related": []
+    },
+    {
       "title": "Meta AI 主管稱人類太愚蠢、AI 商業表現更好引發爭議",
       "summary": "Meta CAIO 亞歷山大·王在非公開活動中的錄音曝光，其貶低人類並預測 AI 將取代人類經濟活動的言論引發波瀾。這與執行長馬克·祖克柏公開宣稱 AI 將增加就業機會的說法形成對比，王事後為此發言致歉。該事件突顯了科技巨頭內部對 AI 發展與勞動市場衝擊的不同觀點。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219006",
@@ -92,6 +170,54 @@
         "OpenAI",
         "Anthropic",
         "Regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "2027年內容市場的逆轉：人類製作的事實會成為高級溢價嗎？",
+      "summary": "當AI生成文字與圖像成為日常，2027年的內容市場迎來一項新辯論：人類親手創作的內容是否會因稀缺性而具備高額溢價？市場對於人類手作的價值是否會被成本效率取代，目前存在正反兩派看法。",
+      "url": "https://zdnet.co.kr/view/?no=20261230095455",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T12:07:11+09:00",
+      "keywords": [
+        "AI content",
+        "market trend",
+        "human creation",
+        "premium"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓科學技術情報通信部建立高影響力AI信賴性檢驗與認證標準，支援企業自主驗證",
+      "summary": "南韓政府針對醫療、金融與招聘等影響生命安全的AI領域，制定了詳細的評估標準與認證程序。此舉旨在配合AI基本法實施，協助企業自主驗證AI系統的安全性與信賴性。",
+      "url": "https://zdnet.co.kr/view/?no=20261230114332",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T12:01:02+09:00",
+      "keywords": [
+        "AI safety",
+        "certification",
+        "AI regulation",
+        "South Korea"
+      ],
+      "related": []
+    },
+    {
+      "title": "公部門諮詢師：使用AI代理進行重複且長時間通話時可掛斷",
+      "summary": "南韓政府針對公共電話諮詢發布緊急指南，當AI代理代表用戶進行重複詢問或長時間通話時，諮詢師有權直接終止通話。此舉旨在保障用戶便利性同時，降低個人資訊外洩風險並減輕諮詢人員的工作負擔。",
+      "url": "https://zdnet.co.kr/view/?no=20261230113339",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T12:01:01+09:00",
+      "keywords": [
+        "AI agent",
+        "public sector",
+        "guidelines",
+        "customer service"
       ],
       "related": []
     },
@@ -545,6 +671,22 @@
       "related": []
     },
     {
+      "title": "SWE-Xplorer：透過迭代樹狀搜尋擴展編碼代理",
+      "summary": "測試時運算擴展是提升LLM編碼代理的有效方法，但盲目增加步驟或分支無法穩定改善程式碼修復。本文提出SWE-Xplorer，這是一個透過重複搜尋迭代來運用額外算力的樹狀搜尋框架。",
+      "url": "https://huggingface.co/papers/2612.44936",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "LLM",
+        "coding agents",
+        "tree-search",
+        "SWE-Xplorer"
+      ],
+      "related": []
+    },
+    {
       "title": "ChangeJEPA：在變化空間中進行學習與規劃",
       "summary": "這篇研究提出一種名為 ChangeJEPA 的世界模型，專門將預測能力聚焦於決定代理能否達成目標的關鍵變化上。它透過聯合嵌入預測架構來抽象化畫素級的細節，有助於更有效率地進行任務規劃。",
       "url": "https://huggingface.co/papers/2612.32781",
@@ -677,6 +819,22 @@
         "Reinforcement Learning",
         "AI agents",
         "Human-Centered"
+      ],
+      "related": []
+    },
+    {
+      "title": "當代理程式能夠重寫模型權重時",
+      "summary": "LLM代理程式能否透過直接編輯模型權重來提升效能？在無梯度測試下，代理程式對推理能力的改善有限，多數增益僅來自修復重複錯誤，但對控制模型行為較為成功。",
+      "url": "https://huggingface.co/papers/2612.44245",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "LLM agent",
+        "model weights",
+        "MATH-500",
+        "reasoning"
       ],
       "related": []
     },
@@ -8985,36 +9143,6 @@
         "AI models"
       ],
       "related": []
-    },
-    {
-      "title": "李在鎔會長與三星社長團舉行新年晚宴，討論 AI 等事業戰略",
-      "summary": "三星電子會長李在鎔預計於下月 2 日在首爾瑞草大樓與三星各關係企業社長團舉行新年晚宴。雙方將集中討論半導體、AI、人形機器人與 HVAC 等未來成長動力的關鍵課題。此次會面旨在為新年度的事業發展定調。",
-      "url": "https://zdnet.co.kr/view/?no=20261227125219",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T13:28:42+09:00",
-      "keywords": [
-        "삼성전자",
-        "AI",
-        "이재용"
-      ],
-      "related": []
-    },
-    {
-      "title": "OSAI Defense：由你控制的 AI，而非控制你的 AI",
-      "summary": "這是一項強調自主控制權的 AI 防禦相關專案，旨在確保使用者能完全掌控人工智慧的運作。此舉有助於提升 AI 系統在安全與隱私方面的可靠性。",
-      "url": "https://osaidefense.org/",
-      "category": "應用",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-27T04:16:32+00:00",
-      "keywords": [
-        "OSAI Defense",
-        "AI Control",
-        "Security"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9059,11 +9187,11 @@
       "error": null
     },
     "hn": {
-      "count": 21,
+      "count": 20,
       "error": null
     },
     "hf_papers": {
-      "count": 14,
+      "count": 16,
       "error": null
     },
     "nvidia_dev": {
@@ -9107,11 +9235,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
