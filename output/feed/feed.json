@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T04:01:10.521488+08:00",
-  "attempted_at": "2026-12-31T04:01:10.521488+08:00",
-  "successful_sources": 33,
+  "updated_at": "2026-12-31T04:31:13.742665+08:00",
+  "attempted_at": "2026-12-31T04:31:13.742665+08:00",
+  "successful_sources": 32,
   "entries": [
     {
       "title": "討厭 ChatGPT 和 Claude 使用「最讓我驚訝的是...」這類用詞",
@@ -10774,7 +10774,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "theverge_ai": {
@@ -10854,8 +10854,8 @@
       "error": null
     },
     "kr_aitimes": {
-      "count": 8,
-      "error": null
+      "count": 0,
+      "error": "ReadTimeout: The read operation timed out"
     },
     "kr_zdnet": {
       "count": 6,
@@ -10874,7 +10874,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 4,
+      "count": 3,
       "error": null
     }
   }
