@@ -1,8 +1,84 @@
 {
-  "updated_at": "2026-12-31T03:01:12.026751+08:00",
-  "attempted_at": "2026-12-31T03:01:12.026751+08:00",
+  "updated_at": "2026-12-31T03:30:37.933250+08:00",
+  "attempted_at": "2026-12-31T03:30:37.933250+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Senpex 如何在 Amazon Bedrock AgentCore 上建構物流 MCP 伺服器",
+      "summary": "北美最後一哩路配送平台 Senpex 利用 Amazon Bedrock AgentCore 建構了自助式物流 agent。現在調度員可以用自然語言在 60 秒內查詢即時營運資料，並自動生成司機表現報告。這展示了將 LLM 結合企業後端架構的實際落地應用案例。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-30T19:26:23+00:00",
+      "keywords": [
+        "Amazon Bedrock",
+        "MCP",
+        "Senpex",
+        "AgentCore"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：obra/superpowers",
+      "summary": "這是一個在 GitHub 上獲得極高關注的 agentic skills 框架與軟體開發方法論專案。它旨在透過智慧代理（agent）的能力與方法，提升軟體開發的自動化與效率。對於關注 AI 代理人應用的開發者而言，這是一個極具參考價值的開源工具。",
+      "url": "https://github.com/obra/superpowers",
+      "category": "開發工具",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-30T19:07:35+00:00",
+      "keywords": [
+        "GitHub",
+        "agent",
+        "superpowers"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gary Marcus 批評 Anthropic「完全方向迷失」",
+      "summary": "Gary Marcus 批評 Anthropic 一方面面臨使用藝術家與作家智慧財產權的爭議，另一方面卻又以保護自家權利為由在 Windows 的 Claude Desktop 中加入使用者監控與活動收集功能，這種做法被指責為極具偽善。此事件突顯了 AI 廠商在隱私保護、版權與使用者監控之間的緊張關係。",
+      "url": "https://news.hada.io/topic?id=40023&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T03:43:54+09:00",
+      "keywords": [
+        "Anthropic",
+        "Gary Marcus",
+        "Claude Desktop"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過圖解帶你了解 LLM 的下一個 Token 預測過程",
+      "summary": "這篇視覺化教學透過限定 12 個詞彙與 3 維嵌入，清楚展示了傳統拜igram 模型與 Transformer 架構在預測下一個 token 時的差異。它直觀地說明瞭 LLM 如何依據上下文來計算不同候選詞（如 Paris 與 Berlin）的機率。這有助於開發者與學習者快速掌握大型語言模型的底層運作原理。",
+      "url": "https://news.hada.io/topic?id=40022&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T03:40:53+09:00",
+      "keywords": [
+        "LLM",
+        "Token",
+        "Transformer"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳 SpaceX 偷偷使用 Anthropic AI 來訓練 Grok",
+      "summary": "有報導指出 SpaceX 在私下訓練 Grok 時，使用了 Anthropic 的 AI 技術。這項消息揭露了不同 AI 巨頭與企業在模型訓練資源上的競合與爭議。它反映了目前 AI 產業中對於模型訓練資料與技術來源的敏感性與高度關注。",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-30T18:09:34+00:00",
+      "keywords": [
+        "SpaceX",
+        "Anthropic",
+        "Grok"
+      ],
+      "related": []
+    },
     {
       "title": "「人類真的很笨！」Meta AI 長 Alexandr Wang 閉門談話曝光，事後為用詞道歉",
       "summary": "「人類真的很笨！」Meta AI 長 Alexandr Wang 閉門談話曝光，事後為用詞道歉",
@@ -2742,6 +2818,21 @@
         "MapNavBench",
         "Vision-Language Models",
         "robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "Astreon：用於多波段天文成像的感測器無關自監督學習",
+      "summary": "天文巡天會透過不同波長、空間解析度與深度來觀測星空，但這些差異使得跨儀器的表徵轉移變得複雜。Astreon 是一種針對多波段天文成像所提出的感測器無關自監督學習方法，能有效克服固定光度頻段的限制。這項研究對於推動跨儀器的天文資料分析與機器學習應用具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.45362",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Astreon",
+        "Self-Supervised Learning",
+        "Astronomical Imaging"
       ],
       "related": []
     },
@@ -10621,32 +10712,6 @@
         "密碼學"
       ],
       "related": []
-    },
-    {
-      "title": "AI 債務保險成本飆升至歷史新高",
-      "summary": "AI debt insurance cost surges to record level",
-      "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-27T19:28:49+00:00",
-      "keywords": [],
-      "related": []
-    },
-    {
-      "title": "2027年AI做不到的事",
-      "summary": "本文探討了在2027年之前人工智慧技術仍然無法實現的領域與限制。這對於評估AI技術發展的實際邊界與未來幾年的產業預期至關重要。",
-      "url": "https://arnoldkling.substack.com/p/25-things-ai-wont-do-in-2027",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-27T19:18:59+00:00",
-      "keywords": [
-        "AI",
-        "Future",
-        "Limitations"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10695,7 +10760,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 35,
+      "count": 36,
       "error": null
     },
     "nvidia_dev": {
@@ -10711,7 +10776,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "pytorch": {
