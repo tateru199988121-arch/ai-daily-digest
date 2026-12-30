@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-30T21:00:58.412321+08:00",
-  "attempted_at": "2026-12-30T21:00:58.412321+08:00",
+  "updated_at": "2026-12-30T21:31:50.462688+08:00",
+  "attempted_at": "2026-12-30T21:31:50.462688+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Nvidia 曾資助大量 AI 公司，如今可能放任它們不管",
+      "summary": "依賴 Nvidia 晶片並向 AI 開發商出租算力的 Neoclouds 公司，在 2027 年恐將面臨動盪。這個產業原本在 Nvidia 的大力支持下建立，但隨著情勢轉變，這家晶片巨頭的態度可能有所轉變。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:theverge_ai",
+      "published_at": "2026-12-30T08:00:00-05:00",
+      "keywords": [
+        "Nvidia",
+        "Neoclouds",
+        "CoreWeave",
+        "Crusoe"
+      ],
+      "related": []
+    },
+    {
+      "title": "「Glistening Summit」是 Claude 的另一個指紋證據嗎？",
+      "summary": "本文探討「Glistening Summit」是否為 Anthropic 的 Claude 模型所留下的指紋證據。這有助於外界進一步了解大型語言模型在生成內容時的辨識特徵與追蹤方式。",
+      "url": "https://news.hada.io/topic?id=40007&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T21:36:20+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "AI 偵測"
+      ],
+      "related": []
+    },
     {
       "title": "AI 全面遭駭的一年",
       "summary": "2026 年充滿了 AI 資安災難以及試圖阻止災難的人們。從 4 月開始，AI 相關的資安問題迅速且猛烈地爆發。",
@@ -10437,37 +10468,6 @@
         "新詞"
       ],
       "related": []
-    },
-    {
-      "title": "Nvidia AI 晶片使用全球 6-9% 的 EUV 產能，高於 2023 年的 1%",
-      "summary": "根據報導，Nvidia 的 AI 晶片消耗的極紫外光（EUV）微影設備產能顯著增長，從 2023 年的 1% 大幅攀升至 6-9%。這反映出全球對 AI 晶片的需求急遽擴張，並對半導體供應鏈產生重大影響。此趨勢凸顯了 AI 硬體製造規模的快速擴大。",
-      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "category": "產業",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-27T13:29:24+00:00",
-      "keywords": [
-        "Nvidia",
-        "AI chips",
-        "EUV",
-        "semiconductor"
-      ],
-      "related": []
-    },
-    {
-      "title": "利用 Anthropic Opus 5.6 成功在 1968 年阿波羅 8 號照片中檢測到中國核試驗閃光",
-      "summary": "透過 AI 分析阿波羅 8 號從月球返航時拍攝的地球照片，成功檢測出中國核試驗的閃光，這是軌道上拍攝到的同類影像中唯一的一張。這項發現展示了先進 AI 模型在歷史影像分析與科學偵測上的強大應用潛力。",
-      "url": "https://gigazine.net/news/20261227-apollo-8-nuclear-test/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-27T22:10:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Opus 5.6",
-        "Apollo 8"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10504,7 +10504,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "ithome_ai": {
@@ -10560,7 +10560,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 38,
       "error": null
     },
     "inside_tw": {
