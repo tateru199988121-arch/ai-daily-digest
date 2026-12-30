@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-30T11:45:29.507094+08:00",
-  "attempted_at": "2026-12-30T11:45:29.507094+08:00",
+  "updated_at": "2026-12-30T12:01:44.326488+08:00",
+  "attempted_at": "2026-12-30T12:01:44.326488+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "AI 助理電話遭判定可由客服終止：公部門發布緊急指導方針",
+      "summary": "南韓政府針對公部門發布 AI 에이전트 電話諮詢緊急指導方針，允許客服人員在 AI 未表明身分或重複相同問題時，自行決定並終止通話。這項措施旨在保障諮詢人員的工作權益與應對自動化來電的秩序。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219001",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T12:46:32+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "AI agent",
+        "客服"
+      ],
+      "related": []
+    },
     {
       "title": "Elice 集團在釜山產業園區建立邊緣 AI 數據中心",
       "summary": "Elice 集團在釜山明智綠山國家產業園區建立了全國首座產業園區邊緣 AI 數據中心（AIDC），並預計於明年 2 月正式提供服務。該中心採用模組化 AI 數據中心與 AI 雲端最佳化解決方案，配置了 H200 GPU 與國產 NPU 支援訓練與實時推論。此舉有助於推動當地工業園區的 AI 轉型與應用實證。",
@@ -47,6 +62,21 @@
         "Meta",
         "CAIO",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
+      "summary": "Google 證實駭客在聖誕節期間入侵雲端測試環境，竊取了 Gemini 4 Hydrogen 與 Carbon 的程式碼副本。所幸官方表示下一代模型未受影響，且尚未說明是否涉及模型權重。",
+      "url": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-30T11:40:00+08:00",
+      "keywords": [
+        "Google",
+        "Gemini 4",
+        "資安"
       ],
       "related": []
     },
@@ -500,6 +530,21 @@
       "related": []
     },
     {
+      "title": "LossSlice：在共用 KV Transformers 中解耦上下文存取與 Token 更新",
+      "summary": "在多輪 agent 訓練中，短動作與長工具輸出交替出現，且只有少數位置對損失函數有貢獻。研究顯示，保留對先前完整上下文的存取權限，並不一定需要更新所有的 token。",
+      "url": "https://huggingface.co/papers/2612.46746",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Transformers",
+        "KV Cache",
+        "AI agents"
+      ],
+      "related": []
+    },
+    {
       "title": "ChangeJEPA：在變化空間中進行學習與規劃",
       "summary": "這篇研究提出一種名為 ChangeJEPA 的世界模型，專門將預測能力聚焦於決定代理能否達成目標的關鍵變化上。它透過聯合嵌入預測架構來抽象化畫素級的細節，有助於更有效率地進行任務規劃。",
       "url": "https://huggingface.co/papers/2612.32781",
@@ -617,6 +662,21 @@
         "VLM",
         "robotics",
         "agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "以人為本的強化學習",
+      "summary": "探討人工智慧 agent 在醫療、教育與交通等高風險領域中的決策應用，強化學習提供了訓練這些 agent 的強大框架。這項研究有助於提升 AI 在關鍵領域決策時的安全與可靠性。",
+      "url": "https://huggingface.co/papers/2612.43363",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Reinforcement Learning",
+        "AI agents",
+        "Human-Centered"
       ],
       "related": []
     },
@@ -8955,21 +9015,6 @@
         "Security"
       ],
       "related": []
-    },
-    {
-      "title": "日本政府針對駭客攻擊頻傳發表「網路安全緊急對策」",
-      "summary": "日本政府啟動一項主動聯絡受害隱憂組織的網路安全緊急對策，並將運用 AI 進行模擬駭客攻擊以預先找出弱點。同時，當局將派遣官民救援隊至支援急需的受害組織，並投入約 100 億日圓預備金。此舉旨在減少系統被攻破時的潛在損失。",
-      "url": "https://zdnet.co.kr/view/?no=20261227111518",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T12:55:53+09:00",
-      "keywords": [
-        "사이버보안",
-        "AI",
-        "일본 정부"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9018,7 +9063,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 14,
       "error": null
     },
     "nvidia_dev": {
@@ -9062,11 +9107,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "jp_itmedia_ai": {
