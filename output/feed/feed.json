@@ -1,8 +1,55 @@
 {
-  "updated_at": "2026-12-30T11:33:35.843366+08:00",
-  "attempted_at": "2026-12-30T11:33:35.843366+08:00",
+  "updated_at": "2026-12-30T11:45:29.507094+08:00",
+  "attempted_at": "2026-12-30T11:45:29.507094+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Elice 集團在釜山產業園區建立邊緣 AI 數據中心",
+      "summary": "Elice 集團在釜山明智綠山國家產業園區建立了全國首座產業園區邊緣 AI 數據中心（AIDC），並預計於明年 2 月正式提供服務。該中心採用模組化 AI 數據中心與 AI 雲端最佳化解決方案，配置了 H200 GPU 與國產 NPU 支援訓練與實時推論。此舉有助於推動當地工業園區的 AI 轉型與應用實證。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218997",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T12:43:59+09:00",
+      "keywords": [
+        "Elice",
+        "AIDC",
+        "GPU",
+        "NPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "Lablup 發布獨家開發的擴散語言模型「Mir」",
+      "summary": "Lablup 宣布推出從頭開發的擴散語言模型（dLLM）「Mir」，其具備約 119 億個參數，並在 NVIDIA B200 叢集上完成預訓練。該模型借鏡圖片生成 AI 的擴散原理，能同時生成與精煉多個 Token，在維持相同結果的同時提升生成速度。這為傳統逐一生成 Token 的語言模型技術提供了新的效率替代方案。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218991",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T12:43:43+09:00",
+      "keywords": [
+        "Lablup",
+        "Mir",
+        "dLLM",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta AI 主管稱人類太愚蠢、AI 商業表現更好引發爭議",
+      "summary": "Meta CAIO 亞歷山大·王在非公開活動中的錄音曝光，其貶低人類並預測 AI 將取代人類經濟活動的言論引發波瀾。這與執行長馬克·祖克柏公開宣稱 AI 將增加就業機會的說法形成對比，王事後為此發言致歉。該事件突顯了科技巨頭內部對 AI 發展與勞動市場衝擊的不同觀點。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219006",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T12:40:41+09:00",
+      "keywords": [
+        "Meta",
+        "CAIO",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "美國國會將召集 Sam Altman、Elon Musk 等 5 位 AI 公司 CEO 舉行聽證會並啟動立法",
       "summary": "美國國會預計於 2 年 2 月 9 日邀請 Sam Altman、Dario Amodei 及 Elon Musk 等 5 位主要 AI 企業執行長出席聽證會。在參眾兩院民主黨積極推動 AI 監管立法的背景下，共和黨也展現出參與監管的意願。",
@@ -8921,21 +8968,6 @@
         "사이버보안",
         "AI",
         "일본 정부"
-      ],
-      "related": []
-    },
-    {
-      "title": "從 CES 2027 看全球 Entertech 產業趨勢",
-      "summary": "南韓 AI 音樂專案製作的歌曲在國內主要音響榜單及電視音樂節目中奪冠，創下生成式 AI 歌曲首次在地上波音樂節目奪冠的紀錄。該曲由人類負責企劃與作詞，並透過 AI 協助實現旋律與人聲。這引發了社會大眾對技術的驚嘆，同時也在音樂產業從業人員間引發討論。",
-      "url": "https://zdnet.co.kr/view/?no=20261227123721",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T12:44:40+09:00",
-      "keywords": [
-        "Entertech",
-        "생성형 AI",
-        "음악"
       ],
       "related": []
     }
