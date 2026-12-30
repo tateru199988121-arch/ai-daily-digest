@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-30T17:31:23.163320+08:00",
-  "attempted_at": "2026-12-30T17:31:23.163320+08:00",
+  "updated_at": "2026-12-30T18:01:22.513465+08:00",
+  "attempted_at": "2026-12-30T18:01:22.513465+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+      "summary": "金融時報再度報導先前涉入中國販售輝達受管制晶片的相關公司，指出其正運用該筆資金與運算資源發展業務。這反映出管制晶片在檯面下的複雜流向與科技業的糾葛。",
+      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T10:00:04+00:00",
+      "keywords": [
+        "金融時報",
+        "輝達",
+        "晶片交易"
+      ],
+      "related": []
+    },
+    {
+      "title": "Meta 與 AMD 改良 PyTorch 梯度運算，部分模型單步訓練時間縮短近一成",
+      "summary": "Meta 與 AMD 合作改良 PyTorch 的梯度加總演算法，使 AMD GPU 的反向傳播運算顯著加速，並讓 Meta 部分推薦模型的單步訓練時間縮短 5% 至 8%。這項優化有助於提升大規模模型訓練的效率。",
+      "url": "https://www.ithome.com.tw/news/181811",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-30T17:53:00+08:00",
+      "keywords": [
+        "Meta",
+        "AMD",
+        "PyTorch"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 代理佔代幣使用量 79%，開放模型比重攀升至 78%",
+      "summary": "根據開放路由平台 OpenRouter 的報告顯示，AI 代理（AI agent）已成為代幣消費的主力，佔比高達 79%。同時，低成本的開放權重模型使用比重也大幅飆升至 78%。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T18:37:07+09:00",
+      "keywords": [
+        "AI agent",
+        "OpenRouter",
+        "開源模型"
+      ],
+      "related": []
+    },
     {
       "title": "開發者運用 Gemini 在 41 年前的經典遊戲《超級瑪利歐》中成功實現 AI 運行",
       "summary": "開發者透過 Google 的 Gemini 模型，成功在 1985 年的《超級瑪利歐兄弟》遊戲內建置 AI，讓其能夠自動遊玩。同時，他們也在模擬器環境中，利用僅 2KB 的記憶體成功執行了類似 GPT 的超小型語言模型。",
@@ -49,6 +94,21 @@
       "related": []
     },
     {
+      "title": "小米發布新一代通用機器人模型，擬近期全面開源",
+      "summary": "小米正式發表新一代通用機器人基座模型 Xiaomi-Robotics-2，並計畫在近期進行全面開源。這項動作將有助於推動中國機器人技術的生態發展與社群協作。",
+      "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/",
+      "category": "新模型",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T09:00:47+00:00",
+      "keywords": [
+        "小米",
+        "機器人",
+        "開源"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 尋找「下一個 AI 熱門產品」：指派 1 至 2 名工程師的小團隊開發新產品",
       "summary": "Google 透過旗下的「Google 實驗室」組織，指派小型工程團隊來尋找並開發基於 Gemini 的下一代 AI 服務。其目標是超越單純的模型效能競爭，打造出能在日常生活中被用戶重複使用的殺手級應用。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
@@ -79,6 +139,21 @@
       "related": []
     },
     {
+      "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
+      "summary": "Android 媒體拆解 Google 應用程式發現，Gemini 模型選單可能即將加入離線聊天功能，並允許用戶下載 Gemma 模型。這意味著未來行動裝置在無網路環境下也能執行本地 AI 運算。",
+      "url": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T08:50:10+00:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Gemma"
+      ],
+      "related": []
+    },
+    {
       "title": "OpenCode 強化 AI 代理自動化能力，開放腳本直接呼叫內部 API",
       "summary": "OpenCode 2.7.0 版本正式開放 AI 代理透過腳本直接呼叫內部 API，支援查詢模型額度、取消背景作業以及管理 MCP 伺服器連線。開發人員現在可以針對代理的操作權限進行逐項限制，以確保自動化過程中的安全性。",
       "url": "https://www.ithome.com.tw/news/181808",
@@ -94,6 +169,21 @@
       "related": []
     },
     {
+      "title": "韓國狂撒 AI 算力！2027 年將配發 3.3 萬顆 GPU 給企業，規模暴增 3.7 倍、再砸 4.65 兆韓圜拚頂尖模型",
+      "summary": "韓國政府宣布 2027 年將對企業配發 3.3 萬顆 GPU，規模較以往暴增 3.7 倍，並將砸下 4.65 兆韓圜全力衝刺頂尖 AI 模型。此舉展現韓國國家級推動 AI 產業的強烈企圖心。",
+      "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T08:45:34+00:00",
+      "keywords": [
+        "韓國",
+        "GPU",
+        "AI 模型"
+      ],
+      "related": []
+    },
+    {
       "title": "Anthropic 惹怒企業客戶：實施 API 資料強制保留 30 天政策",
       "summary": "Anthropic 要求最新模型「Claude Opus 5.6」的 API 用戶必須遵守 30 天的資料保留原則，引發企業客戶反彈。這項新政策加上研究功能限制與隱私爭議，讓主打客戶資料保護的軟體廠商在導入時面臨困難，也給了 OpenAI 爭取客戶的機會。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219020",
@@ -105,6 +195,21 @@
         "Anthropic",
         "Claude Opus 5.6",
         "API data policy"
+      ],
+      "related": []
+    },
+    {
+      "title": "從算力差距、資安風險到 token 稅，微軟 AI 執行長蘇萊曼預測 2027 年 15 大變化",
+      "summary": "微軟 AI 執行長蘇萊曼在社群平台發表長文，大膽預測 2027 年 AI 領域將迎來的 15 大轉變。內容涵蓋算力差距、資安風險以及 token 稅等前瞻議題。",
+      "url": "https://technews.tw/2026/12/30/mustafa-suleyman-outlines-15-ai-predictions-for-2027/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T08:34:51+00:00",
+      "keywords": [
+        "Microsoft AI",
+        "Mustafa Suleyman",
+        "2027"
       ],
       "related": []
     },
@@ -165,6 +270,21 @@
         "AI代理",
         "FCA",
         "資安警告"
+      ],
+      "related": []
+    },
+    {
+      "title": "義大利因需求疑慮，放棄申請歐盟 AI 資料中心補助",
+      "summary": "知情人士透露，義大利決定放棄申請歐盟資金來興建大型 AI 資料中心。主要原因在於擔憂未來市場需求是否足以支撐龐大的資料中心投資。",
+      "url": "https://technews.tw/2026/12/30/italy-ai-data-center/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T08:12:08+00:00",
+      "keywords": [
+        "義大利",
+        "歐盟",
+        "資料中心"
       ],
       "related": []
     },
@@ -382,6 +502,21 @@
       "related": []
     },
     {
+      "title": "韓國 2027 年經濟成長率估 3.9%，扣除半導體僅剩 1.6%",
+      "summary": "韓國經濟人協會預測 2027 年韓國經濟成長率為 3.9%，但若扣除半導體產業貢獻則僅剩 1.6%。這凸顯出半導體與 AI 相關產業對韓國整體經濟的極端重要性。",
+      "url": "https://technews.tw/2026/12/30/south-korea-forecasts-3-9-growth-in-2027-but-rate-falls-to-just-1-6-without-semiconductors/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T07:20:02+00:00",
+      "keywords": [
+        "韓國",
+        "經濟成長",
+        "半導體"
+      ],
+      "related": []
+    },
+    {
       "title": "탑골공원 비둘기 사진관：放手瞬間拍攝鴿子大頭貼的網頁遊戲",
       "summary": "這是一款結合AI技術製作的趣味瀏覽器遊戲，玩家在畫面上的鴿子靠近時按住，放手瞬間便會拍下鴿子的大頭貼。遊戲支援將四張照片存成一張PNG檔案，帶來簡單有趣的互動體驗。",
       "url": "https://news.hada.io/topic?id=39995&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -566,6 +701,21 @@
       "related": []
     },
     {
+      "title": "不只電腦版中招，Anthropic 坦承 Claude 手機版暗藏裝置檢測碼並緊急關閉",
+      "summary": "Anthropic 的裝置檢測爭議擴大至行動裝置，該公司坦承 Claude 手機版也暗藏裝置檢測碼並已緊急關閉。此舉引發外界對隱私與安全機制的關注。",
+      "url": "https://infosecu.technews.tw/2026/12/30/anthropic-device-detection-controversy/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T06:50:42+00:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "資安"
+      ],
+      "related": []
+    },
+    {
       "title": "Blurcept：自動追蹤並模糊影片中人物的應用程式",
       "summary": "Blurcept 是一款利用 AI 視覺 API 自動偵測並模糊影片中路人臉部的工具，解決了手動處理隱私遮蔽的繁瑣問題。該應用展示了將 AI 模型整合至個人化工具的實用場景。",
       "url": "https://news.hada.io/topic?id=39994&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -610,6 +760,81 @@
       "related": []
     },
     {
+      "title": "資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片",
+      "summary": "外媒報導指出，甲骨文已安排向博通借款 157 億美元，主要用於採購 OpenAI 的自研晶片。這顯示科技巨頭在 AI 算力硬體上的佈局與資金合作相當緊密。",
+      "url": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T06:30:53+00:00",
+      "keywords": [
+        "甲骨文",
+        "博通",
+        "OpenAI"
+      ],
+      "related": []
+    },
+    {
+      "title": "1Q27 MLCC 合約定價分歧，消費規現貨價已現警訊",
+      "summary": "根據 TrendForce 最新研究，儘管黑色星期五網購支出增長，但 MLCC 產業在 2027 年第一季的合約定價出現分歧。消費性規格的現貨價格已經浮現警訊。",
+      "url": "https://technews.tw/2026/12/30/1q27-mlcc-contract-pricing-divergence-consumer-spot-price-warning/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T06:25:19+00:00",
+      "keywords": [
+        "MLCC",
+        "TrendForce",
+        "消費規"
+      ],
+      "related": []
+    },
+    {
+      "title": "華為營收創新高！今年突破 1 兆人民幣，2027 年聚焦 AI 算力基建",
+      "summary": "華為 2026 年營收突破 1 兆人民幣創下新高，並承諾加大投資以克服 AI 時代的供應瓶頸。該公司在 2027 年將主力聚焦於 AI 算力基礎建設。",
+      "url": "https://technews.tw/2026/12/30/huawei-touts-sales-ai-chips/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T06:18:03+00:00",
+      "keywords": [
+        "華為",
+        "AI",
+        "算力基建"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 進入奇點加速，2027 半導體產業還跟得上嗎？",
+      "summary": "AI 發展速度持續加快，從生成文字、圖片到參與技術研發，對半導體產業帶來極大挑戰。業界正密切關注 2027 年半導體技術與產能是否能負荷加速中的 AI 需求。",
+      "url": "https://technews.tw/2026/12/30/ai-singularity-acceleration-2027-semiconductor-industry/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T06:09:24+00:00",
+      "keywords": [
+        "AI",
+        "半導體",
+        "奇點"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 投資熱潮擴大，專家點名餐飲、旅遊業可望成下一波贏家",
+      "summary": "隨著人工智慧投資熱潮從基礎建設擴大至實際應用，投資人開始關注餐飲與旅遊業是否有機會成為下一波受惠贏家。這顯示 AI 的商業影響力正逐步深入至傳統服務產業。",
+      "url": "https://technews.tw/2026/12/30/ai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T06:00:46+00:00",
+      "keywords": [
+        "AI",
+        "投資",
+        "應用"
+      ],
+      "related": []
+    },
+    {
       "title": "輝達聯手台灣國立大學研發多機器人共用「大腦」，協作成功率從 37.7% 提升至 86.8%",
       "summary": "輝達與台灣國立大學研究團隊發表了一項新技術，讓多個機器人能夠共用一個AI大腦並各自獨立運作。透過共同預測未來任務情境，該技術在模擬測試中的任務成功率比傳統方法高出兩倍以上。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219009",
@@ -622,6 +847,21 @@
         "Robotics",
         "AI Brain",
         "Collaboration"
+      ],
+      "related": []
+    },
+    {
+      "title": "何小鵬：小鵬機器人業務獲利預計 3-4 年內超越汽車",
+      "summary": "小鵬汽車創辦人何小鵬表示，預計人型機器人業務在 3 至 4 年內將實現獲利，並超越現有的汽車業務。這顯示了該公司對機器人市場的強烈企圖心。",
+      "url": "https://technews.tw/2026/12/30/xpeng-robotics-profit-expected-to-surpass-auto-business-in-3-to-4-years/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T05:50:06+00:00",
+      "keywords": [
+        "小鵬",
+        "機器人",
+        "獲利"
       ],
       "related": []
     },
@@ -907,6 +1147,21 @@
       "related": []
     },
     {
+      "title": "1X 家用人型機器人 Neo 開始出貨，首批取消遠端操控功能",
+      "summary": "OpenAI 投資的機器人新創 1X 開始交付 Neo 家用人型機器人，首批僅限親友測試，並移除了真人遠端操控功能，強調自主運作能力。",
+      "url": "https://technews.tw/2026/12/30/1x-says-its-shipping-robots-to-friends-and-family-and-remote-operators-wont-control-them/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T03:40:01+00:00",
+      "keywords": [
+        "1X",
+        "Neo",
+        "機器人"
+      ],
+      "related": []
+    },
+    {
       "title": "Google 聖誕節遭駭！兩款 Gemini 4 模型程式碼遭竊，下一代模型未見受影響",
       "summary": "Google 證實駭客在聖誕節期間入侵雲端測試環境，竊取了 Gemini 4 Hydrogen 與 Carbon 的程式碼副本。所幸官方表示下一代模型未受影響，且尚未說明是否涉及模型權重。",
       "url": "https://www.inside.com.tw/article/43287-google-gemini-4-hydrogen-carbon-code-theft",
@@ -917,6 +1172,36 @@
       "keywords": [
         "Google",
         "Gemini 4",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 駭客工具 Artex 引發全球網攻潮，醫療與金融機構受害",
+      "summary": "名為 Artex 的 AI 駭客工具導致全球範圍內的網路攻擊激增，目標涵蓋銀行、科技與醫療機構。此工具降低了攻擊門檻，對全球資安造成嚴重威脅。",
+      "url": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T03:30:26+00:00",
+      "keywords": [
+        "Artex",
+        "AI 駭客",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "企業 AI 閘道成駭客目標，LiteLLM 爆發入侵內網攻擊",
+      "summary": "企業用來管理 AI 模型的 AI 閘道成為駭客新跳板，開源工具 LiteLLM 遭利用進行內網入侵。此事件凸顯了企業部署 AI 基礎設施時的資安隱憂。",
+      "url": "https://infosecu.technews.tw/2026/12/30/attacker-targets-ai-gateways-for-cloud-takeover-and-credential-theft/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T03:25:26+00:00",
+      "keywords": [
+        "AI 閘道",
+        "LiteLLM",
         "資安"
       ],
       "related": []
@@ -1015,6 +1300,51 @@
       "related": []
     },
     {
+      "title": "馬斯克談 RSI 加速 AI 進化，探討奇點是否臨近",
+      "summary": "馬斯克與 Peter Diamandis 討論 RSI 技術如何加速 AI 進化，並探討技術奇點是否即將到來。此對話引發了對 AI 發展速度與未來影響的廣泛討論。",
+      "url": "https://technews.tw/2026/12/30/have-we-reached-the-singularity/",
+      "category": "研究",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T02:49:01+00:00",
+      "keywords": [
+        "RSI",
+        "AI",
+        "奇點"
+      ],
+      "related": []
+    },
+    {
+      "title": "SpaceX 啟動月鏈計畫，拓展太空太陽能與通訊版圖",
+      "summary": "SpaceX 繼星鏈之後，將事業版圖延伸至月球，啟動月鏈計畫。此舉顯示馬斯克正積極佈局太空太陽能與基礎設施商機。",
+      "url": "https://technews.tw/2026/12/30/spacex-moon-chain-project-space-solar-energy-business/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T02:48:48+00:00",
+      "keywords": [
+        "SpaceX",
+        "月鏈",
+        "馬斯克"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 推動數學證明自動化，2027 年數學研究進入批量生產時代",
+      "summary": "AI 技術在數學領域的應用已從單一證明轉向批量生產，形式化證明爆發式成長。這標誌著數學研究方法在 2027 年迎來重大轉變。",
+      "url": "https://technews.tw/2026/12/30/math-conjecture-theorem-ai/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T02:47:49+00:00",
+      "keywords": [
+        "AI",
+        "數學",
+        "自動化"
+      ],
+      "related": []
+    },
+    {
       "title": "AI 藝術家泡沫破裂：Spotify 上最大的 AI 演出者在六個月內失去了 68% 的聽眾",
       "summary": "數據顯示 Spotify 上最受歡迎的 AI 演出者在半年內流失了高達 68% 的聽眾，反映出 AI 生成音樂的熱潮可能面臨退燒。這對於依賴自動化生成內容的音樂市場來說是一大警訊，顯示長期黏著度仍有不足。",
       "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
@@ -1045,6 +1375,21 @@
       "related": []
     },
     {
+      "title": "Meta 首席 AI 長私下錄音曝光，狂言 AI 將超越人類並批評團隊",
+      "summary": "Meta 首席 AI 長 Alexandr Wang 在私人會議中的錄音曝光，內容提及 AI 終將超越人類，並批評自家團隊表現不佳。他隨後對此言論公開致歉。",
+      "url": "https://technews.tw/2026/12/30/frank-wang-slaps-mark-zuckerberg/",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T02:40:32+00:00",
+      "keywords": [
+        "Meta",
+        "Alexandr Wang",
+        "AI"
+      ],
+      "related": []
+    },
+    {
       "title": "HD現代重工在 AI 轉型之際推動就業穩定，與工會簽署特別協議",
       "summary": "面對人工智慧與機器人等新技術帶來的產業環境變化，HD現代重工與工會簽署了「產業轉型特別協議」。雙方同意在確保企業競爭力的同時，致力於維護員工的就業穩定與作業安全。",
       "url": "https://zdnet.co.kr/view/?no=20261230113432",
@@ -1056,6 +1401,21 @@
         "HD Hyundai Heavy Industries",
         "AI Transformation",
         "Labor Union"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國發布 AI 代理個資指引，業者需負外洩責任",
+      "summary": "韓國個人資訊保護委員會公布 AI 代理個資處理指引，明定即便使用者同意 AI 執行任務，業者仍須對個資外洩負起法律責任。此舉強化了 AI 時代的個資保護規範。",
+      "url": "https://finance.technews.tw/2026/12/30/pipc-ai-service-providers-remain-liable-for-data-leaks-even-with-user-approval/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T02:35:07+00:00",
+      "keywords": [
+        "個資保護",
+        "AI 代理",
+        "韓國"
       ],
       "related": []
     },
@@ -1090,6 +1450,21 @@
       "related": []
     },
     {
+      "title": "韓國三家晶片商聯手推 GPNPU 架構，挑戰輝達 CUDA 生態",
+      "summary": "韓國三家無晶圓廠設計公司合作開發 GPNPU 架構，結合 GPU 與 NPU 優勢，宣稱效率提升 33 倍。此舉旨在正面挑戰輝達在 AI 運算領域的 CUDA 生態系統。",
+      "url": "https://technews.tw/2026/12/30/a-33x-efficiency-gain-without-nvidias-cuda-chokehold/",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T02:25:38+00:00",
+      "keywords": [
+        "GPNPU",
+        "NVIDIA",
+        "CUDA"
+      ],
+      "related": []
+    },
+    {
       "title": "AmberBeak：使用 Rust GPUI 打造的輕量化資料庫客戶端",
       "summary": "開發者因資源不足且覺得現有資料庫工具過於沉重，開發了基於 Rust 與 GPUI 的輕量化資料庫客戶端 AmberBeak。該軟體專為 macOS Apple Silicon 設計，提供免費且無分頁限制的使用體驗。",
       "url": "https://news.hada.io/topic?id=39980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -1120,6 +1495,21 @@
       "related": []
     },
     {
+      "title": "麥可貝瑞：AI 泡沫已破但美股仍可能創高，建議放空輝達",
+      "summary": "《大賣空》主角原型麥可貝瑞認為 AI 泡沫已經破裂，但美股仍有創高空間。他同時建議投資人伺機放空輝達，對 AI 產業前景持保留態度。",
+      "url": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T02:15:09+00:00",
+      "keywords": [
+        "Michael Burry",
+        "AI 泡沫",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
       "title": "NVIDIA 獨走動搖？主要客戶出現離隊徵兆、CUDA 壁壘減弱",
       "summary": "隨著 AI 程式碼代理的發展，主要客戶正降低對 NVIDIA 的依賴並導入競爭對手晶片，讓 NVIDIA 核心的 CUDA 軟體生態系優勢逐漸減弱。業界分析指出，NVIDIA 與客戶之間的權力平衡正在發生變化。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
@@ -1146,6 +1536,36 @@
         "Hori AI",
         "UmetaLab",
         "AI 服務"
+      ],
+      "related": []
+    },
+    {
+      "title": "德國金融機構遭駭，歐洲央行示警資安威脅倍增",
+      "summary": "德國多家金融機構在聖誕期間遭受網路攻擊，導致部分服務中斷。歐洲央行指出年度資安通報數量翻倍，顯示金融業面臨的網路威脅日益嚴峻。",
+      "url": "https://infosecu.technews.tw/2026/12/30/german-financial-institutions-hacked-christmas-ecb-cybersecurity-reports-double/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T01:50:44+00:00",
+      "keywords": [
+        "資安",
+        "金融",
+        "歐洲央行"
+      ],
+      "related": []
+    },
+    {
+      "title": "輝達面臨政治與競爭壓力，市場掌控力遭質疑",
+      "summary": "輝達執行長黃仁勳近期面臨政治麻煩，且公司在 AI 市場的掌控力受到大客戶競爭的挑戰。業界人士認為輝達的市場優勢正出現鬆動跡象。",
+      "url": "https://technews.tw/2026/12/30/jensen-huang-controversy-nvidia-ai-market-grip-loosening/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T01:45:32+00:00",
+      "keywords": [
+        "NVIDIA",
+        "黃仁勳",
+        "競爭"
       ],
       "related": []
     },
@@ -1360,6 +1780,96 @@
       "related": []
     },
     {
+      "title": "2026 年半導體股波動劇烈，創網路泡沫以來最動盪一年",
+      "summary": "2026 年美國費城半導體指數經歷了自網路泡沫破裂以來最劇烈的波動。此數據反映了半導體產業在 AI 需求與市場預期之間的巨大震盪。",
+      "url": "https://finance.technews.tw/2026/12/30/semiconductor-stocks-just-had-their-wildest-year-since-the-dot-com-bust/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T00:50:47+00:00",
+      "keywords": [
+        "半導體",
+        "股市",
+        "波動"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國民主黨擬加強 AI 監管，馬斯克與奧特曼將赴國會作證",
+      "summary": "美國民主黨預計在明年 1 月掌控國會後，針對 AI 產業推動嚴格監管。馬斯克與奧特曼等產業領袖將受邀赴國會作證，討論 AI 發展的規範。",
+      "url": "https://technews.tw/2026/12/30/democrats-strict-ai-regulation-musk-tech-ceos-congress-testimony/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T00:45:33+00:00",
+      "keywords": [
+        "AI 監管",
+        "Elon Musk",
+        "Sam Altman"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google Gemini 測試環境遭駭，部分程式碼副本外洩",
+      "summary": "Google 證實其 Gemini 模型的獨立雲端測試環境在聖誕期間遭入侵，導致部分程式碼副本遭竊。此事件顯示大型 AI 模型的開發環境已成為駭客攻擊的重點目標。",
+      "url": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T00:34:35+00:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "尼泊爾團隊開發極簡語音 AI，實現 QR Code 掃碼即發聲",
+      "summary": "尼泊爾 Ampixa Labs 團隊成功將文字轉語音模型壓縮至 QR Code 中，實現無需下載應用程式即可掃碼發聲。此技術展示了 AI 模型輕量化的創新應用。",
+      "url": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
+      "category": "新模型",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T00:30:30+00:00",
+      "keywords": [
+        "TTS",
+        "QR Code",
+        "輕量化"
+      ],
+      "related": []
+    },
+    {
+      "title": "日經調查：專家推薦 2027 年亞洲熱門企業，台積電、三星、海力士上榜",
+      "summary": "根據日經調查，專家看好台積電、三星電子及 SK 海力士在 2027 年的表現。這些企業在半導體領域的競爭力仍是市場關注焦點。",
+      "url": "https://technews.tw/2026/12/30/top-asian-companies-tsmc-samsung-sk-hynix/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T00:20:54+00:00",
+      "keywords": [
+        "台積電",
+        "三星",
+        "SK Hynix"
+      ],
+      "related": []
+    },
+    {
+      "title": "2027 年 IPO 熱潮預期，OpenAI 與 Databricks 備受關注",
+      "summary": "市場預期 2027 年美國 IPO 市場將延續熱潮，其中 OpenAI 與 Databricks 被視為潛在的重量級上市企業。這反映了 AI 產業在資本市場的持續吸引力。",
+      "url": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T00:15:06+00:00",
+      "keywords": [
+        "IPO",
+        "OpenAI",
+        "Databricks"
+      ],
+      "related": []
+    },
+    {
       "title": "開發者為什麼會為可能失業感到興奮？",
       "summary": "LLM 雖然讓開發者能更快完成工作而感到興奮，但對雇主而言，更具吸引力的是藉此消除開發者的勞資談判籌碼。隨著產出的程式碼日益增加，企業能在維持產能的同時大幅縮減開發成本。",
       "url": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -1430,6 +1940,21 @@
         "Google",
         "Gemini 4",
         "資訊安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 幻覺問題滲透法庭，律師引用虛假判決遭誤導",
+      "summary": "AI 產生的幻覺導致律師在法庭書狀中引用不存在的判決案例，儘管案號與法院資訊看似正確。此事件凸顯了在法律專業領域使用 AI 進行研究的風險。",
+      "url": "https://finance.technews.tw/2026/12/30/atty-admits-to-ai-citation-errors-in-fenwick-ftx-deal-fight/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-30T00:00:06+00:00",
+      "keywords": [
+        "AI 幻覺",
+        "法律",
+        "風險"
       ],
       "related": []
     },
@@ -1842,6 +2367,21 @@
       "related": []
     },
     {
+      "title": "研究提出 Web Agents 基準測試，探討「幫助使用者」與「避免傷害他人」的衝突",
+      "summary": "研究人員針對 Web Agents 提出新的基準測試，探討當 AI 代理執行使用者指令可能對第三方造成損害時的決策難題。此研究對於開發負責任的 AI 代理至關重要。",
+      "url": "https://huggingface.co/papers/2612.39754",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Web agents",
+        "基準測試",
+        "AI 安全"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領袖書架] AI時代的工程策略",
       "summary": "這本書探討了AI時代開發者的競爭力如何從程式碼編寫轉移至判斷「為什麼」的能力。隨著AI縮短寫扣時間，作者強調透過具體方法論成長為以產品為中心的工程師。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218778",
@@ -1883,6 +2423,21 @@
         "Autonomous driving",
         "AI agent",
         "ICT"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 導入房地產仲介業，推動產業數位轉型",
+      "summary": "房地產仲介業正嘗試導入 ChatGPT 協助撰寫文案、篩選客戶與處理行政事務。這項應用有望改變傳統高度依賴人力與經驗的房仲模式，提升營運效率。",
+      "url": "https://finance.technews.tw/2026/12/30/openai-launches-real-estate-agent-tool-for-property-market/",
+      "category": "應用",
+      "score": 4,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-29T23:50:17+00:00",
+      "keywords": [
+        "ChatGPT",
+        "房地產",
+        "數位轉型"
       ],
       "related": []
     },
@@ -1946,6 +2501,21 @@
       "related": []
     },
     {
+      "title": "ChatGPT 記憶功能刪除紀錄非即時，最長可能保留 30 天",
+      "summary": "ChatGPT 的記憶功能在刪除對話後，紀錄並不會立即消失，最長可能在伺服器端保留 30 天。這引發了使用者對於隱私保護與資料刪除機制透明度的疑慮。",
+      "url": "https://infosecu.technews.tw/2026/12/30/chatgpts-memory-feature-raises-privacy-concerns/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-29T23:40:12+00:00",
+      "keywords": [
+        "ChatGPT",
+        "隱私",
+        "記憶功能"
+      ],
+      "related": []
+    },
+    {
       "title": "從零開始建立小型且具特性的語言模型",
       "summary": "本文介紹了一個名為 40C3 的框架，讓開發者能利用自製數據從頭訓練超小型聊天機器人。有別於大型語言模型（LLM）試圖模組化所有人類語言，這種作法強調打造具備獨特個性且不完美的聊天機器人。這對於探索客製化、輕量化 AI 模型的開發人員具有高度參考價值。",
       "url": "https://news.hada.io/topic?id=39967&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -1957,6 +2527,21 @@
         "LLM",
         "40C3",
         "聊天機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 出現假修補真 ClickFix 惡意留言，誘騙開發者下載惡意程式",
+      "summary": "資安研究人員發現 GitHub 上出現偽裝成漏洞修補方案的惡意留言，利用 ClickFix 手法誘騙使用者下載惡意程式碼。此事件提醒開發者在 GitHub 獲取解決方案時需提高警覺。",
+      "url": "https://infosecu.technews.tw/2026/12/30/github-fake-fix-clickfix-malicious-comments-malware/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-29T23:30:52+00:00",
+      "keywords": [
+        "GitHub",
+        "ClickFix",
+        "資安"
       ],
       "related": []
     },
@@ -1973,6 +2558,21 @@
         "AI",
         "Cybersecurity",
         "Autonomous Vehicles"
+      ],
+      "related": []
+    },
+    {
+      "title": "瑞典新創 Vesence 利用 AI 代理處理 Podcast 討論，辦公室電話亭需求激增",
+      "summary": "瑞典新創 Vesence 開發以 AI 代理為核心的電腦，透過將討論錄製成 Podcast 並餵給 AI 進行分析。此應用顯示 AI 代理在處理複雜語音資訊與提升工作效率上的潛力。",
+      "url": "https://technews.tw/2026/12/30/all-my-employees-talk-to-ai-out-loud-our-phone-booths-are-always-full/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:technews_ai",
+      "published_at": "2026-12-29T23:20:52+00:00",
+      "keywords": [
+        "Vesence",
+        "AI agent",
+        "Podcast"
       ],
       "related": []
     },
@@ -9762,38 +10362,6 @@
         "Robotics"
       ],
       "related": []
-    },
-    {
-      "title": "EU 獨自開發的 AI「EUROPA」將於數月內公開，挑戰美中前端模型競爭",
-      "summary": "歐盟支持的獨自 AI 模型「EUROPA」預計在數月內推出初期版本，旨在確保歐洲的技術主權與產業競爭力。該聯盟利用歐洲超級電腦（如德國的 JUPITER）進行模型訓練，期望打破美中在前沿 AI 領域的壟斷。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218903",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-27T18:46:39+09:00",
-      "keywords": [
-        "EU",
-        "EUROPA",
-        "AI model",
-        "JUPITER"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓「 모두의 AI」依據民眾意見升級，改善通話與地圖導航功能",
-      "summary": "南韓科學技術情報통신부(科學技術情報通信部)公開了「 모두의 AI」服務推出後的改進內容與新功能。針對民眾反映的問題，AI 現已能透過名字直接撥打電話，並整合了地圖服務以提供更準確的大眾運輸路徑。",
-      "url": "https://zdnet.co.kr/view/?no=20261227184147",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T18:41:47+09:00",
-      "keywords": [
-        "모두의 AI",
-        "SK텔레콤",
-        "카카오",
-        "KT"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9834,7 +10402,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "hn": {
@@ -9842,7 +10410,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 28,
+      "count": 29,
       "error": null
     },
     "nvidia_dev": {
@@ -9878,7 +10446,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "arstechnica_ai": {
@@ -9886,7 +10454,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 38,
       "error": null
     },
     "inside_tw": {
