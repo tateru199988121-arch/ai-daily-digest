@@ -1,8 +1,83 @@
 {
-  "updated_at": "2026-12-30T10:01:37.121850+08:00",
-  "attempted_at": "2026-12-30T10:01:37.121850+08:00",
+  "updated_at": "2026-12-30T10:31:22.156224+08:00",
+  "attempted_at": "2026-12-30T10:31:22.156224+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "NVIDIA 獨走動搖？主要客戶出現離隊徵兆、CUDA 壁壘減弱",
+      "summary": "隨著 AI 程式碼代理的發展，主要客戶正降低對 NVIDIA 的依賴並導入競爭對手晶片，讓 NVIDIA 核心的 CUDA 軟體生態系優勢逐漸減弱。業界分析指出，NVIDIA 與客戶之間的權力平衡正在發生變化。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T11:11:22+09:00",
+      "keywords": [
+        "NVIDIA",
+        "CUDA",
+        "AI 晶片"
+      ],
+      "related": []
+    },
+    {
+      "title": "UmetaLab「Hori AI」付費使用者再結帳率達 43.6%",
+      "summary": "根據 UmetaLab 營運的對話型命理服務「Hori AI」數據分析，全體付費使用者中有 43.6% 進行了 2 次以上結算，累積使用 100 次以上提問的會員達 1.4 萬名。該服務自 2 年月推出以來，總註冊人數已超過 36 萬，累積營收突破 30 億韓元。",
+      "url": "https://zdnet.co.kr/view/?no=20261230104414",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T10:55:14+09:00",
+      "keywords": [
+        "Hori AI",
+        "UmetaLab",
+        "AI 服務"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cosmecca Korea 與 36 家合作夥伴分享 AI 製造技術",
+      "summary": "Cosmecca Korea 在總公司舉辦合作夥伴交流會，向 36 家供應商與外包廠商介紹製造現場的 AI 應用案例與智慧工廠營運經驗。此舉旨在擴大與合作夥伴的技術交流，並分享依目標自動化作業的 AI 技術成果。",
+      "url": "https://zdnet.co.kr/view/?no=20261230102949",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T10:41:13+09:00",
+      "keywords": [
+        "智慧工廠",
+        "AI 製造",
+        "Cosmecca Korea"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 基本法時代，「信任」決定 AI 競爭力",
+      "summary": "文章回顧了曾因個資侵害與歧視性言論在 3 週內停服的聊天機器人「李魯達」案例，指出技術力與市場性之外，法規與信任才是 AI 產業持續發展的關鍵。隨著 AI 基本法時代來臨，確保「信任」已成為決定 AI 競爭力的核心要素。",
+      "url": "https://zdnet.co.kr/view/?no=20261230103607",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T10:39:09+09:00",
+      "keywords": [
+        "AI基本法",
+        "李魯達",
+        "個資保護"
+      ],
+      "related": []
+    },
+    {
+      "title": "Berries 開設演員玄彬粉絲社群",
+      "summary": "Berries 宣布將於 1 月 4 日把官方全球粉絲俱樂部轉移至自家平台內，推出演員玄彬的官方粉絲社群。新空間將支援 18 種語言，並提供能收集留言核心單字的「AI 評論報告」功能。",
+      "url": "https://zdnet.co.kr/view/?no=20261230095633",
+      "category": "應用",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T10:36:35+09:00",
+      "keywords": [
+        "玄彬",
+        "AI 評論報告",
+        "粉絲社群"
+      ],
+      "related": []
+    },
     {
       "title": "為什麼大家都用AI做出一樣的瀏覽器遊戲？",
       "summary": "年底湧現大量瀏覽器遊戲，部分原因可能是用戶想在AI訂閱額度歸零前消耗完畢。若缺乏具體設計而盲目要求AI製作遊戲，往往會產出畫面、操作甚至標題都高度雷同的成品。",
@@ -91,6 +166,50 @@
         "AI",
         "AX",
         "重構"
+      ],
+      "related": []
+    },
+    {
+      "title": "Channel Corporation 個人用 AI 代理「Momo」與 9 家企業結成夥伴關係",
+      "summary": "Channel Corporation 宣布以個人用 AI 代理「Momo」為中心，與 9 家企業推進夥伴關係，進攻個人 AI 市場。並串聯企業用 AI 代理「ALF」，建立個人與企業 AI 代理直接溝通的 A2A（Agent to Agent）生態系。",
+      "url": "https://zdnet.co.kr/view/?no=20261230101618",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T10:16:18+09:00",
+      "keywords": [
+        "AI agent",
+        "Momo",
+        "ALF"
+      ],
+      "related": []
+    },
+    {
+      "title": "科스포 議長：「AI 強國的解答是新創強國... 擴大創新技術市場進入」",
+      "summary": "韓國新創論壇（科斯포）議長金재원表示，為確保 AI 時代的國家競爭力，應營造讓新創創新技術快速進入市場的環境。科斯포將在迎接出海 10 週年之際，透過改善法規與強化成果回報體系，為晉升全球新創強國奠定新基礎。",
+      "url": "https://zdnet.co.kr/view/?no=20261230100011",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T10:15:11+09:00",
+      "keywords": [
+        "AI",
+        "新創",
+        "韓國"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 不是你的朋友",
+      "summary": "這則報導探討了人與 ChatGPT 等 AI 工具互動時的界線與心理依賴。文章提醒使用者保持理性，不宜將 AI 視為真正的朋友。",
+      "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+      "category": "應用",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-30T01:09:28+00:00",
+      "keywords": [
+        "ChatGPT",
+        "AI"
       ],
       "related": []
     },
@@ -8592,7 +8711,7 @@
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
@@ -8640,7 +8759,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
