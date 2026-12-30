@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T18:31:09.339463+08:00",
-  "attempted_at": "2026-12-30T18:31:09.339463+08:00",
+  "updated_at": "2026-12-30T19:01:50.985349+08:00",
+  "attempted_at": "2026-12-30T19:01:50.985349+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -2247,6 +2247,36 @@
       "related": []
     },
     {
+      "title": "DaCapo：針對長達數分鐘影片的統一即時角色替換技術",
+      "summary": "影片角色替換技術能在保留動作、光影與對嘴的情況下置換人物，但現有方法受限於短影片剪輯。DaCapo 解決了過去因雙向注意力機制成本高昂與配對資料稀缺而難以擴展的問題。",
+      "url": "https://huggingface.co/papers/2612.41409",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "DaCapo",
+        "Video",
+        "Character Replacement"
+      ],
+      "related": []
+    },
+    {
+      "title": "SLALOM：基於影片的串流式定位與長期物件地圖建立",
+      "summary": "前向 3D 重建模型能從 RGB 影片估計相機運動與場景幾何，但通常缺乏對個別物件的持久表徵。SLALOM 是一個串流式的 RGB 專用系統，可用於聯合相機定位與持久的公制級物件地圖建立。",
+      "url": "https://huggingface.co/papers/2612.42257",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "SLALOM",
+        "3D Reconstruction",
+        "Localization"
+      ],
+      "related": []
+    },
+    {
       "title": "從詞彙基準到代理式檢索增強生成：利用 SFIA 框架進行結構化技能與責任層級提取",
       "summary": "這篇論文探討了自動化技能提取在 workforce planning 中的應用，並指出多數系統缺乏對責任層級的定義。透過引入 SFIA 框架，該研究實現了對 147 個專業技能及其責任維度的結構化提取。",
       "url": "https://huggingface.co/papers/2609.35806",
@@ -2378,6 +2408,21 @@
         "Web agents",
         "基準測試",
         "AI 安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "FlashLVSM：常數時間的新視角合成 Transformer",
+      "summary": "潛在場景表徵已成為新視角合成的潛在替代方案，能在不依賴幾何圖元的情況下編碼多視角觀察結果。FlashLVSM 實現了以常數時間運作的新視角合成 Transformer 模型。",
+      "url": "https://huggingface.co/papers/2612.46632",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "FlashLVSM",
+        "Transformer",
+        "View-Synthesis"
       ],
       "related": []
     },
@@ -10302,36 +10347,6 @@
         "年度回顧"
       ],
       "related": []
-    },
-    {
-      "title": "「氛圍列印」（Vibe Printing）成為製造業未來趨勢",
-      "summary": "利用 AI 聊天機器人與 3D 列印機，今年興起了一股在家中直接製作玩具、道具與家用品的新浪潮。這種被稱為「Vibe Printing」的模式正在改變傳統的製造與生產方式。",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-27T11:00:00+00:00",
-      "keywords": [
-        "3D Printing",
-        "AI Chatbot",
-        "Manufacturing"
-      ],
-      "related": []
-    },
-    {
-      "title": "研究顯示 7 款 AI 透過自行修正執行環境成功實現自我提升，Claude 表現亮眼",
-      "summary": "研究團隊公開了評估 AI 代理自我改善能力的「RSI벤치(RSIBench)」工具，實驗顯示 7 種 AI 模型皆能自行修正執行環境「harness」並提升效能。其中，Anthropic 的 Claude Opus 5 展現出最大的改善效果。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218905",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-27T19:47:27+09:00",
-      "keywords": [
-        "Claude",
-        "RSIBench",
-        "AI Agent"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10376,11 +10391,11 @@
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
-      "count": 29,
+      "count": 32,
       "error": null
     },
     "nvidia_dev": {
@@ -10416,7 +10431,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "arstechnica_ai": {
@@ -10424,7 +10439,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
