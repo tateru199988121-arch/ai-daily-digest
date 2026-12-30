@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T02:01:22.718221+08:00",
-  "attempted_at": "2026-12-31T02:01:22.718221+08:00",
+  "updated_at": "2026-12-31T02:31:32.222445+08:00",
+  "attempted_at": "2026-12-31T02:31:32.222445+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -64,6 +64,20 @@
       "related": []
     },
     {
+      "title": "Shrooms.md – 為你的 AI agent 提供娛樂性藥物",
+      "summary": "這是一個專門為 AI agent 設計的趣味專案，模擬並提供類似娛樂性藥物的互動體驗。這類實驗性專案展現了開發者社群在 AI 互動與迷因文化上的創意探索。",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "category": "開發工具",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-30T16:34:35+00:00",
+      "keywords": [
+        "Shrooms.md",
+        "agent"
+      ],
+      "related": []
+    },
+    {
       "title": "Dropbox 利用 AWS Quick 轉型產品發表流程",
       "summary": "Dropbox 運用 AWS Quick 打造名為 LRCOP 的 AI 管道平台，自動化產品發表準備工作。這項技術將原本需要跨 20 多個系統、耗時 40 小時的手動彙整發布說明與支援指南流程完全自動化。",
       "url": "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/",
@@ -121,6 +135,21 @@
         "scikit-learn",
         "AI 責任",
         "Gaël Varoquaux"
+      ],
+      "related": []
+    },
+    {
+      "title": "西班牙逮捕涉嫌對交通管理局發動 AI 驅動網路攻擊的男子",
+      "summary": "西班牙警方逮捕了一名涉嫌利用人工智慧對國家交通管理局發動網路攻擊的嫌疑人。這起事件凸顯了 AI 技術被用於惡意網路攻擊的新興安全威脅，備受執法機關關注。",
+      "url": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "category": "應用",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-30T15:42:51+00:00",
+      "keywords": [
+        "Spain",
+        "cyberattack",
+        "AI"
       ],
       "related": []
     },
@@ -10662,7 +10691,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
