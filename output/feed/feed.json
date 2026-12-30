@@ -1,8 +1,103 @@
 {
-  "updated_at": "2026-12-30T14:31:05.225264+08:00",
-  "attempted_at": "2026-12-30T14:31:05.225264+08:00",
+  "updated_at": "2026-12-30T15:01:07.764303+08:00",
+  "attempted_at": "2026-12-30T15:01:07.764303+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "能偵測行人並清除積雪的 AI 機器人：首爾江西區試行投入除雪作業",
+      "summary": "首爾江西區在首波大雪特報時，於地鐵站附近人行道投入了 2 台可辨識行人並自動停止的 AI 除雪機器人進行示範運作。此舉為南韓全國首例，旨在透過實地數據來精進自律駕駛與遠端控制技術。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218993",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T15:56:43+09:00",
+      "keywords": [
+        "AI 機器人",
+        "除雪機器人",
+        "自律駕駛",
+        "首爾江西區"
+      ],
+      "related": []
+    },
+    {
+      "title": "「阻斷針對機器人的網路攻擊」安랩推出 ROS 專用安全性解決方案",
+      "summary": "安랩（AhnLab）推出了專為機器人開源軟體平臺 ROS 環境最佳化的端點安全性解決方案「AhnLab EPS for ROS」。該產品能預防因網路攻擊導致的機器人誤動作與工作停擺，且具備超輕量代理程式以適應各種機器人環境。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218998",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T15:56:06+09:00",
+      "keywords": [
+        "AhnLab",
+        "ROS",
+        "機器人安全",
+        "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "Deepnoid 取得醫療 AI 解決方案兩款產品 UAE 供應管道",
+      "summary": "醫療 AI 企業 Deepnoid 的兩款產品獲得阿拉伯聯合大公國（UAE）醫藥品局分類確認書，取得了當地專業醫療機構的供應管道。這兩款產品分別為生成式 AI 胸部 X 光預備意見書生成解決方案與腦部 MRI 定量分析解決方案。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219016",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T15:55:02+09:00",
+      "keywords": [
+        "Deepnoid",
+        "醫療 AI",
+        "UAE",
+        "M4CXR"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 預先警示車輛與行人碰撞風險：楊州市完成兩處生活道路實證",
+      "summary": "南韓京畿道楊州市完成了「自主判斷型 AI 基礎碰撞預測系統」的實證，該系統能分析車輛與行人的路徑和速度以預測碰撞風險。這項技術旨在於兒童通學路和巷弄等視線死角預防交通事故。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219010",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T15:54:45+09:00",
+      "keywords": [
+        "AI",
+        "碰撞預測",
+        "智慧交通",
+        "楊州市"
+      ],
+      "related": []
+    },
+    {
+      "title": "在虛擬道路奔馳 3 萬次的自律駕駛 AI：KAIST 研究團隊獲 NVIDIA 國際大賽創新獎",
+      "summary": "韓國科學技術院（KAIST）研究團隊開發了一款學習真實駕駛紀錄並在虛擬道路中行駛超過 3 萬次以提升能力的自律駕駛 AI。該技術在 NVIDIA 等主辦的國際競賽中獲得了創新獎。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219000",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T15:54:21+09:00",
+      "keywords": [
+        "KAIST",
+        "NVIDIA",
+        "自律駕駛",
+        "AlpaSim"
+      ],
+      "related": []
+    },
+    {
+      "title": "Click AI 延攬 Dr.Now 前代表張智鎬擔任共同代表",
+      "summary": "韓國非接觸式診療平臺 Dr.Now 的創辦人兼前代表張智鎬，將加入 Click AI 擔任共同代表。他過去曾帶領 Dr.Now 突破 850 萬下載量並獲得顯著投資，未來預期將帶來更多新創與市場拓展經驗。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219019",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T15:51:00+09:00",
+      "keywords": [
+        "Click AI",
+        "Dr.Now",
+        "張智鎬"
+      ],
+      "related": []
+    },
     {
       "title": "輝達聯手台灣國立大學研發多機器人共用「大腦」，協作成功率從 37.7% 提升至 86.8%",
       "summary": "輝達與台灣國立大學研究團隊發表了一項新技術，讓多個機器人能夠共用一個AI大腦並各自獨立運作。透過共同預測未來任務情境，該技術在模擬測試中的任務成功率比傳統方法高出兩倍以上。",
@@ -1112,6 +1207,21 @@
         "Self-Improvement",
         "Agent",
         "Validation"
+      ],
+      "related": []
+    },
+    {
+      "title": "PwP：無全景之全景：透過僅透視適應從任意視角實現相機控制的 360 度影片",
+      "summary": "雖然擴散模型可以生成 360 度等距圓柱投影影片，但由於缺乏特定領域的 360 度影片，將其適應至駕駛等特定領域仍然相當具挑戰性。本研究探討了如何透過僅透視適應技術來解決此問題，實現從任意視角進行相機控制。",
+      "url": "https://huggingface.co/papers/2612.46997",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "diffusion models",
+        "360 video",
+        "camera-controlled"
       ],
       "related": []
     },
@@ -9205,22 +9315,6 @@
         "D램"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：Significant-Gravitas/AutoGPT",
-      "summary": "AutoGPT 是一個熱門的 Python 開源專案，能為用戶提供由 AI 專家組成的團隊以協助研究、內容創作、銷售及營運。用戶可以選擇使用其託管平台，或在自己的基礎設施與模型權限下進行自我託管。",
-      "url": "https://github.com/Significant-Gravitas/AutoGPT",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-27T06:31:44+00:00",
-      "keywords": [
-        "AutoGPT",
-        "Python",
-        "GitHub",
-        "AI agents"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9261,7 +9355,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "hn": {
@@ -9269,7 +9363,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 19,
+      "count": 20,
       "error": null
     },
     "nvidia_dev": {
@@ -9313,7 +9407,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
