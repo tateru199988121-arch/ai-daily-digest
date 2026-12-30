@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T22:01:52.157959+08:00",
-  "attempted_at": "2026-12-30T22:01:52.157959+08:00",
+  "updated_at": "2026-12-30T22:31:16.286736+08:00",
+  "attempted_at": "2026-12-30T22:31:16.286736+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -2878,6 +2878,22 @@
         "2027技術トレンド",
         "半導体",
         "宇宙"
+      ],
+      "related": []
+    },
+    {
+      "title": "發現兩種全新的 Anthropic 指紋識別軟體：Sift 與 Glistening Summit",
+      "summary": "安全研究人員發現了兩種名為 Sift 和 Glistening Summit 的新型 Anthropic 指紋識別軟體。這項發現有助於外界進一步了解 AI 模型與應用的追蹤與識別技術。",
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1ywsrey/two_new_anthropic_fingerprinting_software_found/",
+      "category": "研究",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-29T22:54:00+00:00",
+      "keywords": [
+        "Anthropic",
+        "Sift",
+        "Glistening Summit",
+        "Fingerprinting"
       ],
       "related": []
     },
@@ -10453,22 +10469,6 @@
         "AI security"
       ],
       "related": []
-    },
-    {
-      "title": "Show GN：ImageWorker – 無需 Python 即可執行的本地 AI 圖影生成工具",
-      "summary": "ImageWorker 是一款專為 Windows 設計的本地 AI 圖像與影片生成工具，旨在解決 ComfyUI 啟動慢與節點複雜的問題。它採用 Rust 與 GPUI 打造介面，並以 stable-diffusion.cpp 和 GGML CUDA 作為推論引擎，無需安裝 Python 或 PyTorch 即可直接使用現有的 ComfyUI 模型資料夾。",
-      "url": "https://news.hada.io/topic?id=39793&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-27T23:31:15+09:00",
-      "keywords": [
-        "ImageWorker",
-        "ComfyUI",
-        "Rust",
-        "Stable Diffusion"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10513,7 +10513,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
@@ -10561,7 +10561,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 38,
       "error": null
     },
     "inside_tw": {
