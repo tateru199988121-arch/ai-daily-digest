@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-30T12:31:52.076794+08:00",
-  "attempted_at": "2026-12-30T12:31:52.076794+08:00",
+  "updated_at": "2026-12-30T13:01:39.734936+08:00",
+  "attempted_at": "2026-12-30T13:01:39.734936+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "MiniMax 內部網站在 AI 模擬攻擊中被攻破，全面重組安全體系",
+      "summary": "中國 AI 公司 MiniMax 在利用 AI 進行內部網路模擬攻擊測試時，發現防禦網被快速突破，因而決定全面重組其網路安全體系。由於傳統防禦難以抵擋 AI 的攻擊能力，他們甚至基於此經驗推出了企業級資安解決方案。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219004",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T13:45:12+09:00",
+      "keywords": [
+        "MiniMax",
+        "資安",
+        "AI 攻擊"
+      ],
+      "related": []
+    },
     {
       "title": "Claude Desktop被爆出監控使用者電腦，Anthropic稱此為打擊帳號農場的測試且已關閉",
       "summary": "獨立研究專案透過逆向工程發現Claude Desktop內含加密模組，會在離線時執行大量系統查詢。Anthropic工程師證實這是針對特定帳號的防範帳號農場測試，目前已經關閉功能。",
@@ -48,6 +63,21 @@
         "Elon Musk",
         "Sam Altman",
         "US Congress"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN：Whist - 用 Go 與 WebAssembly 製作的單人網頁紙牌遊戲",
+      "summary": "這是一個將經典吃墩遊戲 Whist 搬到網頁上的開源專案，支援 AI 夥伴與對手讓玩家獨自遊玩。整個引擎使用 Go 語言編寫並透過 WebAssembly 運行，無需安裝或登入即可直接在瀏覽器中體驗。",
+      "url": "https://news.hada.io/topic?id=39983&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T13:00:28+09:00",
+      "keywords": [
+        "Go",
+        "WebAssembly",
+        "網頁遊戲"
       ],
       "related": []
     },
@@ -248,6 +278,21 @@
         "Mythos",
         "Anthropic",
         "Cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 藝術家泡沫破裂：Spotify 上最大的 AI 演出者在六個月內失去了 68% 的聽眾",
+      "summary": "數據顯示 Spotify 上最受歡迎的 AI 演出者在半年內流失了高達 68% 的聽眾，反映出 AI 生成音樂的熱潮可能面臨退燒。這對於依賴自動化生成內容的音樂市場來說是一大警訊，顯示長期黏著度仍有不足。",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-30T02:47:06+00:00",
+      "keywords": [
+        "Spotify",
+        "AI 藝術家",
+        "音樂"
       ],
       "related": []
     },
@@ -9113,36 +9158,6 @@
         "Privacy"
       ],
       "related": []
-    },
-    {
-      "title": "264 億參數 AI 模型壓縮到 4.8GB，MacBook Air 也能跑",
-      "summary": "AI 新創公司成功將擁有 264 億參數的大型模型壓縮至 4.8GB，讓裝置端 AI 普及跨越了一大步。這項技術突破使得一般筆電如 MacBook Air 也能順暢運行大型模型。",
-      "url": "https://technews.tw/2026/12/27/llm-zip/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T05:00:45+00:00",
-      "keywords": [
-        "AI 模型",
-        "模型壓縮",
-        "MacBook Air"
-      ],
-      "related": []
-    },
-    {
-      "title": "Intel GPU D270：為演進中的 AI 模型準備的軟體",
-      "summary": "Intel 發布了針對 GPU 的 D270 軟體更新，以支援不斷演進的 AI 模型需求。這項更新有助於提升硬體在處理各類 AI 工作負載時的效能與相容性。",
-      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-      "category": "開發工具",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-27T04:46:00+00:00",
-      "keywords": [
-        "Intel",
-        "GPU",
-        "AI models"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9183,11 +9198,11 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
@@ -9235,7 +9250,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
