@@ -1,8 +1,52 @@
 {
-  "updated_at": "2026-12-30T08:01:06.412606+08:00",
-  "attempted_at": "2026-12-30T08:01:06.412606+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-30T08:31:23.615932+08:00",
+  "attempted_at": "2026-12-30T08:31:23.615932+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "Meta一直在宣傳關於AI的光明前景，但私下其AI首席官卻描繪了不同的畫面",
+      "summary": "報導指出Meta在對外公開宣傳時展現了樂觀的AI願景，然而其內部高層私下的評估與看法卻呈現出截然不同的面貌。這反映出科技巨頭在推動AI發展背後面臨的真實考量與落差。",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-30T00:02:26+00:00",
+      "keywords": [
+        "Meta",
+        "AI策略"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國Google因雲端測試環境遭非法入侵，導致「Gemini 4」兩款模型程式碼外洩",
+      "summary": "Google官方公佈AI模型「Gemini 4 Hydrogen」與「Gemini 4 Carbon」的相關程式碼遭到外部流出。此次事件是由於獨立的雲端測試環境遭到非法入侵所引起。",
+      "url": "https://kn.itmedia.co.jp/kn/article/2612/30/2000004478/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-30T09:00:20+09:00",
+      "keywords": [
+        "Google",
+        "Gemini 4",
+        "資訊安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "[AI領袖書架] AI時代的工程策略",
+      "summary": "這本書探討了AI時代開發者的競爭力如何從程式碼編寫轉移至判斷「為什麼」的能力。隨著AI縮短寫扣時間，作者強調透過具體方法論成長為以產品為中心的工程師。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218778",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T09:00:00+09:00",
+      "keywords": [
+        "AI",
+        "工程策略",
+        "開發者"
+      ],
+      "related": []
+    },
     {
       "title": "微軟 AI CEO 的預測與微軟公開說法之間的落差",
       "summary": "這篇討論關注了微軟其他部門公開談論的 AI 未來，與微軟 AI CEO 提出的 15 項預測之間存在的有趣差距。這反映出科技巨頭內部對於人工智慧發展方向與願景的不同觀點。",
@@ -8446,85 +8490,6 @@
         "AI infrastructure"
       ],
       "related": []
-    },
-    {
-      "title": "利用 AI App「Purple Tree」整理年終照片",
-      "summary": "針對難以手動整理大量手機照片的痛點，AI 新創 Tremendous Labs 推出了照片整理 App「Purple Tree」。該應用程式能自動挑選出相似照片中最好的一張，協助使用者有效率地清理照片庫。",
-      "url": "https://zdnet.co.kr/view/?no=20261226094934",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T09:28:46+09:00",
-      "keywords": [
-        "Purple Tree",
-        "AI app",
-        "photo organization"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA NOCA：能在單一終端機同時操控多個虛擬機的 AI Agent",
-      "summary": "NVIDIA Open Computer Agent (NOCA) 是一個開源研究工具，能讓 AI 在桌面應用、網頁瀏覽器與終端機之間跨平台執行與分析任務。它支援在單一 CLI 中建立並管理多個虛擬機，展示了同時在 8 個 VM 上執行不同任務的能力。",
-      "url": "https://news.hada.io/topic?id=39761&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-27T09:20:02+09:00",
-      "keywords": [
-        "NVIDIA",
-        "AI agent",
-        "CLI",
-        "Virtual Machine"
-      ],
-      "related": []
-    },
-    {
-      "title": "Naver 與 Kakao 透過 AI 代理與商務展開競爭，青少年 SNS 規制亦推動",
-      "summary": "2026 年韓國 ICT 產業迎來 AI 走入日常與產業的大轉型，Naver 與 Kakao 等企業正圍繞著「AI 代理」與「端側 AI」重新設計商業模式。同時，針對青少年的社群媒體規範也正在積極推進中。",
-      "url": "https://zdnet.co.kr/view/?no=20261224160524",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T09:19:33+09:00",
-      "keywords": [
-        "Naver",
-        "Kakao",
-        "AI agent",
-        "on-device AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "GitHub 熱門 AI 專案：n8n-io/n8n",
-      "summary": "n8n 是一個具備原生 AI 能力的 Fair-code 工作流程自動化平臺，在 GitHub 上獲得超過 21 萬顆星標。它結合了視覺化建構與自定義程式碼，支援自我主機部署或雲端使用，並提供超過 400 種整合功能。",
-      "url": "https://github.com/n8n-io/n8n",
-      "category": "開發工具",
-      "score": 8,
-      "source": "github_ai",
-      "published_at": "2026-12-27T00:09:24+00:00",
-      "keywords": [
-        "n8n",
-        "TypeScript",
-        "workflow automation",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "馬斯克稱次世代 Grok 訓練時間縮短至 20 天，Grok 4.8 即將公開",
-      "summary": "馬斯克表示，利用 22 萬個 NVIDIA GB300 GPU，僅需 20 天就能訓練出規模達 3.6 兆參數的次世代 AI 模型。原訂明年 1 月推出的 Grok 4.9 也提前改為 Grok 4.8，預計在聖誕節後推出 Beta 版本。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218893",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-27T09:02:00+09:00",
-      "keywords": [
-        "Grok",
-        "Elon Musk",
-        "NVIDIA",
-        "GPU"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8557,7 +8522,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "theverge_ai": {
@@ -8569,8 +8534,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 20,
+      "error": null
     },
     "hf_papers": {
       "count": 0,
@@ -8617,7 +8582,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 24,
+      "count": 22,
       "error": null
     },
     "inside_tw": {
