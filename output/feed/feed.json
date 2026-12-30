@@ -1,8 +1,38 @@
 {
-  "updated_at": "2026-12-31T06:01:19.137886+08:00",
-  "attempted_at": "2026-12-31T06:01:19.137886+08:00",
+  "updated_at": "2026-12-31T06:31:46.611614+08:00",
+  "attempted_at": "2026-12-31T06:31:46.611614+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic也成為駭客標題，在與Google相近時期成功阻擋入侵",
+      "summary": "在Google的Gemini程式碼遭駭客竊取之際，Anthropic也傳出在同期遭受類似的系統入侵嘗試。所幸Anthropic成功阻擋攻擊，主要技術資產如AI模型權重、原始碼及客戶員工數據均未外洩。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219037",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T07:06:18+09:00",
+      "keywords": [
+        "Anthropic",
+        "Google",
+        "資訊安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026年韓國AI結算：舞臺已經搭好，現在是展現成果的時候",
+      "summary": "今年韓國人在Google搜尋最多的單字超越世界盃與三星電子成爲「Gemini」，反映出AI對日常生活的巨大影響。然而，市場也伴隨AI過度投資疑慮與高利率，導致股市波動，AI生態系在期待與質疑中前行。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218990",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T07:00:00+09:00",
+      "keywords": [
+        "Gemini",
+        "AI生態系",
+        "韓國"
+      ],
+      "related": []
+    },
     {
       "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
       "summary": "這是一個基於 Python 開發、強調能與使用者一同成長的 AI 代理專案。它在 GitHub 上獲得了極高關注與星標數。",
@@ -10581,21 +10611,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "川普警告共和黨人：晶片出口法案將使對台灣的攻擊變得「無可避免」",
-      "summary": "根據報導，美國總統當選人川普透過代表發送訊息，警告國會共和黨人，新的晶片出口管制措施「字面上有可能導致第三次世界大戰」。",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-27T22:15:00+00:00",
-      "keywords": [
-        "川普",
-        "晶片出口",
-        "台灣"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10696,7 +10711,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "jp_publickey": {
