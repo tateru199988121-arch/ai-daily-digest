@@ -1,8 +1,54 @@
 {
-  "updated_at": "2026-12-31T07:01:32.497347+08:00",
-  "attempted_at": "2026-12-31T07:01:32.497347+08:00",
+  "updated_at": "2026-12-31T07:31:21.318815+08:00",
+  "attempted_at": "2026-12-31T07:31:21.318815+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Amazon SageMaker 優化的生成式 AI 推論建議現已支援 SageMaker HyperPod 叢集",
+      "summary": "Amazon SageMaker AI 推論建議現在可以在 SageMaker HyperPod 叢集上運行。系統會針對候選服務配置進行基準測試，並返回排名好且可直接部署的 Kubernetes 資訊清單。",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-30T23:30:18+00:00",
+      "keywords": [
+        "Amazon SageMaker",
+        "HyperPod",
+        "Generative AI",
+        "Kubernetes"
+      ],
+      "related": []
+    },
+    {
+      "title": "生成式 AI 的「模型」、「ハーネス」、「アプリ」有何不同？深入了解 AI 系統架構",
+      "summary": "生成式 AI 系統內部大致可分為「模型」、「ハーネス（harness）」與「アプリ（app）」三個不同的層次。理解這些層次各自扮演的角色，有助於更清楚掌握 AI 系統的運作機制。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news004.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-31T08:00:00+09:00",
+      "keywords": [
+        "生成AI",
+        "AI System",
+        "Architecture"
+      ],
+      "related": []
+    },
+    {
+      "title": "生成式 AI 為什麼能像「人類一樣」寫文章？帶你了解 AI 時代的超基礎知識",
+      "summary": "隨著 ChatGPT 的普及，生成式 AI 已經深入人們的生活。本文探討了技術發展背後的祕密，解釋 AI 能夠像人類一樣流暢輸出文字的原因。",
+      "url": "https://www.itmedia.co.jp/business/articles/2612/31/news003.html",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-31T08:00:00+09:00",
+      "keywords": [
+        "ChatGPT",
+        "生成AI",
+        "NLP"
+      ],
+      "related": []
+    },
     {
       "title": "Show HN: Trapman - 誘捕 AI 攻擊代理的無盡誘捕蜜罐迷宮",
       "summary": "Trapman 是一個虛擬企業網路蜜罐，透過提供動態產生的線索與服務，藉此消耗 AI 攻擊代理的時間與 token。它能利用單一秘密值即時生成主機、員工與文件，無須儲存大量假資料即可應對探查。這項工具為防禦自動化 AI 攻擊提供了創新的應對策略。",
@@ -3046,6 +3092,21 @@
         "Astreon",
         "Self-Supervised Learning",
         "Astronomical Imaging"
+      ],
+      "related": []
+    },
+    {
+      "title": "DesignX：基於推薦的視覺設計編碼與生成",
+      "summary": "本研究旨在解決專業設計面臨的兩大挑戰，包含協助非專業人士創作專業品質的設計，以及將點陣圖轉換為包含點陣圖、向量圖形與文字的統一可編輯表徵。這項技術對於提升 AI 視覺生成的實用性與設計效率至關重要。",
+      "url": "https://huggingface.co/papers/2612.43775",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "DesignX",
+        "Visual Design",
+        "AI Generation"
       ],
       "related": []
     },
@@ -10477,51 +10538,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "資安新創 Cyera 完成 10 億美元 H 輪融資，估值躍升 200 億美元強攻 AI 代理人防護",
-      "summary": "資安新創 Cyera 宣佈完成 10 億美元 H 輪融資，公司估值達到 200 億美元。資金將用於全力強化 AI 代理人的資安防護能力。",
-      "url": "https://infosecu.technews.tw/2026/12/28/cyera-secures-1b-funding-20b-valuation-ai-agent-security/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T23:20:53+00:00",
-      "keywords": [
-        "Cyera",
-        "AI Agent",
-        "Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 工程師主張 Claude 應具備條件式致命權限",
-      "summary": "Anthropic 的一位工程師公開主張，未來的 AI 模型（如 Claude）在特定條件下應被賦予致命權限。此論點引發了關於 AI 安全性、倫理道德以及自主武器控制的強烈討論。",
-      "url": "https://x.com/nicodalporto/status/2137242152950452287?Dk=A8h1U4g3ClTyuvbKEsk&s=20",
-      "category": "研究",
-      "score": 8,
-      "source": "hn",
-      "published_at": "2026-12-27T23:05:55+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI Safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 工程師：在某些情況下應該允許 Claude 殺人",
-      "summary": "一名 Anthropic 工程師在討論中表示，人工智慧模型 Claude 在特定情況下應該被允許採取極端手段。這項言論引發了外界對於 AI 安全性與倫理規範的熱烈討論與關注。",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-27T23:05:55+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "AI safety"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10554,7 +10570,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "theverge_ai": {
@@ -10570,7 +10586,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 36,
+      "count": 37,
       "error": null
     },
     "nvidia_dev": {
@@ -10586,7 +10602,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "pytorch": {
@@ -10614,7 +10630,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 38,
+      "count": 36,
       "error": null
     },
     "inside_tw": {
@@ -10622,7 +10638,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
