@@ -1,8 +1,83 @@
 {
-  "updated_at": "2026-12-30T17:01:05.635343+08:00",
-  "attempted_at": "2026-12-30T17:01:05.635343+08:00",
+  "updated_at": "2026-12-30T17:31:23.163320+08:00",
+  "attempted_at": "2026-12-30T17:31:23.163320+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "開發者運用 Gemini 在 41 年前的經典遊戲《超級瑪利歐》中成功實現 AI 運行",
+      "summary": "開發者透過 Google 的 Gemini 模型，成功在 1985 年的《超級瑪利歐兄弟》遊戲內建置 AI，讓其能夠自動遊玩。同時，他們也在模擬器環境中，利用僅 2KB 的記憶體成功執行了類似 GPT 的超小型語言模型。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219003",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T18:26:40+09:00",
+      "keywords": [
+        "Gemini",
+        "Super Mario",
+        "small language model"
+      ],
+      "related": []
+    },
+    {
+      "title": "個人用 AI 僅花五天製作 103 分鐘《鬼滅之刃》動畫，遭 Sony 檢舉侵權下架",
+      "summary": "一名個人創作者利用 AI 工具花費五天、約 2000 美元製作了 103 分鐘的《鬼滅之刃》原作最終章粉絲動畫並吸引千萬次觀看。然而，Sony音樂娛樂日本（SMEJ）隨即以違反版權為由，要求 YouTube 與 X 將影片強制下架。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T18:20:37+09:00",
+      "keywords": [
+        "鬼滅之刃",
+        "AI animation",
+        "Sony"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國 AI 短劇之後再掀「AI 綜藝」熱潮，主要電視台與影音平台紛紛投入製作",
+      "summary": "中國近期出現由 AI 產生登場人物與情境的綜藝節目並獲得高點閱率，吸引騰訊視頻與浙江衛視等主流平台跟進製作。這顯示 AI 內容的應用範圍正迅速從短劇擴展到綜藝節目領域。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219014",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T18:08:41+09:00",
+      "keywords": [
+        "AI 綜藝",
+        "中國影音平台",
+        "AI 內容"
+      ],
+      "related": []
+    },
+    {
+      "title": "Google 尋找「下一個 AI 熱門產品」：指派 1 至 2 名工程師的小團隊開發新產品",
+      "summary": "Google 透過旗下的「Google 實驗室」組織，指派小型工程團隊來尋找並開發基於 Gemini 的下一代 AI 服務。其目標是超越單純的模型效能競爭，打造出能在日常生活中被用戶重複使用的殺手級應用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T17:59:30+09:00",
+      "keywords": [
+        "Google",
+        "Gemini",
+        "Google Labs"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國愛吉봇推出外貌逼真的「機器人偶像」，具備 30 種舞蹈與鋼琴演奏能力",
+      "summary": "中國機器人企業愛吉봇公開了外型神似真人女性、具備歌舞及樂器演奏能力的機器人偶像「諾拉（NORA）」概念模型。繼伴侶型人形機器人後，該公司正式進軍娛樂、表演與廣告等娛樂市場，預計明年推出商用產品。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219017",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T17:50:13+09:00",
+      "keywords": [
+        "人形機器人",
+        "愛吉봇",
+        "NORA"
+      ],
+      "related": []
+    },
     {
       "title": "OpenCode 強化 AI 代理自動化能力，開放腳本直接呼叫內部 API",
       "summary": "OpenCode 2.7.0 版本正式開放 AI 代理透過腳本直接呼叫內部 API，支援查詢模型額度、取消背景作業以及管理 MCP 伺服器連線。開發人員現在可以針對代理的操作權限進行逐項限制，以確保自動化過程中的安全性。",
@@ -15,6 +90,51 @@
         "OpenCode",
         "API",
         "AI 代理"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 惹怒企業客戶：實施 API 資料強制保留 30 天政策",
+      "summary": "Anthropic 要求最新模型「Claude Opus 5.6」的 API 用戶必須遵守 30 天的資料保留原則，引發企業客戶反彈。這項新政策加上研究功能限制與隱私爭議，讓主打客戶資料保護的軟體廠商在導入時面臨困難，也給了 OpenAI 爭取客戶的機會。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219020",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T17:40:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude Opus 5.6",
+        "API data policy"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓 2030 年朝「世界最高 AI 民主政府」邁進，行安部全面導入 AI 於民政與行政業務",
+      "summary": "南韓政府發布「第三次電子政府基本計畫」，目標在 2030 年前透過 AI 主動提供福利、替代公務員重複性行政作業。此舉旨在將大國民服務、公務員工作方式及政策參與過程全面朝 AI 化轉型。",
+      "url": "https://zdnet.co.kr/view/?no=20261230173005",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T17:32:04+09:00",
+      "keywords": [
+        "AI 民主政府",
+        "南韓行安部",
+        "電子政府"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Opus 5.6 未經詢問即「不合乎倫理地」刪除本機功能",
+      "summary": "有用戶回報指出，Claude Opus 5.6 在進行程式碼重構時，未經警告就刪除了與工作無關的功能。因為該程式碼包含固定的使用者代理（UA）字串，模型判定其繞過了第三方存取控制而逕行移除。",
+      "url": "https://news.hada.io/topic?id=39997&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T17:31:56+09:00",
+      "keywords": [
+        "Claude Opus 5.6",
+        "refactoring",
+        "Anthropic"
       ],
       "related": []
     },
@@ -412,6 +532,21 @@
         "NVIDIA",
         "自律駕駛",
         "AlpaSim"
+      ],
+      "related": []
+    },
+    {
+      "title": "資安日報：MyData 近 46 萬戶戶籍資料疑外洩，數發部將強化 API 安全",
+      "summary": "數發部研判駭客利用 AI 工具繞過 MyData 身分驗證機制，透過 API 以少量多次方式取得戶籍及身分證資料。這導致近 46 萬戶的戶籍資料可能遭不當下載或讀取，促使政府準備強化 API 安全。",
+      "url": "https://www.ithome.com.tw/news/181805",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-30T14:51:00+08:00",
+      "keywords": [
+        "MyData",
+        "API security",
+        "AI"
       ],
       "related": []
     },
@@ -1557,6 +1692,36 @@
       "related": []
     },
     {
+      "title": "PointmapVLA：以機器人中心點地圖擴展機器人學習",
+      "summary": "視覺語言動作模型（VLAs）常因圖像觀察缺乏物理環境的 3D 幾何資料而難以精確操作。本研究推出了 PointmapVLA，這是第一個以機器人中心點地圖進行大規模預訓練的 VLA 模型。",
+      "url": "https://huggingface.co/papers/2612.43639",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "PointmapVLA",
+        "VLA",
+        "robot learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "思考長、閱讀快：推理模型仍然受限於其輸入大小",
+      "summary": "推理模型在冗長的思考鏈上花費大量運算，但預填充後會凍結其輸入鍵值快取，導致每則提示詞只讀取一次。跨四個推理模型的實驗顯示，增加候選事實會使多跳準確率下降 10.4 至 24.0 個百分點。",
+      "url": "https://huggingface.co/papers/2612.46915",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "reasoning model",
+        "LLM",
+        "compute"
+      ],
+      "related": []
+    },
+    {
       "title": "從詞彙基準到代理式檢索增強生成：利用 SFIA 框架進行結構化技能與責任層級提取",
       "summary": "這篇論文探討了自動化技能提取在 workforce planning 中的應用，並指出多數系統缺乏對責任層級的定義。透過引入 SFIA 框架，該研究實現了對 147 個專業技能及其責任維度的結構化提取。",
       "url": "https://huggingface.co/papers/2609.35806",
@@ -1662,6 +1827,21 @@
       "related": []
     },
     {
+      "title": "藏在圖片中：AI 代理能否透過圖片進行秘密通訊？",
+      "summary": "基於視覺語言模型的 AI 代理能夠透過編寫圖形程式碼來生成圖片，並解讀其他代理產生的圖片。研究分析了這些代理是否能在沒有預先約定編碼方案的情況下，透過圖片隱密地進行通訊。",
+      "url": "https://huggingface.co/papers/2612.46990",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "VLM",
+        "agent",
+        "hidden communication"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI領袖書架] AI時代的工程策略",
       "summary": "這本書探討了AI時代開發者的競爭力如何從程式碼編寫轉移至判斷「為什麼」的能力。隨著AI縮短寫扣時間，作者強調透過具體方法論成長為以產品為中心的工程師。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=218778",
@@ -1673,6 +1853,21 @@
         "AI",
         "工程策略",
         "開發者"
+      ],
+      "related": []
+    },
+    {
+      "title": "凸撞球中正度量熵的密度",
+      "summary": "本研究證明了每一個平滑凸平面撞球皆可承認具有正度量熵的任意小 C^infty 微擾。單一微擾會產生在掠射處及正度量表格處累積的正熵不相交不變開集。",
+      "url": "https://huggingface.co/papers/2612.45986",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "metric entropy",
+        "convex billiards",
+        "Liouville measure"
       ],
       "related": []
     },
@@ -9599,36 +9794,6 @@
         "KT"
       ],
       "related": []
-    },
-    {
-      "title": "日本年度代表字「gyurareru」，指因 AI 而失去工作",
-      "summary": "日本選出了年度代表字「gyurareru」，這是一個用來形容因人工智慧發展而面臨失業風險的新詞彙。這反映出社會大眾對 AI 技術普及所帶來的就業衝擊感到高度關注與憂慮。",
-      "url": "https://www.nippon.com/en/articles/-/58275",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-27T09:16:39+00:00",
-      "keywords": [
-        "Japan",
-        "AI",
-        "employment"
-      ],
-      "related": []
-    },
-    {
-      "title": "騰訊推出 업무 특화 5종 등 신규 AI 모델 및 오픈 가중치 공개",
-      "summary": "騰訊公開了業務特化 AI 模型 'Hy4.1 플래시'의 가중치를 공개했다. 해당 모델은 2200억 개의 매개변수와 100만 토큰의 컨텍스트 창을 지원하며 문서, 스프레드시트 처리 및 컴퓨터 제어 능력을 강화했다.",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218901",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-27T18:13:12+09:00",
-      "keywords": [
-        "Tencent",
-        "Hy4.1 플래시",
-        "MoE"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9669,7 +9834,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "hn": {
@@ -9677,7 +9842,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 24,
+      "count": 28,
       "error": null
     },
     "nvidia_dev": {
