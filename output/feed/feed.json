@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T05:31:56.236680+08:00",
-  "attempted_at": "2026-12-31T05:31:56.236680+08:00",
+  "updated_at": "2026-12-31T06:01:19.137886+08:00",
+  "attempted_at": "2026-12-31T06:01:19.137886+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -10596,190 +10596,6 @@
         "台灣"
       ],
       "related": []
-    },
-    {
-      "title": "分析指Anthropic面臨DeepSeek等平價開源模型威脅，試圖透過遊說AI監管來封殺競爭",
-      "summary": "資深DevOps工程師ピーター・ウィリス指出，相較於Anthropic的Claude Sonnet 5.5，像DeepSeek這樣的開源模型價格大幅低廉。開源與閉源模型之間的巨大價差，正影響著大型AI企業企圖透過市場支配地位與監管來限制競爭的局勢。",
-      "url": "https://gigazine.net/news/20261228-deepseek-is-crushing-anthropic/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "DeepSeek",
-        "Claude Sonnet",
-        "開源模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "麒麟啤酒轉換「依賴 SQL」的採購分析，轉為商談中由 AI 即時回答的機制",
-      "summary": "為了解決數據無法即時應用於商業提案的痛點，麒麟啤酒改變了以往依賴專門分析人員的營業現場模式。現在透過導入 AI，讓營業人員能在商談過程中直接進行即時分析。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "麒麟啤酒",
-        "AI分析",
-        "商談"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本需要「AI 英雄」：AMD 前高管創辦的新興 AI 企業首腦直擊，如何實現「主權 AI」？",
-      "summary": "由 AMD 前高管創立的新興 AI 企業正致力於實現日本自主的「主權 AI」。創辦人暨執行長大衛·貝內特（David Bennett）在訪問中強調日本需要 AI 英雄，並闡述了該公司的發展戰略。",
-      "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "主權AI",
-        "AMD",
-        "新創"
-      ],
-      "related": []
-    },
-    {
-      "title": "回顧 AI 主要三家企業在 2026 年發布的模型：「Mythos 發表」、「Fable 停止提供」與「Gemini 絕地反擊」",
-      "summary": "OpenAI、Anthropic 與 Google 在 2026 年總共發布了約 40 款主要 AI 模型。本文回顧了 Fable 5 停止提供、開發速度爭議以及 Gemini 捲土重來等話題不斷的一年，並展望 2027 年的發展。",
-      "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "Google",
-        "Gemini"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Enterprise 模型設定於 1 月 5 日自動變更，IT 需確認的 AI 更新總結",
-      "summary": "本文梳理了 2026 年 12 月 18 日至 24 日期間，IT 與企業管理者應掌握的重要 AI 新聞。內容涵蓋 ChatGPT 會議語音轉文字、Claude Enterprise 設定變更及 Microsoft Copilot 新模型加入等重點。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "Claude Enterprise",
-        "ChatGPT",
-        "Microsoft Copilot"
-      ],
-      "related": []
-    },
-    {
-      "title": "故鄉納稅也防範「網站流失」，電算推進 MCP 支援的原因",
-      "summary": "經營後納型故鄉納稅服務「あとふる」的電算公司，近期推進了 Model Context Protocol (MCP) 的支援。此舉讓外部的 AI 助理能夠直接調用其相關功能，以因應使用者不再侷限於單一網站的趨勢。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "MCP",
-        "電算",
-        "故鄉納稅"
-      ],
-      "related": []
-    },
-    {
-      "title": "電通將 22,600 人的洽詢管道整合至 Teams，不只是單純的「窗口單一化」",
-      "summary": "過去部門分散的社內諮詢窗口讓員工尋求協助時耗費心力，電通集團將約 22,600 人的查詢管道全面集中至 Microsoft Teams。本文探討了這項舉措與傳統「窗口一元化」的不同運作方式。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "電通",
-        "Microsoft Teams",
-        "企業協作"
-      ],
-      "related": []
-    },
-    {
-      "title": "管理工時減少 75%：九州電力如何應對 Microsoft 365 的「管理疲勞」？",
-      "summary": "隨著 Microsoft 365 的普及，IT 管理者面臨繁重的 Teams、SharePoint 申請與權限管理負擔。九州電力透過自動化解決了以往依賴 Excel 台帳管理與手動操作所帶來的管理痛點。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "Microsoft 365",
-        "九州電力",
-        "IT管理"
-      ],
-      "related": []
-    },
-    {
-      "title": "這項技術其實問題重重？2026 年讓 IT 系統與工程師熱議的 IT 爭論",
-      "summary": "即使進入 AI 能夠編寫程式碼的時代，技術人員的煩惱依舊存在。從長年經典技術遭到質疑到舊 CPU 再次成為話題，2026 年的 IT 產業充滿各種討論，本文回顧了人氣專欄的十大熱門話題。",
-      "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T07:00:00+09:00",
-      "keywords": [
-        "IT產業",
-        "工程師",
-        "技術爭論"
-      ],
-      "related": []
-    },
-    {
-      "title": "編碼代理的檔案操作僅需 Bash 就足夠",
-      "summary": "在一項檔案編輯實驗中，GPT 與 Claude 僅使用 Bash 就順利通過了 120 次測試，額外提供 read、寫入與編輯工具並未改變結果。僅使用 Bash 的一方在所有 10 個任務中都減少了輸入 Token，節省幅度達 20% 至 38%。",
-      "url": "https://news.hada.io/topic?id=39819&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T06:53:30+09:00",
-      "keywords": [
-        "Coding Agent",
-        "Bash",
-        "GPT",
-        "Claude"
-      ],
-      "related": []
-    },
-    {
-      "title": "透過分析糞便細菌，機器學習模型可識別 90% 的大腸癌患者",
-      "summary": "日內瓦大學研究團隊開發出透過糞便細菌資訊識別 90% 大腸癌患者的機器學習模型。由於同種細菌對癌症影響可能不同，該模型進一步細分至介於種與菌株之間的「亞種」。",
-      "url": "https://news.hada.io/topic?id=39817&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T06:47:30+09:00",
-      "keywords": [
-        "機器學習",
-        "大腸癌",
-        "醫療AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Intel 演示在 GPU D270 上運行 Qwen4 等最新 AI 模型推理",
-      "summary": "Intel 展示了即將推出的 GPU D270，並使用 vLLM 與 SGLang 運行最新 AI 模型來公開初期推理效能。該硬體基於 Xe3P 架構，支援最高 480GB 的 LPDDR5X 記憶體，功率限制設計為 350W。",
-      "url": "https://news.hada.io/topic?id=39815&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T06:41:30+09:00",
-      "keywords": [
-        "Intel",
-        "GPU",
-        "vLLM",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10872,7 +10688,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 37,
+      "count": 38,
       "error": null
     },
     "inside_tw": {
@@ -10880,7 +10696,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 8,
+      "count": 6,
       "error": null
     },
     "jp_publickey": {
@@ -10888,7 +10704,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
