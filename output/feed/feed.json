@@ -1,8 +1,143 @@
 {
-  "updated_at": "2026-12-30T10:31:22.156224+08:00",
-  "attempted_at": "2026-12-30T10:31:22.156224+08:00",
+  "updated_at": "2026-12-30T11:31:49.344177+08:00",
+  "attempted_at": "2026-12-30T11:31:49.344177+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國國會將召集 Sam Altman、Elon Musk 等 5 位 AI 公司 CEO 舉行聽證會並啟動立法",
+      "summary": "美國國會預計於 2 年 2 月 9 日邀請 Sam Altman、Dario Amodei 及 Elon Musk 等 5 位主要 AI 企業執行長出席聽證會。在參眾兩院民主黨積極推動 AI 監管立法的背景下，共和黨也展現出參與監管的意願。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218992",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-30T12:15:44+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "Regulation"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 助手代為處理網購付款，南韓 TTA 著手制定安全標準",
+      "summary": "隨著免費 AI 助手能協助民眾處理電子郵件、行程安排甚至是網購結帳，南韓資訊通信技術協會（TTA）決定著手制定相關技術標準。該計畫預計於 2027 年底前完成身分驗證、權限管理與支付安全等 4 項標準。",
+      "url": "https://zdnet.co.kr/view/?no=20261230115219",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T11:52:19+09:00",
+      "keywords": [
+        "AI Agent",
+        "TTA",
+        "Security Standard"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓 ZDNet 評選 2026 年 10 大資安趨勢：Anthropic 的 Mythos 奪冠，引爆網路大流行元年",
+      "summary": "2026 年被視為 AI 成為駭客利器、資安面臨巨大變革的一年。Anthropic 於 4 月推出的通用 AI「Mythos」因能找出長達 27 年未被發現的漏洞而震驚全球，象徵著人人皆能進行滲透測試的 Pandora 盒子已被開啟。",
+      "url": "https://zdnet.co.kr/view/?no=20261230092008",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T11:49:48+09:00",
+      "keywords": [
+        "Mythos",
+        "Anthropic",
+        "Cybersecurity"
+      ],
+      "related": []
+    },
+    {
+      "title": "Elice Group 建立南韓首座產業園區邊緣 AI 資料中心",
+      "summary": "Elice Group 在釜山明支綠山國家產業園區建成了南韓首座產業園區邊緣人工智慧資料中心（AIDC）。該中心結合了 GPU 與國產神經網路處理器（NPU），旨在協助當地製造業進行 AI 轉型。",
+      "url": "https://zdnet.co.kr/view/?no=20261230111214",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T11:44:41+09:00",
+      "keywords": [
+        "Edge AI",
+        "Data Center",
+        "NPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "HD現代重工在 AI 轉型之際推動就業穩定，與工會簽署特別協議",
+      "summary": "面對人工智慧與機器人等新技術帶來的產業環境變化，HD現代重工與工會簽署了「產業轉型特別協議」。雙方同意在確保企業競爭力的同時，致力於維護員工的就業穩定與作業安全。",
+      "url": "https://zdnet.co.kr/view/?no=20261230113432",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T11:39:35+09:00",
+      "keywords": [
+        "HD Hyundai Heavy Industries",
+        "AI Transformation",
+        "Labor Union"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓氣候能源環境部高階主管與科長級人事調動",
+      "summary": "南韓氣候能源環境部公布了最新高階主管與科長級官員的人事調動名單。涵蓋多個政策官及環境科學院、環境技術人工智慧負責人等職位異動。",
+      "url": "https://zdnet.co.kr/view/?no=20261230113250",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T11:32:50+09:00",
+      "keywords": [
+        "Personnel",
+        "Environment Ministry",
+        "South Korea"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kanti Tiny：將神經網路 TTS 引擎濃縮至 254KB 的開源專案",
+      "summary": "Kanti AI 推出了針對微控制器設計的極輕量神經網路語音合成模型 Kanti Tiny，包含執行引擎在內僅佔 254KB。它能在支援 PSRAM 的微控制器上使用雙核心與向量運算單元流暢合成語音。",
+      "url": "https://news.hada.io/topic?id=39981&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T11:31:55+09:00",
+      "keywords": [
+        "TTS",
+        "Neural Network",
+        "Edge AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AmberBeak：使用 Rust GPUI 打造的輕量化資料庫客戶端",
+      "summary": "開發者因資源不足且覺得現有資料庫工具過於沉重，開發了基於 Rust 與 GPUI 的輕量化資料庫客戶端 AmberBeak。該軟體專為 macOS Apple Silicon 設計，提供免費且無分頁限制的使用體驗。",
+      "url": "https://news.hada.io/topic?id=39980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-30T11:23:26+09:00",
+      "keywords": [
+        "Rust",
+        "GPUI",
+        "Database Client"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府重新啟動 AI 公共基礎設施升級，擴大國產 NPU 連結",
+      "summary": "南韓政府為升級泛政府人工智慧公眾基礎設施，再度推動相關預算與專案。除了既有的 GPU 環境外，新規劃將加入 NPU 推論環境，並擴大公務員 AI 服務與民間平臺的連結。",
+      "url": "https://zdnet.co.kr/view/?no=20261230110222",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-30T11:15:25+09:00",
+      "keywords": [
+        "NPU",
+        "AI Infrastructure",
+        "South Korea"
+      ],
+      "related": []
+    },
     {
       "title": "NVIDIA 獨走動搖？主要客戶出現離隊徵兆、CUDA 壁壘減弱",
       "summary": "隨著 AI 程式碼代理的發展，主要客戶正降低對 NVIDIA 的依賴並導入競爭對手晶片，讓 NVIDIA 核心的 CUDA 軟體生態系優勢逐漸減弱。業界分析指出，NVIDIA 與客戶之間的權力平衡正在發生變化。",
@@ -314,6 +449,156 @@
         "Google",
         "Gemini 4",
         "資訊安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChangeJEPA：在變化空間中進行學習與規劃",
+      "summary": "這篇研究提出一種名為 ChangeJEPA 的世界模型，專門將預測能力聚焦於決定代理能否達成目標的關鍵變化上。它透過聯合嵌入預測架構來抽象化畫素級的細節，有助於更有效率地進行任務規劃。",
+      "url": "https://huggingface.co/papers/2612.32781",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "JEPA",
+        "World Model",
+        "Planning"
+      ],
+      "related": []
+    },
+    {
+      "title": "HandCrafter：結合多視角影片擴散先驗的單眼 3D 手部動作重建",
+      "summary": "針對手物互動影片中因遮擋導致的 3D 手部動作重建難題，這項研究提出了 HandCrafter 生成式多視角框架。它能透過合成互補的視角資訊來重建 3D 手部動態，克服空間模糊性。",
+      "url": "https://huggingface.co/papers/2612.45443",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "3D Hand Motion",
+        "Video Diffusion",
+        "Reconstruction"
+      ],
+      "related": []
+    },
+    {
+      "title": "超長視界代理式強化學習的焦點信用分配",
+      "summary": "針對使用基於結果的強化學習訓練長視界 LLM 代理時面臨的信用分配挑戰，該研究指出了現有方法賦予整條軌跡相同優勢的缺點。透過政策梯度改進，能更精確評估不同動作對任務成功的貢獻。",
+      "url": "https://huggingface.co/papers/2612.37570",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Reinforcement Learning",
+        "LLM Agent",
+        "Credit Assignment"
+      ],
+      "related": []
+    },
+    {
+      "title": "GRAM：用於機器人操作的幾何關聯動作模型",
+      "summary": "視覺語言動作模型雖能在機器人操作中預測未來視覺目標來引導動作，但策略常依賴視覺目標捷徑而限制了空間泛化能力。該研究提出的 GRAM 模型旨在改善機器人操作的幾何關聯動作生成。",
+      "url": "https://huggingface.co/papers/2612.40603",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Robotic Manipulation",
+        "VLA",
+        "Action Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "YiMu：以多元控制即時導向你的虛擬化身",
+      "summary": "互動式影片生成需要模型在保持時間一致性的同時，對一連串控制訊號做出回應。這項技術適用於數位人類助理與互動式影片等應用，實現即時的多元控制。",
+      "url": "https://huggingface.co/papers/2612.45409",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Interactive Video",
+        "Avatar",
+        "Multimodal"
+      ],
+      "related": []
+    },
+    {
+      "title": "探測、預測、規劃：個人設備上具備硬體感知能力的測試期擴展",
+      "summary": "推理模型在投入更多運算資源時表現更好，但在個人設備上分配這些計算成本需要考量硬體限制。這項研究探討了在個人設備上進行具備硬體感知能力的測試期擴展方法。",
+      "url": "https://huggingface.co/papers/2612.40754",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Test-Time Scaling",
+        "Hardware-Aware",
+        "Reasoning Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "從詞彙基準到代理式檢索增強生成：利用 SFIA 框架進行結構化技能與責任層級提取",
+      "summary": "這篇論文探討了自動化技能提取在 workforce planning 中的應用，並指出多數系統缺乏對責任層級的定義。透過引入 SFIA 框架，該研究實現了對 147 個專業技能及其責任維度的結構化提取。",
+      "url": "https://huggingface.co/papers/2609.35806",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "RAG",
+        "Agent",
+        "SFIA Framework"
+      ],
+      "related": []
+    },
+    {
+      "title": "TFM-Rank：使用表格基礎模型的有效內文排序學習",
+      "summary": "表格基礎模型（TFM）支援內文排序學習，但受限於視窗大小，難以應用在大規模搜尋與推薦中。該研究探討了如何解決每查詢檢索重複編碼歷史資料的問題，提升排序效率。",
+      "url": "https://huggingface.co/papers/2612.46070",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Tabular Foundation Models",
+        "In-Context Learning",
+        "Ranking"
+      ],
+      "related": []
+    },
+    {
+      "title": "CodeWorld-Bench：評估從場景建構到影片合成的程式碼轉影片管線",
+      "summary": "在程式碼轉影片生成中，編碼代理會編寫場景程式來引導影片合成。為了評估整個生成管線，這項研究推出了 CodeWorld-Bench，測試生成器遵循計畫與創建計畫的能力。",
+      "url": "https://huggingface.co/papers/2612.45348",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Code-to-Video",
+        "Benchmark",
+        "Video Synthesis"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ruler-SI：用於代理自我改進的雜訊校準自適應驗證",
+      "summary": "可靠的評估對於自我改進的代理至關重要，但評估雜訊往往讓人難以區分真正的改進與隨機波動。該研究提出了 Ruler-SI 驗證策略，以克服傳統預定義驗證準則或固定評估預算的限制。",
+      "url": "https://huggingface.co/papers/2612.43788",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "Self-Improvement",
+        "Agent",
+        "Validation"
       ],
       "related": []
     },
@@ -8622,51 +8907,6 @@
         "음악"
       ],
       "related": []
-    },
-    {
-      "title": "南韓政府免費公開 9 4,000 張 CCTV 數據，支援災害安全 AI 開發",
-      "summary": "南韓行政安全部將於 28 日開通「AICCTV포털」，免費向民間開放實際 CCTV 影像建構的 AI 學習數據與 2 種危險探測模型。此舉旨在解決企業與研究機構取得學習資料的困難，並擴大 AI 技術在災害安全領域的應用。另外，該政策有助於推動相關產業發展。",
-      "url": "https://zdnet.co.kr/view/?no=20261227121552",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-27T12:16:05+09:00",
-      "keywords": [
-        "CCTV",
-        "AI",
-        "데이터"
-      ],
-      "related": []
-    },
-    {
-      "title": "百封履歷見一封「只有 AI 讀得懂的字」：美國研究揭露求職駭客手法",
-      "summary": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
-      "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-27T12:00:00+09:00",
-      "keywords": [
-        "LLM",
-        "Prompt Injection",
-        "Resume Screening"
-      ],
-      "related": []
-    },
-    {
-      "title": "請教 HN：AI 聞起來會是什麼味道？",
-      "summary": "這是一則在 Hacker News 上的討論，探討人工智慧在概念或實體上可能帶有的氣味。這類開放式討論有助於激發社群對於 AI 擬人化與感官聯想的想像力。",
-      "url": "https://news.ycombinator.com/item?id=51069669",
-      "category": "應用",
-      "score": 3,
-      "source": "hn",
-      "published_at": "2026-12-27T02:48:26+00:00",
-      "keywords": [
-        "Ask HN",
-        "AI",
-        "Sensory"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8715,7 +8955,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 12,
       "error": null
     },
     "nvidia_dev": {
@@ -8759,7 +8999,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
