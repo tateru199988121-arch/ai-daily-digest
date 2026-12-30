@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T18:01:22.513465+08:00",
-  "attempted_at": "2026-12-30T18:01:22.513465+08:00",
+  "updated_at": "2026-12-30T18:31:09.339463+08:00",
+  "attempted_at": "2026-12-30T18:31:09.339463+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -10332,36 +10332,6 @@
         "AI Agent"
       ],
       "related": []
-    },
-    {
-      "title": "使用 Anthropic 的 Claude 生成個人化小工具，讓智慧型手機體驗煥然一新",
-      "summary": "作者透過 Anthropic 的 Claude 生成多個個人化小工具（widgets）後，智慧型手機的感覺不再只是一堆應用程式的集合，而是更具個人特色的專屬空間。這展現了 AI 在日常介面個人化應用的實際體驗。",
-      "url": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-27T10:30:00+00:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "Widgets"
-      ],
-      "related": []
-    },
-    {
-      "title": "川崎重工執行長：工廠量產人形機器人的競爭「幾乎毫無意義」",
-      "summary": "日本川崎重工執行長橋本康彥接受外媒採訪時表示，美中企業競相開發工廠量產用人形機器人的做法幾乎毫無意義。他認為，工廠的重複作業更適合使用針對特定任務設計的特化機器人，而非人形機器人。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218904",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-27T19:20:02+09:00",
-      "keywords": [
-        "Kawasaki",
-        "Humanoid",
-        "Robotics"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10454,7 +10424,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 38,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
