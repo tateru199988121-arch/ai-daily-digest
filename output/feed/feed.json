@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-31T00:01:16.715980+08:00",
-  "attempted_at": "2026-12-31T00:01:16.715980+08:00",
+  "updated_at": "2026-12-31T00:31:45.802819+08:00",
+  "attempted_at": "2026-12-31T00:31:45.802819+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "從首次登入到完成應用程式：AWS Quick User Group 班加羅爾小聚",
+      "summary": "From first sign-in to working app: AWS Quick User Group – Bengaluru",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:aws_ml",
+      "published_at": "2026-12-30T16:30:52+00:00",
+      "keywords": [
+        "AWS",
+        "agentic AI",
+        "AWS Quick"
+      ],
+      "related": []
+    },
+    {
+      "title": "Firecrawl 推出人物搜尋，讓 ChatGPT 與 Claude 可查 2.5 億筆職場檔案",
+      "summary": "Firecrawl 推出了適用於 ChatGPT 與 Claude 的人物搜尋功能，能夠依據職位、公司與地點搜尋超過 2.5 億筆職場檔案。此工具能在 65 家以上的人物資料供應商之間自動切換資料源，使用者需登入帳號或使用 API key 即可使用。",
+      "url": "https://www.inside.com.tw/article/43285-firecrawl-people-search-chatgpt-claude-250-million-profiles-65-providers-alexandria",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-31T00:24:00+08:00",
+      "keywords": [
+        "Firecrawl",
+        "ChatGPT",
+        "Claude",
+        "API"
+      ],
+      "related": []
+    },
     {
       "title": "如何關閉 Google Docs 中的 AI 快顯視窗",
       "summary": "本文介紹了具體的操作步驟，教導使用者如何移除 Google Docs 中惱人的「write with Gemini」AI 快顯提示。對於不需要該功能的用戶來說，可以透過簡單設定恢復乾淨的編輯介面。",
@@ -10483,22 +10514,6 @@
         "亞太地區"
       ],
       "related": []
-    },
-    {
-      "title": "展望2027年企業資料保護挑戰，NetApp揭AI時代的儲存系統安全策略",
-      "summary": "面對AI代理帶來的資料存取風險與AI驅動的攻擊威脅，NetApp強調多層級存取管控、異常活動偵測與業務復原能力的重要性。同時，該公司也說明了其在後量子密碼學及產品漏洞應變方面的最新布局。",
-      "url": "https://www.ithome.com.tw/news/181684",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T00:21:00+08:00",
-      "keywords": [
-        "NetApp",
-        "AI",
-        "資料保護",
-        "資訊安全"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10531,7 +10546,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "theverge_ai": {
@@ -10543,7 +10558,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
@@ -10563,7 +10578,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "pytorch": {
@@ -10591,11 +10606,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 37,
+      "count": 38,
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
