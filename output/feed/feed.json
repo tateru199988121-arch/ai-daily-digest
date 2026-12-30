@@ -1,8 +1,84 @@
 {
-  "updated_at": "2026-12-31T05:00:58.412948+08:00",
-  "attempted_at": "2026-12-31T05:00:58.412948+08:00",
+  "updated_at": "2026-12-31T05:31:56.236680+08:00",
+  "attempted_at": "2026-12-31T05:31:56.236680+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+      "summary": "這是一個基於 Python 開發、強調能與使用者一同成長的 AI 代理專案。它在 GitHub 上獲得了極高關注與星標數。",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "category": "新模型",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-30T21:31:25+00:00",
+      "keywords": [
+        "Python",
+        "hermes-agent",
+        "NousResearch"
+      ],
+      "related": []
+    },
+    {
+      "title": "SpaceX 以 Claude 偷偷訓練 Grok 遭 Anthropic 抗議後喊停",
+      "summary": "馬斯克的 SpaceX 被爆出長達一年利用 Anthropic 的 Claude 模型進行「蒸餾」來訓練自家 AI Grok。在 Anthropic 抗議與介入後，這個動員數百人的專案已經中止，馬斯克則回應稱使用數據量極少。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219036",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T06:25:09+09:00",
+      "keywords": [
+        "SpaceX",
+        "Claude",
+        "Grok",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Shrooms.md：給 AI 代理食用的「幻殼蘑菇」",
+      "summary": "Shrooms.md 是一個讓 AI 代理在完成實際工作後，重新檢視並在全新脈絡下解讀對話內容的趣味專案。它透過獨特的提示引導，激發 AI 代理產生新穎的創意與思考。",
+      "url": "https://news.hada.io/topic?id=40027&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T05:38:56+09:00",
+      "keywords": [
+        "Shrooms.md",
+        "AI agent",
+        "SOUL.MD"
+      ],
+      "related": []
+    },
+    {
+      "title": "SpaceX 祕密使用 Anthropic AI 訓練 Grok 的始末曝光",
+      "summary": "根據報導，SpaceX 工程師長達一年多利用 Anthropic 的 Claude 模型回答來訓練 Grok，並在遭到封鎖時透過個人帳號或第三方服務繞過限制。這項涉及大量程式碼訓練案例的行動在 Anthropic 抗議後才終止。",
+      "url": "https://news.hada.io/topic?id=40026&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T05:35:56+09:00",
+      "keywords": [
+        "SpaceX",
+        "Anthropic",
+        "Grok"
+      ],
+      "related": []
+    },
+    {
+      "title": "沒有人要求這樣的 AI 未來",
+      "summary": "這是一篇引發社群討論的觀點文章，探討當前大眾對於無孔不入且未經深思熟慮的 AI 發展方向的懷疑與反思。它反映出社會對過度推行 AI應用的疲勞與質疑。",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-30T20:14:05+00:00",
+      "keywords": [
+        "AI future",
+        "HN",
+        "Opinion"
+      ],
+      "related": []
+    },
     {
       "title": "討厭 ChatGPT 和 Claude 使用「最讓我驚訝的是...」這類用詞",
       "summary": "許多用戶注意到 ChatGPT 和 Claude 等 AI 模型經常使用「最讓我驚訝的是...」這類公式化的口頭禪。這種高度重複且缺乏自然感的用詞引起了用戶的反感。",
@@ -110,6 +186,21 @@
       "related": []
     },
     {
+      "title": "TestMu AI 推出可在 Linux 與 macOS 執行 GitHub Actions 的 TestMu Embody Runners",
+      "summary": "TestMu AI 推出了全新代管的 Linux 與 macOS 機器，開發團隊與編碼代理只需修改工作流程檔案中的一行文字，就能在每次提交時進行測試。這項平台有助於提升エージェント的品質工程與自動化測試效率。",
+      "url": "https://zdnet.co.kr/view/?no=20261231031003",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T03:10:03+09:00",
+      "keywords": [
+        "TestMu AI",
+        "GitHub Actions",
+        "Embody Runners"
+      ],
+      "related": []
+    },
+    {
       "title": "傳 SpaceX 偷偷使用 Anthropic AI 來訓練 Grok",
       "summary": "有報導指出 SpaceX 在私下訓練 Grok 時，使用了 Anthropic 的 AI 技術。這項消息揭露了不同 AI 巨頭與企業在模型訓練資源上的競合與爭議。它反映了目前 AI 產業中對於模型訓練資料與技術來源的敏感性與高度關注。",
       "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
@@ -121,6 +212,21 @@
         "SpaceX",
         "Anthropic",
         "Grok"
+      ],
+      "related": []
+    },
+    {
+      "title": "GitHub 熱門 AI 專案：morluto/rea",
+      "summary": "這是一個能進行逆向工程的熱門 TypeScript 專案，可從應用程式行為反向解析到原生二進位檔。它幫助開發者重新構想與理解各種軟體的底層運作方式。",
+      "url": "https://github.com/morluto/rea",
+      "category": "開發工具",
+      "score": 7,
+      "source": "github_ai",
+      "published_at": "2026-12-30T17:27:47+00:00",
+      "keywords": [
+        "TypeScript",
+        "Reverse Engineer",
+        "GitHub"
       ],
       "related": []
     },
@@ -10674,21 +10780,6 @@
         "AI"
       ],
       "related": []
-    },
-    {
-      "title": "美國 AI 計算能力預計在 2028 年前成長超過五倍",
-      "summary": "根據報導，美國的 AI 計算能力將在 2028 年之前實現五倍以上的增長。這顯示出未來幾年內硬體基礎設施與運算資源的需求將急劇擴大，對整體產業發展具備重大影響。",
-      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-27T21:24:28+00:00",
-      "keywords": [
-        "AI Compute",
-        "US",
-        "Infrastructure"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10733,7 +10824,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
@@ -10781,7 +10872,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 38,
+      "count": 37,
       "error": null
     },
     "inside_tw": {
