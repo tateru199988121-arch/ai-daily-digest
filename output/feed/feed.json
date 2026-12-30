@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30T11:31:49.344177+08:00",
-  "attempted_at": "2026-12-30T11:31:49.344177+08:00",
+  "updated_at": "2026-12-30T11:33:35.843366+08:00",
+  "attempted_at": "2026-12-30T11:33:35.843366+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -539,6 +539,37 @@
         "Test-Time Scaling",
         "Hardware-Aware",
         "Reasoning Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "One Trajectory, Many Worlds：透過品質感知生成式重新渲染來擴展機器人影片與動作資料",
+      "summary": "這項研究探討如何利用影片生成器改變照明等環境條件，將單一錄製的機器人抓取動作擴展應用於多種不同場景。ManyWorlds 技術保留了錄製的動作作為標籤，並驗證編輯效果與可見的機器人表現。這有助於解決機器人訓練資料不足的問題，提升跨場景的泛化能力。",
+      "url": "https://huggingface.co/papers/2612.43752",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "ManyWorlds",
+        "robot",
+        "video generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "PodeRUA：指向與編碼將小型 VLM 轉化為機器人使用 Agent",
+      "summary": "為了讓機器人執行長時序的操作任務，本研究結合了高層次的視覺語言推理與低層次的控制。透過 PodeRUA 方法，能夠將小型視覺語言模型（VLM）轉化為具備機器人操作能力的 Agent。這對於突破端到端政策在 3D 幾何與運動學上的交織限制具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.45377",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-30T00:00:00+00:00",
+      "keywords": [
+        "PodeRUA",
+        "VLM",
+        "robotics",
+        "agent"
       ],
       "related": []
     },
@@ -8999,11 +9030,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
