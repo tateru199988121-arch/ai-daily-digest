@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-31T22:01:18.131015+08:00",
-  "attempted_at": "2026-12-31T22:01:18.131015+08:00",
+  "updated_at": "2026-12-31T22:30:56.724386+08:00",
+  "attempted_at": "2026-12-31T22:30:56.724386+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GitHub 熱門 AI 專案：openclaw/openclaw",
+      "summary": "openclaw 是一個在 GitHub 上獲得極高關注度的 TypeScript AI 專案，標榜能在任何作業系統與平台上執行實際任務。它以獨特的龍蝦風格提供跨平台的 AI 代理能力。",
+      "url": "https://github.com/openclaw/openclaw",
+      "category": "產業",
+      "score": 8,
+      "source": "github_ai",
+      "published_at": "2026-12-31T14:30:52+00:00",
+      "keywords": [
+        "openclaw",
+        "TypeScript",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "tgk：為終端機與編碼代理程式提供互動式圖形的工具",
+      "summary": "Terminal Graphics Kit (tgk) 是一個開源工具，能透過終端機或 SSH 直接傳送像素，讓使用者在命令列中瀏覽圖表及操作網頁。它提供 tg CLI、Claude Code 插件與 Rust 庫，可在對話中直接顯示互動式視覺內容。",
+      "url": "https://news.hada.io/topic?id=40077&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T22:36:33+09:00",
+      "keywords": [
+        "Terminal Graphics Kit",
+        "Claude Code",
+        "Rust",
+        "CLI"
+      ],
+      "related": []
+    },
     {
       "title": "帶領 Perplexity 進軍韓國市場，APAC 代表森田隼辭職",
       "summary": "領導全球 AI 搜尋企業 Perplexity 拓展亞太市場的亞太區代表森田隼（Jun Morita）在任職兩年多後辭職離開公司。他表示是為了追求個人夢想而做出此決定，目前 Perplexity 尚未內定接任人選，韓國業務將由原團隊繼續負責。",
@@ -30,6 +61,21 @@
         "AI",
         "社群媒體",
         "倫理安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "請勿將 LLM 生成的程式碼安裝至 GNU 套件中",
+      "summary": "針對軟體開發趨勢，官方呼籲開發者不要將由大型語言模型（LLM）自動生成的程式碼直接安裝到 GNU 套件裡。此舉主要是為了維護開源軟體的品質、安全與合規性。",
+      "url": "https://www.gnu.org/philosophy/tentative-no-llm-code.html",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-31T12:16:33+00:00",
+      "keywords": [
+        "LLM",
+        "GNU",
+        "開發規範"
       ],
       "related": []
     },
@@ -121,6 +167,21 @@
         "AI medical scribes",
         "醫療",
         "轉錄"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini Flash API 價格將於 1 月 1 日調漲一倍",
+      "summary": "Google 的 Gemini Flash API 價格將在 1 月 1 日起調漲一倍。這項價格變動將影響依賴該模型的開發者與企業成本。",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-31T09:58:59+00:00",
+      "keywords": [
+        "Gemini",
+        "API",
+        "Google"
       ],
       "related": []
     },
@@ -10230,7 +10291,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "ithome_ai": {
@@ -10238,7 +10299,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
