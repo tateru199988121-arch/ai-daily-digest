@@ -1,8 +1,39 @@
 {
-  "updated_at": "2026-12-31T12:31:21.144909+08:00",
-  "attempted_at": "2026-12-31T12:31:21.144909+08:00",
+  "updated_at": "2026-12-31T13:01:19.916964+08:00",
+  "attempted_at": "2026-12-31T13:01:19.916964+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "傳 SpaceX 蒸餾 Claude 超過一年，馬斯克砲轟《紐時》「簡直是垃圾」",
+      "summary": "外傳 SpaceX 曾動員員工蒸餾 Claude 來訓練 Grok，馬斯克對此強力駁斥《紐約時報》的報導並痛批其為垃圾。他強調 Grok 使用了大量 token 訓練，Anthropic 的少量範例根本無關緊要。",
+      "url": "https://www.inside.com.tw/article/43301-spacex-anthropic-claude-distillation-grok",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-31T12:46:00+08:00",
+      "keywords": [
+        "SpaceX",
+        "Claude",
+        "Grok",
+        "Elon Musk"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 將間諜軟體代號從 Umber Finch 更換為 Glistening Summit",
+      "summary": "Anthropic 近期調整了內部相關系統或測試的代號，將原先的 Umber Finch 變更為 Glistening Summit。這項更動顯示了其在資安與內部專案命名上的持續更新。",
+      "url": "https://news.hada.io/topic?id=40054&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T13:30:49+09:00",
+      "keywords": [
+        "Anthropic",
+        "Umber Finch",
+        "Glistening Summit"
+      ],
+      "related": []
+    },
     {
       "title": "傳 Oracle 獲得 210 億台幣貸款用於購買 OpenAI 自研晶片，Broadcom 施壓 NVIDIA",
       "summary": "Oracle 據傳將向 Broadcom 取得高達 157 億美元的貸款，以採購 OpenAI 的首款自研 AI 加速器「Jalapeno」。這顯示 Broadcom 透過晶片供應與金融支援雙管齊下，加劇了與 NVIDIA 的市場競爭。",
@@ -31,6 +62,21 @@
         "AI Agent",
         "數位平台",
         "臺灣"
+      ],
+      "related": []
+    },
+    {
+      "title": "每日最高檢驗 5 萬顆散裝柑橘：Coupang 助推濟州柑橘銷量成長 12%",
+      "summary": "針對氣候異常造成的濟州柑橘災情，Coupang 引入了入庫前的單粒品質檢查與產地 AI 選別系統。這項技術協助提升了品質控管，促成柑橘銷量逆勢成長 12%。",
+      "url": "https://zdnet.co.kr/view/?no=20261231131033",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T13:13:31+09:00",
+      "keywords": [
+        "Coupang",
+        "AI Sorting",
+        "Jeju Tangerines"
       ],
       "related": []
     },
@@ -65,6 +111,51 @@
       "related": []
     },
     {
+      "title": "防止 AI 任意結帳與簽約：Kakao 強化 AI 代理安全標準",
+      "summary": "Kakao 發布了 2026 年 AI 倫理報告，為代理型 AI 建立明確的權限與行為限制。當 AI 要執行結帳、合約或刪除資料等難以回復的操作時，必須強制經過人類審核。",
+      "url": "https://zdnet.co.kr/view/?no=20261231125628",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T13:00:19+09:00",
+      "keywords": [
+        "Kakao",
+        "AI Agent",
+        "AI Ethics"
+      ],
+      "related": []
+    },
+    {
+      "title": "教堂與市集，29 年來的第二場戰爭",
+      "summary": "《教堂與市集》作者艾瑞克·雷曼德（ESR）針對 Anthropic 限制後續模型（如 Claude Opus）的研究支援發表了反制計畫。此舉被批評為「撒梯子」，引發開源社群對大廠限制後續研究與資料公開的爭議。",
+      "url": "https://news.hada.io/topic?id=40053&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T12:53:54+09:00",
+      "keywords": [
+        "Anthropic",
+        "Eric Raymond",
+        "Open Source"
+      ],
+      "related": []
+    },
+    {
+      "title": "不用打開 Yogiyo App 也能點餐：攜手 AI 代理「Pickle」",
+      "summary": "南韓國外送平台 Yogiyo 與個人 AI 代理企業 Pickle 簽署合作協議，讓使用者能透過與 AI 對話直接進行點餐與結帳。這項整合讓消費者在外部平臺也能順暢使用外送服務。",
+      "url": "https://zdnet.co.kr/view/?no=20261231124101",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T12:50:27+09:00",
+      "keywords": [
+        "Yogiyo",
+        "Pickle",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
       "title": "\"AI에 어디까지 맡길까\"…NIA, '2027년 12대 AI·디지털 트렌드' 전망",
       "summary": "한국지능정보사회진흥원(NIA)이 2027년에는 AI의 위임 범위와 책임 소재가 중요해질 것으로 보며 '12대 AI·디지털 트렌드' 보고서를 발표했습니다. 실질적인 성과와 피지컬 AI 등이 주요 트렌드로 제시되었습니다.",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219063",
@@ -92,6 +183,21 @@
         "AI",
         "반도체",
         "순자산 400조"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026 年，開發者們如何看待 AI 的時代？",
+      "summary": "隨著 AI 讓軟體開發速度大增，開發者雖然享受便利，但也感嘆過去親手寫扣解謎的樂趣逐漸消失。這引發了許多資深與新進開發者對於程式設計本質改變的共鳴與討論。",
+      "url": "https://news.hada.io/article/developers-and-ai-2026?utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T12:46:38+09:00",
+      "keywords": [
+        "Developer",
+        "AI Era",
+        "Programming"
       ],
       "related": []
     },
@@ -664,6 +770,21 @@
         "WEAVE",
         "3D Geometry",
         "Image Completion"
+      ],
+      "related": []
+    },
+    {
+      "title": "VisualFD-27k：建構 27k 小時的音訊視覺全雙工對話與串流因果視覺語音展開",
+      "summary": "多模態助理正朝向全雙工、全方位互動演進，能同時看、聽與說。為了彌補語音與視覺場景連續對齊的大規模開源資料集稀缺問題，研究團隊推出了 VisualFD-27k。",
+      "url": "https://huggingface.co/papers/2612.46430",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "VisualFD-27k",
+        "Multimodal",
+        "Full-Duplex"
       ],
       "related": []
     },
@@ -9573,82 +9694,6 @@
         "SOCRadar"
       ],
       "related": []
-    },
-    {
-      "title": "導入AI最難跨過的是自己！小品牌如何靠AI度過人力危機、撐住日常營運？",
-      "summary": "中小企業在導入AI時常面臨不知從何開始的困境，但透過將部分日常工作排成自動化流程，能有效度過人力危機。專家認為老闆必須自己先下來試用，因為設定工作的標準很難完全委託他人。",
-      "url": "https://www.inside.com.tw/feature/side-chat/43255-lightwell-ai-ecommerce-workflow-side-chat",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-28T12:45:00+08:00",
-      "keywords": [
-        "AI",
-        "自動化流程",
-        "中小企業"
-      ],
-      "related": []
-    },
-    {
-      "title": "測試AI問題解決能力的「ARC-AGI-3」分數在GPT-6 Astra推出後飆升至99.9%",
-      "summary": "由François Chollet開發的AI基準測試「ARC-AGI-3」，早期AI的得分極低，但在OpenAI推出「GPT-6 Astra」等模型後，AI的最高得分急速上升至99.9%。這顯示出AI在解決未見過的問題與任務上的能力正快速突破。",
-      "url": "https://gigazine.net/news/20261228-arc-agi-3/",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-28T13:40:00+09:00",
-      "keywords": [
-        "ARC-AGI-3",
-        "GPT-6 Astra",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "印尼大學網路防火牆遭利用，駭客大規模攻擊 WordPress 網站植入 Webshell",
-      "summary": "駭客利用某印尼大學的 OPNesense 防火牆漏洞，鎖定多款 WordPress 檔案上傳外掛進行攻擊。威脅情報公司 Censys 確認已有部分網站遭到植入後門與 Webshell。",
-      "url": "https://www.ithome.com.tw/news/181702",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T12:36:00+08:00",
-      "keywords": [
-        "WordPress",
-        "Webshell",
-        "Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Kakao Mobility再次入選首爾自動駕駛平台，為Level 4作準備",
-      "summary": "Kakao Mobility宣布再次獲選為首爾市自動駕駛汽車運輸平台民營企業。未來該公司計劃結合叫車平台、24小時整合監控與端到端技術，加速建立Level 4自動駕駛服務標準。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218919",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T13:35:57+09:00",
-      "keywords": [
-        "Kakao Mobility",
-        "自動駕駛",
-        "Level 4"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta AI「Muse」遭指控未經授權查閱加密訊息並面臨集體訴訟",
-      "summary": "Meta的AI代理「Muse」因涉嫌在未經用戶同意的情況下，查閱加密通訊軟體對話及醫療與金融資訊，在美國遭到集體訴訟。此案的核心爭議在於，該服務不僅侵權用戶，連未使用的對話雙方隱私也可能受到侵害。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218920",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T13:32:51+09:00",
-      "keywords": [
-        "Meta",
-        "AI agent",
-        "Muse",
-        "隱私權"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9693,11 +9738,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hf_papers": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "nvidia_dev": {
@@ -9745,7 +9790,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "jp_itmedia_ai": {
