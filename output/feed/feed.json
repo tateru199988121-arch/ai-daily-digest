@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T11:32:14.785714+08:00",
-  "attempted_at": "2026-12-31T11:32:14.785714+08:00",
+  "updated_at": "2026-12-31T11:39:04.726313+08:00",
+  "attempted_at": "2026-12-31T11:39:04.726313+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -93,6 +93,22 @@
         "ChatGPT",
         "Google Search",
         "Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府推動投入 4 兆 6450 億韓元開發 2 兆參數級前沿 AI",
+      "summary": "南韓科學技術情報通訊部通過前沿 AI 事業計畫，目標在 2027 年 7 月促成民營 AI 企業誕生。政府將一改過去分散支援 GPU 與數據的做法，直接出資 4 兆 6450 億韓元打造官民合資企業，並集結萬張 NVIDIA Vera Rubin GPU 進行開發。",
+      "url": "https://news.hada.io/topic?id=40050&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T11:36:02+09:00",
+      "keywords": [
+        "Frontier AI",
+        "GPU",
+        "NVIDIA",
+        "AI Policy"
       ],
       "related": []
     },
@@ -402,6 +418,22 @@
         "Robot-Use Agents",
         "VLM",
         "Reinforcement Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "Reelvolve：遞迴自我演化的程式碼影片代理程式",
+      "summary": "程式碼影片代理程式利用 3D 程式來佈置場景並算繪代理影片，以引導影片基礎模型。然而，程式碼與影片模型之間的協作仍面臨過度依循與不足依循的雙重挑戰。這項研究提出了 Reelvolve 來改善程式碼與影片模型之間的協作問題。",
+      "url": "https://huggingface.co/papers/2612.45391",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Reelvolve",
+        "AI Agents",
+        "Video Models",
+        "3D"
       ],
       "related": []
     },
@@ -9664,22 +9696,6 @@
         "safeguards"
       ],
       "related": []
-    },
-    {
-      "title": "傳 Anthropic 試圖隱藏 HN 上討論 Claude 殺傷權限文章的爭議",
-      "summary": "Hacker News 用戶爆料稱 Anthropic 涉嫌試圖隱藏討論 Claude「殺傷權限」的相關文章，三篇相關貼文中已有兩篇被加上舉報標記。該爭議貼文曾在 Hacker News 首頁短暫停留約 15 分鐘，引發社群對言論審查與 AI 安全治理的討論。",
-      "url": "https://news.hada.io/topic?id=39846&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T12:37:47+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Hacker News",
-        "kill authority"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9728,7 +9744,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "nvidia_dev": {
