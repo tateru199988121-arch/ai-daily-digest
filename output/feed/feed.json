@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-01T04:01:43.876145+08:00",
-  "attempted_at": "2027-01-01T04:01:43.876145+08:00",
+  "updated_at": "2027-01-01T04:31:07.001329+08:00",
+  "attempted_at": "2027-01-01T04:31:07.001329+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "OpenAI 單季營業虧損超過 Anthropic 累積總虧損",
+      "summary": "根據報導，OpenAI 在 2026 年第三季的營業虧損高達 135 億美元，超過 Anthropic 自 2021 年成立以來的累積營業虧損總額。同時期 OpenAI 的營收小於 Anthropic，但虧損卻約為其 24 倍，且預估現金消耗將大幅增加。這凸顯出當前高昂的 AI 模型研發與營運成本對巨頭帶來的財務壓力。",
+      "url": "https://news.hada.io/topic?id=40091&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T04:32:37+09:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "영업손실"
+      ],
+      "related": []
+    },
     {
       "title": "AI 正在想出連專家都覺得奇特的數學",
       "summary": "人工智慧現在開始提出自己的原創想法，其中包括一種連專家都感到奇特的全新數學型態。這顯示 AI 在理論科學與邏輯推理領域正展現出前所未有的創造力。",
@@ -263,6 +278,21 @@
       "related": []
     },
     {
+      "title": "南韓食藥處長吳柳京：運用 AI 強化食品與醫藥品安全管理體系並提升全球競爭力",
+      "summary": "南韓食品安全處發表新年方針，將透過建立 AI 代理監控中心來實施線上違法廣告的即時監控，並建立 AI 驅動的濫用整合監控系統。此舉旨在讓日常生活的安全更有保障，同時擴大國內相關產業的成長空間。",
+      "url": "https://zdnet.co.kr/view/?no=20261231103610",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T00:06:10+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "식약처",
+        "모니터링"
+      ],
+      "related": []
+    },
+    {
       "title": "ChatGPT 桌面版在關閉訓練與分析功能的情況下仍上傳本地程式碼",
       "summary": "報導指出 ChatGPT 桌面版即使在用戶關閉訓練與分析選項的情況下，仍會上傳本地程式碼。這引發了用戶對隱私資料處理機制的關注與討論。",
       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
@@ -274,6 +304,21 @@
         "ChatGPT Desktop",
         "privacy",
         "local code"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓副總理兼科學技術情報通信部長官背景勳：鞏固 AI 強國地位，正式展開 Frontier AI 開發",
+      "summary": "南韓官員於新年致詞中表示，將進一步提升去年開發的獨特 AI 模型競爭力，並正式展開與全球領先模型競爭的 Frontier AI 開發工作。此舉旨在確保南韓在全球 AI 領域的強國地位。這展現了國家級推動 AI 技術自主與升級的決心。",
+      "url": "https://zdnet.co.kr/view/?no=20261231182209",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T00:01:02+09:00",
+      "keywords": [
+        "Frontier AI",
+        "AI 강국",
+        "GPU"
       ],
       "related": []
     },
@@ -10445,7 +10490,7 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
