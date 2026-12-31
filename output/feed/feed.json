@@ -1,8 +1,99 @@
 {
-  "updated_at": "2026-12-31T15:01:08.680689+08:00",
-  "attempted_at": "2026-12-31T15:01:08.680689+08:00",
+  "updated_at": "2026-12-31T15:32:25.725786+08:00",
+  "attempted_at": "2026-12-31T15:32:25.725786+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "傳 0racle 籌措高達 157 億美元資金，助 OpenAI 採購自家晶片以降低對 NVIDIA 依賴",
+      "summary": "Oracle 正透過博通（Broadcom）籌措高達 157 億美元資金，協助 OpenAI 採購名為「Jalapeño」的自家推論晶片。此舉旨在減輕 OpenAI 的初期投資壓力，並逐步降低對 NVIDIA 圖形處理器（GPU）的依賴。",
+      "url": "https://zdnet.co.kr/view/?no=20261231161758",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T16:18:06+09:00",
+      "keywords": [
+        "Oracle",
+        "OpenAI",
+        "Broadcom",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kakao 擴大支援小商戶 AI 應用，江原道在地店家線上營收暴增 3.7 倍",
+      "summary": "Kakao 持續推動「專案鄰居」數位轉型計畫，將支援範圍擴大至商品銷售與店鋪營運所需的 AI 教育。此舉成功協助傳統市場與獨立店家開闢線上銷售管道，帶動區域經濟成長。",
+      "url": "https://zdnet.co.kr/view/?no=20261231160300",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T16:04:38+09:00",
+      "keywords": [
+        "Kakao",
+        "SMB",
+        "AI Education"
+      ],
+      "related": []
+    },
+    {
+      "title": "NAVER 將 AI 助理「Burt」功能延伸，化身小商戶專屬營運祕書",
+      "summary": "NAVER 將個人 AI 代理「Burt」與智慧商家（Smart Place）的 API 進行串接，拓展至小商戶的店鋪營運。店家透過日常對話即可完成優惠券發放、顧客評論分析與查看銷售數據等工作。",
+      "url": "https://zdnet.co.kr/view/?no=20261231154651",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T16:00:45+09:00",
+      "keywords": [
+        "NAVER",
+        "AI Agent",
+        "SMB"
+      ],
+      "related": []
+    },
+    {
+      "title": "李官中出任第 40 代韓國航空宇宙學會會長",
+      "summary": "首爾大學航空宇宙工學系教授李官中正式接任第 40 代韓國航空宇宙學會會長。其主要研究領域涵蓋旋翼機、未來航空行動（AAM）及航太防衛技術。",
+      "url": "https://zdnet.co.kr/view/?no=20261231153526",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T15:35:26+09:00",
+      "keywords": [
+        "韓國航空宇宙學會",
+        "AAM",
+        "航太"
+      ],
+      "related": []
+    },
+    {
+      "title": "使用 Declaude 檢視與要求保留 Claude 相關個人資料",
+      "summary": "Declaude 是一個能協助 Claude 個人帳號使用者根據居住地法規，自動編寫電郵向 Anthropic 要求查閱與保留資料的工具。這有助於用戶在特定裝置測試與隱私爭議中維護自身數據權益。",
+      "url": "https://news.hada.io/topic?id=40063&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T15:31:41+09:00",
+      "keywords": [
+        "Declaude",
+        "Claude",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "韓國 NIA 發表明年 12 大 AI 數位趨勢，AI 代理將徹底改變工作與日常",
+      "summary": "韓國智能情報社會振興院（NIA）發布報告指出，AI 代理明年將廣泛應用於企業、公共機構及研發領域。這將促使各界更加重視人類審批範圍與責任歸屬等關鍵治理議題。",
+      "url": "https://zdnet.co.kr/view/?no=20261231153009",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T15:30:18+09:00",
+      "keywords": [
+        "NIA",
+        "AI Agent",
+        "Trend"
+      ],
+      "related": []
+    },
     {
       "title": "可免費且自架專為AI代理設計的網頁抓取工具「Crawl4AI」",
       "summary": "「Crawl4AI」是一個開源、可自行架設的工具，專門用來整合網頁抓取、資料提取與變更監視等 AI 代理所需的網頁資訊收集工作。其官方雲端服務還支援頁面變更監視、Google地圖資訊獲取與人物企業調查等功能。這大幅便利了開發者為 AI 代理建構資料來源。",
@@ -1125,6 +1216,36 @@
       "related": []
     },
     {
+      "title": "SkyCUA：邁向即時電腦操作代理程式",
+      "summary": "電腦操作代理程式通常依賴視覺語言模型將螢幕截圖轉換為動作，但每次點擊前的推理過程會造成執行延遲。SkyCUA 引入雙速框架，在維持明確推理機制的同時，能直接預測動作以提升即時反應速度。",
+      "url": "https://huggingface.co/papers/2612.48821",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "SkyCUA",
+        "Agent",
+        "Vision-Language Models"
+      ],
+      "related": []
+    },
+    {
+      "title": "CineLong：具備一致性的長篇幅多鏡頭視听生成",
+      "summary": "生成連貫的長篇幅影音內容需要保持角色與場景的一致性，同時維持跨鏡頭的動作與聲音連續性。該研究透過特定的訓練資料標註與記憶機制，解決了跨鏡頭局部事件串聯的難題。",
+      "url": "https://huggingface.co/papers/2612.48799",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "CineLong",
+        "Audio-Visual Generation",
+        "Video Generation"
+      ],
+      "related": []
+    },
+    {
       "title": "PanoExchange：利用共享全景狀態進行一致的多 Agent 世界建模",
       "summary": "多 Agent 世界模型旨在從不同視角生成共享且不斷演變環境的一致觀察結果。然而，個別視角有限的覆蓋範圍使得即使在個別預測時，也很難在多個 Agent 之間維持全域一致性。PanoExchange 的提出有助於解決多視角環境下的全景一致性問題。",
       "url": "https://huggingface.co/papers/2612.47118",
@@ -1196,6 +1317,36 @@
         "Omni Agents",
         "多模態模型",
         "基準測試"
+      ],
+      "related": []
+    },
+    {
+      "title": "PAMPA：照片與多語言多邊形標註",
+      "summary": "本研究提出 PAMPA 資料集，旨在改善電腦視覺與遙測領域中，視覺語言模型（VLMs）缺乏高品質地理編碼文字資料的問題。這有助於提升遙測影像在多語言環境下的圖像理解與物件標註能力。",
+      "url": "https://huggingface.co/papers/2612.48898",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "PAMPA",
+        "Vision-Language Models",
+        "Computer Vision"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 生成圖片中用於低頻斑點的柔和霧面天空淨化技術",
+      "summary": "AI 生成圖像的大片平坦天空常出現微弱且不規則的亮度斑點，傳統硬式遮罩會導致邊緣產生色暈。本研究提出 soft-matte 天空淨化技術，能有效解決全域邊緣指標無法偵測的處理瑕疵。",
+      "url": "https://huggingface.co/papers/2612.46857",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "AI Art",
+        "Image Generation",
+        "Computer Vision"
       ],
       "related": []
     },
@@ -9462,69 +9613,6 @@
         "南韓"
       ],
       "related": []
-    },
-    {
-      "title": "北朝鮮虛擬貨幣竊盜計畫「FaceStealer」實態曝光，利用視訊通話與AI惡意軟體竊取個資",
-      "summary": "北朝鮮駭客集團利用名為「FaceStealer」的手法，透過視訊通話誘騙被害人並入侵AI製惡意軟體，已造成超過900人受害及4億美元損失。駭客甚至利用盜取的視訊影片來欺騙下一位受害者，手法極其惡劣。",
-      "url": "https://gigazine.net/news/20261228-facestealer/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-28T16:25:00+09:00",
-      "keywords": [
-        "FaceStealer",
-        "資安",
-        "惡意軟體",
-        "虛擬貨幣"
-      ],
-      "related": []
-    },
-    {
-      "title": "特斯拉實際公開「Tap to Go」功能影片，可透過觸控螢幕進行自駕與停車",
-      "summary": "特斯拉展示了全新的「Tap to Go」與「Tap to Park」功能，駕駛只需在中央觸控螢幕上點擊目的地，車輛便能自動行駛與指定停車方向。這項功能讓駕駛在不直接操控方向盤的情況下，也能完成自駕移動與停車操作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218918",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T16:21:01+09:00",
-      "keywords": [
-        "特斯拉",
-        "Tap to Go",
-        "自駕車",
-        "自動停車"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳OpenAI正測試下一代「Sol」模型，有望維持既有價格",
-      "summary": "有消息指出OpenAI正在向部分合作夥伴測試新一代「Sol」模型與相關API，內部代號包含「헤일로 알파」與「하노바 알파」。這顯示新模型可能在不久後推出，且外界關注其是否能維持現有的價格策略。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218928",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T16:10:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "Sol",
-        "GPT",
-        "API"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic為資料中心居民說服專家開出最高6.5億元年薪",
-      "summary": "Anthropic正在招募「社區參與經理」以說服資料中心建設當地的居民與地方政府，並開出最高約6.5億台幣的年薪。隨著居民反彈成為資料中心建設的主要障礙，AI企業開始投入大量資源來建立良好的社區關係。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218936",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T16:06:53+09:00",
-      "keywords": [
-        "Anthropic",
-        "資料中心",
-        "社區參與"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9573,7 +9661,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 24,
+      "count": 28,
       "error": null
     },
     "nvidia_dev": {
@@ -9617,7 +9705,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
