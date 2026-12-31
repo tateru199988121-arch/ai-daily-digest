@@ -1,8 +1,69 @@
 {
-  "updated_at": "2026-12-31T12:01:33.920397+08:00",
-  "attempted_at": "2026-12-31T12:01:33.920397+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-31T12:31:21.144909+08:00",
+  "attempted_at": "2026-12-31T12:31:21.144909+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "傳 Oracle 獲得 210 億台幣貸款用於購買 OpenAI 自研晶片，Broadcom 施壓 NVIDIA",
+      "summary": "Oracle 據傳將向 Broadcom 取得高達 157 億美元的貸款，以採購 OpenAI 的首款自研 AI 加速器「Jalapeno」。這顯示 Broadcom 透過晶片供應與金融支援雙管齊下，加劇了與 NVIDIA 的市場競爭。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219062",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T13:19:54+09:00",
+      "keywords": [
+        "Oracle",
+        "OpenAI",
+        "Broadcom",
+        "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026 是轉折，2027 是新局：數位平台經濟的三大變革與臺灣新機會",
+      "summary": "回顧 2026 年數位平台經濟在 AI Agent 重塑服務入口、應用擴散及治理落地的三大變革。展望 2027 年，臺灣正迎來從 AI 硬體優勢延伸至智慧服務經濟的新契機。",
+      "url": "https://www.inside.com.tw/article/43291-deat-digital-platform-economy-2027-outlook",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-31T12:17:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "數位平台",
+        "臺灣"
+      ],
+      "related": []
+    },
+    {
+      "title": "華為全年營收預估將首度突破 1 兆人民幣，明年聚焦 AI 基礎設施投資",
+      "summary": "儘管面臨美國的半導體出口管制，華為預計今年全年營收將創下歷史新高突破 1 兆人民幣。同時，華為計畫擴大自有 AI 半導體業務，並在明年將投資重心集中於 AI 計算基礎設施。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219061",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T13:11:32+09:00",
+      "keywords": [
+        "華為",
+        "AI 基礎設施",
+        "營收"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 不排除建設半導體工廠的可能，推動 AI 基礎設施垂直整合",
+      "summary": "OpenAI 透露未來可能自行建立 AI 晶片製造設施，以應對龐大的運算需求並降低服務營運成本。此舉顯示 OpenAI 正積極推進從半導體設計到資料中心的全方位垂直整合策略。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219050",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T13:02:48+09:00",
+      "keywords": [
+        "OpenAI",
+        "半導體",
+        "垂直整合"
+      ],
+      "related": []
+    },
     {
       "title": "\"AI에 어디까지 맡길까\"…NIA, '2027년 12대 AI·디지털 트렌드' 전망",
       "summary": "한국지능정보사회진흥원(NIA)이 2027년에는 AI의 위임 범위와 책임 소재가 중요해질 것으로 보며 '12대 AI·디지털 트렌드' 보고서를 발표했습니다. 실질적인 성과와 피지컬 AI 등이 주요 트렌드로 제시되었습니다.",
@@ -573,6 +634,36 @@
         "AI Agents",
         "Video Models",
         "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "BlenderWorks：多模態 Agent 能在 Blender 進行實際工作嗎？",
+      "summary": "探討多模態編碼 Agent 是否能在 Blender 中處理真實的生產工作，而不僅僅是生成表面上合理的 3D 資產與場景。這項研究對於評估 AI Agent 在實際 3D 內容創作與生產力的應用潛力至關重要。",
+      "url": "https://huggingface.co/papers/2612.43824",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "BlenderWorks",
+        "Multimodal Agents",
+        "3D"
+      ],
+      "related": []
+    },
+    {
+      "title": "WEAVE：透過 3D 幾何利用所有角度進行參考引導的影像修補",
+      "summary": "WEAVE 提出了一種新方法，利用場景的輔助視圖透過 3D 幾何來忠實重建遺失的影像內容。這項技術克服了現有方法需要針對每個場景進行優化或限制參考影像數量的缺點，提升了影像補全的靈活性與實用性。",
+      "url": "https://huggingface.co/papers/2612.31360",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "WEAVE",
+        "3D Geometry",
+        "Image Completion"
       ],
       "related": []
     },
@@ -9558,66 +9649,6 @@
         "隱私權"
       ],
       "related": []
-    },
-    {
-      "title": "AI 黑客攻擊中國 50 多家支付業者，亞洲金融業進入緊急狀態",
-      "summary": "利用 AI 工具的駭客組織針對中國 50 多家第三方支付業者旗下的帳戶發動攻擊並盜取資金。隨著新加坡等地也傳出駭客利用 AI 代理作案，各國金融與公私部門正加強戒備。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218916",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T13:25:15+09:00",
-      "keywords": [
-        "AI",
-        "hacker",
-        "金融"
-      ],
-      "related": []
-    },
-    {
-      "title": "駕駛座空無一人且由機器人負責配送：新年將開啟無人運輸時代",
-      "summary": "隨著實體 AI 與機器人技術的快速發展，無人運輸與配送服務在新年正式邁入實際應用的新時代。這象徵著自動化與無人載具技術已從概念走向日常生活的具體實現。",
-      "url": "https://zdnet.co.kr/view/?no=20261228084334",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T13:09:10+09:00",
-      "keywords": [
-        "Physical AI",
-        "Robot",
-        "Autonomous Transport"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mad Engine 舉辦全公司 AI Day，新作開發也將導入 AI 技術",
-      "summary": "韓國遊戲開發商 Mad Engine 為了提升員工的 AI 應用能力，舉辦了名為「AI Recap」的內部教育與經驗分享活動。除了提升日常工作效率外，該公司也計畫將 AI 技術導入正在開發的新遊戲中，以提高開發競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261228130656",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T13:08:01+09:00",
-      "keywords": [
-        "AI Recap",
-        "Mad Engine",
-        "Game Development"
-      ],
-      "related": []
-    },
-    {
-      "title": "深入現場的 AI：流通產業在新年將擴大應用範圍",
-      "summary": "韓國 ICT 產業迎來 AI 走出實驗室、重塑產業現場與日常的大轉換時代。各領域紛紛以「AI 代理」與「端側 AI」重新設計商業模式，並在新年持續擴大應用的廣度。",
-      "url": "https://zdnet.co.kr/view/?no=20261222154511",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T13:07:47+09:00",
-      "keywords": [
-        "AI Agent",
-        "On-device AI",
-        "ICT"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9658,7 +9689,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "hn": {
@@ -9666,7 +9697,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 9,
+      "count": 11,
       "error": null
     },
     "nvidia_dev": {
@@ -9710,7 +9741,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
@@ -9742,8 +9773,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-30&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
