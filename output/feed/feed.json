@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-31T17:31:53.786349+08:00",
-  "attempted_at": "2026-12-31T17:31:53.786349+08:00",
+  "updated_at": "2026-12-31T18:01:55.492246+08:00",
+  "attempted_at": "2026-12-31T18:01:55.492246+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "利用 AI 將深夜靈感轉化為具體產出",
+      "summary": "分享者利用 Claude 在睡夢中將靈感轉化為具體內容（如地圖）的經驗。這展示了 AI 作為個人生產力工具，能有效縮短創意到實現的距離。",
+      "url": "https://bsky.app/profile/emollick.bsky.social/post/3n5xgbzzkn22l",
+      "category": "應用",
+      "score": 5,
+      "source": "bluesky",
+      "published_at": "2026-12-31T09:58:17.147000+00:00",
+      "keywords": [
+        "Claude",
+        "Productivity",
+        "Creativity"
+      ],
+      "related": []
+    },
+    {
+      "title": "騰訊雲 AI Gateway 發布新版本，整合模型、MCP 與代理管理",
+      "summary": "騰訊雲推出新版 AI Gateway，將模型閘道、MCP 閘道與代理閘道整合於單一入口。此更新強化了企業對 AI 模型與工具的統一管理與治理能力。",
+      "url": "https://zdnet.co.kr/view/?no=20261231181013",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T18:10:13+09:00",
+      "keywords": [
+        "Tencent Cloud",
+        "AI Gateway",
+        "MCP"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 技術重現已故警員與家人的露營約定",
+      "summary": "韓國電信公司利用 AI 技術，將已故警員與家人的回憶製作成 1 分 30 秒的影片。此應用展示了 AI 在情感撫慰與數位遺產保存方面的社會價值。",
+      "url": "https://zdnet.co.kr/view/?no=20261231180757",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T18:07:57+09:00",
+      "keywords": [
+        "AI Video",
+        "Social Impact",
+        "Digital Legacy"
+      ],
+      "related": []
+    },
     {
       "title": "南韓政府支援產學研運用 3,072 張高階 GPU",
       "summary": "南韓科學技術情報통신部宣佈開放 3,072 張高階 GPU 供產學研進行 AI 研發申請，並計畫在新年分配共 1,0000 張 GPU。本次支援對象更從中小企業擴大至中堅企業，學術與研究機構則可免費使用。",
@@ -15,6 +60,21 @@
         "GPU",
         "南韓政府",
         "AI R&D"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude Sift Beacon 證據分析",
+      "summary": "關於 Claude Sift Beacon 相關技術的討論，涉及 AI 在證據分析與篩選方面的應用。",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "category": "應用",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2026-12-31T08:50:46+00:00",
+      "keywords": [
+        "Claude",
+        "Sift",
+        "Beacon"
       ],
       "related": []
     },
@@ -1598,6 +1658,51 @@
       "related": []
     },
     {
+      "title": "多模態智慧的數據基礎：語音、視聽與具身數據的構建（第二部分）",
+      "summary": "本研究調查了語音、視聽及具身數據在預訓練與中途訓練中的應用。分析重點在於不同數據樣本保留的資訊特徵，以及模型如何預測這些複雜的多模態輸入。",
+      "url": "https://huggingface.co/papers/2612.47699",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Multimodal",
+        "Embodied AI",
+        "Pretraining"
+      ],
+      "related": []
+    },
+    {
+      "title": "多模態智慧的數據基礎：文本與視覺數據的構建（第一部分）",
+      "summary": "探討訓練語料庫中數據處理決策對模型效能的影響，例如將表格轉為文字可能導致資訊流失。此研究強調了在構建 AI 訓練數據時，保留結構化資訊的重要性。",
+      "url": "https://huggingface.co/papers/2612.39124",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Multimodal",
+        "Data Engineering",
+        "Pretraining"
+      ],
+      "related": []
+    },
+    {
+      "title": "從像素到聲音：邁向原生全模態理解",
+      "summary": "現有模型多依賴獨立的模態編碼器，本研究探討如何建立原生架構以捕捉細緻的時間與語義關係。這對於實現真正的全模態（Omni-modal）理解具有關鍵意義。",
+      "url": "https://huggingface.co/papers/2612.46057",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Omni-modal",
+        "Architecture",
+        "Multimodal"
+      ],
+      "related": []
+    },
+    {
       "title": "PanoExchange：利用共享全景狀態進行一致的多 Agent 世界建模",
       "summary": "多 Agent 世界模型旨在從不同視角生成共享且不斷演變環境的一致觀察結果。然而，個別視角有限的覆蓋範圍使得即使在個別預測時，也很難在多個 Agent 之間維持全域一致性。PanoExchange 的提出有助於解決多視角環境下的全景一致性問題。",
       "url": "https://huggingface.co/papers/2612.47118",
@@ -1733,6 +1838,21 @@
       "related": []
     },
     {
+      "title": "從「Vibe Coding」會話紀錄中提取軟體工程基準測試",
+      "summary": "研究探討如何將開發者與 AI 協作產生的原始互動紀錄（Vibe Coding），轉化為可重現的軟體工程基準測試。這對於評估編碼代理（Coding Agents）的實際效能至關重要。",
+      "url": "https://huggingface.co/papers/2611.02440",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "SWE Bench",
+        "Vibe Coding",
+        "Coding Agents"
+      ],
+      "related": []
+    },
+    {
       "title": "[AI讀者的書架] 從詢問 AI 轉為交辦 AI — 2026年12月永豐文庫 AI 暢銷書 10 選",
       "summary": "永豐文庫公布 2026 年 12 月 AI 領域暢銷書排行榜，顯示讀者的關注點已從「如何向 AI 提問」轉變為「如何交辦 AI 工作」。其中榜首由探討 Claude Code 與規格驅動開發的書籍奪下，反映出開發工具與自動化應用的熱潮。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219028",
@@ -1744,6 +1864,21 @@
         "AI",
         "Claude Code",
         "永豐文庫"
+      ],
+      "related": []
+    },
+    {
+      "title": "權重空間編程作為編譯過程",
+      "summary": "探討讓大型語言模型直接讀取、編輯或編寫神經網路權重的技術。由於目前依賴閉源模型且缺乏形式化保證，該研究旨在解決其不透明與高成本的問題。",
+      "url": "https://huggingface.co/papers/2612.46094",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "WSP",
+        "LLM",
+        "Neural Networks"
       ],
       "related": []
     },
@@ -9627,66 +9762,6 @@
         "合規"
       ],
       "related": []
-    },
-    {
-      "title": "羅馬教宗警告 AI 風險，批評將人類生命從屬於經濟利益",
-      "summary": "羅馬教宗在聖誕訊息中對 AI 風險發出警告，批評科技發展若僅追求經濟利益與權力，將威脅人類生命尊嚴。此呼籲強調技術發展應以人為本。",
-      "url": "https://gigazine.net/news/20261228-pope-leo-warns-ai-risks-christmas/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-28T19:00:00+09:00",
-      "keywords": [
-        "AI",
-        "倫理",
-        "教宗"
-      ],
-      "related": []
-    },
-    {
-      "title": "2026 年網際網路上最危險的人物",
-      "summary": "從 AI 領袖到伊朗駭客，本文盤點了今年讓網路生活變得更加恐懼且失控的關鍵人物。這些人物的行動對網路安全與 AI 發展帶來了深遠影響。",
-      "url": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-28T10:00:00+00:00",
-      "keywords": [
-        "AI leaders",
-        "資安",
-        "駭客"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 宣稱完全證明數學難題「BSD 猜想」",
-      "summary": "OpenAI 宣稱已證明數學界七大難題之一的「BSD 猜想」，並公開相關論文與 Lean 驗證代碼。目前外部研究人員正針對其證明過程進行嚴格審查。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218912",
-      "category": "研究",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T18:32:46+09:00",
-      "keywords": [
-        "OpenAI",
-        "BSD猜想",
-        "數學"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 提升工作效率卻帶來嚴重倦怠",
-      "summary": "文章探討 AI 雖然加速了問題解決速度，卻導致工作者過度勞累與人際疏離。這種「生產力陷阱」讓工作者失去休息與社交連結，產生深層的職業倦怠感。",
-      "url": "https://news.hada.io/topic?id=39865&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T18:32:32+09:00",
-      "keywords": [
-        "AI",
-        "倦怠",
-        "生產力"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9727,15 +9802,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
-      "count": 36,
+      "count": 41,
       "error": null
     },
     "nvidia_dev": {
@@ -9779,7 +9854,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
@@ -9819,7 +9894,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 1,
+      "count": 2,
       "error": null
     }
   }
