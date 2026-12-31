@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-31T19:01:49.780658+08:00",
-  "attempted_at": "2026-12-31T19:01:49.780658+08:00",
+  "updated_at": "2026-12-31T19:31:32.587625+08:00",
+  "attempted_at": "2026-12-31T19:31:32.587625+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "WIRED 2026 年科技新聞測驗：從機器鴨到爆紅浣熊",
+      "summary": "這是一份測試讀者對 2026 年科技界混亂一年關注程度的問答測驗。透過回答 12 個問題，回顧今年發生的各種科技趣聞與重大事件。為什麼重要：有助於大眾回顧並檢視過去一年科技產業的發展與熱門話題。",
+      "url": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-31T11:00:00+00:00",
+      "keywords": [
+        "WIRED",
+        "News Quiz",
+        "2026"
+      ],
+      "related": []
+    },
     {
       "title": "泰國電信業者 True 自研 AI 基地臺能源管理系統，低流量時段最高節能 85%",
       "summary": "泰國 True 開發了結合 AI 與物聯網的 EnergySense 系統，能在低流量時段動態控制基地臺供電。目前已部署逾千座基地臺，實現顯著的節能減碳成效。",
@@ -9891,7 +9906,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "arstechnica_ai": {
