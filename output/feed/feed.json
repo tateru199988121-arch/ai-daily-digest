@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T07:31:21.318815+08:00",
-  "attempted_at": "2026-12-31T07:31:21.318815+08:00",
-  "successful_sources": 33,
+  "updated_at": "2026-12-31T08:02:16.591404+08:00",
+  "attempted_at": "2026-12-31T08:02:16.591404+08:00",
+  "successful_sources": 32,
   "entries": [
     {
       "title": "Amazon SageMaker 優化的生成式 AI 推論建議現已支援 SageMaker HyperPod 叢集",
@@ -16,6 +16,38 @@
         "HyperPod",
         "Generative AI",
         "Kubernetes"
+      ],
+      "related": []
+    },
+    {
+      "title": "繼特斯拉之後，小鵬與蔚來也加速實現整車自動駕駛晶片自研",
+      "summary": "全球車廠正加速自動駕駛 AI 晶片的內製化進程，繼特斯拉之後，中國的小鵬與蔚來也將自主研發的晶片應用於量產車中。此策略旨在降低對 NVIDIA 等外部廠商的依賴，同時達到節省生產成本與提升自動駕駛性能的雙重目標。",
+      "url": "https://zdnet.co.kr/view/?no=20261230104059",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T08:30:01+09:00",
+      "keywords": [
+        "特斯拉",
+        "小鵬",
+        "蔚來",
+        "自動駕駛晶片"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: NexDrive - 將 NAS 與雲端硬碟掛載為 Finder/檔案總管磁碟機並支援跨裝置傳輸的應用程式",
+      "summary": "NexDrive 是一款能將 NAS 與各大雲端硬碟直接掛載至 macOS Finder 或 Windows 檔案總管的應用程式。它同時提供類似 AirDrop 的 NexDrop 功能，方便開發者在多台裝置間快速傳輸檔案與剪貼簿內容。官網提供免綁定付款方式的 14 天免費試用。",
+      "url": "https://news.hada.io/topic?id=40036&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T08:04:02+09:00",
+      "keywords": [
+        "NexDrive",
+        "NAS",
+        "Finder",
+        "Windows"
       ],
       "related": []
     },
@@ -10113,431 +10145,6 @@
         "AI safety"
       ],
       "related": []
-    },
-    {
-      "title": "淺談死網理論：AI 正在摧毀網際網路",
-      "summary": "知名科技 YouTuber 探討了「死網理論」，指出 AI 生成內容正在充斥網路，逐漸摧毀傳統的網際網路生態。這引發了外界對於網路真實性與內容品質的擔憂。",
-      "url": "https://technews.tw/2026/12/28/why-the-internet-is-dying/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T00:00:51+00:00",
-      "keywords": [
-        "Dead Internet Theory",
-        "AI",
-        "Internet"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anarlog：不需會議機器人，在自己電腦上完成錄音與摘要的開源 AI 筆記",
-      "summary": "Anarlog 是 Granola 的開源替代方案，無需邀請機器人進入視訊會議，即可直接在電腦上擷取音訊並記錄會議內容。使用者可以自由選擇語音辨識與摘要的 AI 模型，並結合個人筆記來自動生成標題與摘要。",
-      "url": "https://news.hada.io/topic?id=39823&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T09:00:04+09:00",
-      "keywords": [
-        "Anarlog",
-        "開源",
-        "AI 筆記",
-        "Granola"
-      ],
-      "related": []
-    },
-    {
-      "title": "Gartner 調查：逾 9 成組織已採用 AI，僅 4 成建立正式治理架構，專業人才不足成最大障礙",
-      "summary": "Gartner 調查顯示雖然大多數組織已採用 AI，但僅有不到四成建立正式的 AI 治理架構。人才短缺、治理能力跟不上部署速度及成本衡量不足是當前主要面臨的挑戰。",
-      "url": "https://www.ithome.com.tw/news/181569",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T08:00:00+08:00",
-      "keywords": [
-        "Gartner",
-        "AI Governance",
-        "人才不足"
-      ],
-      "related": []
-    },
-    {
-      "title": "熱愛大象寫出更大數字：潛意識痕跡承載特質的含義",
-      "summary": "語言模型會在從未提及自身特質的數據中留下隱藏痕跡，研究表明這些痕跡攜帶著特質的含義，且可以從數據中被讀取。這項研究揭示了模型統計模式與語義之間的關聯，有助於進一步理解 AI 的內部表徵。",
-      "url": "https://huggingface.co/papers/2612.40074",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "Language models",
-        "semantic",
-        "AI traits"
-      ],
-      "related": []
-    },
-    {
-      "title": "SteerGen：利用資料時間策略引導 LLM agents",
-      "summary": "大型語言模型 agents 常需跨多個工具呼叫來執行任務。現有防護措施常忽略未來後果，而 SteerGen 透過資料時間策略來引導 agents。此研究有助於提升 LLM agents 處理複雜任務時的穩定性與準確度。",
-      "url": "https://huggingface.co/papers/2612.39241",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "LLM",
-        "agents",
-        "SteerGen"
-      ],
-      "related": []
-    },
-    {
-      "title": "Obs2Act：從結構化執行回饋中共同演化可重複使用的工具與任務經驗",
-      "summary": "在具身操作中重複使用執行經驗能讓 agents 無需從頭探索即可跨集數改進。現有方法多將過去軌跡總結為文字，Obs2Act 則透過結構化執行回饋來提升實體操作表現。這項技術對於機器人與具體化 AI 的持續學習非常重要。",
-      "url": "https://huggingface.co/papers/2612.40783",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "Obs2Act",
-        "embodied manipulation",
-        "agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "Speak, Plan, Switch：針對演化中的使用者意圖進行互動式動作的基準與代理框架",
-      "summary": "當使用者口頭修改正在進行的任務時，機器人必須從先前動作留下的狀態進行規劃，且無需重置環境就能切換任務。現有的視覺-語言-動作（VLA）任務切換方法通常缺乏語音互動，而音訊條件式機器人系統...",
-      "url": "https://huggingface.co/papers/2612.37610",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "VLA",
-        "robotics",
-        "interactive agent",
-        "benchmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "整合串流空間推理與重建的原生多模態大型語言模型",
-      "summary": "回答關於視訊串流的空間問題需要理解其幾何結構，而恢復深度和相機位姿能使這種理解更為明確。然而，3D重建模型只能恢復幾何而沒有推理能力，而多模態大型語言模型（MLLM）...",
-      "url": "https://huggingface.co/papers/2612.41456",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "MLLM",
-        "spatial reasoning",
-        "3D reconstruction"
-      ],
-      "related": []
-    },
-    {
-      "title": "角度排程 Muon：以明確排程取代隱式步長衰減",
-      "summary": "Muon 將動量正交化，使每個矩陣更新的範數由學習率和矩陣形狀固定。然而，我們觀察到在訓練過程中權重範數持續增長而更新範數幾乎保持常數，因此每個更新只能讓權重移動縮小的比例...",
-      "url": "https://huggingface.co/papers/2612.34357",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "Muon",
-        "optimizer",
-        "machine learning"
-      ],
-      "related": []
-    },
-    {
-      "title": "薄壁零件 CAD 代理程式的接合處證據研究",
-      "summary": "程式碼代理現在可以為 3D 掃描編寫可編輯的 CAD 程式，但在薄壁零件上常將整體形狀做對，卻把壁、肋和凸台交會的接合處弄錯。這類錯誤會影響模型的正確性與後續加工。對此研究提供了針對薄壁零件 CAD 代理的改進方向。",
-      "url": "https://huggingface.co/papers/2612.40423",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "CAD",
-        "3D scan",
-        "coding agents"
-      ],
-      "related": []
-    },
-    {
-      "title": "HOI-World：針對手物互動的聯合影片與 4D 幾何生成",
-      "summary": "預測 4D 中的手物互動（HOI）相當具有挑戰性，因為嚴重的遮擋與有限的標註使得從單一任務資料集中學習互動先驗變得很困難。大型影片生成模型則編碼了豐富的語義與動作，有助於解決此問題。",
-      "url": "https://huggingface.co/papers/2612.40471",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "HOI-World",
-        "4D geometry",
-        "video generation"
-      ],
-      "related": []
-    },
-    {
-      "title": "NumericBridge：緩解現有 GPU 與 NPU 堆疊之間的大規模數值差異",
-      "summary": "當大型語言模型在現有的 GPU 與 NPU 堆疊之間轉移時，可能會改變其預測結果與參數更新。這項研究旨在協助 AI 基礎設施工程師，解決跨軟體版本重現、診斷與修復這些數值差異耗時的問題。",
-      "url": "https://huggingface.co/papers/2612.41334",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "GPU",
-        "NPU",
-        "LLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "UniVA-Skill：用於影片製作自動化的全端 Agent 工具",
-      "summary": "雖然影片模型現在能夠渲染出可用於廣告或短片的鏡頭，但單一提示詞仍很難產出讓客戶接受的完整影片。商業作品必須遵循簡報規範，在不同鏡頭間保持製作工藝的一致性，並且在事後依然可被追溯與編輯。",
-      "url": "https://huggingface.co/papers/2612.37753",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "AI Agent",
-        "Video Production",
-        "Automation"
-      ],
-      "related": []
-    },
-    {
-      "title": "Skydive Duo：透過可微分潛在橋接實現無漂移多模態與全雙工語音",
-      "summary": "大型語言模型在處理連續感官串流時，常面臨模態橋接的挑戰。這項研究提出了可微分潛在橋接技術，在不犧牲後訓練智慧的情況下，實現無漂移的多模態與全雙工語音處理。",
-      "url": "https://huggingface.co/papers/2612.27098",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "LLM",
-        "Multimodal",
-        "Speech"
-      ],
-      "related": []
-    },
-    {
-      "title": "Basil 1B：具備推理能力的資源高效型擴散語言模型",
-      "summary": "Basil 1B 是一款從零訓練、擁有 10 億參數的區塊擴散語言模型，專注於數學、程式碼與科學推理。該模型透過高效的資源配置，僅需 1,500 H200 GPU 小時即可完成訓練。",
-      "url": "https://huggingface.co/papers/2612.37545",
-      "category": "新模型",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "Basil 1B",
-        "Diffusion Model",
-        "Reasoning"
-      ],
-      "related": []
-    },
-    {
-      "title": "用於機器人控制的運動世界模型 (MWM)",
-      "summary": "MWM 框架透過語言條件預測未來的 RGB 幀、像素運動與深度，實現機器人控制。此技術將預訓練的影像文字轉影片擴散模型應用於機器人領域，提升視覺導向的控制能力。",
-      "url": "https://huggingface.co/papers/2612.41448",
-      "category": "新模型",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "MWM",
-        "Robot Control",
-        "Diffusion Model"
-      ],
-      "related": []
-    },
-    {
-      "title": "UniLatent：跨異質影像與影片 VAE 的可擴展潛在空間對齊",
-      "summary": "UniLatent 解決了視覺生成模型中 VAE 不相容的問題，透過標準化潛在空間實現 13 種不同 VAE 的互操作性。這項技術能讓解碼器與轉換器在不同架構間無縫協作，無需額外訓練。",
-      "url": "https://huggingface.co/papers/2612.40750",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "UniLatent",
-        "VAE",
-        "Generative AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "BenchSage：從日常語言請求建立可執行的 Agent 基準測試",
-      "summary": "評估 AI agent 需要在真實環境中進行測試，但手動建立成本高昂且現有自動化方法不夠可靠。BenchSage 旨在透過日常語言請求自動建立可執行的 agent 基準測試，解決傳統評估方法的不足。這對於提升 AI agent 評估的準確性與效率具有重要研究價值。",
-      "url": "https://huggingface.co/papers/2612.40707",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "AI agents",
-        "BenchSage",
-        "Benchmarks"
-      ],
-      "related": []
-    },
-    {
-      "title": "邁向日常第一人稱視角助理：跨越日常重複經驗的記憶基準測試",
-      "summary": "這項研究探討如何利用多模態大型語言模型，打造能透過智慧眼鏡協助人類回憶日常細節的第一人稱視角助理。這能幫助使用者在充滿日常例行公事但細節不斷變化的生活中，有效延伸人類記憶。對於開發具備強大記憶與感知能力的個人 AI 助理具有重要參考價值。",
-      "url": "https://huggingface.co/papers/2612.32646",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "multimodal large language models",
-        "smart glasses",
-        "memory benchmark",
-        "egocentric assistants"
-      ],
-      "related": []
-    },
-    {
-      "title": "MinervaE：使用兩種樞紐語言訓練開源多語系 MoE 模型",
-      "summary": "這篇論文探討如何利用兩種樞紐語言來訓練開源的多語系 Mixture-of-Experts (MoE) 模型。這有助於改善現今開源大型語言模型過於偏重英文的現象，提升訓練策略的可重現性與研究價值。",
-      "url": "https://huggingface.co/papers/2612.27322",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "MinervaE",
-        "MoE",
-        "LLM",
-        "Multilingual"
-      ],
-      "related": []
-    },
-    {
-      "title": "AF-JEV：能在學習新技能同時保持聆聽的音訊忠實 JEV 模型",
-      "summary": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-      "url": "https://huggingface.co/papers/2612.38166",
-      "category": "研究",
-      "score": 7,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "AF-JEV",
-        "audio",
-        "JEV models"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI領袖書櫃：給後端開發人員的系統設計 with Claude Code",
-      "summary": "本書介紹如何透過Claude Code從零開始建立線上拍賣服務，展示事件風暴、網域驅動設計等實務應用方法。作者強調AI能快速生成程式碼，但開發人員仍需具備架構選擇與系統設計的核心能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218775",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T09:00:00+09:00",
-      "keywords": [
-        "Claude Code",
-        "後端開發",
-        "系統設計"
-      ],
-      "related": []
-    },
-    {
-      "title": "開放安全 AI 聯盟公布多項技術成果，聚焦 AI 安全評測與防護",
-      "summary": "開放安全 AI 聯盟發表了多項開源技術資源，旨在協助企業有效評估 AI 的安全風險並改善 AI 代理的防護機制。這些成果將有助於提升企業在實際部署 AI 時的安全性與合規性。",
-      "url": "https://www.ithome.com.tw/news/181538",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T08:00:00+08:00",
-      "keywords": [
-        "AI安全",
-        "開放安全AI聯盟",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "TRACER：用於量化因果世界模型誤差減少的時間響應感知校準",
-      "summary": "因果世界模型支援在相機和動作控制下進行互動式影片生成，但其擴散變壓器（DiT）骨幹網路會產生過高的記憶體佔用和嚴格的延遲瓶頸。雖然權重-啟動量化有效地減輕了這兩種成本...",
-      "url": "https://huggingface.co/papers/2612.35525",
-      "category": "研究",
-      "score": 6,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "TRACER",
-        "Quantization",
-        "Diffusion Transformer"
-      ],
-      "related": []
-    },
-    {
-      "title": "SIFT-4D：學習真實世界影片中前饋式 4D 重建與追蹤的選擇性遷移",
-      "summary": "該研究針對真實世界影片，提出名為 SIFT-4D 的方法來學習前饋式 4D 重建與追蹤的選擇性遷移。這克服了以往 4D 模型在合成資料表現良好、卻難以適應真實世界影片的挑戰。",
-      "url": "https://huggingface.co/papers/2612.40950",
-      "category": "研究",
-      "score": 6,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "SIFT-4D",
-        "4D Reconstruction",
-        "Visual Foundation Models"
-      ],
-      "related": []
-    },
-    {
-      "title": "產品誤差網路：用於美國本土雷達降雨誤差機率偏差校正的深度學習框架",
-      "summary": "研究人員提出一種深度學習框架，旨在校正美國本土地面雷達網路的降雨觀測誤差。此技術能提升氣象數據的準確性，對交通管理、航空及水文學決策具有重要意義。",
-      "url": "https://huggingface.co/papers/2612.40160",
-      "category": "研究",
-      "score": 6,
-      "source": "hf_papers",
-      "published_at": "2026-12-28T00:00:00+00:00",
-      "keywords": [
-        "Deep Learning",
-        "Radar",
-        "Precipitation"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 抬高職場新人門檻！例行工作被吸收，初階職位加速「資深化」",
-      "summary": "人工智慧快速發展，正逐步吸收職場中的例行性工作，導致科技、金融與專業服務等領域的初階職位門檻大幅提高。這迫使職場新鮮人必須具備更高階的技能才能進入市場。",
-      "url": "https://technews.tw/2026/12/28/ai-routine-tasks-entry-level-jobs-senior-managerial/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-27T23:40:21+00:00",
-      "keywords": [
-        "Employment",
-        "AI",
-        "Skills"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI企業違約避險成本飆升至歷史新高",
-      "summary": "Oracle、Amazon和Nvidia等主要AI企業的信用부도스와프（CDS）保費創下歷史新高紀錄。這反映出市場擔憂AI企業透過借貸購買的設備價值下跌，且未必能透過AI獲利來回收投資成本。",
-      "url": "https://news.hada.io/topic?id=39822&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T08:32:15+09:00",
-      "keywords": [
-        "CDS",
-        "Oracle",
-        "Nvidia",
-        "AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10582,11 +10189,11 @@
       "error": null
     },
     "hn": {
-      "count": 12,
-      "error": null
+      "count": 0,
+      "error": "ReadTimeout: The read operation timed out"
     },
     "hf_papers": {
-      "count": 37,
+      "count": 0,
       "error": null
     },
     "nvidia_dev": {
@@ -10630,7 +10237,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 36,
+      "count": 33,
       "error": null
     },
     "inside_tw": {
@@ -10638,7 +10245,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
@@ -10670,7 +10277,7 @@
       "error": null
     },
     "bluesky": {
-      "count": 3,
+      "count": 2,
       "error": null
     }
   }
