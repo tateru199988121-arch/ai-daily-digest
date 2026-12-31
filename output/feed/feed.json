@@ -1,8 +1,72 @@
 {
-  "updated_at": "2026-12-31T09:31:45.868423+08:00",
-  "attempted_at": "2026-12-31T09:31:45.868423+08:00",
+  "updated_at": "2026-12-31T10:00:56.210311+08:00",
+  "attempted_at": "2026-12-31T10:00:56.210311+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "在蛋白質結構預測被 AI 超越的研究者談數學家為何「對抗也無意義」",
+      "summary": "隨著利用 AI 解決數學未解決問題的報告接連出現，曾受 AlphaFold 影響的結構生物學家分享了其研究主題轉變的經驗。他向數學界提出建議，探討面對 AI 浪潮時科研思維與方向的調適。這反映出 AI 對基礎科學研究方法的深刻衝擊。",
+      "url": "https://gigazine.net/news/20261231-alphafold-ai-mathematicians/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:jp_gigazine",
+      "published_at": "2026-12-31T11:00:00+09:00",
+      "keywords": [
+        "AlphaFold",
+        "AI",
+        "단백질 구조",
+        "수학자"
+      ],
+      "related": []
+    },
+    {
+      "title": "KT 的「EumCube」也能預訂 KTX，換乘列車一次搞定",
+      "summary": "KT 的「全民 AI」服務 EumCube 新增了 KTX 車票預訂與支付功能。當直達車客滿或無直達班次時，系統能協助尋找並預訂換乘列車。使用者無需開啟其他鐵路專屬 App，即可在 EumCube 內完成所有行程查詢與發票購票流程。",
+      "url": "https://zdnet.co.kr/view/?no=20261231102458",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T10:24:58+09:00",
+      "keywords": [
+        "KTX",
+        "KT",
+        "이음큐브",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "將 GitHub SSH 金鑰從 Ed25519 更換為 RSA-4096",
+      "summary": "針對 GitHub 的 SSH 金鑰管理，若尚無法建立具量子抗性的 SSH 金鑰，官方建議優先考慮 P-384，若工具不支援則可將 RSA-4096 作為替代方案。這助於開發者在過渡到量子抗性安全機制的過程中維護帳號與程式碼庫安全。",
+      "url": "https://news.hada.io/topic?id=40046&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 5,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T10:01:49+09:00",
+      "keywords": [
+        "GitHub",
+        "SSH",
+        "RSA-4096",
+        "Ed25519"
+      ],
+      "related": []
+    },
+    {
+      "title": "LG 電子將於 CES 公開 AI 車載解決方案「LG Onspire」",
+      "summary": "LG 電子將在美國舉辦的 CES 2027 上公開整合車載解決方案「LG Onspire」，瞄準 AI 中心汽車（AIDV）時代。汽車產業正從軟體定義汽車（SDV）進化為設計即融入 AI 的 AIDV，該解決方案旨在整合不同的車載系統。這象徵著車用科技正加速往 AI 深度整合的方向發展。",
+      "url": "https://zdnet.co.kr/view/?no=20261231082520",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T10:00:04+09:00",
+      "keywords": [
+        "LG전자",
+        "CES",
+        "LG 온spire",
+        "AIDV"
+      ],
+      "related": []
+    },
     {
       "title": "測試 Genspark 新裝置 SecondBrain VoicePad：用按鈕與語音簡化 PC AI 操作",
       "summary": "PC作業でAIを開いて打ち込む手間、ボタンと声で減らせるか　Gensparkの新デバイスを試す",
@@ -20,6 +84,37 @@
       "related": []
     },
     {
+      "title": "SK hynix 支援 8,785 名當地青少年接受 AI 教育",
+      "summary": "SK hynix 宣布其推動的 AI 與數位教育計畫「幸福AI讀書實驗室」在指定期間內累計吸引了 8,785 人次參與。該計畫利用現有的教育與文化設施，為當地青少年提供 AI 及數位技術體驗機會。此公益活動更獲得了南韓行政安全部長官獎的肯定。",
+      "url": "https://zdnet.co.kr/view/?no=20261231090934",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T09:58:29+09:00",
+      "keywords": [
+        "SK하이닉스",
+        "AI 교육",
+        "행복AI스터디랩"
+      ],
+      "related": []
+    },
+    {
+      "title": "Foxl：在我電腦上運行的個人 AI 代理",
+      "summary": "開發者打造了 Foxl 個人 AI 代理，能利用登入的 Chrome 瀏覽器進行網頁操作、使用檔案與終端機，還能執行排程及手機端指令。它同時具備會議語音轉文字與摘要功能，若搭配 Mac 與 iPhone 甚至能代接電話。這項工具讓個人能直接運用閒置的 ChatGPT 訂閱在本地端完成各種自動化工作。",
+      "url": "https://news.hada.io/topic?id=40044&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T09:49:17+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "ChatGPT",
+        "Chrome",
+        "자동화"
+      ],
+      "related": []
+    },
+    {
       "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險的核實費率",
       "summary": "涵蓋超過100家保險公司的比價服務透過MCP等介面向AI代理開放，讓AI代理可以協助取得多家車險的核實費率。不過，實際的投保動作仍然必須由本人親自完成。",
       "url": "https://www.ithome.com.tw/news/181816",
@@ -31,6 +126,22 @@
         "MCP",
         "AI agent",
         "保險"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓文化체부 預算9兆韓元時代：AI 改變 K-content 成長公式",
+      "summary": "南韓 ICT 產業在 2026 年迎來 AI 深入產業與日常的大轉型元年，AI 半導體、雲端與實體 AI 成為成長主軸。各領域透過 AI 代理與端側 AI 重新設計商業模式，迎接全球主導權的全新時代。這對於掌握南韓未來 ICT 與內容產業的發展方向具備重要指標意義。",
+      "url": "https://zdnet.co.kr/view/?no=20261211164020",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T09:40:29+09:00",
+      "keywords": [
+        "AI",
+        "K콘텐츠",
+        "ICT",
+        "AI 에이전트"
       ],
       "related": []
     },
@@ -9706,126 +9817,6 @@
         "AI Ethics"
       ],
       "related": []
-    },
-    {
-      "title": "阿波羅八號意外拍下中國氫彈試爆，近 60 年後 AI 揭開謎團",
-      "summary": "近 60 年前美國阿波羅 8 號太空船拍下的地球影像，透過現代 AI 工具分析後，確認意外捕捉到了當年中國的氫彈試爆畫面。這項發現展現了 AI 在歷史影像考證與分析上的強大能力。",
-      "url": "https://technews.tw/2026/12/28/apollo-8-china-hydrogen-bomb-test-ai-mystery/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T02:00:17+00:00",
-      "keywords": [
-        "Apollo 8",
-        "AI Analysis",
-        "History"
-      ],
-      "related": []
-    },
-    {
-      "title": "「Claude 3D Builds」β版公開，透過自然言語從 3D 設計到動作驗證",
-      "summary": "Anthropic 公開了生成式 AI「Claude」全新功能「Claude 3D Builds」β版，讓使用者能透過自然言語對話生成與編輯 3D 模型。即使沒有 CAD 操作經驗，也能進行物理模擬、強度評估並支援 3D 列印等實物製作。",
-      "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T11:00:00+09:00",
-      "keywords": [
-        "Claude",
-        "3D Builds",
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "「官僚熬夜」將不復存在？日本政府職員使用的「國會答弁AI」實力",
-      "summary": "日本預計在 2027 年 1 月的通常國會中，全面推出由 NTT Docomo Business 協助開發的政府職員「國會答弁製作支援 AI 應用程式」。這項工具旨在大幅減輕繁重的答弁撰寫業務，實現行政單位的省力化與數位轉型。",
-      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-28T11:00:00+09:00",
-      "keywords": [
-        "NTT Docomo",
-        "國會答弁AI",
-        "政務應用"
-      ],
-      "related": []
-    },
-    {
-      "title": "微軟證實 OneDrive、SharePoint 導入 AI 代理開發，發表前仍須人工核准",
-      "summary": "微軟確認其 OneDrive 與 SharePoint 團隊已開始採用 AI 代理來協助開發工作，但在程式碼或功能正式發表前仍強制要求人工核准。這體現了微軟在 AI 自動化流程中堅持的人機協作與安全把關原則。",
-      "url": "https://technews.tw/2026/12/28/your-windows-11-pc-is-already-running-software-largely-written-by-ai/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T01:55:22+00:00",
-      "keywords": [
-        "Microsoft",
-        "AI Agent",
-        "OneDrive"
-      ],
-      "related": []
-    },
-    {
-      "title": "才宣布與鴻海合作，川崎重工社長卻直言人型機器人不適合工廠",
-      "summary": "川崎重工社長公開表示人型機器人不適合目前的工廠環境，儘管該公司才剛宣布與鴻海子公司展開合作。這反映出產業界對具體工業應用中人形機器人實用性的務實評估。",
-      "url": "https://technews.tw/2026/12/28/kawasaki-heavy-industries-humanoids/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T01:48:16+00:00",
-      "keywords": [
-        "Kawasaki",
-        "Humanoid Robot",
-        "Foxconn"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 網攻風險增，創投界大咖看好資安產業前景",
-      "summary": "隨著 AI 技術讓網攻門檻與成本大幅降低，知名創投界人士認為資安產業將成為未來幾年的重點發展方向。企業對於資安防護的投資力道預期將進一步加大。",
-      "url": "https://infosecu.technews.tw/2026/12/28/weaponized-ai-makes-cybersecurity-my-top-play-in-2027/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T01:45:43+00:00",
-      "keywords": [
-        "VC",
-        "Cybersecurity",
-        "AI Risk"
-      ],
-      "related": []
-    },
-    {
-      "title": "駭客入侵中國 50 家支付系統，企業被盜轉人民幣數百萬",
-      "summary": "中國多家第三方支付機構的結算帳戶遭到駭客利用 AI 工具入侵，造成企業數百萬人民幣損失。這顯示金融支付系統正遭受新型態智慧化網路攻擊的威脅。",
-      "url": "https://infosecu.technews.tw/2026/12/28/hackers-breach-chinese-payment-systems-millions-stolen/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T01:40:11+00:00",
-      "keywords": [
-        "Cyberattack",
-        "Payment System",
-        "AI Hacker"
-      ],
-      "related": []
-    },
-    {
-      "title": "輝達布局尖端 AI 模型，收購 Hugging Face 成關鍵拼圖",
-      "summary": "輝達執行長黃仁勳透露，輝達計畫成為前沿 AI 模型的開發者，並將透過收購 Hugging Face 來擴展其在語言模型與機器人領域的布局。這代表輝達正從單純的硬體商轉型為全方位 AI 生態系主導者。",
-      "url": "https://technews.tw/2026/12/28/nvidia-frontier-ai-models-hugging-face-acquisition/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T01:35:27+00:00",
-      "keywords": [
-        "Nvidia",
-        "Hugging Face",
-        "AI Models"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9918,7 +9909,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 24,
       "error": null
     },
     "inside_tw": {
@@ -9934,7 +9925,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
