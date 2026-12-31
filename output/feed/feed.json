@@ -1,8 +1,54 @@
 {
-  "updated_at": "2026-12-31T18:31:34.579958+08:00",
-  "attempted_at": "2026-12-31T18:31:34.579958+08:00",
+  "updated_at": "2026-12-31T19:01:49.780658+08:00",
+  "attempted_at": "2026-12-31T19:01:49.780658+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "泰國電信業者 True 自研 AI 基地臺能源管理系統，低流量時段最高節能 85%",
+      "summary": "泰國 True 開發了結合 AI 與物聯網的 EnergySense 系統，能在低流量時段動態控制基地臺供電。目前已部署逾千座基地臺，實現顯著的節能減碳成效。",
+      "url": "https://www.ithome.com.tw/news/181856",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T18:56:00+08:00",
+      "keywords": [
+        "AI",
+        "能源管理",
+        "EnergySense"
+      ],
+      "related": []
+    },
+    {
+      "title": "NSA 敦促加速後量子密碼轉型，微軟 MDASH 新增四大類密碼學檢測",
+      "summary": "美國 NSA 正推動後量子密碼轉型，微軟也擴大其 AI 代理程式碼掃描工具 MDASH 的檢測範圍。此舉旨在協助企業找出需升級的密碼學演算法與程式位置。",
+      "url": "https://www.ithome.com.tw/news/181855",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T18:35:00+08:00",
+      "keywords": [
+        "NSA",
+        "後量子密碼",
+        "MDASH",
+        "微軟"
+      ],
+      "related": []
+    },
+    {
+      "title": "護理師視角：我希望病患了解的 AI 醫療記錄器大小事",
+      "summary": "AI 醫療記錄器正逐漸進入診間協助記錄與轉錄病患對話。本文探討了其帶來的效益、潛在風險以及患者應知悉的權利。",
+      "url": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:wired_ai",
+      "published_at": "2026-12-31T10:30:00+00:00",
+      "keywords": [
+        "AI medical scribes",
+        "醫療",
+        "轉錄"
+      ],
+      "related": []
+    },
     {
       "title": "利用 AI 將深夜靈感轉化為具體產出",
       "summary": "分享者利用 Claude 在睡夢中將靈感轉化為具體內容（如地圖）的經驗。這展示了 AI 作為個人生產力工具，能有效縮短創意到實現的距離。",
@@ -15,6 +61,21 @@
         "Claude",
         "Productivity",
         "Creativity"
+      ],
+      "related": []
+    },
+    {
+      "title": "斯里蘭卡「學院」培訓數百人以 AI 生成仇恨內容淹沒英國",
+      "summary": "有報導指出斯里蘭卡出現培訓機構，專門訓練人員利用 AI 大規模生成並散布仇恨內容至英國。這突顯了生成式 AI 在網路安全與輿論操縱上的濫用風險。",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-31T09:16:33+00:00",
+      "keywords": [
+        "AI",
+        "生成式AI",
+        "資安"
       ],
       "related": []
     },
@@ -75,6 +136,21 @@
         "Claude",
         "Sift",
         "Beacon"
+      ],
+      "related": []
+    },
+    {
+      "title": "衛福部揭露數位健康臺灣 2035 願景，以 FHIR OS 邁向軟體定義醫院",
+      "summary": "衛福部提出 One OS, One Health 願景，計畫在未來十年力拼千支 App 與千條臨床規則。此舉旨在打造自主的智慧醫療生態系並發展醫療主權 AI。",
+      "url": "https://www.ithome.com.tw/news/181847",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T16:50:00+08:00",
+      "keywords": [
+        "FHIR OS",
+        "智慧醫療",
+        "AI"
       ],
       "related": []
     },
@@ -413,6 +489,21 @@
         "NIA",
         "AI Agent",
         "Trend"
+      ],
+      "related": []
+    },
+    {
+      "title": "傳 Anthropic 阻止駭客竊取 Claude 程式碼與敏感資料的行動",
+      "summary": "繼 Google 揭露 Gemini 部分程式碼遭竊後，Anthropic 也成為駭客鎖定的目標。這顯示出 AI 巨頭的程式碼與敏感資料正遭受嚴峻的安全威脅。",
+      "url": "https://www.ithome.com.tw/news/181836",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T14:09:00+08:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "安全性"
       ],
       "related": []
     },
@@ -1699,6 +1790,21 @@
         "Omni-modal",
         "Architecture",
         "Multimodal"
+      ],
+      "related": []
+    },
+    {
+      "title": "RoboVIF：機器人能依據示範來執行任務嗎？",
+      "summary": "本研究探討視覺指令跟隨（VIF），研究如何透過視覺示範推斷任務需求並完成執行。這有助於解決文字難以表達的空間與程序細節。",
+      "url": "https://huggingface.co/papers/2612.35352",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "RoboVIF",
+        "visual instruction following",
+        "AI"
       ],
       "related": []
     },
@@ -9701,51 +9807,6 @@
         "compute"
       ],
       "related": []
-    },
-    {
-      "title": "調查顯示74%消費者會避開過度使用AI生成內容的品牌",
-      "summary": "Canva與The Harris Poll共同進行的調查指出，高達74%的消費者會避開過度使用AI生成內容的品牌。然而相對地，有96%的經營者認為AI生成內容與品牌形象相符，顯示出消費者與管理層認知上的巨大落差。",
-      "url": "https://gigazine.net/news/20261228-canva-ai-report/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-28T20:00:00+09:00",
-      "keywords": [
-        "AI生成內容",
-        "品牌形象",
-        "Canva"
-      ],
-      "related": []
-    },
-    {
-      "title": "數學界的 AI 競賽正式成為最熱門話題",
-      "summary": "Math Drama Is Officially the Sexiest Drama",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-28T11:00:00+00:00",
-      "keywords": [
-        "AI",
-        "Math",
-        "2026"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國FDA將於明年1月審議乳房攝影AI自主判讀系統",
-      "summary": "醫療AI業者Whiterabbit.ai申請讓乳房攝影AI在未發現可疑跡象時直接完成篩檢報告，無需經醫師判讀。FDA將於明年1月召開專家諮詢委員會審議此案，安全性和漏診風險將是關注重點。",
-      "url": "https://www.ithome.com.tw/news/181734",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T18:55:00+08:00",
-      "keywords": [
-        "FDA",
-        "AI乳癌篩檢",
-        "醫療AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9782,19 +9843,19 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "ithome_ai": {
-      "count": 9,
+      "count": 13,
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
-      "count": 41,
+      "count": 42,
       "error": null
     },
     "nvidia_dev": {
