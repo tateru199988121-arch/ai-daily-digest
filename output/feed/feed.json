@@ -1,8 +1,56 @@
 {
-  "updated_at": "2026-12-31T16:31:17.288755+08:00",
-  "attempted_at": "2026-12-31T16:31:17.288755+08:00",
+  "updated_at": "2026-12-31T17:01:33.543328+08:00",
+  "attempted_at": "2026-12-31T17:01:33.543328+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "微軟開發者將App開發比喻為「除草」，稱傳統編碼技術已無多大用處",
+      "summary": "微軟資深開發者在一篇部落格文章中，將AI時代的軟體開發比喻為不需要特別技術的「除草」工作，並宣佈告別軟體業。這反映出AI正在削弱專業開發者的技術價值與軟體商品的價值。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219078",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T17:45:15+09:00",
+      "keywords": [
+        "微軟",
+        "軟體開發",
+        "GitHub Copilot",
+        "AI時代"
+      ],
+      "related": []
+    },
+    {
+      "title": "資安週報：政府個資外洩頻傳，Cloudflare揭露12月以來資安事件求助量暴增30倍",
+      "summary": "近期台、日、韓等政府接連爆發個資外洩與金融網攻事件，AI產業也出現Google Gemini部分程式碼遭竊及Anthropic蒐集裝置資訊等爭議。資安數據顯示，AI技術正在對整體網路攻防態勢帶來劇烈衝擊。",
+      "url": "https://www.ithome.com.tw/news/181841",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T16:38:00+08:00",
+      "keywords": [
+        "資安週報",
+        "個資外洩",
+        "Gemini",
+        "網攻"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓完成約3千個核心系統資安檢查，預計明年1月提前部署自主資安AI模型",
+      "summary": "南韓政府已完成多個關鍵基礎設施的核心資安檢查，並利用AI強化防禦。官方計畫追加運算資源，提前於2027年1月部署自主研發的資安專用AI模型，並計劃向民間開放權重。",
+      "url": "https://www.ithome.com.tw/news/181845",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T16:35:00+08:00",
+      "keywords": [
+        "南韓",
+        "資安",
+        "AI模型",
+        "基礎設施"
+      ],
+      "related": []
+    },
     {
       "title": "Google 改善 Antigravity CLI 遠端控制效率，網路壅塞時優先傳送使用者指令",
       "summary": "Google 更新了 Antigravity CLI 工具，在透過 WebRTC 遠端操作電腦時，讓使用者的操作指令享有高於背景資料同步的優先權。同時也新增了遠端代理人進度串流的逾時自動重連機制。",
@@ -15,6 +63,53 @@
         "Google",
         "Antigravity CLI",
         "WebRTC"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: Agent Dog - 集中顯示 Claude Code 與 Codex 使用量和限額的應用程式",
+      "summary": "開發者推出了一款名為Agent Dog的應用程式，能在一個畫面中整合顯示多種AI編碼工具（如Codex等）的剩餘限額與Token使用量。該應用透過讀取本地電腦記錄運作，不需額外設定API金鑰或代理。",
+      "url": "https://news.hada.io/topic?id=40066&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T17:26:24+09:00",
+      "keywords": [
+        "Agent Dog",
+        "Claude Code",
+        "AI編碼",
+        "工具"
+      ],
+      "related": []
+    },
+    {
+      "title": "分析指中國僅憑核心學習技術，不靠模型權重也能在4個月內追趕美國",
+      "summary": "研究指出，中國企業若取得美國AI的學習程式碼與演算法等核心技術，即使沒有取得模型權重，也能在4個月內縮小技術差距。這顯示僅靠半導體出口管制和保護模型權重，很難維持美國的技術優勢。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219077",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T17:16:24+09:00",
+      "keywords": [
+        "中美競爭",
+        "模型權重",
+        "AI技術"
+      ],
+      "related": []
+    },
+    {
+      "title": "Show GN: Doocom Office - 可透過語音讓AI修改的Mac版 hwp/hwpx 編輯器",
+      "summary": "開發者推出了一款專為Mac打造的hwp/hwpx文件編輯器，使用者無需安裝韓科辦公軟體，即可直接透過Claude、GPT或Gemini等AI以對話方式修改文件。此工具為開源專案，主打以對話與確認為核心的文件編輯流程。",
+      "url": "https://news.hada.io/topic?id=40065&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2026-12-31T17:11:23+09:00",
+      "keywords": [
+        "Mac",
+        "hwp",
+        "AI編輯器",
+        "開源"
       ],
       "related": []
     },
@@ -81,6 +176,21 @@
       "related": []
     },
     {
+      "title": "全球各地爆發連環駭客攻擊，法國總理稱AI使網路攻擊走向產業化",
+      "summary": "法國、新加坡與澳洲等地近日遭受前所未有規模的網攻，影響政府機關、銀行與醫院。法國總理指出，AI的發展讓網路攻擊實現了產業化，對各國的資安防禦能力帶來嚴峻考驗。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219076",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T16:28:32+09:00",
+      "keywords": [
+        "資安",
+        "網路攻擊",
+        "AI安全"
+      ],
+      "related": []
+    },
+    {
       "title": "傳 0racle 籌措高達 157 億美元資金，助 OpenAI 採購自家晶片以降低對 NVIDIA 依賴",
       "summary": "Oracle 正透過博通（Broadcom）籌措高達 157 億美元資金，協助 OpenAI 採購名為「Jalapeño」的自家推論晶片。此舉旨在減輕 OpenAI 的初期投資壓力，並逐步降低對 NVIDIA 圖形處理器（GPU）的依賴。",
       "url": "https://zdnet.co.kr/view/?no=20261231161758",
@@ -93,6 +203,21 @@
         "OpenAI",
         "Broadcom",
         "NVIDIA"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國生成式AI用戶達7.11億，突破總人口半數",
+      "summary": "中國網信部門統計顯示，生成式AI用戶規模已達7.11億人，佔總人口比例超過五成。今年前9個月內用戶激增超過1億人，顯示中老年群體的AI使用率持續增長。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219075",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T16:07:16+09:00",
+      "keywords": [
+        "中國",
+        "生成式AI",
+        "用戶規模"
       ],
       "related": []
     },
@@ -123,6 +248,21 @@
         "NAVER",
         "AI Agent",
         "SMB"
+      ],
+      "related": []
+    },
+    {
+      "title": "GPT-6.3無需重新學習即可修復其他AI，成功恢復78%性能損失",
+      "summary": "OpenAI的GPT-6.3在無需額外訓練的情況下，直接修改其他AI模型的權重來設定特定行為，並成功修復了訓練中崩潰的模型。這項研究展示了AI代理直接分析並修改另一個AI內部的能力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219065",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T15:51:42+09:00",
+      "keywords": [
+        "GPT-6.3",
+        "AI權重",
+        "模型修復"
       ],
       "related": []
     },
@@ -1349,6 +1489,36 @@
         "Diffusion models",
         "Transformers",
         "R-DiT"
+      ],
+      "related": []
+    },
+    {
+      "title": "CIPS：作為可驗證獎勵強化學習基准的正負前綴分數",
+      "summary": "本研究提出CIPS（正確-不正確前綴分數），旨在改善大型語言模型強化學習中序列級獎勵過於粗糙的問題。這項技術作為可驗證獎勵強化學習（RLVR）的基准，有助於更精細地提升模型的推理能力。",
+      "url": "https://huggingface.co/papers/2612.36549",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "RLVR",
+        "LLM",
+        "強化學習"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kinvas：利用運動畫布進行世界動作模型的3D空間接地",
+      "summary": "世界動作模型（WAMs）通常僅從外觀學習聯合到像素的映射，缺乏明確的3D空間接地。本研究透過結合機器人自身已知的運動學與相機參數，提升世界動作模型的空間理解能力。",
+      "url": "https://huggingface.co/papers/2612.44926",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "World Action Models",
+        "機器人",
+        "3D空間"
       ],
       "related": []
     },
@@ -9443,83 +9613,6 @@
         "AI 審查"
       ],
       "related": []
-    },
-    {
-      "title": "利用 Claude 在 20 分鐘內模仿未發行遊戲，引發獨立開發者反彈",
-      "summary": "知名實況主 xQc 利用 Anthropic 的 Claude 模型，在 20 分鐘內重現了一位獨立開發者花費一年多製作的未發行遊戲核心玩法。這引發了外界擔憂，隨著 AI 讓遊戲開發變得更容易，遊戲試玩版恐遭惡意模仿。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218932",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T17:56:11+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "遊戲開發",
-        "獨立遊戲"
-      ],
-      "related": []
-    },
-    {
-      "title": "猜字遊戲能控制 AI 嗎？",
-      "summary": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-28T08:55:00+00:00",
-      "keywords": [
-        "Perplexity",
-        "AI models",
-        "capabilities"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國文體部展望 2027 年七大社會文化趨勢",
-      "summary": "韓國文體部透過分析 5 億筆大數據，指出 AI 普及後人類判斷力與專業性更顯重要。趨勢顯示大眾在消費與休閒上更重視個人體驗與生活文化。",
-      "url": "https://zdnet.co.kr/view/?no=20261228174725",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T17:47:25+09:00",
-      "keywords": [
-        "大數據",
-        "AI",
-        "社會趨勢"
-      ],
-      "related": []
-    },
-    {
-      "title": "筆電上執行的 AI：與最先進模型的coding與推理差距僅 5 到 7 個月",
-      "summary": "Epoch AI 的研究顯示，小型的開源權重模型在綜合性能上追趕最先進模型平均需時 11.2 個月，但在編碼與科學推理領域差距僅剩 5 到 7 個月。這意味著許多工作無須依賴雲端大型模型，在筆電端即可達到相當顯著的成果。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218937",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T17:45:05+09:00",
-      "keywords": [
-        "Epoch AI",
-        "開源模型",
-        "小型模型",
-        "AI 效能"
-      ],
-      "related": []
-    },
-    {
-      "title": "BornAI 推動自主無人系統零件國產化",
-      "summary": "BornAI 聯合七家韓國企業，共同推動自主無人系統核心零件的國產化。此合作旨在提升無人載具在軟體與硬體整合上的自主性與競爭力。",
-      "url": "https://zdnet.co.kr/view/?no=20261228173903",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T17:39:10+09:00",
-      "keywords": [
-        "BornAI",
-        "無人系統",
-        "國產化"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9560,7 +9653,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "hn": {
@@ -9568,7 +9661,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 30,
+      "count": 32,
       "error": null
     },
     "nvidia_dev": {
@@ -9612,7 +9705,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 6,
+      "count": 1,
       "error": null
     },
     "inside_tw": {
