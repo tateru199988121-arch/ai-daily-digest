@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-01T07:01:43.877112+08:00",
-  "attempted_at": "2027-01-01T07:01:43.877112+08:00",
+  "updated_at": "2027-01-01T07:30:56.003557+08:00",
+  "attempted_at": "2027-01-01T07:30:56.003557+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "圖解看懂「AI變革」的疑問：與DX的區別、不只依賴IT部門的推動體制",
+      "summary": "本文透過圖解探討AI時代所強調的「AI變革」（AX）與傳統DX有何不同，並解析如何建立不完全依賴資訊系統部門的AI推動體制。這有助於企業釐清在AI導入過程中的組織轉型方向。",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/01/news005.html",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2027-01-01T08:00:00+09:00",
+      "keywords": [
+        "AI変革",
+        "DX",
+        "AX"
+      ],
+      "related": []
+    },
     {
       "title": "AI 攻擊工具 ARTEX 留下的日誌痕跡與應對方法",
       "summary": "ARTEX 是一個由 AI 代理執行大部分作業的開源滲透測試工具，在 GitHub 公開後迅速遭到惡意濫用。由於它使用如 nmap 和 curl 等一般工具，防守方需透過請求的順序、間隔與錯誤來進行辨識與應對。",
@@ -15,6 +30,21 @@
         "ARTEX",
         "AI agent",
         "資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "誠實的錯誤還是詐欺？AI對科學論文的審查引發了一系列問題",
+      "summary": "人工智慧對科學論文進行審查，意外引發了關於誠實錯誤與造假欺詐之間的界線等諸多問題。這項應用的發展不僅改變了學術審查的方式，也對科學界的誠信標準帶來了新的挑戰。",
+      "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-31T22:05:10+00:00",
+      "keywords": [
+        "AI audits",
+        "scientific papers",
+        "research"
       ],
       "related": []
     },
@@ -10417,21 +10447,6 @@
         "核心開發"
       ],
       "related": []
-    },
-    {
-      "title": "Jinhaksa Catch 擴大導入實務型 AI 檢測，應用於大學教育與企業招聘",
-      "summary": "Jinhaksa Catch 推出的 AX 職務能力檢測在推出 4 個月內已導入 20 家大學與企業。該檢測採用 100% 實作方式，要求應試者在 80 分鐘內透過 Claude Code 與 AI 合作完成實際工作任務。",
-      "url": "https://zdnet.co.kr/view/?no=20261229082422",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T08:24:22+09:00",
-      "keywords": [
-        "Jinhaksa Catch",
-        "Claude Code",
-        "AI 檢測"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10496,7 +10511,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "pytorch": {
@@ -10524,7 +10539,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 32,
+      "count": 29,
       "error": null
     },
     "inside_tw": {
@@ -10532,7 +10547,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "jp_publickey": {
