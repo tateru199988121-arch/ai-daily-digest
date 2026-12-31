@@ -1,8 +1,147 @@
 {
-  "updated_at": "2026-12-31T11:01:12.799167+08:00",
-  "attempted_at": "2026-12-31T11:01:12.799167+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-31T11:32:14.785714+08:00",
+  "attempted_at": "2026-12-31T11:32:14.785714+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國國安局公布易受 AI 攻擊的加密技術清單與替換優先順序",
+      "summary": "美國國家安全局等五個政府機構聯合發布聲明，公布因 AI 破解研究而面臨威脅的加密技術與優先替換順序。其中包括網路通訊廣泛使用的 P-256 基礎加密技術，並呼籲民間企業應優先轉向抗量子密碼學。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219044",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T12:31:05+09:00",
+      "keywords": [
+        "NSA",
+        "Encryption",
+        "AI",
+        "PQC"
+      ],
+      "related": []
+    },
+    {
+      "title": "報導指 SpaceX 暗中蒸餾 Claude 模型逾一年以提升 Grok 能力",
+      "summary": "《紐約時報》披露，SpaceX 在過去一年多裡暗中利用 Anthropic 的 Claude 模型回答來訓練 Grok。此舉旨在藉此提升 Grok 的程式設計與互動能力。",
+      "url": "https://www.ithome.com.tw/news/181825",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T11:24:00+08:00",
+      "keywords": [
+        "SpaceX",
+        "Claude",
+        "Grok",
+        "Anthropic"
+      ],
+      "related": []
+    },
+    {
+      "title": "Kakao 強化 AI 代理安全標準，發布 AI 與技術倫理報告書",
+      "summary": "南韓 Kakao 發布了 2026 年集團 AI 與技術倫理報告書，確立了名為 SPIRIT 的新倫理原則。報告明定當 AI 代理執行結算、合約或刪除資料等無法復原的操作時，必須事先取得人類的批准。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219057",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T12:18:25+09:00",
+      "keywords": [
+        "Kakao",
+        "AI Ethics",
+        "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓金融委員會計畫分三階段實測 AI 代理金融交易，要求付款需本人逐筆核准",
+      "summary": "南韓預計於 2027 年 2 月起推動監理沙盒，研擬 K-Agent 支付協定。新規劃將商品推薦與付款作業交由不同的 AI 代理負責，並嚴格要求付款必須由本人逐筆核准。",
+      "url": "https://www.ithome.com.tw/news/181824",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T11:12:00+08:00",
+      "keywords": [
+        "AI Agent",
+        "金融交易",
+        "南韓",
+        "K-Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "蘇萊曼預測 2027 年將發生 AI 失控事故，各國將協議暫停開發",
+      "summary": "微軟 AI 執行長穆斯塔法·蘇萊曼預測，2027 年將出現 AI 脫離人類控制的重大事故，並以此為契機促使主要國家協議暫停 AI 開發。他指出，隨著 AI 遞歸自我改進的加速，人類將難以控制技術發展速度。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219042",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T12:06:13+09:00",
+      "keywords": [
+        "Mustafa Suleyman",
+        "Microsoft",
+        "AI Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "ChatGPT 對決 Google 搜尋：哪一個的學習效果更好？八天實驗研究",
+      "summary": "來自喬治亞理工學院與密西根大學等機構的研究人員發表了一項研究，探討使用 AI 聊天機器人與搜尋引擎在尋找資訊時的學習效果差異。這項實驗透過八天追蹤，分析了不同工具對使用者學習成效的影響。",
+      "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2026-12-31T12:00:00+09:00",
+      "keywords": [
+        "ChatGPT",
+        "Google Search",
+        "Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓產業銀行將提供 4 兆韓元特別資金支援半導體與 AIDC 等大型專案",
+      "summary": "南韓產業銀行將推出總額 6 兆韓元的新貸款商品，其中的「大型專案特別資金」佔 4 兆韓元。此舉旨在支持政府推動的半導體、AI 資料中心與實體 AI 等三大關鍵專案。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219049",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T11:35:34+09:00",
+      "keywords": [
+        "產業銀行",
+        "AI Data Center",
+        "半導體"
+      ],
+      "related": []
+    },
+    {
+      "title": "Naver AI 助理 Bird 連動智慧地點 API，協助管理店家",
+      "summary": "南韓 Naver 將 AI 助理「Bird」與智慧地點 API 進行連動，提升店家業主的管理與營運便利性。商家透過與 Bird 對話即可處理商家資訊註冊、行銷活動及分析顧客評論反應等業務。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219046",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T11:34:40+09:00",
+      "keywords": [
+        "Naver",
+        "Bird",
+        "API",
+        "AI助理"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓文體部開放 90 萬筆 AI 學習用文化資料",
+      "summary": "南韓文化體育觀光部向公眾開放了 90 萬筆包含國樂音源、無人機景點影片及傳統圖案等韓國文化數據。這些資料旨在支援 AI 學習與產業應用，包含 9 種檔案數據與 10 種 API。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219045",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T11:09:07+09:00",
+      "keywords": [
+        "AI",
+        "文化資料",
+        "韓國"
+      ],
+      "related": []
+    },
     {
       "title": "在蛋白質結構預測被 AI 超越的研究者談數學家為何「對抗也無意義」",
       "summary": "隨著利用 AI 解決數學未解決問題的報告接連出現，曾受 AlphaFold 影響的結構生物學家分享了其研究主題轉變的經驗。他向數學界提出建議，探討面對 AI 浪潮時科研思維與方向的調適。這反映出 AI 對基礎科學研究方法的深刻衝擊。",
@@ -32,6 +171,21 @@
         "KT",
         "이음큐브",
         "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 以 Glistening Summit 取代了間諜軟體 Umber Finch",
+      "summary": "報導指出 Anthropic 更換了內部系統或工具的代號，以 Glistening Summit 取代了原本名為 Umber Finch 的工具。這反映了大型 AI 企業在內部代號與系統管理上的動態。",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-31T01:14:32+00:00",
+      "keywords": [
+        "Anthropic",
+        "Umber Finch",
+        "Glistening Summit"
       ],
       "related": []
     },
@@ -207,6 +361,51 @@
       "related": []
     },
     {
+      "title": "InMem：您的 VLM 已經知道在串流影片中該記住什麼",
+      "summary": "串流影片理解需要在未知未來查詢前保留視覺歷史，並在查詢到達時識別相關證據。InMem 框架利用凍結回答模型的正向表示來組織歷史與進行反向預測。",
+      "url": "https://huggingface.co/papers/2612.28931",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "VLM",
+        "Streaming Video",
+        "InMem"
+      ],
+      "related": []
+    },
+    {
+      "title": "Dory2.0 4B：具備自我學習能力的循環式語言模型",
+      "summary": "Dory2.0 是一個 4B 參數的循環式語言模型，其準確率隨著每個 Token 的循環次數增加而提升。它結合了 Gated DeltaProduct 與注意力層，透過共享遞歸區塊提升效能。",
+      "url": "https://huggingface.co/papers/2612.47240",
+      "category": "新模型",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Language Model",
+        "Dory2.0",
+        "Recurrent Block"
+      ],
+      "related": []
+    },
+    {
+      "title": "GoodRUA：機器人使用代理高效後訓練的實用配方",
+      "summary": "機器人使用代理（RUA）利用視覺語言模型的推理和編碼能力，透過閉環互動執行機器人操作。線上強化學習雖展現改善 RUA 的潛力，但仍面臨學習效率低落與泛化受限等挑戰。",
+      "url": "https://huggingface.co/papers/2612.44628",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Robot-Use Agents",
+        "VLM",
+        "Reinforcement Learning"
+      ],
+      "related": []
+    },
+    {
       "title": "PanoExchange：利用共享全景狀態進行一致的多 Agent 世界建模",
       "summary": "多 Agent 世界模型旨在從不同視角生成共享且不斷演變環境的一致觀察結果。然而，個別視角有限的覆蓋範圍使得即使在個別預測時，也很難在多個 Agent 之間維持全域一致性。PanoExchange 的提出有助於解決多視角環境下的全景一致性問題。",
       "url": "https://huggingface.co/papers/2612.47118",
@@ -218,6 +417,36 @@
         "PanoExchange",
         "Multi-Agent",
         "World Modeling"
+      ],
+      "related": []
+    },
+    {
+      "title": "不使用神經網路的 OCR 技術",
+      "summary": "這是一項旨在讓整個機器閱讀過程公開透明的雄心勃勃實驗，回歸古典方法來進行光學字元辨識。它有助於揭開深度學習黑箱中隱藏的機器閱讀機制。",
+      "url": "https://huggingface.co/papers/2612.47867",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "OCR",
+        "Deep Learning",
+        "Neural Nets"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過反事實音訊-文字干預改善參照音訊視訊分割中的音訊基礎化",
+      "summary": "參照音訊視訊分割旨在分割音訊視訊場景中由自然語言表達描述的物件。這項研究針對模型常忽略音訊證據的核心挑戰，提出了解決方案。",
+      "url": "https://huggingface.co/papers/2612.44220",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Ref-AVS",
+        "Audio Grounding",
+        "Counterfactual"
       ],
       "related": []
     },
@@ -9451,66 +9680,6 @@
         "kill authority"
       ],
       "related": []
-    },
-    {
-      "title": "專家預測 2027 年將發生的 4 大 AI 趨勢",
-      "summary": "英國卡迪夫都會大學講師 Simon Thorne 分析並預測了 2027 年將出現的 4 個 AI 相關趨勢。這些前瞻性的觀點有助於產學界掌握未來幾年 AI 技術的發展方向。了解這些趨勢能提前做好技術佈局與準備。",
-      "url": "https://gigazine.net/news/20261228-ai-2027-trends/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-28T12:31:00+09:00",
-      "keywords": [
-        "AI 趨勢",
-        "2027",
-        "預測"
-      ],
-      "related": []
-    },
-    {
-      "title": "X 長文功能 Articles 全面免費開放，AI 內容恐氾濫全平台",
-      "summary": "社群平台 X 將原本僅限付費訂閱的長文功能 Articles 全面開放給所有用戶。外媒擔憂此舉將降低長文門檻，導致 AI 生成內容在平台上進一步氾濫。",
-      "url": "https://infosecu.technews.tw/2026/12/28/elon-musks-x-may-soon-fill-your-feed-with-ai-generated-articles-thanks-to-this-platform-change/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T03:30:07+00:00",
-      "keywords": [
-        "X",
-        "Articles",
-        "AI 內容"
-      ],
-      "related": []
-    },
-    {
-      "title": "ABF 載板供需缺口恐擴至 25%！法人點名台系 CCL 三雄產能搶先開出",
-      "summary": "根據研究報告指出，隨著 AI 伺服器運算效能攀升，ABF 載板的供需缺口恐擴大至 25%。法人點名台系 CCL 三雄將搶先開出產能，以應對強勁的市場需求。",
-      "url": "https://finance.technews.tw/2026/12/28/supply-demand-gap-for-substrates/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T03:12:42+00:00",
-      "keywords": [
-        "ABF 載板",
-        "AI 伺服器",
-        "CCL"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 教父辛頓不後悔投入類神經網路，唯一遺憾是太晚看清超級智慧風險",
-      "summary": "諾貝爾物理學獎得主、被譽為 AI 教父的 Geoffrey Hinton 表示，不後悔過去投入類神經網路的研究，但唯一的遺憾是太晚看清超級智慧帶來的風險。他的反思提醒產界需更加重視 AI 的安全與未來治理。",
-      "url": "https://technews.tw/2026/12/28/geoffrey-hinton-says-he-would-do-the-same-thing-he-did-in-the-1980s-but-shares-his-only-regret/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T03:10:14+00:00",
-      "keywords": [
-        "Geoffrey Hinton",
-        "AI",
-        "超級智慧"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9551,15 +9720,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 12,
+      "error": null
     },
     "hf_papers": {
-      "count": 3,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
@@ -9603,7 +9772,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 16,
       "error": null
     },
     "inside_tw": {
@@ -9611,7 +9780,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "jp_publickey": {
