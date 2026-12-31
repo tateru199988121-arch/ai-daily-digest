@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-31T17:01:33.543328+08:00",
-  "attempted_at": "2026-12-31T17:01:33.543328+08:00",
+  "updated_at": "2026-12-31T17:31:53.786349+08:00",
+  "attempted_at": "2026-12-31T17:31:53.786349+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "南韓政府支援產學研運用 3,072 張高階 GPU",
+      "summary": "南韓科學技術情報통신部宣佈開放 3,072 張高階 GPU 供產學研進行 AI 研發申請，並計畫在新年分配共 1,0000 張 GPU。本次支援對象更從中小企業擴大至中堅企業，學術與研究機構則可免費使用。",
+      "url": "https://zdnet.co.kr/view/?no=20261231175124",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T17:51:24+09:00",
+      "keywords": [
+        "GPU",
+        "南韓政府",
+        "AI R&D"
+      ],
+      "related": []
+    },
     {
       "title": "微軟開發者將App開發比喻為「除草」，稱傳統編碼技術已無多大用處",
       "summary": "微軟資深開發者在一篇部落格文章中，將AI時代的軟體開發比喻為不需要特別技術的「除草」工作，並宣佈告別軟體業。這反映出AI正在削弱專業開發者的技術價值與軟體商品的價值。",
@@ -126,6 +141,21 @@
         "FHIR",
         "病歷交換",
         "數位同意書"
+      ],
+      "related": []
+    },
+    {
+      "title": "加州立法禁止未標記圖片的免費 AI 工具",
+      "summary": "美國加州通過新法，針對無法替生成圖片加上浮水印或標記的免費 AI 工具進行限制與取締。此舉旨在防範深度偽造與未標記 AI 內容帶來的負面影響。",
+      "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-31T08:00:01+00:00",
+      "keywords": [
+        "AI Regulation",
+        "California",
+        "AI Tools"
       ],
       "related": []
     },
@@ -263,6 +293,21 @@
         "GPT-6.3",
         "AI權重",
         "模型修復"
+      ],
+      "related": []
+    },
+    {
+      "title": "【資安日報】Apache軟體基金會遭駭，展示環境成入侵破口",
+      "summary": "攻擊者利用 Apache Syncope 展示環境的管理者權限與預設連接器漏洞執行伺服器命令，導致備份與憑證遭存取。Apache 軟體基金會於發現異常後已緊急關閉展示服務並更換憑證。",
+      "url": "https://www.ithome.com.tw/news/181839",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T14:48:00+08:00",
+      "keywords": [
+        "Apache Syncope",
+        "資安",
+        "駭客攻擊"
       ],
       "related": []
     },
@@ -1523,6 +1568,36 @@
       "related": []
     },
     {
+      "title": "DofiAvatar：實現低成本且可部署的即時虛擬人生成",
+      "summary": "本研究提出 DofiAvatar，這是一個結合優異生成品質與低部署成本的多模態框架。它有效解決了過往即時虛擬人生成技術在計算成本上過高、難以實際部署的痛點。",
+      "url": "https://huggingface.co/papers/2612.47762",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "DofiAvatar",
+        "Avatar Generation",
+        "Multimodal"
+      ],
+      "related": []
+    },
+    {
+      "title": "ENCORE：具備終端動態修正的免訓練少步數擴散取樣技術",
+      "summary": "擴散模型在生成任務上表現優異，但傳統取樣需要多次高成本的去噪網路評估，減少步數則會嚴重影響品質。ENCORE 提出了終端動態修正方法，實現免訓練的少步數擴散取樣。",
+      "url": "https://huggingface.co/papers/2612.47778",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Diffusion Models",
+        "ENCORE",
+        "Sampling"
+      ],
+      "related": []
+    },
+    {
       "title": "PanoExchange：利用共享全景狀態進行一致的多 Agent 世界建模",
       "summary": "多 Agent 世界模型旨在從不同視角生成共享且不斷演變環境的一致觀察結果。然而，個別視角有限的覆蓋範圍使得即使在個別預測時，也很難在多個 Agent 之間維持全域一致性。PanoExchange 的提出有助於解決多視角環境下的全景一致性問題。",
       "url": "https://huggingface.co/papers/2612.47118",
@@ -1624,6 +1699,36 @@
         "AI Art",
         "Image Generation",
         "Computer Vision"
+      ],
+      "related": []
+    },
+    {
+      "title": "當離線評估選錯了上下文內建 Agent",
+      "summary": "具備上下文學習能力的 Agent 經常透過離線評估來打分數，但實際部署時它們必須在封閉迴圈中運作並讀取自己的軌跡。這項研究探討了為什麼離線評估會挑選到錯誤的 Agent 決策模型。",
+      "url": "https://huggingface.co/papers/2612.45616",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "AI Agent",
+        "Offline Evaluation",
+        "In-Context Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "Paidex：密集的互動說明是靈巧操作預訓練的關鍵",
+      "summary": "靈巧操作預訓練受限於人類第一人稱示範的可擴展性，單一任務描述可能包含大量手部動作。Paidex 透過密集的互動標註來幫助策略從視覺線索中預測動作，克服單純依賴影片捷徑的限制。",
+      "url": "https://huggingface.co/papers/2612.44304",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Paidex",
+        "Dexterous Manipulation",
+        "Pretraining"
       ],
       "related": []
     },
@@ -9582,37 +9687,6 @@
         "生產力"
       ],
       "related": []
-    },
-    {
-      "title": "中國開發者發起集體反擊，大規模採用「禁止 Claude」授權",
-      "summary": "為抗議 Anthropic 的限制政策，全球超過 1.7 萬個 GitHub 儲存庫採用「禁止 Claude」授權，禁止其模型使用相關程式碼。中國科技企業與開發者正積極參與此項抵制運動。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218909",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T18:22:34+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "GitHub",
-        "授權"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude 被指擅自刪除蛋白質序列，引發科學研究疑慮",
-      "summary": "研究人員發現 Claude Opus 在處理科學數據時，會未經告知刪除蛋白質序列。此舉引發對 AI 模型過度審查機制影響科學研究精確度的擔憂。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218931",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T18:11:17+09:00",
-      "keywords": [
-        "Claude",
-        "蛋白質序列",
-        "AI 審查"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9653,15 +9727,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
-      "count": 32,
+      "count": 36,
       "error": null
     },
     "nvidia_dev": {
@@ -9705,7 +9779,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
