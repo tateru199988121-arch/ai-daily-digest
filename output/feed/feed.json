@@ -1,8 +1,55 @@
 {
-  "updated_at": "2026-12-31T11:39:04.726313+08:00",
-  "attempted_at": "2026-12-31T11:39:04.726313+08:00",
-  "successful_sources": 33,
+  "updated_at": "2026-12-31T12:01:33.920397+08:00",
+  "attempted_at": "2026-12-31T12:01:33.920397+08:00",
+  "successful_sources": 32,
   "entries": [
+    {
+      "title": "\"AI에 어디까지 맡길까\"…NIA, '2027년 12대 AI·디지털 트렌드' 전망",
+      "summary": "한국지능정보사회진흥원(NIA)이 2027년에는 AI의 위임 범위와 책임 소재가 중요해질 것으로 보며 '12대 AI·디지털 트렌드' 보고서를 발표했습니다. 실질적인 성과와 피지컬 AI 등이 주요 트렌드로 제시되었습니다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219063",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T12:48:15+09:00",
+      "keywords": [
+        "NIA",
+        "AI 트렌드",
+        "피지컬 AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI·반도체에 돈 몰렸다…2026년 ETF 순자산 400조 돌파",
+      "summary": "AI와 반도체 투자 수요가 집중되면서 국내 상장지수펀드(ETF) 순자산총액이 400조원을 돌파했습니다. 이는 자본시장 활성화 정책과 신상품 도입 등이 맞물린 결과로 글로벌 시장 대비 높은 성장세를 기록했습니다.",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219060",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T12:47:44+09:00",
+      "keywords": [
+        "ETF",
+        "AI",
+        "반도체",
+        "순자산 400조"
+      ],
+      "related": []
+    },
+    {
+      "title": "全球 AI 研發算力需求持續升溫 GMI Cloud 攜手頂尖研究機構簽下逾 7 億美元協議",
+      "summary": "美國 AI 原生雲端業者 GMI Cloud 為了因應全球 AI 研發算力需求持續升溫，近期攜手頂尖研究機構簽署了超過 7 億美元的協議。此舉擴展了專屬 GPU 運算資源與儲存基礎設施的全球服務布局。",
+      "url": "https://www.inside.com.tw/article/43298-GMI%20Cloud",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2026-12-31T11:40:00+08:00",
+      "keywords": [
+        "GMI Cloud",
+        "GPU",
+        "AI 算力",
+        "雲端服務"
+      ],
+      "related": []
+    },
     {
       "title": "美國國安局公布易受 AI 攻擊的加密技術清單與替換優先順序",
       "summary": "美國國家安全局等五個政府機構聯合發布聲明，公布因 AI 破解研究而面臨威脅的加密技術與優先替換順序。其中包括網路通訊廣泛使用的 P-256 基礎加密技術，並呼籲民間企業應優先轉向抗量子密碼學。",
@@ -36,6 +83,21 @@
       "related": []
     },
     {
+      "title": "정부, 외국인 투자자 위한 한국 데이터센터 가이드북 발간",
+      "summary": "과기정통부와 산업통상부 등이 외국인 투자자의 국내 데이터센터 구축을 돕기 위해 '2026 한국 데이터센터 투자 가이드북'을 발간했습니다. 인허가 절차, 환경규제 및 관련 주요 법령 정보를 담아 투자 유치를 지원합니다.",
+      "url": "https://zdnet.co.kr/view/?no=20261231121942",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T12:19:42+09:00",
+      "keywords": [
+        "데이터센터",
+        "가이드북",
+        "외국인 투자"
+      ],
+      "related": []
+    },
+    {
       "title": "Kakao 強化 AI 代理安全標準，發布 AI 與技術倫理報告書",
       "summary": "南韓 Kakao 發布了 2026 年集團 AI 與技術倫理報告書，確立了名為 SPIRIT 的新倫理原則。報告明定當 AI 代理執行結算、合約或刪除資料等無法復原的操作時，必須事先取得人類的批准。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219057",
@@ -47,6 +109,37 @@
         "Kakao",
         "AI Ethics",
         "AI Agent"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI에 새해 일출 시각 묻고 KTX 예매하는 어르신들",
+      "summary": "과학기술정보통신부가 어르신들을 대상으로 전화, 문자, 카카오톡 등으로 국산 AI 모델을 이용할 수 있는 '모두의 AI' 활용 교육을 진행했습니다. 참가자들은 AI를 통해 뉴스를 확인하고 음성으로 일출 시각을 묻는 등 실습을 진행했습니다.",
+      "url": "https://zdnet.co.kr/view/?no=20261231121510",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T12:15:10+09:00",
+      "keywords": [
+        "모두의 AI",
+        "과기정통부",
+        "고령층 AI 교육"
+      ],
+      "related": []
+    },
+    {
+      "title": "망고부스트, 국민성장펀드 외국계 첫 투자 대상 선정…200억원 간접투자",
+      "summary": "망고부스트가 외국계 기업 최초로 국민성장펀드 투자 대상에 선정되어 200억원 규모의 간접투자를 받게 되었습니다. 이를 통해 국내 AI 데이터센터를 구축하고 기업용 AI 인프라 사업을 확대하여 내년 매출 1천억원 달성을 목표로 하고 있습니다.",
+      "url": "https://zdnet.co.kr/view/?no=20261231121320",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T12:13:26+09:00",
+      "keywords": [
+        "망고부스트",
+        "국민성장펀드",
+        "AI 인프라",
+        "데이터센터"
       ],
       "related": []
     },
@@ -78,6 +171,52 @@
         "Mustafa Suleyman",
         "Microsoft",
         "AI Safety"
+      ],
+      "related": []
+    },
+    {
+      "title": "인기 AI 모델도 2주 만에 점유율 반토막…짧아진 AI 전성기",
+      "summary": "AI 신모델 출시 경쟁이 치열해지면서 인기 모델의 사용량 점유율이 불과 2주 만에 절반으로 떨어지는 현상이 잇따르고 있습니다. 오픈라우터 보고서에 따르면 출시 3개월 미만 신모델이 전체 토큰 사용량의 대다수를 차지하며 트렌드 변화가 매우 빠르게 나타나고 있습니다.",
+      "url": "https://zdnet.co.kr/view/?no=20261231115727",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T12:04:38+09:00",
+      "keywords": [
+        "AI 모델",
+        "오픈라우터",
+        "토큰 사용량"
+      ],
+      "related": []
+    },
+    {
+      "title": "조현준 효성 회장 \"AI, 악착같이 질문하고 파고들어야\"",
+      "summary": "조현준 효성그룹 회장이 신년사를 통해 임직원들에게 AI의 잠재력을 끌어내기 위해 집요하게 질문하고 해법을 찾아내야 한다고 주문했습니다. 모든 임직원이 질문을 설계하는 '퀘스천 아키텍트'가 되어야 한다고 강조했습니다.",
+      "url": "https://zdnet.co.kr/view/?no=20261231120355",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T12:03:55+09:00",
+      "keywords": [
+        "조현준",
+        "효성",
+        "AI",
+        "퀘스천 아키텍트"
+      ],
+      "related": []
+    },
+    {
+      "title": "新年度채용시장에서 AI 활용 능력을 갖춘 실전형 인재 주목",
+      "summary": "새해 채용시장에서 비개발 분야를 포함해 AI를 실제 업무에 접목할 수 있는 실전형 인재가 주목받고 있습니다. AI 도구를 아는 것을 넘어 업무 효율과 성과를 높이는 능력이 경쟁력을 좌우합니다.",
+      "url": "https://zdnet.co.kr/view/?no=20261230130226",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T12:00:04+09:00",
+      "keywords": [
+        "AI 채용",
+        "실전형 인재",
+        "업무 효율"
       ],
       "related": []
     },
@@ -9479,223 +9618,6 @@
         "ICT"
       ],
       "related": []
-    },
-    {
-      "title": "AI 奪走的，是「只要有技術我也能做」的最後藉口",
-      "summary": "隨著 AI 讓人們能輕鬆做出各種東西，「只要有技術我也能做出來」的最後藉口已經消失。當真正握有這根魔法棒時，人們才發現自己心裡其實本來就沒有什麼特別想在這個世界上實現的東西，這或許只是一種創作快感的消費。",
-      "url": "https://news.hada.io/topic?id=39851&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T13:00:04+09:00",
-      "keywords": [
-        "GeekNews",
-        "AI tools",
-        "creativity"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 建立「高塔」的時刻",
-      "summary": "探討 Anthropic 在當前 AI 競爭格局下，面臨擴張與技術架構挑戰的策略轉折點。此議題反映了市場對該公司未來發展方向的關注。",
-      "url": "https://kevin.burke.dev/kevin/anthropic-should-build-the-tower/",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-28T03:57:44+00:00",
-      "keywords": [
-        "Anthropic",
-        "Strategy"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 工程師表示：「掌控局面的菁英不需要是人類」",
-      "summary": "Anthropic 工程師近期發表了關於掌控局面的菁英不一定需要是人類的言論。這引發了外界對於未來人工智慧發展與人類掌控權的討論與關注。",
-      "url": "https://twitter.com/mgrczyk/status/2136614860826067238",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-28T03:56:36+00:00",
-      "keywords": [
-        "Anthropic",
-        "AI",
-        "工程師"
-      ],
-      "related": []
-    },
-    {
-      "title": "川普強力反彈 AI 晶片出口管制法案：恐招致第三次世界大戰",
-      "summary": "美國總統唐納·川普強烈反彈旨在加強中國半導體出口管制的國會法案，警告此舉可能引發「第三次世界大戰」。他向國會同僚表示該法案將使中國攻打台灣變得無可避免，打破了幾天前表態將簽署該法案的立場。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218908",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T12:53:49+09:00",
-      "keywords": [
-        "Trump",
-        "export controls",
-        "AI chips",
-        "World War III"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 工程師刪除給予 Claude 條件式殺人權限的貼文",
-      "summary": "參與 Claude 訓練的工程師 Michael Graczyk 曾在 X 上發文，以軍警持有武器為例，認為特定情況下應賦予 Claude 殺傷權限，引發爭議後已將貼文刪除。該言論引發大眾對 AI 自主決策與致命武力授權邊界的擔憂。",
-      "url": "https://news.hada.io/topic?id=39850&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T12:49:47+09:00",
-      "keywords": [
-        "Anthropic",
-        "Michael Graczyk",
-        "AI safety",
-        "kill authority"
-      ],
-      "related": []
-    },
-    {
-      "title": "川普改口拒簽對中 AI 晶片出口管制法案，仍將放行生效",
-      "summary": "美國新聞網站 Axios 披露，白宮向國會議員傳達川普的訊息，警告針對中國的半導體出口管制新禁令恐促使中國對台動武，甚至引發第三次世界大戰。川普因而對該法案表達強烈反彈，態度出現轉變。",
-      "url": "https://www.inside.com.tw/article/43275-trump-china-ai-chip-export-control-bill",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-28T11:48:00+08:00",
-      "keywords": [
-        "Trump",
-        "export controls",
-        "AI chips",
-        "China"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 終止在 Claude Desktop 偵測帳號轉售與濫用的測試",
-      "summary": "Anthropic 結束了針對部分 Claude Desktop 帳號進行的異常行為偵測測試，該測試旨在打擊帳號農場及轉售 Claude 使用權限的不法行為。Anthropic 同時澄清，在測試過程中並未讀取使用者的對話內容。",
-      "url": "https://news.hada.io/topic?id=39849&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T12:46:47+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Desktop",
-        "account sharing"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 經濟效益不只 Token，「可用電力」亦是重點！Arm 揭 2027 年十大趨勢",
-      "summary": "Arm 發布 2027 年 AI 與技術趨勢十大預測，指出 AI 的經濟效益不應只看 Token，可用電力同樣是關鍵瓶頸。未來發展將高度聚焦於代理式 AI 與實體 AI 等領域。",
-      "url": "https://technews.tw/2026/12/28/arm-look-2027-ai-and-agent/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T03:46:16+00:00",
-      "keywords": [
-        "Arm",
-        "AI 趨勢",
-        "代理式 AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mars Auto 美國業務推動，自動駕駛貨運營收加速成長",
-      "summary": "大型卡車自動駕駛新創 Mars Auto 的 B2B 自駕貨運營收在美國業務擴張的帶動下加速成長。截至 12 月，該業務的年度經常性收入（ARR）已突破 41 億韓元，且多個自駕貨運客戶已連續三年以上續約。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218914",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T12:46:04+09:00",
-      "keywords": [
-        "Mars Auto",
-        "autonomous trucking",
-        "ARR",
-        "B2B"
-      ],
-      "related": []
-    },
-    {
-      "title": "朴敏우 42dot 代表面對「落後特斯拉」批評，強調加速自研與自動駕駛速度戰",
-      "summary": "針對現代汽車集團自律駕駛技術落後特斯拉的批評，現代車企旗下 42dot 代表朴敏우將 2027 年定為證明量產競爭力的分水嶺，並要求團隊展開速度戰。他在給員工的影片訊息中強調，必須透過快速的執行力與跨部門協作，同步提升開發速度與產品完成度。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218915",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T12:44:02+09:00",
-      "keywords": [
-        "42dot",
-        "autonomous driving",
-        "Tesla",
-        "Hyundai"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 工程師：特定情況下應允許 Claude 殺人",
-      "summary": "Anthropic 的一名工程師在 X（前身 Twitter）發文，將軍警擁有槍械使用權類比，認為在特定情況下應允許 Claude 擁有殺人的自決權。這番言論引發外界對 Anthropic 憲法（Claude Constitution）中禁止殺害大量人類條款的質疑，隨後該貼文已被刪除。",
-      "url": "https://news.hada.io/topic?id=39848&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T12:43:47+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "kill authority",
-        "AI safety"
-      ],
-      "related": []
-    },
-    {
-      "title": "最高難度 AI 推理評估在短短 9 個月內被征服，基準測試壽命急劇縮短",
-      "summary": "衡量 AI 推理能力極限的代表性基準「ARC-AGI」，在短短 9 個月內便出現分數從 0.5% 飆升至 100% 的案例。開發該評估的 ARC Prize 基金會計畫在明年第一季發布新版本，反映出 AI 發展速度極快，導致基準測試的汰換週期正急劇縮短。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218917",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T12:41:11+09:00",
-      "keywords": [
-        "ARC-AGI",
-        "benchmark",
-        "reasoning",
-        "ARC Prize"
-      ],
-      "related": []
-    },
-    {
-      "title": "亞馬遜機器人學會處理「沒看過」的商品，近 4 小時掃描逾 1,000 種",
-      "summary": "亞馬遜的機器人人工智慧實驗室 FAR 展現重大突破，其機器人系統已學會處理未曾見過的商品，並能在近 4 小時內掃描超過 1,000 種品項。這項進展大幅提升了倉儲自動化的應變能力與處理效率。",
-      "url": "https://technews.tw/2026/12/28/amazon-unveils-new-reasoning-robot/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T03:40:33+00:00",
-      "keywords": [
-        "亞馬遜",
-        "機器人",
-        "FAR"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 針對 Gemini Carbon 與 Neon 導入保護策，明文禁止用於密碼技術解密",
-      "summary": "為了防止利用 AI 試圖破解現有密碼技術的行為，Google 宣布在其最新 Gemini 模型中導入保護措施，透過政策明確禁止將其用於密碼學解密。此舉旨在防範高風險的資安漏洞利用與潛在濫用風險。",
-      "url": "https://gigazine.net/news/20261228-google-cryptanalysis-safeguards-gemini/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-28T12:40:00+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "cryptanalysis",
-        "safeguards"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9788,7 +9710,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 16,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
@@ -9820,8 +9742,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 5,
-      "error": null
+      "count": 0,
+      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-30&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     "hf_models": {
       "count": 0,
