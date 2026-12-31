@@ -1,8 +1,23 @@
 {
-  "updated_at": "2026-12-31T08:40:55.769822+08:00",
-  "attempted_at": "2026-12-31T08:40:55.769822+08:00",
+  "updated_at": "2026-12-31T09:00:55.891999+08:00",
+  "attempted_at": "2026-12-31T09:00:55.891999+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國保險比價平臺支援MCP，AI代理可取得多家車險的核實費率",
+      "summary": "涵蓋超過100家保險公司的比價服務透過MCP等介面向AI代理開放，讓AI代理可以協助取得多家車險的核實費率。不過，實際的投保動作仍然必須由本人親自完成。",
+      "url": "https://www.ithome.com.tw/news/181816",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T08:48:00+08:00",
+      "keywords": [
+        "MCP",
+        "AI agent",
+        "保險"
+      ],
+      "related": []
+    },
     {
       "title": "池田泉州銀行重新審視營業資料記錄方式：擺脫依賴「Excel 轉錄」機制的轉變",
       "summary": "日本池田泉州銀行過去的客戶資料散落於 Excel 與個人記憶中，導致營業記錄品質不一。透過整合 Salesforce 與 bellSalesAI，他們建立了一套在減輕現場輸入負擔的同時能有效累積營業資料的機制。",
@@ -16,6 +31,21 @@
         "bellSalesAI",
         "Excel",
         "營業資料"
+      ],
+      "related": []
+    },
+    {
+      "title": "SW技術人員日平均工資為43萬5345韓元，較前一年上升4.96%",
+      "summary": "受AI擴散帶動的專業人才需求變化，以及資訊保護與系統穩定性確保能力的重要性提升影響，韓國軟體（SW）技術人員的日平均工資上升至43萬5345韓元，較前一年成長4.96%。",
+      "url": "https://zdnet.co.kr/view/?no=20261231091550",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T09:15:50+09:00",
+      "keywords": [
+        "SW技術人員",
+        "AI",
+        "工資"
       ],
       "related": []
     },
@@ -46,6 +76,52 @@
         "AI",
         "數學基礎",
         "問題定義"
+      ],
+      "related": []
+    },
+    {
+      "title": "職場人票選好公司條件：食宿福利居冠，AI應用能力成招聘新焦點",
+      "summary": "根據職涯平臺發布的報告，食慾福利連續三年成為上班族正面評價公司的第一名要素。同時，招聘市場中要求AI應用能力的企業逐漸增加，設計職務的AI相關招聘公告比重更超越了開發職務。",
+      "url": "https://zdnet.co.kr/view/?no=20261231084116",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T08:55:02+09:00",
+      "keywords": [
+        "AI",
+        "職場",
+        "招聘"
+      ],
+      "related": []
+    },
+    {
+      "title": "三星SDS與LG CNS股價一個月內飆升逾50%，受AI安全與機器人受益期待帶動",
+      "summary": "三星SDS與LG CNS的股價在一個月內暴漲超過50%。這主要是因為企業擴大安全投資以及製造與物流現場導入機器人，帶動了新事業的期待感，使先前因AI資料中心投資成本疑慮而下跌的股價大幅反彈。",
+      "url": "https://zdnet.co.kr/view/?no=20261231084934",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T08:50:23+09:00",
+      "keywords": [
+        "三星SDS",
+        "LG CNS",
+        "AI",
+        "機器人"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI資料中心電力申請達12GW，實際供應成關鍵變數",
+      "summary": "隨著AI資料中心投資擴大，電力確保成為影響事業推進與服務開啟時點的核心變數。目前全國資料中心電力的使用申請約有12GW，但從申請、契約到 전력망（電网）建構及實際商轉仍需耗費相當的時間。",
+      "url": "https://zdnet.co.kr/view/?no=20261231080744",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T08:43:04+09:00",
+      "keywords": [
+        "AI",
+        "資料中心",
+        "電力"
       ],
       "related": []
     },
@@ -9915,67 +9991,6 @@
         "AI ethics"
       ],
       "related": []
-    },
-    {
-      "title": "S-Oil 在 Shaheen 專案啟動前導入採購 AI 業務自動化系統",
-      "summary": "為了因應 Shaheen 專案啟動帶來的採購量暴增，S-Oil 導入了基於 AI 的「D2D」業務自動化系統。該系統應用於採購審批書自動編寫、採購流程自動化、報價單分析及數據整合搜尋等四大領域，全面提升工作效率。",
-      "url": "https://zdnet.co.kr/view/?no=20261228100043",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T10:00:43+09:00",
-      "keywords": [
-        "AI",
-        "業務自動化",
-        "S-Oil"
-      ],
-      "related": []
-    },
-    {
-      "title": "軟體工廠產出的程式碼應該要越少越好",
-      "summary": "在 AI agent 參與需求分析到部署的軟體工廠中，雖然會測試許多解法，但最終程式碼應該只留下必要的變更。過度增加的 Pull Request 並不代表生產力提高，開發者更應專注於挑選功能的眼光與理解使用者需求的感官。",
-      "url": "https://news.hada.io/topic?id=39833&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-28T09:50:03+09:00",
-      "keywords": [
-        "AI agent",
-        "軟體工廠",
-        "PR"
-      ],
-      "related": []
-    },
-    {
-      "title": "傳甲骨文擬進一步精簡人力，優先挹注資源於 AI",
-      "summary": "甲骨文在擴建 AI 基礎設施的同時，傳出高層正研議進一步精簡人力以節省開支。此舉反映出科技巨頭將資源全力押注於 AI 領域的決心。",
-      "url": "https://technews.tw/2026/12/28/oracle-plans-workforce-reductions-prioritize-ai/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T00:50:01+00:00",
-      "keywords": [
-        "Oracle",
-        "Layoffs",
-        "AI Infrastructure"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 網頁流量占比降至 63.8%！Gemini 躍升 AI 工具第二名、Claude 暴漲逾五倍衝上第四",
-      "summary": "研究顯示 ChatGPT 的網頁流量占比下滑至 63.8%，而 Gemini 則躍升為第二大 AI 工具，Claude 流量也暴漲超過五倍。這顯示全球 AI 聊天工具的市場競爭格局正在快速變化。",
-      "url": "https://technews.tw/2026/12/28/gemini-and-claude-are-chipping-away-at-chatgpts-lead/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T00:45:00+00:00",
-      "keywords": [
-        "ChatGPT",
-        "Gemini",
-        "Claude",
-        "Traffic"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10016,7 +10031,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "hn": {
@@ -10068,7 +10083,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 29,
+      "count": 27,
       "error": null
     },
     "inside_tw": {
@@ -10084,7 +10099,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "kr_aitimes": {
