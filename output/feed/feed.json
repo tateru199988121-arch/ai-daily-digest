@@ -1,8 +1,54 @@
 {
-  "updated_at": "2027-01-01T03:01:07.604138+08:00",
-  "attempted_at": "2027-01-01T03:01:07.604138+08:00",
-  "successful_sources": 32,
+  "updated_at": "2027-01-01T03:31:50.035493+08:00",
+  "attempted_at": "2027-01-01T03:31:50.035493+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "AI 正在想出連專家都覺得奇特的數學",
+      "summary": "人工智慧現在開始提出自己的原創想法，其中包括一種連專家都感到奇特的全新數學型態。這顯示 AI 在理論科學與邏輯推理領域正展現出前所未有的創造力。",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2026-12-31T19:27:58+00:00",
+      "keywords": [
+        "AI",
+        "數學",
+        "研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "眾議院每位新民主黨議員的競選資金都來自 Anthropic 的相關人員",
+      "summary": "美國眾議院中每一位新當選的民主黨議員，其競選資金都獲得了來自 Anthropic 相關人士的支持。這顯示出 AI 產業與政界之間的資金連結日益緊密。",
+      "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2026-12-31T19:00:34+00:00",
+      "keywords": [
+        "Anthropic",
+        "政治",
+        "競選資金"
+      ],
+      "related": []
+    },
+    {
+      "title": "主要 AI 編碼工具在關閉統計收集後仍會發送固定識別碼",
+      "summary": "研究發現如 Codex CLI 與 Claude Code 等主要 AI 編碼工具，即使關閉使用統計收集，仍在請求中包含固定識別碼。這可能導致使用者的多個請求被連結至同一個安裝環境或個人檔案，引發隱私關注。",
+      "url": "https://news.hada.io/topic?id=40089&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T03:39:34+09:00",
+      "keywords": [
+        "Claude Code",
+        "Codex CLI",
+        "隱私",
+        "telemetry"
+      ],
+      "related": []
+    },
     {
       "title": "AI 墳場：未能成功的專案與新創持續清單",
       "summary": "本文盤點了包括蘋果延遲的 Siri AI 與 OpenAI 的超級應用程式等未能達成期望或宣佈關閉的 AI 專案。這反映出 AI 產業競爭激烈，許多新創與專案在實際落地時面臨嚴峻挑戰。這為開發者與投資人提供了寶貴的市場借鏡。",
@@ -108,6 +154,21 @@
         "macOS",
         "OpenAI",
         "Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "微軟 AI 負責人提出 2027 年的 15 項預測",
+      "summary": "微軟 AI 負責人針對未來幾年的技術發展，提出了 15 項針對 2027 年的關鍵預測。這些預測有助於業界了解微軟對未來人工智慧發展趨勢的看法與布局。",
+      "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-31T16:34:00+00:00",
+      "keywords": [
+        "Microsoft",
+        "AI",
+        "預測"
       ],
       "related": []
     },
@@ -10372,7 +10433,7 @@
       "error": null
     },
     "techcrunch_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "theverge_ai": {
@@ -10384,8 +10445,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 18,
+      "error": null
     },
     "hf_papers": {
       "count": 49,
@@ -10404,7 +10465,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "pytorch": {
