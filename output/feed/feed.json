@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-01T00:01:27.931904+08:00",
-  "attempted_at": "2027-01-01T00:01:27.931904+08:00",
+  "updated_at": "2027-01-01T00:31:53.878291+08:00",
+  "attempted_at": "2027-01-01T00:31:53.878291+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "使用率不高！Google 將取消 Pixel 手機 AI「拍照指導」功能",
+      "summary": "由於使用率偏低，Google 決定取消 Pixel 手機上的 AI「拍照指導」功能。目前台灣 Google 官方尚未發布相關公告，官網產品頁面也仍舊顯示該功能的介紹。",
+      "url": "https://www.inside.com.tw/article/43302-google-pixel-camera-coach-discontinued",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:inside_tw",
+      "published_at": "2027-01-01T00:28:00+08:00",
+      "keywords": [
+        "Google",
+        "Pixel",
+        "AI 拍照指導"
+      ],
+      "related": []
+    },
     {
       "title": "Samsung Account AIOps：實用案例與藉由 Amazon Bedrock AgentCore 擴展自主性（下）",
       "summary": "延續三星帳號 SRE 團隊的 AIOps 系統介紹，第二部分展示該系統的日常應用方式以及團隊如何轉向代理式工程。這證明了多代理系統在大規模企業維運中的實用性。",
@@ -45,6 +60,21 @@
         "Anthropic",
         "Claude Desktop",
         "class action"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI 在三個月內虧損的金額超過 Anthropic 歷史總和",
+      "summary": "根據報導，OpenAI 在短短三個月內所虧損的金額，已經超過了競爭對手 Anthropic 自成立以來的歷史總虧損。這顯示出當前生成式 AI 產業在研發與營運上的燒錢速度驚人，各家公司的財務壓力備受關注。",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "category": "產業",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2026-12-31T15:09:24+00:00",
+      "keywords": [
+        "OpenAI",
+        "Anthropic",
+        "財務虧損"
       ],
       "related": []
     },
@@ -10237,36 +10267,6 @@
         "Codex"
       ],
       "related": []
-    },
-    {
-      "title": "為快速變化的模型進行設計：在 Amazon Bedrock 上管理基礎模型的生命週期",
-      "summary": "這篇文章探討如何在 Amazon Bedrock 上應對基礎模型的 Active、Legacy 與 End-of-Life 生命週期管理。建議開發團隊在設計階段就建立模型生命週期準備機制，以避免面臨模型淘汰時措手不及。",
-      "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:aws_ml",
-      "published_at": "2026-12-28T16:30:45+00:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "Foundation Models",
-        "Model Lifecycle"
-      ],
-      "related": []
-    },
-    {
-      "title": "末日論比人工智慧更令人疲憊",
-      "summary": "本文探討了社會對人工智慧發展過度恐慌的末日論調，認為這種情緒比 AI 技術本身更讓人感到疲憊。這反映出當前大眾輿論在面對新科技時的焦慮與心理壓力。",
-      "url": "https://news.ycombinator.com/item?id=51089986",
-      "category": "產業",
-      "score": 4,
-      "source": "hn",
-      "published_at": "2026-12-28T16:29:37+00:00",
-      "keywords": [
-        "AI",
-        "Doomerism",
-        "社會輿論"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10311,7 +10311,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
@@ -10331,7 +10331,7 @@
       "error": null
     },
     "aws_ml": {
-      "count": 6,
+      "count": 5,
       "error": null
     },
     "pytorch": {
