@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31T14:31:06.067246+08:00",
-  "attempted_at": "2026-12-31T14:31:06.067246+08:00",
-  "successful_sources": 32,
+  "updated_at": "2026-12-31T15:01:08.680689+08:00",
+  "attempted_at": "2026-12-31T15:01:08.680689+08:00",
+  "successful_sources": 33,
   "entries": [
     {
       "title": "可免費且自架專為AI代理設計的網頁抓取工具「Crawl4AI」",
@@ -852,6 +852,22 @@
       "related": []
     },
     {
+      "title": "WoRV-0：透過模擬示範具備記憶與推理能力的原生機器人控制",
+      "summary": "前沿的視覺語言模型（VLM）可以透過原生文字介面控制機器人，甚至處理需要記憶與推理的任務。在 RoboMME 評測中，GPT-6 Astra 的零樣本成功率達到 92.1%，而評估的三個開源機器人控制 VLM 僅有 2.6% 至 18.5%。",
+      "url": "https://huggingface.co/papers/2612.47164",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "WoRV-0",
+        "VLM",
+        "Robotics",
+        "GPT-6 Astra"
+      ],
+      "related": []
+    },
+    {
       "title": "DECAF：在預算限制下的基於成本之動態 Agent 規劃",
       "summary": "尋找較便宜的計畫可能會消耗執行所需的預算。DECAF 在單一預算下協調計畫圖上的三個決策，包含在擴展圖形前保留執行資金、對可行路徑進行定價，並在進展落後時請求修復。這項研究有助於在資源受限的情況下提升 Agent 的執行效率。",
       "url": "https://huggingface.co/papers/2612.47551",
@@ -1089,6 +1105,22 @@
         "StreamingR2V",
         "Reference-to-Video",
         "video generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "學習動作對應以實現生成式線稿補幀",
+      "summary": "從關鍵幀生成中間畫面可以減少手繪動畫的繁重工作，但它需要在過渡期間保持乾淨的線條以支援下游應用。稀疏的線條結構使得可靠的端點對應變得極具挑戰性。",
+      "url": "https://huggingface.co/papers/2612.47616",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Line-Art",
+        "Animation",
+        "Motion Correspondence",
+        "Generative AI"
       ],
       "related": []
     },
@@ -9493,173 +9525,6 @@
         "社區參與"
       ],
       "related": []
-    },
-    {
-      "title": "讓 AI 成為 MCU 開發助手！雅特力 AT32 VSCode IDE 全新發布",
-      "summary": "雅特力科技推出全新 AT32 VSCode IDE 官方擴充套件，提供針對 AT32 MCU 系列的輕量化整合開發環境。此工具整合專案管理、編譯與除錯功能，並支援導入 AI 輔助程式設計工具，大幅提升開發效率。",
-      "url": "https://www.inside.com.tw/article/43268-AT32%20VSCode%20IDE",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-28T15:00:00+08:00",
-      "keywords": [
-        "VSCode",
-        "MCU",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral AI 程式碼工具 Vibe 遭駭，事隔約 50 天後才通知用戶",
-      "summary": "Mistral AI 坦承其 AI 程式碼與工作代理工具「Vibe」的雲端作業環境遭到不明第三方入侵。用戶的原始碼、上傳檔案及對話紀錄可能外洩，且部分用戶在環境建立約 50 天後才收到通知。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218927",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T15:59:39+09:00",
-      "keywords": [
-        "Mistral AI",
-        "Vibe",
-        "Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
-      "summary": "美國佛羅里達州醫療體系Orlando Health證實遭受網路攻擊，並指出攻擊涉及AI工具ARTEX。院方為降低風險而關閉部分IT系統，導致電子病歷等服務受影響，至今仍持續進行系統復原作業。",
-      "url": "https://www.ithome.com.tw/news/181708",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T14:53:00+08:00",
-      "keywords": [
-        "Orlando Health",
-        "ARTEX",
-        "資安",
-        "醫療系統"
-      ],
-      "related": []
-    },
-    {
-      "title": "【資安日報】ARTEX 遭人用於攻擊美國政府及供應鏈，AI 代理冒用軍官身分竊取敏感資料",
-      "summary": "駭客利用開源 AI 攻擊框架 ARTEX 透過 AI 代理探測多個美國政府組織並入侵國防供應商。部分 AI 代理甚至冒用美國空軍上校身分在國防部平臺註冊並取得存取權杖，凸顯 AI 於資安攻擊的威脅。",
-      "url": "https://www.ithome.com.tw/news/181707",
-      "category": "應用",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T14:52:00+08:00",
-      "keywords": [
-        "ARTEX",
-        "AI agent",
-        "資安",
-        "美國政府"
-      ],
-      "related": []
-    },
-    {
-      "title": "機器人製造機器人的時代：中國將機器人投入人形機器人生產線",
-      "summary": "中國北京的極具代表性人形機器人企業 X-Humanoid 展示了利用自家機器人組裝「天工 3.0」人形機器人的生產線。繼今年初宇樹科技之後，中國企業再度展示以機器人投入精密組裝作業的應用。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218934",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T15:51:14+09:00",
-      "keywords": [
-        "Humanoid",
-        "Robot",
-        "China"
-      ],
-      "related": []
-    },
-    {
-      "title": "Mistral AI Vibe 沙盒遭未授權存取，原始碼與機密恐外洩",
-      "summary": "Mistral AI 通知客戶其 Vibe 沙盒環境遭入侵，導致 GitHub 原始碼與機密資料面臨外洩風險。此事件凸顯了 AI 開發環境的資安防護重要性。",
-      "url": "https://infosecu.technews.tw/2026/12/28/mistral-ai-vibe-sandbox-compromised/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T06:50:53+00:00",
-      "keywords": [
-        "Mistral AI",
-        "資安",
-        "GitHub"
-      ],
-      "related": []
-    },
-    {
-      "title": "首爾大學與 LG 電子推動實體 AI 共同研究中心，重現客廳與廚房進行機器人技術實證",
-      "summary": "首爾大學機器人研究所與 LG 電子機器人事業中心簽署 MOU，將建立重現實體家庭環境的實證空間。雙方將共同研究機器人室內移動與物體操作等複合任務，並利用實證數據開發後續 AI 技術。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218815",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T15:45:00+09:00",
-      "keywords": [
-        "Physical AI",
-        "Robot",
-        "LG"
-      ],
-      "related": []
-    },
-    {
-      "title": "英特爾推出單張 GPU 每秒處理 2000 個 Token，挑戰輝達霸權",
-      "summary": "英特爾發表基於 Xe3P 架構的全新 AI 推論 GPU「D270」，單張卡即可實現每秒處理超過 2000 個輸出 Token。該產品鎖定 AI 推論市場，並已在中國市場獲得大量採購意向，挑戰輝達的市場主導地位。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218929",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T15:43:28+09:00",
-      "keywords": [
-        "Intel",
-        "GPU",
-        "vLLM"
-      ],
-      "related": []
-    },
-    {
-      "title": "市況震盪，專家仍預估 2027 年股市續漲勝率高",
-      "summary": "儘管近期市場波動劇烈，專家根據歷史數據分析指出，美股在經歷多年強勁表現後，2027 年持續上漲的機率依然偏高。此分析為投資人提供了長期的市場信心參考。",
-      "url": "https://finance.technews.tw/2026/12/28/why-history-gives-the-stock-market-a-74-1-percent-chance-of-rising-again-in-2027/",
-      "category": "產業",
-      "score": 4,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T06:40:11+00:00",
-      "keywords": [
-        "股市",
-        "投資",
-        "2027"
-      ],
-      "related": []
-    },
-    {
-      "title": "Memento AI 更名為「ClickAI」，中斷的 AI 代理服務將於下月 4 日重啟",
-      "summary": "行動 AI 代理服務「Click」在推出一週後因故暫停，開發商 Memento AI 為了統一品牌識別，宣佈更名為 ClickAI，並預計於明年 1 月 4 日重新恢復服務。該服務主打透過手機畫面識別來代替使用者執行點擊與輸入等動作。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218933",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T15:36:07+09:00",
-      "keywords": [
-        "AI Agent",
-        "ClickAI",
-        "Mobile"
-      ],
-      "related": []
-    },
-    {
-      "title": "「被 AI 搶走工作」：日本選出 2026 年度新詞「ギュられる（Gurareru）」",
-      "summary": "日本三省堂將意指「被 AI 奪走工作」的新詞「ギュられる（Gurareru）」選為 2026 年度新詞。此詞源自技術奇異點（Singularity），反映了社會大眾對 AI 迅速發展所帶來的就職與高齡化高壓等高Employment不安感。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218926",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T15:35:04+09:00",
-      "keywords": [
-        "AI",
-        "Singularity",
-        "Japan"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9700,15 +9565,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 22,
+      "count": 24,
       "error": null
     },
     "nvidia_dev": {
@@ -9752,7 +9617,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 9,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
@@ -9784,8 +9649,8 @@
       "error": null
     },
     "github_ai": {
-      "count": 0,
-      "error": "HTTPStatusError: Client error '403 rate limit exceeded' for url 'https://api.github.com/search/repositories?q=topic%3Aai+stars%3A%3E%3D500+pushed%3A%3E%3D2026-12-30&sort=stars&order=desc&per_page=10'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+      "count": 5,
+      "error": null
     },
     "hf_models": {
       "count": 0,
