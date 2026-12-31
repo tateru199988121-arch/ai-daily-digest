@@ -1,8 +1,53 @@
 {
-  "updated_at": "2026-12-31T13:01:19.916964+08:00",
-  "attempted_at": "2026-12-31T13:01:19.916964+08:00",
+  "updated_at": "2026-12-31T13:31:52.347060+08:00",
+  "attempted_at": "2026-12-31T13:31:52.347060+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "南韓中小企業部支援 100 家企業利用自有數據開發 AI 服務，規模達 100 億韓元",
+      "summary": "南韓中小벤처기업부（中小企業暨新創部）推出「2027年中小企業智慧服務支援事業」，將協助 100 家企業利用內部數據開發 AI 服務並進行商業化。此舉旨在將數位轉型政策從基礎系統建置轉向 AI 服務應用。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219066",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T14:26:12+09:00",
+      "keywords": [
+        "AI Service",
+        "SME",
+        "South Korea"
+      ],
+      "related": []
+    },
+    {
+      "title": "位元組跳動推出首款世界模型，支援虛擬世界自主設計與操控",
+      "summary": "字節跳動（ByteDance）正式發表名為「SeedWorld」的可程式化世界模型，進軍視訊生成 AI 領域。該模型允許使用者自行設計虛擬空間、物體運動與事件觸發條件，並在效能評估中取得優異表現。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219067",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T14:25:07+09:00",
+      "keywords": [
+        "ByteDance",
+        "SeedWorld",
+        "World Model"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國五大科技巨頭 2027 年投資額預估達 1,600 兆韓元，超越其餘 S&P 500 企業總和",
+      "summary": "受 AI 基礎設施競賽驅動，預估至 2027 年 Amazon、Google、Microsoft、Meta 與 Oracle 等五家美企的資本支出將高達 1.2 兆美元。此投資規模將超越其餘所有 S&P 500 企業的總和。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219052",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T14:04:28+09:00",
+      "keywords": [
+        "Big Tech",
+        "CapEx",
+        "AI Infrastructure"
+      ],
+      "related": []
+    },
     {
       "title": "傳 SpaceX 蒸餾 Claude 超過一年，馬斯克砲轟《紐時》「簡直是垃圾」",
       "summary": "外傳 SpaceX 曾動員員工蒸餾 Claude 來訓練 Grok，馬斯克對此強力駁斥《紐約時報》的報導並痛批其為垃圾。他強調 Grok 使用了大量 token 訓練，Anthropic 的少量範例根本無關緊要。",
@@ -31,6 +76,36 @@
         "Anthropic",
         "Umber Finch",
         "Glistening Summit"
+      ],
+      "related": []
+    },
+    {
+      "title": "「中國據傳事實上默許輝達 AI 晶片走私」：美國出口管制實效性引發質疑",
+      "summary": "有分析指出，中國政府實際上默許了輝達先進 AI 晶片的非法走私，相關涉及企業甚至能在中國合法營運與籌資。這使美國針對高階 AI 晶片的出口管制政策面臨實效性質疑。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219064",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2026-12-31T13:30:39+09:00",
+      "keywords": [
+        "NVIDIA",
+        "AI Chips",
+        "Export Control"
+      ],
+      "related": []
+    },
+    {
+      "title": "請求您的 Claude 資料",
+      "summary": "使用者可以透過特定管道向 Anthropic 申請並下載個人在 Claude 平台上的互動資料。這項功能便於用戶管理與備份自己的對話紀錄。",
+      "url": "https://declauding.org/",
+      "category": "開發工具",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-31T04:22:03+00:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "Data Privacy"
       ],
       "related": []
     },
@@ -789,6 +864,36 @@
       "related": []
     },
     {
+      "title": "循環真的能縮短推理 LLM 的 Chain-of-Thought 長度嗎？",
+      "summary": "本研究探討了 Looped Transformers 如何透過參數重複使用來影響模型表現，並分析其在減少 CoT 回應長度上的實際效果。這項研究有助於釐清架構改變對大型語言模型推理效率的真實影響。",
+      "url": "https://huggingface.co/papers/2612.45939",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Looped Transformers",
+        "Chain-of-Thought",
+        "LLM"
+      ],
+      "related": []
+    },
+    {
+      "title": "WorldBind：用於持久世界生成的表面錨定記憶",
+      "summary": "視訊世界模型在跨視角生成持久場景時，需要可靠的記憶機制來整合觀測結果。該研究提出了 WorldBind 技術，改善過去基於 3D 鄰近性所產生的錯誤分割與覆蓋問題。",
+      "url": "https://huggingface.co/papers/2612.47186",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "World Model",
+        "3D Memory",
+        "Video Generation"
+      ],
+      "related": []
+    },
+    {
       "title": "PanoExchange：利用共享全景狀態進行一致的多 Agent 世界建模",
       "summary": "多 Agent 世界模型旨在從不同視角生成共享且不斷演變環境的一致觀察結果。然而，個別視角有限的覆蓋範圍使得即使在個別預測時，也很難在多個 Agent 之間維持全域一致性。PanoExchange 的提出有助於解決多視角環境下的全景一致性問題。",
       "url": "https://huggingface.co/papers/2612.47118",
@@ -830,6 +935,21 @@
         "Ref-AVS",
         "Audio Grounding",
         "Counterfactual"
+      ],
+      "related": []
+    },
+    {
+      "title": "學習住院期間臨床軌跡的動態變化",
+      "summary": "現代醫療產生大量異質臨床資料，將其整合為跨臨床任務的通用病患表徵是一大挑戰。本研究探討如何透過機器學習處理住院期間的高時間動態臨床數據，以改善醫療預測與分析。",
+      "url": "https://huggingface.co/papers/2612.47620",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Healthcare",
+        "Clinical Data",
+        "Machine Learning"
       ],
       "related": []
     },
@@ -9511,189 +9631,6 @@
         "雲端業者"
       ],
       "related": []
-    },
-    {
-      "title": "韓日네트웍스，引進 OrangeSys AI 終端管理解決方案「The Client」",
-      "summary": "韓日네트웍스與 OrangeSys 簽署獨家總代理協議，將 AI 驅動的端點效能與障礙管理解決方案「The Client」引入南韓市場。該解決方案能實時偵測 PC 與 Kiosk 等終端設備的效能低落與障礙，並透過 AI 分析根本原因。",
-      "url": "https://zdnet.co.kr/view/?no=20261228142951",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T14:30:38+09:00",
-      "keywords": [
-        "韓日네트웍스",
-        "OrangeSys",
-        "The Client",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國政府明年將出借 6,000 張 GPU 支援產學研研發，投入 3,870 億韓元",
-      "summary": "南韓政府預計於明年投入 3,870 億韓元，出借大約 6,000 張 GPU 來支援國內產學研單位的 AI 研究開發。此舉旨在協助缺乏自有 GPU 資源的機構，提升南韓整體的 AI 產業競爭力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218924",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T14:28:43+09:00",
-      "keywords": [
-        "GPU",
-        "South Korea",
-        "R&D support"
-      ],
-      "related": []
-    },
-    {
-      "title": "「AI 祕書的電話由 AI 來接」：CampHive 推出「Callmate」服務",
-      "summary": "面對 AI 祕書代為撥打電話的趨勢，韓國業者 CampHive 推出了專門用來應對 AI 祕書電話的 AI 員工服務「Callmate」。該服務能由 AI 接聽電話並以營業時間、位置等資料回答，還能辨識 AI 祕書並記錄或預約。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218921",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T14:28:23+09:00",
-      "keywords": [
-        "CampHive",
-        "Callmate",
-        "AI assistant"
-      ],
-      "related": []
-    },
-    {
-      "title": "FriendlyAI 遭受駭客攻擊導致客戶資訊外洩，已採取緊急阻斷措施",
-      "summary": "AI 基礎設施企業 FriendlyAI 遭到外部網路攻擊，導致部分客戶資訊外洩，公司發現後已進行存取阻斷與相關應對。受影響的是其生成式 AI 推論、訓練與部署整合平台「Friendly Suite」的客戶資料。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218923",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T14:27:58+09:00",
-      "keywords": [
-        "FriendlyAI",
-        "security breach",
-        "Friendly Suite"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 新聞授權年支出破 1 億美元，法院文件揭露 AI 即時取用與模型訓練分開計價",
-      "summary": "Meta 的新聞授權支出按年計算超過 1 億美元，其中有出版商每年收取 1,120 萬美元以供 AI 即時使用。此外，歷史資料的訓練授權則是另外計算，金額為 439 萬美元。",
-      "url": "https://www.inside.com.tw/article/43273-meta-news-licensing-100-million-year-court-filing-ai-real-time-training-separate-pricing",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-28T13:26:00+08:00",
-      "keywords": [
-        "Meta",
-        "AI training",
-        "licensing"
-      ],
-      "related": []
-    },
-    {
-      "title": "憂 AI 產業財務惡化，超大雲端業者違約避險成本飆新高",
-      "summary": "市場擔憂人工智慧產業的財務狀況可能惡化，導致防範超大雲端業者債務違約的信用違約交換成本飆升至新高。這顯示資本市場對 AI 高額投資的回報率抱持高度警戒。",
-      "url": "https://finance.technews.tw/2026/12/28/ai-debt-insurance-cost-surges-to-record-level/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T05:20:23+00:00",
-      "keywords": [
-        "AI 產業",
-        "雲端業者",
-        "財務風險"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Antigravity 開放從遠端代理直接部署應用，免費版最多 10 個網址",
-      "summary": "Google Antigravity 現已開放從遠端代理直接部署全端網頁應用，免費版提供最多 10 個 .cloud.run 網址，並內建 Firestore 資料庫與 Google 登入功能。不過此服務目前僅限 Google AI Pro 或 Ultra 的個人帳號使用。",
-      "url": "https://www.inside.com.tw/article/43272-google-antigravity-apps-remote-agents-deploy-cloud-run-cloud-run-domain-firestore-google-sign-in",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-28T13:20:00+08:00",
-      "keywords": [
-        "Google Antigravity",
-        "Cloud Run",
-        "Firestore"
-      ],
-      "related": []
-    },
-    {
-      "title": "Xenon 與 Keypair 共同開發具備抗量子密碼的 AI 平台",
-      "summary": "生成式 AI 解決方案企業 Xenon 與安全晶片企業 Keypair 簽署 MOU，將共同開發具備抗量子密碼（PQC）的次世代 AI 平台。雙方透過產品結合，進一步強化 AI 平台在通訊與身份認證上的資安防護能力。",
-      "url": "https://zdnet.co.kr/view/?no=20261228141631",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T14:16:54+09:00",
-      "keywords": [
-        "PQC",
-        "AI Platform",
-        "Security"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon 傳與 OpenAI、Meta 洽談開放 AI 代理購物，廣告收入與顧客資料成談判焦點",
-      "summary": "根據外媒報導，Amazon 正與 OpenAI 及 Meta 進行洽談，考慮讓兩家公司的 AI 購物代理連接到 Amazon 商店。不過，雙方在廣告收入與顧客資料的歸屬問題上，目前仍是談判的關鍵焦點。",
-      "url": "https://www.inside.com.tw/article/43271-amazon-openai-meta-talks-ai-shopping-agents-instinct-ad-revenue-customer-data",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-28T13:11:00+08:00",
-      "keywords": [
-        "Amazon",
-        "OpenAI",
-        "Meta",
-        "shopping agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓中探討實體 AI 投資：「Spark Asia Korea Tech Forum」開幕",
-      "summary": "由 Beyond 主辦的「Spark Asia Korea Tech Forum」在首爾江南舉行，吸引中國家族辦公室與韓中企業共同探討實體 AI 的投資與技術驗證。會中由專家分享了實體 AI 企業的評估標準及早期創業團隊的發掘機制。",
-      "url": "https://zdnet.co.kr/view/?no=20261228140620",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T14:07:13+09:00",
-      "keywords": [
-        "Physical AI",
-        "Tech Forum",
-        "Investment"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google「Gemini Neon 2」測試跡象頻傳，高速模型也陸續曝光",
-      "summary": "Google 在推出「Gemini 4 Neon」約一個月後，其後續模型正在測試的跡象接連被發現。Google 雲端服務中出現了名為「Neon 2」的內部模型名稱，部分用戶也回報了使用疑似新模型測試的結果。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218925",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T14:06:35+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Neon 2"
-      ],
-      "related": []
-    },
-    {
-      "title": "ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
-      "summary": "資安業者SOCRadar發現，駭客利用開源AI攻擊框架ARTEX鎖定51個美國政府組織及多家國防供應商。此事件顯示AI代理技術遭惡意濫用，冒用軍官身分來竊取敏感資料，對國家安全構成威脅。",
-      "url": "https://www.ithome.com.tw/news/181703",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-28T13:04:00+08:00",
-      "keywords": [
-        "ARTEX",
-        "AI代理",
-        "資安",
-        "SOCRadar"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9738,11 +9675,11 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 15,
       "error": null
     },
     "nvidia_dev": {
