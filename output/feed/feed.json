@@ -1,8 +1,85 @@
 {
-  "updated_at": "2026-12-31T16:00:50.389674+08:00",
-  "attempted_at": "2026-12-31T16:00:50.389674+08:00",
+  "updated_at": "2026-12-31T16:31:17.288755+08:00",
+  "attempted_at": "2026-12-31T16:31:17.288755+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Google 改善 Antigravity CLI 遠端控制效率，網路壅塞時優先傳送使用者指令",
+      "summary": "Google 更新了 Antigravity CLI 工具，在透過 WebRTC 遠端操作電腦時，讓使用者的操作指令享有高於背景資料同步的優先權。同時也新增了遠端代理人進度串流的逾時自動重連機制。",
+      "url": "https://www.ithome.com.tw/news/181843",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T16:27:00+08:00",
+      "keywords": [
+        "Google",
+        "Antigravity CLI",
+        "WebRTC"
+      ],
+      "related": []
+    },
+    {
+      "title": "衛福部：全台醫學中心已具備跨院病歷交換能力，明年將推手機版數位同意書",
+      "summary": "歷經三年排除技術障礙，衛福部宣佈全台醫學中心已具備跨院病歷交換能力。除了現有的電腦版數位同意系統，後續也將推出手機版與自助服務機版本，方便民眾自主授權病歷調閱。",
+      "url": "https://www.ithome.com.tw/news/181844",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:ithome_ai",
+      "published_at": "2026-12-31T16:10:00+08:00",
+      "keywords": [
+        "衛福部",
+        "FHIR",
+        "病歷交換",
+        "數位同意書"
+      ],
+      "related": []
+    },
+    {
+      "title": "AhnLab 進軍機器人資安市場，推出「EPS for ROS」",
+      "summary": "AI 原生資安平台企業 AhnLab 推出專為機器人設計的安全解決方案「AhnLab EPS for ROS」，以應對實體 AI（Physical AI）時代並支援機器人的安全運作。隨著製造與物流等產業廣泛使用機器人，資安需求也隨之提升。",
+      "url": "https://zdnet.co.kr/view/?no=20261231165946",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T16:59:46+09:00",
+      "keywords": [
+        "AhnLab",
+        "ROS",
+        "Physical AI",
+        "機器人資安"
+      ],
+      "related": []
+    },
+    {
+      "title": "空間 AI 企業 Whitescan 預報產業災害風險",
+      "summary": "空間人工智慧專門企業 Whitescan 開發出「產業災害預防 AI 洞察」服務，能像氣象預報一樣以「晴朗、普通、陰暗」來預告地區別的產業災害風險。該服務預計自明年 1 月起透過韓國產業安全保健公단의大數據平台提供。",
+      "url": "https://zdnet.co.kr/view/?no=20261231165053",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T16:51:02+09:00",
+      "keywords": [
+        "GeoAI",
+        "Whitescan",
+        "產業災害"
+      ],
+      "related": []
+    },
+    {
+      "title": "演員金錫出任「腦刻字」全新品牌代言人",
+      "summary": "AI 教育科技企業 We버스마인드 選定演員金錫擔任語言學習品牌「腦刻字」的新廣告代言人。隨著業務從傳統學習機拓展至 AI 導師與電話英語服務，公司決定起用具備外語學習經驗的藝人來強化品牌形象。",
+      "url": "https://zdnet.co.kr/view/?no=20261231161804",
+      "category": "產業",
+      "score": 4,
+      "source": "rss:kr_zdnet",
+      "published_at": "2026-12-31T16:35:37+09:00",
+      "keywords": [
+        "AI edtech",
+        "We버스마인드",
+        "뇌새김"
+      ],
+      "related": []
+    },
     {
       "title": "傳 0racle 籌措高達 157 億美元資金，助 OpenAI 採購自家晶片以降低對 NVIDIA 依賴",
       "summary": "Oracle 正透過博通（Broadcom）籌措高達 157 億美元資金，協助 OpenAI 採購名為「Jalapeño」的自家推論晶片。此舉旨在減輕 OpenAI 的初期投資壓力，並逐步降低對 NVIDIA 圖形處理器（GPU）的依賴。",
@@ -959,6 +1036,21 @@
       "related": []
     },
     {
+      "title": "Youtu-VL-GUI：邁向高效能電腦操作的精巧 GUI 專用代理",
+      "summary": "本文介紹了 Youtu-VL-GUI，這是一個開源且僅具備 GUI 的電腦操作代理，透過精巧的模型僅用截圖、滑鼠與鍵盤來控制 macOS、Windows 與 Ubuntu。大型語言模型正越來越多被要求不只回答問題，還要能直接操作電腦。",
+      "url": "https://huggingface.co/papers/2612.48633",
+      "category": "新模型",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "GUI agent",
+        "Computer use",
+        "Youtu-VL-GUI"
+      ],
+      "related": []
+    },
+    {
       "title": "DECAF：在預算限制下的基於成本之動態 Agent 規劃",
       "summary": "尋找較便宜的計畫可能會消耗執行所需的預算。DECAF 在單一預算下協調計畫圖上的三個決策，包含在擴展圖形前保留執行資金、對可行路徑進行定價，並在進展落後時請求修復。這項研究有助於在資源受限的情況下提升 Agent 的執行效率。",
       "url": "https://huggingface.co/papers/2612.47551",
@@ -1242,6 +1334,21 @@
         "CineLong",
         "Audio-Visual Generation",
         "Video Generation"
+      ],
+      "related": []
+    },
+    {
+      "title": "R-DiT：遞迴擴散 Transformers",
+      "summary": "擴散模型通常透過增加模型估計次數或擴大去噪器容量來擴展效能。然而隨著取樣深度增加，前者的效益會遞減，而後者則以龐大參數成本換取生成品質的提升。R-DiT 探討了更具效率的架構可能性。",
+      "url": "https://huggingface.co/papers/2612.48479",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2026-12-31T00:00:00+00:00",
+      "keywords": [
+        "Diffusion models",
+        "Transformers",
+        "R-DiT"
       ],
       "related": []
     },
@@ -9413,129 +9520,6 @@
         "國產化"
       ],
       "related": []
-    },
-    {
-      "title": "《富比士》盤點 2026 年十大意外科技交易",
-      "summary": "《富比士》回顧 2026 年 AI 領域的重大交易，包括 Google 代管 OpenAI 模型及輝達擬併購 Hugging Face 等。這些交易多由算力需求驅動，重塑了產業競爭格局。",
-      "url": "https://finance.technews.tw/2026/12/28/10-tech-deals-that-would-have-been-unthinkable-before-2026/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T08:30:13+00:00",
-      "keywords": [
-        "AI 交易",
-        "Google",
-        "OpenAI",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "無須額外訓練即可即時操作 PC 的開源技術：反應速度超越 Skydive",
-      "summary": "卡內基梅隆大學（CMU）研究團隊推出了開源技術「FlashCUA」，無須對現有 VLM 進行額外訓練，就能在 0.1 秒內執行電腦操作命令。經測試，其畫面點擊目標的反應速度達到 OpenAI 電腦控制技術「Skydive」的 2.3 倍。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218939",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T17:29:56+09:00",
-      "keywords": [
-        "FlashCUA",
-        "Skydive",
-        "VLM",
-        "AI agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "新加坡 MegaSpeed 因非法轉移 576 台 NVIDIA 伺服器遭刑事起訴",
-      "summary": "新加坡雲端企業 MegaSpeed 因涉嫌非法轉移 576 台搭載 NVIDIA AI 晶片的伺服器而被新加坡當局正式刑事起訴。這些伺服器總價值高達 1.6184 億美元，涉及將 AI 晶片密謀轉移的違規行為。這是美國相關調查後，新加坡當局首次對涉案法人追究刑事責任。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218941",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T17:15:02+09:00",
-      "keywords": [
-        "NVIDIA",
-        "MegaSpeed",
-        "新加坡",
-        "AI 晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國智平方推動人形機器人在製造與零售現場商用化",
-      "summary": "中國機器人企業智平方結合 AI 模型與人形機器人，積極推動在製造與服務業的落地應用。該公司正透過技術策略與現場驗證，加速實體 AI 的商業化進程。",
-      "url": "https://zdnet.co.kr/view/?no=20261228163543",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T17:11:11+09:00",
-      "keywords": [
-        "人形機器人",
-        "AI",
-        "商用化"
-      ],
-      "related": []
-    },
-    {
-      "title": "中企抵制 Anthropic，理由是拆書掃描且對中國用戶設限",
-      "summary": "由於不滿 Anthropic 在書籍掃描上的版權爭議以及對中國用戶的限制政策，中國企業發起抵制行動。此事件反映了 AI 企業在跨國合規與版權議題上的地緣政治壓力。",
-      "url": "https://technews.tw/2026/12/28/chinese-companies-boycott-anthropic-restrictions/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-28T08:10:35+00:00",
-      "keywords": [
-        "Anthropic",
-        "中國",
-        "抵制"
-      ],
-      "related": []
-    },
-    {
-      "title": "Heritage Lab 所長：文化遺產內容的競爭力在於詮釋與體驗設計",
-      "summary": "專家指出數位技術雖擴展了文化遺產的表現力，但核心競爭力仍取決於人類的詮釋與體驗設計。AI 應作為輔助工具，而非取代人類對文化意義的深度思考。",
-      "url": "https://zdnet.co.kr/view/?no=20261228171020",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T17:10:20+09:00",
-      "keywords": [
-        "文化遺產",
-        "AI",
-        "體驗設計"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國著手制定AI綜合法，整合產業發展與安全監管",
-      "summary": "中國全國人大常委會開始審議「中華人民共和國人工智慧法」草案，這是中國首次針對AI產業制定涵蓋研發到應用的國家級綜合法律。此舉標誌著中國的AI監管從過去針對生成式AI與演算法的個別規範，轉向全面性的法規體系。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218940",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-28T17:03:56+09:00",
-      "keywords": [
-        "AI法",
-        "中國",
-        "人工智慧",
-        "監管"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國金融保安院人事異動",
-      "summary": "韓國金融保安院發布最新人事命令，調整多個部門主管與團隊負責人。此異動配合組織改組，旨在強化 AI 安全與數位資產管理等核心業務。",
-      "url": "https://zdnet.co.kr/view/?no=20261228164808",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-28T17:01:08+09:00",
-      "keywords": [
-        "人事",
-        "金融保安院"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9576,7 +9560,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 6,
+      "count": 8,
       "error": null
     },
     "hn": {
@@ -9584,7 +9568,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 28,
+      "count": 30,
       "error": null
     },
     "nvidia_dev": {
@@ -9628,7 +9612,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
