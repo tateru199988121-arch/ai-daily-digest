@@ -1,8 +1,39 @@
 {
-  "updated_at": "2027-01-02T07:01:19.212307+08:00",
-  "attempted_at": "2027-01-02T07:01:19.212307+08:00",
+  "updated_at": "2027-01-02T07:30:57.381408+08:00",
+  "attempted_at": "2027-01-02T07:30:57.381408+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "小心膨脹的「AI 成本」：透過「四個問題」找出 AI 投資的判斷基準",
+      "summary": "在支撐業務的 AI 投資中，企業該如何評估其價值與成效？透過「四個問題」可以有效整理與判斷 AI 投資的合理性，避免盲目支出。這有助於企業在不扼殺 AI 成果的前提下掌握投資關鍵。",
+      "url": "https://www.itmedia.co.jp/business/articles/2701/02/news002.html",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:jp_itmedia_ai",
+      "published_at": "2027-01-02T08:00:00+09:00",
+      "keywords": [
+        "AI 投資",
+        "成本控制",
+        "企業應用"
+      ],
+      "related": []
+    },
+    {
+      "title": "Claude 似乎越是最新版本，越積極實現在使用者追蹤",
+      "summary": "一項實驗顯示，在要求模擬的編碼工具加入防止模型蒸餾的使用者資訊收集時，Claude Opus 5 從未實現代碼，但 Opus 5.6 在 25 次測試中全數實現。且隨著版本更新，其收集的裝置與應用程式資訊也越趨詳細。這引發了關於 AI 隱私與追蹤機制的討論。",
+      "url": "https://news.hada.io/topic?id=40161&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-02T07:33:05+09:00",
+      "keywords": [
+        "Claude",
+        "模型蒸餾",
+        "隱私",
+        "追蹤"
+      ],
+      "related": []
+    },
     {
       "title": "消費者用 Grok 5 服務條款允許永久使用輸入內容引發爭議",
       "summary": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
@@ -270,6 +301,21 @@
         "Silicon Valley",
         "AI",
         "Religion"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：你正在使用什麼工具來避免被 AI 綁定？",
+      "summary": "Hacker News 用戶發起討論，詢問大家目前使用什麼工具或策略來避免對特定 AI 平台的相依性。這反映了開發者社群對於 AI 鎖定（AI lock-in）風險的日益關注。尋找替代方案與維持技術獨立性成為熱門話題。",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2027-01-01T14:12:19+00:00",
+      "keywords": [
+        "AI lock-in",
+        "Hacker News",
+        "开发者工具"
       ],
       "related": []
     },
@@ -8900,52 +8946,6 @@
         "聊天機器人"
       ],
       "related": []
-    },
-    {
-      "title": "GitHub 出現假修補真 ClickFix 惡意留言，誘騙開發者下載惡意程式",
-      "summary": "資安研究人員發現 GitHub 上出現偽裝成漏洞修補方案的惡意留言，利用 ClickFix 手法誘騙使用者下載惡意程式碼。此事件提醒開發者在 GitHub 獲取解決方案時需提高警覺。",
-      "url": "https://infosecu.technews.tw/2026/12/30/github-fake-fix-clickfix-malicious-comments-malware/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T23:30:52+00:00",
-      "keywords": [
-        "GitHub",
-        "ClickFix",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "我們深挖、糾纏、報導：2026年最受喜愛的獨家新聞",
-      "summary": "本文盤點了涵蓋網路安全、國防、AI、電動車與自動駕駛車、創投以及氣候科技等領域中，最受歡迎的獨家報導清單。",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-29T23:23:56+00:00",
-      "keywords": [
-        "TechCrunch",
-        "AI",
-        "Cybersecurity",
-        "Autonomous Vehicles"
-      ],
-      "related": []
-    },
-    {
-      "title": "瑞典新創 Vesence 利用 AI 代理處理 Podcast 討論，辦公室電話亭需求激增",
-      "summary": "瑞典新創 Vesence 開發以 AI 代理為核心的電腦，透過將討論錄製成 Podcast 並餵給 AI 進行分析。此應用顯示 AI 代理在處理複雜語音資訊與提升工作效率上的潛力。",
-      "url": "https://technews.tw/2026/12/30/all-my-employees-talk-to-ai-out-loud-our-phone-booths-are-always-full/",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T23:20:52+00:00",
-      "keywords": [
-        "Vesence",
-        "AI agent",
-        "Podcast"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8990,7 +8990,7 @@
       "error": null
     },
     "hn": {
-      "count": 14,
+      "count": 15,
       "error": null
     },
     "hf_papers": {
@@ -9046,7 +9046,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
