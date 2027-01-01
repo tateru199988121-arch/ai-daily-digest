@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-01T09:31:41.064057+08:00",
-  "attempted_at": "2027-01-01T09:31:41.064057+08:00",
+  "updated_at": "2027-01-01T10:01:29.109943+08:00",
+  "attempted_at": "2027-01-01T10:01:29.109943+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國自新年起全面推動 AI 規範，紐約等 6 個州法律正式上路",
+      "summary": "美國紐約與加州等至少 6 個州從新年起正式施行 AI 相關法規，反映出即便聯邦政策走向寬鬆，地方政府仍積極加強對 AI 的監管。這顯示 AI 產業面臨的法律合規要求正在迅速增加。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219088",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T10:41:51+09:00",
+      "keywords": [
+        "AI 規範",
+        "美國州政府",
+        "法律"
+      ],
+      "related": []
+    },
     {
       "title": "達里奧阿莫代：我們所不理解的 AI 正在創造下一個 AI",
       "summary": "Anthropic 執行長受訪指出，打造AI更像是種植植物而非建造橋樑，人類無法完全理解模型內部發生的所有事情。目前AI甚至正被用於設計後續世代的模型，加速發展進程。",
@@ -222,6 +237,20 @@
         "Token",
         "生產力",
         "組織管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：如何解釋 Anthropic 最近一連串不受歡迎的決定？",
+      "summary": "Hacker News 用戶發起討論，探討 Anthropic 最近為何做出了一連串引發爭議與不受歡迎的決策。這反映出開發者社群對該公司近期動向的關注與質疑。",
+      "url": "https://news.ycombinator.com/item?id=51140488",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2026-12-31T23:58:38+00:00",
+      "keywords": [
+        "Anthropic",
+        "Hacker News"
       ],
       "related": []
     },
@@ -9836,99 +9865,6 @@
         "隱私安全"
       ],
       "related": []
-    },
-    {
-      "title": "博通扮演領頭羊，ASIC 晶片 2027 年出貨將首度超越 GPU",
-      "summary": "瑞穗證券預測，隨著科技巨頭追求成本效益並積極發展自研晶片，客製化 ASIC 晶片將在 2027 年首度超越 GPU 的出貨量。博通在此趨勢中扮演領頭羊角色。",
-      "url": "https://finance.technews.tw/2026/12/29/led-by-broadcom-asic-chip-shipments-set-to-surpass-gpus-by-2027/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T02:00:10+00:00",
-      "keywords": [
-        "ASIC",
-        "GPU",
-        "博通"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI消除的不是工作，而是成長的階梯",
-      "summary": "一項工廠圖紙AI修復實證顯示工作效率大幅提升92%，但這也引發了新人失去簡單重複任務來累積經驗的隱憂。當AI替代了基礎工作，如何為新人保留學習與成長的機會成為一項新挑戰。",
-      "url": "https://zdnet.co.kr/view/?no=20261228101721",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T10:59:11+09:00",
-      "keywords": [
-        "AI",
-        "就業",
-        "自動化"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN: LogoPure - 將AI生成的Logo PNG轉換為SVG與印刷、網頁檔案包的工具",
-      "summary": "開發者推出名為LogoPure的瀏覽器工具，能將AI產出的Logo PNG直接轉換成清爽的SVG格式與包含透明PNG、PDF等最多20個實用檔案。該工具主打免註冊即可線上預覽與放大對比，解決AI Logo在實際應用上的轉換痛點。",
-      "url": "https://news.hada.io/topic?id=39910&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T10:56:13+09:00",
-      "keywords": [
-        "LogoPure",
-        "AI",
-        "SVG",
-        "PNG"
-      ],
-      "related": []
-    },
-    {
-      "title": "白宮前 AI 沙皇立場大轉彎，點名 Anthropic「風險最高」罕籲華府出手制衡",
-      "summary": "白宮前 AI 與加密貨幣事務負責人大衛·薩克斯在社群平台發文，公開點名 Anthropic 風險最高並呼籲華府制衡。此舉顯示政界對特定 AI 實驗室的態度出現明顯轉變。",
-      "url": "https://technews.tw/2026/12/29/former-white-house-ai-czar-names-anthropic-high-risk-monopolist/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T01:50:05+00:00",
-      "keywords": [
-        "Anthropic",
-        "David Sacks",
-        "白宮"
-      ],
-      "related": []
-    },
-    {
-      "title": "GenSpark攜手微軟擴大企業用AI代理業務",
-      "summary": "GenSpark宣布與微軟合作，將AI代理（AI Agent）引入企業辦公環境，支援組織內部的知識運用。該公司作為微軟「MS Agent 365」的發表合作夥伴，協助企業用戶進行資料調查、數據分析與文件製作等工作。",
-      "url": "https://zdnet.co.kr/view/?no=20261229104258",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T10:43:08+09:00",
-      "keywords": [
-        "GenSpark",
-        "微軟",
-        "AI Agent",
-        "MS 365"
-      ],
-      "related": []
-    },
-    {
-      "title": "「像說話一樣尋找人才」：實際體驗候選人搜尋AI「Hurry」",
-      "summary": "隨著企業主動尋找人才的「直接採購」成為趨勢，傳統的關鍵字搜尋已難以滿足需求。相關AI搜尋工具正透過自然語言對話幫助企業更精準地尋找符合特定業務與領域的核心人才。",
-      "url": "https://zdnet.co.kr/view/?no=20261229104225",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T10:42:25+09:00",
-      "keywords": [
-        "AI",
-        "Hurry",
-        "招募",
-        "HR"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9973,7 +9909,7 @@
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 22,
       "error": null
     },
     "hf_papers": {
@@ -10021,7 +9957,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 20,
+      "count": 18,
       "error": null
     },
     "inside_tw": {
@@ -10037,7 +9973,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "kr_aitimes": {
