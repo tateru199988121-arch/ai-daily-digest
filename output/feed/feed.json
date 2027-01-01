@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-01T15:31:42.423177+08:00",
-  "attempted_at": "2027-01-01T15:31:42.423177+08:00",
+  "updated_at": "2027-01-01T16:01:20.664369+08:00",
+  "attempted_at": "2027-01-01T16:01:20.664369+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美超微 AI 晶片走私案延燒，股東訴訟指 NVIDIA 員工涉嫌收賄、梁見後可能知情",
+      "summary": "美超微涉及 25 億美元的 AI 晶片走私案，最新股東訴訟文件指控 NVIDIA 稽查人員涉嫌收賄，且美超微員工曾收受現金報酬以協助取得 GPU 配額與走私伺服器。前員工更點名台灣與日本為轉運通道，並質疑美超微執行長梁見後是否知情。這起案件顯示高階 AI 晶片供應鏈與配額分配面臨嚴重的合規與走私漏洞。",
+      "url": "https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:inside_tw",
+      "published_at": "2027-01-01T15:43:00+08:00",
+      "keywords": [
+        "美超微",
+        "NVIDIA",
+        "GPU",
+        "AI晶片"
+      ],
+      "related": []
+    },
     {
       "title": "Bespin Global代表許良鎬新年談話：今年是證明AI成效的一年，成為實踐型AX夥伴",
       "summary": "Bespin Global 宣佈 2027 年將專注於將企業的 AI 投資轉化為實際成效，從策略擬定、代理建構到維運與安全提供全方位支援。企業導入 AI 的焦點已從概念驗證（PoC）轉變為全公司範圍內的實際應用。",
@@ -9255,145 +9271,6 @@
         "3D spatial AI"
       ],
       "related": []
-    },
-    {
-      "title": "三星 SSAFY 第 15 期結業，累計培育超過萬名就業人才",
-      "summary": "三星代表性社會公益計畫「三星青年SW·AI學院（SSAFY）」舉行第 15 期結業式。該計畫自 2018 年啟動以來，已協助超過 1.1 萬名學員成功就業，持續為軟體與 AI 領域培養產業人才。",
-      "url": "https://zdnet.co.kr/view/?no=20261229100812",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T17:00:01+09:00",
-      "keywords": [
-        "SSAFY",
-        "Samsung",
-        "AI talent"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 解鎖 iOS 開發新體驗，支援直接在 iPhone 預覽 App 原型",
-      "summary": "OpenAI 為 Codex Cloud 推出了即時預覽功能，讓開發者可以直接在 iPhone 和 iPad 上預覽 App 原型。這項功能大幅優化了行動端開發者的工作流程，提供更即時的互動體驗。",
-      "url": "https://technews.tw/2026/12/29/you-can-now-build-and-preview-iphone-apps-from-your-iphone/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T07:59:34+00:00",
-      "keywords": [
-        "ChatGPT",
-        "Codex Cloud",
-        "iOS",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "美歐公民對 AI 企業信任度低，過半數認為應放慢開發速度",
-      "summary": "一項針對歐美六國的民調顯示，超過六成民眾不相信 AI 企業能負責任地開發技術。多數受訪者支持加強法規監管，並認為應當放慢 AI 的開發速度以確保安全。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218986",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T16:52:46+09:00",
-      "keywords": [
-        "AI regulation",
-        "YouGov",
-        "public trust"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI閘道器 LiteLLM 遭受鎖定，攻擊者利用漏洞竊取 API 金鑰",
-      "summary": "資安公司揭露針對 AI 閘道器 LiteLLM 的攻擊活動，駭客利用遠端程式碼執行漏洞與系統缺陷，試圖竊取各大 AI 供應商的 API 金鑰。部分攻擊更進一步入侵企業的機密管理系統與資料庫。",
-      "url": "https://www.ithome.com.tw/news/181771",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-29T15:50:00+08:00",
-      "keywords": [
-        "LiteLLM",
-        "API key",
-        "vulnerability"
-      ],
-      "related": []
-    },
-    {
-      "title": "國立公園公團發布人事異動",
-      "summary": "南韓園林管理機構國立公園公團公布本社各處室主管與重要部門負責人名單。其中包括企劃調整處、資源保全處及AI資訊融合室等關鍵單位的職務調整。",
-      "url": "https://zdnet.co.kr/view/?no=20261229164943",
-      "category": "產業",
-      "score": 3,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T16:49:43+09:00",
-      "keywords": [
-        "국립공원공단",
-        "personnel",
-        "HR"
-      ],
-      "related": []
-    },
-    {
-      "title": "索尼明文將 PlayStation 個人資訊用於 AI 訓練，未提供拒絕設定",
-      "summary": "索尼互動娛樂（SIE）修改了全球個人資訊保護政策，將 AI 與機器學習模型的開發和學習納入個人資訊利用目的中。該政策上路三個月後才透過電子郵件通知部分用戶，且未提供單獨拒絕 AI 訓練的設定選項。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218987",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T16:45:21+09:00",
-      "keywords": [
-        "소니",
-        "PlayStation",
-        "개인정보",
-        "AI학습"
-      ],
-      "related": []
-    },
-    {
-      "title": "Igloo Corporation任命金銀中副社長為事業總括代表，結束長達27年的創辦人領導體制",
-      "summary": "AI資安企業 Igloo Corporation 舉行董事會，決定自2027年1月1日起由金銀中與李賢書擔任共同代表。這是該公司成立27年來首次結束單一創辦人代表體制，原代表李得春則轉任會長兼董事會議長。",
-      "url": "https://zdnet.co.kr/view/?no=20261229164439",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T16:44:39+09:00",
-      "keywords": [
-        "Igloo Corporation",
-        "AI security",
-        "management"
-      ],
-      "related": []
-    },
-    {
-      "title": "聯發科搶攻 ASIC IC 市場挑戰博通，台積電與愛德萬受惠",
-      "summary": "根據 ETF 報告預測，聯發科在 ASIC IC 市場積極挑戰博通的地位。這波晶片與客製化運算需求預期將使晶圓代工大廠台積電以及測試廠愛德萬成為最大受惠者。",
-      "url": "https://technews.tw/2026/12/29/mediatek-challenges-broadcom-in-the-asic-ic-market/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T07:40:49+00:00",
-      "keywords": [
-        "聯發科",
-        "博通",
-        "台積電",
-        "ASIC"
-      ],
-      "related": []
-    },
-    {
-      "title": "美法院命令 OpenAI 提交蘋果營業秘密訴訟相關文件",
-      "summary": "美國聯邦法院下令捲入與蘋果營業秘密侵權訴訟的 OpenAI，須於明年 1 月 4 日前提交相關文件。同時法院也採納了 OpenAI 部分主張，認為蘋果要求的部分資料搜尋範圍過於廣泛。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218983",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T16:34:07+09:00",
-      "keywords": [
-        "오픈AI",
-        "애플",
-        "영업비밀",
-        "소송"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9438,7 +9315,7 @@
       "error": null
     },
     "hn": {
-      "count": 22,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
@@ -9490,7 +9367,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
