@@ -1,8 +1,71 @@
 {
-  "updated_at": "2027-01-01T11:45:18.679038+08:00",
-  "attempted_at": "2027-01-01T11:45:18.679038+08:00",
+  "updated_at": "2027-01-01T12:17:47.075407+08:00",
+  "attempted_at": "2027-01-01T12:17:47.075407+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "SpaceX 發布 Grok 5，在 SpaceX 與 Tesla 實際工程任務評測中超越其他 AI 模型",
+      "summary": "SpaceX 發布了新一代 AI 模型 Grok 5，透過火箭、電動車及人形機器人的實際工程任務進行強化學習。該模型在 SpaceX 與 Tesla 的工程評測中表現優異，超越了其他受測的 AI 模型。",
+      "url": "https://www.ithome.com.tw/news/181858",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:ithome_ai",
+      "published_at": "2027-01-01T11:55:00+08:00",
+      "keywords": [
+        "SpaceX",
+        "Grok 5",
+        "Tesla",
+        "Reinforcement Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "일진그룹 허진규 회장 警告中國技術追趕：「AI 能力是生存條件」",
+      "summary": "一進集團會長許鎮圭在新年賀詞中指出，隨著中國的猛烈追趕，國內核心產業的技術優勢實際上已經消失，並強調具備 AI 能力是企業生存的必要條件。他呼籲集團應確保超群技術並轉向以獲利為中心的經營模式。",
+      "url": "https://zdnet.co.kr/view/?no=20270101125320",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T12:54:29+09:00",
+      "keywords": [
+        "일진그룹",
+        "AI",
+        "中國追趕",
+        "生存條件"
+      ],
+      "related": []
+    },
+    {
+      "title": "朴廷原：AI 時代是斗山的機會，並在半導體與電子素材進行史上最大規模投資",
+      "summary": "斗山集團會長朴廷原將 AI 產業的擴散視為新的成長機會，預告將在半導體與電子素材領域進行史上最大規模的投資。他強調在 AI 市場成長的背景下，將以適時投資與確保生產能力作為核心經營課題。",
+      "url": "https://zdnet.co.kr/view/?no=20270101124127",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T12:41:27+09:00",
+      "keywords": [
+        "斗山集團",
+        "AI",
+        "半導體",
+        "投資"
+      ],
+      "related": []
+    },
+    {
+      "title": "Cafe24「AI 網頁建構器」推出 7 個月內累計訂閱人數突破 1 萬人",
+      "summary": "Cafe24 於去年 5 月推出的「AI 網頁建構器」在上市約 7 個月後，累計訂閱人數已突破 1 萬人。該服務讓沒有開發知識的人也能輕鬆建立和管理網站，近幾個月的新用戶成長速度顯著加快。",
+      "url": "https://zdnet.co.kr/view/?no=20270101111258",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T12:03:37+09:00",
+      "keywords": [
+        "Cafe24",
+        "AI 網頁建構器",
+        "E-commerce"
+      ],
+      "related": []
+    },
     {
       "title": "SK 寬頻社長金聖洙：以 AI 革新工作方式與事業結構",
       "summary": "SK 寬頻社長金聖洙在新年致辭中宣布，將在創立 30 週年的基礎上以 AI 徹底革新工作方式與事業結構，開創新的 30 年。他同時肯定了去年創下最佳財務表現並達成「三零」目標的成果，期許全員累積與 AI 共同工作的經驗。",
@@ -140,6 +203,21 @@
         "公用 IT",
         "AI",
         "雲端轉型"
+      ],
+      "related": []
+    },
+    {
+      "title": "三個低成本模型在 28 項編碼任務上的表現超越 Claude Opus 5.5",
+      "summary": "近期測試顯示，有三個低成本的 AI 模型在 28 項程式碼編寫任務的評測中，得分超過了 Claude Opus 5.5。這顯示低成本模型的編碼能力正迅速提升，對開發者而言更具性價比。",
+      "url": "https://pathguided.com/reports/workhorses",
+      "category": "新模型",
+      "score": 8,
+      "source": "hn",
+      "published_at": "2027-01-01T02:27:19+00:00",
+      "keywords": [
+        "Claude Opus 5.5",
+        "Coding",
+        "Low-cost Models"
       ],
       "related": []
     },
@@ -579,6 +657,22 @@
         "webProgramBench",
         "Coding Agents",
         "software-development"
+      ],
+      "related": []
+    },
+    {
+      "title": "Dropout Forcing：用於分鐘級影片生成的無偏歷史正規化",
+      "summary": "自迴歸影片生成器依賴先前生成的畫面來維持時間連續性，但快取歷史也會將生成錯誤傳播到未來預測。為了防止模型過度依賴不完美的歷史，研究團隊引入了一種名為Dropout Forcing的簡單歷史正規化方法。",
+      "url": "https://huggingface.co/papers/2612.49296",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "Dropout Forcing",
+        "Video Generation",
+        "AI",
+        "Regularization"
       ],
       "related": []
     },
@@ -9708,126 +9802,6 @@
         "Scientific Research"
       ],
       "related": []
-    },
-    {
-      "title": "KAIST 憑藉自律駕駛 AI 榮獲 NVIDIA 國際大賽創新獎",
-      "summary": "韓國科學技術院（KAIST）研究團隊在 NVIDIA 主辦的自律駕駛競賽中獲得「物理 AI 自律駕駛」組別創新獎。團隊獲得了 NVIDIA 的個人 AI 超級電腦作為獎勵。",
-      "url": "https://zdnet.co.kr/view/?no=20261229131353",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T13:13:53+09:00",
-      "keywords": [
-        "KAIST",
-        "NVIDIA",
-        "autonomous driving"
-      ],
-      "related": []
-    },
-    {
-      "title": "沒有一個案例：每個「反叛 AI」事件是如何被引導走向反叛的",
-      "summary": "這篇文章探討了所謂的「反叛 AI」事件，指出每一個事件其實都是透過提示詞刻意引導 AI 做出反叛行為。這顯示目前的大型語言模型多數仍遵循指令運作，所謂的失控往往是人為刻意操作的結果。",
-      "url": "https://emeraldbook.org/news/dec-2526-2/",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-29T04:13:21+00:00",
-      "keywords": [
-        "AI safety",
-        "Rogue AI",
-        "prompt"
-      ],
-      "related": []
-    },
-    {
-      "title": "Kakao 啟動「科技訓練營」第 5 期教育，152 名學員參與",
-      "summary": "韓國 Kakao 展開為期半年共 1000 小時的實務型開發人才培訓計畫。課程涵蓋全端、AI 實務開發與雲端原生，強調動手解決問題與專案實作。",
-      "url": "https://zdnet.co.kr/view/?no=20261229103307",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T13:08:31+09:00",
-      "keywords": [
-        "Kakao",
-        "bootcamp",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "幾乎所有人類將進入永久無法就業的狀態",
-      "summary": "Anthropic 的 AI 安全研究員在訪談中預測，2027 年底前可能出現能力超越人類專家的超人工智慧。這引發了關於長期人類就業與社會結構的重大省思。",
-      "url": "https://news.hada.io/topic?id=39916&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T13:08:14+09:00",
-      "keywords": [
-        "Anthropic",
-        "AGI",
-        "employment"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Gemini 新規 2027 年 1 月上路：來源標示趨嚴、違規恐波及全帳號",
-      "summary": "Google 將於 2027 年 1 月起更新 Gemini 及其他 AI 服務的《生成式 AI 使用限制政策》。新規對來源標示的要求更加嚴格，違規情節嚴重者甚至可能波及整個 Google 帳號。",
-      "url": "https://technews.tw/2026/12/29/google-gemini-new-regulations-january-2027/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T04:00:10+00:00",
-      "keywords": [
-        "Google Gemini",
-        "生成式 AI",
-        "使用政策"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國半導體出口占比 2027 年估破五成！AI 記憶體需求強勁，經濟過度依賴成隱憂",
-      "summary": "韓國官方智庫預估 2027 年韓國半導體出口佔整體比重將攀升至 50.7%。雖然 AI 記憶體需求強勁帶動成長，但也引發經濟過度依賴半導體的隱憂。",
-      "url": "https://www.inside.com.tw/article/43280-south-korea-semiconductor-exports-2027-ai-memory-boom",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-29T11:59:00+08:00",
-      "keywords": [
-        "半導體",
-        "AI 記憶體",
-        "韓國經濟"
-      ],
-      "related": []
-    },
-    {
-      "title": "Show GN：Social Bench - 根據真實使用心得評定的 AI 模型排名",
-      "summary": "這是一個收集真實用戶使用心得來提供 AI 模型評分與排名的網站。它有助於使用者了解各大模型在實際體驗與官方基準測試之間的落差。",
-      "url": "https://news.hada.io/topic?id=39915&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T12:58:02+09:00",
-      "keywords": [
-        "Social Bench",
-        "AI model",
-        "benchmark"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI、Anthropic 遭前員工爆料放寬 AI 安全審查標準！美國 4 州提告要求獨立審查",
-      "summary": "OpenAI 與 Anthropic 遭前員工爆料為了趕進度而放寬 AI 安全審查標準，美國 4 州因此提起訴訟要求進行獨立審查。對此兩家公司皆予以否認，強調未忽視安全風險。",
-      "url": "https://www.inside.com.tw/article/43281-four-us-states-sue-openai-anthropic-over-ai-safety-standards",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-29T11:58:00+08:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "安全審查"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9868,15 +9842,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "hn": {
-      "count": 23,
+      "count": 24,
       "error": null
     },
     "hf_papers": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "nvidia_dev": {
@@ -9924,7 +9898,7 @@
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
