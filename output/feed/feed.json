@@ -1,8 +1,38 @@
 {
-  "updated_at": "2027-01-01T10:44:31.042504+08:00",
-  "attempted_at": "2027-01-01T10:44:31.042504+08:00",
+  "updated_at": "2027-01-01T11:01:23.612735+08:00",
+  "attempted_at": "2027-01-01T11:01:23.612735+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "特斯拉公開「Optimus 3代」，無需遠端操控即可踢足球與搬運物體",
+      "summary": "特斯拉公開了第三代人形機器人 Optimus，展示其在無需遠端操控下自主踢足球與搬運物體的 能力。該公司強化了自律控制技術，讓機器人能適應各種環境並應對任務失敗。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219089",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T11:55:06+09:00",
+      "keywords": [
+        "Tesla",
+        "Optimus",
+        "휴머노이드 로봇"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 傳出將 Claude 對話標題傳送給外部業者，包含健康諮詢",
+      "summary": "Anthropic 被發現其 Claude 桌面應用程式將使用者的非公開對話標題與裝置資訊傳送給外部防詐騙業者 Sift。這項調查顯示，其中甚至包含個人健康諮詢等敏感資訊，且企業客戶也未被排除在外。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219082",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T11:46:26+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Sift"
+      ],
+      "related": []
+    },
     {
       "title": "美國 FCC 批准 Starcloud 的 8 萬 8 千個太空資料中心衛星",
       "summary": "美國聯邦通信委員會（FCC）批准了獲得 NVIDIA 投資的 Starcloud 在太空中建立資料中心的計畫。Starcloud 計劃在地球低軌道部署多達 8 萬 8 千顆衛星，目標在太空建立超過 20GW 的運算基礎設施。",
@@ -410,6 +440,21 @@
         "Multimodal",
         "LLM",
         "Omni-modality"
+      ],
+      "related": []
+    },
+    {
+      "title": "尋找 Dataset Distillation 中失去的一致性",
+      "summary": "Dataset Distillation (DD) 將大型資料集濃縮為精簡的合成資料集，以較低的訓練成本提供可媲美的效能。這項技術有望讓超參數優化與神經架構搜尋在日益龐大的基礎模型中變得可行。",
+      "url": "https://huggingface.co/papers/2612.43762",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "Dataset Distillation",
+        "foundation models",
+        "hyperparameter optimization"
       ],
       "related": []
     },
@@ -9765,141 +9810,6 @@
         "美國國防部"
       ],
       "related": []
-    },
-    {
-      "title": "AI 網攻激增，美銀行業者祭出「無上限」防駭預算",
-      "summary": "隨著駭客利用 AI 加速尋找系統漏洞，全球銀行業正面臨日益嚴峻的 AI 網路攻擊。為了應對雙面刃的科技挑戰，美銀銀行業者紛紛祭出無上限的防駭預算。",
-      "url": "https://infosecu.technews.tw/2026/12/29/keeping-hackers-out-whatever-it-costs/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T03:00:14+00:00",
-      "keywords": [
-        "AI 網攻",
-        "銀行業",
-        "資安防護"
-      ],
-      "related": []
-    },
-    {
-      "title": "崔泰元：人人皆能使用 AI 的時代，企業競爭力反而是「人」",
-      "summary": "韓國商會會長崔泰元指出，當 AI 應用普及後，決定企業競爭力的關鍵反而是人才。他強調，最終仍需要由人來判斷應該解決什麼問題以及在多種解法中做出選擇。",
-      "url": "https://zdnet.co.kr/view/?no=20261229111009",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T12:00:06+09:00",
-      "keywords": [
-        "AI 普及",
-        "企業競爭力",
-        "人才"
-      ],
-      "related": []
-    },
-    {
-      "title": "如何讓 AI 處理工作？政府發布 AI 資料建置與應用指南",
-      "summary": "為支援公家機關與企業開發和導入 AI 模型與服務，韓國政府發布了「AI 資料建置與應用指南」。內容涵蓋從 AI 模型學習資料到 AI 代理執行實際工作所需的各類資料建置與運用方法。",
-      "url": "https://zdnet.co.kr/view/?no=20261229101540",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T12:00:05+09:00",
-      "keywords": [
-        "AI 代理",
-        "資料建置",
-        "應用指南"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國貿易協會會長：AI 大轉型為韓國貿易帶來又一次跳躍機會",
-      "summary": "韓國貿易協會會長指出，隨著 AI 產業擴散，半導體、電力設備與能源設施等出口動能將進一步擴大。AI 帶來的產業大轉型，將為韓國貿易開啟迎來跳躍成長的新機會。",
-      "url": "https://zdnet.co.kr/view/?no=20261228222947",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T12:00:04+09:00",
-      "keywords": [
-        "AI 大轉型",
-        "韓國貿易",
-        "半導體"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國經貿首長：出口破 1 兆美元尚非慶祝之時，需加速 AI 時代產業轉型",
-      "summary": "韓國經濟人協會會長表示，儘管韓國達成出口破 1 兆美元的重要里程碑，但仍不能鬆懈。他強調應把握 AI 時代，積極發掘新成長動能並加速產業結構創新。",
-      "url": "https://zdnet.co.kr/view/?no=20261228222120",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T12:00:03+09:00",
-      "keywords": [
-        "韓國經濟",
-        "AI 時代",
-        "出口"
-      ],
-      "related": []
-    },
-    {
-      "title": "給 AI 200 萬日圓讓它經營網店一年──阿里研究員等人的模擬顯示資產增加 14 倍的案例",
-      "summary": "阿里巴巴 Qwen 團隊與香港科技大學等研究人員發表論文，評估 LLM Agents 在長期自主商業營運中的表現。研究讓 AI 模型實際經營網店一年，藉此驗證其長期的商業運作能力。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004459/",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-29T12:00:00+09:00",
-      "keywords": [
-        "LLM Agents",
-        "Alibaba",
-        "E-Commerce Bench"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 移除 Claude 桌面版未公告的裝置資訊收集模組並說明原委",
-      "summary": "Anthropic 在 Claude 桌面應用程式中移除了用於防弊測試、但事前未說明的裝置資訊收集程式碼，並發布了更新版本。該公司承認程式碼超出必要範圍，目前正積極刪除已收集的資料。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004472/",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-29T11:54:02+09:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "隱私"
-      ],
-      "related": []
-    },
-    {
-      "title": "蘋果 Depth Pro 2 模型可用一般相機估算實際距離，授權僅限非商業研究",
-      "summary": "蘋果機器學習團隊開發的 Depth Pro 2 模型，能利用一般相機影像精準估算每畫素的實際距離，無須依賴光達或雙鏡頭。不過其授權目前僅限於非商業研究使用。",
-      "url": "https://technews.tw/2026/12/29/apples-depth-pro-2-could-teach-your-iphone-camera-some-new-tricks/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T02:50:23+00:00",
-      "keywords": [
-        "Depth Pro 2",
-        "蘋果",
-        "深度估算"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國總統：若無 AI 能力將受 AI 支配，須培育「大家的 AI」",
-      "summary": "韓國總統警告海外 AI 企業的市場獨佔可能導致利用價格飆升或服務中斷，甚至失去國家資訊與安全控制權。對此，他將建立獨自的 AI 生態系列為國家核心任務，並呼籲培育「大家的 AI」。",
-      "url": "https://zdnet.co.kr/view/?no=20261229114353",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T11:48:07+09:00",
-      "keywords": [
-        "AI 生態系",
-        "韓國",
-        "모두의 AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9948,7 +9858,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "nvidia_dev": {
@@ -9992,7 +9902,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 14,
+      "count": 12,
       "error": null
     },
     "inside_tw": {
@@ -10000,7 +9910,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "jp_publickey": {
@@ -10028,7 +9938,7 @@
       "error": null
     },
     "hf_models": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "bluesky": {
