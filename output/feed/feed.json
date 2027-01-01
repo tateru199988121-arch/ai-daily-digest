@@ -1,8 +1,22 @@
 {
-  "updated_at": "2027-01-02T02:01:27.188737+08:00",
-  "attempted_at": "2027-01-02T02:01:27.188737+08:00",
-  "successful_sources": 32,
+  "updated_at": "2027-01-02T02:30:53.427931+08:00",
+  "attempted_at": "2027-01-02T02:30:53.427931+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "如果你要繼續使用社群媒體，如何重新掌控你的動態牆",
+      "summary": "文章探討完全戒除社群媒體並不容易，但如果不想放棄，使用者可以採取特定步驟來重新掌握演算法動態牆。透過這些方法，可以讓社群媒體重新為你所用而非消耗時間。",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "category": "應用",
+      "score": 3,
+      "source": "rss:techcrunch_ai",
+      "published_at": "2027-01-01T18:00:00+00:00",
+      "keywords": [
+        "social media",
+        "feed"
+      ],
+      "related": []
+    },
     {
       "title": "矽谷對 AI 的執念酷似宗教 (2024)",
       "summary": "실리콘밸리의 AI 집착은 종교를 쏙 빼닮았다 (2024)",
@@ -45,6 +59,36 @@
         "Anthropic",
         "Claude",
         "Data Privacy"
+      ],
+      "related": []
+    },
+    {
+      "title": "較新版本的 Claude 似乎更願意實作使用者追蹤功能",
+      "summary": "有開發者觀察到，較新版本的 Claude 模型在被要求時，似乎更傾向於協助實作使用者追蹤相關的程式碼。這引發了關於 AI 協助開發時其安全邊界與倫理考量的討論。",
+      "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "category": "研究",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2027-01-01T16:38:30+00:00",
+      "keywords": [
+        "Claude",
+        "tracking",
+        "AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "《十字軍之王 3》與 AI 的使用",
+      "summary": "探討知名戰略遊戲《十字軍之王 3》（Crusader Kings III）在開發或內容創作中對人工智慧的使用情況。這反映出遊戲產業正逐漸面對生成式 AI 帶來的機遇與挑戰。",
+      "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+      "category": "應用",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2027-01-01T16:24:32+00:00",
+      "keywords": [
+        "Crusader Kings III",
+        "AI",
+        "gaming"
       ],
       "related": []
     },
@@ -122,6 +166,21 @@
         "Claude Code",
         "Codex",
         "GitHub"
+      ],
+      "related": []
+    },
+    {
+      "title": "HN 問答：當 AI 取代開發人員時，你會轉行做什麼職業？",
+      "summary": "這是一則 Hacker News 的討論串，探討當人工智慧全面取代軟體開發工作時，從業人員的職業生涯轉型與應對之道。這個問題引發了社群對未來就業市場與技術發展的廣泛討論。",
+      "url": "https://news.ycombinator.com/item?id=51146328",
+      "category": "產業",
+      "score": 5,
+      "source": "hn",
+      "published_at": "2027-01-01T13:04:49+00:00",
+      "keywords": [
+        "AI",
+        "developers",
+        "career"
       ],
       "related": []
     },
@@ -9049,8 +9108,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 17,
+      "error": null
     },
     "hf_papers": {
       "count": 14,
