@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T19:31:18.782571+08:00",
-  "attempted_at": "2027-01-01T19:31:18.782571+08:00",
+  "updated_at": "2027-01-01T20:01:21.460919+08:00",
+  "attempted_at": "2027-01-01T20:01:21.460919+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -47,6 +47,21 @@
         "ChatGPT",
         "Codex",
         "韌體"
+      ],
+      "related": []
+    },
+    {
+      "title": "[記者手札] 網路大流行時代...誰將成為 KISA 院長",
+      "summary": "隨著駭客結合人工智慧（AI）使攻擊能力大幅提升，去年的 AI 相關網路攻擊與駭客事件呈現爆發性成長，各產業皆面臨嚴峻的資安威脅。這種情況不僅導致個資與智慧財產權外洩，更可能對真實世界的機器人、無人機與自律駕駛車輛等實體基礎設施造成嚴重危害。",
+      "url": "https://zdnet.co.kr/view/?no=20270101190229",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T19:36:46+09:00",
+      "keywords": [
+        "KISA",
+        "AI security",
+        "cyber attack"
       ],
       "related": []
     },
@@ -1076,6 +1091,21 @@
         "Medical Image Segmentation",
         "LLM",
         "Deep Learning"
+      ],
+      "related": []
+    },
+    {
+      "title": "HiBlock：學習擴散大型語言模型中跨領域泛化之階層式區塊大小策略",
+      "summary": "本研究針對擴散大型語言模型（dLLMs）提出 HiBlock，解決在單一領域有效率的固定大小區塊生成，在直接延伸至多領域場景時的限制。透過學習階層式區塊大小策略，提升模型在跨領域泛化上的表現。",
+      "url": "https://huggingface.co/papers/2612.47860",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "dLLMs",
+        "HiBlock",
+        "Diffusion Models"
       ],
       "related": []
     },
@@ -8959,22 +8989,6 @@
         "DFC"
       ],
       "related": []
-    },
-    {
-      "title": "Sony 更新 PlayStation 隱私權政策，納入使用者無法選擇退出的 AI 規則",
-      "summary": "Sony 近期更新了 PlayStation 的隱私權政策，其中包含了使用者無法自行選擇退出的全新 AI 相關規則。這項變動引發了外界對於玩家隱私與數據收集權益的關注。使用者必須接受這些新條款才能繼續使用服務。",
-      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-29T11:37:46+00:00",
-      "keywords": [
-        "Sony",
-        "PlayStation",
-        "AI",
-        "privacy"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9011,7 +9025,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "ithome_ai": {
@@ -9023,7 +9037,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 9,
+      "count": 10,
       "error": null
     },
     "nvidia_dev": {
