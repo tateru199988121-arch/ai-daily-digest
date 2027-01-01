@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T21:31:45.406115+08:00",
-  "attempted_at": "2027-01-01T21:31:45.406115+08:00",
+  "updated_at": "2027-01-01T22:01:02.401455+08:00",
+  "attempted_at": "2027-01-01T22:01:02.401455+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -16,6 +16,36 @@
         "Deepfakes",
         "Regulation",
         "Social Media"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 簽署 1,198 兆韓元算力支出合約，遭美國 SEC 六次質詢",
+      "summary": "美國 SEC 在審查 Anthropic 的上市文件時，對其龐大的 AI 算力與基礎設施合約提出六次質詢。這顯示 AI 企業在基礎設施上的天價投入正成為監管關注的焦點。",
+      "url": "https://zdnet.co.kr/view/?no=20270101215905",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T21:59:05+09:00",
+      "keywords": [
+        "Anthropic",
+        "SEC",
+        "算力"
+      ],
+      "related": []
+    },
+    {
+      "title": "[2027安全領袖] 李元泰：「安全債務現形...南韓應重置網絡安全」",
+      "summary": "南韓去年個人情報外洩與網絡攻擊事件大幅攀升，新年伊始也頻傳黑客事件。專家指出，隨着 AI 技術發展，今年將面臨更嚴峻的挑戰，呼籲全面重置網絡安全以應對「黑客大流行」。",
+      "url": "https://zdnet.co.kr/view/?no=20270101215023",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T21:50:23+09:00",
+      "keywords": [
+        "網絡安全",
+        "AI",
+        "韓國"
       ],
       "related": []
     },
@@ -2061,6 +2091,21 @@
         "Anthropic",
         "Claude Desktop",
         "class action"
+      ],
+      "related": []
+    },
+    {
+      "title": "更改一個單字即可將 AI 檢測工具 Pangram 的判定從 100% AI 轉變為人類",
+      "summary": "研究發現，只要在文本中更改單一字詞，就能完全翻轉 AI 檢測工具 Pangram 的判斷結果。這凸顯了現行 AI 檢測機制的脆弱性與不穩定性。",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "category": "研究",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2026-12-31T15:09:57+00:00",
+      "keywords": [
+        "AI detector",
+        "Pangram",
+        "研究"
       ],
       "related": []
     },
@@ -9124,52 +9169,6 @@
       "keywords": [
         "AI",
         "Smartphones"
-      ],
-      "related": []
-    },
-    {
-      "title": "免費在本地電腦讓多個 AI 代理以團隊形式運作的「OpenBot」",
-      "summary": "「OpenBot」是一款免費應用程式，支援本地電腦與自建伺服器自我託管，可連接 Codex、Claude Code、Gemini、Grok 等多種 AI 模型。它能讓多個 AI 代理組成團隊協同工作，解決聊天紀錄與作業檔案分散的問題。",
-      "url": "https://gigazine.net/news/20261229-openbot/",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-29T23:00:00+09:00",
-      "keywords": [
-        "OpenBot",
-        "AI agent",
-        "Gemini",
-        "Claude Code"
-      ],
-      "related": []
-    },
-    {
-      "title": "PlayStation 數月來一直在利用您的個人資料訓練 AI",
-      "summary": "索尼可能在過去幾個月內一直使用從 PlayStation 帳戶自動收集的個人資料來訓練其 AI 系統，儘管直到上週才正式通知用戶。這項政策變更引發了外界對於用戶隱私與無法選擇拒絕的擔憂。",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-29T08:57:14-05:00",
-      "keywords": [
-        "PlayStation",
-        "Sony",
-        "privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "PlayStation 個人情報利用目的に AI 学習を追加、拒否設定はなし",
-      "summary": "索尼在 PlayStation 個人資料隱私權政策中新增了將使用者個人資料用於 AI 模型開發與訓練的條款。這項政策並未提供單獨拒絕 AI 訓練的設定，使用者若繼續使用服務則視為同意。",
-      "url": "https://news.hada.io/topic?id=39943&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T22:32:21+09:00",
-      "keywords": [
-        "PlayStation",
-        "Sony",
-        "AI training"
       ],
       "related": []
     }
