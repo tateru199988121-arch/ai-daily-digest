@@ -1,8 +1,53 @@
 {
-  "updated_at": "2027-01-01T20:01:21.460919+08:00",
-  "attempted_at": "2027-01-01T20:01:21.460919+08:00",
+  "updated_at": "2027-01-01T20:31:23.471637+08:00",
+  "attempted_at": "2027-01-01T20:31:23.471637+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Daniel Miessler：AGI 似乎已經到來，而且是透過 Slack 整合的形式",
+      "summary": "作者 Daniel Miessler 將能替代平均知識工作者的 AI 系統定義為 AGI，並認為 Anthropic 的相關技術已達到此標準。這種結合多種 AI 與工具、實際替代人類工作的整合模式，比傳統的「硬 AGI」更早一步實現。",
+      "url": "https://news.hada.io/topic?id=40136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T21:13:56+09:00",
+      "keywords": [
+        "AGI",
+        "Anthropic",
+        "Slack"
+      ],
+      "related": []
+    },
+    {
+      "title": "實體 AI 的大年伴隨著可能放緩的警訊",
+      "summary": "2024 年是實體 AI（Physical AI）蓬勃發展的一年，深刻改變了工作模式、國防應用與機器人供應鏈。然而，產業發展同時也浮現了可能放緩的潛在警訊與挑戰。",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:arstechnica_ai",
+      "published_at": "2027-01-01T12:00:59+00:00",
+      "keywords": [
+        "Physical AI",
+        "Robotics",
+        "Supply Chain"
+      ],
+      "related": []
+    },
+    {
+      "title": "如何更具野心地利用 AI：速度、高度、深度與範圍",
+      "summary": "Anthropic 工程負責人 Felix Rieseberg 分享了四種更具野心使用 AI 的方法，除了加快工作速度（Speed）外，還包括提升目標的高度（Altitude）、分析的深度（Depth）以及應用的範圍（Range）。這些觀點有助於開發者與知識工作者突破常規，最大化 AI 工具的價值。",
+      "url": "https://news.hada.io/topic?id=40134&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T20:56:36+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "AI Productivity"
+      ],
+      "related": []
+    },
     {
       "title": "[AI 焦點趨勢] 川普空襲古巴中，Google 駭客攻擊與 Hinton AI 車諾比警告成話題",
       "summary": "12月最後一週的 AI 與國際焦點分析中，美國空襲古巴、Google 等企業的資安事故以及專家對 AI 風險的警告備受關注。其中「川普古巴軍事行動」在搜尋量中佔據壓倒性第一。",
@@ -1110,6 +1155,21 @@
       "related": []
     },
     {
+      "title": "雙人協作：透過主動與被動接管從重播的機器人失敗案例中學習",
+      "summary": "針對視覺-語言-動作（VLA）模型在失敗試驗中缺乏正確示範的問題，研究團隊提出了 RoboITT 後訓練方法。該方法透過重播失敗試驗並在關鍵時刻進行主動與被動接管，教導機器人如何預防及修正錯誤。",
+      "url": "https://huggingface.co/papers/2612.51119",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "RoboITT",
+        "VLA",
+        "Robotics"
+      ],
+      "related": []
+    },
+    {
       "title": "CausalMix：利用語言模型進行混合因果發現的基準測試",
       "summary": "該研究探討了結合傳統數值因果發現方法與大型語言模型（LLM）的先驗知識，是否能提升因果圖的恢復準確度。這項工作旨在評估當變數名稱與樣本數據同時存在時，混合方法在因果推論上的潛在優勢。",
       "url": "https://huggingface.co/papers/2612.47348",
@@ -1137,6 +1197,21 @@
         "Token",
         "生產力",
         "組織管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "塞爾維亞議會 2013-2022：包含每個字與每個字母時間點的 2,150.7 小時演講語料庫",
+      "summary": "本文介紹了一個包含 2,150.7 小時塞爾維亞國會議員演講的語料庫，涵蓋 2013 年至 2022 年間的 419 個開會日。這項資源記錄了每個字與每個字母的時間戳記，為語音與語言研究提供豐富素材。",
+      "url": "https://huggingface.co/papers/2612.49429",
+      "category": "研究",
+      "score": 5,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "NLP",
+        "Corpus",
+        "Serbian"
       ],
       "related": []
     },
@@ -8943,52 +9018,6 @@
         "Retail"
       ],
       "related": []
-    },
-    {
-      "title": "ChatGPT擠入今年南韓人最常使用 App 第 10 名，月均使用者達 2,395 萬人",
-      "summary": "根據應用與支付數據分析，ChatGPT 首次進入 2026 年南韓人最常使用的 App 前 10 名。1 至 11 月的月平均使用者達到 2,395 萬人，約佔南韓智慧人口的 46.6%。",
-      "url": "https://zdnet.co.kr/view/?no=20261229212329",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T21:23:29+09:00",
-      "keywords": [
-        "ChatGPT",
-        "App",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "荷蘭法院下令暫停銷售 Meta 智慧眼鏡",
-      "summary": "因應消費者團體提起的訴訟，荷蘭法院下令暫停 Meta  카메라(相機)智慧眼鏡的實體與網路銷售。該款眼鏡具備 AI 語音與拍攝功能，因外型與普通眼鏡無異且可能涉及隱私疑慮，目前 Meta 正準備提起上訴。",
-      "url": "https://zdnet.co.kr/view/?no=20261229094311",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T21:21:53+09:00",
-      "keywords": [
-        "Meta",
-        "智慧眼鏡",
-        "隱私"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓 3 家半導體設計公司首度展示整合 GPU 與 NPU 的 GPNPU 晶片",
-      "summary": "HyperVisualAI 等三家南韓半導體設計公司成功在測試板上展示結合 GPU 與 NPU 的 AI 半導體設計技術 GPNPU。該晶片採用獨家 DFC 技術，可減少 99.6% 的晶片外記憶體傳輸資料，實現低功耗與高效能。",
-      "url": "https://zdnet.co.kr/view/?no=20261229211049",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T21:10:49+09:00",
-      "keywords": [
-        "GPNPU",
-        "GPU",
-        "NPU",
-        "DFC"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9033,11 +9062,11 @@
       "error": null
     },
     "hn": {
-      "count": 18,
+      "count": 17,
       "error": null
     },
     "hf_papers": {
-      "count": 10,
+      "count": 12,
       "error": null
     },
     "nvidia_dev": {
@@ -9077,7 +9106,7 @@
       "error": null
     },
     "arstechnica_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "technews_ai": {
