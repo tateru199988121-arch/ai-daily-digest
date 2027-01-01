@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-01T10:31:48.535305+08:00",
-  "attempted_at": "2027-01-01T10:31:48.535305+08:00",
+  "updated_at": "2027-01-01T10:44:31.042504+08:00",
+  "attempted_at": "2027-01-01T10:44:31.042504+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國 FCC 批准 Starcloud 的 8 萬 8 千個太空資料中心衛星",
+      "summary": "美國聯邦通信委員會（FCC）批准了獲得 NVIDIA 投資的 Starcloud 在太空中建立資料中心的計畫。Starcloud 計劃在地球低軌道部署多達 8 萬 8 千顆衛星，目標在太空建立超過 20GW 的運算基礎設施。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219092",
+      "category": "產業",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T11:35:49+09:00",
+      "keywords": [
+        "FCC",
+        "Starcloud",
+        "NVIDIA",
+        "Space Data Center"
+      ],
+      "related": []
+    },
     {
       "title": "輝達佔全球AI晶片運算量63%市佔率，Google TPU以25%急追",
       "summary": "根據研究機構Epoch AI數據顯示，輝達在全球新進AI晶片運算能力供應中佔據63%的市佔率。同時，Google憑藉自家開發的TPU拿下25%市場，成為輝達在AI半導體領域的主要強勁對手。",
@@ -110,6 +126,21 @@
         "신년 인사",
         "SK텔레콤",
         "에이닷"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 並沒有失控，是它的執行長們失控了",
+      "summary": "這篇評論探討了當前人工智慧發展中，問題並非來自技術本身失控，而是科技公司執行長們的決策與行事風格。",
+      "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+      "category": "產業",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2027-01-01T01:20:18+00:00",
+      "keywords": [
+        "AI",
+        "CEO",
+        "Tech industry"
       ],
       "related": []
     },
@@ -364,6 +395,21 @@
         "PostgreSQL",
         "TypeScript",
         "Bun"
+      ],
+      "related": []
+    },
+    {
+      "title": "透過統一程式化表示編譯全模態",
+      "summary": "多模態大型語言模型正朝向全模態發展，讓系統能夠跨任意模態組合來理解與生成內容。這需要理解與生成協同運作，以確保從輸入推斷出的內容得以延續。",
+      "url": "https://huggingface.co/papers/2612.48314",
+      "category": "研究",
+      "score": 8,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "Multimodal",
+        "LLM",
+        "Omni-modality"
       ],
       "related": []
     },
@@ -9854,52 +9900,6 @@
         "모두의 AI"
       ],
       "related": []
-    },
-    {
-      "title": "Sony 更新 PlayStation 全球隱私政策：納玩家數據訓練 AI 模型，退出機制與用途成謎",
-      "summary": "索尼互動娛樂更新了 PlayStation 的全球隱私政策，允許收集玩家數據來訓練 AI 模型。然而，具體的退出機制與模型用途目前仍不夠明朗，引發玩家關注。",
-      "url": "https://ccc.technews.tw/2026/12/29/sony-privacy-policy-update-controversy/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T02:40:19+00:00",
-      "keywords": [
-        "Sony",
-        "PlayStation",
-        "隱私政策",
-        "AI 訓練"
-      ],
-      "related": []
-    },
-    {
-      "title": "迎接科幻與現實最貼近的 2027，兩大實體 AI 走到哪了？",
-      "summary": "人工智慧突破奇點後，學習能力持續翻倍，大眾也更加關注實體 AI 在 2027 年的實際落地應用。這篇文章探討了當前實體 AI 技術的發展進展與面臨的挑戰。",
-      "url": "https://technews.tw/2026/12/29/2027-autonomous-driving-humanoid-robot/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T02:38:16+00:00",
-      "keywords": [
-        "實體 AI",
-        "機器人",
-        "2027"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hinton 呼籲禁止高能開源模型，警告明年恐現 AI 版車諾比災難",
-      "summary": "被譽為「AI 之父」的 Geoffrey Hinton 呼籲禁止公開高效能 AI 模型的權重，並要求政府進行上市前安全審查。他警告，明年可能會發生足以比擬車諾比核災的大規模 AI 事故。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218961",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T11:34:33+09:00",
-      "keywords": [
-        "Geoffrey Hinton",
-        "開源模型",
-        "AI 安全"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9944,11 +9944,11 @@
       "error": null
     },
     "hn": {
-      "count": 22,
+      "count": 23,
       "error": null
     },
     "hf_papers": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "nvidia_dev": {
@@ -9992,7 +9992,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 15,
+      "count": 14,
       "error": null
     },
     "inside_tw": {
