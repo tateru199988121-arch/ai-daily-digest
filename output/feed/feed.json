@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-01T14:01:46.987580+08:00",
-  "attempted_at": "2027-01-01T14:01:46.987580+08:00",
+  "updated_at": "2027-01-01T14:31:33.204611+08:00",
+  "attempted_at": "2027-01-01T14:31:33.204611+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Claude 用戶因「未公開裝置檢察」對 Anthropic 提起集體訴訟",
+      "summary": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219086",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T15:07:48+09:00",
+      "keywords": [
+        "Claude",
+        "Anthropic",
+        "集體訴訟",
+        "隱私"
+      ],
+      "related": []
+    },
     {
       "title": "Google 傳出 Gemini 程式碼外洩事件，引發 AI 產業資安擔憂",
       "summary": "Google 證實遭到攻擊者利用員工認證漏洞，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的部分程式碼。這起事件在社群引發討論與嘲諷，凸顯出針對 AI 企業的駭客攻擊正成為產業的主要威脅。",
@@ -749,6 +765,22 @@
         "Robot Use Agents",
         "VLMs",
         "Mixture-of-Policies"
+      ],
+      "related": []
+    },
+    {
+      "title": "DreamOne：僅影片的想像實現自我提升的統一世界動作模型",
+      "summary": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+      "url": "https://huggingface.co/papers/2612.51192",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "DreamOne",
+        "WAMs",
+        "Robotics",
+        "World-Action Models"
       ],
       "related": []
     },
@@ -9419,83 +9451,6 @@
         "Agents"
       ],
       "related": []
-    },
-    {
-      "title": "粉絲用 AI 製作鬼滅之刃同人電影，遭索尼出手下架",
-      "summary": "有粉絲利用人工智慧工具花費 5 天製作了「鬼滅之刃」同人電影，重現尚未動畫化的劇情。然而此舉遭到版權方索尼出手干預並將影片下架，引發關於 AI 生成內容版權與二創界線的討論。",
-      "url": "https://technews.tw/2026/12/29/fans-ai-demon-slayer-finale-sony-takedown/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T06:30:51+00:00",
-      "keywords": [
-        "AI",
-        "鬼滅之刃",
-        "索尼"
-      ],
-      "related": []
-    },
-    {
-      "title": "紐羅梅카，將在 CES 2027 公開雙臂人形機器人「EIR」",
-      "summary": "紐羅梅카宣布將於下月初舉行的 CES 2027 上，展示工業用雙臂人形機器人「EIR」與自主物理 AI 技術「PSF」。此技術能讓機器人在零件位置與方向隨機變化的製造環境中，自動調整路徑與角度進行作業，提升製造業的彈性。",
-      "url": "https://zdnet.co.kr/view/?no=20261229151640",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T15:17:51+09:00",
-      "keywords": [
-        "CES 2027",
-        "휴머노이드",
-        "EIR",
-        "PSF"
-      ],
-      "related": []
-    },
-    {
-      "title": "蘋果裝置憑證漏洞可讓攻擊者冒充用戶，透過AirDrop發動零點擊攻擊",
-      "summary": "AI資安公司Calif發現蘋果修補的TLS憑證解析漏洞CVE-2026-114015，可讓攻擊者冒充用戶繞過AirDrop過濾機制，進而傳送惡意PDF檔並自動開啟形成零點擊攻擊。此漏洞顯示出憑證解析不當可能帶來的嚴重資安風險。",
-      "url": "https://www.ithome.com.tw/news/181763",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-29T14:10:00+08:00",
-      "keywords": [
-        "蘋果",
-        "AirDrop",
-        "CVE-2026-114015",
-        "資安漏洞"
-      ],
-      "related": []
-    },
-    {
-      "title": "運用 OCR、圖像嵌入與 MySQL HeatWave 實現國內社群同主題即時排名",
-      "summary": "開發者利用 OCR 技術與 Gemini 多模態嵌入，將跨多個社群平台中標題不同但內容相同的文章與截圖進行聚類。該服務透過計算向量距離，即時整理並展示同一熱門話題的日排行榜。",
-      "url": "https://news.hada.io/topic?id=39922&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T15:05:56+09:00",
-      "keywords": [
-        "OCR",
-        "Gemini",
-        "MySQL HeatWave"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 黑客攻擊威脅全球銀行，資安預算獲「無上限」支持",
-      "summary": "隨著利用 AI 進行的網路攻擊日益增加，美、歐、中等地的主要銀行紛紛調整投資計畫，將原本用於技術開發的資金轉向資安防護。部分金融機構甚至對網路安全預算採取不設上限的支援態度，以對抗日漸升高的資安風險。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218978",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T15:03:35+09:00",
-      "keywords": [
-        "Banks",
-        "AI Hacking",
-        "Cybersecurity"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9536,15 +9491,15 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "hn": {
-      "count": 22,
+      "count": 21,
       "error": null
     },
     "hf_papers": {
-      "count": 5,
+      "count": 6,
       "error": null
     },
     "nvidia_dev": {
