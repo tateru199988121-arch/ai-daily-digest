@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T23:06:28.966119+08:00",
-  "attempted_at": "2027-01-01T23:06:28.966119+08:00",
+  "updated_at": "2027-01-01T23:31:15.514555+08:00",
+  "attempted_at": "2027-01-01T23:31:15.514555+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -9069,22 +9069,6 @@
         "Security"
       ],
       "related": []
-    },
-    {
-      "title": "什麼是「Glistening Summit」？Claude 內部指紋識別的進一步證據",
-      "summary": "有討論指出 Claude 內部出現了名為「Glistening Summit」的指紋識別相關線索。這引發了社群對於大型語言模型內部追蹤與識別機制的關注。",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-29T15:18:47+00:00",
-      "keywords": [
-        "Claude",
-        "fingerprinting",
-        "AI safety",
-        "LLM"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9129,7 +9113,7 @@
       "error": null
     },
     "hn": {
-      "count": 16,
+      "count": 14,
       "error": null
     },
     "hf_papers": {
