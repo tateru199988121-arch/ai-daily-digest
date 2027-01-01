@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T21:01:26.311780+08:00",
-  "attempted_at": "2027-01-01T21:01:26.311780+08:00",
+  "updated_at": "2027-01-01T21:31:45.406115+08:00",
+  "attempted_at": "2027-01-01T21:31:45.406115+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -20,6 +20,37 @@
       "related": []
     },
     {
+      "title": "Show GN: DeskPing – 免安裝在 PC 網頁上像同個辦公室般使用 6 個行動 AI 助理的工作區",
+      "summary": "開發者針對行動裝置 AI 助理在電腦上使用不便的問題，打造了無需安裝的網頁工作區 DeskPing。使用者可以直接在網頁上同步調用多款行動 AI 工具並進行比較。",
+      "url": "https://news.hada.io/topic?id=40138&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T21:48:59+09:00",
+      "keywords": [
+        "DeskPing",
+        "AI 助理",
+        "網頁工作區"
+      ],
+      "related": []
+    },
+    {
+      "title": "歷史學的「밀레니엄 문제」來集思廣益的專案",
+      "summary": "「Open Problems in History」是一個讓歷史學家與大眾共同收集並利用 AI 解決歷史難題的實驗性網站。該專案仿效數學的千禧年問題，探討如何透過 AI 尋找歷史歷史解答。",
+      "url": "https://news.hada.io/topic?id=40137&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T21:32:30+09:00",
+      "keywords": [
+        "Open Problems in History",
+        "AI",
+        "GPT-6",
+        "Claude Opus"
+      ],
+      "related": []
+    },
+    {
       "title": "Daniel Miessler：AGI 似乎已經到來，而且是透過 Slack 整合的形式",
       "summary": "作者 Daniel Miessler 將能替代平均知識工作者的 AI 系統定義為 AGI，並認為 Anthropic 的相關技術已達到此標準。這種結合多種 AI 與工具、實際替代人類工作的整合模式，比傳統的「硬 AGI」更早一步實現。",
       "url": "https://news.hada.io/topic?id=40136&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -31,6 +62,20 @@
         "AGI",
         "Anthropic",
         "Slack"
+      ],
+      "related": []
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "summary": "有開發者在 Hacker News 發文指出，用戶目前無法更改其 Anthropic 帳號的電子郵件信箱。",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "category": "開發工具",
+      "score": 4,
+      "source": "hn",
+      "published_at": "2027-01-01T12:02:37+00:00",
+      "keywords": [
+        "Anthropic",
+        "Hacker News"
       ],
       "related": []
     },
@@ -142,6 +187,21 @@
       "related": []
     },
     {
+      "title": "全球主權基金縮減對美投資，轉向中國及其他亞洲市場",
+      "summary": "最新產業報告顯示，全球主權投資基金在 2026 年大幅減少了對美國的投資金額。相對地，這些基金轉向大幅增加對中國及其他亞洲市場的資金投入。",
+      "url": "https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T09:00:51+00:00",
+      "keywords": [
+        "主權基金",
+        "美國投資",
+        "亞洲市場"
+      ],
+      "related": []
+    },
+    {
       "title": "開源 AI 路由器 9Router：自動切換定額、API 與免費額度，降低 Token 消耗",
       "summary": "「9Router」是一個開源的 AI 路由器，支援超過 40 個供應商，能在定額方案、割安 API 與免費額度三者間自動切換。它能有效降低 20% 至 65% 的 Token 消耗，避免開發過程因達到使用上限而中斷。",
       "url": "https://gigazine.net/news/20270101-9router/",
@@ -154,6 +214,22 @@
         "AI 代理",
         "開源",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂",
+      "summary": "根據《金融時報》最新經濟學家訪查，多數專家認為 2027 年主要經濟體能抵禦 AI 帶來的失業衝擊。反倒是市場的估值修正，被視為更需要注意的潛在隱憂。",
+      "url": "https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T08:45:48+00:00",
+      "keywords": [
+        "AI",
+        "失業潮",
+        "金融時報",
+        "估值修正"
       ],
       "related": []
     },
@@ -199,6 +275,21 @@
         "AI 社會",
         "信任",
         "風險管理"
+      ],
+      "related": []
+    },
+    {
+      "title": "通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線",
+      "summary": "未經過專門駕駛訓練的通用人工智慧模型，已經展現出在封閉場地操控真車的能力。報導指出 Gemini 成功駕駛特斯拉跑完了停車場路線。",
+      "url": "https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T07:45:45+00:00",
+      "keywords": [
+        "Gemini",
+        "通用 AI",
+        "特斯拉"
       ],
       "related": []
     },
@@ -345,6 +436,37 @@
       "related": []
     },
     {
+      "title": "比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元",
+      "summary": "比特幣的後量子升級提案 Waystone 放棄了強制強簽章規定，與競爭方案 Hashstone 的分歧逐漸縮小。同時，比特幣的價格也在此期間重返 5 萬美元。",
+      "url": "https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T06:35:39+00:00",
+      "keywords": [
+        "比特幣",
+        "Waystone",
+        "Hashstone",
+        "抗量子升級"
+      ],
+      "related": []
+    },
+    {
+      "title": "特斯拉公開 Optimus 3 影片，踢球搬沙發稱全程自主、尚無外部驗證",
+      "summary": "特斯拉發表了第三代人形機器人 Optimus 影片，展示其踢足球與合力搬沙發等動作。官方宣稱全程自主，但目前尚未經過外部獨立驗證。",
+      "url": "https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T06:25:20+00:00",
+      "keywords": [
+        "特斯拉",
+        "Optimus 3",
+        "人形機器人"
+      ],
+      "related": []
+    },
+    {
       "title": "Claude 用戶因「未公開裝置檢察」對 Anthropic 提起集體訴訟",
       "summary": "클로드 이용자들, '비공개 기기 검사'로 앤트로픽 집단소송 제기",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219086",
@@ -481,6 +603,21 @@
         "Cafe24",
         "AI 網頁建構器",
         "E-commerce"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？",
+      "summary": "美國多州政府系統在 2026 年 12 月遭到高度協同性的網路攻擊風暴襲擊。面對新一波的 AI 網攻，企業與政府正尋求更有效的資安防線。",
+      "url": "https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T03:00:30+00:00",
+      "keywords": [
+        "AI",
+        "網路攻擊",
+        "資安"
       ],
       "related": []
     },
@@ -703,6 +840,21 @@
       "related": []
     },
     {
+      "title": "AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？",
+      "summary": "NVIDIA 過去憑藉高效能 GPU 與 CUDA 軟體生態系稱霸 AI 浪潮。然而隨著技術發展，這道強大的護城河未來是否會被 AI 破壞受到市場關注。",
+      "url": "https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T02:00:20+00:00",
+      "keywords": [
+        "NVIDIA",
+        "CUDA",
+        "GPU"
+      ],
+      "related": []
+    },
+    {
       "title": "蓋瑞·馬庫斯預測2027年AI發展：AGI尚遠、數學進展快於生物學",
       "summary": "紐約大學榮譽教授蓋瑞·馬庫斯預測，2027年仍不會出現通用人工智慧（AGI），AI在理解幽默或電影轉折上仍有困難。同時，由於能進行形式化驗證，AI在數學領域的發展將比生物學更快。",
       "url": "https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
@@ -730,6 +882,21 @@
         "AI 規範",
         "美國州政府",
         "法律"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗",
+      "summary": "隨著聖誕節廣告被大量指為 AI 垃圾內容，AI 影像的真實感再度成為討論焦點。關鍵原因在於生成內容往往缺乏真實的物理經驗與規律。",
+      "url": "https://technews.tw/2027/01/01/why-ai-images-look-fake/",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:technews_ai",
+      "published_at": "2027-01-01T01:30:39+00:00",
+      "keywords": [
+        "AI",
+        "AI slop",
+        "物理經驗"
       ],
       "related": []
     },
@@ -9049,7 +9216,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 18,
       "error": null
     },
     "hf_papers": {
@@ -9097,7 +9264,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 0,
+      "count": 8,
       "error": null
     },
     "inside_tw": {
