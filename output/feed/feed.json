@@ -1,8 +1,55 @@
 {
-  "updated_at": "2027-01-01T08:01:28.124433+08:00",
-  "attempted_at": "2027-01-01T08:01:28.124433+08:00",
+  "updated_at": "2027-01-01T08:31:30.921221+08:00",
+  "attempted_at": "2027-01-01T08:31:30.921221+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "GNU 專案：暫時請勿將 LLM 生成的程式碼加入 GNU 套件中",
+      "summary": "GNU 專案要求軟體包維護者在自由軟體基金會（FSF）針對著作權問題做出最終結論前，暫時不要接受或新增由 LLM 生成的程式碼。此舉是由於擔憂 LLM 輸出物的著作權若無法被認定，可能會使程式的著作權註冊變得複雜或無效。",
+      "url": "https://news.hada.io/topic?id=40102&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T09:04:26+09:00",
+      "keywords": [
+        "GNU",
+        "LLM",
+        "FSF",
+        "著作權"
+      ],
+      "related": []
+    },
+    {
+      "title": "Postbird：內建 AI SQL 助手的輕量級 PostgreSQL GUI 客戶端",
+      "summary": "開發者 Pavel Evstigneev 推出了結合 AI SQL 助手與實時監控的輕量級 PostgreSQL GUI 客戶端 Postbird。該應用程式以 TypeScript、Electrobun 與 Bun 重寫，並使用作業系統內建的 WebView，大幅降低了記憶體使用量。",
+      "url": "https://news.hada.io/topic?id=40101&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "開發工具",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T09:00:03+09:00",
+      "keywords": [
+        "Postbird",
+        "PostgreSQL",
+        "TypeScript",
+        "Bun"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓政府針對 AI 代理代客通話制定公用機構諮詢指南",
+      "summary": "南韓行政安全部等相關部門針對 AI 代理代打電話的情況制定標準，允許公用機構諮詢人員在特定條件下掛斷電話，並建議開發商限制重複撥號與深夜通話。隨著個人 AI 代理服務在短期內快速成長，這項規範旨在維護公共服務秩序並平衡技術應用。",
+      "url": "https://news.hada.io/topic?id=40100&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T08:50:02+09:00",
+      "keywords": [
+        "AI agent",
+        "南韓政府",
+        "指南"
+      ],
+      "related": []
+    },
     {
       "title": "Grok 5 與 River-1-Base 模型發表",
       "summary": "在去年底的最後一天，多個實驗室趕在年前發布了全新模型。其中包括 Grok 5 與 River-1-Base，展現出年末模型競爭的熱潮。",
@@ -2166,6 +2213,21 @@
         "Nvidia",
         "Neocloud",
         "併購潮"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hugging Face 熱門開源模型：River-1-Base",
+      "summary": "Hugging Face 平台近期受到關注的開源文字生成模型 riverai-org/River-1-Base 獲得了社群關注。這款模型屬於 text-generation 類別，並採用 transformers 架構。",
+      "url": "https://huggingface.co/riverai-org/River-1-Base",
+      "category": "新模型",
+      "score": 5,
+      "source": "hf_models",
+      "published_at": "2026-12-31T02:52:44+00:00",
+      "keywords": [
+        "River-1-Base",
+        "Hugging Face",
+        "transformers"
       ],
       "related": []
     },
@@ -9786,156 +9848,6 @@
         "獨立遊戲"
       ],
       "related": []
-    },
-    {
-      "title": "AI 爬蟲癱瘓英國檔案館網站，使典藏機構成本攀升、公共服務受威脅",
-      "summary": "大量 AI 訓練資料爬蟲造成英國多個博物館與檔案館網站中斷，牛津大學研究典藏庫流量更在五年內暴增 900%。這不僅拉高了典藏機構的營運成本，也嚴重威脅公共服務。",
-      "url": "https://infosecu.technews.tw/2026/12/29/how-ai-bad-bots-are-threatening-public-access-to-uk-cultural-archives/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T00:30:09+00:00",
-      "keywords": [
-        "AI 爬蟲",
-        "資料抓取",
-        "網站中斷"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理助攻入侵五個遊戲下載網站，將合法下載檔案替換成惡意程式",
-      "summary": "資安研究人員揭露有攻擊者利用 AI 驅動的代理式滲透測試工具，成功入侵多個遊戲下載網站。攻擊者將合法的下載檔案篡改為惡意程式，資安風險升溫。",
-      "url": "https://infosecu.technews.tw/2026/12/29/attacker-uses-ai-to-hijack-five-gaming-and-software-download-sites-to-spread-windows-malware/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T00:20:42+00:00",
-      "keywords": [
-        "AI 代理",
-        "資安攻擊",
-        "惡意程式"
-      ],
-      "related": []
-    },
-    {
-      "title": "Inference Cooperative",
-      "summary": "討論推論協同運算相關的技術與概念發展。這有助於探討如何透過分散式或合作式架構來優化 AI 推論效能。",
-      "url": "https://inference.coop/",
-      "category": "產業",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-29T00:18:46+00:00",
-      "keywords": [
-        "Inference Cooperative",
-        "AI",
-        "Infrastructure"
-      ],
-      "related": []
-    },
-    {
-      "title": "「阻止網路大流行」，AI攻擊對抗AI防禦崛起",
-      "summary": "2026年南韓ICT產業迎來AI深入日常與產業的大轉型，各領域正圍繞AI代理重新設計商業模式。面對日趨複雜的資安威脅，結合AI的防禦技術成為阻止網路大流行的關鍵。",
-      "url": "https://zdnet.co.kr/view/?no=20261224174647",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T09:18:19+09:00",
-      "keywords": [
-        "AI代理",
-        "資安",
-        "ICT"
-      ],
-      "related": []
-    },
-    {
-      "title": "2026 年全球 IPO 籌資額翻倍，Anthropic 與 SpaceX 占一半",
-      "summary": "受惠於 AI 企業強勁的吸金能力，2026 年全球首次公開發行（IPO）籌資額預計將翻倍成長。其中，Anthropic 與 SpaceX 兩大巨頭就包辦了高達一半的籌資額。",
-      "url": "https://finance.technews.tw/2026/12/29/2026-global-ipo-fundraising-double-anthropic-spacex/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T00:15:45+00:00",
-      "keywords": [
-        "IPO",
-        "Anthropic",
-        "SpaceX"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星D與LGD面對新年前端市場展望，業績籠罩陰影",
-      "summary": "2026年是南韓ICT產業以AI代理與端側AI重塑業務模式的大轉型元年。面對新年度，面板大廠三星Display與LGD正審慎評估前瞻市場，以因應產業結構的轉變與實績挑戰。",
-      "url": "https://zdnet.co.kr/view/?no=20261222012435",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T09:12:31+09:00",
-      "keywords": [
-        "AI代理",
-        "面板",
-        "ICT"
-      ],
-      "related": []
-    },
-    {
-      "title": "富士軟片BI複活機獲得全球首個UL綠色衛士金牌認證",
-      "summary": "富士軟片BI的A3彩色複合機獲得室內空氣品質安全評估最高等級的UL綠色衛士金牌認證。該產品結合低溫定著技術與AI自動節電，兼顧業務生產力與環保效益。",
-      "url": "https://zdnet.co.kr/view/?no=20261229091002",
-      "category": "應用",
-      "score": 4,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T09:10:02+09:00",
-      "keywords": [
-        "富士軟片BI",
-        "AI",
-        "環保認證"
-      ],
-      "related": []
-    },
-    {
-      "title": "半導體為AI核心燃料，數據證明「日跌幅5%達33天」",
-      "summary": "分析顯示，半導體作為AI革命的核心燃料，在2026年經歷了極大波動。美國費城半導體指數在該年有33個交易日的單日波動幅度超過5%，創下近年罕見的高點。",
-      "url": "https://zdnet.co.kr/view/?no=20261229080757",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T09:08:45+09:00",
-      "keywords": [
-        "半導體",
-        "費城半導體指數",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "國民成長基金首年34.7兆韓元，支援AI半導體與資料中心",
-      "summary": "南韓國民成長基金首筆海外投資將給予從首爾大學起步、總部移至美國的AI半導體企業MangoBoost。同時，基金也將投入資金在忠清南道建設AI資料中心，並支持汽車零件企業進軍人形機器人市場。",
-      "url": "https://zdnet.co.kr/view/?no=20261229090515",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T09:05:32+09:00",
-      "keywords": [
-        "AI半導體",
-        "資料中心",
-        "國民成長基金"
-      ],
-      "related": []
-    },
-    {
-      "title": "離開Linux與開源世界30年後，決定打造自己的發行版",
-      "summary": "一位擁有30年Linux經驗的開發者決定離開自由開源軟體界，計畫將伺服器轉移至對AI生成程式碼採取最嚴格政策的NetBSD。同時，他仍將保留類似NixOS的宣告式系統配置方式。",
-      "url": "https://news.hada.io/topic?id=39902&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T09:02:54+09:00",
-      "keywords": [
-        "Linux",
-        "NetBSD",
-        "NixOS"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -10028,7 +9940,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 27,
+      "count": 23,
       "error": null
     },
     "inside_tw": {
@@ -10036,7 +9948,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "jp_publickey": {
@@ -10064,7 +9976,7 @@
       "error": null
     },
     "hf_models": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "bluesky": {
