@@ -1,8 +1,55 @@
 {
-  "updated_at": "2027-01-01T18:36:48.475227+08:00",
-  "attempted_at": "2027-01-01T18:36:48.475227+08:00",
+  "updated_at": "2027-01-01T19:01:38.185127+08:00",
+  "attempted_at": "2027-01-01T19:01:38.185127+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "[AI 焦點趨勢] 川普空襲古巴中，Google 駭客攻擊與 Hinton AI 車諾比警告成話題",
+      "summary": "12月最後一週的 AI 與國際焦點分析中，美國空襲古巴、Google 等企業的資安事故以及專家對 AI 風險的警告備受關注。其中「川普古巴軍事行動」在搜尋量中佔據壓倒性第一。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219099",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T19:54:23+09:00",
+      "keywords": [
+        "AI 이슈",
+        "Google",
+        "Hinton",
+        "트럼프"
+      ],
+      "related": []
+    },
+    {
+      "title": "將汽車價格協商交給 AI，成功節省 1000 美元租賃費用",
+      "summary": "美國有消費者讓 AI エージェント（代理）代為進行汽車購買價格協商，成功將租賃費用減少了 1000 美元。這顯示隨著 AI 代理的普及，汽車經銷商也開始需要應對不知疲倦的 AI 談判對手。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219103",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T19:43:05+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "汽車協商",
+        "WSJ"
+      ],
+      "related": []
+    },
+    {
+      "title": "利用 AI 修改顯示器韌體，實現製造商未提供的功能",
+      "summary": "有開發者利用 AI 程式碼代理成功開發出 MSI 顯示器的非官方韌體，在不更換零件的情況下改善性能並實現新功能。這顯示 AI 的應用範圍已從一般軟體開發擴展至電子設備功能改善、硬體設計與半導體開發。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219104",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T19:42:12+09:00",
+      "keywords": [
+        "AI",
+        "ChatGPT",
+        "Codex",
+        "韌體"
+      ],
+      "related": []
+    },
     {
       "title": "xAI 共同創辦人團隊僅用 4 人、60 天開發出 DeepSeek 對手",
       "summary": "美國 AI 新創公司 River AI 發布了擁有 2.66 兆參數的開源模型 River-1-Base。該模型僅由 4 人團隊在 60 天內開發完成，並宣稱在編碼、數學與科學領域的表現超越 DeepSeek，且訓練運算量僅為其一半。",
@@ -8959,62 +9006,6 @@
         "GitHub"
       ],
       "related": []
-    },
-    {
-      "title": "準備迎接大腦中的 AI",
-      "summary": "科技界多年來一直在談論將人類智慧與人工智慧融合。現在，他們正試圖透過腦機介面（BCI）來實現這個目標。",
-      "url": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-29T11:00:00+00:00",
-      "keywords": [
-        "BCI",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Instagram 負責人坦言 2026 年 AI 預測兩項落空：OpenAI 未上市、模型龍頭頻換手",
-      "summary": "Instagram 負責人 Adam Mosseri 公开坦承，他原先預期 OpenAI 會在 2026 年底前上市，且 AI 模型的領頭羊位置會頻繁更換。這些產業發展的落差顯示出 AI 領域變動快速且充滿不確定性。",
-      "url": "https://technews.tw/2026/12/29/instagram-boss-reveals-what-he-got-wrong-about-ai-in-2026/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T10:50:28+00:00",
-      "keywords": [
-        "Instagram",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 失去了方向",
-      "summary": "這是一篇關於 Anthropic 近期發展與決策的社群評論與討論。文章反映了外界對其發展方向的關切與不同觀點。",
-      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-29T10:49:54+00:00",
-      "keywords": [
-        "Anthropic"
-      ],
-      "related": []
-    },
-    {
-      "title": "英國工作機會正被 AI「吞噬」",
-      "summary": "報導指出英國的就業市場正受到人工智慧的強烈衝擊，許多職缺面臨被 AI 取代的危機。這反映出自動化技術對勞動市場結構帶來的深遠影響與隱憂。",
-      "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-29T10:41:16+00:00",
-      "keywords": [
-        "AI",
-        "UK",
-        "jobs"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9055,7 +9046,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "hn": {
@@ -9099,7 +9090,7 @@
       "error": null
     },
     "wired_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "arstechnica_ai": {
