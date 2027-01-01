@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-01T16:01:20.664369+08:00",
-  "attempted_at": "2027-01-01T16:01:20.664369+08:00",
+  "updated_at": "2027-01-01T16:30:54.797295+08:00",
+  "attempted_at": "2027-01-01T16:30:54.797295+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "美國宣佈進入網路攻擊緊急狀態的州增加至5個",
+      "summary": "由於利用AI進行的網路攻擊接連發生，美國宣佈進入緊急狀態的州已增加至5個，導致失業救濟等公共服務中斷並動員國民兵。維吉尼亞州長艾碧蓋爾·斯潘班格於31日宣佈進入緊急狀態，以應對針對州政府機構的連鎖網路攻擊。這顯示出美國地方政府正面臨日益嚴峻的資安威脅。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219098",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T17:24:14+09:00",
+      "keywords": [
+        "網路攻擊",
+        "AI",
+        "美國"
+      ],
+      "related": []
+    },
     {
       "title": "美超微 AI 晶片走私案延燒，股東訴訟指 NVIDIA 員工涉嫌收賄、梁見後可能知情",
       "summary": "美超微涉及 25 億美元的 AI 晶片走私案，最新股東訴訟文件指控 NVIDIA 稽查人員涉嫌收賄，且美超微員工曾收受現金報酬以協助取得 GPU 配額與走私伺服器。前員工更點名台灣與日本為轉運通道，並質疑美超微執行長梁見後是否知情。這起案件顯示高階 AI 晶片供應鏈與配額分配面臨嚴重的合規與走私漏洞。",
@@ -9166,111 +9181,6 @@
         "Strategy"
       ],
       "related": []
-    },
-    {
-      "title": "OpenAI 允許直接在 iPhone 上製作與測試 App，不再依賴 Mac",
-      "summary": "OpenAI 的 Codex Cloud 迎來更新，正式加入 iOS 應用程式的即時預覽與測試功能。開發者現在僅需透過行動裝置，就能在沒有 Mac 電腦或複雜開發工具的情況下建立並調整手機 App。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218955",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T17:28:10+09:00",
-      "keywords": [
-        "OpenAI",
-        "Codex",
-        "iOS app development"
-      ],
-      "related": []
-    },
-    {
-      "title": "日本政府啟動主權 AI 模型採購，要求可自主部署於政府雲端",
-      "summary": "日本數位廳正式招標主權 AI 模型，明確要求模型必須能在政府雲端中自主部署且不依賴外部網路。此舉旨在確保行政資料不外流，並將透過自訂的 300 道測試題來評估模型的行政實務適用性。",
-      "url": "https://www.ithome.com.tw/news/181773",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-29T16:23:00+08:00",
-      "keywords": [
-        "Sovereign AI",
-        "Japan Digital Agency",
-        "public cloud"
-      ],
-      "related": []
-    },
-    {
-      "title": "納德拉：懷疑 AI 是否真能改善人類生活，強調應檢視實質成果",
-      "summary": "微軟執行長薩提亞·納德拉在個人部落格撰文，對快速發展的 AI 技術是否真能提升人類生活品質提出反思。他呼籲在技術發展一年後，必須認真審視 AI 為實際生活帶來的改變與實質成效。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218985",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T17:21:31+09:00",
-      "keywords": [
-        "Satya Nadella",
-        "Microsoft",
-        "AI reflection"
-      ],
-      "related": []
-    },
-    {
-      "title": "RemoteShell：透過 MCP 讓 AI 服務遠端管理個人電腦與伺服器",
-      "summary": "有開發者推出 RemoteShell 服務，透過 MCP 讓 ChatGPT 等 AI 服務能夠直接連線至個人電腦或伺服器。這項工具解決了開發者在 AI 對話與終端機之間頻繁切換的痛點，實現遠端檔案編輯與指令執行。",
-      "url": "https://news.hada.io/topic?id=39936&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T17:19:22+09:00",
-      "keywords": [
-        "MCP",
-        "ChatGPT",
-        "RemoteShell"
-      ],
-      "related": []
-    },
-    {
-      "title": "馬斯克親上火線闢謠：SpaceX 採購輝達晶片未享破盤特權",
-      "summary": "針對外媒報導 SpaceX 獲得輝達 AI 晶片的大幅折扣與優先供貨特權，執行長馬斯克親自在社群平台上發文澄清。他強調輝達的晶片定價非常嚴格，否認了相關的破盤傳聞。",
-      "url": "https://finance.technews.tw/2026/12/29/musk-nvidia-no-special-discounts-spacex/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T08:10:36+00:00",
-      "keywords": [
-        "SpaceX",
-        "Nvidia",
-        "馬斯克"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI 推動 ChatGPT 對話框直接播放完整音樂，擴大整合 Spotify",
-      "summary": "據悉 OpenAI 正在 ChatGPT 內開發內建的音樂播放器，未來用戶不需開啟 Spotify App 即可直接在對話中聆聽完整歌曲。這項功能將使 AI 助理的娛樂互動體驗更加完整。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218981",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T17:10:00+09:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "Spotify"
-      ],
-      "related": []
-    },
-    {
-      "title": "小米推出可即時理解影片 3D 空間的 40 億參數 AI 模型",
-      "summary": "小米與華中科技大學共同推出名為「Uspace」的 멀티모달（多模態）AI 模型，能透過影片即時推論 3D 空間環境與物體距離。該模型無需繁複的 3D 重建系統，即可達到每秒約 30 格的空間資訊處理能力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218979",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T17:06:37+09:00",
-      "keywords": [
-        "小米",
-        "Uspace",
-        "3D spatial AI"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9311,7 +9221,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 10,
+      "count": 8,
       "error": null
     },
     "hn": {
@@ -9363,7 +9273,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
