@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-01T17:01:34.927860+08:00",
-  "attempted_at": "2027-01-01T17:01:34.927860+08:00",
+  "updated_at": "2027-01-01T17:31:13.417170+08:00",
+  "attempted_at": "2027-01-01T17:31:13.417170+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "xAI 共同創辦人團隊僅用 4 人、60 天開發出 DeepSeek 對手",
+      "summary": "美國 AI 新創公司 River AI 發布了擁有 2.66 兆參數的開源模型 River-1-Base。該模型僅由 4 人團隊在 60 天內開發完成，並宣稱在編碼、數學與科學領域的表現超越 DeepSeek，且訓練運算量僅為其一半。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219102",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T18:05:28+09:00",
+      "keywords": [
+        "River AI",
+        "River-1-Base",
+        "LLM"
+      ],
+      "related": []
+    },
     {
       "title": "開源 AI 路由器 9Router：自動切換定額、API 與免費額度，降低 Token 消耗",
       "summary": "「9Router」是一個開源的 AI 路由器，支援超過 40 個供應商，能在定額方案、割安 API 與免費額度三者間自動切換。它能有效降低 20% 至 65% 的 Token 消耗，避免開發過程因達到使用上限而中斷。",
@@ -16,6 +31,21 @@
         "AI 代理",
         "開源",
         "API"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 在科學論文中發現的異常跡象：是失誤還是造假？",
+      "summary": "研究機構利用 AI 自動檢查約 800 萬篇論文，發現約 750 篇疑似使用亂數生成器製造數據。此舉凸顯了 AI 在協助學術誠信審查與偵測論文數據異常方面的關鍵作用。",
+      "url": "https://news.hada.io/topic?id=40128&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T17:33:35+09:00",
+      "keywords": [
+        "AI",
+        "學術誠信",
+        "數據審查"
       ],
       "related": []
     },
@@ -984,6 +1014,21 @@
         "LVLMs",
         "Token Attribution",
         "Vision-Language"
+      ],
+      "related": []
+    },
+    {
+      "title": "CausalMix：利用語言模型進行混合因果發現的基準測試",
+      "summary": "該研究探討了結合傳統數值因果發現方法與大型語言模型（LLM）的先驗知識，是否能提升因果圖的恢復準確度。這項工作旨在評估當變數名稱與樣本數據同時存在時，混合方法在因果推論上的潛在優勢。",
+      "url": "https://huggingface.co/papers/2612.47348",
+      "category": "研究",
+      "score": 6,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "Causal Discovery",
+        "LLM",
+        "CausalMix"
       ],
       "related": []
     },
@@ -9017,96 +9062,6 @@
         "Managed Partner"
       ],
       "related": []
-    },
-    {
-      "title": "韓進情報通信新任代表河成찬：以實力贏回集團信賴",
-      "summary": "隨著統合航空公司出發，韓進情報通信新任代表河成찬將恢復集團信賴列為核心經營課題。他提出確保財務健全性、內製核心技術與資訊安全、以及與集團共同成長等三大經營方向。這顯示出該公司將透過內化 AI 與雲端技術來支援集團的數位轉型。",
-      "url": "https://zdnet.co.kr/view/?no=20261229183021",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T18:30:31+09:00",
-      "keywords": [
-        "韓進情報通信",
-        "AI",
-        "Cloud",
-        "數位轉型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Kakao AI 助理「Hearts」啟動封閉測試",
-      "summary": "Kakao 宣布啟動 AI 代理服務「Hearts」的封閉測試，該服務整合於 KakaoTalk 中。用戶可透過語音或文字控制 KakaoTalk 的核心功能，並隨技術發展擴展應用範圍。",
-      "url": "https://zdnet.co.kr/view/?no=20261229182654",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T18:28:56+09:00",
-      "keywords": [
-        "Kakao",
-        "AI Agent",
-        "Hearts"
-      ],
-      "related": []
-    },
-    {
-      "title": "前川普 AI 顧問點名 Anthropic 為「最險惡 AI 企業」，呼籲政府加強審查",
-      "summary": "前美國總統川普的 AI 政策特別顧問戴維·薩克斯（David Sacks）公開抨擊 Anthropic，指其為最危險的超人工智慧企業。他批評該公司以安全為名進行宣傳，實則藉由法規來打壓競爭對手。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218988",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T18:28:15+09:00",
-      "keywords": [
-        "Anthropic",
-        "David Sacks"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 因隱私爭議刪除 Claude 桌面版部分功能",
-      "summary": "Anthropic 因 Claude 桌面版應用程式收集用戶設備資訊引發隱私爭議，隨後刪除相關功能。公司解釋該測試原意為防止帳號濫用，但已引發用戶對隱私保護的擔憂。",
-      "url": "https://zdnet.co.kr/view/?no=20261229151835",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T18:21:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國發布學校安全使用生成式 AI 指南",
-      "summary": "韓國政府發布針對中小學生的生成式 AI 使用指南，要求學生先記錄個人思考後再使用 AI。此舉旨在區分 AI 輔助與學生自主學習的界線，確保教育品質。",
-      "url": "https://zdnet.co.kr/view/?no=20261229182020",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T18:20:20+09:00",
-      "keywords": [
-        "Education",
-        "AI Policy",
-        "Generative AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Hunesion 將量子內性密碼（PQC）應用於網路安全解決方案",
-      "summary": "資訊安全企業 Hunesion 將量子內性密碼（PQC）模組整合至其核心網路安全產品中。此舉是為了應對 AI 與量子電腦發展對現有加密體系帶來的潛在威脅。",
-      "url": "https://zdnet.co.kr/view/?no=20261229173418",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T18:13:00+09:00",
-      "keywords": [
-        "PQC",
-        "Cybersecurity",
-        "Quantum Computing"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9151,11 +9106,11 @@
       "error": null
     },
     "hn": {
-      "count": 20,
+      "count": 19,
       "error": null
     },
     "hf_papers": {
-      "count": 7,
+      "count": 8,
       "error": null
     },
     "nvidia_dev": {
