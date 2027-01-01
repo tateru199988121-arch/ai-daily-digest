@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T02:52:25.181669+08:00",
-  "attempted_at": "2027-01-02T02:52:25.181669+08:00",
+  "updated_at": "2027-01-02T03:01:01.576597+08:00",
+  "attempted_at": "2027-01-02T03:01:01.576597+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -9037,20 +9037,6 @@
         "Patent"
       ],
       "related": []
-    },
-    {
-      "title": "HN 問答：AI 的最終目標是什麼？",
-      "summary": "社群平台 Hacker News 上出現關於 AI 最終發展目標的討論。這反映了開發者與大眾對於人工智慧未來走向的思考與好奇。",
-      "url": "https://news.ycombinator.com/item?id=51108165",
-      "category": "產業",
-      "score": 5,
-      "source": "hn",
-      "published_at": "2026-12-29T18:59:30+00:00",
-      "keywords": [
-        "AI",
-        "Hacker News"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9095,7 +9081,7 @@
       "error": null
     },
     "hn": {
-      "count": 17,
+      "count": 16,
       "error": null
     },
     "hf_papers": {
