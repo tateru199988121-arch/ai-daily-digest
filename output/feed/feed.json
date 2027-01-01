@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T13:01:20.310989+08:00",
-  "attempted_at": "2027-01-01T13:01:20.310989+08:00",
+  "updated_at": "2027-01-01T13:31:31.029213+08:00",
+  "attempted_at": "2027-01-01T13:31:31.029213+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -734,6 +734,21 @@
         "Video Generation",
         "AI",
         "Regularization"
+      ],
+      "related": []
+    },
+    {
+      "title": "Reflex-RUA：透過共同演化包裝器與策略混合實現快速且具成本效益的 Robot Use Agents",
+      "summary": "機器人使用代理（RUAs）讓視覺語言模型（VLMs）能夠透過閉環規劃、工具使用與驗證來控制機器人，但每一步都呼叫大型 VLM 既慢又昂貴。本研究結合了頂尖 VLM 與快速動作策略，提供了解決此問題的新方法。",
+      "url": "https://huggingface.co/papers/2612.47935",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "Robot Use Agents",
+        "VLMs",
+        "Mixture-of-Policies"
       ],
       "related": []
     },
@@ -9557,145 +9572,6 @@
         "security"
       ],
       "related": []
-    },
-    {
-      "title": "韓國著作權委員會全面修訂AI與Deepfake等著作權技術用語集",
-      "summary": "韓國著作權委員會時隔10年全面修訂了「著作權技術用語集」，反映了生成式AI、Deepfake與數位浮水印等最新技術。此修訂版已於本月18日起透過官方網站免費公開，以應對數位環境的變化與新技術發展。",
-      "url": "https://zdnet.co.kr/view/?no=20261229142745",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T14:27:45+09:00",
-      "keywords": [
-        "한국저작권위원회",
-        "생성형 AI",
-        "딥페이크",
-        "저작권"
-      ],
-      "related": []
-    },
-    {
-      "title": "AhnLab 發布年末年初釣魚攻擊警報並提出七大資安守則",
-      "summary": "南韓資安企業 AhnLab 針對年末年初常出現的網釣攻擊發出警告，並公布七大防範守則。攻擊者常利用年終結算、網購物流與節慶活動等時機，透過生成式 AI 製造更逼真的釣魚郵件與簡訊進行詐騙。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218976",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T14:27:30+09:00",
-      "keywords": [
-        "AhnLab",
-        "Phishing",
-        "Cybersecurity"
-      ],
-      "related": []
-    },
-    {
-      "title": "Snet集團新的一年以AI為中心進行組織重組並整頓低收益業務",
-      "summary": "Snet集團重組了業務結構，清算低收益業務，並專注於AI基礎設施與營運服務。透過加強各子公司專業性及擴大AI業務自動化，旨在提高獲利能力與業務執行力。",
-      "url": "https://zdnet.co.kr/view/?no=20261229142706",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T14:27:27+09:00",
-      "keywords": [
-        "에스넷그룹",
-        "AI",
-        "조직개편",
-        "인프라"
-      ],
-      "related": []
-    },
-    {
-      "title": "Draftype 憑藉 AI 戶外廣告解決方案獲得 30 億韓元投資",
-      "summary": "南韓數據導向戶外廣告新創 Draftype 宣布獲得 Stonebridge Ventures 約 30 億韓元的 B 輪融資。該公司運用空間資料庫與 AI 策略規劃工具，為客戶提供精準的戶外廣告與路徑分析服務。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218971",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T14:23:46+09:00",
-      "keywords": [
-        "Draftype",
-        "AI OOH",
-        "Funding"
-      ],
-      "related": []
-    },
-    {
-      "title": "Amazon Bedrock 推出 OpenAI 模型託管代理（預覽版）",
-      "summary": "Amazon Bedrock Managed Agents for OpenAI (BMA) 讓使用者能夠建構與執行使用 OpenAI 模型的狀態儲存型長期執行代理。推論與會話狀態會保留在 Amazon Bedrock 中，而工具執行則在使用者控制的運算環境中進行，並套用既有的身分與權限。",
-      "url": "https://news.hada.io/topic?id=39919&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 8,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-29T14:23:42+09:00",
-      "keywords": [
-        "Amazon Bedrock",
-        "OpenAI",
-        "agent"
-      ],
-      "related": []
-    },
-    {
-      "title": "Polaris Office應對AI駭客威脅，擴大金融業帳號安全業務",
-      "summary": "隨著利用AI進行的駭客攻擊日益精確，Polaris Office擴大了金融業的帳號安全業務。該公司與Netwrix合作，提供企業級認證系統「Active Directory（AD）」的弱點診斷、異常行為檢測與稽核，以預防金融機構員工帳號被竊取。",
-      "url": "https://zdnet.co.kr/view/?no=20261229141710",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T14:17:10+09:00",
-      "keywords": [
-        "폴라리스오피스",
-        "AI",
-        "보안",
-        "Active Directory"
-      ],
-      "related": []
-    },
-    {
-      "title": "三星與 SK Hynix 新的一年將專注於 NAND 轉型投資，討論國內晶圓廠設備引進",
-      "summary": "三星電子與 SK Hynix 的 NAND 事業部在明年將繼續以轉型投資為主，而非擴大產能。此策略旨在透過提高 AI 高附加價值產品的比重來最大化獲利，目前正與多家設備合作夥伴討論國內晶圓廠的最新 NAND 轉型投資。",
-      "url": "https://zdnet.co.kr/view/?no=20261229101708",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T14:10:23+09:00",
-      "keywords": [
-        "삼성전자",
-        "SK하이닉스",
-        "NAND",
-        "반도체"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA 正調查國際犯罪組織涉嫌以 10 萬美元賄賂取得 AI 晶片的指控",
-      "summary": "NVIDIA 正在調查愛爾蘭國際犯罪組織 Kinahan cartel 滲透中東 AI 晶片供應鏈的指控。該組織涉嫌透過 10 萬美元現金及各種便利來賄賂 NVIDIA 高階員工，以獲取高階 AI 晶片。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218965",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T14:06:12+09:00",
-      "keywords": [
-        "NVIDIA",
-        "AI chips",
-        "Kinahan cartel"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 因蒐集 Claude 用戶的元數據而遭到批評",
-      "summary": "Anthropic 因為暗中蒐集 Claude 用戶的元數據而面臨輿論壓力與批評。這引發了外界對於 AI 企業如何處理用戶數據隱私的強烈關注。",
-      "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
-      "category": "產業",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-29T05:03:20+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Privacy"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9744,7 +9620,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 4,
+      "count": 5,
       "error": null
     },
     "nvidia_dev": {
