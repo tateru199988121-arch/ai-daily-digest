@@ -1,8 +1,104 @@
 {
-  "updated_at": "2027-01-01T08:31:30.921221+08:00",
-  "attempted_at": "2027-01-01T08:31:30.921221+08:00",
+  "updated_at": "2027-01-01T09:01:45.113584+08:00",
+  "attempted_at": "2027-01-01T09:01:45.113584+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "繼 Anthropic 之後，OpenAI 也發生原始碼未經授權傳輸問題，歷時 6 個月後才修復",
+      "summary": "OpenAI 被爆出在用戶關閉資料收集功能後，桌面應用程式仍會將使用者電腦中儲存的原始碼傳送到伺服器的漏洞。該問題持續超過 6 個月，官方目前已決定中斷該功能並刪除已收集的數據。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219084",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T09:53:50+09:00",
+      "keywords": [
+        "OpenAI",
+        "原始碼",
+        "資安漏洞",
+        "資料隱私"
+      ],
+      "related": []
+    },
+    {
+      "title": "安ラボ、Google 等國內外 11 家企業看 2027 年資安趨勢",
+      "summary": "AI 正在超越網路攻擊幫手的角色，直接作為攻擊過程的主體參與其中，利用 AI 代理執行攻擊目標探索與漏洞分析。同時，資安威脅也從數位系統擴大至生產設備與智慧建築等實體資產。",
+      "url": "https://zdnet.co.kr/view/?no=20261231193136",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T09:15:16+09:00",
+      "keywords": [
+        "AI",
+        "資安",
+        "AI agent",
+        "資安趨勢"
+      ],
+      "related": []
+    },
+    {
+      "title": "紙本民事文件也由 AI 判讀：南韓行政安全部推動 1527 億韓元規模地方行政系統建置",
+      "summary": "南韓政府將建立地方行政系統，利用 AI 自動判讀紙本民事文件並檢查遺漏或錯誤資訊。該專案導入 RAG 檢索增強生成技術，設定搜尋準確率 90% 以上且 AI 幻覺率 5% 以下的目標。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219041",
+      "category": "應用",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T09:15:00+09:00",
+      "keywords": [
+        "AI",
+        "RAG",
+        "政務系統",
+        "行政安全部"
+      ],
+      "related": []
+    },
+    {
+      "title": "義大利研究人員比較農光互補太陽能：南陽型利於發電量，垂直型利於獲取日照",
+      "summary": "義大利米蘭理工大學研究團隊針對農光互補太陽能發電設施的面板安裝方式進行實驗與模擬比較。結果顯示南向傾斜型在發電量上較具優勢，而垂直型則對農地獲得陽光相對有利。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219071",
+      "category": "研究",
+      "score": 4,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T09:15:00+09:00",
+      "keywords": [
+        "太陽能",
+        "農光互補",
+        "發電量",
+        "研究"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓行政安全部公開準確率 90% 以上的淹水探測 AI，並釋出 22 萬張 CCTV 學習數據",
+      "summary": "南韓行政安全部免費向民間公開利用 CCTV 判斷道路淹水與河川水位的 AI 模型，以及兒童誘拐風險探測模型。同時，官方也釋出了用於防災領域 AI 開發的大量影像與學習數據。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219053",
+      "category": "應用",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T09:10:00+09:00",
+      "keywords": [
+        "AI",
+        "CCTV",
+        "災難安全",
+        "開放數據"
+      ],
+      "related": []
+    },
+    {
+      "title": "習近平新年賀詞強調 AI，展現中國技術自主",
+      "summary": "中國國家主席習近平在新年賀詞中強調 AI 產業的快速發展，並展現自建算力基礎設施與提升獨家 AI 模型性能的成果。AI 技術對區域經濟與民眾日常生活的深遠影響也成為演說重點。",
+      "url": "https://zdnet.co.kr/view/?no=20270101090733",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T09:07:33+09:00",
+      "keywords": [
+        "AI",
+        "中國",
+        "基礎設施",
+        "AI模型"
+      ],
+      "related": []
+    },
     {
       "title": "GNU 專案：暫時請勿將 LLM 生成的程式碼加入 GNU 套件中",
       "summary": "GNU 專案要求軟體包維護者在自由軟體基金會（FSF）針對著作權問題做出最終結論前，暫時不要接受或新增由 LLM 生成的程式碼。此舉是由於擔憂 LLM 輸出物的著作權若無法被認定，可能會使程式的著作權註冊變得複雜或無效。",
@@ -32,6 +128,22 @@
         "PostgreSQL",
         "TypeScript",
         "Bun"
+      ],
+      "related": []
+    },
+    {
+      "title": "[AI領袖書架] Token 經營",
+      "summary": "這本書探討如何將 AI 帶來的個人執行力提升，轉化為組織可持續的生產能力。作者透過價值對準、資源分配、協作設計與狀態追蹤四個階段，分享實務上的管理原則。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=218781",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T09:00:00+09:00",
+      "keywords": [
+        "AI",
+        "Token",
+        "生產力",
+        "組織管理"
       ],
       "related": []
     },
@@ -9769,85 +9881,6 @@
         "資料中心"
       ],
       "related": []
-    },
-    {
-      "title": "限制中國半導體取得的新規預計將導入，美國大豆與玉米價格急跌",
-      "summary": "隨著美國可能將推出限制中國獲取AI半導體的全新規定，引發市場對農產品出口的擔憂，加上地緣政治事件影響，導致大豆、玉米和小麥等期貨價格全面大跌。小麥價格更跌至今年2月以來的最低水準。",
-      "url": "https://zdnet.co.kr/view/?no=20261229090931",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T10:01:40+09:00",
-      "keywords": [
-        "AI半導體",
-        "美國",
-        "中國",
-        "期貨價格"
-      ],
-      "related": []
-    },
-    {
-      "title": "為確保新年問候順暢，電信三社利用AI集中管理通訊網路",
-      "summary": "南韓電信三社為應對跨年與迎日出活動帶來的通訊量激增，全面投入AI技術進行通訊網集中管理。SK텔레콤預估跨年後將迎來訊息與通話高峰，已提前加強基地台並開設綜合狀況室以維持網路穩定。",
-      "url": "https://zdnet.co.kr/view/?no=20261229094546",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T10:00:38+09:00",
-      "keywords": [
-        "AI",
-        "SK텔레콤",
-        "KT",
-        "LG유플러스"
-      ],
-      "related": []
-    },
-    {
-      "title": "MiniMax 攜中國四家晶片設計軟體業者，強化 AI 驅動 EDA 工具",
-      "summary": "中國 AI 開發商 MiniMax 與當地四家主要晶片設計軟體業者展開合作。雙方將運用 AI 模型技術來提升晶片設計自動化（EDA）工具的效能。",
-      "url": "https://technews.tw/2026/12/29/minimax-4-chinese-chip-software-ai-powered-eda-tools/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T00:58:06+00:00",
-      "keywords": [
-        "MiniMax",
-        "EDA",
-        "晶片設計"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國音樂著作權協會訂定 AI 應用音樂註冊標準，要求 AI 企業披露學習音樂",
-      "summary": "韓國함저협通過了 AI 應用音樂的註冊與管理標準修正案，規定只要人類在創作過程中具備實質貢獻，AI 輔助創作的音樂也能進行信託註冊。新規將於 2027 年 1 月 4 日起實施，核心在於判斷人類的實質貢獻度，並要求 AI 企業公開用於學習的音樂。這項規範確立了 AI 音樂版權的新基準，平衡了科技應用與人類創作者權益。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218942",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T09:55:00+09:00",
-      "keywords": [
-        "AI音樂",
-        "版權",
-        "함저협",
-        "著作權"
-      ],
-      "related": []
-    },
-    {
-      "title": "為防範AI模倣遊戲，獨立開發商選擇先在Roblox推出新遊戲",
-      "summary": "獨立遊戲開發商為了應對近期頻繁發生的AI模倣未上市遊戲案例，決定先在Roblox推出新遊戲《Draw a Lie》，隨後再於明年1月在Steam上架。這項策略反映出開發者為保護原創成果而調整發行順序的趨勢。",
-      "url": "https://zdnet.co.kr/view/?no=20261229093938",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T09:50:22+09:00",
-      "keywords": [
-        "Roblox",
-        "Steam",
-        "AI",
-        "獨立遊戲"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9888,7 +9921,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 12,
+      "count": 11,
       "error": null
     },
     "hn": {
@@ -9940,7 +9973,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 23,
+      "count": 22,
       "error": null
     },
     "inside_tw": {
@@ -9948,7 +9981,7 @@
       "error": null
     },
     "jp_itmedia_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_publickey": {
