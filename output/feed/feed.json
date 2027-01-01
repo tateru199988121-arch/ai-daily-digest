@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T19:03:12.019563+08:00",
-  "attempted_at": "2027-01-01T19:03:12.019563+08:00",
+  "updated_at": "2027-01-01T19:31:18.782571+08:00",
+  "attempted_at": "2027-01-01T19:31:18.782571+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -1061,6 +1061,21 @@
         "LVLMs",
         "Token Attribution",
         "Vision-Language"
+      ],
+      "related": []
+    },
+    {
+      "title": "古典算子的回歸：LLM 時代的醫學影像分割",
+      "summary": "深度神經網路長期主導醫學影像分割，但其隱含在參數中的知識難以追溯與修正。本研究探討如何將古典算子的顯式公式知識重新應用於此領域，以提升決策的可解釋性。這對於醫療 AI 的可靠性與除錯能力具有重要意義。",
+      "url": "https://huggingface.co/papers/2612.50249",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "Medical Image Segmentation",
+        "LLM",
+        "Deep Learning"
       ],
       "related": []
     },
@@ -8960,37 +8975,6 @@
         "privacy"
       ],
       "related": []
-    },
-    {
-      "title": "Show HN: Trapman – 針對 AI 攻擊代理（如 ARTEX）的無盡蜜罐迷宮",
-      "summary": "這是一項針對 AI 攻擊代理的開源專案，透過建構無盡的蜜罐迷宮來防範自動化威脅。它能有效干擾如 ARTEX 等 AI 攻擊工具的運作，提升系統安全性。",
-      "url": "https://github.com/colombo-77/trapman",
-      "category": "開發工具",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-29T11:30:35+00:00",
-      "keywords": [
-        "Trapman",
-        "AI agents",
-        "security",
-        "honeypot"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 移除 Claude 靜默掃描裝置的爭議功能",
-      "summary": "Anthropic 從 Claude Desktop 應用程式中移除了會默默收集使用者裝置資訊的「Umber Finch」模組。此功能先前遭到外界強烈反彈並被批評為「間諜軟體」，促使官方緊急撤除。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-29T06:11:29-05:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "Umber Finch"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9039,7 +9023,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 8,
+      "count": 9,
       "error": null
     },
     "nvidia_dev": {
