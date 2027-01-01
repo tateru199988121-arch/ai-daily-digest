@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-02T06:01:39.669586+08:00",
-  "attempted_at": "2027-01-02T06:01:39.669586+08:00",
+  "updated_at": "2027-01-02T06:32:02.608955+08:00",
+  "attempted_at": "2027-01-02T06:32:02.608955+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "消費者用 Grok 5 服務條款允許永久使用輸入內容引發爭議",
+      "summary": "소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적",
+      "url": "https://news.hada.io/topic?id=40160&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-02T06:40:54+09:00",
+      "keywords": [
+        "Grok 5",
+        "SpaceXSI",
+        "服務條款"
+      ],
+      "related": []
+    },
     {
       "title": "Plaud 警告駭客可能已存取您的私人錄音與對話",
       "summary": "知名 AI 語音記錄器品牌 Plaud 宣布發生資料外洩事件，駭客可能已取得用戶的完整錄音、逐字稿以及 AI 摘要。這凸顯了 AI 隨身硬體與雲端儲存服務在資安防護上的重大漏洞與隱私風險。",
@@ -9024,21 +9039,6 @@
         "AI 社會"
       ],
       "related": []
-    },
-    {
-      "title": "Google 遭網路攻擊，主力 AI 模型 Gemini 4 兩款程式碼外洩",
-      "summary": "Google 宣布主力 AI 模型 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的程式碼在網路攻擊中外洩。攻擊者利用員工認證漏洞入侵測試環境，目前確認不影響客戶資料與一般服務。",
-      "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:jp_itmedia_ai",
-      "published_at": "2026-12-30T07:29:31+09:00",
-      "keywords": [
-        "Google",
-        "Gemini 4",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9083,7 +9083,7 @@
       "error": null
     },
     "hn": {
-      "count": 15,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
