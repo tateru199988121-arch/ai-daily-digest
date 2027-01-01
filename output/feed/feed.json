@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-01T20:31:23.471637+08:00",
-  "attempted_at": "2027-01-01T20:31:23.471637+08:00",
+  "updated_at": "2027-01-01T21:01:26.311780+08:00",
+  "attempted_at": "2027-01-01T21:01:26.311780+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "迎向 2027 年的全新科技法規",
+      "summary": "美國多個州的 AI 與社群媒體用戶迎來了旨在限制心理健康危害、能源成本上升及未揭露 AI 深偽技術的新法規。這些法律內容包含禁止針對兒童的演算法社群動態，以及要求提升深度偽造技術的透明度。這顯示出政府正加強對新興 AI 應用的法規監管。",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:theverge_ai",
+      "published_at": "2027-01-01T08:00:00-05:00",
+      "keywords": [
+        "AI laws",
+        "Deepfakes",
+        "Regulation",
+        "Social Media"
+      ],
+      "related": []
+    },
     {
       "title": "Daniel Miessler：AGI 似乎已經到來，而且是透過 Slack 整合的形式",
       "summary": "作者 Daniel Miessler 將能替代平均知識工作者的 AI 系統定義為 AGI，並認為 Anthropic 的相關技術已達到此標準。這種結合多種 AI 與工具、實際替代人類工作的整合模式，比傳統的「硬 AGI」更早一步實現。",
@@ -1166,6 +1182,22 @@
         "RoboITT",
         "VLA",
         "Robotics"
+      ],
+      "related": []
+    },
+    {
+      "title": "PAVE：用於高效且統一醫學影像表徵學習的配對非對稱視角",
+      "summary": "針對 DINOv3 在高解析度醫學影像上自我監督學習成本高昂的問題，本研究推出了 PAVE 技術。該方法移除了局部裁切，改以遮罩全域視角搭配重疊的全尺寸視角，有效提升運作效率。這項技術對於推動醫學影像 AI 模型的訓練具有重要價值。",
+      "url": "https://huggingface.co/papers/2612.49350",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "PAVE",
+        "Medical Image",
+        "DINOv3",
+        "SSL"
       ],
       "related": []
     },
@@ -8973,51 +9005,6 @@
         "AI training"
       ],
       "related": []
-    },
-    {
-      "title": "Claude 的辦公室套件是邁向職場平庸化合乎邏輯的一步",
-      "summary": "Claude 推出了類似 Google Docs 的文件功能，讓用戶能在聊天機器人旁建立可分享的文件。雖然這在工作流程上很合理，但也讓人擔憂可能帶來過多自動化生成的平庸內容。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-29T08:00:00-05:00",
-      "keywords": [
-        "Claude",
-        "Google Docs",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "國會對大型科技公司重大計畫的指南",
-      "summary": "民主黨人在 2026 年期中選舉中大談對大型科技公司與 AI 監管的政見。隨著 1 月 3 日到來，他們將有機會把這些關於問責制與負擔能力的計畫付諸實行。",
-      "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-29T08:00:00-05:00",
-      "keywords": [
-        "Big Tech",
-        "AI",
-        "Congress"
-      ],
-      "related": []
-    },
-    {
-      "title": "無人店購物可能會降低助人和捐款意願",
-      "summary": "根據發表在 Journal of Marketing 的研究指出，在幾乎沒有人類員工的自動化商店購物，可能會降低顧客助人或捐款的意願。這顯示了零售業全面自動化背後，可能隱藏著未被注意的社會成本。",
-      "url": "https://gigazine.net/news/20261229-hidden-social-cost-cashierless-stores/",
-      "category": "研究",
-      "score": 5,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-29T22:00:00+09:00",
-      "keywords": [
-        "AI",
-        "Automation",
-        "Retail"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9054,7 +9041,7 @@
       "error": null
     },
     "theverge_ai": {
-      "count": 0,
+      "count": 1,
       "error": null
     },
     "ithome_ai": {
@@ -9066,7 +9053,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "nvidia_dev": {
