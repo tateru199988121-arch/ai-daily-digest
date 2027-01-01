@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01T11:31:40.200758+08:00",
-  "attempted_at": "2027-01-01T11:31:40.200758+08:00",
+  "updated_at": "2027-01-01T11:45:18.679038+08:00",
+  "attempted_at": "2027-01-01T11:45:18.679038+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -564,6 +564,21 @@
         "Dataset Distillation",
         "foundation models",
         "hyperparameter optimization"
+      ],
+      "related": []
+    },
+    {
+      "title": "webProgramBench：Coding Agents 能否透過黑箱互動從零重建真實應用程式？",
+      "summary": "提出名為 webProgramBench 的新基準測試，探討 Coding agents 是否能僅透過黑箱互動從頭開始重建完整的真實世界應用程式。這項研究旨在解決現有軟體開發評測多數僅涵蓋部分面向的限制，推動 AI 軟體工程的進一步發展。",
+      "url": "https://huggingface.co/papers/2612.44359",
+      "category": "研究",
+      "score": 7,
+      "source": "hf_papers",
+      "published_at": "2027-01-01T00:00:00+00:00",
+      "keywords": [
+        "webProgramBench",
+        "Coding Agents",
+        "software-development"
       ],
       "related": []
     },
@@ -9813,37 +9828,6 @@
         "安全審查"
       ],
       "related": []
-    },
-    {
-      "title": "輝達 AI 晶片恐吃掉全球 9% EUV 產能！HBM 占大半需求，ASML 設備供應告急",
-      "summary": "AI 算力強勁需求帶動 GPU 與高頻寬記憶體擴產，輝達晶片恐消耗全球高達 9% 的 EUV 產能。這使得半導體設備商 ASML 的供應面臨嚴重告急壓力。",
-      "url": "https://technews.tw/2026/12/29/nvidia-ai-chips-euv-capacity-by-q2-2027/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T03:37:21+00:00",
-      "keywords": [
-        "EUV",
-        "輝達",
-        "ASML",
-        "HBM"
-      ],
-      "related": []
-    },
-    {
-      "title": "少堆 4 層就能多做五成 HBM？SK 海力士提前量產 HBM4E 背後的供需算盤",
-      "summary": "AI 晶片對記憶體的需求持續強勁，SK 海力士卻優先量產容量較少的 8 層 HBM4E。此舉雖然有助於緩解供應壓力，但也引發外界對成本、效能及市占競爭的討論。",
-      "url": "https://www.inside.com.tw/article/43277-sk-hynix-8-layer-hbm4e-ai-memory-supply",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:inside_tw",
-      "published_at": "2026-12-29T11:32:00+08:00",
-      "keywords": [
-        "HBM4E",
-        "SK 海力士",
-        "AI 晶片"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9892,7 +9876,7 @@
       "error": null
     },
     "hf_papers": {
-      "count": 2,
+      "count": 3,
       "error": null
     },
     "nvidia_dev": {
@@ -9936,11 +9920,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 10,
+      "count": 9,
       "error": null
     },
     "inside_tw": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "jp_itmedia_ai": {
