@@ -1,8 +1,72 @@
 {
-  "updated_at": "2027-01-01T10:01:29.109943+08:00",
-  "attempted_at": "2027-01-01T10:01:29.109943+08:00",
+  "updated_at": "2027-01-01T10:31:48.535305+08:00",
+  "attempted_at": "2027-01-01T10:31:48.535305+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "輝達佔全球AI晶片運算量63%市佔率，Google TPU以25%急追",
+      "summary": "根據研究機構Epoch AI數據顯示，輝達在全球新進AI晶片運算能力供應中佔據63%的市佔率。同時，Google憑藉自家開發的TPU拿下25%市場，成為輝達在AI半導體領域的主要強勁對手。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T11:24:49+09:00",
+      "keywords": [
+        "엔비디아",
+        "TPU",
+        "구글",
+        "AI 반도체"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓團隊開源記憶與推理整合的機器人視覺語言模型 WoRV-0",
+      "summary": "南韓研究團隊推出結合記憶、推理與行動能力的機器人視覺語言模型「WoRV-0」。該模型擁有90億參數，不僅效能超越現有AI，更將控制學習所需的GPU時間大幅縮減至82分之一。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219085",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T11:15:00+09:00",
+      "keywords": [
+        "WoRV-0",
+        "VLM",
+        "로봇 AI",
+        "마음AI"
+      ],
+      "related": []
+    },
+    {
+      "title": "Spotify熱門AI歌手聽眾半年內大減42%",
+      "summary": "數據顯示，去年曾打入全球音樂排行榜的AI歌手熱潮正在消退，Spotify上主要AI歌手的月聽眾人數在半年內下降了42%。隨着AI生成歌曲氾濫，實際聽眾需求未能跟上，主要串流平台也紛紛祭出審查與下架制裁。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219091",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-01T11:02:11+09:00",
+      "keywords": [
+        "스포티파이",
+        "AI 가수",
+        "음원",
+        "스트리밍"
+      ],
+      "related": []
+    },
+    {
+      "title": "蓋瑞·馬庫斯預測2027年AI發展：AGI尚遠、數學進展快於生物學",
+      "summary": "紐約大學榮譽教授蓋瑞·馬庫斯預測，2027年仍不會出現通用人工智慧（AGI），AI在理解幽默或電影轉折上仍有困難。同時，由於能進行形式化驗證，AI在數學領域的發展將比生物學更快。",
+      "url": "https://news.hada.io/topic?id=40115&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T11:00:03+09:00",
+      "keywords": [
+        "게리 마커스",
+        "AGI",
+        "수학",
+        "생물학"
+      ],
+      "related": []
+    },
     {
       "title": "美國自新年起全面推動 AI 規範，紐約等 6 個州法律正式上路",
       "summary": "美國紐約與加州等至少 6 個州從新年起正式施行 AI 相關法規，反映出即便聯邦政策走向寬鬆，地方政府仍積極加強對 AI 的監管。這顯示 AI 產業面臨的法律合規要求正在迅速增加。",
@@ -15,6 +79,53 @@
         "AI 規範",
         "美國州政府",
         "法律"
+      ],
+      "related": []
+    },
+    {
+      "title": "探討AI自動化後人類的工作型態轉變",
+      "summary": "技術媒體Every針對102位業界人士進行調查，探討AI全面自動化工作後人類的角色轉變。受訪者認為雖然拋棄式代碼會增加，但建構安全執行環境等軟體工程任務將變得更為重要。",
+      "url": "https://news.hada.io/topic?id=40113&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T10:30:03+09:00",
+      "keywords": [
+        "AI 자동화",
+        "소프트웨어 엔지니어",
+        "미래 전망"
+      ],
+      "related": []
+    },
+    {
+      "title": "體驗「모두의 AI」生成新春賀詞",
+      "summary": "南韓近期推出的「모두의 AI」能協助用戶生成結合網路迷因的新年問候語。使用者可透過電話或訊息向AI索取靈感，解決每逢佳節不知如何撰寫賀詞的煩惱。",
+      "url": "https://zdnet.co.kr/view/?no=20270101101404",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T10:24:13+09:00",
+      "keywords": [
+        "모두의 AI",
+        "신년 인사",
+        "SK텔레콤",
+        "에이닷"
+      ],
+      "related": []
+    },
+    {
+      "title": "OpenAI執行長山姆·奧特曼預測2027年AI應用前景",
+      "summary": "OpenAI執行長山姆·奧特曼預測，到2027年單人搭配AI就能在週末完成過去需要整個團隊花費數年時間的專案。他認為這標誌着一個新文藝復興時代的開始，讓人們能跨領域進行創新和發現。",
+      "url": "https://news.hada.io/topic?id=40112&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T10:20:02+09:00",
+      "keywords": [
+        "OpenAI",
+        "샘 올트먼",
+        "AGI",
+        "2027"
       ],
       "related": []
     },
@@ -47,6 +158,38 @@
         "薩蒂亞納德拉",
         "AI 時代",
         "社會反思"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓金融保安院公布AI代理交易安全防禦方案",
+      "summary": "隨着AI代理代替消費者進行支付與轉帳，金融保安院在會議中公布了AI代理的6大資安侵擾情境與預防措施。內容涵蓋防止執行邏輯變造、工具權限濫用及記憶體污染等，防範金錢損失風險。",
+      "url": "https://zdnet.co.kr/view/?no=20270101084300",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T10:00:03+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "금융보안원",
+        "보안",
+        "결제"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓推動AI代理金融交易數據標準化與風險分級",
+      "summary": "南韓信用情報院將針對AI代理的金融交易過程進行數據標準化與風險等級分類，記錄AI的判斷依據以保護消費者。此舉旨在從僅記錄最終結果轉為保留階段性軌跡，落實責任歸屬與風險管理。",
+      "url": "https://zdnet.co.kr/view/?no=20270101080344",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T10:00:02+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "금융",
+        "데이터 표준화",
+        "금융위원회"
       ],
       "related": []
     },
@@ -9757,114 +9900,6 @@
         "AI 安全"
       ],
       "related": []
-    },
-    {
-      "title": "Uber 創辦人 Kalanick 提出「AI 權利法案」，批大型 AI 實驗室推動監管俘虜",
-      "summary": "Uber 共同創辦人特拉維斯·卡拉尼克在社群發表自擬的 AI 權利法案，批評大型 AI 實驗室試圖透過監管來排擠競爭對手。他主張維護開放的 AI 發展環境。",
-      "url": "https://technews.tw/2026/12/29/read-travis-kalanicks-proposed-ai-bill-of-rights-thats-designed-to-protect-us-against-the-major-ai-labs/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T02:30:50+00:00",
-      "keywords": [
-        "Travis Kalanick",
-        "AI 權利法案",
-        "監管俘虜"
-      ],
-      "related": []
-    },
-    {
-      "title": "2027 年出貨量將首度超越 GPU，台系三層供應鏈迎新商機",
-      "summary": "瑞穗證券預測雲端服務與科技巨頭將推動客製化 AI 晶片出貨量在 2027 年超越 GPU。這為台灣相關的晶片三層供應鏈帶來了全新商機。",
-      "url": "https://finance.technews.tw/2026/12/29/taiwanese-supply-chain-to-benefit-shipment-volume-set-to-surpass-gpus-for-the-first-time-by-2027/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T02:20:55+00:00",
-      "keywords": [
-        "ASIC",
-        "GPU",
-        "供應鏈"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenAI預計明年以廣告收入涵蓋所有免費使用者成本",
-      "summary": "消息指出OpenAI預計在2027年透過廣告收入完全支應全球免費版ChatGPT使用者的服務成本。這顯示廣告正逐漸成為免費AI服務的核心商業獲利模式。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218952",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T11:19:37+09:00",
-      "keywords": [
-        "OpenAI",
-        "ChatGPT",
-        "廣告收入",
-        "商業模式"
-      ],
-      "related": []
-    },
-    {
-      "title": "PCN 宣佈轉型為綜合 AX 服務企業並推進企業公開上市",
-      "summary": "PCN 結合公部門資訊系統建置經驗與自家 AI 解決方案，宣佈轉型為綜合 AI 轉型（AX）服務企業。該公司公開中長期成長策略，將 AI 業務擴展至航太與國防，並推進 IPO。",
-      "url": "https://zdnet.co.kr/view/?no=20261229111914",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-29T11:19:21+09:00",
-      "keywords": [
-        "AX",
-        "PCN",
-        "IPO"
-      ],
-      "related": []
-    },
-    {
-      "title": "HyperAccelerator預計於明年第3季大規模量產三星4奈米AI推論晶片",
-      "summary": "AI半導體新創HyperAccelerator計畫於明年第3季量產採用三星電子晶圓廠4奈米製程的AI推論加速器「Bertha 500」。該晶片為大面積的Big Die，並正積極透過海外實證來拓展全球市場。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218954",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T11:11:01+09:00",
-      "keywords": [
-        "HyperAccelerator",
-        "三星",
-        "4奈米",
-        "AI推論晶片"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓個資委發布AI助理個人資訊責任與蒐集範圍指南",
-      "summary": "隨著各類AI助理普及，南韓個人資訊保護委員會發布了「Agentic AI個人資訊處理指南」。指南明確規範了將現行個資法套用至代理型AI的標準，並強調若AI自主處理個資，最終保護責任仍由相關事業單位承擔。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218935",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T11:10:37+09:00",
-      "keywords": [
-        "Agentic AI",
-        "個人資訊保護委員會",
-        "AI助理",
-        "個資法"
-      ],
-      "related": []
-    },
-    {
-      "title": "遭批「間諜軟體」，Claude 桌面版移除 Umber Finch 隱藏模組",
-      "summary": "Anthropic 在最新的 Claude 桌面版中，移除了先前未向使用者揭露且被批評為間諜軟體的 Umber Finch 裝置檢查模組。此舉旨在回應外界對隱私爭議的疑慮。",
-      "url": "https://infosecu.technews.tw/2026/12/29/anthropic-updates-claude-desktop-to-remove-a-recent-fraud-prevention-test/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-29T02:04:36+00:00",
-      "keywords": [
-        "Claude",
-        "Anthropic",
-        "隱私安全"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9957,7 +9992,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 18,
+      "count": 15,
       "error": null
     },
     "inside_tw": {
