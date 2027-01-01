@@ -1,8 +1,69 @@
 {
-  "updated_at": "2027-01-01T12:31:23.704131+08:00",
-  "attempted_at": "2027-01-01T12:31:23.704131+08:00",
+  "updated_at": "2027-01-01T13:01:20.310989+08:00",
+  "attempted_at": "2027-01-01T13:01:20.310989+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Google 傳出 Gemini 程式碼外洩事件，引發 AI 產業資安擔憂",
+      "summary": "Google 證實遭到攻擊者利用員工認證漏洞，複製了 Gemini 4 Hydrogen 與 Gemini 4 Carbon 的部分程式碼。這起事件在社群引發討論與嘲諷，凸顯出針對 AI 企業的駭客攻擊正成為產業的主要威脅。",
+      "url": "https://zdnet.co.kr/view/?no=20270101111743",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T14:00:03+09:00",
+      "keywords": [
+        "Gemini",
+        "資安",
+        "駭客"
+      ],
+      "related": []
+    },
+    {
+      "title": "SemiAnalysis 看好 AMD 2027 年稱霸 AI CPU 市場，力壓 NVIDIA 與 Intel",
+      "summary": "分析機構 SemiAnalysis 認為 AMD 在 AI 伺服器領域的成長潛力巨大，甚至預估其 2027 年有機會稱霸市場並超越 NVIDIA 與 Intel。蘇姿丰先前預估伺服器營收將翻倍，分析師更認為此預測可能還過於保守。",
+      "url": "https://www.inside.com.tw/article/43303-semianalysis-amd-venice-cpu-outlook-2027",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:inside_tw",
+      "published_at": "2027-01-01T12:47:00+08:00",
+      "keywords": [
+        "AMD",
+        "NVIDIA",
+        "Intel",
+        "CPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "Hacker News 討論：尋找可替代 Claude 的優秀 AI 模型",
+      "summary": "有開發者在 Hacker News 發文表示想尋找 Claude 的替代品，抱怨 Opus 5.5 近期常因安全或自我改善為由進行未公告的擅自變更，導致幾乎無法使用。討論中也提及 Astra 等其他模型的表現。",
+      "url": "https://news.hada.io/topic?id=40120&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "應用",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-01T13:31:55+09:00",
+      "keywords": [
+        "Claude",
+        "Opus 5.5",
+        "Astra"
+      ],
+      "related": []
+    },
+    {
+      "title": "南韓防衛事業廳長強調確實掌握核動力潛艦與 KF-21 戰機等核心戰力",
+      "summary": "南韓防衛事業廳長김일동表示，將確保核動力潛艦與南韓型戰機 KF-21 等核心戰力，並擴大人工智慧與雷關等先進國防技術開發。新年度重點工作包含建立自主防衛基礎、透過先進技術支援國防改革、擴大防衛產業出口等。",
+      "url": "https://zdnet.co.kr/view/?no=20270101130204",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-01T13:02:04+09:00",
+      "keywords": [
+        "KF-21",
+        "AI",
+        "國防技術"
+      ],
+      "related": []
+    },
     {
       "title": "SpaceX 發布 Grok 5，在 SpaceX 與 Tesla 實際工程任務評測中超越其他 AI 模型",
       "summary": "SpaceX 發布了新一代 AI 模型 Grok 5，透過火箭、電動車及人形機器人的實際工程任務進行強化學習。該模型在 SpaceX 與 Tesla 的工程評測中表現優異，超越了其他受測的 AI 模型。",
@@ -9635,128 +9696,6 @@
         "Privacy"
       ],
       "related": []
-    },
-    {
-      "title": "Wonik Robotics 將在 CES 展出搭載 5 指機器人手部的自主移動機器人",
-      "summary": "Wonik Robotics 預告將在 CES 2027 推出雙臂移動機器人 BMR 與配備觸覺感測器的 5 指機器人手部。此舉旨在展示物理 AI 在實際產業現場的應用潛力。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218972",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T13:57:47+09:00",
-      "keywords": [
-        "Wonik Robotics",
-        "CES",
-        "robot hand",
-        "physical AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "國內研究團隊開發能以公式解釋合金強度與彈性的 AI，應用於新材料設計",
-      "summary": "韓國研究團隊開發出能預測合金物理特性並以數學公式解釋其關聯性的 AI 技術。這項技術以極少數的調整參數實現了精準預測，並成功驗證了新材料的反向設計。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218943",
-      "category": "研究",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T13:56:55+09:00",
-      "keywords": [
-        "alloy",
-        "AI",
-        "material science"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 現在可在 iPhone 上開發、預覽 App，無需 Xcode",
-      "summary": "OpenAI 推出 Codex Cloud 新功能，讓符合資格的付費用戶透過自然語言指令在 iOS 裝置上直接開發與修改 App。這大幅降低了行動端應用程式開發的門檻。",
-      "url": "https://www.ithome.com.tw/news/181760",
-      "category": "開發工具",
-      "score": 9,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-29T12:48:00+08:00",
-      "keywords": [
-        "ChatGPT",
-        "Codex Cloud",
-        "iPhone",
-        "App development"
-      ],
-      "related": []
-    },
-    {
-      "title": "海洋水產部投入 490 韓元預算，運用 AI 預測船舶碰撞與擱淺風險",
-      "summary": "韓國海洋水產部宣布將在 2030 年前投入 490 億韓元開發 AI 海事安全災難管理系統。目標是達到 95% 以上的異常航行探測與風險預測準確率。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218945",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T13:46:53+09:00",
-      "keywords": [
-        "maritime safety",
-        "AI",
-        "risk prediction"
-      ],
-      "related": []
-    },
-    {
-      "title": "川普政府超級智慧工作小組要求聯邦機關運用現行法規因應 AI 風險",
-      "summary": "白宮發布 18 頁備忘錄，要求聯邦機構協調運用現有法律與監管權限處理 AI 帶來的資安、詐騙與國安威脅。此舉在落實風險控管的同時，也保留了未來調整法規的空間。",
-      "url": "https://www.ithome.com.tw/news/181759",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-29T12:45:00+08:00",
-      "keywords": [
-        "White House",
-        "AI regulation",
-        "policy"
-      ],
-      "related": []
-    },
-    {
-      "title": "DGIST 開發不需視線追蹤即可預測人類下一步行動的 AI，移動路徑誤差減少 14.5%",
-      "summary": "韓國大邱慶北科學技術院（DGIST）團隊開發出名為「SGIP」的新 AI 技術，能僅憑人類動作與 3D 空間資訊預測目的地與路徑。實驗證明其比傳統模型顯著降低了路徑預測誤差。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218946",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T13:42:19+09:00",
-      "keywords": [
-        "DGIST",
-        "action prediction",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Open Graph Labs 獲得 45 億韓元 Pre-A 輪融資，專注於機器人手部觸覺數據技術",
-      "summary": "專門收集機器人手部力量調節觸覺數據的美國舊金山新創 Open Graph Labs 獲得 325 萬美元投資。此輪融資包含多家知名矽谷與創投機構參與，將加速物理 AI 的發展。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218969",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T13:41:22+09:00",
-      "keywords": [
-        "Open Graph Labs",
-        "robot hand",
-        "tactile data"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國 AI 每日 Token 使用量突破 1200 兆個，半年內成長 2.4 倍",
-      "summary": "根據中國國家數據資料，11 月底每日平均 AI Token 使用量已突破 1200 兆個。這顯示出中國在短時間內 AI 運算與使用需求呈爆炸性增長。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218962",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-29T13:38:46+09:00",
-      "keywords": [
-        "China",
-        "token",
-        "AI usage"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -9849,7 +9788,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 8,
+      "count": 7,
       "error": null
     },
     "inside_tw": {
