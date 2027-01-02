@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T20:01:13.243465+08:00",
-  "attempted_at": "2027-01-02T20:01:13.243465+08:00",
+  "updated_at": "2027-01-02T20:31:34.355249+08:00",
+  "attempted_at": "2027-01-02T20:31:34.355249+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -6833,20 +6833,6 @@
         "AI 偵測"
       ],
       "related": []
-    },
-    {
-      "title": "Claude 目前拒絕處理大量數學問題",
-      "summary": "許多使用者回報 Claude 現在經常拒絕執行數學計算。這項轉變可能影響到依賴該模型進行數值分析或科學計算的日常工作。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "category": "應用",
-      "score": 6,
-      "source": "hn",
-      "published_at": "2026-12-30T12:10:02+00:00",
-      "keywords": [
-        "Claude",
-        "math"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6891,7 +6877,7 @@
       "error": null
     },
     "hn": {
-      "count": 13,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
