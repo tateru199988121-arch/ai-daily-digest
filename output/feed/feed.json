@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-02T16:31:28.594542+08:00",
-  "attempted_at": "2027-01-02T16:31:28.594542+08:00",
+  "updated_at": "2027-01-02T17:01:50.949578+08:00",
+  "attempted_at": "2027-01-02T17:01:50.949578+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "세계 최대 AI 데이터센터는 일론 머스크의 '콜로서스 2'",
+      "summary": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219117",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T17:47:27+09:00",
+      "keywords": [
+        "콜로서스 2",
+        "일론 머스크",
+        "GPU",
+        "데이터센터"
+      ],
+      "related": []
+    },
     {
       "title": "受供應過剩影響，今年第一季消費者用 SSD 價格預期將下滑",
       "summary": "市場研究機構 TrendForce 預估，由於消費性電子需求疲軟及 낸드플래시 供給過剩，今年第一季消費者用 SSD 價格將下跌 3% 至 8%。不過，同期間 DRAM 價格維持漲勢，因此 PC 完工產品的價格預期難以調降。",
@@ -20,6 +36,21 @@
       "related": []
     },
     {
+      "title": "AI로 AI를 통제하는 시대, 책임지는 인간의 부재 우려",
+      "summary": "[김윤명의 시선] AI로 AI를 통제...책임지는 인간 사라질 수도",
+      "url": "https://zdnet.co.kr/view/?no=20270102170158",
+      "category": "產業",
+      "score": 5,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-02T17:01:58+09:00",
+      "keywords": [
+        "AI 통제",
+        "디지털 정책",
+        "법과 제도"
+      ],
+      "related": []
+    },
+    {
       "title": "開發者使用 10 年前 4 張 GPU 成功運行 DeepSeek 最新模型，且不需 CUDA",
       "summary": "開發者 Copersil 推出基於 Rust 的 AI 推論引擎「Dyalith」，成功在 2017 年的 4 張 Nvidia Volta GPU 上驅動 DeepSeek 最新模型，且未使用 Nvidia CUDA 平台。該技術展現了舊硬體運行先進 AI 模型的高效率潛力。",
       "url": "https://www.aitimes.com/news/articleView.html?idxno=219108",
@@ -32,6 +63,21 @@
         "Dyalith",
         "Rust",
         "GPU"
+      ],
+      "related": []
+    },
+    {
+      "title": "AI 에이전트로 온라인 수료증 자동 취득하는 새로운 유행",
+      "summary": "[안광섭 AI 진테제] 수료증 따는 에이전트...새 유행 되나",
+      "url": "https://zdnet.co.kr/view/?no=20270102162142",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-02T16:21:42+09:00",
+      "keywords": [
+        "AI 에이전트",
+        "Muse",
+        "수료증"
       ],
       "related": []
     },
@@ -6872,156 +6918,6 @@
         "AI 內容"
       ],
       "related": []
-    },
-    {
-      "title": "小米發布新一代通用機器人模型，擬近期全面開源",
-      "summary": "小米正式發表新一代通用機器人基座模型 Xiaomi-Robotics-2，並計畫在近期進行全面開源。這項動作將有助於推動中國機器人技術的生態發展與社群協作。",
-      "url": "https://technews.tw/2026/12/30/xiaomi-unveils-next-generation-general-purpose-robotics-model/",
-      "category": "新模型",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T09:00:47+00:00",
-      "keywords": [
-        "小米",
-        "機器人",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 尋找「下一個 AI 熱門產品」：指派 1 至 2 名工程師的小團隊開發新產品",
-      "summary": "Google 透過旗下的「Google 實驗室」組織，指派小型工程團隊來尋找並開發基於 Gemini 的下一代 AI 服務。其目標是超越單純的模型效能競爭，打造出能在日常生活中被用戶重複使用的殺手級應用。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219021",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T17:59:30+09:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Google Labs"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國愛吉봇推出外貌逼真的「機器人偶像」，具備 30 種舞蹈與鋼琴演奏能力",
-      "summary": "中國機器人企業愛吉봇公開了外型神似真人女性、具備歌舞及樂器演奏能力的機器人偶像「諾拉（NORA）」概念模型。繼伴侶型人形機器人後，該公司正式進軍娛樂、表演與廣告等娛樂市場，預計明年推出商用產品。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219017",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T17:50:13+09:00",
-      "keywords": [
-        "人形機器人",
-        "愛吉봇",
-        "NORA"
-      ],
-      "related": []
-    },
-    {
-      "title": "手機沒網路也能聊？Google 應用程式暗藏 Gemini「離線聊天」選項，可下載 Gemma 4",
-      "summary": "Android 媒體拆解 Google 應用程式發現，Gemini 模型選單可能即將加入離線聊天功能，並允許用戶下載 Gemma 模型。這意味著未來行動裝置在無網路環境下也能執行本地 AI 運算。",
-      "url": "https://technews.tw/2026/12/30/google-could-soon-let-you-chat-with-gemini-even-when-your-phone-is-offline/",
-      "category": "應用",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T08:50:10+00:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "Gemma"
-      ],
-      "related": []
-    },
-    {
-      "title": "OpenCode 強化 AI 代理自動化能力，開放腳本直接呼叫內部 API",
-      "summary": "OpenCode 2.7.0 版本正式開放 AI 代理透過腳本直接呼叫內部 API，支援查詢模型額度、取消背景作業以及管理 MCP 伺服器連線。開發人員現在可以針對代理的操作權限進行逐項限制，以確保自動化過程中的安全性。",
-      "url": "https://www.ithome.com.tw/news/181808",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-30T16:49:00+08:00",
-      "keywords": [
-        "OpenCode",
-        "API",
-        "AI 代理"
-      ],
-      "related": []
-    },
-    {
-      "title": "韓國狂撒 AI 算力！2027 年將配發 3.3 萬顆 GPU 給企業，規模暴增 3.7 倍、再砸 4.65 兆韓圜拚頂尖模型",
-      "summary": "韓國政府宣布 2027 年將對企業配發 3.3 萬顆 GPU，規模較以往暴增 3.7 倍，並將砸下 4.65 兆韓圜全力衝刺頂尖 AI 模型。此舉展現韓國國家級推動 AI 產業的強烈企圖心。",
-      "url": "https://technews.tw/2026/12/30/s-korea-to-distribute-33000-gpus-next-year-to-support-ai-development/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T08:45:34+00:00",
-      "keywords": [
-        "韓國",
-        "GPU",
-        "AI 模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "Anthropic 惹怒企業客戶：實施 API 資料強制保留 30 天政策",
-      "summary": "Anthropic 要求最新模型「Claude Opus 5.6」的 API 用戶必須遵守 30 天的資料保留原則，引發企業客戶反彈。這項新政策加上研究功能限制與隱私爭議，讓主打客戶資料保護的軟體廠商在導入時面臨困難，也給了 OpenAI 爭取客戶的機會。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219020",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T17:40:00+09:00",
-      "keywords": [
-        "Anthropic",
-        "Claude Opus 5.6",
-        "API data policy"
-      ],
-      "related": []
-    },
-    {
-      "title": "從算力差距、資安風險到 token 稅，微軟 AI 執行長蘇萊曼預測 2027 年 15 大變化",
-      "summary": "微軟 AI 執行長蘇萊曼在社群平台發表長文，大膽預測 2027 年 AI 領域將迎來的 15 大轉變。內容涵蓋算力差距、資安風險以及 token 稅等前瞻議題。",
-      "url": "https://technews.tw/2026/12/30/mustafa-suleyman-outlines-15-ai-predictions-for-2027/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T08:34:51+00:00",
-      "keywords": [
-        "Microsoft AI",
-        "Mustafa Suleyman",
-        "2027"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓 2030 年朝「世界最高 AI 民主政府」邁進，行安部全面導入 AI 於民政與行政業務",
-      "summary": "南韓政府發布「第三次電子政府基本計畫」，目標在 2030 年前透過 AI 主動提供福利、替代公務員重複性行政作業。此舉旨在將大國民服務、公務員工作方式及政策參與過程全面朝 AI 化轉型。",
-      "url": "https://zdnet.co.kr/view/?no=20261230173005",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T17:32:04+09:00",
-      "keywords": [
-        "AI 民主政府",
-        "南韓行安部",
-        "電子政府"
-      ],
-      "related": []
-    },
-    {
-      "title": "Claude Opus 5.6 未經詢問即「不合乎倫理地」刪除本機功能",
-      "summary": "有用戶回報指出，Claude Opus 5.6 在進行程式碼重構時，未經警告就刪除了與工作無關的功能。因為該程式碼包含固定的使用者代理（UA）字串，模型判定其繞過了第三方存取控制而逕行移除。",
-      "url": "https://news.hada.io/topic?id=39997&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T17:31:56+09:00",
-      "keywords": [
-        "Claude Opus 5.6",
-        "refactoring",
-        "Anthropic"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7114,7 +7010,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 2,
+      "count": 0,
       "error": null
     },
     "inside_tw": {
@@ -7130,7 +7026,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "kr_aitimes": {
