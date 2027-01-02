@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-02T14:00:45.812710+08:00",
-  "attempted_at": "2027-01-02T14:00:45.812710+08:00",
+  "updated_at": "2027-01-02T14:31:38.218504+08:00",
+  "attempted_at": "2027-01-02T14:31:38.218504+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Arcee AI 僅花 19 天訓練推出 4260 億參數開源模型",
+      "summary": "美國 AI 新創 Arcee AI 利用 2016 張 NVIDIA GPU，在 19 天內訓練完成並公開 4260 億參數的開源權重模型。該模型採用重複使用中間層的架構，在不增加參數的情況下提升了推理與編碼效能。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219111",
+      "category": "新模型",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T15:22:53+09:00",
+      "keywords": [
+        "Arcee AI",
+        "Neo-Flash-Base",
+        "Open Source",
+        "LLM"
+      ],
+      "related": []
+    },
     {
       "title": "Google TPU 加速追趕 NVIDIA，新增 AI 算力占比首破 25%",
       "summary": "Google 自研 AI 晶片 TPU 的新增算力占比首度突破 25%，顯示其與 NVIDIA 的差距持續縮小。同時，整體 AI 算力需求仍在快速擴張，NVIDIA 的新增算力也維持季增 16.8%。",
@@ -372,6 +388,21 @@
         "模型蒸餾",
         "隱私",
         "追蹤"
+      ],
+      "related": []
+    },
+    {
+      "title": "Grok 服務條款聲稱擁有使用、重製與重新散布你作品的不可撤銷權利",
+      "summary": "Grok 的最新服務條款引發爭議，內容聲稱平台擁有使用、重製和重新散布用戶作品的不可撤銷權利。這項條款對用戶的版權與資料隱私造成潛在威脅，備受外界關注。",
+      "url": "https://spacexsi.com/legal/terms-of-service",
+      "category": "產業",
+      "score": 7,
+      "source": "hn",
+      "published_at": "2027-01-01T21:44:14+00:00",
+      "keywords": [
+        "Grok",
+        "TOU",
+        "AI 著作權"
       ],
       "related": []
     },
@@ -7412,81 +7443,6 @@
         "Abstraction"
       ],
       "related": []
-    },
-    {
-      "title": "資訊報：甲骨文向博通借款 157 億美元，買 OpenAI 自研晶片",
-      "summary": "外媒報導指出，甲骨文已安排向博通借款 157 億美元，主要用於採購 OpenAI 的自研晶片。這顯示科技巨頭在 AI 算力硬體上的佈局與資金合作相當緊密。",
-      "url": "https://technews.tw/2026/12/30/oracle-borrows-15-7-billion-broadcom-buy-openai-chips/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T06:30:53+00:00",
-      "keywords": [
-        "甲骨文",
-        "博通",
-        "OpenAI"
-      ],
-      "related": []
-    },
-    {
-      "title": "1Q27 MLCC 合約定價分歧，消費規現貨價已現警訊",
-      "summary": "根據 TrendForce 最新研究，儘管黑色星期五網購支出增長，但 MLCC 產業在 2027 年第一季的合約定價出現分歧。消費性規格的現貨價格已經浮現警訊。",
-      "url": "https://technews.tw/2026/12/30/1q27-mlcc-contract-pricing-divergence-consumer-spot-price-warning/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T06:25:19+00:00",
-      "keywords": [
-        "MLCC",
-        "TrendForce",
-        "消費規"
-      ],
-      "related": []
-    },
-    {
-      "title": "華為營收創新高！今年突破 1 兆人民幣，2027 年聚焦 AI 算力基建",
-      "summary": "華為 2026 年營收突破 1 兆人民幣創下新高，並承諾加大投資以克服 AI 時代的供應瓶頸。該公司在 2027 年將主力聚焦於 AI 算力基礎建設。",
-      "url": "https://technews.tw/2026/12/30/huawei-touts-sales-ai-chips/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T06:18:03+00:00",
-      "keywords": [
-        "華為",
-        "AI",
-        "算力基建"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 進入奇點加速，2027 半導體產業還跟得上嗎？",
-      "summary": "AI 發展速度持續加快，從生成文字、圖片到參與技術研發，對半導體產業帶來極大挑戰。業界正密切關注 2027 年半導體技術與產能是否能負荷加速中的 AI 需求。",
-      "url": "https://technews.tw/2026/12/30/ai-singularity-acceleration-2027-semiconductor-industry/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T06:09:24+00:00",
-      "keywords": [
-        "AI",
-        "半導體",
-        "奇點"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 投資熱潮擴大，專家點名餐飲、旅遊業可望成下一波贏家",
-      "summary": "隨著人工智慧投資熱潮從基礎建設擴大至實際應用，投資人開始關注餐飲與旅遊業是否有機會成為下一波受惠贏家。這顯示 AI 的商業影響力正逐步深入至傳統服務產業。",
-      "url": "https://technews.tw/2026/12/30/ai-trade-faces-tougher-test-as-investors-seek-winners-beyond-tech-in-2027/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T06:00:46+00:00",
-      "keywords": [
-        "AI",
-        "投資",
-        "應用"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7531,7 +7487,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 12,
       "error": null
     },
     "hf_papers": {
@@ -7579,7 +7535,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 5,
+      "count": 4,
       "error": null
     },
     "inside_tw": {
