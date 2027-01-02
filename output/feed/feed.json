@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-02T10:01:15.341638+08:00",
-  "attempted_at": "2027-01-02T10:01:15.341638+08:00",
+  "updated_at": "2027-01-02T10:31:25.614582+08:00",
+  "attempted_at": "2027-01-02T10:31:25.614582+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "中國公布AI基本法草案 賦予政府叫停與銷毀高風險AI權力",
+      "summary": "中國發布首部全面規範AI開發與應用的綜合法律草案，若AI發生重大安全事故或失控，政府有權要求暫停運作。對於嚴重違法的情形，草案更賦予當局下令直接銷毀AI系統的權力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219106",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T11:03:52+09:00",
+      "keywords": [
+        "AI",
+        "Regulation",
+        "中國"
+      ],
+      "related": []
+    },
     {
       "title": "Anthropic 頻傳個資蒐集疏失並公開致歉，宣佈啟動全面稽查",
       "summary": "Anthropic 近期坦承 Claude 發生個資蒐集與外傳事件，違規時間長達 2 年 6 個月，甚至包含部分智慧型手機使用者的位置資訊。技術長 Rahul Patil 透過 X 發表公開道歉，並宣佈已展開全面稽查以檢視隱私保護與防弊機制。",
@@ -62,6 +77,21 @@
         "Hakeem Jeffries",
         "民主黨",
         "大型科技"
+      ],
+      "related": []
+    },
+    {
+      "title": "美國實施資料中心專屬電價方案 強化電網成本負擔",
+      "summary": "美國開始針對AI資料中心等大規模耗電設施實施獨立的電費計費機制，以防止基礎設施擴建成本轉嫁給一般家庭與企業。維吉尼亞州已於1日起正式對大型資料中心等耗電大戶適用全新的電費方案。",
+      "url": "https://zdnet.co.kr/view/?no=20270102083608",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_zdnet",
+      "published_at": "2027-01-02T10:10:45+09:00",
+      "keywords": [
+        "AI",
+        "Data Center",
+        "能源"
       ],
       "related": []
     },
@@ -8025,81 +8055,6 @@
         "Edge AI"
       ],
       "related": []
-    },
-    {
-      "title": "韓國三家晶片商聯手推 GPNPU 架構，挑戰輝達 CUDA 生態",
-      "summary": "韓國三家無晶圓廠設計公司合作開發 GPNPU 架構，結合 GPU 與 NPU 優勢，宣稱效率提升 33 倍。此舉旨在正面挑戰輝達在 AI 運算領域的 CUDA 生態系統。",
-      "url": "https://technews.tw/2026/12/30/a-33x-efficiency-gain-without-nvidias-cuda-chokehold/",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T02:25:38+00:00",
-      "keywords": [
-        "GPNPU",
-        "NVIDIA",
-        "CUDA"
-      ],
-      "related": []
-    },
-    {
-      "title": "AmberBeak：使用 Rust GPUI 打造的輕量化資料庫客戶端",
-      "summary": "開發者因資源不足且覺得現有資料庫工具過於沉重，開發了基於 Rust 與 GPUI 的輕量化資料庫客戶端 AmberBeak。該軟體專為 macOS Apple Silicon 設計，提供免費且無分頁限制的使用體驗。",
-      "url": "https://news.hada.io/topic?id=39980&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T11:23:26+09:00",
-      "keywords": [
-        "Rust",
-        "GPUI",
-        "Database Client"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓政府重新啟動 AI 公共基礎設施升級，擴大國產 NPU 連結",
-      "summary": "南韓政府為升級泛政府人工智慧公眾基礎設施，再度推動相關預算與專案。除了既有的 GPU 環境外，新規劃將加入 NPU 推論環境，並擴大公務員 AI 服務與民間平臺的連結。",
-      "url": "https://zdnet.co.kr/view/?no=20261230110222",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T11:15:25+09:00",
-      "keywords": [
-        "NPU",
-        "AI Infrastructure",
-        "South Korea"
-      ],
-      "related": []
-    },
-    {
-      "title": "麥可貝瑞：AI 泡沫已破但美股仍可能創高，建議放空輝達",
-      "summary": "《大賣空》主角原型麥可貝瑞認為 AI 泡沫已經破裂，但美股仍有創高空間。他同時建議投資人伺機放空輝達，對 AI 產業前景持保留態度。",
-      "url": "https://finance.technews.tw/2026/12/30/michael-burry-warns-a-2027-ai-spending-peak-could-bring-years-of-pain/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T02:15:09+00:00",
-      "keywords": [
-        "Michael Burry",
-        "AI 泡沫",
-        "NVIDIA"
-      ],
-      "related": []
-    },
-    {
-      "title": "NVIDIA 獨走動搖？主要客戶出現離隊徵兆、CUDA 壁壘減弱",
-      "summary": "隨著 AI 程式碼代理的發展，主要客戶正降低對 NVIDIA 的依賴並導入競爭對手晶片，讓 NVIDIA 核心的 CUDA 軟體生態系優勢逐漸減弱。業界分析指出，NVIDIA 與客戶之間的權力平衡正在發生變化。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T11:11:22+09:00",
-      "keywords": [
-        "NVIDIA",
-        "CUDA",
-        "AI 晶片"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8144,7 +8099,7 @@
       "error": null
     },
     "hn": {
-      "count": 11,
+      "count": 10,
       "error": null
     },
     "hf_papers": {
