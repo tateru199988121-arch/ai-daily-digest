@@ -1,8 +1,55 @@
 {
-  "updated_at": "2027-01-02T17:01:50.949578+08:00",
-  "attempted_at": "2027-01-02T17:01:50.949578+08:00",
+  "updated_at": "2027-01-02T18:01:35.356798+08:00",
+  "attempted_at": "2027-01-02T18:01:35.356798+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "你的孩子是開源 AI 黑客嗎？",
+      "summary": "一個諷刺現代 AI 相關問題、列出「孩子成為開源 AI 黑客徵兆」的網站「Is your son an open source AI hacker？」近期引發熱烈討論。這反映了開源 AI 在社會與家庭中所帶來的文化現象。",
+      "url": "https://gigazine.net/news/20270102-opensource-ai-hacker/",
+      "category": "應用",
+      "score": 5,
+      "source": "rss:jp_gigazine",
+      "published_at": "2027-01-02T19:00:00+09:00",
+      "keywords": [
+        "開源",
+        "AI",
+        "hacker"
+      ],
+      "related": []
+    },
+    {
+      "title": "曾被稱為「隨機鸚鵡」的 AI，展現出創造力超越人類的可能性",
+      "summary": "過去被批判僅會模仿既有知識的 AI，開始展現出提出全新理論與研究方法的能力。由於能處理大量資訊並串聯不同領域知識，AI 不僅在推理能力上，連在創造力上都有超越人類的潛力。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219119",
+      "category": "研究",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T18:44:25+09:00",
+      "keywords": [
+        "AI",
+        "LLM",
+        "創造力",
+        "推理能力"
+      ],
+      "related": []
+    },
+    {
+      "title": "NVIDIA 發表僅需輸入影片即可製作 3D 模型的 AI 系統「SceneAnything」，支援 Blender 編輯並適用於人、景色與動態物件",
+      "summary": "NVIDIA 推出了名為「SceneAnything」的 3D 場景製作 AI 系統。使用者只需輸入影片，就能將風景與人物等內容轉換為可在 Blender 中操作的 3D 模型。",
+      "url": "https://gigazine.net/news/20270102-nvidia-3d-sceneanything/",
+      "category": "新模型",
+      "score": 9,
+      "source": "rss:jp_gigazine",
+      "published_at": "2027-01-02T18:08:00+09:00",
+      "keywords": [
+        "NVIDIA",
+        "SceneAnything",
+        "3D",
+        "Blender"
+      ],
+      "related": []
+    },
     {
       "title": "세계 최대 AI 데이터센터는 일론 머스크의 '콜로서스 2'",
       "summary": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
@@ -16,6 +63,21 @@
         "일론 머스크",
         "GPU",
         "데이터센터"
+      ],
+      "related": []
+    },
+    {
+      "title": "2026年 LLM 結算：反覆調用工具的 Agent 之年",
+      "summary": "LLM 的實用性關鍵在於能否在反覆調用工具的同時不忘初衷。隨著模型從穩定操作工具演進到自主推導模糊請求的目標，coding 已成為 AI 企業的核心營收來源，而驗證無人閱讀的程式碼品質也成為開發現場的重要課題。",
+      "url": "https://news.hada.io/topic?id=40183&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-02T17:35:15+09:00",
+      "keywords": [
+        "LLM",
+        "agent",
+        "coding"
       ],
       "related": []
     },
@@ -6828,96 +6890,6 @@
         "Camera Coach"
       ],
       "related": []
-    },
-    {
-      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
-      "summary": "金融時報再度報導先前涉入中國販售輝達受管制晶片的相關公司，指出其正運用該筆資金與運算資源發展業務。這反映出管制晶片在檯面下的複雜流向與科技業的糾葛。",
-      "url": "https://technews.tw/2026/12/30/ft-exposes-illegal-nvidia-chip-trade-china-tech-industry/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T10:00:04+00:00",
-      "keywords": [
-        "金融時報",
-        "輝達",
-        "晶片交易"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta 與 AMD 改良 PyTorch 梯度運算，部分模型單步訓練時間縮短近一成",
-      "summary": "Meta 與 AMD 合作改良 PyTorch 的梯度加總演算法，使 AMD GPU 的反向傳播運算顯著加速，並讓 Meta 部分推薦模型的單步訓練時間縮短 5% 至 8%。這項優化有助於提升大規模模型訓練的效率。",
-      "url": "https://www.ithome.com.tw/news/181811",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-30T17:53:00+08:00",
-      "keywords": [
-        "Meta",
-        "AMD",
-        "PyTorch"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理佔代幣使用量 79%，開放模型比重攀升至 78%",
-      "summary": "根據開放路由平台 OpenRouter 的報告顯示，AI 代理（AI agent）已成為代幣消費的主力，佔比高達 79%。同時，低成本的開放權重模型使用比重也大幅飆升至 78%。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219007",
-      "category": "研究",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T18:37:07+09:00",
-      "keywords": [
-        "AI agent",
-        "OpenRouter",
-        "開源模型"
-      ],
-      "related": []
-    },
-    {
-      "title": "開發者運用 Gemini 在 41 年前的經典遊戲《超級瑪利歐》中成功實現 AI 運行",
-      "summary": "開發者透過 Google 的 Gemini 模型，成功在 1985 年的《超級瑪利歐兄弟》遊戲內建置 AI，讓其能夠自動遊玩。同時，他們也在模擬器環境中，利用僅 2KB 的記憶體成功執行了類似 GPT 的超小型語言模型。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219003",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T18:26:40+09:00",
-      "keywords": [
-        "Gemini",
-        "Super Mario",
-        "small language model"
-      ],
-      "related": []
-    },
-    {
-      "title": "個人用 AI 僅花五天製作 103 分鐘《鬼滅之刃》動畫，遭 Sony 檢舉侵權下架",
-      "summary": "一名個人創作者利用 AI 工具花費五天、約 2000 美元製作了 103 分鐘的《鬼滅之刃》原作最終章粉絲動畫並吸引千萬次觀看。然而，Sony音樂娛樂日本（SMEJ）隨即以違反版權為由，要求 YouTube 與 X 將影片強制下架。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218999",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T18:20:37+09:00",
-      "keywords": [
-        "鬼滅之刃",
-        "AI animation",
-        "Sony"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國 AI 短劇之後再掀「AI 綜藝」熱潮，主要電視台與影音平台紛紛投入製作",
-      "summary": "中國近期出現由 AI 產生登場人物與情境的綜藝節目並獲得高點閱率，吸引騰訊視頻與浙江衛視等主流平台跟進製作。這顯示 AI 內容的應用範圍正迅速從短劇擴展到綜藝節目領域。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219014",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T18:08:41+09:00",
-      "keywords": [
-        "AI 綜藝",
-        "中國影音平台",
-        "AI 內容"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7026,7 +6998,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 1,
+      "count": 3,
       "error": null
     },
     "kr_aitimes": {
