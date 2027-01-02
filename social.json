@@ -1,0 +1,175 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T07:01:43.516492+08:00",
+  "site_url": "https://aidailycast.com/",
+  "languages": {
+    "zh-TW": {
+      "episode_title": "2.66兆參數開源模型震撼問世、美超微晶片走私案延燒NVIDIA與特斯拉機器人自主挑戰｜AI 每日日報 01/02",
+      "duration_sec": 420,
+      "highlights": [
+        {
+          "title": "美超微 AI 晶片走私案延燒，股東訴訟指控 NVIDIA 員工涉嫌收賄且梁見後可能知情",
+          "summary": "美超微涉及 25 億美元的 AI 晶片走私案如今波及 NVIDIA，訴訟文件指控雙方員工涉嫌收賄與協助取得 GPU 配額及轉運。前員工更點名台灣與日本為轉運通道，並質疑美超微執行長梁見後的知情程度。",
+          "url": "https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit",
+          "source": "rss:inside_tw",
+          "score": 8
+        },
+        {
+          "title": "xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型",
+          "summary": "由 xAI 共同創辦人 Igor Babuschkin 領軍的美國 AI 新創 River AI，正式釋出開放權重模型 River-1-Base。其預訓練運算成本僅約 750 萬美元，所需算力約為 DeepSeek-V4-Pro-Base 的一半。",
+          "url": "https://www.ithome.com.tw/news/181862",
+          "source": "rss:ithome_ai",
+          "score": 8
+        },
+        {
+          "title": "Grok 5 與 River-1-Base 模型相繼推出",
+          "summary": "在跨年之際，多個實驗室緊急推出了全新模型。其中包括 SpaceX Super Intelligence 推出的相關模型。",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "source": "rss:simon_willison",
+          "score": 8
+        }
+      ],
+      "learn": {
+        "title": "Open Game Master：內建 AI 地城主的自架 D&D 伺服器",
+        "summary": "1. 前往 GitHub 搜尋專案「Open Game Master」。\n2. 依照專案說明使用 Docker 或本地環境執行伺服器。\n3. 設定您的 AI API 金鑰，大約 15 至 30 分鐘即可架設完成並開始遊玩。",
+        "url": "https://opengamemaster.com/",
+        "category": "應用",
+        "score": 6
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9",
+        "apple": "https://podcasts.apple.com/podcast/id6845448336",
+        "pocket_casts": "https://pca.st/65v4aou9",
+        "rss": "https://aidailycast.com/podcast.xml",
+        "web": "https://aidailycast.com/daily/2027-01-02.html"
+      },
+      "short_post": "🎧 2.66兆參數開源模型震撼問世、美超微晶片走私案延燒NVIDIA與特斯拉機器人自主挑戰｜AI 每日日報 01/02\n• 美超微 AI 晶片走私案延燒，股東訴訟指控 NVIDIA 員工涉嫌收\n• xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型\nSpotify: https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9\n#AI #AI新聞 #Podcast"
+    },
+    "ja": {
+      "episode_title": "Grok 5と9Router登場：AI開発の新潮流｜AIデイリー速報 01/02",
+      "duration_sec": 520,
+      "highlights": [
+        {
+          "title": "開源AI路由器「9Router」登場，自動切換定額、API與免費額度以節省Token消耗",
+          "summary": "針對開發者在使用 AI 程式碼代理時容易遇到用量上限或高昂 API 費用的問題，推出了開源工具 9Router。它能在定額方案、割安 API 與免費額度三種模式間自動切換，號稱能節省 20% 至 65% 的 Token 消耗。",
+          "url": "https://gigazine.net/news/20270101-9router/",
+          "source": "rss:jp_gigazine",
+          "score": 8
+        },
+        {
+          "title": "Grok 5 與 River-1-Base 模型相繼推出",
+          "summary": "在跨年之際，多個實驗室緊急推出了全新模型。其中包括 SpaceX Super Intelligence 推出的相關模型。",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "source": "rss:simon_willison",
+          "score": 8
+        },
+        {
+          "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+          "summary": "Hermes Agent 是一個能在使用過程中不斷成長與演進的開源 AI 代理程式。它採用 Python 開發，在 GitHub 上獲得了極高的關注與星數。",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "github_ai",
+          "score": 8
+        }
+      ],
+      "learn": {
+        "title": "Open Game Master：內建 AI 地城主的自架 D&D 伺服器",
+        "summary": "1. 前往 GitHub 搜尋專案「Open Game Master」。\n2. 依照專案說明使用 Docker 或本地環境執行伺服器。\n3. 設定您的 AI API 金鑰，大約 15 至 30 分鐘即可架設完成並開始遊玩。",
+        "url": "https://opengamemaster.com/",
+        "category": "應用",
+        "score": 6
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq",
+        "apple": "https://podcasts.apple.com/podcast/id6845451182",
+        "pocket_casts": "https://pca.st/4083oasm",
+        "rss": "https://aidailycast.com/podcast-ja.xml",
+        "web": "https://aidailycast.com/daily/2027-01-02.html"
+      },
+      "short_post": "🎧 Grok 5と9Router登場：AI開発の新潮流｜AIデイリー速報 01/02\n最新のAIニュースを通勤5分で解説。\nSpotify: https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq\n#AI #生成AI #ポッドキャスト"
+    },
+    "ko": {
+      "episode_title": "그록 5와 앤트로픽 조 단위 투자, 그리고 미국 보안 비상사태｜AI 데일리 브리핑 01/02",
+      "duration_sec": 486,
+      "highlights": [
+        {
+          "title": "Grok 5 與 River-1-Base 模型相繼推出",
+          "summary": "在跨年之際，多個實驗室緊急推出了全新模型。其中包括 SpaceX Super Intelligence 推出的相關模型。",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "source": "rss:simon_willison",
+          "score": 8
+        },
+        {
+          "title": "超越照明控制的 Home Assistant 自動化食譜以開源形式公開",
+          "summary": "開發者公開了 24 種在家中實際應用的 Home Assistant 自動化食譜，包含充電完成偵測、智慧窗簾等。每個食譜都附帶可供 AI 助理使用的設定指令，方便使用者依據自身環境進行設置。",
+          "url": "https://news.hada.io/topic?id=40155&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "source": "rss:kr_geeknews",
+          "score": 7
+        },
+        {
+          "title": "YouTube 字幕翻譯 8 種語氣：用自己的 LLM 重新翻譯的 Chrome 擴充功能",
+          "summary": "這款開源的 Chrome 擴充功能允許使用者利用自己的 OpenAI 相容 LLM，將 YouTube 影片現有的字幕重新翻譯並以特定語氣顯示。使用者只需安裝擴充並輸入 API 金鑰即可開始使用。",
+          "url": "https://news.hada.io/topic?id=40152&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+          "source": "rss:kr_geeknews",
+          "score": 7
+        }
+      ],
+      "learn": {
+        "title": "Open Game Master：內建 AI 地城主的自架 D&D 伺服器",
+        "summary": "1. 前往 GitHub 搜尋專案「Open Game Master」。\n2. 依照專案說明使用 Docker 或本地環境執行伺服器。\n3. 設定您的 AI API 金鑰，大約 15 至 30 分鐘即可架設完成並開始遊玩。",
+        "url": "https://opengamemaster.com/",
+        "category": "應用",
+        "score": 6
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z",
+        "apple": "https://podcasts.apple.com/podcast/id6845451775",
+        "pocket_casts": "https://pca.st/hu98pf7g",
+        "rss": "https://aidailycast.com/podcast-ko.xml",
+        "web": "https://aidailycast.com/daily/2027-01-02.html"
+      },
+      "short_post": "🎧 그록 5와 앤트로픽 조 단위 투자, 그리고 미국 보안 비상사태｜AI 데일리 브리핑 01/02\n출근길 5분 글로벌·한국 AI 핵심 브리핑.\nSpotify: https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z\n#AI #인공지능 #팟캐스트"
+    },
+    "en": {
+      "episode_title": "Grok 5, AI Agents, and Open-Source LLMs｜AI Daily Briefing 01/02",
+      "duration_sec": 599,
+      "highlights": [
+        {
+          "title": "Grok 5 與 River-1-Base 模型相繼推出",
+          "summary": "在跨年之際，多個實驗室緊急推出了全新模型。其中包括 SpaceX Super Intelligence 推出的相關模型。",
+          "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+          "source": "rss:simon_willison",
+          "score": 8
+        },
+        {
+          "title": "GitHub 熱門 AI 專案：NousResearch/hermes-agent",
+          "summary": "Hermes Agent 是一個能在使用過程中不斷成長與演進的開源 AI 代理程式。它採用 Python 開發，在 GitHub 上獲得了極高的關注與星數。",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "source": "github_ai",
+          "score": 8
+        },
+        {
+          "title": "GitHub 熱門 AI 專案：firecrawl/firecrawl",
+          "summary": "Firecrawl 是一個專為 AI 代理設計的知識基礎設施開源專案，能將代理程式與網路世界以及龐大的數位資料庫連結，讓 AI 代理變得更加聰明。",
+          "url": "https://github.com/firecrawl/firecrawl",
+          "source": "github_ai",
+          "score": 8
+        }
+      ],
+      "learn": {
+        "title": "Open Game Master：內建 AI 地城主的自架 D&D 伺服器",
+        "summary": "1. 前往 GitHub 搜尋專案「Open Game Master」。\n2. 依照專案說明使用 Docker 或本地環境執行伺服器。\n3. 設定您的 AI API 金鑰，大約 15 至 30 分鐘即可架設完成並開始遊玩。",
+        "url": "https://opengamemaster.com/",
+        "category": "應用",
+        "score": 6
+      },
+      "links": {
+        "spotify": "https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1",
+        "apple": "https://podcasts.apple.com/podcast/id6845451821",
+        "pocket_casts": "https://pca.st/4prjchlk",
+        "rss": "https://aidailycast.com/podcast-en.xml",
+        "web": "https://aidailycast.com/daily/2027-01-02.html"
+      },
+      "short_post": "🎧 Grok 5, AI Agents, and Open-Source LLMs｜AI Daily Briefing 01/02\nDaily 5-min AI & Asia tech briefing.\nSpotify: https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1\n#AI #TechNews #Podcast"
+    }
+  }
+}

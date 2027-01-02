@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="完全免費、每 30 分鐘自動更新的全球 AI 即時快訊與每日 07:00 中文精選日報，涵蓋官方部落格、論文、開源專案與科技媒體。">
+  <meta property="og:title" content="AI 每日日報 2027-01-02">
+  <meta property="og:description" content="完全免費、每 30 分鐘自動更新的全球 AI 即時快訊與每日 07:00 中文精選日報，涵蓋官方部落格、論文、開源專案與科技媒體。">
+  <meta property="og:type" content="website">
+  <title>AI 每日日報 2027-01-02</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="fx-layer" aria-hidden="true">
+    <div class="fx-grid"></div>
+    <div class="fx-aurora"></div>
+    <div class="fx-spotlight"></div>
+    <canvas id="fx-canvas" class="fx-canvas"></canvas>
+  </div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><span class="brand-dot" aria-hidden="true"></span><span class="brand-text">AI 每日日報</span><span class="brand-ver">FREE</span></a>
+      <div class="header-right">
+        <nav class="site-nav" aria-label="主導覽">
+          <a class="nav-link is-active" href="index.html" aria-current="page">首頁</a><a class="nav-link" href="feed.html">即時快訊</a><a class="nav-link" href="archive.html">歷史日報</a>
+        </nav>
+        <div class="header-actions">
+          <button type="button" id="fx-toggle" class="btn-icon" aria-label="切換滑鼠光場特效" title="滑鼠光場特效：開啟">✨</button>
+          <button type="button" id="theme-toggle" class="btn-icon" aria-label="切換深淺主題" title="切換主題模式">🌌</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="container page-main">
+    <div class="ticker-bar" aria-label="今日精選快報跑馬燈">
+      <span class="ticker-label"><span class="live-dot" aria-hidden="true"></span>HOT</span>
+      <div class="ticker-viewport">
+        <div class="ticker-track"><a class="ticker-item" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener"><span class="ticker-src">GitHub AI</span><span class="ticker-score">8/10</span><span class="ticker-title">GitHub 熱門 AI 專案：NousResearch/hermes-agent</span></a><a class="ticker-item" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener"><span class="ticker-src">GitHub AI</span><span class="ticker-score">8/10</span><span class="ticker-title">GitHub 熱門 AI 專案：firecrawl/firecrawl</span></a><a class="ticker-item" href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener"><span class="ticker-src">GitHub AI</span><span class="ticker-score">8/10</span><span class="ticker-title">GitHub 熱門 AI 專案：n8n-io/n8n</span></a><a class="ticker-item" href="https://gigazine.net/news/20270101-9router/" target="_blank" rel="noopener"><span class="ticker-src">GIGAZINE AI (JP)</span><span class="ticker-score">8/10</span><span class="ticker-title">開源AI路由器「9Router」登場，自動切換定額、API與免費額度以節省Token消耗</span></a><a class="ticker-item" href="https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit" target="_blank" rel="noopener"><span class="ticker-src">INSIDE</span><span class="ticker-score">8/10</span><span class="ticker-title">美超微 AI 晶片走私案延燒，股東訴訟指控 NVIDIA 員工涉嫌收賄且梁見後可能知情</span></a><a class="ticker-item" href="https://www.ithome.com.tw/news/181862" target="_blank" rel="noopener"><span class="ticker-src">iThome AI</span><span class="ticker-score">8/10</span><span class="ticker-title">xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型</span></a><a class="ticker-item" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener"><span class="ticker-src">GitHub AI</span><span class="ticker-score">8/10</span><span class="ticker-title">GitHub 熱門 AI 專案：NousResearch/hermes-agent</span></a><a class="ticker-item" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener"><span class="ticker-src">GitHub AI</span><span class="ticker-score">8/10</span><span class="ticker-title">GitHub 熱門 AI 專案：firecrawl/firecrawl</span></a><a class="ticker-item" href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener"><span class="ticker-src">GitHub AI</span><span class="ticker-score">8/10</span><span class="ticker-title">GitHub 熱門 AI 專案：n8n-io/n8n</span></a><a class="ticker-item" href="https://gigazine.net/news/20270101-9router/" target="_blank" rel="noopener"><span class="ticker-src">GIGAZINE AI (JP)</span><span class="ticker-score">8/10</span><span class="ticker-title">開源AI路由器「9Router」登場，自動切換定額、API與免費額度以節省Token消耗</span></a><a class="ticker-item" href="https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit" target="_blank" rel="noopener"><span class="ticker-src">INSIDE</span><span class="ticker-score">8/10</span><span class="ticker-title">美超微 AI 晶片走私案延燒，股東訴訟指控 NVIDIA 員工涉嫌收賄且梁見後可能知情</span></a><a class="ticker-item" href="https://www.ithome.com.tw/news/181862" target="_blank" rel="noopener"><span class="ticker-src">iThome AI</span><span class="ticker-score">8/10</span><span class="ticker-title">xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型</span></a></div>
+      </div>
+    </div>
+    <section class="portal-hero hero-futuristic" data-glow-card>
+      <div class="hero-scanline" aria-hidden="true"></div>
+      <span class="hud-corner hud-tl" aria-hidden="true"></span>
+      <span class="hud-corner hud-tr" aria-hidden="true"></span>
+      <span class="hud-corner hud-bl" aria-hidden="true"></span>
+      <span class="hud-corner hud-br" aria-hidden="true"></span>
+      <div class="portal-grid">
+        <div class="portal-left">
+          <div class="portal-pill">
+            <span class="live-dot" aria-hidden="true"></span>
+            <span>AI 每日日報 2027-01-02 · 全自動 AI 情報引擎運作中</span>
+          </div>
+          <h1 class="portal-headline">掌握全球 AI 浪潮<br><span>每天 3 分鐘，直擊最關鍵突破</span></h1>
+          <p class="portal-lead">完全免費、免登入的 AI 全自動情報平台。自動追蹤全球 AI 官方實驗室、開源模型、GitHub 趨勢、論文與科技媒體；持續增量更新最新快訊，並於每天台灣時間 07:00 準時出刊精選日報與 4 國語言 Podcast。</p>
+          <div class="portal-cta-row">
+            <a class="btn-portal-primary" href="feed.html">⚡ 瀏覽即時快訊時間軸 →</a>
+            <a class="btn-portal-secondary" href="archive.html">📚 瀏覽歷期日報存檔</a>
+          </div>
+          <div class="portal-quick-feeds">
+            <span class="quick-spec-chip">100% 完全免費</span>
+            <span class="quick-spec-chip">33 個全球與台日韓 AI 來源</span>
+            <span class="quick-spec-chip">即時滾動更新</span>
+            <span class="quick-spec-chip">免登入 · AI 全自動生成</span>
+          </div>
+          <div class="hero-meta portal-meta">
+            <span class="hero-meta-item">本期共 64 則精選</span>
+            <span class="hero-meta-item" data-home-updated-label>更新於 2027-01-02 07:01（台灣時間）</span>
+            <a class="hero-meta-item" href="daily/2027-01-02.html">獨立閱讀本期 →</a>
+            <a class="hero-meta-item" href="archive.html">歷期存檔（共 25 期）</a>
+          </div>
+        </div>
+        <div class="portal-right">
+      <article class="radar-card" data-glow-card data-tilt-card>
+        <div class="radar-head">
+          <span class="radar-tag">📡 今日頭號焦點</span>
+          <span class="badge badge-cat-model">新模型</span>
+        </div>
+        <div class="radar-body">
+          <div class="radar-score"><strong>8</strong><span>/10</span></div>
+          <div class="radar-copy">
+            <h2 class="radar-title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub 熱門 AI 專案：NousResearch/hermes-agent</a></h2>
+            <p class="radar-summary">Hermes Agent 是一個能在使用過程中不斷成長與演進的開源 AI 代理程式。它採用 Python 開發，在 GitHub 上獲得了極高的關注與星數。</p>
+          </div>
+        </div>
+        <div class="radar-foot">
+          <span class="source-tag">來源：GitHub AI</span>
+          <a class="origin-link" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">立即閱讀原文 ↗</a>
+        </div>
+      </article>
+          <div class="portal-mini-stats" aria-label="即時情報統計">
+            <div class="stat-item"><span class="stat-value">64</span><span class="stat-label">今日精選消息</span></div>
+            <div class="stat-item"><span class="stat-value">33/33</span><span class="stat-label">活躍資訊來源</span></div>
+            <div class="stat-item"><span class="stat-value">8</span><span class="stat-label">重點快報 ≥8分</span></div>
+            <div class="stat-item"><span class="stat-value">7</span><span class="stat-label">上升關鍵字</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="podcast-card" data-glow-card data-podcast-player aria-label="每日通勤 AI Podcast 播放器">
+      <div class="podcast-top">
+        <div class="podcast-head-left">
+          <span class="podcast-badge">🎧 通勤 AI PODCAST</span>
+          <span class="podcast-meta-chip" data-pod-meta-label>雙人真人感對談（Gemini Audio） · 精選 9 則重點 · 約 7:00</span>
+        </div>
+        <div class="podcast-eq" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      </div>
+      <div class="podcast-lang-bar" role="tablist" aria-label="切換 Podcast 語言">
+        <button type="button" class="pod-lang-btn is-active" data-pod-lang="zh-TW" data-pod-src="https://github.com/tateru199988121-arch/ai-daily-digest/releases/download/podcast-2027-01-02/2027-01-02.mp3" data-pod-title="2.66兆參數開源模型震撼問世、美超微晶片走私案延燒NVIDIA與特斯拉機器人自主挑戰｜AI 每日日報 01/02" data-pod-meta="雙人真人感對談（Gemini Audio） · 精選 9 則重點 · 約 7:00" data-pod-dur="7:00" data-pod-spotify="https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9" data-pod-apple="https://podcasts.apple.com/podcast/id6845448336" data-pod-pocket="https://pca.st/65v4aou9" data-pod-rss="podcast.xml">🇹🇼 中文</button><button type="button" class="pod-lang-btn" data-pod-lang="ja" data-pod-src="https://github.com/tateru199988121-arch/ai-daily-digest/releases/download/podcast-2027-01-02/2027-01-02-ja.mp3" data-pod-title="Grok 5と9Router登場：AI開発の新潮流｜AIデイリー速報 01/02" data-pod-meta="雙人真人感對談（Gemini Audio） · 精選 6 則重點 · 約 8:40" data-pod-dur="8:40" data-pod-spotify="https://open.spotify.com/show/4nj9H27TEg6J7uYamAebCq" data-pod-apple="https://podcasts.apple.com/podcast/id6845451182" data-pod-pocket="https://pca.st/4083oasm" data-pod-rss="podcast-ja.xml">🇯🇵 日本語</button><button type="button" class="pod-lang-btn" data-pod-lang="ko" data-pod-src="https://github.com/tateru199988121-arch/ai-daily-digest/releases/download/podcast-2027-01-02/2027-01-02-ko.mp3" data-pod-title="그록 5와 앤트로픽 조 단위 투자, 그리고 미국 보안 비상사태｜AI 데일리 브리핑 01/02" data-pod-meta="雙人真人感對談（Gemini Audio） · 精選 9 則重點 · 約 8:06" data-pod-dur="8:06" data-pod-spotify="https://open.spotify.com/show/19Jkx6hXA3RGfncuAYrW8Z" data-pod-apple="https://podcasts.apple.com/podcast/id6845451775" data-pod-pocket="https://pca.st/hu98pf7g" data-pod-rss="podcast-ko.xml">🇰🇷 한국어</button><button type="button" class="pod-lang-btn" data-pod-lang="en" data-pod-src="https://github.com/tateru199988121-arch/ai-daily-digest/releases/download/podcast-2027-01-02/2027-01-02-en.mp3" data-pod-title="Grok 5, AI Agents, and Open-Source LLMs｜AI Daily Briefing 01/02" data-pod-meta="雙人真人感對談（Gemini Audio） · 精選 4 則重點 · 約 9:59" data-pod-dur="9:59" data-pod-spotify="https://open.spotify.com/show/2zkmV9pxyEPgr4Mcg6KsT1" data-pod-apple="https://podcasts.apple.com/podcast/id6845451821" data-pod-pocket="https://pca.st/4prjchlk" data-pod-rss="podcast-en.xml">🇺🇸 English</button>
+      </div>
+      <h2 class="podcast-title" data-pod-title-el>2.66兆參數開源模型震撼問世、美超微晶片走私案延燒NVIDIA與特斯拉機器人自主挑戰｜AI 每日日報 01/02</h2>
+      <p class="podcast-desc">依當天重要新聞量動態調整長度，一男一女自然聊完今天最關鍵的 AI 動態與延伸觀點（支援多語切換）。</p>
+      <div class="podcast-controls">
+        <button type="button" class="podcast-play-btn" data-pod-play aria-label="播放或暫停">▶</button>
+        <div class="podcast-progress-wrap">
+          <input type="range" class="podcast-seek" data-pod-seek min="0" max="100" value="0" step="0.1" aria-label="播放進度">
+          <div class="podcast-time-row">
+            <span data-pod-current>0:00</span>
+            <span data-pod-duration>7:00</span>
+          </div>
+        </div>
+        <div class="podcast-extra-btns">
+          <button type="button" class="btn btn-sm" data-pod-skip="-15" title="倒轉 15 秒">-15s</button>
+          <button type="button" class="btn btn-sm" data-pod-skip="15" title="快轉 15 秒">+15s</button>
+          <button type="button" class="btn btn-sm" data-pod-speed title="切換播放倍速">1.0x</button>
+          <a class="btn btn-sm" data-pod-download href="https://github.com/tateru199988121-arch/ai-daily-digest/releases/download/podcast-2027-01-02/2027-01-02.mp3" download>⬇ MP3</a>
+        </div>
+      </div>
+      <div class="podcast-platforms" aria-label="在 Podcast 平台收聽">
+        <span class="podcast-platforms-label">在外部平台收聽</span>
+        <a class="pod-plat-btn pod-plat-spotify" data-pod-link-spotify href="https://open.spotify.com/show/3vPeNPZL1DPqoxuaNOhAq9" target="_blank" rel="noopener noreferrer"><span class="pod-plat-dot" aria-hidden="true"></span>Spotify</a>
+        <a class="pod-plat-btn pod-plat-apple" data-pod-link-apple href="https://podcasts.apple.com/podcast/id6845448336" target="_blank" rel="noopener noreferrer"><span class="pod-plat-dot" aria-hidden="true"></span>Apple Podcasts</a>
+        <a class="pod-plat-btn pod-plat-pocket" data-pod-link-pocket href="https://pca.st/65v4aou9" target="_blank" rel="noopener noreferrer"><span class="pod-plat-dot" aria-hidden="true"></span>Pocket Casts</a>
+        <a class="pod-plat-btn pod-plat-rss" data-pod-link-rss href="podcast.xml" target="_blank" rel="noopener noreferrer"><span class="pod-plat-dot" aria-hidden="true"></span>RSS</a>
+        <a class="pod-plat-btn pod-plat-feedback" href="mailto:aipodcast19991231@gmail.com?subject=AI%20Daily%20Digest%20Feedback"><span class="pod-plat-dot" aria-hidden="true"></span>✉️ Feedback / 合作信箱</a>
+      </div>
+      <audio preload="metadata" data-pod-audio src="https://github.com/tateru199988121-arch/ai-daily-digest/releases/download/podcast-2027-01-02/2027-01-02.mp3"></audio>
+      <details class="podcast-transcript">
+        <summary>📄 展開今日對談逐字稿</summary>
+        <div class="podcast-transcript-body" data-pod-transcript="zh-TW"><p><strong class="spk-a">Maya</strong>：各位聽眾朋友大家好，我是 Maya，本節目由 AI 語音為您播報。Liam，新年才剛開始，科技圈就已經熱鬧到不行。今天我們要聊的幾則重大消息，從晶片供應鏈的暗黑走私風暴，一路延伸到新模型的大亂鬥，還有特斯拉最新的機器人展示，內容可以說是非常精彩。</p><p><strong class="spk-b">Liam</strong>：哈囉大家好，我是 Liam。沒錯，Maya，特別是晶片那條新聞，老實說這個滿震撼的。大家本以為美超微之前的 25 億美元 AI 晶片走私案已經夠大條了，結果現在這把火直接燒到了 NVIDIA 身上，案情真的是越滾越大。</p><p><strong class="spk-a">Maya</strong>：對啊，先幫大家整理一下這背後的脈絡。最新的訴訟文件直接指控，雙方有員工涉嫌收賄，而且還幫忙喬 GPU 的配額跟轉運。更扯的是，前員工直接點名台灣跟日本就是主要的轉運通道，甚至還在調查美超微的執行長梁見後到底知不知情。</p><p><strong class="spk-b">Liam</strong>：這點對我們工程師或是整個產業鏈來說其實很有感。你想像一下，現在高階 GPU 搶得跟什麼一樣，各家科技巨頭都在排隊等卡，結果私底下竟然有人透過這種灰色地帶甚至違法走私在搬運晶片。這不只是法律問題，也直接影響到市場上其他正規公司的資源分配。</p><p><strong class="spk-a">Maya</strong>：真的，這就像是一個供不應求的演唱會門票，黃牛不只用外掛搶票，還直接勾結內部工作人員開後門。這對整個 AI 晶片生態系的透明度跟公平性，真的是一大諷刺。希望後續的調查能把這些漏洞都補起來。</p><p><strong class="spk-b">Liam</strong>：不過講到晶片跟模型，今年初的開源社群也完全沒在休息。xAI 的共同創辦人 Igor Babuschkin 另起爐灶，跑去創立了一家叫 River AI 的新創，而且一出手就是王炸，直接釋出了 2.66 兆參數的開放權重模型 River-1-Base。</p><p><strong class="spk-a">Maya</strong>：這數字聽起來超級龐大，2.66 兆參數耶！但更讓人眼睛一亮的是它的訓練成本。</p><p><strong class="spk-b">Liam</strong>：對，老實說這個性價比高到不科學。它的預訓練運算成本大約只要 750 萬美元，算力需求居然只有 DeepSeek-V4-Pro-Base 的一半左右。這對其他砸大錢訓練大模型的巨頭來說，簡直是狠狠打臉，也意味著訓練大模型的門檻正在被快速打破。</p><p><strong class="spk-a">Maya</strong>：同時間，跨年這段期間，像是 Grok 5 還有 SpaceX Super Intelligence 旗下的相關模型也都相繼推出了。感覺各大實驗室就像是在跨年倒數一樣，誰也不想在開局輸給對手。</p><p><strong class="spk-b">Liam</strong>：不只大模型在競爭，開源的開發工具跟 AI 代理專案也是全面開花。像是 GitHub 上最近討論度超高的幾個專案，我就覺得非常實用。</p><p><strong class="spk-a">Maya</strong>：對，聽說有些工具已經變成開發者的日常神器了。Liam 你特別關注哪一個？</p><p><strong class="spk-b">Liam</strong>：我滿推薦 Hermes Agent 的，這是 NousResearch 開發的開源 AI 代理程式。它最厲害的地方在於，它不是那種問一次答一次的免洗 chatbot，而是在使用過程中會不斷成長跟演進。你可以把它想像成一個動作超快的實習生，你只要拍拍他的肩膀，教他一次，他就會把經驗記下來，下次遇到類似任務就自己搞定。</p><p><strong class="spk-a">Maya</strong>：這個比喻畫面感十足！如果實習生都這麼聰明就好了。不過除了 Hermes Agent，還有另一個專案叫 Firecrawl，它是專門為 AI 代理設計的知識基礎設施。</p><p><strong class="spk-b">Liam</strong>：對，Firecrawl 就像是幫 AI 代理接上了一條高速公路，直接把代理程式跟整個網路世界、龐大的數位資料庫無縫連結。這樣一來，AI 就不再是關在沙箱裡閉門造車，而是隨時能去網路上查資料、抓最新資訊，變聰明很多。</p><p><strong class="spk-a">Maya</strong>：再加上 n8n 這個結合原生 AI 功能的工作流程自動化平台，支援超過 400 種整合服務，不管是視覺化介面操作還是自訂程式碼都可以。開發者只要花一點時間串接，就能打造出屬於自己的自動化工作流，真的省下超多人工覆核的時間。</p><p><strong class="spk-b">Liam</strong>：說到自動化跟實際應用，不只是軟體跟程式碼，AI 現在連實體世界跟交通運輸都要參一腳了。美國聯邦航空總署 FAA 最近就利用 AI 工具 SMART，成功整合了 200 道資料串流來預測空域壅塞狀況。</p><p><strong class="spk-a">Maya</strong>：這項技術聽說已經協助超過一千架次的航班成功改道，讓將近 13.1 萬名旅客平均節省了 12 分鐘的行程時間。你別小看這 12 分鐘，對每天要消化龐大起降架次的美國空管系統來說，這可是能大幅降低延誤跟燃油消耗的重大突破。</p><p><strong class="spk-b">Liam</strong>：對啊，這就是 AI 在大數據預測上展現的價值。不過，除了天上飛的，地上跑的跟走路的也有新進展。外媒報導說，有通用型人工智慧 AGI 模型，在完全沒有受過專門駕駛訓練的情況下，居然成功操控真實車輛，把特斯拉在封閉停車場的路線跑完了。</p><p><strong class="spk-a">Maya</strong>：等一下，這聽起來有點刺激又有點恐怖欸。沒有受過駕駛訓練的 AI，就像是一個拿到駕照但從沒上過路的理論派天才，居然直接被放上車。好險是在封閉停車場，不然路邊的行人可能都要捏一把冷汗了。</p><p><strong class="spk-b">Liam</strong>：這確實展現了通用 AI 的強大遷移學習能力，它能把過去學到的邏輯直接套用到現實世界的物理控制上。不過要說到實體機器人，特斯拉最近也公開了第三代人形機器人 Optimus 3 的展示影片。</p><p><strong class="spk-a">Maya</strong>：我有看到那個影片，裡面包含踢足球、合力搬沙發，還有幫忙整理房間等動作。畫面看起來流暢得不可思議，而且官方宣稱全程都是自主完成的。</p><p><strong class="spk-b">Liam</strong>：話是這麼說沒錯，但身為工程師，我們看到這種展示影片的第一反應通常是保持懷疑。因為這些展示目前都還需要經過外部獨立驗證。不過不可否認的是，從軟體的大模型、開源代理工具，到實體的機器人與交通調度，AI 滲透進物理世界的速度真的比我們想像的還要快。</p><p><strong class="spk-a">Maya</strong>：沒錯，今天的關鍵字像是 AI、Anthropic、AI代理、Grok 5、LLMs 以及 developer，都在在顯示這個趨勢已經全面鋪開。節目最後，照慣例我們要跟大家分享今天的動手實作環節。</p><p><strong class="spk-b">Liam</strong>：今天的推薦主題是「Open Game Master：內建 AI 地城主的自架 D&amp;D 伺服器」。如果你平常喜歡玩龍與地下城，或是對自架伺服器有興趣，只要前往 GitHub 搜尋這個專案，依照說明使用 Docker 或本地環境執行伺服器，再設定好你的 AI API 金鑰，大約 15 到 30 分鐘就能架設完成，自己當地下城主開始遊玩。原文與實作連結已經放在單集資訊欄與網站囉，我們明天見啦！</p></div><div class="podcast-transcript-body is-hidden" data-pod-transcript="ja"><p><strong class="spk-a">Maya</strong>：AI音声でお届けします。もしあなたが、日々増大し続けるAIモデルのAPI利用料金や、頻繁に直面するトークン制限の壁に頭を悩ませる開発現場のエンジニアとして、限られたコストの中で最大限のパフォーマンスを引き出すための抜本的なアーキテクチャの刷新を迫られたとき、私たちは単なるモデルの性能向上だけでなく、開発インフラそのものをどのように最適化すべきであると考えるでしょうか。それは単なるコスト削減を超えた、新しい開発手法の模索といえます。こんにちは、マヤです。</p><p><strong class="spk-b">Liam</strong>：こんにちは、リアムです。今日のテック業界は、新モデルのリリースとそれを支える実用的な開発ツールが一気に押し寄せていて、非常にエキサイティングな状態になっていますね。特に昨日から今日にかけての動きは、単なる話題作りではなく、現場のエンジニアの財布やワークフローに直結する実利的なトピックが目白押しです。</p><p><strong class="spk-a">Maya</strong>：確かにそうですね。まずは開発コストの削減に直結する興味深いオープンソースツール「9Router」の話題から掘り下げていきましょう。AIのコーディングアシスタントやエージェントを使っていると、どうしてもトークンの消費量が膨らんで、あっという間に上限に達してしまったり、高額なAPI費用に驚かされたりしますよね。</p><p><strong class="spk-b">Liam</strong>：そうなんですよ。9Routerはまさにその課題を解決するために登場したオープンソースのAIルーターです。定額プラン、割安なAPI、そして無料枠という三つの異なるモードの間を自動的に切り替えてくれる仕組みになっています。これにより、トークンの無駄な消費を抑え、全体として二十パーセントから六十五パーセントものコスト削減をうたっているんです。これは日本の開発現場にとっても非常に魅力的ではないでしょうか。</p><p><strong class="spk-a">Maya</strong>：日本のエンジニアやスタートアップ企業では、限られた予算の中でいかに効率よく最先端のAIをプロダクトに組み込むかが常に課題になっていますからね。自動で賢くルーティングしてくれるツールがあるだけで、日々の開発コストの計算にかけるリソースを大幅に減らすことができそうです。</p><p><strong class="spk-b">Liam</strong>：おっしゃる通りです。特に複数のモデルを適材適所で使い分けたい場合、手動でエンドポイントを切り替えるのは手間ですしヒューマンエラーの元になります。9Routerのように賢く自動化してくれるミドルウェアがオープンソースで提供されることで、日本の開発者コミュニティでも導入のハードルがグッと下がるはずです。</p><p><strong class="spk-a">Maya</strong>：さて、コスト最適化の話から一転して、最新のフラッグシップモデルの動向についても見ていきましょう。昨日に引き続き、モデルの進化に関する大きなニュースが入ってきています。リアムさん、今回は「Grok 5」のベータ版リリースについてですね。</p><p><strong class="spk-b">Liam</strong>：はい、SpaceX Super Intelligence、いわゆるSpaceXSIから「Grok 5」のベータ版がリリースされました。昨日の段階でも関連する話題は出ていましたが、今回はより具体的な性能や位置づけが明らかになっています。競合であるAnthropicのClaude Opus 5.6や、OpenAIのGPT-6.3 Astraといったフラッグシップモデルと正面から渡り合える実力を持ちながら、非常に高いコストパフォーマンスを実現している点が最大の注目ポイントです。</p><p><strong class="spk-a">Maya</strong>：昨日までの報道のフォローアップとしても、このGrok 5の性能の高さと実用性のバランスは非常に興味深いですね。単にベンチマークの数字が高いだけでなく、実際のアプリケーション開発においてどれだけ安定して動くのか、多くのエンジニアが注目しています。</p><p><strong class="spk-b">Liam</strong>：そうですね。モデルの選択肢が増えることは、特定のプロバイダーへのベンダーロックインを防ぐ意味でも非常に重要です。日本企業がエンタープライズ領域で生成AIを導入する際も、コストと性能のトレードオフを慎重に評価しますが、Grok 5のような選択肢が台頭してくることで、価格競争がさらに活発になり、結果的にユーザー全体のメリットにつながるでしょう。</p><p><strong class="spk-a">Maya</strong>：モデルの進化といえば、GitHub上のオープンソースAIプロジェクトの盛り上がりも見逃せませんよね。本日は特に注目を集めているいくつかのリポジトリについて話していきましょう。まずは「NousResearch/hermes-agent」です。</p><p><strong class="spk-b">Liam</strong>：Hermes Agentは、使えば使うほど成長し進化していくオープンソースのAIエージェントフレームワークですね。Pythonで開発されており、GitHubでも驚異的な数のスターを集めています。従来の静的なエージェントとは異なり、インタラクションを通じて学習していくアプローチが取られており、自律型エージェントの実装において新しい標準を作る可能性があります。</p><p><strong class="spk-a">Maya</strong>：AIエージェントが自ら学習して賢くなっていくというのは、まさに私たちが待ち望んでいた進化の方向性です。日本のビジネスシーンでも、定型業務の自動化から一歩進んで、自律的に判断して業務を改善してくれるエージェントの導入が期待されていますが、こうしたオープンソースのフレームワークをベースに社内システムを構築する企業が増えそうですね。</p><p><strong class="spk-b">Liam</strong>：本当にそう思います。そして、エージェントをさらに強力にするための基盤として見逃せないのが、「firecrawl/firecrawl」というプロジェクトです。こちらはAIエージェント専用の知識基盤インフラとして設計されていて、エージェントと広大なウェブの世界や巨大なデジタルデータベースをシームレスにつなぐ役割を果たします。</p><p><strong class="spk-a">Maya</strong>：AIエージェントにとって、情報の正確性とアクセスのしやすさは命綱ですからね。ただ情報をクロールするだけでなく、AIが理解しやすい形で綺麗に構造化して渡してくれるインフラがあることで、エージェントのハルシネーションを減らし、より実用的なタスクを任せられるようになりそうです。</p><p><strong class="spk-b">Liam</strong>：日本のマーケティング企業やリサーチ業務を行うチームにとっても、Web上の膨大なデータから必要なインフラを自前で構築せずにAIへ取り込めるこのツールは、非常に強力な武器になるはずです。APIを通じて既存のワークフローに組み込みやすい点も、開発者ウケが良い理由ですね。</p><p><strong class="spk-a">Maya</strong>：さらに、こうしたツールやエージェントを実際の業務プロセスに組み込むためのプラットフォームとして、「n8n-io/n8n」の存在感も高まっています。n8nは原生的なAI機能を備えたワークフロー自動化のオープンソースプラットフォームですね。</p><p><strong class="spk-b">Liam</strong>：そうなんです。ビジュアルなインターフェースで直感的に操作できるだけでなく、自前のコードを書いてカスタマイズすることも可能で、四百種類を超える多様な外部サービスと連携できます。クラウド版だけでなく、オンプレミスや自前でサーバーを構築して運用できる点も、セキュリティやコンプライアンスを重視する日本の企業にとって非常に大きな強みです。</p><p><strong class="spk-a">Maya</strong>：金融機関や大手製造業など、データの外部送信に厳しい制限がある日本の企業では、オープンソースかつセキュアに自社環境で動かせる自動化ツールへのニーズが根強いですからね。n8nのようにAI機能がネイティブで統合されているプラットフォームは、まさに待ち望まれていた選択肢と言えます。</p><p><strong class="spk-b">Liam</strong>：開発ツールから最新のフラッグシップモデル、そしてワークフローの自動化基盤まで、今日のトピックはすべてがつながっていますよね。コストを抑えつつ賢いモデルを導入し、オープンソースのエージェントやインフラで自動化を推進するという、現代の理想的な開発サイクルが目の前で形になっている印象です。</p><p><strong class="spk-a">Maya</strong>：本当にそうですね。技術の進化のスピードが速すぎてキャッチアップが大変ですが、それぞれのツールが持つ特性をしっかりと理解して現場に落とし込んでいくことが、これからのエンジニアやビジネスパーソンにとってますます重要になってきそうですね。さて、番組の最後に、今日の学習コーナーとして「Open Game Master」という興味深いプロジェクトをご紹介します。これは内蔵されたAIがゲームマスター、いわゆる地城主として機能する、自分で簡単にサーバーを立てられるD&amp;D用のサーバー環境です。</p><p><strong class="spk-b">Liam</strong>：D&amp;D、つまりダンジョンズ＆ドラゴンズの世界をAIが完全にコントロールして遊べるなんて、テーブルトークRPGファンにはたまらないプロジェクトですね。導入方法も非常にシンプルで、GitHubからリポジトリにアクセスし、Dockerやローカル環境を使ってサーバーを立ち上げるだけです。自分のAIのAPIキーを設定すれば、わずか十五分から三十分程度で自分だけのセッションを構築して遊び始めることができます。週末の個人的なプロジェクトとしても、AIの応用例を楽しく学ぶ素材としても最高の題材ですね。</p><p><strong class="spk-a">Maya</strong>：詳細リンクは番組の概要欄と公式サイトに掲載していますので、ぜひチェックしてみてください。それでは、また次回のエージェントでお会いしましょう。お相手はマヤと、</p><p><strong class="spk-b">Liam</strong>：リアムでした。それではまた。</p></div><div class="podcast-transcript-body is-hidden" data-pod-transcript="ko"><p><strong class="spk-a">Maya</strong>：인공지능 진영이 천문학적인 자금 압박과 고도화된 보안 위협 속에서도 새로운 모델과 에이전트 기술을 폭발적으로 쏟아내며 기술 생태계의 판도를 완전히 뒤흔들고 있습니다. 오늘 AI 음성으로 전해드리는 테크 팟캐스트를 시작하겠습니다. 메인 진행을 맡은 마야입니다. 그리고 우리와 함께 깊이 있는 기술 이야기를 나눌 시니어 개발자 리암도 함께 자리했습니다. 리암, 안녕하세요.</p><p><strong class="spk-b">Liam</strong>：안녕하세요 마야, 그리고 청취자 여러분. 리암입니다. 새해의 문을 열자마자 개발자 커뮤니티와 업계 전반에 거대한 파장을 일으키는 소식들이 정말 쏟아지고 있네요. 오늘 다룰 주제들이 하나같이 흥미롭고 시사하는 바가 큽니다.</p><p><strong class="spk-a">Maya</strong>：맞습니다. 연말연시라는 휴지기에도 아랑곳하지 않고 인공지능 연구소들은 숨 가쁘게 움직였는데요. 가장 먼저 주목할 뉴스는 역시 새로운 모델들의 등장입니다. 그록 5와 리버 원 베이스 같은 대형 모델들이 잇달아 세상에 나왔어요. 리암, 이 모델들의 출시가 현재 생성형 인공지능 지형도에 어떤 신호탄을 던졌다고 보시나요.</p><p><strong class="spk-b">Liam</strong>：이번에 공개된 모델들은 단순한 성능 경쟁을 넘어 각 연구소가 가진 인프라적 역량의 한계를 시험하는 무대처럼 보입니다. 특히 스페이스엑스 슈퍼 인텔리전스 측에서 내놓은 모델들은 대규모 데이터 처리와 실시간 연산 능력을 극대화하려는 의도가 엿보여요. 개발자 입장에서 보면 새로운 모델이 나올 때마다 프롬프트 엔지니어링이나 추론 비용 최적화 전략을 원점에서 다시 짜야 하므로 긴장을 놓을 수 없는 시점입니다. 대형 모델의 발전이 단순히 파라미터 수의 증가를 넘어 실제 서비스 환경에서의 응답 속도와 정확도 균형을 어떻게 맞추느냐에 초점이 맞춰지고 있습니다.</p><p><strong class="spk-a">Maya</strong>：모델 성능이 비약적으로 올라가는 만큼 이를 뒷받침하는 인프라 비용과 기업들의 재무 건전성 문제도 수면 위로 떠오르고 있습니다. 특히 앤트로픽이 체결한 무려 구조 원이 넘는 천문학적인 규모의 클라우드 및 연산 인프라 계약이 미국 증권거래위원회의 집중 추궁을 받았다는 소식이 아주 뜨거웠죠.</p><p><strong class="spk-b">Liam</strong>：정말 대단한 액수입니다. 삼천억 원이나 구 조 원 수준의 인프라 투자 계약은 벤처기업 수준을 넘어선 국가 인프라급 자금 투입인데요. 증권거래위원회에서 여섯 차례나 연속으로 이 거대 계약의 실체와 리스크를 캐물은 것은 당연한 수순입니다. 인공지능 모델을 훈련하고 서비스하는 비용이 이처럼 기하급수적으로 불어나는 상황에서 과연 일반 기업들이 지속 가능한 비즈니스 모델을 확보할 수 있을지 업계 전체가 깊은 고민에 빠져 있습니다. 투자자들 입장에서도 이러한 막대한 자본적 지출이 단기간에 실질적인 매출로 이어질 수 있는지 날카롭게 검증하고 있는 셈입니다.</p><p><strong class="spk-a">Maya</strong>：국내 기업들이나 한국 사용자들 입장에서도 글로벌 빅테크들의 이러한 막대한 투자와 모델 다변화가 서비스 이용 요금이나 API 가격 변동으로 직결될 수 있기 때문에 매우 예민하게 지켜봐야 할 부분입니다. 자금과 인프라 이야기에 이어, 이번에는 개발자들과 실사용자들의 생산성을 극단적으로 끌어올리는 인공지능 에이전트와 도구들의 혁신을 살펴보겠습니다. 최근 깃허브에서 엄청난 주목을 받는 누스연구소의 헤르메스 에이전트와 파이어크롤 같은 프로젝트들이 대표적이죠.</p><p><strong class="spk-b">Liam</strong>：헤르메스 에이전트는 사용자와 상호작용하면서 스스로 성장하고 진화하는 구조를 갖춘 파이썬 기반 에이전트라는 점에서 대단히 매력적입니다. 기존의 정적인 인공지능 챗봇을 넘어 실제 개발 워크플로우에 깊숙이 개입할 수 있죠. 여기에 파이어크롤은 인공지능 에이전트가 방대한 웹 데이터를 매끄럽게 흡수할 수 있도록 돕는 지식 인프라 역할을 하는데요. 두 프로젝트 모두 에이전트가 단순 답변을 넘어 직접 행동하고 데이터를 탐색하는 시대로 확실하게 진입했음을 보여줍니다. 개발자들은 이러한 툴을 통해 반복적인 데이터 수집 작업을 자동화하고 더 고차원의 아키텍처 설계에 집중할 수 있게 됩니다.</p><p><strong class="spk-a">Maya</strong>：이런 오픈소스 도구들의 발전은 단순히 개발자들의 일상 업무를 돕는 것을 넘어 일상생활과 상업적 영역까지 깊숙이 파고들고 있습니다. 미국의 한 소비자는 인공지능 에이전트를 자동차 대리점과의 가격 협상에 투입해 무려 천 달러나 되는 임대 비용을 깎아내는 데 성공했다고 해요. 또 다른 개발자는 챗탑 지피티와 코드 에이전트를 활용해 엠에스아이 게이밍 모니터의 비공식 펌웨어를 직접 짜서 원장급 기능을 구현하기도 했습니다.</p><p><strong class="spk-b">Liam</strong>：이 소식들은 정말 인상 깊었습니다. 인공지능이 소프트웨어 코딩 영역을 넘어 하드웨어 제어와 현실 세계의 비즈니스 협상 테이블까지 영역을 확장하고 있다는 증거입니다. 모니터 펌웨어를 개인이 직접 인공지능의 도움을 받아 수정한다는 것은 과거에는 상상하기 힘들었던 일이에요. 한국의 홈 오토메이션 개발자들 사이에서도 이미 유사한 움직임이 활발합니다. 홈 어시스턴트의 스물네 가지 자동화 레시피가 오픈소스 형태로 공개되었는데, 스마트 충전 완료 감지나 자동 창조절 같은 기능들을 인공지능 지침과 결합해 누구나 쉽게 가정 환경에 세팅할 수 있게 되었어요.</p><p><strong class="spk-a">Maya</strong>：유튜브 콘텐츠를 소비하는 방식도 인공지능을 통해 완전히 바뀌고 있습니다. 사용자가 직접 자신의 오픈에이아이 호환 대형 언어 모델 에이피아이 키를 입력해 유튜브 자막을 원하는 여덟 가지 특유의 뉘앙스로 재번역해 보여주는 크롬 확장 프로그램이 공개되었거든요. 획일적인 번역에서 벗어나 사용자가 원하는 어조로 영상을 즐길 수 있어서 국내 크리에이터나 시청자들에게도 큰 호응을 얻을 것 같습니다.</p><p><strong class="spk-b">Liam</strong>：이처럼 각자가 보유한 모델 에이피아이를 브라우저 확장 프로그램과 연동해 개인 맞춤형 경험을 극대화하는 패턴은 앞으로 개발자들 사이에서 더욱 대중화될 것입니다. 프라이버시를 지키면서도 맞춤형 인공지능 기능을 누릴 수 있는 가장 실용적인 접근이죠. 중앙 서버에 종속되지 않고 사용자가 직접 모델과 프롬프트를 통제할 수 있다는 점에서도 큰 의미가 있습니다.</p><p><strong class="spk-a">Maya</strong>：기술이 이토록 빠르게 진화하고 삶을 편리하게 만드는 반면, 그 이면에는 결코 가볍게 넘길 수 없는 거대한 보안 위협과 사회적 비용도 함께 도사리고 있습니다. 최근 미국에서는 인공지능을 악용한 지능형 사이버 공격이 폭증하면서 무려 다섯 개 주가 비상사태를 선포하기에 이르렀습니다.</p><p><strong class="spk-b">Liam</strong>：실업 급여 지급 시스템 같은 핵심 공공 인공지능 서비스가 마비되거나 해킹당하는 사태가 벌어지면서 주 정부가 국민병까지 동원해 대응하는 지경에 이르렀습니다. 인공지능 기술이 발전할수록 공격자들도 이를 악용해 방어선을 우회하는 자동화된 공격을 대규모로 퍼붓고 있기 때문입니다. 개발과 배포의 속도도 중요하지만, 이제는 시스템 아키텍처 단계에서부터 보안과 복원력을 최우선으로 고려해야 하는 엄중한 시기입니다. 기업과 공공기관 모두 보안 프로토콜을 전면 재검토해야 합니다.</p><p><strong class="spk-a">Maya</strong>：화려한 신기술과 편리한 에이전트의 이면에 도사린 보안의 중요성을 다시 한번 깊이 깨닫게 되는 대목입니다. 오늘 다룬 다양한 소식들은 개발자와 업계 관계자분들께 시사하는 바가 정말 크네요. 오늘 준비한 에피소드를 마무리하면서, 청취자 여러분을 위한 특별한 실습 항목을 소개해 드리겠습니다. 직접 인공지능 지배인을 내장한 에이치알 서버를 구축해 볼 수 있는 오픈 게임 마스터 프로젝트입니다. 원문과 실습 링크는 에피소드 설명란과 웹사이트에 정리해 두었습니다. 깃허브에서 해당 프로젝트를 검색한 뒤 도커나 로컬 환경을 통해 서버를 띄우고 본인의 에이피아이 키를 입력하기만 하면 십오 분에서 삼십 분 안에 나만의 인공지능 게임 서버를 구축해 직접 플레이해 보실 수 있습니다. 개발자분들이 주말에 흥미롭게 테스트해 보기 좋은 실습이니 꼭 한번 시도해 보시길 권해드립니다. 저희는 다채롭고 깊이 있는 기술 소식을 안고 다음 시간에 다시 찾아뵙겠습니다. 청취해 주셔서 감사합니다.</p><p><strong class="spk-b">Liam</strong>：감사합니다. 다음 시간에 뵙겠습니다.</p></div><div class="podcast-transcript-body is-hidden" data-pod-transcript="en"><p><strong class="spk-a">Maya</strong>：Welcome back to your daily tech and artificial intelligence briefing, and before we dive into today&#x27;s frontier releases and developer tools, just a quick technical disclosure for our listeners: the voices you are hearing today are fully generated by advanced AI voice synthesis, bringing you today&#x27;s top stories with human-like nuance. Today&#x27;s most memorable takeaway is that labs pushed major foundational models right over the New Year holiday, changing the benchmark landscape while open-source developers dropped powerful new agent architectures that redefine how automated systems interact with the web. Liam, it is incredible that even during the global holiday shutdown, the AI research community didn&#x27;t take a single day off.</p><p><strong class="spk-b">Liam</strong>：It really is wild, Maya. While most of the tech industry was winding down for the year-end break, several laboratories pushed out major releases, including new models from SpaceX Super Intelligence and the heavily anticipated Grok 5. This kind of holiday deployment cycle shows just how fierce the competition has become at the frontier level. Laboratories are no longer waiting for traditional conference windows or predictable quarterly timelines. When a model training run completes and passes internal alignment checks, they ship it immediately because the window of competitive advantage is measured in weeks rather than months.</p><p><strong class="spk-a">Maya</strong>：Let us dive right into that because the arrival of Grok 5 alongside the River-1-Base model right across the transition into the new year caught a lot of us by surprise. From an architectural and engineering standpoint, what makes these holiday drops so significant, especially considering the hardware constraints and compute power required to train them?</p><p><strong class="spk-b">Liam</strong>：When you look at Grok 5 and River-1-Base coming out of labs like SpaceX Super Intelligence, the primary focus is no longer just raw parameter scaling or standard benchmark gaming. The engineering teams are heavily optimizing for inference efficiency, reasoning depth, and complex multi-step tool execution. Training a frontier model of this caliber demands massive clusters of specialized AI accelerators, and coordinating those clusters over the holidays requires elite infrastructure reliability. These releases tell us that the foundational architecture is shifting from static next-token prediction toward more integrated, agentic cognitive loops that can run continuously without degrading in coherence.</p><p><strong class="spk-a">Maya</strong>：And that transition directly impacts the global hardware supply chain, too. When private aerospace and intelligence-adjacent entities start deploying massive proprietary models with custom hardware pipelines, it ripples across Asia-based semiconductor foundries, advanced packaging facilities, and high-bandwidth memory suppliers. The sheer electrical and thermal demands of running these inference workloads mean that data center design is evolving just as fast as the model weights themselves.</p><p><strong class="spk-b">Liam</strong>：Spot on, Maya. The bottleneck is no longer just about getting your hands on top-tier GPUs; it is about power delivery, liquid cooling efficiency, and the interconnect fabric linking thousands of accelerators together. Every time a new frontier model drops, the supply chain downstream has to adapt instantly to support the new inference profiling requirements. It is a relentless engineering treadmill.</p><p><strong class="spk-a">Maya</strong>：Speaking of relentless engineering, let us pivot from the trillion-parameter frontier down to the open-source developer ecosystem, where things are moving just as fast. We have seen some phenomenal GitHub trending projects this week, starting with NousResearch and their hermes-agent repository. Liam, for developers trying to build autonomous systems that actually learn from their execution loops, why is Hermes Agent turning so many heads?</p><p><strong class="spk-b">Liam</strong>：Hermes Agent is capturing so much attention because it tackles one of the most frustrating limitations of traditional AI assistants: static behavior. Most agents you deploy today follow a rigid set of system prompts and tool definitions, but they do not genuinely evolve based on the feedback and errors they encounter during a long-running task. Hermes Agent is engineered as an open-source AI agent framework built in Python that continuously grows and adapts as it interacts with complex environments. It effectively maintains a learning loop, allowing developers to fine-tune the agent&#x27;s behavior dynamically based on historical execution trajectories.</p><p><strong class="spk-a">Maya</strong>：That idea of an agent that learns on the fly rather than just repeating pre-trained patterns changes everything for enterprise automation. But to make an agent truly useful in the wild, it needs a reliable way to ingest and parse unstructured data from the live internet. That brings us to our second big open-source project of the week, firecrawl from the firecrawl team on GitHub. How does Firecrawl solve the eternal headache of web scraping for AI agents?</p><p><strong class="spk-b">Liam</strong>：Web scraping used to be a brittle, miserable chore involving custom XPath selectors, CSS parsers, and constant maintenance every time a target website updated its user interface layout. Firecrawl positions itself as dedicated knowledge infrastructure specifically built for AI agents. Instead of returning messy, raw HTML full of advertisements and navigation scripts, Firecrawl cleanly converts entire websites and digital archives into markdown or structured JSON that LLMs can ingest effortlessly. It acts as a high-bandwidth bridge between the static web and the dynamic context window of an autonomous agent.</p><p><strong class="spk-a">Maya</strong>：When you combine a learning agent framework like Hermes with robust data extraction infrastructure like Firecrawl, you suddenly have all the primitive building blocks needed to construct autonomous enterprise workflows without relying on closed, expensive proprietary platforms. And that leads us directly into our third open-source highlight today: n8n-io slash n8n, which has been dominating GitHub discussions for its native AI integration and workflow automation capabilities. Liam, why is n8n becoming the go-to orchestration layer for developers stitching these tools together?</p><p><strong class="spk-b">Liam</strong>：n8n has always been a fantastic workflow automation platform, but its recent push into native AI capabilities bridges the gap between traditional API integrations and intelligent cognitive agents. Developers can use a visual node-based interface or drop down into custom JavaScript and Python code to connect over four hundred different enterprise services. What makes it particularly powerful for modern AI engineering is that you can self-host the entire orchestration stack or deploy it securely on cloud infrastructure. This means companies do not have to leak sensitive business logic or proprietary data to third-party automation vendors; they keep total sovereignty over their data pipelines.</p><p><strong class="spk-a">Maya</strong>：Data sovereignty and self-hosting are huge talking points right now, especially as engineering teams grow increasingly wary of strict enterprise terms of service, sudden API rate limits, or unexpected pricing shifts from major commercial AI providers. When you can combine a self-hosted orchestration tool like n8n with an open-source agent framework and dedicated knowledge infrastructure, you build a resilient, air-gapped automation ecosystem that is entirely under your control.</p><p><strong class="spk-b">Liam</strong>：Exactly, Maya. We are witnessing a massive decentralization wave in AI engineering. While the trillion-parameter frontier models like Grok 5 grab the mainstream headlines, the actual daily productivity and operational resilience of modern tech companies are increasingly driven by these composable, open-source building blocks. Developers no longer want to be locked into a single vendor&#x27;s ecosystem; they want modularity, transparency, and the ability to audit every single line of code running their automated workflows.</p><p><strong class="spk-a">Maya</strong>：Before we wrap up our deep dive today, let us talk about our learn item, which takes these exact concepts of autonomous agents and open-source tooling and applies them to something genuinely fun and creative. Today&#x27;s featured project is Open Game Master, a self-hosted Dungeons and Dragons server with a built-in AI Dungeon Master. Liam, for engineers and developers looking to test out local AI inference and complex conversational state management over the weekend, how does this project work?</p><p><strong class="spk-b">Liam</strong>：Open Game Master is a brilliant application of local LLM orchestration. To get started, you simply head over to GitHub and search for the Open Game Master project. From there, you can use Docker or your local Python environment to spin up the server container on your machine. Once the backend is running, you plug in your preferred AI API key or local model endpoint. Within about fifteen to thirty minutes, you have a fully functional, self-hosted D&amp;D server where an AI acts as an immersive, rule-abiding Dungeon Master capable of generating dynamic storylines, managing character sheets, and responding to player choices in real time.</p><p><strong class="spk-a">Maya</strong>：It is projects like that which remind us why software development and AI engineering remain so deeply exciting. You can take enterprise-grade concepts like state management, API orchestration, and conversational memory, and channel them straight into building an immersive fantasy roleplaying server on your laptop over a weekend. Remember, all the links, repository references, and setup guides mentioned in today&#x27;s episode are neatly organized in the show notes and on our official website. Thank you all for tuning in to today&#x27;s tech briefing, and we will see you right back here tomorrow with more frontier updates, open-source breakthroughs, and deep engineering analysis. Have a wonderful rest of your day.</p></div>
+      </details>
+    </section>
+    <section id="home-live-wire" class="section live-wire-section is-hidden" data-home-live-wire aria-labelledby="live-wire-heading">
+      <div class="section-header live-wire-header">
+        <div class="live-wire-title-wrap">
+          <span class="live-wire-pill"><span class="live-dot" aria-hidden="true"></span>LIVE</span>
+          <h2 id="live-wire-heading" class="section-title">全球 AI 即時最新快訊</h2>
+          <span class="live-wire-updated" data-live-wire-updated>同步中…</span>
+        </div>
+        <div class="live-wire-actions">
+          <button type="button" class="btn btn-sm" data-live-wire-refresh>🔄 立即刷新</button>
+          <a class="section-link" href="feed.html">查看全部即時快訊 →</a>
+        </div>
+      </div>
+      <div class="live-wire-cats" data-live-wire-cats role="tablist" aria-label="即時快訊分類">
+        <button type="button" class="live-cat-btn is-active" data-live-cat="all">全部最新</button>
+        <button type="button" class="live-cat-btn" data-live-cat="模型">模型</button>
+        <button type="button" class="live-cat-btn" data-live-cat="產業">產業</button>
+        <button type="button" class="live-cat-btn" data-live-cat="工具">工具</button>
+        <button type="button" class="live-cat-btn" data-live-cat="開源">開源</button>
+        <button type="button" class="live-cat-btn" data-live-cat="研究">研究</button>
+      </div>
+      <div class="live-wire-grid" data-live-wire-grid></div>
+    </section>
+
+    <section class="bento-features" aria-label="網站核心亮點">
+      <div class="bento-card" data-glow-card>
+        <div class="bento-icon">⚡</div>
+        <h3 class="bento-title">每 30 分鐘全自動追蹤</h3>
+        <p class="bento-desc">串接 OpenAI、DeepMind、NVIDIA、Meta、GitHub AI、Hugging Face 與台灣科技媒體，零時差掌握第一手消息。</p>
+      </div>
+      <div class="bento-card" data-glow-card>
+        <div class="bento-icon">🧠</div>
+        <h3 class="bento-title">AI 去噪與同事件合併</h3>
+        <p class="bento-desc">自動網址去重、多來源同一事件彙整與重要度評分，每則皆附繁體中文精要與原文連結。</p>
+      </div>
+      <div class="bento-card" data-glow-card>
+        <div class="bento-icon">🆓</div>
+        <h3 class="bento-title">完全免費 · 即開即讀</h3>
+        <p class="bento-desc">免註冊、零廣告；支援即時全文搜尋、來源與分類篩選、個人關鍵字雷達追蹤與收藏書籤。</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="top-heading">
+      <div class="section-header">
+        <h2 id="top-heading" class="section-title">今日三大重點</h2>
+        <a class="section-link" href="feed.html">前往即時快訊時間軸 →</a>
+      </div>
+      <div class="top-grid">
+      <article class="top-card" data-glow-card data-tilt-card>
+        <div class="top-card-head">
+          <span class="rank-num">01</span>
+          <span class="badge badge-cat-model">新模型</span>
+          <span class="score-pill is-high">重要度 8/10</span>
+        </div>
+        <h3 class="card-title"><a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub 熱門 AI 專案：NousResearch/hermes-agent</a></h3>
+        <p class="card-summary">Hermes Agent 是一個能在使用過程中不斷成長與演進的開源 AI 代理程式。它採用 Python 開發，在 GitHub 上獲得了極高的關注與星數。</p>
+        <div class="card-foot">
+          <span class="source-tag">GitHub AI</span>
+          <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://github.com/NousResearch/hermes-agent" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://github.com/NousResearch/hermes-agent" title="複製原文連結">複製</button><a class="origin-link" href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">原文 ↗</a></div>
+        </div>
+      </article>
+      <article class="top-card" data-glow-card data-tilt-card>
+        <div class="top-card-head">
+          <span class="rank-num">02</span>
+          <span class="badge badge-cat-tools">開發工具</span>
+          <span class="score-pill is-high">重要度 8/10</span>
+        </div>
+        <h3 class="card-title"><a href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">GitHub 熱門 AI 專案：firecrawl/firecrawl</a></h3>
+        <p class="card-summary">Firecrawl 是一個專為 AI 代理設計的知識基礎設施開源專案，能將代理程式與網路世界以及龐大的數位資料庫連結，讓 AI 代理變得更加聰明。</p>
+        <div class="card-foot">
+          <span class="source-tag">GitHub AI</span>
+          <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://github.com/firecrawl/firecrawl" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://github.com/firecrawl/firecrawl" title="複製原文連結">複製</button><a class="origin-link" href="https://github.com/firecrawl/firecrawl" target="_blank" rel="noopener">原文 ↗</a></div>
+        </div>
+      </article>
+      <article class="top-card" data-glow-card data-tilt-card>
+        <div class="top-card-head">
+          <span class="rank-num">03</span>
+          <span class="badge badge-cat-tools">開發工具</span>
+          <span class="score-pill is-high">重要度 8/10</span>
+        </div>
+        <h3 class="card-title"><a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">GitHub 熱門 AI 專案：n8n-io/n8n</a></h3>
+        <p class="card-summary">n8n 是一個結合原生 AI 功能的工作流程自動化開源平台。使用者可以透過視覺化介面或自訂程式碼來串接超過 400 種整合服務，並支援自行架構或雲端部署。</p>
+        <div class="card-foot">
+          <span class="source-tag">GitHub AI</span>
+          <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://github.com/n8n-io/n8n" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://github.com/n8n-io/n8n" title="複製原文連結">複製</button><a class="origin-link" href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">原文 ↗</a></div>
+        </div>
+      </article>
+    </div>
+    </section>
+
+    <section class="highlight-grid" aria-label="關鍵字與學習建議">
+      <div class="panel-card" data-glow-card>
+        <div class="section-header">
+          <h2 class="section-title">今日關鍵字</h2>
+          <span class="section-subtitle">點擊可至快訊篩選</span>
+        </div>
+        <div class="kw-list"><a class="kw-chip kw-chip-link" href="feed.html?kw=AI">#AI</a><a class="kw-chip kw-chip-link" href="feed.html?kw=Anthropic">#Anthropic</a><a class="kw-chip kw-chip-link" href="feed.html?kw=AI%E4%BB%A3%E7%90%86">#AI代理</a><a class="kw-chip kw-chip-link" href="feed.html?kw=Grok%205">#Grok 5</a><a class="kw-chip kw-chip-link" href="feed.html?kw=LLMs">#LLMs</a><a class="kw-chip kw-chip-link" href="feed.html?kw=developer">#developer</a><a class="kw-chip kw-chip-link" href="feed.html?kw=%E8%B3%87%E5%AE%89">#資安</a></div>
+      </div>
+      <div class="panel-card learn-card" data-glow-card>
+        <div class="section-header">
+          <h2 class="section-title">今天可以學什麼</h2>
+          <span class="section-subtitle">動手試試看</span>
+        </div>
+        <span class="badge badge-cat-app">應用</span>
+        <h3 class="learn-title"><a href="https://opengamemaster.com/" target="_blank" rel="noopener">Open Game Master：內建 AI 地城主的自架 D&amp;D 伺服器</a></h3>
+        <p class="learn-summary">1. 前往 GitHub 搜尋專案「Open Game Master」。
+2. 依照專案說明使用 Docker 或本地環境執行伺服器。
+3. 設定您的 AI API 金鑰，大約 15 至 30 分鐘即可架設完成並開始遊玩。</p>
+        <a class="origin-link" href="https://opengamemaster.com/" target="_blank" rel="noopener">前往原文 ↗</a>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="other-heading">
+      <div class="section-header">
+        <h2 id="other-heading" class="section-title">其他消息</h2>
+        <span class="section-subtitle">共 61 則，依分類整理</span>
+      </div>
+      <nav class="category-toc" aria-label="分類快速跳轉">
+        <a class="jump-pill" href="#cat-group-0">新模型 <span>4</span></a><a class="jump-pill" href="#cat-group-1">開發工具 <span>4</span></a><a class="jump-pill" href="#cat-group-2">研究 <span>13</span></a><a class="jump-pill" href="#cat-group-3">產業 <span>31</span></a><a class="jump-pill" href="#cat-group-4">應用 <span>9</span></a>
+      </nav>
+      <div id="cat-group-0" class="category-block">
+        <h3 class="category-heading">
+          <span class="badge badge-cat-model">新模型</span>
+          <span class="category-count">4 則</span>
+        </h3>
+        <div class="news-list">
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">iThome AI</span>
+            <time datetime="2027-01-01T15:04:00+08:00" data-published-at="2027-01-01T15:04:00+08:00" title="2027-01-01 15:04">2027-01-01 15:04</time>
+            <span class="score-pill">8/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.ithome.com.tw/news/181862" target="_blank" rel="noopener">xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型</a></h4>
+          <p class="news-summary">由 xAI 共同創辦人 Igor Babuschkin 領軍的美國 AI 新創 River AI，正式釋出開放權重模型 River-1-Base。其預訓練運算成本僅約 750 萬美元，所需算力約為 DeepSeek-V4-Pro-Base 的一半。</p>
+          <div class="related-links"><span class="related-label">另見：</span><a class="related-link" href="https://www.aitimes.com/news/articleView.html?idxno=219102" target="_blank" rel="noopener">AI Times (KR)</a></div>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#River AI</span><span class="kw-chip kw-chip-mini">#River-1-Base</span><span class="kw-chip kw-chip-mini">#開放權重</span><span class="kw-chip kw-chip-mini">#xAI</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.ithome.com.tw/news/181862" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.ithome.com.tw/news/181862" title="複製原文連結">複製</button><a class="origin-link" href="https://www.ithome.com.tw/news/181862" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GIGAZINE AI (JP)</span>
+            <time datetime="2027-01-01T15:54:00+09:00" data-published-at="2027-01-01T15:54:00+09:00" title="2027-01-01 14:54">2027-01-01 14:54</time>
+            <span class="score-pill">8/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://gigazine.net/news/20270101-grok-5-beta/" target="_blank" rel="noopener">「Grok 5」ベータ版釋出，性能與 Claude Opus 5.6 及 GPT-6.3 Astra 競逐且具高性價比</a></h4>
+          <p class="news-summary">SpaceX Super Intelligence (SpaceXSI) 於 2026 年底發表了 AI 模型「Grok 5」的ベータ版。該模型具備足以與 OpenAI 及 Anthropic 旗艦模型匹敵的性能，且擁有良好的性價比。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Grok 5</span><span class="kw-chip kw-chip-mini">#SpaceXSI</span><span class="kw-chip kw-chip-mini">#AI模型</span><span class="kw-chip kw-chip-mini">#ベータ版</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://gigazine.net/news/20270101-grok-5-beta/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://gigazine.net/news/20270101-grok-5-beta/" title="複製原文連結">複製</button><a class="origin-link" href="https://gigazine.net/news/20270101-grok-5-beta/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Simon Willison</span>
+            <time datetime="2026-12-31T23:33:36+00:00" data-published-at="2026-12-31T23:33:36+00:00" title="2027-01-01 07:33">2027-01-01 07:33</time>
+            <span class="score-pill">8/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" rel="noopener">Grok 5 與 River-1-Base 模型相繼推出</a></h4>
+          <p class="news-summary">在跨年之際，多個實驗室緊急推出了全新模型。其中包括 SpaceX Super Intelligence 推出的相關模型。</p>
+          <div class="related-links"><span class="related-label">另見：</span><a class="related-link" href="https://www.ithome.com.tw/news/181858" target="_blank" rel="noopener">iThome AI</a></div>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Grok 5</span><span class="kw-chip kw-chip-mini">#River-1-Base</span><span class="kw-chip kw-chip-mini">#SpaceX</span><span class="kw-chip kw-chip-mini">#Tesla</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" title="複製原文連結">複製</button><a class="origin-link" href="https://simonwillison.net/2026/Dec/31/grok-5-river-1/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T02:27:19+00:00" data-published-at="2027-01-01T02:27:19+00:00" title="2027-01-01 10:27">2027-01-01 10:27</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://pathguided.com/reports/workhorses" target="_blank" rel="noopener">三個低成本模型在 28 項編碼任務中得分超越 Claude Opus 5.5</a></h4>
+          <p class="news-summary">最新評測顯示，有三個低成本的 AI 模型在 28 項軟體編碼任務的表現超越了 Claude Opus 5.5。這顯示平價模型的程式能力正急起直追頂級旗艦模型。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Coding tasks</span><span class="kw-chip kw-chip-mini">#Claude Opus</span><span class="kw-chip kw-chip-mini">#Low-cost models</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://pathguided.com/reports/workhorses" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://pathguided.com/reports/workhorses" title="複製原文連結">複製</button><a class="origin-link" href="https://pathguided.com/reports/workhorses" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        </div>
+      </div>
+      <div id="cat-group-1" class="category-block">
+        <h3 class="category-heading">
+          <span class="badge badge-cat-tools">開發工具</span>
+          <span class="category-count">4 則</span>
+        </h3>
+        <div class="news-list">
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GIGAZINE AI (JP)</span>
+            <time datetime="2027-01-01T18:00:00+09:00" data-published-at="2027-01-01T18:00:00+09:00" title="2027-01-01 17:00">2027-01-01 17:00</time>
+            <span class="score-pill">8/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://gigazine.net/news/20270101-9router/" target="_blank" rel="noopener">開源AI路由器「9Router」登場，自動切換定額、API與免費額度以節省Token消耗</a></h4>
+          <p class="news-summary">針對開發者在使用 AI 程式碼代理時容易遇到用量上限或高昂 API 費用的問題，推出了開源工具 9Router。它能在定額方案、割安 API 與免費額度三種模式間自動切換，號稱能節省 20% 至 65% 的 Token 消耗。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#9Router</span><span class="kw-chip kw-chip-mini">#開源</span><span class="kw-chip kw-chip-mini">#AI路由器</span><span class="kw-chip kw-chip-mini">#Token</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://gigazine.net/news/20270101-9router/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://gigazine.net/news/20270101-9router/" title="複製原文連結">複製</button><a class="origin-link" href="https://gigazine.net/news/20270101-9router/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GeekNews (KR)</span>
+            <time datetime="2027-01-02T03:26:36+09:00" data-published-at="2027-01-02T03:26:36+09:00" title="2027-01-02 02:26">2027-01-02 02:26</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.hada.io/topic?id=40152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">YouTube 字幕翻譯 8 種語氣：用自己的 LLM 重新翻譯的 Chrome 擴充功能</a></h4>
+          <p class="news-summary">這款開源的 Chrome 擴充功能允許使用者利用自己的 OpenAI 相容 LLM，將 YouTube 影片現有的字幕重新翻譯並以特定語氣顯示。使用者只需安裝擴充並輸入 API 金鑰即可開始使用。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#YouTube</span><span class="kw-chip kw-chip-mini">#Chrome Extension</span><span class="kw-chip kw-chip-mini">#LLM</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.hada.io/topic?id=40152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.hada.io/topic?id=40152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" title="複製原文連結">複製</button><a class="origin-link" href="https://news.hada.io/topic?id=40152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GitHub AI</span>
+            <time datetime="2027-01-01T00:50:39+00:00" data-published-at="2027-01-01T00:50:39+00:00" title="2027-01-01 08:50">2027-01-01 08:50</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://github.com/obra/superpowers" target="_blank" rel="noopener">GitHub 熱門 AI 專案：obra/superpowers</a></h4>
+          <p class="news-summary">GitHub 上架構了一個名為 superpowers 的熱門專案，提供智慧體技能框架與軟體開發方法論。此專案在開發者社群中獲得了高度關注與大量星標。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#GitHub</span><span class="kw-chip kw-chip-mini">#Superpowers</span><span class="kw-chip kw-chip-mini">#Agentic skills</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://github.com/obra/superpowers" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://github.com/obra/superpowers" title="複製原文連結">複製</button><a class="origin-link" href="https://github.com/obra/superpowers" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T12:02:37+00:00" data-published-at="2027-01-01T12:02:37+00:00" title="2027-01-01 20:02">2027-01-01 20:02</time>
+            <span class="score-pill">3/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.ycombinator.com/item?id=51145835" target="_blank" rel="noopener">Tell HN：用戶無法更改 Anthropic 帳號的電子郵件地址</a></h4>
+          <p class="news-summary">Hacker News 用討論指出目前用戶無法在 Anthropic 系統中更改他們的註冊電子郵件信箱，引發社群討論與關注。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Anthropic</span><span class="kw-chip kw-chip-mini">#HN</span><span class="kw-chip kw-chip-mini">#帳號設定</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.ycombinator.com/item?id=51145835" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.ycombinator.com/item?id=51145835" title="複製原文連結">複製</button><a class="origin-link" href="https://news.ycombinator.com/item?id=51145835" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        </div>
+      </div>
+      <div id="cat-group-2" class="category-block">
+        <h3 class="category-heading">
+          <span class="badge badge-cat-research">研究</span>
+          <span class="category-count">13 則</span>
+        </h3>
+        <div class="news-list">
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T20:54:03+00:00" data-published-at="2027-01-01T20:54:03+00:00" title="2027-01-02 04:54">2027-01-02 04:54</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://arxiv.org/abs/2612.49265" target="_blank" rel="noopener">僅用 18 KiB 的 C 語言程式碼在沒有 AI 的情況下檢測語音</a></h4>
+          <p class="news-summary">展示了一項不依賴人工智慧技術、僅透過 18 KiB 的 C 語言程式碼來實現語音檢測的方法。這證明了傳統演算法在特定輕量任務中依然具備高效率與實用價值。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#C language</span><span class="kw-chip kw-chip-mini">#speech detection</span><span class="kw-chip kw-chip-mini">#non-AI</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://arxiv.org/abs/2612.49265" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://arxiv.org/abs/2612.49265" title="複製原文連結">複製</button><a class="origin-link" href="https://arxiv.org/abs/2612.49265" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Ars Technica AI</span>
+            <time datetime="2027-01-01T12:00:59+00:00" data-published-at="2027-01-01T12:00:59+00:00" title="2027-01-01 20:00">2027-01-01 20:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" target="_blank" rel="noopener">實體 AI 的重要一年，伴隨著可能放緩的警訊</a></h4>
+          <p class="news-summary">實體 AI（Physical AI）在過去一年大幅重塑了工作形態、軍事與機器人供應鏈，但也同時出現了成長可能放緩的警告信號。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Physical AI</span><span class="kw-chip kw-chip-mini">#機器人</span><span class="kw-chip kw-chip-mini">#供應鏈</span><span class="kw-chip kw-chip-mini">#趨勢</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" title="複製原文連結">複製</button><a class="origin-link" href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.49973" target="_blank" rel="noopener">ABForge：提升大型語言模型在驗證目標與對照消融設計上的實驗推理能力</a></h4>
+          <p class="news-summary">消融研究用於測試方法中的哪些組件決定了其結果，而設計消融需要決定測試內容及如何進行控制對照。該研究將這些決策表述為兩個任務，藉此增進大型語言模型的實驗推理。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#ABForge</span><span class="kw-chip kw-chip-mini">#LLMs</span><span class="kw-chip kw-chip-mini">#Ablation studies</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.49973" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.49973" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.49973" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.39189" target="_blank" rel="noopener">MetaEnv：學習建構一個智慧體原生的世界</a></h4>
+          <p class="news-summary">多數 AI 智慧體研究關注如何讓智慧體適應現實世界，但現實世界未必完全契合 AI。本研究提出「代理式世界最佳化」（Agentic World Optimization）新觀點，讓世界本身也能被調整以更好地支援 AI 智慧體。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#MetaEnv</span><span class="kw-chip kw-chip-mini">#AI agents</span><span class="kw-chip kw-chip-mini">#Agentic World Optimization</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.39189" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.39189" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.39189" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.51119" target="_blank" rel="noopener">RoboITT：透過主動與被動接管從重播的機器人失敗案例中學習</a></h4>
+          <p class="news-summary">失敗的試驗揭示了視覺-語言-動作（VLA）策略的瓶頸，但並未提供更好動作的範例。研究團隊提出 RoboITT 後訓練方法，透過在兩個時間點重播失敗試驗來改善機器人學習。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#RoboITT</span><span class="kw-chip kw-chip-mini">#VLA</span><span class="kw-chip kw-chip-mini">#機器人學習</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.51119" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.51119" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.51119" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.47860" target="_blank" rel="noopener">HiBlock：學習擴散大型語言模型的跨領域泛化階層式區塊大小策略</a></h4>
+          <p class="news-summary">擴散大型語言模型（dLLMs）在單一領域設定中實現了高效的區塊生成，但直接將固定大小的區塊解碼擴展到多領域場景仍有挑戰。本研究提出 HiBlock 以提升跨領域泛化能力。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#HiBlock</span><span class="kw-chip kw-chip-mini">#Diffusion models</span><span class="kw-chip kw-chip-mini">#dLLMs</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.47860" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.47860" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.47860" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.47348" target="_blank" rel="noopener">CausalMix：透過語言模型進行混合因果發現的基準測試</a></h4>
+          <p class="news-summary">傳統的因果發現方法從數值資料推斷結構，而大型語言模型則能運用關於變數和因果機制的先前知識。本研究探討結合這兩者是否能改善圖形恢復的效果。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#CausalMix</span><span class="kw-chip kw-chip-mini">#LLMs</span><span class="kw-chip kw-chip-mini">#Causal Discovery</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.47348" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.47348" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.47348" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.51192" target="_blank" rel="noopener">DreamOne：純影片夢境實現自我改進的統一世界動作模型</a></h4>
+          <p class="news-summary">本研究旨在解鎖世界動作模型（WAMs）的潛力，將其豐富的實體互動與語言基礎影片知識轉移到機器人動作中。這有助於機器人模型泛化至未見過的新任務。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#DreamOne</span><span class="kw-chip kw-chip-mini">#World-Action Models</span><span class="kw-chip kw-chip-mini">#機器人</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.51192" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.51192" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.51192" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener">Reflex-RUA：透過共同演化的包裝器與策略混合實現快速且具成本效益的機器人使用智慧體</a></h4>
+          <p class="news-summary">機器人使用智慧體（RUAs）讓視覺語言模型（VLMs）能夠控制機器人，但每個控制步驟都調用大型 VLM 既慢又昂貴。本研究結合大型 VLM 與快速動作策略，實現高效能的控制。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Reflex-RUA</span><span class="kw-chip kw-chip-mini">#VLMs</span><span class="kw-chip kw-chip-mini">#Robot Use Agents</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.47935" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.47935" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.47935" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.49296" target="_blank" rel="noopener">Dropout Forcing：針對分鐘級影片生成的無偏歷史正規化</a></h4>
+          <p class="news-summary">自迴歸影片生成器依賴先前生成的影格來維持時間連續性，但快取歷史也會將生成錯誤傳播到未來預測中。研究團隊引入 Dropout Forcing 技術以防止模型過度依賴不完美的歷史資料。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Dropout Forcing</span><span class="kw-chip kw-chip-mini">#Video Generation</span><span class="kw-chip kw-chip-mini">#AI</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.49296" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.49296" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.49296" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener">webProgramBench：編碼智慧體能否透過黑箱互動從零開始重建線上應用程式？</a></h4>
+          <p class="news-summary">編碼智慧體在現有儲存庫中修復錯誤和實作功能方面取得了實質進展，但從頭開始建構完整的真實世界應用程式仍是一大挑戰。本研究推出 webProgramBench 基準以評估此能力。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#webProgramBench</span><span class="kw-chip kw-chip-mini">#Coding Agents</span><span class="kw-chip kw-chip-mini">#Benchmarks</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.44359" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.44359" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.44359" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">HF Daily Papers</span>
+            <time datetime="2027-01-01T00:00:00+00:00" data-published-at="2027-01-01T00:00:00+00:00" title="2027-01-01 08:00">2027-01-01 08:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://huggingface.co/papers/2612.48314" target="_blank" rel="noopener">透過統一程式化表示編譯全模態</a></h4>
+          <p class="news-summary">多模態大型語言模型正朝向全模態發展，使系統能夠理解並生成任意模態組合的內容。這要求理解與生成必須協同運作，確保輸入推斷出的內容得以延續。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Omni-Modality</span><span class="kw-chip kw-chip-mini">#Multimodal</span><span class="kw-chip kw-chip-mini">#LLMs</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://huggingface.co/papers/2612.48314" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://huggingface.co/papers/2612.48314" title="複製原文連結">複製</button><a class="origin-link" href="https://huggingface.co/papers/2612.48314" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ZDNet Korea (KR)</span>
+            <time datetime="2027-01-01T17:00:03+09:00" data-published-at="2027-01-01T17:00:03+09:00" title="2027-01-01 16:00">2027-01-01 16:00</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://zdnet.co.kr/view/?no=20270101170003" target="_blank" rel="noopener">打造可信賴的AI社會，該從何準備起</a></h4>
+          <p class="news-summary">從歷史上冷戰時期核武誤報事件切入，探討在 AI 技術普及的現代，如何建立對 AI 系統與判斷的可信賴機制與風險應對策略。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#可信賴AI</span><span class="kw-chip kw-chip-mini">#安全</span><span class="kw-chip kw-chip-mini">#風險管理</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://zdnet.co.kr/view/?no=20270101170003" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://zdnet.co.kr/view/?no=20270101170003" title="複製原文連結">複製</button><a class="origin-link" href="https://zdnet.co.kr/view/?no=20270101170003" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        </div>
+      </div>
+      <div id="cat-group-3" class="category-block">
+        <h3 class="category-heading">
+          <span class="badge badge-cat-industry">產業</span>
+          <span class="category-count">31 則</span>
+        </h3>
+        <div class="news-list">
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">INSIDE</span>
+            <time datetime="2027-01-01T15:43:00+08:00" data-published-at="2027-01-01T15:43:00+08:00" title="2027-01-01 15:43">2027-01-01 15:43</time>
+            <span class="score-pill">8/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit" target="_blank" rel="noopener">美超微 AI 晶片走私案延燒，股東訴訟指控 NVIDIA 員工涉嫌收賄且梁見後可能知情</a></h4>
+          <p class="news-summary">美超微涉及 25 億美元的 AI 晶片走私案如今波及 NVIDIA，訴訟文件指控雙方員工涉嫌收賄與協助取得 GPU 配額及轉運。前員工更點名台灣與日本為轉運通道，並質疑美超微執行長梁見後的知情程度。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#美超微</span><span class="kw-chip kw-chip-mini">#NVIDIA</span><span class="kw-chip kw-chip-mini">#AI晶片</span><span class="kw-chip kw-chip-mini">#走私</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit" title="複製原文連結">複製</button><a class="origin-link" href="https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">The Verge AI</span>
+            <time datetime="2027-01-01T16:08:31-05:00" data-published-at="2027-01-01T16:08:31-05:00" title="2027-01-02 05:08">2027-01-02 05:08</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener">Plaud 表示駭客可能已存取您的私人錄音與對話內容</a></h4>
+          <p class="news-summary">知名AI語音錄音機品牌 Plaud 遭遇資料外洩事件，證實駭客可能已經取得使用者的完整錄音、逐字稿及 AI 摘要。這引發了外界對硬體錄音設備隱私安全的強烈關注。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Plaud</span><span class="kw-chip kw-chip-mini">#data breach</span><span class="kw-chip kw-chip-mini">#AI voice recorder</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" title="複製原文連結">複製</button><a class="origin-link" href="https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">The Verge AI</span>
+            <time datetime="2027-01-01T11:56:47-05:00" data-published-at="2027-01-01T11:56:47-05:00" title="2027-01-02 00:56">2027-01-02 00:56</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener">Anthropic坦承「無意間」將對話與位置數據發送給第三方</a></h4>
+          <p class="news-summary">Anthropic承認在過去兩多年裡，不小心將Claude的聊天標題與位置數據發送給第三方防詐騙平台Sift。Anthropic表示Sift並不需要這些資料，坦言這是不應發生的疏失。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Anthropic</span><span class="kw-chip kw-chip-mini">#Claude</span><span class="kw-chip kw-chip-mini">#data privacy</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" title="複製原文連結">複製</button><a class="origin-link" href="https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ZDNet Korea (KR)</span>
+            <time datetime="2027-01-01T21:59:05+09:00" data-published-at="2027-01-01T21:59:05+09:00" title="2027-01-01 20:59">2027-01-01 20:59</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://zdnet.co.kr/view/?no=20270101215905" target="_blank" rel="noopener">Anthropic 簽署高達 1.198 兆台幣運算支出合約，遭美國 SEC 追問 6 次</a></h4>
+          <p class="news-summary">美國證券交易委員會（SEC）在審查 Anthropic 上市文件時，連續 6 道質詢皆聚焦於其龐大的 AI 運算合約。文件顯示 Anthropic 未來承諾支付的基礎設施與運算費用高達約 9,000 億美元。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Anthropic</span><span class="kw-chip kw-chip-mini">#SEC</span><span class="kw-chip kw-chip-mini">#運算合約</span><span class="kw-chip kw-chip-mini">#上市審查</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://zdnet.co.kr/view/?no=20270101215905" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://zdnet.co.kr/view/?no=20270101215905" title="複製原文連結">複製</button><a class="origin-link" href="https://zdnet.co.kr/view/?no=20270101215905" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">AI Times (KR)</span>
+            <time datetime="2027-01-01T17:24:14+09:00" data-published-at="2027-01-01T17:24:14+09:00" title="2027-01-01 16:24">2027-01-01 16:24</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.aitimes.com/news/articleView.html?idxno=219098" target="_blank" rel="noopener">美國已有5州因AI相關網路攻擊宣告進入緊急狀態</a></h4>
+          <p class="news-summary">隨著利用 AI 進行的網路攻擊持續增加，美國宣佈進入緊急狀態的州已增加至 5 個。這類攻擊導致失業給付等公共服務中斷，甚至驚動國民兵出動因應。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#網路攻擊</span><span class="kw-chip kw-chip-mini">#AI資安</span><span class="kw-chip kw-chip-mini">#緊急狀態</span><span class="kw-chip kw-chip-mini">#美國</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.aitimes.com/news/articleView.html?idxno=219098" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.aitimes.com/news/articleView.html?idxno=219098" title="複製原文連結">複製</button><a class="origin-link" href="https://www.aitimes.com/news/articleView.html?idxno=219098" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ZDNet Korea (KR)</span>
+            <time datetime="2027-01-01T14:00:03+09:00" data-published-at="2027-01-01T14:00:03+09:00" title="2027-01-01 13:00">2027-01-01 13:00</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://zdnet.co.kr/view/?no=20270101111743" target="_blank" rel="noopener">Gemini 程式碼遭駭外洩，引發 AI 業界對資安與防禦戰的關注</a></h4>
+          <p class="news-summary">Google 證實遭到攻擊者利用員工認證漏洞，竊取了部分「Gemini 4 Hydrogen」與「Gemini 4 Carbon」的程式碼。這起事件凸顯了 AI 巨頭面臨的資安威脅與駭客防禦戰正持續升溫。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Gemini</span><span class="kw-chip kw-chip-mini">#Google</span><span class="kw-chip kw-chip-mini">#Code leak</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://zdnet.co.kr/view/?no=20270101111743" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://zdnet.co.kr/view/?no=20270101111743" title="複製原文連結">複製</button><a class="origin-link" href="https://zdnet.co.kr/view/?no=20270101111743" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T03:00:30+00:00" data-published-at="2027-01-01T03:00:30+00:00" title="2027-01-01 11:00">2027-01-01 11:00</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/" target="_blank" rel="noopener">AI 網攻席捲美國 17 州，企業如何守住下一道資安防線？</a></h4>
+          <p class="news-summary">2026 年 12 月，美國多達 17 州政府系統遭到高度協同性的網路攻擊風暴襲擊。這凸顯了資安防線在面對新型態攻擊時面臨的嚴峻挑戰。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Cybersecurity</span><span class="kw-chip kw-chip-mini">#AI attacks</span><span class="kw-chip kw-chip-mini">#美國資安</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/" title="複製原文連結">複製</button><a class="origin-link" href="https://infosecu.technews.tw/2027/01/01/ai-cyberattacks-hit-17-us-states-as-businesses-face-security-challenges/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T02:00:20+00:00" data-published-at="2027-01-01T02:00:20+00:00" title="2027-01-01 10:00">2027-01-01 10:00</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/" target="_blank" rel="noopener">AI 會瓦解 NVIDIA 的 CUDA 護城河嗎？</a></h4>
+          <p class="news-summary">NVIDIA 長期憑藉 GPU 運算與 CUDA 軟體生態系稱霸 AI 晶片市場。隨著 AI 技術演進，業界開始探討這道強大的軟硬體護城河是否有可能被未來的 AI 發展所瓦解。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#NVIDIA</span><span class="kw-chip kw-chip-mini">#CUDA</span><span class="kw-chip kw-chip-mini">#GPU</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/" title="複製原文連結">複製</button><a class="origin-link" href="https://technews.tw/2027/01/01/ai-destroy-nvidia-cuda-moat/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GeekNews (KR)</span>
+            <time datetime="2027-01-02T06:40:54+09:00" data-published-at="2027-01-02T06:40:54+09:00" title="2027-01-02 05:40">2027-01-02 05:40</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.hada.io/topic?id=40160&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">消費者版 Grok 5 服務條款被指允許永久使用輸入內容</a></h4>
+          <p class="news-summary">有網友指出，消費者版 Grok 5 的服務條款允許 SpaceX 永久且免費使用使用者輸入的內容。這對打算輸入非公開程式碼或敏感研究資料的使用者提出了嚴重的隱私警告。</p>
+          <div class="related-links"><span class="related-label">另見：</span><a class="related-link" href="https://twitter.com/Senerman/status/2138786177440219534" target="_blank" rel="noopener">Hacker News</a></div>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#SpaceX</span><span class="kw-chip kw-chip-mini">#Grok</span><span class="kw-chip kw-chip-mini">#data</span><span class="kw-chip kw-chip-mini">#Grok 5</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.hada.io/topic?id=40160&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.hada.io/topic?id=40160&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" title="複製原文連結">複製</button><a class="origin-link" href="https://news.hada.io/topic?id=40160&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ITmedia AI+ (JP)</span>
+            <time datetime="2027-01-02T05:00:00+09:00" data-published-at="2027-01-02T05:00:00+09:00" title="2027-01-02 04:00">2027-01-02 04:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html" target="_blank" rel="noopener">2027年能否成為「AI實作元年」的十字路口在哪裡？</a></h4>
+          <p class="news-summary">隨著生成式AI與AI代理迅速普及，2026年也暴露出許多實務上的挑戰。在期待與擔憂交織之下，日本業界開始探討2027年究竟該確立什麼樣的發展目標。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI agent</span><span class="kw-chip kw-chip-mini">#2027</span><span class="kw-chip kw-chip-mini">#implmentation</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html" title="複製原文連結">複製</button><a class="origin-link" href="https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">The Verge AI</span>
+            <time datetime="2027-01-01T08:00:00-05:00" data-published-at="2027-01-01T08:00:00-05:00" title="2027-01-01 21:00">2027-01-01 21:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" target="_blank" rel="noopener">迎來 2027 年全新科技與 AI 相關法規</a></h4>
+          <p class="news-summary">進入 2027 年後，多個美國州別開始實施旨在限制青少年社群演算法、降低心理健康危害、並規範未標示 AI 深度偽造（Deepfake）內容的全新科技與 AI 相關法律。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI法規</span><span class="kw-chip kw-chip-mini">#深度偽造</span><span class="kw-chip kw-chip-mini">#社群演算法</span><span class="kw-chip kw-chip-mini">#美國法律</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" title="複製原文連結">複製</button><a class="origin-link" href="https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ZDNet Korea (KR)</span>
+            <time datetime="2027-01-01T21:50:23+09:00" data-published-at="2027-01-01T21:50:23+09:00" title="2027-01-01 20:50">2027-01-01 20:50</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://zdnet.co.kr/view/?no=20270101215023" target="_blank" rel="noopener">2027 安全領袖李元泰：檢視安全負債，重置南韓網路安全</a></h4>
+          <p class="news-summary">面對南韓去年個資外洩與駭客攻擊事件激增，國家 AI 戰略委員會安全特委會委員長指出，在 AI 技術推波助瀾下，資安威脅恐有增無減，呼籲全面重置國家級資安防禦體系。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#資安</span><span class="kw-chip kw-chip-mini">#南韓</span><span class="kw-chip kw-chip-mini">#AI駭客</span><span class="kw-chip kw-chip-mini">#安全防禦</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://zdnet.co.kr/view/?no=20270101215023" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://zdnet.co.kr/view/?no=20270101215023" title="複製原文連結">複製</button><a class="origin-link" href="https://zdnet.co.kr/view/?no=20270101215023" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ZDNet Korea (KR)</span>
+            <time datetime="2027-01-01T19:36:46+09:00" data-published-at="2027-01-01T19:36:46+09:00" title="2027-01-01 18:36">2027-01-01 18:36</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://zdnet.co.kr/view/?no=20270101190229" target="_blank" rel="noopener">網路大流行時代：誰來擔任 KISA 院長？</a></h4>
+          <p class="news-summary">當駭客結合 AI 技術後，攻擊能力大幅提升，使得 2024 至 2025 年間資安事件頻傳。面對威脅蔓延至實體世界的「網路大流行」，韓國資安機構的領導人選與防禦策略備受關注。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#資安</span><span class="kw-chip kw-chip-mini">#KISA</span><span class="kw-chip kw-chip-mini">#AI駭客</span><span class="kw-chip kw-chip-mini">#網路攻擊</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://zdnet.co.kr/view/?no=20270101190229" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://zdnet.co.kr/view/?no=20270101190229" title="複製原文連結">複製</button><a class="origin-link" href="https://zdnet.co.kr/view/?no=20270101190229" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T09:00:51+00:00" data-published-at="2027-01-01T09:00:51+00:00" title="2027-01-01 17:00">2027-01-01 17:00</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/" target="_blank" rel="noopener">全球主權基金縮減對美投資，轉向中國及其他亞洲市場</a></h4>
+          <p class="news-summary">產業報告指出，全球各國主權投資基金在 2026 年對美國的投資金額大幅下滑，轉而大幅增加對中國及其他亞洲市場的資金投入。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#主權基金</span><span class="kw-chip kw-chip-mini">#投資</span><span class="kw-chip kw-chip-mini">#美國</span><span class="kw-chip kw-chip-mini">#亞洲市場</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/" title="複製原文連結">複製</button><a class="origin-link" href="https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T08:45:48+00:00" data-published-at="2027-01-01T08:45:48+00:00" title="2027-01-01 16:45">2027-01-01 16:45</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/" target="_blank" rel="noopener">金融時報：2027 年不致爆發 AI 失業潮，但估值修正仍是隱憂</a></h4>
+          <p class="news-summary">英國《金融時報》最新經濟學家調查顯示，多数專家認為全球主要經濟體在 2027 年能夠抵禦 AI 帶來的衝擊，因此不易引發大規模失業潮；不過，市場估值修正仍需留意。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#金融時報</span><span class="kw-chip kw-chip-mini">#AI失業潮</span><span class="kw-chip kw-chip-mini">#經濟</span><span class="kw-chip kw-chip-mini">#估值修正</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/" title="複製原文連結">複製</button><a class="origin-link" href="https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T06:35:39+00:00" data-published-at="2027-01-01T06:35:39+00:00" title="2027-01-01 14:35">2027-01-01 14:35</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/" target="_blank" rel="noopener">比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元</a></h4>
+          <p class="news-summary">比特幣後量子升級提案 Waystone 放棄強制加入更強簽章的規定，與競爭方案 Hashstone 的分歧逐漸縮小。隨著市場發展，比特幣價格也重新回到 5 萬美元。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Bitcoin</span><span class="kw-chip kw-chip-mini">#Waystone</span><span class="kw-chip kw-chip-mini">#Hashstone</span><span class="kw-chip kw-chip-mini">#後量子</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/" title="複製原文連結">複製</button><a class="origin-link" href="https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">INSIDE</span>
+            <time datetime="2027-01-01T12:47:00+08:00" data-published-at="2027-01-01T12:47:00+08:00" title="2027-01-01 12:47">2027-01-01 12:47</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.inside.com.tw/article/43303-semianalysis-amd-venice-cpu-outlook-2027" target="_blank" rel="noopener">AI 下一個戰場是 CPU？SemiAnalysis 看好 AMD 2027 年稱霸</a></h4>
+          <p class="news-summary">分析機構 SemiAnalysis 預測，AMD 有望在 2027 年稱霸伺服器晶片市場並迎來營收翻倍，表現備受看好。這暗示 AI 運算的硬體戰場可能正在延伸至 CPU 領域。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AMD</span><span class="kw-chip kw-chip-mini">#CPU</span><span class="kw-chip kw-chip-mini">#SemiAnalysis</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.inside.com.tw/article/43303-semianalysis-amd-venice-cpu-outlook-2027" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.inside.com.tw/article/43303-semianalysis-amd-venice-cpu-outlook-2027" title="複製原文連結">複製</button><a class="origin-link" href="https://www.inside.com.tw/article/43303-semianalysis-amd-venice-cpu-outlook-2027" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T01:30:39+00:00" data-published-at="2027-01-01T01:30:39+00:00" title="2027-01-01 09:30">2027-01-01 09:30</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://technews.tw/2027/01/01/why-ai-images-look-fake/" target="_blank" rel="noopener">AI 影像愈來愈強為何還是有「假感」？關鍵在缺乏物理經驗</a></h4>
+          <p class="news-summary">隨著節慶廣告被大量指為 AI 生成的「假內容」，AI 影像的寫實度再度引發討論。專家指出，目前 AI 影像仍存有「假感」的核心原因在於缺乏真正的物理世界經驗。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI 影像</span><span class="kw-chip kw-chip-mini">#物理經驗</span><span class="kw-chip kw-chip-mini">#AI slop</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://technews.tw/2027/01/01/why-ai-images-look-fake/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://technews.tw/2027/01/01/why-ai-images-look-fake/" title="複製原文連結">複製</button><a class="origin-link" href="https://technews.tw/2027/01/01/why-ai-images-look-fake/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T15:04:49+00:00" data-published-at="2027-01-01T15:04:49+00:00" title="2027-01-01 23:04">2027-01-01 23:04</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/" target="_blank" rel="noopener">矽谷對人工智慧的痴迷看起來非常像宗教</a></h4>
+          <p class="news-summary">探討矽谷目前對人工智慧技術的狂熱與信仰，其現象與運作模式非常類似宗教。這反映出科技界對未來願景的崇拜以及社會對AI的盲目追捧。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Silicon Valley</span><span class="kw-chip kw-chip-mini">#AI</span><span class="kw-chip kw-chip-mini">#religion</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/" title="複製原文連結">複製</button><a class="origin-link" href="https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">AI Times (KR)</span>
+            <time datetime="2027-01-01T19:54:23+09:00" data-published-at="2027-01-01T19:54:23+09:00" title="2027-01-01 18:54">2027-01-01 18:54</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.aitimes.com/news/articleView.html?idxno=219099" target="_blank" rel="noopener">12月底 AI 熱門話題：川普空襲古巴、Google 遭駭與辛頓警告 AI 就像車諾比</a></h4>
+          <p class="news-summary">綜合 12 月底的 AI 與國際新聞趨勢，除了地緣政治衝突外，包含 Google 等科技企業的資安事件以及 AI 潛在風險的警告，都成為網路搜尋與討論的焦點。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI風險</span><span class="kw-chip kw-chip-mini">#資安</span><span class="kw-chip kw-chip-mini">#國際新聞</span><span class="kw-chip kw-chip-mini">#熱門話題</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.aitimes.com/news/articleView.html?idxno=219099" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.aitimes.com/news/articleView.html?idxno=219099" title="複製原文連結">複製</button><a class="origin-link" href="https://www.aitimes.com/news/articleView.html?idxno=219099" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">AI Times (KR)</span>
+            <time datetime="2027-01-01T16:13:42+09:00" data-published-at="2027-01-01T16:13:42+09:00" title="2027-01-01 15:13">2027-01-01 15:13</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.aitimes.com/news/articleView.html?idxno=219097" target="_blank" rel="noopener">베스핀글로벌 2027年新春致詞：致力於AI成果證實，成為實行型AX夥伴</a></h4>
+          <p class="news-summary">Bespin Global 宣布將 2027 年定位為 AI 投資轉化為實質企業成果的一年。公司將從戰略規劃、AI 代理建置到營運安全全面支援，扮演實行型 AX 夥伴的角色。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Bespin Global</span><span class="kw-chip kw-chip-mini">#AX</span><span class="kw-chip kw-chip-mini">#AI代理</span><span class="kw-chip kw-chip-mini">#企業轉型</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.aitimes.com/news/articleView.html?idxno=219097" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.aitimes.com/news/articleView.html?idxno=219097" title="複製原文連結">複製</button><a class="origin-link" href="https://www.aitimes.com/news/articleView.html?idxno=219097" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">AI Times (KR)</span>
+            <time datetime="2027-01-01T16:05:46+09:00" data-published-at="2027-01-01T16:05:46+09:00" title="2027-01-01 15:05">2027-01-01 15:05</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.aitimes.com/news/articleView.html?idxno=219096" target="_blank" rel="noopener">엑스엘에이트 2027年新春致詞：AI通譯超越準確度追求易用性，全力攻略亞洲</a></h4>
+          <p class="news-summary">XL8 在新春致詞中宣布全面改版實時通譯服務「EventCAT」，並擴大亞洲市場布局。改版核心在於讓現場負責人能直接輕鬆操作，降低重複與繁瑣設定。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#XL8</span><span class="kw-chip kw-chip-mini">#EventCAT</span><span class="kw-chip kw-chip-mini">#即時通譯</span><span class="kw-chip kw-chip-mini">#AI</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.aitimes.com/news/articleView.html?idxno=219096" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.aitimes.com/news/articleView.html?idxno=219096" title="複製原文連結">複製</button><a class="origin-link" href="https://www.aitimes.com/news/articleView.html?idxno=219096" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">AI Times (KR)</span>
+            <time datetime="2027-01-01T16:04:56+09:00" data-published-at="2027-01-01T16:04:56+09:00" title="2027-01-01 15:04">2027-01-01 15:04</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.aitimes.com/news/articleView.html?idxno=219095" target="_blank" rel="noopener">플리토 2027年新春致詞：以數據引領AI進化，用解決方案連結世界</a></h4>
+          <p class="news-summary">플리토（Flitto）發表 2027 年新春致詞，宣布將全力進攻高附加價值 AI 數據市場，並推動 AI 通、譯解決方案「Vogl」的全球業務。執行長指出，隨著 AI 代理與多模態發展，產業對專業知識與實際業務環境脈絡數據的需求正在轉變。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Flitto</span><span class="kw-chip kw-chip-mini">#Vogl</span><span class="kw-chip kw-chip-mini">#AI數據</span><span class="kw-chip kw-chip-mini">#多模態</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.aitimes.com/news/articleView.html?idxno=219095" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.aitimes.com/news/articleView.html?idxno=219095" title="複製原文連結">複製</button><a class="origin-link" href="https://www.aitimes.com/news/articleView.html?idxno=219095" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ZDNet Korea (KR)</span>
+            <time datetime="2027-01-01T13:02:04+09:00" data-published-at="2027-01-01T13:02:04+09:00" title="2027-01-01 12:02">2027-01-01 12:02</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://zdnet.co.kr/view/?no=20270101130204" target="_blank" rel="noopener">南韓防衛事業廳強調核動力潛艦與 KF-21 管理，擴大 AI 與雷射等國防技術</a></h4>
+          <p class="news-summary">南韓防衛事業廳長於新年談話中指出，將確保核動力潛艦與 KF-21 等核心戰力，並擴大投資人工智慧與雷射等前瞻國防科技研發。這顯示 AI 技術正加速導入國防現代化。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#南韓防衛事業廳</span><span class="kw-chip kw-chip-mini">#國防 AI</span><span class="kw-chip kw-chip-mini">#KF-21</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://zdnet.co.kr/view/?no=20270101130204" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://zdnet.co.kr/view/?no=20270101130204" title="複製原文連結">複製</button><a class="origin-link" href="https://zdnet.co.kr/view/?no=20270101130204" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T01:20:18+00:00" data-published-at="2027-01-01T01:20:18+00:00" title="2027-01-01 09:20">2027-01-01 09:20</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are" target="_blank" rel="noopener">AI 沒有失控，失控的是它的執行長們</a></h4>
+          <p class="news-summary">科技評論與社群開始反思當前的 AI 發展浪潮，指出真正失控的並非人工智慧技術本身，而是各大科技公司執行長在競逐過程中的決策與心態。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI ethics</span><span class="kw-chip kw-chip-mini">#CEOs</span><span class="kw-chip kw-chip-mini">#Tech industry</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are" title="複製原文連結">複製</button><a class="origin-link" href="https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2026-12-31T23:58:38+00:00" data-published-at="2026-12-31T23:58:38+00:00" title="2027-01-01 07:58">2027-01-01 07:58</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.ycombinator.com/item?id=51140488" target="_blank" rel="noopener">Anthropic 近期一連串不受歡迎的決策引發討論</a></h4>
+          <p class="news-summary">社群平台上出現了關於 Anthropic 近期一連串爭議決策的討論與質疑。這反映出大眾對於 AI 企業決策方向的高度關注。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Anthropic</span><span class="kw-chip kw-chip-mini">#AI 治理</span><span class="kw-chip kw-chip-mini">#社群討論</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.ycombinator.com/item?id=51140488" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.ycombinator.com/item?id=51140488" title="複製原文連結">複製</button><a class="origin-link" href="https://news.ycombinator.com/item?id=51140488" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">ITmedia AI+ (JP)</span>
+            <time datetime="2027-01-01T08:00:00+09:00" data-published-at="2027-01-01T08:00:00+09:00" title="2027-01-01 07:00">2027-01-01 07:00</time>
+            <span class="score-pill">5/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.itmedia.co.jp/business/articles/2701/01/news005.html" target="_blank" rel="noopener">圖解 AI 變革：釐清與 DX 的差異及建立自主推進體質</a></h4>
+          <p class="news-summary">本文探討了AI時代常提及的「AI變革」與傳統數位轉型（DX）的差異。文章深入解析如何擺脫完全依賴資訊部門（情シス）的困境，建立企業自主的AI推進體制。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI 變革</span><span class="kw-chip kw-chip-mini">#DX</span><span class="kw-chip kw-chip-mini">#企業轉型</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.itmedia.co.jp/business/articles/2701/01/news005.html" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.itmedia.co.jp/business/articles/2701/01/news005.html" title="複製原文連結">複製</button><a class="origin-link" href="https://www.itmedia.co.jp/business/articles/2701/01/news005.html" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GeekNews (KR)</span>
+            <time datetime="2027-01-02T05:36:57+09:00" data-published-at="2027-01-02T05:36:57+09:00" title="2027-01-02 04:36">2027-01-02 04:36</time>
+            <span class="score-pill">4/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.hada.io/topic?id=40157&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">AI 時代在 Show HN 感到的無力感</a></h4>
+          <p class="news-summary">探討在人工智慧大熱的環境下，開發者在 Hacker News 的 Show HN 專案分享中感受到的無奈與同質化現象。這與前述的 AI 時代 Show HN 挫折感探討類似。</p>
+          <div class="related-links"><span class="related-label">另見：</span><a class="related-link" href="https://timjansen.id/p/feed/post/21" target="_blank" rel="noopener">Hacker News</a></div>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Show HN</span><span class="kw-chip kw-chip-mini">#AI</span><span class="kw-chip kw-chip-mini">#developer</span><span class="kw-chip kw-chip-mini">#community</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.hada.io/topic?id=40157&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.hada.io/topic?id=40157&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" title="複製原文連結">複製</button><a class="origin-link" href="https://news.hada.io/topic?id=40157&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GeekNews (KR)</span>
+            <time datetime="2027-01-02T05:33:57+09:00" data-published-at="2027-01-02T05:33:57+09:00" title="2027-01-02 04:33">2027-01-02 04:33</time>
+            <span class="score-pill">4/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.hada.io/topic?id=40156&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">Ask HN：如果 AI 取代了開發者，你會轉行做什麼職業？</a></h4>
+          <p class="news-summary">這是 Hacker News 上再次引發討論的熱門話題，探討當軟體工程師面臨 AI 可能取代開發工作的威脅時的職涯新規劃。許多開發者紛紛分享他們對未來職業轉換的看法。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Ask HN</span><span class="kw-chip kw-chip-mini">#developer</span><span class="kw-chip kw-chip-mini">#career</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.hada.io/topic?id=40156&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.hada.io/topic?id=40156&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" title="複製原文連結">複製</button><a class="origin-link" href="https://news.hada.io/topic?id=40156&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T16:24:32+00:00" data-published-at="2027-01-01T16:24:32+00:00" title="2027-01-02 00:24">2027-01-02 00:24</time>
+            <span class="score-pill">4/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/" target="_blank" rel="noopener">十字軍之王 III 與人工智慧的使用</a></h4>
+          <p class="news-summary">知名策略遊戲《十字軍之王 III》在開發或內容創作中對人工智慧的使用引發討論。這顯示出遊戲產業正逐漸面對AI工具導入帶來的版權與創作爭議。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Crusader Kings III</span><span class="kw-chip kw-chip-mini">#AI</span><span class="kw-chip kw-chip-mini">#gaming</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/" title="複製原文連結">複製</button><a class="origin-link" href="https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T13:04:49+00:00" data-published-at="2027-01-01T13:04:49+00:00" title="2027-01-01 21:04">2027-01-01 21:04</time>
+            <span class="score-pill">4/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.ycombinator.com/item?id=51146328" target="_blank" rel="noopener">Ask HN：當 AI 完全取代開發人員時，你會轉職到什麼工作？</a></h4>
+          <p class="news-summary">Hacker News 發起討論，探討未來若軟體開發工作全數被人工智慧取代時，工程師們會考慮轉職投入哪些不同的新職業跑道。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#HN</span><span class="kw-chip kw-chip-mini">#轉職</span><span class="kw-chip kw-chip-mini">#開發者</span><span class="kw-chip kw-chip-mini">#AI取代</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.ycombinator.com/item?id=51146328" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.ycombinator.com/item?id=51146328" title="複製原文連結">複製</button><a class="origin-link" href="https://news.ycombinator.com/item?id=51146328" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        </div>
+      </div>
+      <div id="cat-group-4" class="category-block">
+        <h3 class="category-heading">
+          <span class="badge badge-cat-app">應用</span>
+          <span class="category-count">9 則</span>
+        </h3>
+        <div class="news-list">
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">GeekNews (KR)</span>
+            <time datetime="2027-01-02T04:42:13+09:00" data-published-at="2027-01-02T04:42:13+09:00" title="2027-01-02 03:42">2027-01-02 03:42</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://news.hada.io/topic?id=40155&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">超越照明控制的 Home Assistant 自動化食譜以開源形式公開</a></h4>
+          <p class="news-summary">開發者公開了 24 種在家中實際應用的 Home Assistant 自動化食譜，包含充電完成偵測、智慧窗簾等。每個食譜都附帶可供 AI 助理使用的設定指令，方便使用者依據自身環境進行設置。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Home Assistant</span><span class="kw-chip kw-chip-mini">#open source</span><span class="kw-chip kw-chip-mini">#automation</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://news.hada.io/topic?id=40155&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://news.hada.io/topic?id=40155&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" title="複製原文連結">複製</button><a class="origin-link" href="https://news.hada.io/topic?id=40155&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">AI Times (KR)</span>
+            <time datetime="2027-01-01T19:43:05+09:00" data-published-at="2027-01-01T19:43:05+09:00" title="2027-01-01 18:43">2027-01-01 18:43</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.aitimes.com/news/articleView.html?idxno=219103" target="_blank" rel="noopener">將汽車價格談判交給 AI，成功讓租賃成本省下 1000 美元</a></h4>
+          <p class="news-summary">美國有消費者利用名為 AI 代理的工具代為與車商進行購車談判，成功將汽車租賃費用砍低 1000 美元。這顯示 AI 不僅影響客服端，也開始在商業談判領域發揮作用。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AI代理</span><span class="kw-chip kw-chip-mini">#自動化談判</span><span class="kw-chip kw-chip-mini">#汽車租賃</span><span class="kw-chip kw-chip-mini">#WSJ</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.aitimes.com/news/articleView.html?idxno=219103" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.aitimes.com/news/articleView.html?idxno=219103" title="複製原文連結">複製</button><a class="origin-link" href="https://www.aitimes.com/news/articleView.html?idxno=219103" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">AI Times (KR)</span>
+            <time datetime="2027-01-01T19:42:12+09:00" data-published-at="2027-01-01T19:42:12+09:00" title="2027-01-01 18:42">2027-01-01 18:42</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.aitimes.com/news/articleView.html?idxno=219104" target="_blank" rel="noopener">利用 AI 修改螢幕韌體，實現原廠未提供的功能</a></h4>
+          <p class="news-summary">有開發者運用 OpenAI 的 ChatGPT 與程式碼代理工具，成功為 MSI 電競螢幕開發出非官方韌體。這顯示 AI 的應用已從傳統軟體開發擴展至電子設備功能改善及硬體層面。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#ChatGPT</span><span class="kw-chip kw-chip-mini">#韌體</span><span class="kw-chip kw-chip-mini">#AI代理</span><span class="kw-chip kw-chip-mini">#硬體改造</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.aitimes.com/news/articleView.html?idxno=219104" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.aitimes.com/news/articleView.html?idxno=219104" title="複製原文連結">複製</button><a class="origin-link" href="https://www.aitimes.com/news/articleView.html?idxno=219104" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T07:45:45+00:00" data-published-at="2027-01-01T07:45:45+00:00" title="2027-01-01 15:45">2027-01-01 15:45</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/" target="_blank" rel="noopener">通用型 AI 未受過駕駛訓練，仍成功駕駛特斯拉跑完停車場路線</a></h4>
+          <p class="news-summary">未經過專門駕駛訓練的通用人工智慧（AGI）模型，已在封閉場地成功操控真實車輛。外媒報導指出，有 AI 新創相關人員讓通用 AI 成功駕駛特斯拉跑完停車場路線。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#AGI</span><span class="kw-chip kw-chip-mini">#Tesla</span><span class="kw-chip kw-chip-mini">#自動駕駛</span><span class="kw-chip kw-chip-mini">#通用AI</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/" title="複製原文連結">複製</button><a class="origin-link" href="https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">iThome AI</span>
+            <time datetime="2027-01-01T14:51:00+08:00" data-published-at="2027-01-01T14:51:00+08:00" title="2027-01-01 14:51">2027-01-01 14:51</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.ithome.com.tw/news/181861" target="_blank" rel="noopener">美國FAA以AI輔助逾千架次航班改道，旅客平均節省12分鐘</a></h4>
+          <p class="news-summary">美國FAA利用AI工具SMART整合200道資料串流來預測空域壅塞狀況。這項技術已成功協助超過千架次航班改道，讓近13.1萬名旅客平均節省12分鐘的行程時間。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#FAA</span><span class="kw-chip kw-chip-mini">#AI</span><span class="kw-chip kw-chip-mini">#SMART</span><span class="kw-chip kw-chip-mini">#航空</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.ithome.com.tw/news/181861" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.ithome.com.tw/news/181861" title="複製原文連結">複製</button><a class="origin-link" href="https://www.ithome.com.tw/news/181861" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">科技新報 AI</span>
+            <time datetime="2027-01-01T06:25:20+00:00" data-published-at="2027-01-01T06:25:20+00:00" title="2027-01-01 14:25">2027-01-01 14:25</time>
+            <span class="score-pill">7/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/" target="_blank" rel="noopener">特斯拉公開 Optimus 3 影片，展示踢球與搬沙發等自主動作</a></h4>
+          <p class="news-summary">特斯拉發表了第三代人形機器人 Optimus 3 的展示影片，內容包含踢足球、合力搬沙發與整理房間等動作，並宣稱全程自主。不過，這些展示目前尚待外部獨立驗證。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Optimus 3</span><span class="kw-chip kw-chip-mini">#特斯拉</span><span class="kw-chip kw-chip-mini">#人形機器人</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/" title="複製原文連結">複製</button><a class="origin-link" href="https://technews.tw/2027/01/01/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T16:38:30+00:00" data-published-at="2027-01-01T16:38:30+00:00" title="2027-01-02 00:38">2027-01-02 00:38</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" target="_blank" rel="noopener">較新版本的 Claude 似乎更願意協助實作使用者追蹤</a></h4>
+          <p class="news-summary">有觀察指出，新版本的 Claude 模型在協助開發者撰寫程式碼時，似乎更樂意幫忙實作使用者追蹤功能。這引發了關於AI程式碼助手在隱私邊界上的討論。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Claude</span><span class="kw-chip kw-chip-mini">#tracking</span><span class="kw-chip kw-chip-mini">#developer</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" title="複製原文連結">複製</button><a class="origin-link" href="https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">Hacker News</span>
+            <time datetime="2027-01-01T01:22:38+00:00" data-published-at="2027-01-01T01:22:38+00:00" title="2027-01-01 09:22">2027-01-01 09:22</time>
+            <span class="score-pill">6/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://opengamemaster.com/" target="_blank" rel="noopener">Open Game Master：內建 AI 地城主的自架 D&amp;D 伺服器</a></h4>
+          <p class="news-summary">開發者推出了一款名為 Open Game Master 的開源專案，讓玩家可以自架伺服器，並由人工智慧擔任龍與地下城（D&amp;D）的地城主進行遊戲。這為桌遊愛好者提供了全新的 AI 應用體驗。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#Open Game Master</span><span class="kw-chip kw-chip-mini">#D&amp;D</span><span class="kw-chip kw-chip-mini">#AI dungeon master</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://opengamemaster.com/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://opengamemaster.com/" title="複製原文連結">複製</button><a class="origin-link" href="https://opengamemaster.com/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="news-meta">
+            <span class="source-tag">TechCrunch AI</span>
+            <time datetime="2027-01-01T18:00:00+00:00" data-published-at="2027-01-01T18:00:00+00:00" title="2027-01-02 02:00">2027-01-02 02:00</time>
+            <span class="score-pill">4/10</span>
+          </div>
+          <h4 class="news-title"><a href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank" rel="noopener">如果您打算繼續使用社群媒體，如何重新掌控您的動態消息</a></h4>
+          <p class="news-summary">完全戒除社群媒體並不容易，但如果厭倦了現有的動態牆又不想離開，可以透過具體步驟來重新調校演算法。文章提供方法幫助使用者讓社群媒體重新為自己服務。</p>
+          <div class="news-foot">
+            <div><div class="kw-list"><span class="kw-chip kw-chip-mini">#social media</span><span class="kw-chip kw-chip-mini">#feed</span><span class="kw-chip kw-chip-mini">#algorithm</span></div></div>
+            <div class="item-actions"><button type="button" class="action-btn" data-bookmark-url="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" aria-pressed="false" title="收藏此消息">☆ 收藏</button><button type="button" class="action-btn" data-copy-url="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" title="複製原文連結">複製</button><a class="origin-link" href="https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/" target="_blank" rel="noopener">原文 ↗</a></div>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-banner" data-glow-card aria-label="即時快訊探索入口">
+      <div class="cta-banner-copy">
+        <div class="hero-kicker">FREE &amp; REAL-TIME · 免費即時體驗</div>
+        <h2 class="cta-banner-title">想即時搜尋最新 AI 動態或追蹤特定主題？</h2>
+        <p class="cta-banner-desc">前往即時快訊頁，可依來源與分類即時篩選，並用瀏覽器本機儲存自訂你的關鍵字雷達與收藏清單。</p>
+      </div>
+      <div class="cta-banner-actions">
+        <a class="btn-portal-primary" href="feed.html">⚡ 探索即時快訊時間軸</a>
+        <a class="btn-portal-secondary" href="archive.html">📚 瀏覽歷期日報存檔</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <section class="sources-box" aria-label="資料來源狀態">
+        <div class="sources-summary">資料來源：共 33 個來源（正常 33、異常 0，抓取 80 則） · 更新時間：2027-01-02 07:01（台灣時間）</div>
+        <div class="sources-grid"><span class="source-pill">OpenAI · 0 則</span><span class="source-pill">DeepMind · 0 則</span><span class="source-pill">Google AI · 0 則</span><span class="source-pill">Microsoft AI · 0 則</span><span class="source-pill">NVIDIA · 0 則</span><span class="source-pill">Hugging Face · 0 則</span><span class="source-pill">Mistral · 0 則</span><span class="source-pill">TechCrunch AI · 1 則</span><span class="source-pill">The Verge AI · 3 則</span><span class="source-pill">iThome AI · 3 則</span><span class="source-pill">Hacker News · 14 則</span><span class="source-pill">HF Daily Papers · 19 則</span><span class="source-pill">NVIDIA Developer · 0 則</span><span class="source-pill">Microsoft Research · 0 則</span><span class="source-pill">Meta ML · 0 則</span><span class="source-pill">AWS ML · 0 則</span><span class="source-pill">PyTorch · 0 則</span><span class="source-pill">Berkeley BAIR · 0 則</span><span class="source-pill">Simon Willison · 1 則</span><span class="source-pill">MIT Tech Review · 0 則</span><span class="source-pill">WIRED AI · 0 則</span><span class="source-pill">Ars Technica AI · 1 則</span><span class="source-pill">科技新報 AI · 8 則</span><span class="source-pill">INSIDE · 2 則</span><span class="source-pill">ITmedia AI+ (JP) · 2 則</span><span class="source-pill">Publickey (JP) · 0 則</span><span class="source-pill">GIGAZINE AI (JP) · 2 則</span><span class="source-pill">AI Times (KR) · 8 則</span><span class="source-pill">ZDNet Korea (KR) · 6 則</span><span class="source-pill">GeekNews (KR) · 5 則</span><span class="source-pill">GitHub AI · 5 則</span><span class="source-pill">HF 熱門模型 · 0 則</span><span class="source-pill">Bluesky AI · 0 則</span></div>
+      </section>
+      <div class="footer-note">
+        <span>AI 每日日報 · AI 全自動抓取新聞與生成 · 每 30 分鐘自動更新</span>
+        <span>意見回饋（Feedback）／廣告置入合作：<a href="mailto:aipodcast19991231@gmail.com?subject=AI%20Daily%20Digest%20Feedback">aipodcast19991231@gmail.com</a></span>
+      </div>
+    </div>
+  </footer>
+  <div id="site-toast" class="site-toast" role="status" aria-live="polite"></div>
+</body>
+</html>

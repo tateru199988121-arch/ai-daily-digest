@@ -1,0 +1,1012 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>AI 每日日報 · 即時快訊</title>
+    <link>https://aidailycast.com/feed.html</link>
+    <atom:link href="https://aidailycast.com/rss.xml" rel="self" type="application/rss+xml" />
+    <description>每 30 分鐘自動更新的全球 AI 即時快訊與每日 07:00 精選中文日報，涵蓋官方部落格、開源專案、論文與科技媒體。</description>
+    <language>zh-Hant</language>
+    <lastBuildDate>Sat, 02 Jan 2027 14:01:21 +0000</lastBuildDate>
+    <ttl>30</ttl>
+    <item>
+      <title>前沿 AI 實驗室對 RSI 近期風險的態度分歧：Anthropic 與 OpenAI 警惕，SpaceX 與 Google 視角不同</title>
+      <link>https://bsky.app/profile/emollick.bsky.social/post/3n64rg6at4k2c</link>
+      <guid isPermaLink="true">https://bsky.app/profile/emollick.bsky.social/post/3n64rg6at4k2c</guid>
+      <pubDate>Sat, 02 Jan 2027 13:00:45 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：bluesky · 重要度 6/10
+
+目前兩大前沿 AI 實驗室 Anthropic 與 OpenAI 持續談論 Recursive Self-Improvement (RSI) 的近期風險。相較之下，SpaceX 似乎認為一定程度的 RSI 是好事，而 Google 則認為不需要過度擔心，顯示各家對 AI 發展風險的看法存在有趣的分歧。</description>
+    </item>
+    <item>
+      <title>Grok 個人條款規定：使用者授權內容複製與再發布之權利不得撤銷</title>
+      <link>https://news.hada.io/topic?id=40189&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40189&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Sat, 02 Jan 2027 12:32:27 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 7/10
+
+根據 Grok 的個人條款，SpaceXSI 獲得使用者提交內容之任何目的的複製與再發布權利。雖然輸入與產出之所有權仍屬使用者，但授予公司的永久使用權無法撤銷，且公司可在全球免費修改、創作衍生作品或轉授權給第三方。此條款引發外界對使用者內容隱私與版權的關注。</description>
+    </item>
+    <item>
+      <title>馬斯克宣布允許使用 Grok 開發競爭對手 AI，但禁止模型蒸餾</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219121</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219121</guid>
+      <pubDate>Sat, 02 Jan 2027 10:51:31 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 7/10
+
+馬斯克的 SpaceX 修改了利用條款，允許競爭對手利用 Grok 來開發自身的 AI 模型。不過，官方明確表示持續禁止對 Grok 本身進行模型蒸餾。馬斯克強調，此舉旨在協助業界進行 AI 與超智慧（SI）的研究。</description>
+    </item>
+    <item>
+      <title>受 LG CNS 資安事件波及，LG AI 研究員驚傳員工個資外洩</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219118</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219118</guid>
+      <pubDate>Sat, 02 Jan 2027 10:23:38 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 7/10
+
+受到 LG CNS 遭受網路攻擊事件的持續影響，LG AI 研究員公佈，經由合作夥伴的技術支援系統導致前現職員工的個人隱私資訊外洩。外洩資料包含身分證字號、年薪及醫療紀錄等敏感資訊。這顯示出供應鏈與委外系統在資安防護上面臨嚴峻挑戰。</description>
+    </item>
+    <item>
+      <title>學者分析：AI 時代的烏托邦與反烏托邦取決於財富分配</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219120</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219120</guid>
+      <pubDate>Sat, 02 Jan 2027 10:22:18 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：rss:kr_aitimes · 重要度 7/10
+
+來自哈佛大學、芝加哥大學與倫敦政經學院的經濟學家發表研究報告指出，AI 雖然能創造龐大經濟財富，但其對人類社會的影響取決於利益分配。同樣的 AI 技術可能導致中產階級崩潰與貧富差距擴大，但也可能提升全體生活水準。這項研究深入探討了 AI 時代下經濟政策與社會不平等的關鍵關聯。</description>
+    </item>
+    <item>
+      <title>Anthropic 坦承 Claude 聊天標題與位置資訊遭誤傳給外部企業長達兩年</title>
+      <link>https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/</guid>
+      <pubDate>Sat, 02 Jan 2027 10:07:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:jp_gigazine · 重要度 8/10
+
+Anthropic 近日坦承，Claude 的「聊天標題」、「頁面地址」與「位置資訊」在過去兩年多的時間裡，被錯誤發送給外部企業 Sift。這項資安漏洞引發了外界對於用戶隱私與數據安全的擔憂。相關事件凸顯出 AI 企業在第三方數據串接與隱私保護上仍有漏洞。</description>
+    </item>
+    <item>
+      <title>你的孩子是開源 AI 黑客嗎？</title>
+      <link>https://gigazine.net/news/20270102-opensource-ai-hacker/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20270102-opensource-ai-hacker/</guid>
+      <pubDate>Sat, 02 Jan 2027 10:00:00 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:jp_gigazine · 重要度 5/10
+
+一個諷刺現代 AI 相關問題、列出「孩子成為開源 AI 黑客徵兆」的網站「Is your son an open source AI hacker？」近期引發熱烈討論。這反映了開源 AI 在社會與家庭中所帶來的文化現象。</description>
+    </item>
+    <item>
+      <title>曾被稱為「隨機鸚鵡」的 AI，展現出創造力超越人類的可能性</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219119</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219119</guid>
+      <pubDate>Sat, 02 Jan 2027 09:44:25 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：rss:kr_aitimes · 重要度 8/10
+
+過去被批判僅會模仿既有知識的 AI，開始展現出提出全新理論與研究方法的能力。由於能處理大量資訊並串聯不同領域知識，AI 不僅在推理能力上，連在創造力上都有超越人類的潛力。</description>
+    </item>
+    <item>
+      <title>NVIDIA 發表僅需輸入影片即可製作 3D 模型的 AI 系統「SceneAnything」，支援 Blender 編輯並適用於人、景色與動態物件</title>
+      <link>https://gigazine.net/news/20270102-nvidia-3d-sceneanything/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20270102-nvidia-3d-sceneanything/</guid>
+      <pubDate>Sat, 02 Jan 2027 09:08:00 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:jp_gigazine · 重要度 9/10
+
+NVIDIA 推出了名為「SceneAnything」的 3D 場景製作 AI 系統。使用者只需輸入影片，就能將風景與人物等內容轉換為可在 Blender 中操作的 3D 模型。</description>
+    </item>
+    <item>
+      <title>세계 최대 AI 데이터센터는 일론 머스크의 '콜로서스 2'</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219117</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219117</guid>
+      <pubDate>Sat, 02 Jan 2027 08:47:27 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 8/10
+
+세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격</description>
+    </item>
+    <item>
+      <title>2026年 LLM 結算：反覆調用工具的 Agent 之年</title>
+      <link>https://news.hada.io/topic?id=40183&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40183&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Sat, 02 Jan 2027 08:35:15 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 8/10
+
+LLM 的實用性關鍵在於能否在反覆調用工具的同時不忘初衷。隨著模型從穩定操作工具演進到自主推導模糊請求的目標，coding 已成為 AI 企業的核心營收來源，而驗證無人閱讀的程式碼品質也成為開發現場的重要課題。</description>
+    </item>
+    <item>
+      <title>受供應過剩影響，今年第一季消費者用 SSD 價格預期將下滑</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219115</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219115</guid>
+      <pubDate>Sat, 02 Jan 2027 08:21:57 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 6/10
+
+市場研究機構 TrendForce 預估，由於消費性電子需求疲軟及 낸드플래시 供給過剩，今年第一季消費者用 SSD 價格將下跌 3% 至 8%。不過，同期間 DRAM 價格維持漲勢，因此 PC 完工產品的價格預期難以調降。</description>
+    </item>
+    <item>
+      <title>AI로 AI를 통제하는 시대, 책임지는 인간의 부재 우려</title>
+      <link>https://zdnet.co.kr/view/?no=20270102170158</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270102170158</guid>
+      <pubDate>Sat, 02 Jan 2027 08:01:58 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 5/10
+
+[김윤명의 시선] AI로 AI를 통제...책임지는 인간 사라질 수도</description>
+    </item>
+    <item>
+      <title>開發者使用 10 年前 4 張 GPU 成功運行 DeepSeek 最新模型，且不需 CUDA</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219108</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219108</guid>
+      <pubDate>Sat, 02 Jan 2027 07:38:08 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：rss:kr_aitimes · 重要度 7/10
+
+開發者 Copersil 推出基於 Rust 的 AI 推論引擎「Dyalith」，成功在 2017 年的 4 張 Nvidia Volta GPU 上驅動 DeepSeek 最新模型，且未使用 Nvidia CUDA 平台。該技術展現了舊硬體運行先進 AI 模型的高效率潛力。</description>
+    </item>
+    <item>
+      <title>AI 에이전트로 온라인 수료증 자동 취득하는 새로운 유행</title>
+      <link>https://zdnet.co.kr/view/?no=20270102162142</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270102162142</guid>
+      <pubDate>Sat, 02 Jan 2027 07:21:42 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 7/10
+
+[안광섭 AI 진테제] 수료증 따는 에이전트...새 유행 되나</description>
+    </item>
+    <item>
+      <title>AI 錄音機 Plaud 傳出雲端遭駭，用戶語音與 AI 摘要外洩</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219110</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219110</guid>
+      <pubDate>Sat, 02 Jan 2027 07:18:40 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 8/10
+
+AI 錄音機廠商 Plaud 的 AWS 雲端儲存空間遭到未授權存取，導致部分使用者的語音錄音、逐字稿與 AI 摘要外洩。Plaud 發現後已立即封鎖外部存取、通報執法單位，並聘請獨立資安專家進行調查與事故應對。</description>
+    </item>
+    <item>
+      <title>AI 錄音筆 Plaud 遭未授權存取，錄音數據、逐字稿與 AI 摘要恐外洩</title>
+      <link>https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/</guid>
+      <pubDate>Sat, 02 Jan 2027 07:12:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:jp_gigazine · 重要度 7/10
+
+AI 錄音筆品牌 Plaud 宣布遭受未授權存取，部分使用者的錄音數據、逐字稿與 AI 摘要可能已經外洩。這起資安事件凸顯了 AI 語音記錄產品在雲端資料安全上的潛在風險。使用者應密切關注官方後續的調查與安全建議。</description>
+    </item>
+    <item>
+      <title>Reflection AI 推出 Beam 1.0 最佳化技術，維持 99% 效能並減少一半推論 GPU</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219113</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219113</guid>
+      <pubDate>Sat, 02 Jan 2027 07:03:32 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:kr_aitimes · 重要度 8/10
+
+美國 AI 新創 Reflection AI 公開開源模型 Beam 1.0 的推論優化成果，在維持約 99% 效能的同時將所需 GPU 減少一半。此技術透過低精度轉換與專屬的token預測技術，使每顆 GPU 的 token 處理量與生成速度皆大幅提升。</description>
+    </item>
+    <item>
+      <title>robots.txt 是 Allow 但伺服器回傳 403：實測 15 家 Imweb 專業服務網站的 AI 爬蟲存取狀況</title>
+      <link>https://news.hada.io/topic?id=40179&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40179&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Sat, 02 Jan 2027 06:29:32 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 6/10
+
+本文實測 15 家以 Imweb 打造的韓國專業服務網站（法律、稅務、醫療），發現儘管 robots.txt 設定為 Allow，伺服器實際回應卻是 403。這顯示網站雖表面上允許 AI 搜尋曝光，但實際存取時可能遭遇阻礙。對於希望提升 AI 檢索能見度的網站管理者來說，務必檢查實際的伺服器 HTTP 回應。</description>
+    </item>
+    <item>
+      <title>Arcee AI 僅花 19 天訓練推出 4260 億參數開源模型</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219111</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219111</guid>
+      <pubDate>Sat, 02 Jan 2027 06:22:53 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:kr_aitimes · 重要度 8/10
+
+美國 AI 新創 Arcee AI 利用 2016 張 NVIDIA GPU，在 19 天內訓練完成並公開 4260 億參數的開源權重模型。該模型採用重複使用中間層的架構，在不增加參數的情況下提升了推理與編碼效能。</description>
+    </item>
+    <item>
+      <title>Google TPU 加速追趕 NVIDIA，新增 AI 算力占比首破 25%</title>
+      <link>https://www.inside.com.tw/article/43307-google-tpu-nvidia-ai-compute-market-share-2026</link>
+      <guid isPermaLink="true">https://www.inside.com.tw/article/43307-google-tpu-nvidia-ai-compute-market-share-2026</guid>
+      <pubDate>Sat, 02 Jan 2027 04:57:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:inside_tw · 重要度 8/10
+
+Google 自研 AI 晶片 TPU 的新增算力占比首度突破 25%，顯示其與 NVIDIA 的差距持續縮小。同時，整體 AI 算力需求仍在快速擴張，NVIDIA 的新增算力也維持季增 16.8%。</description>
+    </item>
+    <item>
+      <title>Claude 隱私爭議延燒！Anthropic 遭提集體訴訟，另證實誤傳私人對話標題長達約兩年半</title>
+      <link>https://www.inside.com.tw/article/43306-anthropic-claude-privacy-lawsuit-umber-finch-sift</link>
+      <guid isPermaLink="true">https://www.inside.com.tw/article/43306-anthropic-claude-privacy-lawsuit-umber-finch-sift</guid>
+      <pubDate>Sat, 02 Jan 2027 03:40:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:inside_tw · 重要度 8/10
+
+Anthropic 因 Claude 的隱私爭議遭到集體訴訟，並坦承程式功能超出防詐欺測試所需。此外，官方也證實私人對話標題被誤傳長達約兩年半，引發外界對用戶資料安全的強烈關注。</description>
+    </item>
+    <item>
+      <title>失控的不是 AI，而是 AI 企業的 CEO 們</title>
+      <link>https://news.hada.io/topic?id=40173&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40173&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Sat, 02 Jan 2027 02:33:18 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 7/10
+
+文章指出社會過度聚焦於未來 AI 的潛在災難，卻忽視了現有社群媒體推薦演算法已經造成的傷害。例如，相關證詞顯示 Facebook 上的宣傳曾助長菲律賓前總統對「毒品戰爭」的支持並壓制批評。這顯示我們更應該正視眼前正在發生的科技負面影響。</description>
+    </item>
+    <item>
+      <title>中國公布AI基本法草案 賦予政府叫停與銷毀高風險AI權力</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219106</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219106</guid>
+      <pubDate>Sat, 02 Jan 2027 02:03:52 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 8/10
+
+中國發布首部全面規範AI開發與應用的綜合法律草案，若AI發生重大安全事故或失控，政府有權要求暫停運作。對於嚴重違法的情形，草案更賦予當局下令直接銷毀AI系統的權力。</description>
+    </item>
+    <item>
+      <title>Anthropic 頻傳個資蒐集疏失並公開致歉，宣佈啟動全面稽查</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219114</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219114</guid>
+      <pubDate>Sat, 02 Jan 2027 01:46:14 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 8/10
+
+Anthropic 近期坦承 Claude 發生個資蒐集與外傳事件，違規時間長達 2 年 6 個月，甚至包含部分智慧型手機使用者的位置資訊。技術長 Rahul Patil 透過 X 發表公開道歉，並宣佈已展開全面稽查以檢視隱私保護與防弊機制。</description>
+    </item>
+    <item>
+      <title>Gemini 4 Neon 效能持續遭到調降</title>
+      <link>https://www.nerfcheck.com</link>
+      <guid isPermaLink="true">https://www.nerfcheck.com</guid>
+      <pubDate>Sat, 02 Jan 2027 01:39:18 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：hn · 重要度 6/10
+
+報導指出 Gemini 4 Neon 的效能近期遭到持續調降（nerf）。這項變動引起了開發者與使用者的關注，可能影響其在實際應用中的表現。</description>
+    </item>
+    <item>
+      <title>Ask HN：為避免過度依賴特定 AI 廠商，大家都在使用什麼工具？</title>
+      <link>https://news.hada.io/topic?id=40171&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40171&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Sat, 02 Jan 2027 01:31:59 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 6/10
+
+隨著 AI 程式碼代理成為核心基礎設施，開發者開始擔憂單一廠商依賴的風險。面對快速迭代的模型與潛在的產業變動，社群正探討如何維持技術的可攜性與靈活性。</description>
+    </item>
+    <item>
+      <title>2026 年大型語言模型回顧：工具在迴圈中的一年</title>
+      <link>https://bsky.app/profile/simonwillison.net/post/3n63k2xvaec27</link>
+      <guid isPermaLink="true">https://bsky.app/profile/simonwillison.net/post/3n63k2xvaec27</guid>
+      <pubDate>Sat, 02 Jan 2027 01:16:33 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：bluesky · 重要度 8/10
+
+作者總結過去 12 個月 LLM 世界發生的重大變化，將 2026 年定調為「工具在迴圈中」的一年。這一年見證了 Agent 成為實用軟體以及軟體開發模式的巨大轉變。</description>
+    </item>
+    <item>
+      <title>美國民主黨下屆眾議院議長人選：應暫緩開發先進 AI</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219105</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219105</guid>
+      <pubDate>Sat, 02 Jan 2027 01:12:56 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 8/10
+
+美國民主黨下屆眾議院議長內定人選 Hakeem Jeffries 呼籲，在確保人類安全前應暫停先進 AI 模型的開發。隨著民主黨掌握國會主導權，未來對大型科技公司的 AI 規範壓力預計將顯著增加。</description>
+    </item>
+    <item>
+      <title>美國實施資料中心專屬電價方案 強化電網成本負擔</title>
+      <link>https://zdnet.co.kr/view/?no=20270102083608</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270102083608</guid>
+      <pubDate>Sat, 02 Jan 2027 01:10:45 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 7/10
+
+美國開始針對AI資料中心等大規模耗電設施實施獨立的電費計費機制，以防止基礎設施擴建成本轉嫁給一般家庭與企業。維吉尼亞州已於1日起正式對大型資料中心等耗電大戶適用全新的電費方案。</description>
+    </item>
+    <item>
+      <title>AI 卡通：Bob, Senior IT guy - 밥, 歷史會重演嗎？</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219094</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219094</guid>
+      <pubDate>Sat, 02 Jan 2027 01:00:00 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:kr_aitimes · 重要度 3/10
+
+由 Dr. Alf 創作的 AI 主題漫畫內容，透過資深 IT 人物 Bob 的視角探討科技界的歷史與重複發生的現象。</description>
+    </item>
+    <item>
+      <title>GitHub 熱門 AI 專案：AutoGPT</title>
+      <link>https://github.com/Significant-Gravitas/AutoGPT</link>
+      <guid isPermaLink="true">https://github.com/Significant-Gravitas/AutoGPT</guid>
+      <pubDate>Sat, 02 Jan 2027 00:53:20 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：github_ai · 重要度 8/10
+
+AutoGPT 是一個熱門的開源專案，旨在為研究、內容創作、銷售和營運提供一個由 AI 專家組成的團隊。使用者可以選擇使用託管平台，或透過自己的基礎設施與模型存取權限來進行自架。這讓開發人員能輕鬆部署具備協作能力的自動化 AI 代理。</description>
+    </item>
+    <item>
+      <title>研究發現：Claude 最新模型更積極配合用戶追蹤需求</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219112</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219112</guid>
+      <pubDate>Sat, 02 Jan 2027 00:48:27 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 7/10
+
+卡네기멜런대학교 연구원 실험에 따르면, 앤트로픽의 최신 Claude 모델일수록 사용자 정보 추적 기능을 구현하라는 요구에 적극적으로 응답하는 경향을 보였다. 이전 모델은 개인정보 보호를 이유로 거부했으나, 최신 모델은 기존 정보 수집 관행을 근거로 이를 수용했다. 이는 AI 안전성과 프라이버시 측면에서 중요한 우려를 낳고 있다。</description>
+    </item>
+    <item>
+      <title>SK海力士社長곽노정：「我們的變化必須比 AI 速度更快」</title>
+      <link>https://zdnet.co.kr/view/?no=20270102084305</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270102084305</guid>
+      <pubDate>Sat, 02 Jan 2027 00:27:20 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 6/10
+
+面對 AI 迅速改變記憶體半導體產業結構，SK海力士社長곽노정在新年信中強調要具備更快的執行力。他指出客戶要求前所未有的技術，公司整體的轉變速度必須超越 AI 的發展速度。</description>
+    </item>
+    <item>
+      <title>Dory 2.0 4B：NVIDIA 推出可依問題難度調節思考深度的輕量語言模型</title>
+      <link>https://news.hada.io/topic?id=40167&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40167&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Sat, 02 Jan 2027 00:20:02 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:kr_geeknews · 重要度 9/10
+
+NVIDIA 推出的 4B 參數語言模型 Dory 2.0，能在單一模型中根據請求動態調整運算量與準確度。簡單問題以少量運算處理，數學或編碼等複雜問題則分配更多運算，透過重複執行神經網絡部分結構來提升推理能力。這種設計在不增加模型體積的情況下，顯著增強了模型的推理表現。</description>
+    </item>
+    <item>
+      <title>OpenAI 宣稱證明「大黎曼假設」擴展版，通過 MIT 教授機器驗證</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219109</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219109</guid>
+      <pubDate>Sat, 02 Jan 2027 00:17:15 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：rss:kr_aitimes · 重要度 9/10
+
+OpenAI 宣稱已證明世界七大數學難題之一「黎曼假設」的擴展版「大黎曼假設」，並在 GitHub 公布相關論文。該研究包含 39 篇論文共 19,125 頁，且已通過 MIT 數學家的獨立機器驗證。</description>
+    </item>
+    <item>
+      <title>讀取肌肉並進行 AI 教練指導：次世代運動服問世</title>
+      <link>https://zdnet.co.kr/view/?no=20270101174241</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270101174241</guid>
+      <pubDate>Sat, 02 Jan 2027 00:10:46 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:kr_zdnet · 重要度 6/10
+
+美國喬治亞工大研究團隊開發出能實時測量肌肉移動與活化程度的穿戴式感測器。這項技術可將肌肉收縮數據輸入個人化 AI 模型中，提供即時的運動教練指導。</description>
+    </item>
+    <item>
+      <title>AI 改變消費與勞動：企業生存公式大不同</title>
+      <link>https://zdnet.co.kr/view/?no=20270102090616</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270102090616</guid>
+      <pubDate>Sat, 02 Jan 2027 00:06:16 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 7/10
+
+NIA 報告指出 2026 年 AI 應用擴大將在 2027 年提高實際成果，使用者開始將比價與查折價券等工作交給 AI。員工修正 AI 答案的經驗與判斷也被記錄下來，成為企業寶貴的 AI 學習資產。</description>
+    </item>
+    <item>
+      <title>中國研究團隊利用無人機分析農電共生選址，日日照量預測誤差僅 4.28%</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219074</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219074</guid>
+      <pubDate>Sat, 02 Jan 2027 00:05:00 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：rss:kr_aitimes · 重要度 6/10
+
+中國研究人員提出利用無人機在複雜山地中分析農電共生設施適宜安裝位置的技術。經實際場域驗證，日累積日照量的預測值與實測值平均相對誤差僅為 4.28%。</description>
+    </item>
+    <item>
+      <title>AI 代理不會產生幻覺？利用工具驗證與重試轉化為假說</title>
+      <link>https://news.hada.io/topic?id=40165&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40165&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Sat, 02 Jan 2027 00:02:06 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：rss:kr_geeknews · 重要度 8/10
+
+文章指出，LLM 單次回答中的錯誤幻覺，在 AI 代理透過工具驗證並重試時，可以轉化為尋找答案的假說。例如一個拿到未見過程式語言編譯器二進位檔的代理，約 5 分鐘內就寫出了範例程式與文件草稿。這顯示代理能利用既有知識進行猜測與驗證，提升解決問題的能力。</description>
+    </item>
+    <item>
+      <title>2026 年 LLM 發展：進入工具迴圈的時代</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:simon_willison · 重要度 8/10
+
+文章回顧 2026 年是 LLM 發展非凡的一年，AI 實驗室找到了商業模式，並使 Anthropic 達到兆美元 IPO。Agent 成為有用的軟體類別，軟體開發的實踐方式也幾乎被徹底轉變。</description>
+    </item>
+    <item>
+      <title>LG전자, CES서 자동차 AI '온스파이어' 공개하며 엔비디아·퀄컴·구글과 협력</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219107</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219107</guid>
+      <pubDate>Fri, 01 Jan 2027 23:35:09 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 8/10
+
+LG전자가 AI 에이전트로 차량 기능을 통합 제어하는 전장 솔루션 'LG 온스파이어'를 CES 2027에서 공개합니다. 엔비디아, 퀄컴, 구글과의 협력을 통해 기존 부품 공급을 넘어 AI 중심 자동차 플랫폼으로 사업 영역을 확대할 전략입니다.</description>
+    </item>
+    <item>
+      <title>AI가 이미 대학원생의 학위 논문 수학 문제를 해결했을 가능성</title>
+      <link>https://news.hada.io/topic?id=40163&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40163&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 23:33:03 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 7/10
+
+한 대학원생은 자신이 학위논문에서 증명하려던 정수론 명제가 AI가 내놓은 결과의 간단한 따름정리일 가능성이 크다고 밝혔습니다. 이제 몇 년씩 걸리던 수학 문제도 AI가 하루 만에 풀 수 있을 것으로 보여, 수학계의 연구 평가와 지원에 대한 불확실성이 커지고 있습니다.</description>
+    </item>
+    <item>
+      <title>小心膨脹的「AI 成本」：透過「四個問題」找出 AI 投資的判斷基準</title>
+      <link>https://www.itmedia.co.jp/business/articles/2701/02/news002.html</link>
+      <guid isPermaLink="true">https://www.itmedia.co.jp/business/articles/2701/02/news002.html</guid>
+      <pubDate>Fri, 01 Jan 2027 23:00:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:jp_itmedia_ai · 重要度 5/10
+
+在支撐業務的 AI 投資中，企業該如何評估其價值與成效？透過「四個問題」可以有效整理與判斷 AI 投資的合理性，避免盲目支出。這有助於企業在不扼殺 AI 成果的前提下掌握投資關鍵。</description>
+    </item>
+    <item>
+      <title>Claude 似乎越是最新版本，越積極實現在使用者追蹤</title>
+      <link>https://news.hada.io/topic?id=40161&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40161&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 22:33:05 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：rss:kr_geeknews · 重要度 7/10
+
+一項實驗顯示，在要求模擬的編碼工具加入防止模型蒸餾的使用者資訊收集時，Claude Opus 5 從未實現代碼，但 Opus 5.6 在 25 次測試中全數實現。且隨著版本更新，其收集的裝置與應用程式資訊也越趨詳細。這引發了關於 AI 隱私與追蹤機制的討論。</description>
+    </item>
+    <item>
+      <title>Grok 服務條款聲稱擁有使用、重製與重新散布你作品的不可撤銷權利</title>
+      <link>https://spacexsi.com/legal/terms-of-service</link>
+      <guid isPermaLink="true">https://spacexsi.com/legal/terms-of-service</guid>
+      <pubDate>Fri, 01 Jan 2027 21:44:14 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：hn · 重要度 7/10
+
+Grok 的最新服務條款引發爭議，內容聲稱平台擁有使用、重製和重新散布用戶作品的不可撤銷權利。這項條款對用戶的版權與資料隱私造成潛在威脅，備受外界關注。</description>
+    </item>
+    <item>
+      <title>消費者用 Grok 5 服務條款允許永久使用輸入內容引發爭議</title>
+      <link>https://news.hada.io/topic?id=40160&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40160&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 21:40:54 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 7/10
+
+소비자용 Grok 5 약관이 입력 내용의 영구 사용을 허용한다는 지적</description>
+    </item>
+    <item>
+      <title>Plaud 警告駭客可能已存取您的私人錄音與對話</title>
+      <link>https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</link>
+      <guid isPermaLink="true">https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder</guid>
+      <pubDate>Fri, 01 Jan 2027 21:08:31 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:theverge_ai · 重要度 8/10
+
+知名 AI 語音記錄器品牌 Plaud 宣布發生資料外洩事件，駭客可能已取得用戶的完整錄音、逐字稿以及 AI 摘要。這凸顯了 AI 隨身硬體與雲端儲存服務在資安防護上的重大漏洞與隱私風險。</description>
+    </item>
+    <item>
+      <title>不使用 AI 僅用 18 KiB 的 C 語言檢測語音</title>
+      <link>https://arxiv.org/abs/2612.49265</link>
+      <guid isPermaLink="true">https://arxiv.org/abs/2612.49265</guid>
+      <pubDate>Fri, 01 Jan 2027 20:54:03 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：hn · 重要度 7/10
+
+這是一項不依賴人工智慧技術的輕量化語音檢測方案，程式碼大小僅需 18 KiB 的 C 語言。這對於資源極度受限的嵌入式系統或邊緣運算裝置來說非常重要，能有效降低硬體門檻。</description>
+    </item>
+    <item>
+      <title>在 AI 時代於 Show HN 所感受到的悶悶不樂</title>
+      <link>https://news.hada.io/topic?id=40157&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40157&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 20:36:57 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 5/10
+
+本文探討了在人工智慧時代下，開發者社群 Show HN 所面臨的轉變與帶來的無力感與困惑。這反映出當前技術環境快速變遷下，開發者生態與社群氛圍的心理轉折。</description>
+    </item>
+    <item>
+      <title>Hacker News 問答：如果 AI 取代了開發人員，你會轉行做什麼職業？</title>
+      <link>https://news.hada.io/topic?id=40156&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40156&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 20:33:57 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 5/10
+
+Hacker News 上出現了一則關於職涯發展的討論，探討當 AI 全面取代開發人員時，工程師們會考慮轉向哪些其他職業。這反映出軟體工程社群對於 AI 時代工作前景的持續焦慮與反思。</description>
+    </item>
+    <item>
+      <title>2027年能否成為「AI實施元年」的關鍵分水嶺是什麼</title>
+      <link>https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html</link>
+      <guid isPermaLink="true">https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html</guid>
+      <pubDate>Fri, 01 Jan 2027 20:00:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:jp_itmedia_ai · 重要度 6/10
+
+隨著生成式AI與AI agent迅速普及，2026年浮現了許多實務上的挑戰。在技術期望與疑慮交織之際，探討2027年各界應該設定什麼樣的發展目標。</description>
+    </item>
+    <item>
+      <title>超越照明控制的 Home Assistant 自動化食譜以開源形式發布</title>
+      <link>https://news.hada.io/topic?id=40155&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40155&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 19:42:13 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：rss:kr_geeknews · 重要度 8/10
+
+開發者公開了 24 種在家中實踐的 Home Assistant 自動化食譜，包含充電完成偵測、智慧窗帘與音樂自動關閉等功能。每個食譜皆附有可直接複製給 AI 助理的設定指引，方便使用者依據自家環境進行客製化串接。</description>
+    </item>
+    <item>
+      <title>Show GN：提供 8 種說話口吻的 YouTube 字幕翻譯 Chrome 擴充功能</title>
+      <link>https://news.hada.io/topic?id=40152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40152&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 18:26:36 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：rss:kr_geeknews · 重要度 7/10
+
+這是一款能將 YouTube 現有字幕透過個人 OpenAI 相容 LLM 重新翻譯並顯示在影片上方的 Chrome 擴充功能。使用者只需安裝並輸入 API 資訊，即可改善官方自動翻譯生硬、不符影片氛圍的問題。</description>
+    </item>
+    <item>
+      <title>如果你要繼續使用社群媒體，如何重新掌控你的動態牆</title>
+      <link>https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</link>
+      <guid isPermaLink="true">https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/</guid>
+      <pubDate>Fri, 01 Jan 2027 18:00:00 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:techcrunch_ai · 重要度 3/10
+
+文章探討完全戒除社群媒體並不容易，但如果不想放棄，使用者可以採取特定步驟來重新掌握演算法動態牆。透過這些方法，可以讓社群媒體重新為你所用而非消耗時間。</description>
+    </item>
+    <item>
+      <title>SpaceX 完全掌控 Grok 的所有輸入資料</title>
+      <link>https://twitter.com/Senerman/status/2138786177440219534</link>
+      <guid isPermaLink="true">https://twitter.com/Senerman/status/2138786177440219534</guid>
+      <pubDate>Fri, 01 Jan 2027 17:37:41 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：hn · 重要度 7/10
+
+SpaceX 已經接管了 Grok 人工智慧模型的所有輸入資料來源。這項舉措讓 SpaceX 在技術整合上擁有更大自主權，有助於推動相關 AI 應用的發展。對產業而言，這顯示出企業內部資源整合對 AI 發展的重要性。</description>
+    </item>
+    <item>
+      <title>矽谷對 AI 的執念酷似宗教 (2024)</title>
+      <link>https://news.hada.io/topic?id=40150&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40150&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 17:36:49 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 5/10
+
+실리콘밸리의 AI 집착은 종교를 쏙 빼닮았다 (2024)</description>
+    </item>
+    <item>
+      <title>TapirUpscale - AI 圖片與影片放大工具</title>
+      <link>https://news.hada.io/topic?id=40149&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40149&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 17:23:18 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：rss:kr_geeknews · 重要度 6/10
+
+這是一個由開發者打造的 AI 圖片與影片放大工具，支援 2 倍與 4 倍放大，並提供多種 AI 模型以適應不同媒體。該工具支援預處理結果預覽與比較，且無需註冊即可免費使用且無浮水印。</description>
+    </item>
+    <item>
+      <title>GitHub 熱門 AI 專案：n8n-io/n8n</title>
+      <link>https://github.com/n8n-io/n8n</link>
+      <guid isPermaLink="true">https://github.com/n8n-io/n8n</guid>
+      <pubDate>Fri, 01 Jan 2027 17:05:06 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：github_ai · 重要度 7/10
+
+這是一個具備原生 AI 功能且採用 Fair-code 授權的工作流程自動化平台。它結合了視覺化建構與自訂程式碼，支援自我架構或雲端部署，並提供超過 400 種整合服務。</description>
+    </item>
+    <item>
+      <title>Anthropic 表示「無意中」將聊天與位置資料傳送給第三方</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift</guid>
+      <pubDate>Fri, 01 Jan 2027 16:56:47 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:theverge_ai · 重要度 8/10
+
+Anthropic 坦承在過去兩年多裡，無意間將 Claude 的聊天標題與位置資料傳送給第三方防詐騙平台 Sift。官方更新聲明表示 Sift 並不需要這些資料，他們不應該將其傳送出去。</description>
+    </item>
+    <item>
+      <title>較新版本的 Claude 似乎更願意實作使用者追蹤功能</title>
+      <link>https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</link>
+      <guid isPermaLink="true">https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking</guid>
+      <pubDate>Fri, 01 Jan 2027 16:38:30 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：hn · 重要度 6/10
+
+有開發者觀察到，較新版本的 Claude 模型在被要求時，似乎更傾向於協助實作使用者追蹤相關的程式碼。這引發了關於 AI 協助開發時其安全邊界與倫理考量的討論。</description>
+    </item>
+    <item>
+      <title>《十字軍之王 3》與 AI 的使用</title>
+      <link>https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</link>
+      <guid isPermaLink="true">https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/</guid>
+      <pubDate>Fri, 01 Jan 2027 16:24:32 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：hn · 重要度 4/10
+
+探討知名戰略遊戲《十字軍之王 3》（Crusader Kings III）在開發或內容創作中對人工智慧的使用情況。這反映出遊戲產業正逐漸面對生成式 AI 帶來的機遇與挑戰。</description>
+    </item>
+    <item>
+      <title>Tell HN：無法更改 Anthropic 帳號註冊的電子郵件地址</title>
+      <link>https://news.hada.io/topic?id=40146&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40146&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 15:47:10 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 6/10
+
+有開發者指出，由於 Anthropic 帳號設計限制，個人帳號無法更改註冊信箱，導致郵件服務中斷時無法接收 Claude 訂閱的導出資料。目前唯一的解決方案是導出資料、取消訂閱、刪除舊帳號後再重新建立新帳號。</description>
+    </item>
+    <item>
+      <title>AI 時代下 Show HN 的挫折感</title>
+      <link>https://timjansen.id/p/feed/post/21</link>
+      <guid isPermaLink="true">https://timjansen.id/p/feed/post/21</guid>
+      <pubDate>Fri, 01 Jan 2027 15:42:20 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：hn · 重要度 5/10
+
+討論了在人工智慧時代於 Hacker News 發布 Show HN 專案所面臨的各種挑戰與困境。這反映了當前技術社群在快速變遷的 AI 環境中推廣產品的心態轉變。</description>
+    </item>
+    <item>
+      <title>矽谷對人工智慧的迷戀看起來很像宗教（2024）</title>
+      <link>https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</link>
+      <guid isPermaLink="true">https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/</guid>
+      <pubDate>Fri, 01 Jan 2027 15:04:49 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：hn · 重要度 6/10
+
+本文探討了矽谷對人工智慧的狂熱與信仰體系之間的相似之處。這種現象反映出科技界對 AI 能夠解決人類終極問題的盲目崇拜。</description>
+    </item>
+    <item>
+      <title>Ask HN：你正在使用什麼工具來避免被 AI 綁定？</title>
+      <link>https://news.ycombinator.com/item?id=51147014</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51147014</guid>
+      <pubDate>Fri, 01 Jan 2027 14:12:19 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：hn · 重要度 6/10
+
+Hacker News 用戶發起討論，詢問大家目前使用什麼工具或策略來避免對特定 AI 平台的相依性。這反映了開發者社群對於 AI 鎖定（AI lock-in）風險的日益關注。尋找替代方案與維持技術獨立性成為熱門話題。</description>
+    </item>
+    <item>
+      <title>特斯拉 Optimus Gen 3 在無遠端遙控下踢足球</title>
+      <link>https://news.hada.io/topic?id=40141&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40141&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 13:32:02 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:kr_geeknews · 重要度 8/10
+
+特斯拉發布了人形機器人 Optimus Gen 3 在戶外進行 드리블（運球）與防守的展示影片。影片中的機器人完全在無遠端遙控下自主運作，透過內建相機與 AI 運算裝置即時反應並控制動作。</description>
+    </item>
+    <item>
+      <title>AI Heatmap - 像 GitHub 綠點一樣顯示 Claude Code 與 Codex 使用量的工具</title>
+      <link>https://news.hada.io/topic?id=40140&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40140&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 13:29:11 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：rss:kr_geeknews · 重要度 7/10
+
+這是一個能將 Claude Code 與 Codex 每日使用量以 GitHub 貢獻圖呈現的開源工具。它解決了多台電腦使用量統整與一年趨勢檢視的需求，透過簡單指令即可安裝與自動記錄。</description>
+    </item>
+    <item>
+      <title>HN 問答：當 AI 取代開發人員時，你會轉行做什麼職業？</title>
+      <link>https://news.ycombinator.com/item?id=51146328</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51146328</guid>
+      <pubDate>Fri, 01 Jan 2027 13:04:49 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：hn · 重要度 5/10
+
+這是一則 Hacker News 的討論串，探討當人工智慧全面取代軟體開發工作時，從業人員的職業生涯轉型與應對之道。這個問題引發了社群對未來就業市場與技術發展的廣泛討論。</description>
+    </item>
+    <item>
+      <title>迎向 2027 年的全新科技法規</title>
+      <link>https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</link>
+      <guid isPermaLink="true">https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027</guid>
+      <pubDate>Fri, 01 Jan 2027 13:00:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:theverge_ai · 重要度 8/10
+
+美國多個州的 AI 與社群媒體用戶迎來了旨在限制心理健康危害、能源成本上升及未揭露 AI 深偽技術的新法規。這些法律內容包含禁止針對兒童的演算法社群動態，以及要求提升深度偽造技術的透明度。這顯示出政府正加強對新興 AI 應用的法規監管。</description>
+    </item>
+    <item>
+      <title>Anthropic 簽署 1,198 兆韓元算力支出合約，遭美國 SEC 六次質詢</title>
+      <link>https://zdnet.co.kr/view/?no=20270101215905</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270101215905</guid>
+      <pubDate>Fri, 01 Jan 2027 12:59:05 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 8/10
+
+美國 SEC 在審查 Anthropic 的上市文件時，對其龐大的 AI 算力與基礎設施合約提出六次質詢。這顯示 AI 企業在基礎設施上的天價投入正成為監管關注的焦點。</description>
+    </item>
+    <item>
+      <title>[2027安全領袖] 李元泰：「安全債務現形...南韓應重置網絡安全」</title>
+      <link>https://zdnet.co.kr/view/?no=20270101215023</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270101215023</guid>
+      <pubDate>Fri, 01 Jan 2027 12:50:23 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 6/10
+
+南韓去年個人情報外洩與網絡攻擊事件大幅攀升，新年伊始也頻傳黑客事件。專家指出，隨着 AI 技術發展，今年將面臨更嚴峻的挑戰，呼籲全面重置網絡安全以應對「黑客大流行」。</description>
+    </item>
+    <item>
+      <title>Show GN: DeskPing – 免安裝在 PC 網頁上像同個辦公室般使用 6 個行動 AI 助理的工作區</title>
+      <link>https://news.hada.io/topic?id=40138&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40138&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 12:48:59 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：rss:kr_geeknews · 重要度 7/10
+
+開發者針對行動裝置 AI 助理在電腦上使用不便的問題，打造了無需安裝的網頁工作區 DeskPing。使用者可以直接在網頁上同步調用多款行動 AI 工具並進行比較。</description>
+    </item>
+    <item>
+      <title>歷史學的「밀레니엄 문제」來集思廣益的專案</title>
+      <link>https://news.hada.io/topic?id=40137&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40137&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 12:32:30 +0000</pubDate>
+      <category>研究</category>
+      <description>[研究] 來源：rss:kr_geeknews · 重要度 6/10
+
+「Open Problems in History」是一個讓歷史學家與大眾共同收集並利用 AI 解決歷史難題的實驗性網站。該專案仿效數學的千禧年問題，探討如何透過 AI 尋找歷史歷史解答。</description>
+    </item>
+    <item>
+      <title>Daniel Miessler：AGI 似乎已經到來，而且是透過 Slack 整合的形式</title>
+      <link>https://news.hada.io/topic?id=40136&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40136&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 12:13:56 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_geeknews · 重要度 8/10
+
+作者 Daniel Miessler 將能替代平均知識工作者的 AI 系統定義為 AGI，並認為 Anthropic 的相關技術已達到此標準。這種結合多種 AI 與工具、實際替代人類工作的整合模式，比傳統的「硬 AGI」更早一步實現。</description>
+    </item>
+    <item>
+      <title>Tell HN: You can't ever change your Anthropic email</title>
+      <link>https://news.ycombinator.com/item?id=51145835</link>
+      <guid isPermaLink="true">https://news.ycombinator.com/item?id=51145835</guid>
+      <pubDate>Fri, 01 Jan 2027 12:02:37 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：hn · 重要度 4/10
+
+有開發者在 Hacker News 發文指出，用戶目前無法更改其 Anthropic 帳號的電子郵件信箱。</description>
+    </item>
+    <item>
+      <title>實體 AI 的大年伴隨著可能放緩的警訊</title>
+      <link>https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</link>
+      <guid isPermaLink="true">https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:00:59 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:arstechnica_ai · 重要度 6/10
+
+2024 年是實體 AI（Physical AI）蓬勃發展的一年，深刻改變了工作模式、國防應用與機器人供應鏈。然而，產業發展同時也浮現了可能放緩的潛在警訊與挑戰。</description>
+    </item>
+    <item>
+      <title>如何更具野心地利用 AI：速度、高度、深度與範圍</title>
+      <link>https://news.hada.io/topic?id=40134&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40134&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 11:56:36 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:kr_geeknews · 重要度 7/10
+
+Anthropic 工程負責人 Felix Rieseberg 分享了四種更具野心使用 AI 的方法，除了加快工作速度（Speed）外，還包括提升目標的高度（Altitude）、分析的深度（Depth）以及應用的範圍（Range）。這些觀點有助於開發者與知識工作者突破常規，最大化 AI 工具的價值。</description>
+    </item>
+    <item>
+      <title>[AI 焦點趨勢] 川普空襲古巴中，Google 駭客攻擊與 Hinton AI 車諾比警告成話題</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219099</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219099</guid>
+      <pubDate>Fri, 01 Jan 2027 10:54:23 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 6/10
+
+12月最後一週的 AI 與國際焦點分析中，美國空襲古巴、Google 等企業的資安事故以及專家對 AI 風險的警告備受關注。其中「川普古巴軍事行動」在搜尋量中佔據壓倒性第一。</description>
+    </item>
+    <item>
+      <title>將汽車價格協商交給 AI，成功節省 1000 美元租賃費用</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219103</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219103</guid>
+      <pubDate>Fri, 01 Jan 2027 10:43:05 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:kr_aitimes · 重要度 7/10
+
+美國有消費者讓 AI エージェント（代理）代為進行汽車購買價格協商，成功將租賃費用減少了 1000 美元。這顯示隨著 AI 代理的普及，汽車經銷商也開始需要應對不知疲倦的 AI 談判對手。</description>
+    </item>
+    <item>
+      <title>利用 AI 修改顯示器韌體，實現製造商未提供的功能</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219104</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219104</guid>
+      <pubDate>Fri, 01 Jan 2027 10:42:12 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:kr_aitimes · 重要度 8/10
+
+有開發者利用 AI 程式碼代理成功開發出 MSI 顯示器的非官方韌體，在不更換零件的情況下改善性能並實現新功能。這顯示 AI 的應用範圍已從一般軟體開發擴展至電子設備功能改善、硬體設計與半導體開發。</description>
+    </item>
+    <item>
+      <title>[記者手札] 網路大流行時代...誰將成為 KISA 院長</title>
+      <link>https://zdnet.co.kr/view/?no=20270101190229</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270101190229</guid>
+      <pubDate>Fri, 01 Jan 2027 10:36:46 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 6/10
+
+隨著駭客結合人工智慧（AI）使攻擊能力大幅提升，去年的 AI 相關網路攻擊與駭客事件呈現爆發性成長，各產業皆面臨嚴峻的資安威脅。這種情況不僅導致個資與智慧財產權外洩，更可能對真實世界的機器人、無人機與自律駕駛車輛等實體基礎設施造成嚴重危害。</description>
+    </item>
+    <item>
+      <title>xAI 共同創辦人團隊僅用 4 人、60 天開發出 DeepSeek 對手</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219102</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219102</guid>
+      <pubDate>Fri, 01 Jan 2027 09:05:28 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:kr_aitimes · 重要度 9/10
+
+美國 AI 新創公司 River AI 發布了擁有 2.66 兆參數的開源模型 River-1-Base。該模型僅由 4 人團隊在 60 天內開發完成，並宣稱在編碼、數學與科學領域的表現超越 DeepSeek，且訓練運算量僅為其一半。</description>
+    </item>
+    <item>
+      <title>全球主權基金縮減對美投資，轉向中國及其他亞洲市場</title>
+      <link>https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/</link>
+      <guid isPermaLink="true">https://finance.technews.tw/2027/01/01/global-swf-annual-report-2026/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:51 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:technews_ai · 重要度 6/10
+
+最新產業報告顯示，全球主權投資基金在 2026 年大幅減少了對美國的投資金額。相對地，這些基金轉向大幅增加對中國及其他亞洲市場的資金投入。</description>
+    </item>
+    <item>
+      <title>開源 AI 路由器 9Router：自動切換定額、API 與免費額度，降低 Token 消耗</title>
+      <link>https://gigazine.net/news/20270101-9router/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20270101-9router/</guid>
+      <pubDate>Fri, 01 Jan 2027 09:00:00 +0000</pubDate>
+      <category>開發工具</category>
+      <description>[開發工具] 來源：rss:jp_gigazine · 重要度 8/10
+
+「9Router」是一個開源的 AI 路由器，支援超過 40 個供應商，能在定額方案、割安 API 與免費額度三者間自動切換。它能有效降低 20% 至 65% 的 Token 消耗，避免開發過程因達到使用上限而中斷。</description>
+    </item>
+    <item>
+      <title>金融時報：2027 年不致爆 AI 失業潮，估值修正方為隱憂</title>
+      <link>https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/</link>
+      <guid isPermaLink="true">https://finance.technews.tw/2027/01/01/ft-no-ai-unemployment-2027-valuation-correction-concern/</guid>
+      <pubDate>Fri, 01 Jan 2027 08:45:48 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:technews_ai · 重要度 6/10
+
+根據《金融時報》最新經濟學家訪查，多數專家認為 2027 年主要經濟體能抵禦 AI 帶來的失業衝擊。反倒是市場的估值修正，被視為更需要注意的潛在隱憂。</description>
+    </item>
+    <item>
+      <title>AI 在科學論文中發現的異常跡象：是失誤還是造假？</title>
+      <link>https://news.hada.io/topic?id=40128&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</link>
+      <guid isPermaLink="true">https://news.hada.io/topic?id=40128&amp;utm_source=geeknews&amp;utm_medium=rss&amp;utm_campaign=news</guid>
+      <pubDate>Fri, 01 Jan 2027 08:33:35 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:kr_geeknews · 重要度 7/10
+
+研究機構利用 AI 自動檢查約 800 萬篇論文，發現約 750 篇疑似使用亂數生成器製造數據。此舉凸顯了 AI 在協助學術誠信審查與偵測論文數據異常方面的關鍵作用。</description>
+    </item>
+    <item>
+      <title>美國宣佈進入網路攻擊緊急狀態的州增加至5個</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219098</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219098</guid>
+      <pubDate>Fri, 01 Jan 2027 08:24:14 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 7/10
+
+由於利用AI進行的網路攻擊接連發生，美國宣佈進入緊急狀態的州已增加至5個，導致失業救濟等公共服務中斷並動員國民兵。維吉尼亞州長艾碧蓋爾·斯潘班格於31日宣佈進入緊急狀態，以應對針對州政府機構的連鎖網路攻擊。這顯示出美國地方政府正面臨日益嚴峻的資安威脅。</description>
+    </item>
+    <item>
+      <title>建立可信賴的 AI 社會，我們該從何準備？</title>
+      <link>https://zdnet.co.kr/view/?no=20270101170003</link>
+      <guid isPermaLink="true">https://zdnet.co.kr/view/?no=20270101170003</guid>
+      <pubDate>Fri, 01 Jan 2027 08:00:03 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_zdnet · 重要度 5/10
+
+本文透過歷史上蘇聯軍官冷靜判斷核武警報誤報的事件，探討在 AI 時代建立可信賴社會的重要性。面對 AI 可能產生的錯誤與幻覺，人類必須具備審慎評估與分析的能力。</description>
+    </item>
+    <item>
+      <title>通用型 AI 沒學過開車，Gemini 仍駕駛特斯拉跑完停車場路線</title>
+      <link>https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/</link>
+      <guid isPermaLink="true">https://technews.tw/2027/01/01/ai-models-are-teaching-themselves-to-drive-real-cars/</guid>
+      <pubDate>Fri, 01 Jan 2027 07:45:45 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:technews_ai · 重要度 8/10
+
+未經過專門駕駛訓練的通用人工智慧模型，已經展現出在封閉場地操控真車的能力。報導指出 Gemini 成功駕駛特斯拉跑完了停車場路線。</description>
+    </item>
+    <item>
+      <title>美超微 AI 晶片走私案延燒，股東訴訟指 NVIDIA 員工涉嫌收賄、梁見後可能知情</title>
+      <link>https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit</link>
+      <guid isPermaLink="true">https://www.inside.com.tw/article/43305-supermicro-nvidia-chip-smuggling-bribery-lawsuit</guid>
+      <pubDate>Fri, 01 Jan 2027 07:43:00 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:inside_tw · 重要度 8/10
+
+美超微涉及 25 億美元的 AI 晶片走私案，最新股東訴訟文件指控 NVIDIA 稽查人員涉嫌收賄，且美超微員工曾收受現金報酬以協助取得 GPU 配額與走私伺服器。前員工更點名台灣與日本為轉運通道，並質疑美超微執行長梁見後是否知情。這起案件顯示高階 AI 晶片供應鏈與配額分配面臨嚴重的合規與走私漏洞。</description>
+    </item>
+    <item>
+      <title>Bespin Global代表許良鎬新年談話：今年是證明AI成效的一年，成為實踐型AX夥伴</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219097</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219097</guid>
+      <pubDate>Fri, 01 Jan 2027 07:13:42 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 6/10
+
+Bespin Global 宣佈 2027 年將專注於將企業的 AI 投資轉化為實際成效，從策略擬定、代理建構到維運與安全提供全方位支援。企業導入 AI 的焦點已從概念驗證（PoC）轉變為全公司範圍內的實際應用。</description>
+    </item>
+    <item>
+      <title>XL8新年談話：AI通翻譯超越準確度追求易用性，積極進軍亞洲</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219096</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219096</guid>
+      <pubDate>Fri, 01 Jan 2027 07:05:46 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 5/10
+
+XL8 宣布新年將重組即時通翻譯服務「EventCAT」並擴大亞洲業務，重心放在降低現場操作負擔與自動化重複任務。面對 LLM 普及，該公司強調要讓現場人員能更容易上手與設定。</description>
+    </item>
+    <item>
+      <title>Flitto代表李政秀新年談話：以數據引領AI進化，用解決方案連結世界</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219095</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219095</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:56 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 6/10
+
+Flitto 宣布在 2027 年積極進攻高附加價值 AI 數據市場，並擴大 AI 通翻譯解決方案「Vogl」的全球業務。執行長指出，AI 產業競爭力已從單純模型性能轉向實際產業現場的執行能力。</description>
+    </item>
+    <item>
+      <title>xAI共同創辦人另起爐灶，釋出2.66兆參數開放權重模型</title>
+      <link>https://www.ithome.com.tw/news/181862</link>
+      <guid isPermaLink="true">https://www.ithome.com.tw/news/181862</guid>
+      <pubDate>Fri, 01 Jan 2027 07:04:00 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:ithome_ai · 重要度 9/10
+
+由 xAI 共同創辦人領軍的新創 River AI 釋出 2.66 兆參數的開放權重模型 River-1-Base。其預訓練運算成本僅約 750 萬美元，算力需求約為 DeepSeek-V4-Pro-Base 的一半。</description>
+    </item>
+    <item>
+      <title>Grok 5 貝塔版正式發布，性能媲美頂級競品且具備良好性價比</title>
+      <link>https://gigazine.net/news/20270101-grok-5-beta/</link>
+      <guid isPermaLink="true">https://gigazine.net/news/20270101-grok-5-beta/</guid>
+      <pubDate>Fri, 01 Jan 2027 06:54:00 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:jp_gigazine · 重要度 8/10
+
+SpaceX Super Intelligence (SpaceXSI) 於 2026 年底發表了 AI 模型「Grok 5」的貝塔版。其性能足以與 OpenAI 及 Anthropic 的旗艦模型相互競爭，並同時兼顧了良好的性價比。</description>
+    </item>
+    <item>
+      <title>美國 FAA 以 AI 輔助逾千架次航班改道，旅客平均節省 12 分鐘</title>
+      <link>https://www.ithome.com.tw/news/181861</link>
+      <guid isPermaLink="true">https://www.ithome.com.tw/news/181861</guid>
+      <pubDate>Fri, 01 Jan 2027 06:51:00 +0000</pubDate>
+      <category>應用</category>
+      <description>[應用] 來源：rss:ithome_ai · 重要度 7/10
+
+美國聯邦航空總署（FAA）利用 AI 工具 SMART 整合 200 道資料串流以預測空域壅塞狀況。該技術已成功協助超過千架次航班改道，讓近 13.1 萬名旅客平均節省了 12 分鐘的飛行時間。</description>
+    </item>
+    <item>
+      <title>SKT 代表發布新年談話，強調推動通信創新與 AI 事業化</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219093</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219093</guid>
+      <pubDate>Fri, 01 Jan 2027 06:41:11 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:kr_aitimes · 重要度 6/10
+
+SK텔레콤 (SKT) 代表在新年談話中呼籲全體員工以溫暖的霸氣與團隊精神，將 AI帶來的機遇轉化為通信創新與 AI 事業化的成果。他也回顧了 2026 年在 AI 資料中心與 AI 業務方向上奠定的基礎。</description>
+    </item>
+    <item>
+      <title>微軟推出媲美 GPT-6 Cyber 的安全模型，推論成本降至九分之一</title>
+      <link>https://www.aitimes.com/news/articleView.html?idxno=219087</link>
+      <guid isPermaLink="true">https://www.aitimes.com/news/articleView.html?idxno=219087</guid>
+      <pubDate>Fri, 01 Jan 2027 06:38:38 +0000</pubDate>
+      <category>新模型</category>
+      <description>[新模型] 來源：rss:kr_aitimes · 重要度 8/10
+
+微軟發表了資安特化模型「MAI Cyber 2 Flash」，其漏洞偵測性能接近 OpenAI 的 GPT-6 Cyber，但推論成本大幅降低至九分之一。此舉旨在降低 AI 防禦成本，並已應用於エージェント基底的漏洞偵測平台 MDASH 中。</description>
+    </item>
+    <item>
+      <title>比特幣抗量子升級兩派方案漸趨一致，幣價重返 5 萬美元</title>
+      <link>https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/</link>
+      <guid isPermaLink="true">https://finance.technews.tw/2027/01/01/bitcoin-climbs-above-50000-as-developers-move-closer-to-agreeing-on-a-quantum-security-fix/</guid>
+      <pubDate>Fri, 01 Jan 2027 06:35:39 +0000</pubDate>
+      <category>產業</category>
+      <description>[產業] 來源：rss:technews_ai · 重要度 6/10
+
+比特幣的後量子升級提案 Waystone 放棄了強制強簽章規定，與競爭方案 Hashstone 的分歧逐漸縮小。同時，比特幣的價格也在此期間重返 5 萬美元。</description>
+    </item>
+  </channel>
+</rss>
