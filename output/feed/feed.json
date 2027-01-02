@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-02T14:31:38.218504+08:00",
-  "attempted_at": "2027-01-02T14:31:38.218504+08:00",
+  "updated_at": "2027-01-02T15:01:01.157288+08:00",
+  "attempted_at": "2027-01-02T15:01:01.157288+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "robots.txt 是 Allow 但伺服器回傳 403：實測 15 家 Imweb 專業服務網站的 AI 爬蟲存取狀況",
+      "summary": "本文實測 15 家以 Imweb 打造的韓國專業服務網站（法律、稅務、醫療），發現儘管 robots.txt 設定為 Allow，伺服器實際回應卻是 403。這顯示網站雖表面上允許 AI 搜尋曝光，但實際存取時可能遭遇阻礙。對於希望提升 AI 檢索能見度的網站管理者來說，務必檢查實際的伺服器 HTTP 回應。",
+      "url": "https://news.hada.io/topic?id=40179&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-02T15:29:32+09:00",
+      "keywords": [
+        "robots.txt",
+        "AI 爬蟲",
+        "Imweb",
+        "HTTP 403"
+      ],
+      "related": []
+    },
     {
       "title": "Arcee AI 僅花 19 天訓練推出 4260 億參數開源模型",
       "summary": "美國 AI 新創 Arcee AI 利用 2016 張 NVIDIA GPU，在 19 天內訓練完成並公開 4260 億參數的開源權重模型。該模型採用重複使用中間層的架構，在不增加參數的情況下提升了推理與編碼效能。",
@@ -7244,205 +7260,6 @@
         "NVIDIA"
       ],
       "related": []
-    },
-    {
-      "title": "南韓政府出資 4 兆 6450 億韓元投入世界頂尖 AI 開發",
-      "summary": "南韓政府將在新年出資 4 兆 6450 億韓元，攜手民間打造對抗美中頂尖 AI 模型的「프론티어 AI」企業。此舉旨在降低對海外 AI 的過度依賴，並預計在 2030 年前帶動總額至少 9 兆 2900 億韓元的投資。",
-      "url": "https://zdnet.co.kr/view/?no=20261230120531",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T16:00:01+09:00",
-      "keywords": [
-        "프론티어 AI",
-        "AI",
-        "韓國政府"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓政府推動「Frontier AI」計畫，將成立 4.6 兆韓元規模的 AI 企業",
-      "summary": "南韓政府計畫於明年投入 4.6 兆韓元，透過公私合營方式成立「Frontier AI」企業，旨在確保全球頂尖的 AI 模型技術。此舉顯示南韓政府在國家層級強化 AI 競爭力的決心。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219023",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T16:00:00+09:00",
-      "keywords": [
-        "Frontier AI",
-        "South Korea",
-        "AI Policy"
-      ],
-      "related": []
-    },
-    {
-      "title": "能偵測行人並清除積雪的 AI 機器人：首爾江西區試行投入除雪作業",
-      "summary": "首爾江西區在首波大雪特報時，於地鐵站附近人行道投入了 2 台可辨識行人並自動停止的 AI 除雪機器人進行示範運作。此舉為南韓全國首例，旨在透過實地數據來精進自律駕駛與遠端控制技術。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218993",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T15:56:43+09:00",
-      "keywords": [
-        "AI 機器人",
-        "除雪機器人",
-        "自律駕駛",
-        "首爾江西區"
-      ],
-      "related": []
-    },
-    {
-      "title": "「阻斷針對機器人的網路攻擊」安랩推出 ROS 專用安全性解決方案",
-      "summary": "安랩（AhnLab）推出了專為機器人開源軟體平臺 ROS 環境最佳化的端點安全性解決方案「AhnLab EPS for ROS」。該產品能預防因網路攻擊導致的機器人誤動作與工作停擺，且具備超輕量代理程式以適應各種機器人環境。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218998",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T15:56:06+09:00",
-      "keywords": [
-        "AhnLab",
-        "ROS",
-        "機器人安全",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "Deepnoid 取得醫療 AI 解決方案兩款產品 UAE 供應管道",
-      "summary": "醫療 AI 企業 Deepnoid 的兩款產品獲得阿拉伯聯合大公國（UAE）醫藥品局分類確認書，取得了當地專業醫療機構的供應管道。這兩款產品分別為生成式 AI 胸部 X 光預備意見書生成解決方案與腦部 MRI 定量分析解決方案。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219016",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T15:55:02+09:00",
-      "keywords": [
-        "Deepnoid",
-        "醫療 AI",
-        "UAE",
-        "M4CXR"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 預先警示車輛與行人碰撞風險：楊州市完成兩處生活道路實證",
-      "summary": "南韓京畿道楊州市完成了「自主判斷型 AI 基礎碰撞預測系統」的實證，該系統能分析車輛與行人的路徑和速度以預測碰撞風險。這項技術旨在於兒童通學路和巷弄等視線死角預防交通事故。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219010",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T15:54:45+09:00",
-      "keywords": [
-        "AI",
-        "碰撞預測",
-        "智慧交通",
-        "楊州市"
-      ],
-      "related": []
-    },
-    {
-      "title": "在虛擬道路奔馳 3 萬次的自律駕駛 AI：KAIST 研究團隊獲 NVIDIA 國際大賽創新獎",
-      "summary": "韓國科學技術院（KAIST）研究團隊開發了一款學習真實駕駛紀錄並在虛擬道路中行駛超過 3 萬次以提升能力的自律駕駛 AI。該技術在 NVIDIA 等主辦的國際競賽中獲得了創新獎。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219000",
-      "category": "研究",
-      "score": 7,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T15:54:21+09:00",
-      "keywords": [
-        "KAIST",
-        "NVIDIA",
-        "自律駕駛",
-        "AlpaSim"
-      ],
-      "related": []
-    },
-    {
-      "title": "資安日報：MyData 近 46 萬戶戶籍資料疑外洩，數發部將強化 API 安全",
-      "summary": "數發部研判駭客利用 AI 工具繞過 MyData 身分驗證機制，透過 API 以少量多次方式取得戶籍及身分證資料。這導致近 46 萬戶的戶籍資料可能遭不當下載或讀取，促使政府準備強化 API 安全。",
-      "url": "https://www.ithome.com.tw/news/181805",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:ithome_ai",
-      "published_at": "2026-12-30T14:51:00+08:00",
-      "keywords": [
-        "MyData",
-        "API security",
-        "AI"
-      ],
-      "related": []
-    },
-    {
-      "title": "Click AI 延攬 Dr.Now 前代表張智鎬擔任共同代表",
-      "summary": "韓國非接觸式診療平臺 Dr.Now 的創辦人兼前代表張智鎬，將加入 Click AI 擔任共同代表。他過去曾帶領 Dr.Now 突破 850 萬下載量並獲得顯著投資，未來預期將帶來更多新創與市場拓展經驗。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219019",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T15:51:00+09:00",
-      "keywords": [
-        "Click AI",
-        "Dr.Now",
-        "張智鎬"
-      ],
-      "related": []
-    },
-    {
-      "title": "不只電腦版中招，Anthropic 坦承 Claude 手機版暗藏裝置檢測碼並緊急關閉",
-      "summary": "Anthropic 的裝置檢測爭議擴大至行動裝置，該公司坦承 Claude 手機版也暗藏裝置檢測碼並已緊急關閉。此舉引發外界對隱私與安全機制的關注。",
-      "url": "https://infosecu.technews.tw/2026/12/30/anthropic-device-detection-controversy/",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T06:50:42+00:00",
-      "keywords": [
-        "Anthropic",
-        "Claude",
-        "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "Blurcept：自動追蹤並模糊影片中人物的應用程式",
-      "summary": "Blurcept 是一款利用 AI 視覺 API 自動偵測並模糊影片中路人臉部的工具，解決了手動處理隱私遮蔽的繁瑣問題。該應用展示了將 AI 模型整合至個人化工具的實用場景。",
-      "url": "https://news.hada.io/topic?id=39994&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "應用",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T15:47:49+09:00",
-      "keywords": [
-        "Blurcept",
-        "Computer Vision",
-        "Privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "以程式碼擊敗神經網路",
-      "summary": "這是一篇關於探討利用程式碼而非僅靠神經網路來解決問題的技術文章。它分析了純程式碼方法在特定場景下的優勢與應用潛力。",
-      "url": "https://trinkle23897.github.io/beating-neural-nets/",
-      "category": "研究",
-      "score": 7,
-      "source": "hn",
-      "published_at": "2026-12-30T06:35:19+00:00",
-      "keywords": [
-        "Neural Nets",
-        "Code"
-      ],
-      "related": []
-    },
-    {
-      "title": "軟體的下一次創新來自於移除抽象層",
-      "summary": "隨著 AI Agent 降低了底層程式碼編寫成本，軟體開發趨勢正轉向移除不必要的抽象層以提升效能。開發者應根據具體需求設計專屬架構，而非過度依賴通用介面。",
-      "url": "https://news.hada.io/topic?id=39991&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T15:34:55+09:00",
-      "keywords": [
-        "Software Architecture",
-        "AI Agent",
-        "Abstraction"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7483,7 +7300,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "hn": {
@@ -7535,7 +7352,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 4,
+      "count": 3,
       "error": null
     },
     "inside_tw": {
@@ -7551,7 +7368,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 2,
+      "count": 1,
       "error": null
     },
     "kr_aitimes": {
