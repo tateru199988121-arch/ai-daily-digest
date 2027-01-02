@@ -1,8 +1,38 @@
 {
-  "updated_at": "2027-01-02T08:01:46.327650+08:00",
-  "attempted_at": "2027-01-02T08:01:46.327650+08:00",
-  "successful_sources": 32,
+  "updated_at": "2027-01-02T08:31:22.288057+08:00",
+  "attempted_at": "2027-01-02T08:31:22.288057+08:00",
+  "successful_sources": 33,
   "entries": [
+    {
+      "title": "OpenAI 宣稱證明「大黎曼假設」擴展版，通過 MIT 教授機器驗證",
+      "summary": "OpenAI 宣稱已證明世界七大數學難題之一「黎曼假設」的擴展版「大黎曼假設」，並在 GitHub 公布相關論文。該研究包含 39 篇論文共 19,125 頁，且已通過 MIT 數學家的獨立機器驗證。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219109",
+      "category": "研究",
+      "score": 9,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T09:17:15+09:00",
+      "keywords": [
+        "OpenAI",
+        "黎曼假設",
+        "數學難題"
+      ],
+      "related": []
+    },
+    {
+      "title": "中國研究團隊利用無人機分析農電共生選址，日日照量預測誤差僅 4.28%",
+      "summary": "中國研究人員提出利用無人機在複雜山地中分析農電共生設施適宜安裝位置的技術。經實際場域驗證，日累積日照量的預測值與實測值平均相對誤差僅為 4.28%。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219074",
+      "category": "研究",
+      "score": 6,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T09:05:00+09:00",
+      "keywords": [
+        "無人機",
+        "農電共生",
+        "日照量"
+      ],
+      "related": []
+    },
     {
       "title": "LG전자, CES서 자동차 AI '온스파이어' 공개하며 엔비디아·퀄컴·구글과 협력",
       "summary": "LG전자가 AI 에이전트로 차량 기능을 통합 제어하는 전장 솔루션 'LG 온스파이어'를 CES 2027에서 공개합니다. 엔비디아, 퀄컴, 구글과의 협력을 통해 기존 부품 공급을 넘어 AI 중심 자동차 플랫폼으로 사업 영역을 확대할 전략입니다.",
@@ -8152,95 +8182,6 @@
         "資安"
       ],
       "related": []
-    },
-    {
-      "title": "尼泊爾團隊開發極簡語音 AI，實現 QR Code 掃碼即發聲",
-      "summary": "尼泊爾 Ampixa Labs 團隊成功將文字轉語音模型壓縮至 QR Code 中，實現無需下載應用程式即可掃碼發聲。此技術展示了 AI 模型輕量化的創新應用。",
-      "url": "https://technews.tw/2026/12/30/ai-voice-model-single-qr-code/",
-      "category": "新模型",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T00:30:30+00:00",
-      "keywords": [
-        "TTS",
-        "QR Code",
-        "輕量化"
-      ],
-      "related": []
-    },
-    {
-      "title": "日經調查：專家推薦 2027 年亞洲熱門企業，台積電、三星、海力士上榜",
-      "summary": "根據日經調查，專家看好台積電、三星電子及 SK 海力士在 2027 年的表現。這些企業在半導體領域的競爭力仍是市場關注焦點。",
-      "url": "https://technews.tw/2026/12/30/top-asian-companies-tsmc-samsung-sk-hynix/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T00:20:54+00:00",
-      "keywords": [
-        "台積電",
-        "三星",
-        "SK Hynix"
-      ],
-      "related": []
-    },
-    {
-      "title": "2027 年 IPO 熱潮預期，OpenAI 與 Databricks 備受關注",
-      "summary": "市場預期 2027 年美國 IPO 市場將延續熱潮，其中 OpenAI 與 Databricks 被視為潛在的重量級上市企業。這反映了 AI 產業在資本市場的持續吸引力。",
-      "url": "https://finance.technews.tw/2026/12/30/2027-ipo-boom-openai-databricks/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T00:15:06+00:00",
-      "keywords": [
-        "IPO",
-        "OpenAI",
-        "Databricks"
-      ],
-      "related": []
-    },
-    {
-      "title": "開發者為什麼會為可能失業感到興奮？",
-      "summary": "LLM 雖然讓開發者能更快完成工作而感到興奮，但對雇主而言，更具吸引力的是藉此消除開發者的勞資談判籌碼。隨著產出的程式碼日益增加，企業能在維持產能的同時大幅縮減開發成本。",
-      "url": "https://news.hada.io/topic?id=39970&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T09:08:48+09:00",
-      "keywords": [
-        "LLM",
-        "Developer",
-        "AI employment"
-      ],
-      "related": []
-    },
-    {
-      "title": "Team Sparta：今年第三季日本企業 AI 教育合約額大增約 8.6 倍",
-      "summary": "南韓教育新創 Team Sparta 今年第三季在日本市場的企業 AI 教育合約額較去年同期暴增約 8.6 倍。該公司計畫憑藉微軟 Copilot 與 Claude Code 等工具的實務培訓經驗，進一步擴大日本大企業的 AI 轉型業務。",
-      "url": "https://zdnet.co.kr/view/?no=20261230090629",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T09:06:29+09:00",
-      "keywords": [
-        "Team Sparta",
-        "AI education",
-        "Japan"
-      ],
-      "related": []
-    },
-    {
-      "title": "Meta一直在宣傳關於AI的光明前景，但私下其AI首席官卻描繪了不同的畫面",
-      "summary": "報導指出Meta在對外公開宣傳時展現了樂觀的AI願景，然而其內部高層私下的評估與看法卻呈現出截然不同的面貌。這反映出科技巨頭在推動AI發展背後面臨的真實考量與落差。",
-      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:techcrunch_ai",
-      "published_at": "2026-12-30T00:02:26+00:00",
-      "keywords": [
-        "Meta",
-        "AI策略"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8285,8 +8226,8 @@
       "error": null
     },
     "hn": {
-      "count": 0,
-      "error": "ReadTimeout: The read operation timed out"
+      "count": 13,
+      "error": null
     },
     "hf_papers": {
       "count": 0,
