@@ -1,8 +1,24 @@
 {
-  "updated_at": "2027-01-02T18:31:14.911312+08:00",
-  "attempted_at": "2027-01-02T18:31:14.911312+08:00",
+  "updated_at": "2027-01-02T19:01:25.586654+08:00",
+  "attempted_at": "2027-01-02T19:01:25.586654+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "馬斯克宣布允許使用 Grok 開發競爭對手 AI，但禁止模型蒸餾",
+      "summary": "馬斯克的 SpaceX 修改了利用條款，允許競爭對手利用 Grok 來開發自身的 AI 模型。不過，官方明確表示持續禁止對 Grok 本身進行模型蒸餾。馬斯克強調，此舉旨在協助業界進行 AI 與超智慧（SI）的研究。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219121",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T19:51:31+09:00",
+      "keywords": [
+        "Elon Musk",
+        "Grok",
+        "SpaceX",
+        "AI"
+      ],
+      "related": []
+    },
     {
       "title": "受 LG CNS 資安事件波及，LG AI 研究員驚傳員工個資外洩",
       "summary": "受到 LG CNS 遭受網路攻擊事件的持續影響，LG AI 研究員公佈，經由合作夥伴的技術支援系統導致前現職員工的個人隱私資訊外洩。外洩資料包含身分證字號、年薪及醫療紀錄等敏感資訊。這顯示出供應鏈與委外系統在資安防護上面臨嚴峻挑戰。",
@@ -6846,65 +6862,6 @@
         "Telegram",
         "Apache 2.0",
         "語音辨識"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 下架另一項曾在發表時大力宣傳的 Pixel AI 功能",
-      "summary": "繼去年在 Pixel 10 上首次亮相後，Google 現在正打算取消旨在協助用戶拍出更好照片的「相機教練」功能。Google 透過電子郵件通知用戶，該功能將從 Pixel 10 與 Pixel 11 的相機應用程式中自動移除。",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:theverge_ai",
-      "published_at": "2026-12-30T06:00:48-05:00",
-      "keywords": [
-        "Google",
-        "Pixel",
-        "Camera Coach"
-      ],
-      "related": []
-    },
-    {
-      "title": "AI 代理正以全新方式破壞線上隱私",
-      "summary": "隨著使用者開始依賴 AI 代理來協助處理生活事務，這項技術正以過去未曾見過的新方式對線上隱私造成威脅。這顯示出比傳統目標式廣告更嚴峻的隱私挑戰正在浮現。",
-      "url": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:wired_ai",
-      "published_at": "2026-12-30T11:00:00+00:00",
-      "keywords": [
-        "AI agents",
-        "Privacy"
-      ],
-      "related": []
-    },
-    {
-      "title": "ChatGPT 不是你的朋友：探討人類與大型語言模型的關係",
-      "summary": "文章探討了人類對 ChatGPT 產生的情感依戀與安慰，並指出這並不能構成真正的友情。因為真正的友情需要雙方基於彼此利益互相照顧，而大型語言模型（LLM）的運作本質與此不同。",
-      "url": "https://news.hada.io/topic?id=40002&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T19:37:33+09:00",
-      "keywords": [
-        "ChatGPT",
-        "LLM",
-        "AI ethics"
-      ],
-      "related": []
-    },
-    {
-      "title": "ko-pii-guard：一行指令就能遮蔽韓語個人隱蔽資訊的 Python 套件",
-      "summary": "這是一款開源的 Python 套件，能快速找出並遮蔽韓語句子中的身分證號、電話號碼與帳號等個人隱私資訊。使用者不需註冊或申請金鑰，透過 pip 安裝後即可直接使用。",
-      "url": "https://news.hada.io/topic?id=40000&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T19:32:53+09:00",
-      "keywords": [
-        "Python",
-        "ko-pii-guard",
-        "PII"
       ],
       "related": []
     }
