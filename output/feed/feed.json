@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T19:01:25.586654+08:00",
-  "attempted_at": "2027-01-02T19:01:25.586654+08:00",
+  "updated_at": "2027-01-02T19:31:34.911949+08:00",
+  "attempted_at": "2027-01-02T19:31:34.911949+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -360,6 +360,20 @@
         "Anthropic",
         "Claude",
         "個資安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Gemini 4 Neon 效能持續遭到調降",
+      "summary": "報導指出 Gemini 4 Neon 的效能近期遭到持續調降（nerf）。這項變動引起了開發者與使用者的關注，可能影響其在實際應用中的表現。",
+      "url": "https://www.nerfcheck.com",
+      "category": "新模型",
+      "score": 6,
+      "source": "hn",
+      "published_at": "2027-01-02T01:39:18+00:00",
+      "keywords": [
+        "Gemini 4 Neon",
+        "nerf"
       ],
       "related": []
     },
@@ -6908,7 +6922,7 @@
       "error": null
     },
     "hn": {
-      "count": 12,
+      "count": 13,
       "error": null
     },
     "hf_papers": {
