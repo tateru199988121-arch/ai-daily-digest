@@ -1,8 +1,56 @@
 {
-  "updated_at": "2027-01-02T18:01:35.356798+08:00",
-  "attempted_at": "2027-01-02T18:01:35.356798+08:00",
+  "updated_at": "2027-01-02T18:31:14.911312+08:00",
+  "attempted_at": "2027-01-02T18:31:14.911312+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "受 LG CNS 資安事件波及，LG AI 研究員驚傳員工個資外洩",
+      "summary": "受到 LG CNS 遭受網路攻擊事件的持續影響，LG AI 研究員公佈，經由合作夥伴的技術支援系統導致前現職員工的個人隱私資訊外洩。外洩資料包含身分證字號、年薪及醫療紀錄等敏感資訊。這顯示出供應鏈與委外系統在資安防護上面臨嚴峻挑戰。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219118",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T19:23:38+09:00",
+      "keywords": [
+        "LG CNS",
+        "LG AI研究員",
+        "資安外洩",
+        "個資"
+      ],
+      "related": []
+    },
+    {
+      "title": "學者分析：AI 時代的烏托邦與反烏托邦取決於財富分配",
+      "summary": "來自哈佛大學、芝加哥大學與倫敦政經學院的經濟學家發表研究報告指出，AI 雖然能創造龐大經濟財富，但其對人類社會的影響取決於利益分配。同樣的 AI 技術可能導致中產階級崩潰與貧富差距擴大，但也可能提升全體生活水準。這項研究深入探討了 AI 時代下經濟政策與社會不平等的關鍵關聯。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219120",
+      "category": "研究",
+      "score": 7,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T19:22:18+09:00",
+      "keywords": [
+        "AI 經濟",
+        "財富分配",
+        "不平等",
+        "研究報告"
+      ],
+      "related": []
+    },
+    {
+      "title": "Anthropic 坦承 Claude 聊天標題與位置資訊遭誤傳給外部企業長達兩年",
+      "summary": "Anthropic 近日坦承，Claude 的「聊天標題」、「頁面地址」與「位置資訊」在過去兩年多的時間裡，被錯誤發送給外部企業 Sift。這項資安漏洞引發了外界對於用戶隱私與數據安全的擔憂。相關事件凸顯出 AI 企業在第三方數據串接與隱私保護上仍有漏洞。",
+      "url": "https://gigazine.net/news/20270102-anthropic-data-erroneously-shared/",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:jp_gigazine",
+      "published_at": "2027-01-02T19:07:00+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "Sift",
+        "資安"
+      ],
+      "related": []
+    },
     {
       "title": "你的孩子是開源 AI 黑客嗎？",
       "summary": "一個諷刺現代 AI 相關問題、列出「孩子成為開源 AI 黑客徵兆」的網站「Is your son an open source AI hacker？」近期引發熱烈討論。這反映了開源 AI 在社會與家庭中所帶來的文化現象。",
@@ -6859,37 +6907,6 @@
         "PII"
       ],
       "related": []
-    },
-    {
-      "title": "Reify：一款專為 AI 代理設計的 C++ 開源遊戲引擎",
-      "summary": "開發者因不滿 AI 代理在製作 3D 遊戲時，僅能靠截圖來除錯的低效方式，因而打造了專為 AI 代理設計的 C++ 開源遊戲引擎 Reify。此舉旨在改善 AI 代理在處理視覺畫面與空間資訊時的盲點。",
-      "url": "https://news.hada.io/topic?id=39999&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 7,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T19:29:42+09:00",
-      "keywords": [
-        "AI agents",
-        "C++",
-        "Game Engine",
-        "Reify"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 將移除 Pixel 手機的「相機教練」功能，因使用率過低",
-      "summary": "Google 通知特定 Pixel 用戶，將從 Pixel 10 與 Pixel 11 系列的相機應用程式中自動移除「相機教練」功能。這項功能在推出時曾大力宣傳，但因實際使用率過低而遭到撤除。",
-      "url": "https://technews.tw/2026/12/30/google-is-killing-camera-coach-on-pixel-phones/",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T10:24:03+00:00",
-      "keywords": [
-        "Google",
-        "Pixel",
-        "Camera Coach"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -6998,7 +7015,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 3,
+      "count": 4,
       "error": null
     },
     "kr_aitimes": {
