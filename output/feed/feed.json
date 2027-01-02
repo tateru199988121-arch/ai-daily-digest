@@ -1,8 +1,38 @@
 {
-  "updated_at": "2027-01-02T09:40:29.352725+08:00",
-  "attempted_at": "2027-01-02T09:40:29.352725+08:00",
+  "updated_at": "2027-01-02T10:01:15.341638+08:00",
+  "attempted_at": "2027-01-02T10:01:15.341638+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "Anthropic 頻傳個資蒐集疏失並公開致歉，宣佈啟動全面稽查",
+      "summary": "Anthropic 近期坦承 Claude 發生個資蒐集與外傳事件，違規時間長達 2 年 6 個月，甚至包含部分智慧型手機使用者的位置資訊。技術長 Rahul Patil 透過 X 發表公開道歉，並宣佈已展開全面稽查以檢視隱私保護與防弊機制。",
+      "url": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+      "category": "產業",
+      "score": 8,
+      "source": "rss:kr_aitimes",
+      "published_at": "2027-01-02T10:46:14+09:00",
+      "keywords": [
+        "Anthropic",
+        "Claude",
+        "個資安全"
+      ],
+      "related": []
+    },
+    {
+      "title": "Ask HN：為避免過度依賴特定 AI 廠商，大家都在使用什麼工具？",
+      "summary": "隨著 AI 程式碼代理成為核心基礎設施，開發者開始擔憂單一廠商依賴的風險。面對快速迭代的模型與潛在的產業變動，社群正探討如何維持技術的可攜性與靈活性。",
+      "url": "https://news.hada.io/topic?id=40171&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 6,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-02T10:31:59+09:00",
+      "keywords": [
+        "AI 程式碼代理",
+        "Anthropic",
+        "開發工具"
+      ],
+      "related": []
+    },
     {
       "title": "2026 年大型語言模型回顧：工具在迴圈中的一年",
       "summary": "作者總結過去 12 個月 LLM 世界發生的重大變化，將 2026 年定調為「工具在迴圈中」的一年。這一年見證了 Agent 成為實用軟體以及軟體開發模式的巨大轉變。",
@@ -8070,66 +8100,6 @@
         "AI 晶片"
       ],
       "related": []
-    },
-    {
-      "title": "UmetaLab「Hori AI」付費使用者再結帳率達 43.6%",
-      "summary": "根據 UmetaLab 營運的對話型命理服務「Hori AI」數據分析，全體付費使用者中有 43.6% 進行了 2 次以上結算，累積使用 100 次以上提問的會員達 1.4 萬名。該服務自 2 年月推出以來，總註冊人數已超過 36 萬，累積營收突破 30 億韓元。",
-      "url": "https://zdnet.co.kr/view/?no=20261230104414",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T10:55:14+09:00",
-      "keywords": [
-        "Hori AI",
-        "UmetaLab",
-        "AI 服務"
-      ],
-      "related": []
-    },
-    {
-      "title": "德國金融機構遭駭，歐洲央行示警資安威脅倍增",
-      "summary": "德國多家金融機構在聖誕期間遭受網路攻擊，導致部分服務中斷。歐洲央行指出年度資安通報數量翻倍，顯示金融業面臨的網路威脅日益嚴峻。",
-      "url": "https://infosecu.technews.tw/2026/12/30/german-financial-institutions-hacked-christmas-ecb-cybersecurity-reports-double/",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T01:50:44+00:00",
-      "keywords": [
-        "資安",
-        "金融",
-        "歐洲央行"
-      ],
-      "related": []
-    },
-    {
-      "title": "輝達面臨政治與競爭壓力，市場掌控力遭質疑",
-      "summary": "輝達執行長黃仁勳近期面臨政治麻煩，且公司在 AI 市場的掌控力受到大客戶競爭的挑戰。業界人士認為輝達的市場優勢正出現鬆動跡象。",
-      "url": "https://technews.tw/2026/12/30/jensen-huang-controversy-nvidia-ai-market-grip-loosening/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T01:45:32+00:00",
-      "keywords": [
-        "NVIDIA",
-        "黃仁勳",
-        "競爭"
-      ],
-      "related": []
-    },
-    {
-      "title": "Cosmecca Korea 與 36 家合作夥伴分享 AI 製造技術",
-      "summary": "Cosmecca Korea 在總公司舉辦合作夥伴交流會，向 36 家供應商與外包廠商介紹製造現場的 AI 應用案例與智慧工廠營運經驗。此舉旨在擴大與合作夥伴的技術交流，並分享依目標自動化作業的 AI 技術成果。",
-      "url": "https://zdnet.co.kr/view/?no=20261230102949",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T10:41:13+09:00",
-      "keywords": [
-        "智慧工廠",
-        "AI 製造",
-        "Cosmecca Korea"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -8222,7 +8192,7 @@
       "error": null
     },
     "technews_ai": {
-      "count": 7,
+      "count": 6,
       "error": null
     },
     "inside_tw": {
