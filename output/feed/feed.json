@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-02T15:01:01.157288+08:00",
-  "attempted_at": "2027-01-02T15:01:01.157288+08:00",
+  "updated_at": "2027-01-02T15:15:36.519666+08:00",
+  "attempted_at": "2027-01-02T15:15:36.519666+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "AI 錄音筆 Plaud 遭未授權存取，錄音數據、逐字稿與 AI 摘要恐外洩",
+      "summary": "AI 錄音筆品牌 Plaud 宣布遭受未授權存取，部分使用者的錄音數據、逐字稿與 AI 摘要可能已經外洩。這起資安事件凸顯了 AI 語音記錄產品在雲端資料安全上的潛在風險。使用者應密切關注官方後續的調查與安全建議。",
+      "url": "https://gigazine.net/news/20270102-plaud-hacker-accessed-private-recordings-conversations/",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:jp_gigazine",
+      "published_at": "2027-01-02T16:12:00+09:00",
+      "keywords": [
+        "Plaud",
+        "AI voice recorder",
+        "資安"
+      ],
+      "related": []
+    },
     {
       "title": "robots.txt 是 Allow 但伺服器回傳 403：實測 15 家 Imweb 專業服務網站的 AI 爬蟲存取狀況",
       "summary": "本文實測 15 家以 Imweb 打造的韓國專業服務網站（法律、稅務、醫療），發現儘管 robots.txt 設定為 Allow，伺服器實際回應卻是 403。這顯示網站雖表面上允許 AI 搜尋曝光，但實際存取時可能遭遇阻礙。對於希望提升 AI 檢索能見度的網站管理者來說，務必檢查實際的伺服器 HTTP 回應。",
@@ -7230,36 +7245,6 @@
         "網頁遊戲"
       ],
       "related": []
-    },
-    {
-      "title": "背景勳副總理：取得頂尖 AI 是技術與時間的競爭",
-      "summary": "南韓科技部長背景勳指出，全球頂尖 AI 模型的競爭是一場技術與時間的較量。政府將透過公募選定企業聯盟，以政府出資為誘因，推動民營主導的前沿 AI 企業在 2027 年正式成立。",
-      "url": "https://zdnet.co.kr/view/?no=20261230155524",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T16:09:16+09:00",
-      "keywords": [
-        "프론티어 AI",
-        "배경훈",
-        "AI 政策"
-      ],
-      "related": []
-    },
-    {
-      "title": "「薇拉·魯賓」將投入前沿 AI 開發，集中支援 8000 張 GPU",
-      "summary": "南韓政府宣佈為國家 AI 創新分配 3 萬 3000 張 GPU（以 B200 效能為準），其中包括支援頂尖前沿 AI 與獨家 AI 模型所需的輝達次世代晶片。這項大規模的硬體支援將成為推動國家 AI 發展的關鍵骨幹。",
-      "url": "https://zdnet.co.kr/view/?no=20261230111827",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T16:01:03+09:00",
-      "keywords": [
-        "GPU",
-        "프론티어 AI",
-        "NVIDIA"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7300,7 +7285,7 @@
       "error": null
     },
     "ithome_ai": {
-      "count": 1,
+      "count": 0,
       "error": null
     },
     "hn": {
@@ -7368,7 +7353,7 @@
       "error": null
     },
     "jp_gigazine": {
-      "count": 1,
+      "count": 2,
       "error": null
     },
     "kr_aitimes": {
