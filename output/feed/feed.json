@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T08:31:22.288057+08:00",
-  "attempted_at": "2027-01-02T08:31:22.288057+08:00",
+  "updated_at": "2027-01-02T08:43:16.582187+08:00",
+  "attempted_at": "2027-01-02T08:43:16.582187+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -8165,21 +8165,6 @@
         "AI 監管",
         "Elon Musk",
         "Sam Altman"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google Gemini 測試環境遭駭，部分程式碼副本外洩",
-      "summary": "Google 證實其 Gemini 模型的獨立雲端測試環境在聖誕期間遭入侵，導致部分程式碼副本遭竊。此事件顯示大型 AI 模型的開發環境已成為駭客攻擊的重點目標。",
-      "url": "https://infosecu.technews.tw/2026/12/30/google-s-standalone-cloud-test-environment-hosting-gemini-models-hit-by-cyber-intrusion/",
-      "category": "產業",
-      "score": 9,
-      "source": "rss:technews_ai",
-      "published_at": "2026-12-30T00:34:35+00:00",
-      "keywords": [
-        "Google",
-        "Gemini",
-        "資安"
       ],
       "related": []
     }
