@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-02T15:32:06.685106+08:00",
-  "attempted_at": "2027-01-02T15:32:06.685106+08:00",
+  "updated_at": "2027-01-02T16:01:48.004883+08:00",
+  "attempted_at": "2027-01-02T16:01:48.004883+08:00",
   "successful_sources": 33,
   "entries": [
     {
@@ -7019,143 +7019,6 @@
         "Codex"
       ],
       "related": []
-    },
-    {
-      "title": "POSCO DX 與 The Zone Bizbox 攜手合作，推進串聯工廠數據與 ERP 的製造 AX",
-      "summary": "POSCO DX 與 The Zone Bizbox 簽署合作備忘錄，共同推動結合實體AI、智慧工廠與企業資源規劃（ERP）系統的製造業解決方案。雙方期望透過數據與經營資訊的整合，加速製造業的AI轉型（AX）。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219032",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T17:01:10+09:00",
-      "keywords": [
-        "POSCO DX",
-        "The Zone Bizbox",
-        "ERP",
-        "製造AX"
-      ],
-      "related": []
-    },
-    {
-      "title": "字節跳動 AI 代理安全修補程式半年未發布，遭捕捉到駭客攻擊",
-      "summary": "安全公司發現位元組跳動（ByteDance）的開源電腦操作AI代理「UI-TARS 桌面版」存在最高評分 10.0 的安全漏洞且遭到實際攻擊。儘管位元組跳動在半年前修復了原始碼，但卻未向使用者發布修補程式並將專案轉為唯讀。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219025",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T17:00:15+09:00",
-      "keywords": [
-        "位元組跳動",
-        "AI代理",
-        "資安漏洞"
-      ],
-      "related": []
-    },
-    {
-      "title": "法制處減少 AI 法律搜尋錯誤：開放 77 萬筆判例與法條關聯數據",
-      "summary": "南韓法制處為了降低AI法律搜尋時誤用現行法條取代舊法條的錯誤，公開了約 77 萬筆將判例與當時適用法條相結合的數據。這將有助於法律科技企業與研究機構提升AI法律服務的準確度。",
-      "url": "https://zdnet.co.kr/view/?no=20261230165814",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T16:58:14+09:00",
-      "keywords": [
-        "法制處",
-        "AI法律",
-        "Open API"
-      ],
-      "related": []
-    },
-    {
-      "title": "TokenCats：利用 Claude Code 與 Codex Token 養貓的 macOS 應用程式",
-      "summary": "開發者推出了一款追蹤AI代理Token使用量的macOS開源小工具，將消耗的Token轉化為貓咪飼料。使用者可以在選單列與小房間內透過AI使用量來養貓與布置環境。",
-      "url": "https://news.hada.io/topic?id=39996&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
-      "category": "開發工具",
-      "score": 6,
-      "source": "rss:kr_geeknews",
-      "published_at": "2026-12-30T16:57:40+09:00",
-      "keywords": [
-        "Claude Code",
-        "Codex",
-        "macOS",
-        "AI代理"
-      ],
-      "related": []
-    },
-    {
-      "title": "行政安全部啟動 1527 億韓元次世代地方行政系統建設，支援實現 AI 民主政府",
-      "summary": "南韓行政安全部投入 1527 億韓元全面升級使用達20年的地方行政系統，轉為AI與雲端架構。這項計畫旨在提升公務員行政效率，並讓居民能透過AI服務更便利處理民務。",
-      "url": "https://zdnet.co.kr/view/?no=20261230165341",
-      "category": "應用",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T16:53:50+09:00",
-      "keywords": [
-        "行政安全部",
-        "AI民主政府",
-        "雲端"
-      ],
-      "related": []
-    },
-    {
-      "title": "Naver 與 Dunamu 合併案遭公平會「踩煞車」，戰略轉變無可避免",
-      "summary": "南韓公平交易委員會不予批准 Naver Financial 與 Dunamu 的企業結合，打亂了 Naver 結合AI與區塊鏈打造次世代金融基礎設施的全球戰略布局。這項決定迫使 Naver 必須重新調整其數位資產與支付服務的發展方向。",
-      "url": "https://zdnet.co.kr/view/?no=20261230163421",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T16:53:34+09:00",
-      "keywords": [
-        "Naver",
-        "Dunamu",
-        "公平會"
-      ],
-      "related": []
-    },
-    {
-      "title": "中國開源支援 iPad 即時對話與工作的多模態 AI 代理",
-      "summary": "中國新創 ModelBest 與開源專案 OpenBMB 釋出多模態模型「MiniCPM-o 5.5」的權重與源代碼。該模型透過輕量化技術，讓搭載 M4 晶片的 iPad 也能流暢運行並執行互動任務。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=219026",
-      "category": "新模型",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T16:47:13+09:00",
-      "keywords": [
-        "MiniCPM-o 5.5",
-        "ModelBest",
-        "開源"
-      ],
-      "related": []
-    },
-    {
-      "title": "AnchorNode 與 Upstage 合作推動遊戲製作 AI 技術",
-      "summary": "南韓遊戲特化AI企業 AnchorNode 與 Upstage 簽署MOU，雙方將共同開發「AI遊戲資產基準」並應用於遊戲圖形資源檢驗。此合作將逐步擴大AI技術在遊戲製作領域的應用範圍。",
-      "url": "https://zdnet.co.kr/view/?no=20261230163853",
-      "category": "產業",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T16:40:01+09:00",
-      "keywords": [
-        "AnchorNode",
-        "Upstage",
-        "AI遊戲"
-      ],
-      "related": []
-    },
-    {
-      "title": "Google 遭不法存取，流出「Gemini 4 Hydrogen」與「Gemini 4 Carbon」程式碼",
-      "summary": "Google 系統遭到未授權存取，導致旗下 AI 模型「Gemini 4 Hydrogen」與「Gemini 4 Carbon」的相關程式碼外洩。這起資安事件暴露出大型科技公司在模型研發階段面臨的潛在威脅。",
-      "url": "https://gigazine.net/news/20261230-google-gemini-attack/",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:jp_gigazine",
-      "published_at": "2026-12-30T16:35:00+09:00",
-      "keywords": [
-        "Gemini",
-        "Google",
-        "資安"
-      ],
-      "related": []
     }
   ],
   "sources": {
@@ -7248,11 +7111,11 @@
       "error": null
     },
     "technews_ai": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "inside_tw": {
-      "count": 3,
+      "count": 2,
       "error": null
     },
     "jp_itmedia_ai": {
