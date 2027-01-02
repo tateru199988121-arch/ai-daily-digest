@@ -1,8 +1,23 @@
 {
-  "updated_at": "2027-01-02T11:00:47.404427+08:00",
-  "attempted_at": "2027-01-02T11:00:47.404427+08:00",
+  "updated_at": "2027-01-02T11:20:34.015858+08:00",
+  "attempted_at": "2027-01-02T11:20:34.015858+08:00",
   "successful_sources": 33,
   "entries": [
+    {
+      "title": "失控的不是 AI，而是 AI 企業的 CEO 們",
+      "summary": "文章指出社會過度聚焦於未來 AI 的潛在災難，卻忽視了現有社群媒體推薦演算法已經造成的傷害。例如，相關證詞顯示 Facebook 上的宣傳曾助長菲律賓前總統對「毒品戰爭」的支持並壓制批評。這顯示我們更應該正視眼前正在發生的科技負面影響。",
+      "url": "https://news.hada.io/topic?id=40173&utm_source=geeknews&utm_medium=rss&utm_campaign=news",
+      "category": "產業",
+      "score": 7,
+      "source": "rss:kr_geeknews",
+      "published_at": "2027-01-02T11:33:18+09:00",
+      "keywords": [
+        "AI",
+        "Facebook",
+        "CEO"
+      ],
+      "related": []
+    },
     {
       "title": "中國公布AI基本法草案 賦予政府叫停與銷毀高風險AI權力",
       "summary": "中國發布首部全面規範AI開發與應用的綜合法律草案，若AI發生重大安全事故或失控，政府有權要求暫停運作。對於嚴重違法的情形，草案更賦予當局下令直接銷毀AI系統的權力。",
@@ -7810,69 +7825,6 @@
         "AI 閘道",
         "LiteLLM",
         "資安"
-      ],
-      "related": []
-    },
-    {
-      "title": "美國國會將召集 Sam Altman、Elon Musk 等 5 位 AI 公司 CEO 舉行聽證會並啟動立法",
-      "summary": "美國國會預計於 2 年 2 月 9 日邀請 Sam Altman、Dario Amodei 及 Elon Musk 等 5 位主要 AI 企業執行長出席聽證會。在參眾兩院民主黨積極推動 AI 監管立法的背景下，共和黨也展現出參與監管的意願。",
-      "url": "https://www.aitimes.com/news/articleView.html?idxno=218992",
-      "category": "產業",
-      "score": 8,
-      "source": "rss:kr_aitimes",
-      "published_at": "2026-12-30T12:15:44+09:00",
-      "keywords": [
-        "OpenAI",
-        "Anthropic",
-        "Regulation"
-      ],
-      "related": []
-    },
-    {
-      "title": "2027年內容市場的逆轉：人類製作的事實會成為高級溢價嗎？",
-      "summary": "當AI生成文字與圖像成為日常，2027年的內容市場迎來一項新辯論：人類親手創作的內容是否會因稀缺性而具備高額溢價？市場對於人類手作的價值是否會被成本效率取代，目前存在正反兩派看法。",
-      "url": "https://zdnet.co.kr/view/?no=20261230095455",
-      "category": "產業",
-      "score": 5,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T12:07:11+09:00",
-      "keywords": [
-        "AI content",
-        "market trend",
-        "human creation",
-        "premium"
-      ],
-      "related": []
-    },
-    {
-      "title": "南韓科學技術情報通信部建立高影響力AI信賴性檢驗與認證標準，支援企業自主驗證",
-      "summary": "南韓政府針對醫療、金融與招聘等影響生命安全的AI領域，制定了詳細的評估標準與認證程序。此舉旨在配合AI基本法實施，協助企業自主驗證AI系統的安全性與信賴性。",
-      "url": "https://zdnet.co.kr/view/?no=20261230114332",
-      "category": "產業",
-      "score": 7,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T12:01:02+09:00",
-      "keywords": [
-        "AI safety",
-        "certification",
-        "AI regulation",
-        "South Korea"
-      ],
-      "related": []
-    },
-    {
-      "title": "公部門諮詢師：使用AI代理進行重複且長時間通話時可掛斷",
-      "summary": "南韓政府針對公共電話諮詢發布緊急指南，當AI代理代表用戶進行重複詢問或長時間通話時，諮詢師有權直接終止通話。此舉旨在保障用戶便利性同時，降低個人資訊外洩風險並減輕諮詢人員的工作負擔。",
-      "url": "https://zdnet.co.kr/view/?no=20261230113339",
-      "category": "應用",
-      "score": 6,
-      "source": "rss:kr_zdnet",
-      "published_at": "2026-12-30T12:01:01+09:00",
-      "keywords": [
-        "AI agent",
-        "public sector",
-        "guidelines",
-        "customer service"
       ],
       "related": []
     }
